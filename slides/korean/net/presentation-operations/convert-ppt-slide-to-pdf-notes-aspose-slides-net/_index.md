@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PPT 슬라이드를 노트가 포함된 PDF로 변환
 
 ## 마스터 프레젠테이션 작업: Aspose.Slides를 사용하여 슬라이드를 원활하게 변환
@@ -175,11 +170,3 @@ Aspose.Slides for .NET을 활용하면 PowerPoint 슬라이드를 노트가 포�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 프레젠테이션을 손쉽게 관리할 수 있습니다. 라이브러리의 기능을 더욱 심층적으로 살펴보고 프레젠테이션 콘텐츠 관리 및 공유 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

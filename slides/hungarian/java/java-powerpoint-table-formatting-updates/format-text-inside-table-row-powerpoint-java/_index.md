@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg formázása a táblázat sorában PowerPointban Java segítségével
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Az Aspose közösség támogatását az alábbi elérhetőségeken találod: [t�
 Igen, vásárolhatsz licencet a [vásárlási oldal](https://purchase.aspose.com/buy).
 ### Milyen fájlformátumokat támogat az Aspose.Slides for Java?
 Az Aspose.Slides Java-hoz számos formátumot támogat, beleértve a PPT-t, PPTX-et, ODP-t és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

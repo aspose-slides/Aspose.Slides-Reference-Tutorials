@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyrównanie kształtu głównego w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -236,11 +231,3 @@ O: Tak, kształty można wyrównywać pionowo lub poziomo, pojedynczo lub w rama
 
 **P3: Czy jest dostępna wersja bezpłatna?**
 A: Aspose.Slides oferuje bezpłatną licencję próbną, aby poznać jego funkcje. Do długoterminowego użytkowania zaleca się zakup licencji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

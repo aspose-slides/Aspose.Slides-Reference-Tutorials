@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormuitlijning in PowerPoint-presentaties onder de knie krijgen met Aspose.Slides voor Java
 Het maken van visueel aantrekkelijke presentaties is cruciaal voor effectieve communicatie. Een veelvoorkomende uitdaging is het nauwkeurig uitlijnen van vormen om ervoor te zorgen dat dia's er professioneel en overzichtelijk uitzien. Deze tutorial laat je zien hoe je met Aspose.Slides voor Java efficiënt vormen in PowerPoint-presentaties kunt maken en uitlijnen.
 
@@ -195,11 +190,3 @@ Door vormuitlijning onder de knie te krijgen met Aspose.Slides voor Java, kunt u
 - "Vormuitlijning PowerPoint"
 - "Aspose.Slides Java-zelfstudie"
 - "Java-presentatiebibliotheek"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia's maken en opmaken met Aspose.Slides voor Java
 
 ## Invoering
@@ -199,11 +194,3 @@ Voor verdere verkenning en probleemoplossing kunt u de volgende bronnen raadpleg
 - **Gratis proefperiode**: https://releases.aspose.com/slides/java/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
 - **Ondersteuningsforum**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

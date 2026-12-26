@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan használjuk a képjeleket PowerPointban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Megtanultad, hogyan teheted jobbá a PowerPoint prezentációidat az Aspose.Slid
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el alkalmazni ezeket a technikákat, és emelje prezentációs készségeit a következő szintre az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

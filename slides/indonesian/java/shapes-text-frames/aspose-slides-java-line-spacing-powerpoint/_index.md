@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Spasi Baris dalam Presentasi PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -142,11 +137,3 @@ A5: Pantau penggunaan memori, optimalkan jumlah slide yang dimuat sekaligus, dan
 - **Unduh**: Dapatkan versi perpustakaan terbaru dari [Rilis Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Pembelian**:Pelajari lebih lanjut tentang opsi pembelian di [Beli Aspose.Slides](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis dan Lisensi Sementara**: Uji fitur dengan lisensi sementara dengan mengunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

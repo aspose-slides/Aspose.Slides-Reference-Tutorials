@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Další funkce grafu
-
 
 ## Zavedení
 
@@ -40,11 +33,3 @@ Naučte se, jak efektivně extrahovat data z grafů pomocí Aspose.Slides pro .N
 Naučte se, jak obnovit sešit z grafu pomocí Aspose.Slides pro .NET. Extrahujte data grafu a programově vytvářejte sešity aplikace Excel.
 ### [Vymazat specifické datové body řady grafů](./clear-specific-chart-series-data-points-data/)
 Naučte se, jak vymazat konkrétní datové body grafu v Aspose.Slides pro .NET. Podrobný návod se zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

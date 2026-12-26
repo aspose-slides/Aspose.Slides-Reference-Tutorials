@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संदर्भ के माध्यम से स्लाइड हटाएं
-
 
 एक कुशल SEO लेखक के रूप में, मैं आपको PowerPoint प्रेजेंटेशन से स्लाइड हटाने के लिए Aspose.Slides for .NET का उपयोग करने के बारे में एक व्यापक गाइड प्रदान करने के लिए यहाँ हूँ। इस चरण-दर-चरण ट्यूटोरियल में, हम प्रक्रिया को प्रबंधनीय चरणों में विभाजित करेंगे, यह सुनिश्चित करते हुए कि आप आसानी से उसका पालन कर सकें। तो, चलिए शुरू करते हैं!
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET एक व्यावसायिक लाइब्र�
 
 ### क्या मैं Aspose.Slides for .NET का उपयोग करके किसी स्लाइड को हटाने की प्रक्रिया को पूर्ववत कर सकता हूँ?
 एक बार स्लाइड हटा दिए जाने के बाद, उसे आसानी से वापस नहीं लाया जा सकता। ऐसे बदलाव करने से पहले अपने प्रेजेंटेशन का बैकअप रखना उचित है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

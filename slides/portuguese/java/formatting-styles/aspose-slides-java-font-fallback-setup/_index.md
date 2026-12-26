@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Font Fallback no Aspose.Slides Java: um guia passo a passo
 
 Você tem dificuldade para garantir que suas apresentações exibam as fontes corretas, especialmente ao lidar com conjuntos de caracteres diversos? Com o Aspose.Slides para Java, você pode implementar regras personalizadas de fallback de fontes, adaptadas para intervalos Unicode específicos, garantindo uma renderização de texto perfeita. Neste guia completo, exploraremos como configurar e usar esses recursos poderosos no Aspose.Slides para Java.
@@ -170,11 +165,3 @@ R: Sim, você pode criar scripts ou aplicar regras programaticamente usando a AP
 - **Download**: Obtenha a versão mais recente em [Lançamentos do Aspose.Slides para Java](https://releases.aspose.com/slides/java/).
 - **Compra e teste**Aprenda como adquirir uma licença ou teste em [purchase.aspose.com/comprar](https://purchase.aspose.com/buy) e [link de licença temporária](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe das discussões da comunidade em [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

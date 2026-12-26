@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové přidání textového pole na snímek pomocí Javy
 
 ## Zavedení
@@ -75,11 +69,3 @@ Navštivte [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/jav
 Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) z Aspose.
 ### Podporuje Aspose.Slides převod prezentací do jiných formátů?
 Ano, podporuje různé formáty včetně PDF a obrázků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Få effektiva teckensnittsvärden i Java PowerPoint
 
 ## Introduktion
@@ -70,11 +64,3 @@ Du kan implementera felhanteringsmekanismer, till exempel try-catch-block, för 
 Ja, Aspose.Slides låter dig komma åt teckensnittsvärden från lösenordsskyddade presentationer, förutsatt att du anger korrekta inloggningsuppgifter.
 ### Finns det några begränsningar för vilka teckensnittsegenskaper som kan hämtas?
 Aspose.Slides erbjuder omfattande funktioner för att hämta teckensnittsegenskaper och täcker de flesta vanliga formateringsaspekter. Vissa avancerade eller specialiserade teckensnittsfunktioner är dock eventuellt inte tillgängliga med den här metoden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

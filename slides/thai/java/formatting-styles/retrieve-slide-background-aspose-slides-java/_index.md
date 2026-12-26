@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงพื้นหลังสไลด์ใน PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการดึงค่าพื้นหลังสไลด์จากการนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติ สร้างการนำเสนอแบบไดนามิก หรือเพียงแค่ต้องการเรียนรู้เกี่ยวกับการจัดการไฟล์ PowerPoint ด้วยโปรแกรม บทช่วยสอนนี้จะช่วยให้คุณเชี่ยวชาญการดึงข้อมูลสไลด์ที่สำคัญ
@@ -162,11 +157,3 @@ if (effBackground.getFillFormat().getFillType() == FillType.Solid) {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการสร้างระบบอัตโนมัติและเพิ่มประสิทธิภาพการนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ Java วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

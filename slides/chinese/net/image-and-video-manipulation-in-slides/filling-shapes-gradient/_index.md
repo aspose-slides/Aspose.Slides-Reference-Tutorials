@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中创建令人惊叹的渐变效果
 
 ## 介绍
@@ -81,11 +75,3 @@ pres.Save(dataDir + "EllipseShpGrad_out.pptx", SaveFormat.Pptx);
 答：寻求帮助并与社区互动 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
 ### 问：我可以购买 Aspose.Slides for .NET 的临时许可证吗？
 答：当然可以，你可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

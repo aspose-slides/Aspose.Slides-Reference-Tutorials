@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak upravit vlastnosti prezentace v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -167,11 +162,3 @@ A: Zajistěte platné cesty k souborům a pro běžné problémy se podívejte d
 - **Fórum podpory:** [Fóra podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k automatizaci a vylepšení prezentací v PowerPointu s Aspose.Slides pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

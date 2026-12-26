@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить пользовательский текст подсказки в Java PowerPoint
 
 ## Введение
@@ -79,11 +73,3 @@ Aspose.Slides поддерживает широкий спектр версий 
 Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) чтобы оценить все возможности Aspose.Slides.
 ### Поддерживает ли Aspose.Slides для Java добавление пользовательских анимаций к слайдам?
 Да, Aspose.Slides предоставляет API для программного управления анимацией слайдов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

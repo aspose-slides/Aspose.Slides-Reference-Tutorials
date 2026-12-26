@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cirkeldiagrammen toevoegen en aanpassen in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -207,11 +202,3 @@ U kunt dit nog verder uitbreiden door dynamische gegevensbronnen te integreren o
 - "Aspose.Slides voor Python"
 - "PowerPoint-cirkeldiagram"
 - "PowerPoint-grafieken automatiseren met Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

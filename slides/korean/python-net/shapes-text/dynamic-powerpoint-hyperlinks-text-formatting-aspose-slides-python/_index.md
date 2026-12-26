@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에 하이퍼링크를 추가하고 텍스트 서식을 지정하는 방법
 
 ## 소개
@@ -216,11 +211,3 @@ Python에서 Aspose.Slides를 사용할 때 최적의 성능을 위해 다음 �
    - 네, Aspose.Slides를 사용하면 PowerPoint 내의 다양한 텍스트 요소에 하이퍼링크를 적용할 수 있습니다.
 3. **Python용 Aspose.Slides를 설정할 때 흔히 발생하는 문제는 무엇입니까?**
    - 올바른 버전의 Python을 사용하고 모든 종속성이 제대로 설치되었는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

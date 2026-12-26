@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET'te Grafik Trend Çizgilerini Keşfetme
-
 
 Veri görselleştirme ve sunum dünyasında, grafikleri dahil etmek bilgileri etkili bir şekilde iletmenin güçlü bir yolu olabilir. Aspose.Slides for .NET, grafiklerinize trend çizgileri ekleme yeteneği de dahil olmak üzere grafiklerle çalışmak için özellik açısından zengin bir araç seti sunar. Bu eğitimde, Aspose.Slides for .NET kullanarak bir grafiğe adım adım trend çizgileri ekleme sürecini inceleyeceğiz. 
 
@@ -153,11 +146,3 @@ Aspose.Slides for .NET'i satın almak için satın alma sayfasını ziyaret edin
 
 ### Aspose.Slides for .NET için geçici bir lisansa ihtiyacım var mı?
 Aspose.Slides for .NET için geçici bir lisansı şuradan edinebilirsiniz: [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

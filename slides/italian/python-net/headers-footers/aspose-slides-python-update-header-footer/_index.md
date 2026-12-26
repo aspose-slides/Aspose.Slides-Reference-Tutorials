@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza gli aggiornamenti di intestazione e piè di pagina nelle presentazioni utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -157,11 +152,3 @@ Seguendo questa guida, hai imparato come automatizzare il processo di aggiorname
 - **Prova gratuita e licenza temporanea:** [Ottieni la tua prova gratuita o la tua licenza temporanea](https://releases.aspose.com/slides/python-net/)
 
 Esplora queste risorse per approfondire la tua comprensione e applicazione di Aspose.Slides per Python. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

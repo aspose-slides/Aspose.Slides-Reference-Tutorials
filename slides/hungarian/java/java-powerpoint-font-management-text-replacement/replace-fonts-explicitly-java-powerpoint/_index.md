@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok explicit cseréje Java PowerPointban
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Az Aspose.Slides for Java egy kereskedelmi célú könyvtár, de letölthet egy 
 Nem, miután letöltötted és beillesztetted az Aspose.Slides könyvtárat a projektedbe, offline is használhatod.
 ### Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Slides használatával?
 Támogatást kaphatsz a [Aspose.Slides támogatói fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

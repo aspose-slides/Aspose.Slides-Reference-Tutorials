@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ चार्ट में श्रृंखला भरण रंग स्वचालित रूप से कैसे सेट करें
 
 ## परिचय
@@ -162,11 +157,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_automatic_series_fill_color_
 - **मुफ्त परीक्षण**: [Aspose.Slides को निःशुल्क आज़माएँ](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [अस्थायी पहुँच के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/slides/11) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET में आकृतियों को सहजता से जोड़ें
 
 ## परिचय
@@ -85,11 +79,3 @@ Aspose.Slides for .NET विभिन्न आकृतियों को ज
 कनेक्टर उपस्थिति को अनुकूलित करने के तरीकों के लिए Aspose.Slides दस्तावेज़ देखें, जैसे लाइन शैली और रंग।
 ### क्या Aspose.Slides समर्थन के लिए कोई सामुदायिक मंच है?
 हां, आप सहायता पा सकते हैं और अपने अनुभव साझा कर सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

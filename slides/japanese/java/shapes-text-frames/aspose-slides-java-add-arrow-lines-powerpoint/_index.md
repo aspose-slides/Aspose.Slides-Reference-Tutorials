@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: PowerPoint スライドに矢印の線を追加する
 
 ## 導入
@@ -175,12 +170,3 @@ A5: 最新リリースをダウンロードするには [Aspose.Slides for Java 
 - **ダウンロード：** [最新リリース](https://releases.aspose.com/slides/java/)
 - **購入：** [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [Aspose無料トライアル](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

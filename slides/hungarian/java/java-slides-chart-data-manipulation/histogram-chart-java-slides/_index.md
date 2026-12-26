@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hisztogram diagram Java diákban
-
 
 ## Bevezetés a hisztogram diagramba Java diákban az Aspose.Slides használatával
 
@@ -120,11 +113,3 @@ A hisztogramdiagram az adatok eloszlásának folytonos intervallumon belüli meg
 ### Testreszabhatom a hisztogram diagram megjelenését?
 
 Igen, testreszabhatod a diagram megjelenését, beleértve a színeket, címkéket és tengelyeket az Aspose.Slides API használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

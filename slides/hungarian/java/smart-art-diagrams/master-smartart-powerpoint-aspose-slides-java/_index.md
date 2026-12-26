@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt elsajátítása PowerPointban Aspose.Slides Java segítségével
 
 ## Készítsen lebilincselő prezentációkat az Aspose.Slides Java használatával: SmartArt grafikák automatizálása PowerPointban
@@ -265,11 +260,3 @@ Ez a parancs PPTX formátumban menti a módosított prezentációt a megadott el
 Ezzel az oktatóanyaggal megtanultad, hogyan automatizálhatod és javíthatod a PowerPoint-bemutatókat az Aspose.Slides Java-verziójával. Mostantól programozottan hozhatsz létre SmartArt-grafikákat, testreszabhatod őket szöveggel és színekkel, és hatékonyan mentheted a munkádat. Fedezd fel az Aspose.Slides további funkcióit, hogy bővíthesd alkalmazásaid funkcionalitását.
 
 Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

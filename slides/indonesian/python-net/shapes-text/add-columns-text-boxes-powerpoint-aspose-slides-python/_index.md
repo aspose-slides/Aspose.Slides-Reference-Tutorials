@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Kolom ke Kotak Teks di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur la
 - Mendukung: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Cobalah menerapkan solusi ini untuk melihat bagaimana solusi ini dapat mengubah presentasi PowerPoint Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

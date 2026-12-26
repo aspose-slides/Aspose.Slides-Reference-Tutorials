@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildhantering i Java-presentationer med Aspose.Slides för Java
-
 
 Är du redo att förbättra dina Java-bilder med fantastiska bilder? I den här artikeln fördjupar vi oss i bildhanteringens värld med hjälp av Aspose.Slides för Java-handledningar. Oavsett om du är en erfaren utvecklare eller precis har börjat din resa, kommer den här omfattande guiden att guida dig genom processen, steg för steg.
 
@@ -50,11 +43,3 @@ Lär dig hur du lägger till SVG-bilder till Java Slides med Aspose.Slides för 
 Lär dig hur du lägger till vektorbaserade SVG-bilder från externa resurser till Java-bilder med hjälp av Aspose.Slides. Skapa fantastiska presentationer med högkvalitativa bilder.
 ### [Konvertera SVG-bildobjekt till en grupp av former i Java Slides](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Lär dig hur du konverterar SVG-bilder till en grupp av former i Java Slides med hjälp av Aspose.Slides för Java. Steg-för-steg-guide med kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

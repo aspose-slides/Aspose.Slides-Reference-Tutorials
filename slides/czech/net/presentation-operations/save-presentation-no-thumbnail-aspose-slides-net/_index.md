@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak uložit prezentaci bez generování nové miniatury pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -155,11 +150,3 @@ Pro další čtení a podporu:
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Prozkoumáním těchto zdrojů si můžete prohloubit své znalosti a plně využít potenciál Aspose.Slides. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

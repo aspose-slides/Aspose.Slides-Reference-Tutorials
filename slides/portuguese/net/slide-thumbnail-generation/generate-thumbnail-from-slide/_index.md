@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gere miniaturas de slides com Aspose.Slides para .NET
-
 
 No mundo das apresentações digitais, criar miniaturas de slides atraentes e informativas é essencial para chamar a atenção do público. O Aspose.Slides para .NET é uma biblioteca poderosa que permite gerar miniaturas a partir de slides em seus aplicativos .NET. Neste guia passo a passo, mostraremos como fazer isso com o Aspose.Slides para .NET.
 
@@ -114,12 +107,3 @@ Sim, você pode obter uma avaliação gratuita do Aspose.Slides para .NET no [P�
 
 ### Como posso obter suporte para o Aspose.Slides para .NET se eu encontrar problemas ou tiver dúvidas?
 Você pode buscar assistência e participar de discussões no fórum de suporte da comunidade Aspose [aqui](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

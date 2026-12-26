@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中掌握形状对齐
 
 ## 介绍
@@ -236,11 +231,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_align_out.pptx", slides.export.SaveForma
 
 **Q3：有免费版本吗？**
 答：Aspose.Slides 提供免费试用许可证，方便用户探索其功能。如需长期使用，建议购买许可证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

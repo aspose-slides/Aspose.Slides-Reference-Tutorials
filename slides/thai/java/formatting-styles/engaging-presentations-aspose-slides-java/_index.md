@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างการนำเสนอที่น่าสนใจด้วย Aspose.Slides สำหรับ Java
 
 ในโลกดิจิทัลทุกวันนี้ การสร้างงานนำเสนอที่ดึงดูดสายตาและโต้ตอบได้ถือเป็นสิ่งสำคัญสำหรับการดึงดูดผู้ชมอย่างมีประสิทธิภาพ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Slides สำหรับ Java** เพื่อเพิ่มแอนิเมชั่นและรูปทรงลงในโปรเจ็กต์การนำเสนอของคุณ ทำให้ดูมีชีวิตชีวาและน่าดึงดูดมากขึ้น
@@ -229,11 +224,3 @@ try {
 - "Aspose.Slides สำหรับ Java"
 - “การนำเสนอภาษาชวา”
 - “สไลด์ไดนามิก”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

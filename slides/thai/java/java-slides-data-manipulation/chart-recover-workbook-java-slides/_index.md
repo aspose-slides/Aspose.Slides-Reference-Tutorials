@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สมุดงานการกู้คืนแผนภูมิใน Java Slides
-
 
 ## การแนะนำ Chart Recover Workbook ใน Java Slides
 
@@ -117,11 +110,3 @@ finally
 ### ฉันจะเข้าถึงเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้อย่างไร
 
 สำหรับเอกสารโดยละเอียดและการอ้างอิงเกี่ยวกับ Aspose.Slides สำหรับ Java โปรดไปที่หน้าเอกสารที่ [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

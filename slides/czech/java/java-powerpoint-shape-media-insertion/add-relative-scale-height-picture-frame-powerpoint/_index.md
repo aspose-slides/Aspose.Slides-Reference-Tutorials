@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání rámečku obrázku s relativní výškou v PowerPointu
 
 ## Zavedení
@@ -76,11 +70,3 @@ Samozřejmě můžete upravit parametry polohy a velikosti v `addPictureFrame` m
 Ano, Aspose.Slides pro Javu podporuje různé obrazové formáty, včetně PNG, GIF, BMP a dalších.
 ### Existuje pro uživatele Aspose.Slides nějaké komunitní fórum nebo kanál podpory?
 Ano, s jakýmikoli dotazy, diskuzemi nebo pomocí ohledně knihovny můžete navštívit fórum Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

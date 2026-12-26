@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza le animazioni di PowerPoint con Aspose.Slides per Python: carica ed estrai facilmente
 
 ## Introduzione
@@ -154,11 +149,3 @@ Per approfondire ulteriormente, valuta l'integrazione di questa funzionalità co
 - **Documentazione**: Per riferimenti API dettagliati, visitare [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).
 - **Scaricamento**: Ottieni la tua prova gratuita su [Rilascia Aspose Slides Python Net](https://releases.aspose.com/slides/python-net/).
 - **Acquisto e licenza**: Per acquistare o acquisire una licenza temporanea, vai a [Negozio Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

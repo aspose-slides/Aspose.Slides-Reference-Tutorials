@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 모양 및 미디어 삽입
-
 
 ## 소개
 
@@ -61,11 +54,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 이미�
 Aspose.Slides for Java를 사용하여 파워포인트 프레젠테이션에 비디오 콘텐츠를 원활하게 통합하는 방법을 알아보세요. 멀티미디어 요소를 활용한 슬라이드로 청중의 참여를 유도하세요.
 ### [PowerPoint에서 웹 소스의 비디오 프레임 추가](./add-video-frame-web-source-powerpoint/)
 Aspose.Slides for Java를 사용하여 웹 소스에서 비디오 프레임을 추가하여 PowerPoint 프레젠테이션을 향상시키는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

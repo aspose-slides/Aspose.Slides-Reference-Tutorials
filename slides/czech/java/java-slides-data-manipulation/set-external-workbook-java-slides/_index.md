@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení externího sešitu v Java Slides
-
 
 ## Úvod do nastavení externího sešitu v aplikaci Java Slides
 
@@ -127,11 +120,3 @@ Aspose.Slides pro Javu je pravidelně aktualizován, aby byla zajištěna kompat
 ### Mohu přidat více grafů odkazujících na stejný externí sešit?
 
 Ano, do prezentace můžete přidat více grafů, které odkazují na stejný externí sešit. Jednoduše opakujte kroky popsané v tomto tutoriálu pro každý graf, který chcete vytvořit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使って PowerPoint のテキストの影の透明度を調整する
 
 ## 導入
@@ -150,11 +145,3 @@ Aspose.Slides の他のエフェクトを試したり、この機能を大規模
 - **一時ライセンス**こちらから入手: [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 このガイドでは、Aspose.Slides for Python を使って PowerPoint プレゼンテーションを効果的に強化する方法を解説します。魅力的なビジュアルを簡単に作成しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Klik Hyperlink Makro di Aspose.Slides untuk .NET
-
 
 Dalam dunia pengembangan perangkat lunak modern, membuat presentasi yang dinamis dan interaktif merupakan aspek penting. Aspose.Slides for .NET merupakan pustaka canggih yang memungkinkan Anda bekerja dengan presentasi dengan lancar. Baik Anda sedang membuat presentasi bisnis atau tayangan slide edukasi, kemampuan untuk mengatur klik hyperlink makro dapat sangat meningkatkan pengalaman pengguna. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses pengaturan klik hyperlink makro menggunakan Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ Ya, Anda dapat menyesuaikan tampilan AutoShape dengan menyesuaikan propertinya, 
 
 ### Di mana saya bisa mendapatkan bantuan atau dukungan untuk Aspose.Slides for .NET?
 Jika Anda mengalami masalah atau memiliki pertanyaan, Anda dapat mencari bantuan di forum dukungan Aspose [Di Sini](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

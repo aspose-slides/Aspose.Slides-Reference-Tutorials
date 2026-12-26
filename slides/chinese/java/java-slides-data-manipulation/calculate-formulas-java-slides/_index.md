@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的计算公式
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中计算公式的简介
 
@@ -122,12 +115,3 @@ try {
 ### 如何计算工作簿中的公式？
 
 您可以使用 `calculateFormulas` 方法 `IChartDataWorkbook` 在 Aspose.Slides 中。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

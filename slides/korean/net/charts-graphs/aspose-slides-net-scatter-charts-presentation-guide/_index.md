@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 프레젠테이션에 분산형 차트 추가: 단계별 가이드
 
 ## 소개
@@ -190,11 +185,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "\AsposeChart_out.pptx", SaveFormat.Pptx);
 
 ## 결론
 이제 Aspose.Slides for .NET을 사용하여 프레젠테이션에 분산형 차트를 성공적으로 추가했습니다. 라이브러리에서 제공하는 추가 기능과 사용자 지정 기능을 계속 탐색하여 데이터 시각화 기술을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

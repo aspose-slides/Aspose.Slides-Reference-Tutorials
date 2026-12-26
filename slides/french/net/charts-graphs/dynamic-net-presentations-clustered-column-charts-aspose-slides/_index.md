@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des présentations dynamiques avec des graphiques à colonnes groupées dans .NET à l'aide d'Aspose.Slides
 
 ## Introduction
@@ -192,11 +187,3 @@ Pour continuer à améliorer vos compétences :
    - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET pour ajouter le package à votre projet, comme détaillé dans la section d’installation.
 3. **Puis-je utiliser Aspose.Slides pour des applications commerciales ?**
    - Oui, vous pouvez acheter une licence pour une utilisation commerciale auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

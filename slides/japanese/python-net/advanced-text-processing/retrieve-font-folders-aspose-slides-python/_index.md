@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python でフォント フォルダーを取得する方法: 包括的なガイド
 
 ## 導入
@@ -144,11 +139,3 @@ Aspose.Slides でフォントの取得を行う場合は、次の点に注意し
 - **サポート**： [Asposeフォーラムに参加する](https://forum.aspose.com/c/slides/11)
 
 このガイドに従うことで、Aspose.Slides for Python を使用してフォントディレクトリを効果的に管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

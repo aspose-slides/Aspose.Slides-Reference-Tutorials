@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit hypertextové odkazy z prezentací v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -175,11 +170,3 @@ A: Rozhodně! Aspose.Slides nabízí robustní API, která umožňují bezprobl�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Neváhejte a prozkoumejte tyto zdroje, kde najdete další informace a podporu, jak budete pokračovat ve své cestě s Aspose.Slides pro .NET. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

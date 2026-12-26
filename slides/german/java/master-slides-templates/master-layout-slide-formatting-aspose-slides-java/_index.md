@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Layout-Folienformatierung in Aspose.Slides Java
 
 ## Einführung
@@ -144,11 +139,3 @@ A5: Besuch [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/jav
 - **Unterstützung**: [Community-Forum](https://forum.aspose.com/c/slides/11)
 
 Erkunden Sie diese Ressourcen, um Ihre Aspose.Slides-Kenntnisse weiter zu verbessern und die leistungsstarken Funktionen optimal zu nutzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 애니메이션 및 효과
 
 ## 소개
@@ -43,11 +37,3 @@ Aspose.Slides를 사용하여 Java PowerPoint 프레젠테이션에 바깥쪽 �
 Aspose.Slides를 사용하여 Java PowerPoint 프레젠테이션의 도형에 내부 그림자 효과를 적용하는 방법을 알아보세요. 이 단계별 가이드를 통해 슬라이드를 더욱 돋보이게 만들어 보세요.
 ### [Java를 사용하여 PowerPoint에 바깥쪽 그림자 적용](./apply-outer-shadow-powerpoint-java/)
 Aspose.Slides를 사용하여 PowerPoint에 Java로 외부 그림자 효과를 적용하는 방법을 알아보세요. 깊이감과 시각적인 매력으로 프레젠테이션을 더욱 돋보이게 하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

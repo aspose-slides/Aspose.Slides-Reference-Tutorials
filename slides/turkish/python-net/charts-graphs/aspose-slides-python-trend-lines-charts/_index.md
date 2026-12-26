@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides'ı Ustalaştırma: Sunumlardaki Grafiklere Trend Çizgileri Ekleme
 
 ## giriiş
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Çözüm
 
 Bu kılavuzu takip ederek, sunumlardaki grafiklerde trend çizgileri oluşturmak ve özelleştirmek için Aspose.Slides for Python'ı nasıl kullanacağınızı öğrendiniz. Bu teknikler, veri odaklı slaytlarınızın görsel çekiciliğini ve analitik derinliğini önemli ölçüde artırabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

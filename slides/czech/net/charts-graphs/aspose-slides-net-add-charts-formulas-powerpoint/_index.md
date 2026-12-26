@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides .NET: Přidávání grafů a vzorců do prezentací v PowerPointu
 
 ## Zavedení
@@ -194,11 +189,3 @@ Nyní jste prozkoumali, jak využít Aspose.Slides pro .NET k přidávání dyna
   Ano, Aspose poskytuje podobné knihovny pro Javu, C++, Python a další.
 - **Kde najdu další zdroje o používání Aspose.Slides?**
   Navštivte [Dokumentace Aspose](https://docs.aspose.com/slides/net/) nebo se připojte k jejich komunitním fórům a požádejte o podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

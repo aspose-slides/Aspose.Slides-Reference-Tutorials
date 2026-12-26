@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのボックスチャート
-
 
 ## Aspose.Slides for Java のボックス チャートの概要
 
@@ -156,11 +149,3 @@ finally
 ### QuartileMethodType.Exclusive はどういう意味ですか?
 
 その `QuartileMethodType.Exclusive` この設定では、四分位数の計算を排他的手法で行うことを指定します。データと要件に応じて、異なる四分位数の計算方法を選択できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

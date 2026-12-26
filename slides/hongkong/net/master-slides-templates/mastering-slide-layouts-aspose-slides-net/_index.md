@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握投影片佈局：開發人員完整指南
 
 ## 介紹
@@ -232,11 +227,3 @@ A2：常見問題包括主投影片中缺少佈局類型以及簡報物件初始
 
 **Q3：如何處理簡報各部分的不同投影片版面？**
 A3：使用 Aspose.Slides 根據部分要求以程式設計方式選擇和套用適當的版面類型，確保簡報的格式一致。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

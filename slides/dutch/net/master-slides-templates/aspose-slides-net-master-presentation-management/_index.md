@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor presentatiebeheer met Aspose.Slides .NET: dia's laden en opslaan
 
 ## Invoering
@@ -149,11 +144,3 @@ Ja, u kunt tekst, afbeeldingen, vormen en andere elementen in dia's eenvoudig pr
 - **Gratis proefperiode**: https://releases.aspose.com/slides/net/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
 - **Ondersteuningsforum**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

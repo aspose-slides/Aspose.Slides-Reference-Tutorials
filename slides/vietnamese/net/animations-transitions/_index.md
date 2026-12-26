@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về hoạt ảnh và chuyển tiếp PowerPoint cho Aspose.Slides .NET
 
 Hướng dẫn hoạt hình của chúng tôi trình bày cách tạo các bài thuyết trình động bằng Aspose.Slides cho .NET. Các hướng dẫn chi tiết này bao gồm việc triển khai các hiệu ứng chuyển tiếp slide, áp dụng hiệu ứng vào và ra, tạo chuỗi hoạt hình tùy chỉnh và kiểm soát thời gian và kích hoạt theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã C# hoạt động cho các tình huống hoạt hình phổ biến, giúp bạn xây dựng các ứng dụng tạo ra các bài thuyết trình PowerPoint hấp dẫn, tương tác với các hiệu ứng chuyển động chuyên nghiệp.
@@ -71,11 +66,3 @@ Tìm hiểu cách áp dụng hiệu ứng chuyển tiếp slide động theo ch�
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

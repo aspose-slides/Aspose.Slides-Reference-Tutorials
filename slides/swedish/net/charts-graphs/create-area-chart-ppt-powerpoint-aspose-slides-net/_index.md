@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar ett ytdiagram i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -153,11 +148,3 @@ A5: Testversionen låter dig testa alla funktioner men kan inkludera vattenstäm
 - **Gratis provperiod:** [Börja med gratisversionen](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose.Slides Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

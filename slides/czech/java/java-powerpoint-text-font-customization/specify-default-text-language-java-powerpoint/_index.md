@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určete výchozí jazyk textu v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -74,11 +68,3 @@ Můžete si prohlédnout komplexní dokumentaci a další příklady na [Dokumen
 Ano, Aspose.Slides pro Javu poskytuje API, která podporují integraci s oblíbenými cloudovými platformami.
 ### Mohu si před zakoupením vyzkoušet Aspose.Slides pro Javu?
 Ano, bezplatnou zkušební verzi Aspose.Slides pro Javu můžete získat od [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

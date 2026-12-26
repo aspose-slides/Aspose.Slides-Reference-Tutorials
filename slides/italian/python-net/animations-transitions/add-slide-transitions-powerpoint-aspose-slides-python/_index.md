@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare semplici transizioni di diapositiva in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -140,11 +135,3 @@ Utilizza blocchi try-except nel tuo codice per individuare e gestire in modo app
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Questa guida completa ti fornisce tutto il necessario per iniziare a usare Aspose.Slides per Python e creare presentazioni di grande impatto. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء أشكال النجوم المخصصة وحفظها في عروض تقديمية .NET باستخدام Aspose.Slides
 
 يُمكنك من خلال دمج أشكال فريدة كالنجوم تحويل شرائح عرضك التقديمي من عادية إلى استثنائية. يُرشدك هذا البرنامج التعليمي إلى كيفية إنشاء وحفظ أشكال هندسية مُخصصة على شكل نجمة باستخدام Aspose.Slides لـ .NET، مما يجعل عروضك التقديمية أكثر جاذبية وجاذبية بصريًا.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

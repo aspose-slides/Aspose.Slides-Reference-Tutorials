@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิอัตโนมัติด้วย Aspose.Slides ใน Python: คู่มือฉบับสมบูรณ์
 
 ## วิธีการสร้างและตรวจสอบเค้าโครงแผนภูมิโดยใช้ Aspose.Slides สำหรับ Python
@@ -157,11 +152,3 @@
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มสำรวจ Aspose.Slides สำหรับ Python วันนี้และยกระดับทักษะการนำเสนอของคุณไปสู่อีกระดับ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

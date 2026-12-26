@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τις Ιδιότητες Παρουσίασης με το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ def update_by_template(path, template):
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, μπορείτε να διαχειριστείτε και να αυτοματοποιήσετε αποτελεσματικά την ενημέρωση των ιδιοτήτων παρουσίασης χρησιμοποιώντας το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

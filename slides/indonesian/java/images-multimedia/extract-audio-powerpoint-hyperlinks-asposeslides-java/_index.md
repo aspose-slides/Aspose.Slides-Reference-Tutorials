@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Audio dari Hyperlink PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Jangan ragu untuk bereksperimen dengan solusi ini dan menyesuaikannya dengan keb
 - **Forum Dukungan:** [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk Java dan buka potensi penuh dalam menangani presentasi PowerPoint secara terprogram!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

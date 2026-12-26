@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση γραμματοσειρών στο PowerPoint με το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ A4: Απολύτως! Μπορείτε επίσης να τροποποιήσε�
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να δημιουργήσετε δυναμικές και οπτικά ελκυστικές παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

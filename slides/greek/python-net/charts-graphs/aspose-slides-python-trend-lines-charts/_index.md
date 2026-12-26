@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides για Python: Προσθήκη γραμμών τάσης σε γραφήματα σε παρουσιάσεις
 
 ## Εισαγωγή
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Σύναψη
 
 Ακολουθώντας αυτόν τον οδηγό, μάθατε πώς να χρησιμοποιείτε το Aspose.Slides για Python για να δημιουργείτε και να προσαρμόζετε γραμμές τάσης σε γραφήματα μέσα σε παρουσιάσεις. Αυτές οι τεχνικές μπορούν να βελτιώσουν σημαντικά την οπτική ελκυστικότητα και το αναλυτικό βάθος των διαφανειών σας που βασίζονται σε δεδομένα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

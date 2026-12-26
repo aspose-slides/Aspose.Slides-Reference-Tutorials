@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in Excel som ett OLE-objekt i PowerPoint med Python
 
 ## Introduktion
@@ -162,11 +157,3 @@ A5: Uppdatera din källfil i Excel och kör inbäddningsskriptet igen för att u
 - **Ladda ner**: [Nedladdningar av Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Köplicens**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Få gratis provperiod](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

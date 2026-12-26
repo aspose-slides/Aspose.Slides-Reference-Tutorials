@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint प्रस्तुतियों को बेहतर बनाएँ: Python के लिए Aspose.Slides का उपयोग करके ऑडियो फ़ेड इन/आउट जोड़ें
 
 ## परिचय
@@ -208,11 +203,3 @@ A5: एम्बेडिंग से पहले उन्नत ऑडिय
 - **डाउनलोड करना:** [Aspose.Slides प्राप्त करें](https://releases.aspose.com/slides/python-net/)
 - **खरीदना:** [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [यहाँ से शुरू](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

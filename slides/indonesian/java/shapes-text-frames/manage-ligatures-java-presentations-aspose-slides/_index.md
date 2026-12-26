@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengelola Ligatur dalam Presentasi Java dengan Aspose.Slides
 
 Selamat datang di panduan komprehensif kami tentang mengelola ligatur dalam presentasi Java menggunakan **Aspose.Slide**. Baik Anda seorang pengembang berpengalaman atau baru memulai, tutorial ini akan memandu Anda dalam menginisialisasi dan menyesuaikan presentasi dengan pengaturan ligatur. Temukan cara memanfaatkan fitur-fitur ini untuk meningkatkan hasil presentasi.
@@ -178,12 +173,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola ligatur dala
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Sekarang setelah Anda menguasai pengelolaan ligatur dalam presentasi Anda, mengapa tidak mencoba keterampilan ini? Jelajahi lebih banyak hal yang ditawarkan Aspose.Slides dan tingkatkan presentasi Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

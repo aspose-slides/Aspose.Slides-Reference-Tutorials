@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình thu nhỏ Slide PowerPoint dễ dàng với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ A5: Có, cần có giấy phép hợp lệ để có quyền truy cập đầy �
 - **Mua**: Đối với nhu cầu cấp phép, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Khám phá các tùy chọn dùng thử tại [Aspose phát hành](https://releases.aspose.com/slides/net/) và xin giấy phép tạm thời qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Để biết thêm thông tin, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

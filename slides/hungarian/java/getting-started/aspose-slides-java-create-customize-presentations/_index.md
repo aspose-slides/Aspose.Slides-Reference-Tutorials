@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációk készítésének és testreszabásának elsajátítása Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -203,11 +198,3 @@ Az optimális teljesítmény biztosítása érdekében vegye figyelembe a követ
 - Memóriahasználat figyelése prezentációkezelés közben.
 
 Ezen optimalizálások alkalmazásával növelheti a Java-alapú prezentációs alkalmazások sebességét és hatékonyságát.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

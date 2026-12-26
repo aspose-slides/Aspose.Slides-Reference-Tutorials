@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Gambar HTML yang Disematkan ke Slide Java
-
 
 ## Pengantar Konversi Gambar HTML yang Disematkan ke Slide Java
 
@@ -133,12 +126,3 @@ Ya, Anda dapat menyesuaikan templat HTML dengan memodifikasi berkas HTML dan CSS
 ### Bagaimana cara menangani kesalahan selama konversi?
 
 Anda dapat membungkus kode konversi dalam blok try-catch untuk menangani pengecualian yang mungkin terjadi selama proses konversi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint टेबल्स में टेक्स्ट संरेखण में महारत हासिल करें
 
 ## परिचय
@@ -178,11 +173,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/Vertical_Align_Text_out.pptx", SaveForm
 - **सहयता मंच**: [Aspose समुदाय सहायता](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.Slides का उपयोग करके PowerPoint तालिकाओं में टेक्स्ट संरेखण में महारत हासिल करने की दिशा में आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

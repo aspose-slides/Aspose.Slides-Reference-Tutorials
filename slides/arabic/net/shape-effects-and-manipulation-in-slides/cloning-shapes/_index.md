@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الأشكال في شرائح العرض التقديمي باستخدام Aspose.Slides
-
 
 ## مقدمة
 
@@ -105,11 +98,3 @@ presentation.Save("output.pptx", SaveFormat.Pptx);
 ## خاتمة
 
 إن إطلاق العنان لقوة نسخ الأشكال في شرائح العروض التقديمية باستخدام Aspose.Slides يفتح آفاقًا واسعة من الإبداع لمنشئي المحتوى والمطورين على حد سواء. يشرح هذا الدليل العملية، من التثبيت إلى التخصيص المتقدم، موفرًا لك الأدوات اللازمة لإبراز عروضك التقديمية. مع Aspose.Slides، يمكنك تبسيط سير عملك وتجسيد رؤى عروضك التقديمية بكل سهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

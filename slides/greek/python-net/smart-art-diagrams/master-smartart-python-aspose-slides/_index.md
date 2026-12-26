@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το SmartArt σε Python με το Aspose.Slides: Δημιουργία δυναμικών παρουσιάσεων
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ def save_presentation(presentation):
 - **Προσωρινή Άδεια**Αποκτήστε μια προσωρινή άδεια για την πλήρη αξιολόγηση του προϊόντος.
 
 **Φόρουμ Υποστήριξης**: Εάν αντιμετωπίσετε προβλήματα, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

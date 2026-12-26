@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके प्रस्तुति फ़ाइल स्वरूप निर्धारित करें
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.Slides प्रदर्शन को अनुकूलित करे
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों के साथ, आप Aspose.Slides को और अधिक जानने और अपने Java प्रोजेक्ट में इसकी पूरी क्षमता का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

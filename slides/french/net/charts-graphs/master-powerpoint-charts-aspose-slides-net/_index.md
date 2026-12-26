@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les graphiques PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -276,11 +271,3 @@ class Program
 ## Conclusion
 
 En suivant ce guide complet, vous pourrez maîtriser la création et la personnalisation de graphiques PowerPoint à l'aide de **Aspose.Slides pour .NET**Ce didacticiel a couvert tout, de la configuration de votre environnement à l'amélioration des visuels des graphiques et à l'enregistrement de votre présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java để thao tác trình bày PowerPoint
 
 Khám phá sức mạnh của Aspose.Slides for Java trong việc tự động hóa và thao tác các bài thuyết trình PowerPoint. Hướng dẫn toàn diện này sẽ hướng dẫn bạn thực hiện các thao tác thiết yếu như tải bài thuyết trình, truy cập hình dạng slide và tính toán hướng hình dạng.
@@ -199,11 +194,3 @@ A5: Xử lý từng slide một và đảm bảo các tài nguyên như tệp đ
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/)
 
 Bắt đầu hành trình làm chủ Aspose.Slides Java để thao tác hiệu quả trên PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

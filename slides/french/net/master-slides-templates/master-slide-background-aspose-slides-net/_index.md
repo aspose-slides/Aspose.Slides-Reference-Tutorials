@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir l'arrière-plan d'une diapositive principale dans PowerPoint avec Aspose.Slides pour .NET : guide complet
 
 ## Introduction
@@ -136,11 +131,3 @@ Vous maîtrisez désormais la définition de l'arrière-plan des diapositives pr
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Maintenant que vous êtes équipé de ces connaissances, allez-y et appliquez ces techniques à votre prochain projet de présentation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

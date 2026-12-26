@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan als vooraf gedefinieerd weergavetype in Java-dia's
-
 
 ## Inleiding tot Opslaan als vooraf gedefinieerd weergavetype in Java-dia's
 
@@ -117,11 +110,3 @@ Ja, Aspose.Slides voor Java is zeer geschikt voor batchverwerking. U kunt de ver
 ### Waar kan ik meer informatie en documentatie vinden over Aspose.Slides voor Java?
 
 Voor uitgebreide documentatie en referenties met betrekking tot Aspose.Slides voor Java kunt u terecht op de documentatiewebsite: [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pasta de trabalho de recuperação de gráficos em slides Java
-
 
 ## Introdução à pasta de trabalho de recuperação de gráficos em slides Java
 
@@ -117,11 +110,3 @@ Com certeza! O Aspose.Slides para Java é uma biblioteca poderosa para automatiz
 ### Como posso acessar mais documentação do Aspose.Slides para Java?
 
 Para documentação detalhada e referências sobre Aspose.Slides para Java, visite a página de documentação em [aqui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

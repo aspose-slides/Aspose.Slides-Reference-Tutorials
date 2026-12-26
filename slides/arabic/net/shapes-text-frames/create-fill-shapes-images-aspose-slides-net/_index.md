@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء الأشكال وملؤها بالصور في Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -174,11 +169,3 @@ A5: تأكد من صحة جميع مسارات الملفات، ووجود ال�
 - **نسخة تجريبية مجانية:** [البدء](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة:** [احصل عليه هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

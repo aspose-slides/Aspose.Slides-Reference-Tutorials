@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการไฟล์ PowerPoint ด้วย Aspose.Slides .NET: ตรวจจับรูปแบบและเพิ่มสไลด์ได้อย่างง่ายดาย
 
 ## การแนะนำ
@@ -198,11 +193,3 @@ Aspose.Slides สำหรับ .NET นำเสนอแอปพลิเค
 - **สนับสนุน:** [ภาษาไทย: https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วที่จะใช้ประโยชน์จาก Aspose.Slides สำหรับ .NET ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

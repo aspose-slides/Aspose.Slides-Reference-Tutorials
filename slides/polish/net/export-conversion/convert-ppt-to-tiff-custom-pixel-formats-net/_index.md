@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj PPT do TIFF z niestandardowymi formatami pikseli za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -161,11 +156,3 @@ A5: Chociaż nie istnieje wyraźny limit, wydajność może się pogorszyć przy
 - **Pobierać**: [Pobieranie Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Zakup**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

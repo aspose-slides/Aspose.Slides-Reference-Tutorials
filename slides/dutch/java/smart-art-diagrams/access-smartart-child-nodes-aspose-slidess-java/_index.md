@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot SmartArt-onderliggende knooppunten met Aspose.Slides voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -176,11 +171,3 @@ A5: Ja, het ondersteunt een breed scala aan PowerPoint-indelingen van verschille
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor Java-referentie](https://reference.aspose.com/slides/java/)
 - **Download**: [Nieuwste releases](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

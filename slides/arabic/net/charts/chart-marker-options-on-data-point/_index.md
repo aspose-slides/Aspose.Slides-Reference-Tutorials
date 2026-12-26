@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامات الصور المخصصة في مخططات PowerPoint الخطية باستخدام Aspose.Slides
 
 يوفر Aspose.Slides for .NET إمكانيات شاملة لإنشاء عروض تقديمية غنية بالميزات باستخدام PowerPoint برمجيًا. يوضح هذا المثال كيفية إنشاء مخطط خطي باستخدام علامات صور مخصصة، مما يتيح لك تحسين عرض البيانات باستخدام صور ذات علامة تجارية أو ذات معنى بدلاً من العلامات القياسية. توفر المكتبة تحكمًا كاملاً في عناصر المخطط، مما يُمكّن المطورين من إنشاء عروض تقديمية احترافية بأقل جهد.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## موارد إضافية
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

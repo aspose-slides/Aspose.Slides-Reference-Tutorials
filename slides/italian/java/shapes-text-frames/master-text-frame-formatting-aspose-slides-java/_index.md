@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la formattazione efficace delle cornici di testo in PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -179,11 +174,3 @@ I passaggi successivi potrebbero includere l'esplorazione di manipolazioni di di
 - **Prova gratuita**: [Prova Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Acquisire la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Comunità di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

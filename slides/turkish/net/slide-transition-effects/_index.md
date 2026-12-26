@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayt Geçiş Efektleri
-
 
 ## Giriiş:
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET kullanarak sunum slaytlarınıza çarpıcı geçiş efekt
 Aspose.Slides for .NET kullanarak slaytlarda geçiş biçim türünü nasıl ayarlayacağınızı öğrenin. Kod örnekleriyle adım adım kılavuz. Sunumlarınızı şimdi geliştirin! 
 ### [Basit Slayt Geçişleri](./simple-slide-transitions/)
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarınızı basit slayt geçişleriyle nasıl geliştireceğinizi öğrenin. Kaynak kodlu adım adım kılavuz. İzleyicilerinizi büyüleyici görsellerle etkileyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

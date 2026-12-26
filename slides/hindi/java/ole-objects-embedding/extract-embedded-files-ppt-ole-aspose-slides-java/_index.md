@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint OLE ऑब्जेक्ट्स से एम्बेडेड फ़ाइलें कैसे निकालें
 
 ## परिचय
@@ -177,11 +172,3 @@ Aspose.Slides for Java के साथ काम करते समय, इन
 - **समर्थन और समुदाय**: चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11). 
 
 Aspose.Slides for Java के साथ प्रस्तुतियों की पूरी क्षमता को अनलॉक करने के लिए आज ही अपनी यात्रा शुरू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

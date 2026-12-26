@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides kullanarak Slayt Arkaplanı Düzenleme
-
 
 ## giriiş
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET kullanarak bir görseli slayt arka planı olarak nasıl a
 Bu adım adım kılavuzda Aspose.Slides kullanarak slayt arka planlarını ayarlama konusunda ustalaşmayı öğrenin. İlgi çekici görsellerle sunumlarınızı bir üst seviyeye taşıyın.
 ### [Normal Slayt Arkaplanını Değiştir](./change-slide-background-normal/)
 İzleyicilerinizi büyülemek için normal slayt arka planını nasıl değiştireceğinizi öğrenin. .NET için Aspose.Slides'ı kullanarak bu kapsamlı kılavuzu izleyin, adım adım talimatlar ve kod örnekleriyle birlikte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

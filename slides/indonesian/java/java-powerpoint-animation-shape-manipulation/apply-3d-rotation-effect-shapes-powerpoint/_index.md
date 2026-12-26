@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Efek Rotasi 3D pada Bentuk di PowerPoint
 
 ## Perkenalan
@@ -92,11 +86,3 @@ Anda dapat menambahkan efek 3D ke berbagai bentuk seperti persegi panjang, garis
 Anda dapat mengunjungi [forum dukungan](https://forum.aspose.com/c/slides/11) untuk bantuan dan mendiskusikan masalah apa pun.
 ### Dapatkah saya menggunakan Aspose.Slides untuk Java dalam proyek komersial?
 Ya, tetapi Anda perlu membeli lisensi. Anda dapat membelinya dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

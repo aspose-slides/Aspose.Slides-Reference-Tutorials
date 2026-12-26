@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中添加和缩放图片框
 
 ## 介绍
@@ -166,11 +161,3 @@ def load_and_add_image():
 - **免费试用**：从此处开始免费试用 [关联](https://releases。aspose.com/slides/python-net/).
 - **临时执照**：获得临时执照 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持论坛**：如有疑问和支持，请查看 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

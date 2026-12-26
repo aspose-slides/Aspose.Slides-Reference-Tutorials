@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Chart Axis Units in PowerPoint Using Aspose.Slides for Python
 
 ## Introduction
@@ -147,11 +142,3 @@ Experiment with different chart types and configurations to further enhance your
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 By leveraging Aspose.Slides for Python, you can enhance your PowerPoint presentations with custom chart axis units, ensuring that your data is both accessible and professional. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

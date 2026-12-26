@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć wykres liniowy ze znacznikami w języku C# przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -165,11 +160,3 @@ W tym samouczku nauczysz się, jak utworzyć wykres liniowy ze znacznikami za po
 - Eksperymentuj z różnymi typami wykresów dostępnymi w Aspose.Slides.
 - Dostosuj wygląd wykresów, aby uzyskać lepszy efekt wizualny.
 - Zapoznaj się z dodatkową dokumentacją Aspose.Slides, aby poznać bardziej zaawansowane funkcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

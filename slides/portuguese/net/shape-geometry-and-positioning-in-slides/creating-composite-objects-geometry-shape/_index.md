@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando Formas de Geometria Composta em Apresentações
 
 ## Introdução
@@ -92,11 +86,3 @@ Sim, você pode experimentar o Aspose.Slides para .NET com o [teste gratuito](ht
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio e assistência da comunidade.
 ### P: Posso comprar uma licença temporária?
 Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

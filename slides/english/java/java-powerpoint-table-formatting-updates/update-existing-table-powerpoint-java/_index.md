@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-table-formatting-updates/update-existing-table-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Existing Table in PowerPoint using Java
 
 ## Introduction
@@ -100,11 +94,3 @@ Yes, Aspose.Slides allows you to add or remove rows and columns using methods li
 Yes, Aspose.Slides supports several programming languages, including .NET, Python, and C++.
 ### How do I get a temporary license for Aspose.Slides?
 You can obtain a temporary license from the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して、埋め込みフォント付きの PPT を HTML に変換する方法
 
 ## 導入
@@ -182,11 +177,3 @@ Aspose.Slides for Javaを使用して、PowerPointプレゼンテーションを
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/slides/java/).
 - **購入と試用**購入オプションにアクセスし、無料トライアルを開始するには [Aspose 購入](https://purchase.aspose.com/buy) そして [無料トライアル](https://releases。aspose.com/slides/java/).
 - **サポートフォーラム**質問やサポートについては、Aspose コミュニティに参加してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

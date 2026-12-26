@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u ongebruikte master- en lay-outdia's in PowerPoint verwijdert met Aspose.Slides voor .NET
 
 ## Invoering
@@ -177,11 +172,3 @@ Overweeg om de aanvullende functies in de Aspose.Slides-bibliotheek te verkennen
 - **Ondersteuningsforum:** [Word lid van de community](https://forum.aspose.com/c/slides/11)
 
 Klaar om je PowerPoint-presentaties te optimaliseren? Begin vandaag nog met de implementatie van deze oplossingen met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

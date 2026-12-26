@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpore arquivos do Excel em slides do PowerPoint usando Aspose.Slides para Java
 
 No mundo atual, centrado em dados, integrar planilhas em apresentações de forma eficaz é crucial. Este guia mostrará como incorporar arquivos do Microsoft Excel como objetos OLE (Object Linking and Embedding) usando a poderosa biblioteca Aspose.Slides para Java.
@@ -191,11 +186,3 @@ Seguindo este guia, você aprendeu a incorporar arquivos do Excel como objetos O
 - **Teste grátis**: Comece com um teste gratuito para testar o Aspose.Slides
 - **Licença Temporária**: Obtenha uma licença temporária aqui: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Junte-se à comunidade para obter ajuda em [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

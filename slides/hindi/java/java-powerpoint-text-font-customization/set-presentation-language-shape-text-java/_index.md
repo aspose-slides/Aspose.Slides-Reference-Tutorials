@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में प्रस्तुति भाषा और आकार पाठ सेट करें
 
 ## परिचय
@@ -77,11 +71,3 @@ pres.dispose();
 विस्तृत दस्तावेज उपलब्ध है [यहाँ](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java के लिए कौन से समर्थन विकल्प उपलब्ध हैं?
 आप Aspose.Slides फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11) सामुदायिक समर्थन के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit jazyk v obrazcích PowerPointu pomocí Aspose.Slides pro .NET
 
 Ve světě digitálních prezentací může být zajištění přístupnosti a správného formátování obsahu v různých jazycích náročné. S Aspose.Slides pro .NET můžete snadno nastavit jazykové atributy pro text v obrazcích v PowerPointových snímcích. Tato funkce je obzvláště užitečná při přípravě vícejazyčných dokumentů nebo zajištění konzistence v globální komunikaci.
@@ -108,11 +103,3 @@ Nakonec uložte prezentaci do zadané cesty:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

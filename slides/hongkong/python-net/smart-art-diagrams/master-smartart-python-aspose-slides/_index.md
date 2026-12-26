@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Python 中的 SmartArt：建立動態簡報
 
 ## 介紹
@@ -158,11 +153,3 @@ def save_presentation(presentation):
 - **臨時執照**：取得臨時許可證以全面評估產品。
 
 **支援論壇**：如果您遇到問題，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Törölje a diagramsorozatok adatpontjait az Aspose.Slides .NET segítségével
-
 
 Az Aspose.Slides for .NET egy hatékony függvénykönyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését. Ebben az oktatóanyagban végigvezetünk azon, hogyan törölhetsz bizonyos diagramsorozat-adatpontokat egy PowerPoint-bemutatóban az Aspose.Slides for .NET használatával. Az oktatóanyag végére könnyedén tudod majd manipulálni a diagram adatpontjait.
 
@@ -103,11 +96,3 @@ Igen, testreszabhatja a diagramok megjelenését a tulajdonságaik, például a 
 
 ### Létezik közösség vagy fejlesztői közösség az Aspose.Slides for .NET-hez?
 Igen, csatlakozhatsz az Aspose közösséghez a fórumukon, ahol megbeszéléseket, kérdéseket tehetsz fel és megoszthatod a tapasztalataidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 모양을 SVG로 내보내기: 전체 가이드
 
 ## 소개
@@ -161,11 +156,3 @@ Aspose.Slides를 사용하여 작업할 때, 특히 대규모 프레젠테이션
 - **구매 및 라이센스**방문하다 [Aspose 구매](https://purchase.aspose.com/buy) 라이센스 옵션에 대해서는.
 - **무료 체험**: Aspose.Slides를 테스트하려면 무료 체험판을 시작하세요. [여기](https://releases.aspose.com/slides/net/).
 - **지원하다**: 커뮤니티에 가입하거나 질문을 하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

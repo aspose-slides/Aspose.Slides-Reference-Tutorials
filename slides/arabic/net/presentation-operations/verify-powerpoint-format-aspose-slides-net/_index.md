@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التحقق من تنسيق PowerPoint دون تحميله باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -167,11 +162,3 @@ else
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة المجانية المتاحة على [تنزيلات Aspose](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للاختبار الموسع من [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:لأي استفسارات أو مشاكل، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

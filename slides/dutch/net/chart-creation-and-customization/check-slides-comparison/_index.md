@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia's binnen presentatie vergelijken
-
 
 ## Inleiding tot het vergelijken van dia's binnen een presentatie
 
@@ -151,11 +144,3 @@ kunt vergelijkingsrapporten exporteren naar formaten zoals PDF, DOCX en HTML, zo
 ### Zijn er best practices voor het optimaliseren van de prestaties van presentatievergelijkingen?
 
 Ja, het implementeren van efficiënte algoritmen en het beheren van het geheugengebruik zijn essentieel voor het optimaliseren van de prestaties van presentatievergelijkingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

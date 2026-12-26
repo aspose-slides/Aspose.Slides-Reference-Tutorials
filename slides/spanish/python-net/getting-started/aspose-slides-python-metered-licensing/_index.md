@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación de licencias medidas en Aspose.Slides para Python: una guía completa
 
 ## Introducción
@@ -182,11 +177,3 @@ Para obtener más ayuda:
 - **Prueba gratuita:** Pruébelo desde el [Página de lanzamientos](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal:** Aplicar en [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** Únase a las discusiones en [Foros de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

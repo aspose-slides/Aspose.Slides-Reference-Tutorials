@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer diaminiaturen met Aspose.Slides voor .NET
-
 
 In de wereld van digitale presentaties is het maken van aantrekkelijke en informatieve diaminiaturen essentieel om de aandacht van uw publiek te trekken. Aspose.Slides voor .NET is een krachtige bibliotheek waarmee u miniaturen kunt genereren van dia's in uw .NET-applicaties. In deze stapsgewijze handleiding laten we u zien hoe u dit kunt doen met Aspose.Slides voor .NET.
 
@@ -114,12 +107,3 @@ Ja, u kunt een gratis proefversie van Aspose.Slides voor .NET krijgen van de [As
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Slides voor .NET als ik problemen ondervind of vragen heb?
 U kunt hulp zoeken en deelnemen aan discussies op het Aspose community-ondersteuningsforum [hier](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

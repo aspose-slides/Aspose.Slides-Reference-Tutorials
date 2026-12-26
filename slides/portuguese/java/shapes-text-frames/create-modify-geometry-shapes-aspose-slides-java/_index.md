@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Formas Geometrias em Java com Aspose.Slides
 ## Introdução
 Criar e manipular apresentações do PowerPoint programaticamente pode ser um recurso valioso, especialmente ao automatizar a geração de apresentações ou personalizar slides. Com o Aspose.Slides para Java, adicionar formas complexas se torna simples e eficiente. Este tutorial guia você pelo processo de adição e modificação de formas geométricas em seus aplicativos Java.
@@ -130,11 +125,3 @@ Considere processar slides em lotes e utilize práticas de eficiência de memór
 **5. Onde posso encontrar mais exemplos de uso do Aspose.Slides para Java?**
 Visita [Documentação Aspose](https://reference.aspose.com/slides/java/) para guias abrangentes e códigos de exemplo.
 Esperamos que este tutorial tenha sido útil. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

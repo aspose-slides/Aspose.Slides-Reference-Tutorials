@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e configurare una presentazione utilizzando Aspose.Slides Java
 
 Creare presentazioni dinamiche a livello di codice può semplificare i flussi di lavoro, soprattutto quando si tratta di visualizzazione dati come i grafici. In questo tutorial, imparerai a creare e configurare presentazioni utilizzando Aspose.Slides per Java, consentendo l'automazione della generazione di presentazioni visivamente accattivanti e informative.
@@ -194,11 +189,3 @@ A5: Assicurarsi che tutte le risorse siano state smaltite correttamente e contro
 - **Prova gratuita**: [Inizia con una prova gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

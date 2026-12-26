@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie Audio in PowerPoint-Folien mit Aspose.Slides .NET ein: Eine vollständige Anleitung
 
 ## Einführung
@@ -176,11 +171,3 @@ Um Ihre Fähigkeiten zu erweitern, experimentieren Sie mit anderen Multimedia-El
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser umfassenden Anleitung sind Sie nun in der Lage, Aspose.Slides für .NET in Ihren Projekten zu nutzen und beeindruckende PowerPoint-Präsentationen zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

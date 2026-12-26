@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-Textfeldmanipulation
 
 ## Einführung
@@ -60,11 +54,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides Drehwinkel für Textrahmen in Java Power
 Erfahren Sie, wie Sie mit Aspose.Slides für Java Aufzählungsformate in Java PowerPoint anwenden. Meistern Sie Aufzählungsformate und verbessern Sie Ihre Präsentationen.
 ### [Effekt-Textfeld-Absatz in Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Erfahren Sie, wie Sie PowerPoint-Präsentationen in Java mit dynamischen Texteffekten verbessern können, indem Sie Aspose.Slides für eine nahtlose Integration und Anpassung verwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

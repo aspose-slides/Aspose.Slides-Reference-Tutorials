@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में एनिमेटेड आकृतियाँ जोड़ें
 
 ## परिचय
@@ -223,11 +218,3 @@ using (Presentation pres = new Presentation())
 
 5. **मैं Aspose.Slides के लिए अधिक संसाधन या समर्थन कहां पा सकता हूं?**
    - दौरा करना [Aspose समुदाय मंच](https://forum.aspose.com/c/slides/11) प्रश्न पूछने और अन्य उपयोगकर्ताओं के साथ अनुभव साझा करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

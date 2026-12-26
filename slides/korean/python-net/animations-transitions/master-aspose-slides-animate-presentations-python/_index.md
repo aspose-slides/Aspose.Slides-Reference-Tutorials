@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides 마스터하기: Python으로 PowerPoint 프레젠테이션 애니메이션 만들기
 
 ## 소개
@@ -173,11 +168,3 @@ Aspose.Slides는 슬라이드를 로딩하고 애니메이션을 적용하는 �
 ### 다음 단계
 - 슬라이드에 애니메이션과 효과를 추가하여 실험해 보세요.
 - Aspose.Slides의 추가 기능을 탐색하여 프레젠테이션을 더욱 향상시켜 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

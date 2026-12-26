@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा प्रस्तुतियों में लिगचर प्रबंधित करें
 
 जावा प्रस्तुतियों में लिगचर का प्रबंधन करने के बारे में हमारी विस्तृत मार्गदर्शिका में आपका स्वागत है **Aspose.स्लाइड्स**चाहे आप एक अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों, यह ट्यूटोरियल आपको लिगचर सेटिंग्स के साथ प्रेजेंटेशन को आरंभ करने और कस्टमाइज़ करने के बारे में बताएगा। जानें कि बेहतर प्रेजेंटेशन आउटपुट के लिए इन सुविधाओं का लाभ कैसे उठाया जाए।
@@ -178,12 +173,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 अब जब आप अपनी प्रस्तुतियों में लिगचर को प्रबंधित करने में माहिर हो गए हैं, तो इन कौशलों को क्यों न आजमाया जाए? Aspose.Slides की पेशकश के बारे में और जानें और अपनी प्रस्तुति को और बेहतर बनाएँ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

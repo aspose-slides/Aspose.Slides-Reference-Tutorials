@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके ग्रेडिएंट शैलियों के साथ पावरपॉइंट स्लाइड्स को कैसे प्रस्तुत करें
 
 चाहे आप व्यावसायिक पेशेवर हों या शिक्षक, दिखने में आकर्षक प्रेजेंटेशन बनाना बहुत ज़रूरी है। अपनी स्लाइड्स को बेहतर बनाने का एक प्रभावी तरीका ग्रेडिएंट स्टाइल को शामिल करना है - एक ऐसी सुविधा जो आपके विज़ुअल में गहराई और आयाम जोड़ सकती है। यह चरण-दर-चरण मार्गदर्शिका आपको दिखाएगी कि Aspose.Slides for Python का उपयोग करके ग्रेडिएंट स्टाइल के साथ PowerPoint स्लाइड्स को कैसे रेंडर किया जाए।
@@ -153,11 +148,3 @@ img.save(OUTPUT_DIRECTORY + 'GradientStyleExample-out.png', slides.ImageFormat.P
 - **सहायता**: दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/slides/11) समर्थन और सामुदायिक चर्चा के लिए।
 
 आज से ही अपनी परियोजनाओं में इन तकनीकों को लागू करना शुरू करें, और अपनी प्रस्तुतियों को अतिरिक्त बढ़त दें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

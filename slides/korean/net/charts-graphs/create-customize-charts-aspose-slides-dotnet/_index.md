@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 차트를 만들고 사용자 지정하는 방법: 백분율을 레이블로 표시
 
 ## 소개
@@ -191,11 +186,3 @@ A2: 네, ASP.NET 애플리케이션에 통합할 수 있습니다. 최적의 성
 
 **질문 3: Aspose.Slides로 만든 차트를 다른 형식으로 내보낼 수 있나요?**
 A3: 물론입니다! 라이브러리 기능을 사용하여 사용자 지정 차트가 포함된 프레젠테이션을 PDF 및 이미지 파일 등 다양한 형식으로 내보낼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

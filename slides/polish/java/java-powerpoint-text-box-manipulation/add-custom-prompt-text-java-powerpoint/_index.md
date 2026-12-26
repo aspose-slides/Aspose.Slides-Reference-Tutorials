@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj niestandardowy tekst monitu w programie Java PowerPoint
 
 ## Wstęp
@@ -79,11 +73,3 @@ Odwiedź [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slid
 Możesz dostać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby ocenić wszystkie funkcje Aspose.Slides.
 ### Czy Aspose.Slides for Java obsługuje dodawanie niestandardowych animacji do slajdów?
 Tak, Aspose.Slides udostępnia API umożliwiające programowe zarządzanie animacjami slajdów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

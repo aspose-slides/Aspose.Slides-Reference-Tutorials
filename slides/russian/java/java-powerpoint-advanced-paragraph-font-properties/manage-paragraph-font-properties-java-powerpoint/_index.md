@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление свойствами шрифта абзаца в Java PowerPoint
 
 ## Введение
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 Да, Aspose.Slides для Java поддерживает градиентную заливку текста.
 ### Что делать, если я хочу отменить изменения?
 Перезагрузите исходную презентацию или сохраните резервную копию перед внесением изменений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

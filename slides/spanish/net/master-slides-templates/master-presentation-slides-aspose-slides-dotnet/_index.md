@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diapositivas de presentación maestra con Aspose.Slides para .NET
 
 ## Creación y configuración de diapositivas de presentación con Aspose.Slides para .NET
@@ -185,11 +180,3 @@ Ahora ya sabe cómo crear presentaciones profesionales con Aspose.Slides para .N
 - **[Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)**
 
 ¡Adopte el poder de Aspose.Slides para .NET y transforme su forma de crear presentaciones hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

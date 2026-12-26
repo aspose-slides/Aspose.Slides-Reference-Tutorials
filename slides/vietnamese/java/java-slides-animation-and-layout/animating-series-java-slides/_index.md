@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt hình loạt bài trong Java Slides
-
 
 ## Giới thiệu về Animating Series trong Aspose.Slides cho Java
 
@@ -133,11 +126,3 @@ Bạn có thể mở rộng vòng lặp ở Bước 3 để thêm hoạt ảnh c
 ### Làm thế nào tôi có thể tùy chỉnh thời lượng và độ trễ của hoạt ảnh?
 
 Bạn có thể tùy chỉnh thời lượng và độ trễ của hoạt ảnh bằng cách thiết lập thuộc tính cho hiệu ứng hoạt ảnh. Kiểm tra tài liệu Aspose.Slides for Java để biết chi tiết về các tùy chọn tùy chỉnh có sẵn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

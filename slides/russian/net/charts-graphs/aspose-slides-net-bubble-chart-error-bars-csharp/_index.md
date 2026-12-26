@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение визуализации данных: создание пузырьковой диаграммы с планками погрешностей с использованием Aspose.Slides .NET
 
 ## Введение
@@ -216,11 +211,3 @@ finally
 Следуя этому руководству, вы узнали, как создать и настроить пузырьковую диаграмму с полосами погрешностей в PowerPoint с помощью Aspose.Slides и C#. Этот навык повысит вашу способность эффективно представлять данные, делая ваши презентации более информативными и интересными. Исследуйте дальше, экспериментируя с различными типами диаграмм и параметрами настройки, предлагаемыми библиотекой Aspose.Slides.
 
 Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำ Font Fallback ไปใช้งานใน Aspose.Slides Java
 ## การแนะนำ
 การทำให้แน่ใจว่างานนำเสนอของคุณแสดงแบบอักษรที่ถูกต้อง โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับภาษาและสคริปต์ต่างๆ มากมาย อาจเป็นเรื่องท้าทาย Aspose.Slides สำหรับ Java มอบโซลูชันที่แข็งแกร่งเพื่อจัดการกฎการสำรองแบบอักษรได้อย่างราบรื่น ช่วยให้คุณรักษาความสมบูรณ์ของภาพในระบบและอุปกรณ์ต่างๆ ได้
@@ -117,11 +112,3 @@ A5: สำหรับการใช้งานเชิงพาณิชย�
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose.Slides](https://releases-aspose.com/slides/java/).
 - **การซื้อและทดลองใช้**:เรียนรู้เพิ่มเติมเกี่ยวกับตัวเลือกการอนุญาตสิทธิ์บน [หน้าการซื้อของ Aspose](https://purchase.aspose.com/buy) และเริ่มต้นด้วยการทดลองใช้ฟรี
 - **สนับสนุน**: หากมีข้อสงสัย กรุณาเยี่ยมชม [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

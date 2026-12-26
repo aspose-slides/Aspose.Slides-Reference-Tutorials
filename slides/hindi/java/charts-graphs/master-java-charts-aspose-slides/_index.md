@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा प्रस्तुतियों में चार्ट निर्माण और प्रबंधन में महारत हासिल करें
 
 **परिचय**
@@ -200,11 +195,3 @@ A4: कुशल डेटा संरचनाओं का उपयोग �
 
 **प्रश्न 5: मैं Java उपयोग के लिए Aspose.Slides के अधिक उदाहरण कहां पा सकता हूं?**
 A5: द [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/java) व्यापक मार्गदर्शिकाएँ और उदाहरण प्रस्तुत करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

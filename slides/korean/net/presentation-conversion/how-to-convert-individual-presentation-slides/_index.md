@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 개별 프레젠테이션 슬라이드를 변환하는 방법
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -149,11 +142,3 @@ Aspose.Slides for .NET을 사용하면 개별 프레젠테이션 슬라이드를
 ### Aspose.Slides를 사용하여 슬라이드 레이아웃을 사용자 정의할 수 있나요?
 
 네, Aspose.Slides for .NET을 사용하면 슬라이드 레이아웃을 사용자 지정하고, 도형과 이미지를 추가하고, 애니메이션을 적용할 수 있으므로 프레젠테이션을 완벽하게 제어할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

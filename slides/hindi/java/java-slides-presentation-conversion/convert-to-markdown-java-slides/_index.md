@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स को मार्कडाउन में बदलें
-
 
 ## परिचय जावा स्लाइड्स में मार्कडाउन में कनवर्ट करें
 
@@ -144,11 +137,3 @@ try {
 ### मैं अधिक दस्तावेज और संसाधन कहां पा सकता हूं?
 
 आप जावा दस्तावेज़ के लिए Aspose.Slides का संदर्भ ले सकते हैं [Aspose.Slides for Java API संदर्भ](https://reference.aspose.com/slides/java/) विस्तृत जानकारी और अतिरिक्त उदाहरणों के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

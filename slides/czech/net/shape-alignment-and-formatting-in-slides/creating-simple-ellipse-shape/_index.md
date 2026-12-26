@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadné vytvoření elipsy pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -73,11 +67,3 @@ Navštivte [dokumentace](https://reference.aspose.com/slides/net/) pro komplexn�
 Sledujte [dočasný odkaz na licenci](https://purchase.aspose.com/temporary-license/) požádat o dočasnou licenci pro účely testování.
 ### Potřebujete pomoc nebo máte konkrétní otázky?
 Navštivte [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11) získat pomoc od komunity a odborníků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Füllen Sie Formen mit Bildern in PowerPoint
 
 ## Einführung
@@ -88,11 +82,3 @@ Sie können die Größe des Bildes innerhalb der Form ändern, indem Sie die Abm
 Aspose.Slides für Java unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, GIF, BMP und TIFF.
 ### Kann ich Effekte auf die ausgefüllten Formen anwenden?
 Ja, Aspose.Slides für Java bietet umfassende APIs zum Anwenden verschiedener Effekte wie Schatten, Reflexionen und 3D-Rotationen auf gefüllte Formen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

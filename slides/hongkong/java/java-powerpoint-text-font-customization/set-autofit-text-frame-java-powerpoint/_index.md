@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中設定文字方塊的自動調整
 
 ## 介紹
@@ -94,11 +88,3 @@ Aspose.Slides for Java 是一個強大的 Java API，可讓開發人員建立、
 您可以找到 Aspose.Slides for Java 的詳細文檔 [這裡](https://reference。aspose.com/slides/java/).
 ### 如何獲得 Aspose.Slides for Java 的支援？
 您可以從以下位置獲得 Aspose.Slides for Java 的社群和專業支持 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

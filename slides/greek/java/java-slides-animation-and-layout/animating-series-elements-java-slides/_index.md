@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κίνηση στοιχείων σειράς σε διαφάνειες Java
-
 
 ## Εισαγωγή στην κίνηση στοιχείων σειράς σε διαφάνειες Java
 
@@ -134,11 +127,3 @@ finally
 ### Υπάρχουν διαθέσιμες πιο προηγμένες επιλογές κινούμενης εικόνας στο Aspose.Slides για Java;
 
 Ναι, το Aspose.Slides για Java προσφέρει ένα ευρύ φάσμα επιλογών προηγμένης κίνησης, όπως διαδρομές κίνησης, χρονισμό και διαδραστικές κινήσεις. Μπορείτε να εξερευνήσετε την τεκμηρίωση και τα παραδείγματα που παρέχονται από το Aspose.Slides για να εφαρμόσετε προηγμένες κινήσεις στις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

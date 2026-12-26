@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Sunumlarını Optimize Edin: .NET için Aspose.Slides Kullanarak Gömülü Yazı Tiplerini Sıkıştırın
 ## Performans Optimizasyon Kılavuzu
 **URL**: optimize-powerpoint-aspose-slaytlar-net
@@ -145,11 +140,3 @@ Daha fazla iyileştirmeye hazır mısınız? Farklı sunumları deneyin ve iş a
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunum iş akışlarınızı kolaylaştırmak için Aspose.Slides for .NET'i deneyin. Başarı hikayelerinizi paylaşın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

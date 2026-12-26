@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định ngôn ngữ văn bản mặc định trong Java PowerPoint
 
 ## Giới thiệu
@@ -74,11 +68,3 @@ Bạn có thể khám phá tài liệu toàn diện và các ví dụ bổ sung 
 Có, Aspose.Slides for Java cung cấp các API hỗ trợ tích hợp với các nền tảng đám mây phổ biến.
 ### Tôi có thể đánh giá Aspose.Slides cho Java trước khi mua không?
 Có, bạn có thể nhận bản dùng thử miễn phí Aspose.Slides cho Java từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

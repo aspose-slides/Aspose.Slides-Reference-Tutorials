@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpore e corte áudio no PowerPoint com Aspose.Slides para Python
 
 ## Introdução
@@ -149,11 +144,3 @@ Os próximos passos incluem explorar recursos adicionais do Aspose.Slides, como 
   - Licença temporária: [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Embarque hoje mesmo em sua jornada para criar apresentações dinâmicas e ricas em multimídia com o Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

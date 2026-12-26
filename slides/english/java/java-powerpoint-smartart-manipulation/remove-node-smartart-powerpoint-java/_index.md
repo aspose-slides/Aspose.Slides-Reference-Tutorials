@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-smartart-manipulation/remove-node-smartart-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Node from SmartArt in PowerPoint using Java
 
 ## Introduction
@@ -72,11 +66,3 @@ Certainly! Aspose.Slides for Java offers enterprise-level features and robustnes
 Of course! You can download a free trial version of Aspose.Slides for Java from [here](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides for Java?
 For any technical assistance or queries, you can visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

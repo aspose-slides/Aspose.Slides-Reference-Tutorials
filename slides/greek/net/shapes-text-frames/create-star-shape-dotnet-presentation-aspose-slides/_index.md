@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε προσαρμοσμένα σχήματα αστεριών σε παρουσιάσεις .NET χρησιμοποιώντας το Aspose.Slides
 
 Η ενσωμάτωση μοναδικών σχημάτων όπως τα αστέρια μπορεί να μετατρέψει τις διαφάνειες της παρουσίασής σας από συνηθισμένες σε εξαιρετικές. Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία και αποθήκευση προσαρμοσμένων γεωμετριών σε σχήμα αστεριού χρησιμοποιώντας το Aspose.Slides για .NET, καθιστώντας τις παρουσιάσεις σας πιο ελκυστικές και οπτικά ελκυστικές.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció ellenőrzése betöltés nélkül Java diákban
-
 
 ## Bevezetés a Java diákban betöltés nélküli prezentáció-ellenőrzésbe
 
@@ -88,11 +81,3 @@ Abszolút! Az Aspose.Slides Java-ban számos funkciót kínál a prezentációkk
 ### Hol találok további forrásokat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides for Java átfogó dokumentációját és forrásait a következő címen érheti el: [itt](https://reference.aspose.com/slides/java/)Ez a dokumentáció segíteni fog az API és funkcióinak elsajátításában.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

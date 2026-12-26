@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: OLE-objectgegevens uit presentaties extraheren
 
 In het huidige digitale landschap is het efficiënt beheren van presentaties cruciaal, vooral wanneer u werkt met ingebedde objecten zoals spreadsheets of documenten in PowerPoint-dia's. Deze tutorial laat u zien hoe u Aspose.Slides voor Java kunt gebruiken om naadloos een presentatiebestand te laden, de inhoud ervan te openen en gegevens uit ingebedde OLE-objecten (Object Linking and Embedding) te extraheren.
@@ -173,11 +168,3 @@ Als volgende stap kunt u overwegen om aanvullende functies van Aspose.Slides te 
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/java/)
 
 Met deze tutorial leert u hoe u OLE-objecten in presentaties kunt beheren met Aspose.Slides voor Java. Zo stroomlijnt u uw workflow bij het verwerken van complexe bestandstypen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

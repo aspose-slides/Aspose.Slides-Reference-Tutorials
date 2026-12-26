@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET ile Belirli Grafik Serisi Veri Noktalarını Temizle
-
 
 Aspose.Slides for .NET, PowerPoint sunumlarıyla programatik olarak çalışmanıza olanak tanıyan güçlü bir kütüphanedir. Bu eğitimde, Aspose.Slides for .NET kullanarak bir PowerPoint sunumunda belirli grafik serisi veri noktalarını temizleme sürecinde size rehberlik edeceğiz. Bu eğitimin sonunda, grafik veri noktalarını kolaylıkla işleyebileceksiniz.
 
@@ -103,11 +96,3 @@ Evet, renkler, yazı tipleri ve stiller gibi özelliklerini değiştirerek grafi
 
 ### Aspose.Slides for .NET için bir topluluk veya geliştirici topluluğu var mı?
 Evet, tartışmalara katılmak, sorular sormak ve deneyimlerinizi paylaşmak için Aspose topluluğunun forumuna katılabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

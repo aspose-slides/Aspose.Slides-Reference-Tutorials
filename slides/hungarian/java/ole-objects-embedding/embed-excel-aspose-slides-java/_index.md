@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel fájlok beágyazása PowerPoint diákba az Aspose.Slides for Java használatával
 
 mai adatközpontú világban kulcsfontosságú a táblázatok hatékony integrálása a prezentációkba. Ez az útmutató bemutatja, hogyan ágyazhat be Microsoft Excel fájlokat objektumcsatoló és beágyazó (OLE) objektumként a hatékony Aspose.Slides for Java könyvtár segítségével.
@@ -191,11 +186,3 @@ Az útmutató követésével megtanultad, hogyan ágyazhatsz be hatékonyan Exce
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval az Aspose.Slides tesztelését
 - **Ideiglenes engedély**Ideiglenes jogosítvány beszerzése itt: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a közösséghez segítségért a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Masterpresentationsbilder med Aspose.Slides för .NET
 
 ## Skapa och konfigurera presentationsbilder med Aspose.Slides för .NET
@@ -185,11 +180,3 @@ Vad händer nu? Försök att utöka den här funktionen genom att lägga till me
 - **[Aspose Supportforum](https://forum.aspose.com/c/slides/11)**
 
 Omfamna kraften i Aspose.Slides för .NET och förvandla hur du skapar presentationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić widok wzorca slajdów w PPTX przy użyciu Aspose.Slides .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -155,11 +150,3 @@ Umieść swój kod w blokach try-catch, aby sprawnie zarządzać potencjalnymi b
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz gotowy wykorzystać moc Aspose.Slides dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

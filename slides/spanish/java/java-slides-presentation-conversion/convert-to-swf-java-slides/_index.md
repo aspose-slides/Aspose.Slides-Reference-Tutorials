@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir a SWF en diapositivas de Java
-
 
 ## Introducción a la conversión de presentaciones de PowerPoint a SWF en Java con Aspose.Slides
 
@@ -132,11 +125,3 @@ Sí, Aspose.Slides admite varios formatos de salida, como PDF, HTML, imágenes y
 ### ¿Cómo puedo manejar errores durante la conversión?
 
 Puede usar bloques try-catch para gestionar las excepciones que puedan ocurrir durante el proceso de conversión. Consulte la documentación de Aspose.Slides para obtener recomendaciones específicas sobre el manejo de errores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Slides를 사용하여 클러스터형 열 차트 만들기
 
 ## 소개
@@ -245,10 +241,3 @@ A: 공식 문서 및 샘플 저장소를 방문하십시오: [Aspose.Slides Docu
 - [Java로 PowerPoint 차트 만들기 – Aspose.Slides를 사용한 차트가 포함된 프레젠테이션 저장](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Aspose.Slides for Java를 사용한 차트 추가 및 구성 – Maven 의존성](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides for Java를 사용한 PowerPoint 차트 애니메이션 추가 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

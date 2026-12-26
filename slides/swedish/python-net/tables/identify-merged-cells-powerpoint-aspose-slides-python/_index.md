@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man identifierar och hanterar sammanslagna celler i PowerPoint-tabeller med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -143,11 +138,3 @@ Redo att omsätta denna kunskap i praktiken? Försök att implementera lösninge
 - **Köpa:** https://purchase.aspose.com/buy
 - **Gratis provperiod:** https://releases.aspose.com/slides/python-net/
 - **Tillfällig licens:** https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Java PowerPoint: применение внутренней тени к тексту с помощью Aspose.Slides
 
 ## Введение
@@ -192,11 +187,3 @@ A: Распространенные проблемы включают видим
 - **Документация**: Подробное руководство можно найти на сайте [Документация Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Скачать**: Получите последнюю версию с сайта [Релизы](https://releases.aspose.com/slides/java/).
 - **Покупка**: Приобретите лицензию напрямую через [Страница покупки Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

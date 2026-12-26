@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Efek Animasi dalam Paragraf dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -89,11 +83,3 @@ Aspose.Slides mendukung berbagai animasi, termasuk efek masuk, keluar, penekanan
 Ya, Aspose.Slides dirancang untuk bekerja dengan presentasi yang dibuat dalam berbagai versi PowerPoint.
 ### Di mana saya bisa mendapatkan bantuan jika saya mengalami masalah?
 Anda dapat mengunjungi [forum dukungan](https://forum.aspose.com/c/slides/11) untuk bantuan dari komunitas Aspose.Slides dan tim dukungan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

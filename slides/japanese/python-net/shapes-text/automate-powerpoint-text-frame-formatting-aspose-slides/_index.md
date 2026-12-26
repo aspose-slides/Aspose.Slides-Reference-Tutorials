@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した PowerPoint テキスト フレームの書式設定の自動化
 
 ## Pythonでスライドのカスタマイズをマスターする: 効果的なテキストフレーム形式のデータを抽出する
@@ -167,11 +162,3 @@ Aspose.Slides for Python を使用して効果的なテキストフレーム形�
 - **無料トライアルアクセス**： [無料トライアルを始める](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス情報**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

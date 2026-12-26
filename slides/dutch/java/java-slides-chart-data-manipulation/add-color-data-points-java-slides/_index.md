@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg kleur toe aan datapunten in Java-dia's
-
 
 ## Inleiding tot het toevoegen van kleur aan datapunten in Java-dia's
 
@@ -125,11 +118,3 @@ Ja, u kunt verschillende aspecten van de grafiek aanpassen, zoals lettertypen, l
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 
 Meer voorbeelden en gedetailleerde documentatie over het gebruik van Aspose.Slides voor Java vindt u op de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

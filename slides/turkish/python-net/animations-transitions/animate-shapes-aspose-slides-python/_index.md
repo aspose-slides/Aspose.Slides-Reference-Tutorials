@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Python Kullanarak Sunumlarda Şekilleri Canlandırma: Adım Adım Kılavuz
 
 ## giriiş
@@ -184,11 +179,3 @@ Aspose.Slides for Python'ın yeteneklerini daha fazla keşfetmek için, kütüph
    Slaytları programatik olarak oluşturmak ve canlandırmak için kapsamlı özellikler sunar.
 5. **Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
    Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

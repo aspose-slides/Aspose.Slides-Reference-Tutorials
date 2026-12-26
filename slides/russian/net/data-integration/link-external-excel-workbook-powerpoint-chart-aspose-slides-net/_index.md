@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как связать внешнюю книгу Excel с диаграммой PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -173,11 +168,3 @@ A4: К распространенным проблемам относятся о
 
 **В5: Как обрабатывать большие файлы Excel с большим количеством наборов данных, связанных с презентацией?**
 A5: Для оптимизации производительности рассмотрите возможность разделения обширных наборов данных на несколько рабочих книг и привязывайте к каждой диаграмме только необходимые листы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء المخططات البيانية ومعالجتها في PowerPoint باستخدام Aspose.Slides لـ Python
 
 إنشاء مخططات جذابة بصريًا في عرض تقديمي على PowerPoint يُحسّن عرض البيانات بشكل ملحوظ، مما يُسهّل عرض المعلومات المعقدة بفعالية. بفضل المكتبة القوية **Aspose.Slides لـ Python**يمكنك أتمتة إنشاء المخططات ومعالجتها مباشرةً داخل نصوص بايثون. يرشدك هذا البرنامج التعليمي خلال إنشاء مخطط عمودي مجمع، وإضافة نقاط بيانات متسلسلة، وتخصيص خصائص مثل `invert_if_negative`.
@@ -168,11 +163,3 @@ series.data_points[2].invert_if_negative = True
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 بفضل هذه الموارد والمعرفة المكتسبة من هذا البرنامج التعليمي، أنت جاهز تمامًا لبدء إنشاء عروض تقديمية ديناميكية باستخدام Aspose.Slides لبايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení popisků dat Procento Přihlášení v prezentaci Java
-
 
 ## Úvod do nastavení popisků dat a procentuálního přihlášení v Aspose.Slides pro Javu
 
@@ -184,12 +177,3 @@ Ano, velikost písma popisků dat si můžete přizpůsobit nastavením `setFont
 ### Jak mohu do grafu přidat další série?
 
 Do grafu můžete přidat další řady pomocí `add` metoda na `IChartSeriesCollection` objekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

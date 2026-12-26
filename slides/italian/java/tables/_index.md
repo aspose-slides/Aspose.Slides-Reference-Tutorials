@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulla gestione delle tabelle di PowerPoint con Aspose.Slides per Java
 
 Scopri come utilizzare efficacemente le tabelle nelle presentazioni PowerPoint con i nostri tutorial completi su Aspose.Slides in Java. Queste guide passo passo ti insegnano come creare tabelle, formattare celle e bordi, unire celle, applicare stili e popolare le tabelle con dati tramite codice. Ogni tutorial fornisce esempi pratici di codice Java per le attività più comuni di manipolazione delle tabelle, aiutandoti a creare applicazioni più efficienti in grado di presentare i dati tabellari in modo chiaro e professionale nelle tue presentazioni.
@@ -74,11 +69,3 @@ Scopri come aggiornare programmaticamente le tabelle di PowerPoint utilizzando A
 - [Scarica Aspose.Slides per Java](https://releases.aspose.com/slides/java/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

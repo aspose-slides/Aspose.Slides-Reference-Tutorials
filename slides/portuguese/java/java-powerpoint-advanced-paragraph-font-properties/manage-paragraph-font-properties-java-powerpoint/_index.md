@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar propriedades de fonte de parágrafo no Java PowerPoint
 
 ## Introdução
@@ -121,11 +115,3 @@ Sim, cada parte de um parágrafo pode ter suas próprias propriedades de fonte.
 Sim, o Aspose.Slides para Java suporta preenchimento de gradiente para texto.
 ### E se eu quiser desfazer as alterações?
 Recarregue a apresentação original ou mantenha um backup antes de fazer alterações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

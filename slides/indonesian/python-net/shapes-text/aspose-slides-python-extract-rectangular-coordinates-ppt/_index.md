@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Koordinat Persegi Panjang dari Teks di PowerPoint menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -179,11 +174,3 @@ Cobalah menerapkan solusi ini dalam tugas pemrosesan presentasi Anda berikutnya!
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/python-net/).
 - **Pembelian & Uji Coba Gratis**:Akses lebih banyak sumber daya melalui [Aspose Pembelian](https://purchase.aspose.com/buy) atau mulai dengan uji coba gratis di [Unduhan Aspose](https://releases.aspose.com/slides/python-net/).
 - **Mendukung**: Bergabunglah dengan komunitas untuk mendapatkan dukungan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí efektů po animaci v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -191,11 +186,3 @@ A1: Instalace přes pip pomocí `pip install aspose.slides`.
 
 **Q2: Mohu změnit animační efekty na všech snímcích najednou?**
 A2: Ano, změny můžete použít na více snímků iterací jednotlivými snímky v prezentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

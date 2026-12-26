@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الرسوم المتحركة وتخطيط شرائح Java
-
 
 هل ترغب في إضفاء الحيوية على عروضك التقديمية وإنشاء شرائح جذابة باستخدام جافا؟ Aspose.Slides for Java هو الحل الأمثل لك. في هذا الدليل الشامل، سنستكشف كيفية إتقان تحريك شرائح جافا وتصميمها، لضمان تميز عروضك التقديمية عن غيرها.
 
@@ -50,11 +43,3 @@ Aspose.Slides لجافا هي واجهة برمجة تطبيقات فعّالة 
 حسّن عروضك التقديمية باستخدام الرسوم المتحركة المتسلسلة في Aspose.Slides لجافا. اتبع دليلنا خطوة بخطوة مع أمثلة من الكود المصدري لإنشاء رسوم متحركة جذابة على PowerPoint.
 ### [تحريك عناصر السلسلة في شرائح Java](./animating-series-elements-java-slides/)
 تعلّم كيفية تحريك عناصر السلسلة في شرائح PowerPoint باستخدام Aspose.Slides لجافا. اتبع هذا الدليل الشامل خطوة بخطوة مع الكود المصدري لتحسين عروضك التقديمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

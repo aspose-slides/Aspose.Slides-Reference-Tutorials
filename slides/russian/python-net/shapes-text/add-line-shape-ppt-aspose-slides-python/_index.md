@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить линейную форму к слайдам PowerPoint с помощью Aspose.Slides для Python
 
 ### Введение
@@ -149,11 +144,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_plain_line_out.pptx", slides.export.
 - **Форум поддержки**: https://forum.aspose.com/c/slides/11
 
 Используя Aspose.Slides для Python, вы можете эффективно автоматизировать и улучшить свои презентации PowerPoint. Начните внедрять эти методы в свой рабочий процесс уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

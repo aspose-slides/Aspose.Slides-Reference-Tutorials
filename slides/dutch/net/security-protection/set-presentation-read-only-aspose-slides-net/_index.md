@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een presentatie instellen op alleen-lezen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -142,11 +137,3 @@ Klaar voor meer? Probeer andere beveiligingsinstellingen te implementeren met As
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Met deze stappen en hulpmiddelen bent u goed toegerust om presentatiebeveiliging effectief te beheren met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

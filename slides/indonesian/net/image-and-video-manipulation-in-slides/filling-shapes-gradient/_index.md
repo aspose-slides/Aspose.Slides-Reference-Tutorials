@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gradien Menakjubkan di PowerPoint dengan Aspose.Slides
 
 ## Perkenalan
@@ -81,11 +75,3 @@ A: Ya, Anda dapat mengakses uji coba gratis [Di Sini](https://releases.aspose.co
 A: Mencari bantuan dan terlibat dengan komunitas di [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### T: Dapatkah saya membeli lisensi sementara untuk Aspose.Slides for .NET?
 A: Tentu saja, Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

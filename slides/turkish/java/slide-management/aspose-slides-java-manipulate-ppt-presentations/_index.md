@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ı Ustalaştırın: PowerPoint Manipülasyonunu ve SmartArt Düzenlemesini Otomatikleştirin
 
 ## giriiş
@@ -256,11 +251,3 @@ Bu kod SmartArt içindeki her şekilden metni çıkarır.
 ## Çözüm
 
 Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak PowerPoint düzenlemesini etkili bir şekilde otomatikleştirebilirsiniz. Buna sunumları yükleme, belirli slaytlara ve şekillere erişme, SmartArt öğelerini düzenleme ve metin verilerini çıkarma dahildir. Bu yetenekler, otomatik sunum yönetimiyle iş akışlarını kolaylaştırmak isteyen geliştiriciler için olmazsa olmazdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

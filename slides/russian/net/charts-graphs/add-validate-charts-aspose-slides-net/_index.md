@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление и проверка диаграмм в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -197,11 +192,3 @@ Install-Package Aspose.Slides
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Получите временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

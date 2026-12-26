@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建和格式化矩形
 ## 介绍
 无论是商业推介还是展示复杂数据，创建视觉上引人入胜的演示文稿都能显著提升信息的影响力。让幻灯片脱颖而出的方法之一是融入格式精准的自定义形状，例如，用颜色和边框样式吸引眼球的矩形。
@@ -131,11 +126,3 @@ pres.Save(dataDir + "/RectShp2_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides for .NET 自动化 PowerPoint 创建和格式化的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

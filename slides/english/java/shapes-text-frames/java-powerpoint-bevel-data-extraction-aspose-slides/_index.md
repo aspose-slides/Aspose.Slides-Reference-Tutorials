@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Java PowerPoint Manipulation: Extract Shape Bevel Data with Aspose.Slides
 
 ## Introduction
@@ -36,7 +31,6 @@ Now, let's move on to the prerequisites needed before diving into the implementa
 To implement this feature, you'll need:
 - **Aspose.Slides for Java**: A powerful library designed specifically for managing PowerPoint files. The version used in this tutorial is `25.4` with a `jdk16` classifier.
   
-
 ### Environment Setup Requirements
 
 Ensure you have the following setup on your machine:
@@ -195,11 +189,3 @@ A: While powerful, certain complex effects or custom animations may not be fully
 - **Free Trial**: [Start Free Trial](https://releases.aspose.com/slides/java/)
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

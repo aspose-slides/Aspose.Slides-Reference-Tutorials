@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides licencelés és inicializálás
-
 
 A Java diák világában a licencelés és az inicializálás a legfontosabb első lépések. Az Aspose.Slides for Java hatékony platformot biztosít lenyűgöző prezentációk és diavetítések készítéséhez. Ebben a cikkben végigvezetünk az Aspose.Slides for Java licencelésének és inicializálásának folyamatán, biztosítva, hogy minden szükséges eszközzel rendelkezz a lebilincselő prezentációk készítéséhez.
 
@@ -46,11 +39,3 @@ Miután megszerezted a licencedet, itt az ideje inicializálni az Aspose.Slides-
 ## Java Slides licencelési és inicializálási oktatóanyagok
 ### [Mért licencelés Java Slides-ben](./metered-licensing-java-slides/)
 Optimalizáld az Aspose.Slides-t Java használatra a Metered Licensing segítségével. Ismerd meg, hogyan állíthatod be és figyelheted az API-használatot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

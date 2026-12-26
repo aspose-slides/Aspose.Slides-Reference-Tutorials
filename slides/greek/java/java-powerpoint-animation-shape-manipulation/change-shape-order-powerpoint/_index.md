@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή σειράς σχημάτων στο PowerPoint
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ if (presentation1 != null) presentation1.dispose();
 Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Σελίδα λήψης του Aspose.Slides για Java](https://releases.aspose.com/).
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Slides για Java;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose.Slides για Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

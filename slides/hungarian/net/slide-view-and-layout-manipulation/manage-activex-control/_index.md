@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX-vezérlő kezelése a PowerPointban
 
 Az ActiveX-vezérlők hatékony elemek, amelyek javíthatják a PowerPoint-bemutatók funkcionalitását és interaktivitását. Ezek a vezérlők lehetővé teszik objektumok, például multimédia-lejátszók, adatbeviteli űrlapok és más elemek beágyazását és közvetlen kezelését a diákon belül. Ebben a cikkben azt vizsgáljuk meg, hogyan kezelhetjük az ActiveX-vezérlőket a PowerPointban az Aspose.Slides for .NET segítségével, amely egy sokoldalú könyvtár, amely lehetővé teszi a PowerPoint-fájlok zökkenőmentes integrációját és kezelését a .NET-alkalmazásokban.
@@ -157,11 +151,3 @@ Természetesen testreszabhatja az ActiveX-vezérlők megjelenését a `SetProper
 ### Eltávolíthatok egy ActiveX-vezérlőt egy diáról?
 
 Igen, eltávolíthat egy ActiveX-vezérlőt egy diáról a következővel: `Remove` a módszer `Shapes` gyűjtemény. Adja át a hivatkozást a `IOleObjectFrame` a kontroll argumentumként való ábrázolása a `Remove` metódust, és a vezérlőelem eltávolításra kerül a diáról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

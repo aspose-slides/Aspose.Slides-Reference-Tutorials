@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden Sie benutzerdefinierte Schriftarten in PowerPoint mit Java
 
 ## Einführung
@@ -78,11 +72,3 @@ Stellen Sie sicher, dass Sie über die entsprechenden Lizenzen für die Verteilu
 Aspose.Slides für Java unterstützt die Verwendung einer großen Auswahl an benutzerdefinierten Schriftarten und es gibt keine inhärenten Beschränkungen durch die Bibliothek.
 ### Kann ich mit Aspose.Slides für Java benutzerdefinierte Schriftarten direkt in die PowerPoint-Datei einbetten?
 Ja, mit Aspose.Slides für Java können Sie benutzerdefinierte Schriftarten in die Präsentationsdatei selbst einbetten, um eine nahtlose Verteilung zu gewährleisten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

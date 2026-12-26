@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir layout da área de plotagem do gráfico no PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -150,11 +145,3 @@ Para explorar ainda mais os recursos do Aspose.Slides, considere experimentar ou
 - **Fórum de Suporte**:Envolva-se com a comunidade e obtenha suporte em [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
 
 Com este tutorial, você agora está preparado para aprimorar suas apresentações usando o Aspose.Slides .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

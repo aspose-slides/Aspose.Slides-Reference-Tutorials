@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyermekcsomópontok elérése SmartArt-ban Java használatával
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/tempor
 A dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
 ### Melyik a legjobb IDE az Aspose.Slides for Java fejlesztéséhez?
 Az IntelliJ IDEA és az Eclipse népszerű IDE-k, amelyek jól működnek az Aspose.Slides for Java-val.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση σχολίων στο PowerPoint με το Aspose.Slides Java
 
 **Αποτελεσματική προσθήκη και αφαίρεση γονικών σχολίων σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides Java**
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/remove_comment.pptx", SaveFormat.Pptx);
    - Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11) για υποστήριξη από την κοινότητα ή επικοινωνήστε με την εξυπηρέτηση πελατών τους για περισσότερη βοήθεια.
 
 ## Πόροι
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

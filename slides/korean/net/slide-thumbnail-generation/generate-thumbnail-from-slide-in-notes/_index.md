@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에서 썸네일 생성
-
 
 현대 프레젠테이션에서는 시각적 콘텐츠가 핵심입니다. 효과적인 소통을 위해서는 매력적인 슬라이드를 만드는 것이 필수적입니다. 프레젠테이션을 더욱 돋보이게 하는 한 가지 방법은 슬라이드에서 썸네일을 생성하는 것입니다. 특히 특정 세부 사항을 강조하거나 개요를 공유하고 싶을 때 더욱 그렇습니다. Aspose.Slides for .NET은 이러한 작업을 원활하게 수행할 수 있도록 도와주는 강력한 도구입니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션의 노트 섹션에 있는 슬라이드에서 썸네일을 생성하는 과정을 안내합니다.
 
@@ -122,11 +115,3 @@ bmp.Save(dataDir + "Notes_tnail_out.jpg", System.Drawing.Imaging.ImageFormat.Jpe
 
 ### Aspose.Slides for .NET에 대한 지원이나 추가 도움말은 어디에서 받을 수 있나요?
 Aspose 커뮤니티에서 도움을 받고 참여할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

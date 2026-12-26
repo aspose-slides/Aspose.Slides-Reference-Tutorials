@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट टाइमलाइन से ऑडियो निकालें
-
 
 मल्टीमीडिया प्रस्तुतियों की दुनिया में, ध्वनि आपके संदेश को प्रभावी ढंग से व्यक्त करने के लिए एक शक्तिशाली उपकरण हो सकता है। Aspose.Slides for .NET, PowerPoint प्रस्तुतियों से ऑडियो निकालने के लिए एक सहज समाधान प्रदान करता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको दिखाएंगे कि Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुति से ऑडियो कैसे निकाला जाए।
 
@@ -118,11 +111,3 @@ Aspose.Slides for .NET को नवीनतम सहित विभिन्
 ### 5. मैं Aspose.Slides for .NET के लिए व्यापक दस्तावेज़ कहां पा सकता हूं?
 
 आप .NET के लिए Aspose.Slides के लिए विस्तृत दस्तावेज़ और उदाहरण पा सकते हैं [यहाँ](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

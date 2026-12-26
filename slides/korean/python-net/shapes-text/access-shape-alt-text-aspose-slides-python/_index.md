@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 도형 대체 텍스트에 액세스하기
 
 ## 소개
@@ -164,11 +159,3 @@ def retrieve_alt_text(shapes):
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides를 사용하여 프레젠테이션을 자동화하고 향상시키는 여정을 시작하세요. 지원을 요청하거나 성공 사례를 공유하기 위해 커뮤니티에 연락하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

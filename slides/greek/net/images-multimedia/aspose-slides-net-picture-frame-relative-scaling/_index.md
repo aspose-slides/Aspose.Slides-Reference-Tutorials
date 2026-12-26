@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε κορνίζες εικόνων με σχετική κλιμάκωση στο Aspose.Slides .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή

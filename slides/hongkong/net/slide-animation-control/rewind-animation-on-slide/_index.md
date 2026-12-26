@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 掌握簡報中的倒帶動畫
 
 ## 介紹
@@ -88,11 +82,3 @@ Aspose.Slides for .NET 定期更新以確保與最新的 .NET 框架版本相容
 訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求協助並與社區互動。
 ### 我可以購買 Aspose.Slides for .NET 的臨時授權嗎？
 是的，你可以從 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة وتنسيق نص PowerPoint في Java
 
 ## مقدمة
@@ -53,11 +47,3 @@
 تعلّم كيفية استخراج النص من عُقد SmartArt في عروض PowerPoint التقديمية بلغة Java باستخدام Aspose.Slides. دليل سهل وخطوة بخطوة للمطورين.
 ### [تمييز النص باستخدام Regex في Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 تعلّم كيفية تمييز النصوص في PowerPoint باستخدام أنماط التعبيرات العادية مع Aspose.Slides لجافا. حسّن عروضك التقديمية بشكل ديناميكي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

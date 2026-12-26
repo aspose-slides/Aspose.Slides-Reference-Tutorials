@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 创建基于百分比的堆积柱形图
 
 ## 介绍
@@ -186,11 +181,3 @@ A2：它支持饼图、条形图、柱形图、折线图等各种图表。
 
 **问题 3：如何开始使用 Aspose.Slides for .NET？**
 A3：按照上述说明使用 NuGet 或 .NET CLI 安装库。按照我们的文档创建您的第一个图表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

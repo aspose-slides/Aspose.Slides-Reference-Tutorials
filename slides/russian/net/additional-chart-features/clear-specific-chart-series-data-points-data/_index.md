@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Очистите определенные точки данных серии диаграмм с помощью Aspose.Slides .NET
-
 
 Aspose.Slides for .NET — это мощная библиотека, которая позволяет вам работать с презентациями PowerPoint программно. В этом руководстве мы проведем вас через процесс очистки определенных точек данных ряда диаграмм в презентации PowerPoint с помощью Aspose.Slides for .NET. К концу этого руководства вы сможете с легкостью манипулировать точками данных диаграммы.
 
@@ -103,11 +96,3 @@ Aspose.Slides в первую очередь предназначен для я�
 
 ### Существует ли сообщество или сообщество разработчиков Aspose.Slides для .NET?
 Да, вы можете присоединиться к сообществу Aspose на форуме для обсуждений, вопросов и обмена опытом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

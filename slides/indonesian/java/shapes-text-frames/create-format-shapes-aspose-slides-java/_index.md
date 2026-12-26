@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Memformat Bentuk di Java Menggunakan Aspose.Slides
 
 **Kuasai Otomatisasi Presentasi dengan Aspose.Slides untuk Java: Buat Direktori, Buat Instansiasi Presentasi, dan Tambahkan Bentuk Elips yang Diformat Secara Profesional Secara Efisien**
@@ -213,11 +208,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyiapkan Aspose.Sli
 - "Aspose.Slides untuk Java"
 - "Buat direktori di Java"
 - "Format bentuk dengan Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

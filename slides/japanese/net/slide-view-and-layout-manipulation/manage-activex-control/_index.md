@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでActiveXコントロールを管理する
 
 ActiveXコントロールは、PowerPointプレゼンテーションの機能とインタラクティブ性を向上させる強力な要素です。これらのコントロールを使用すると、マルチメディアプレーヤーやデータ入力フォームなどのオブジェクトをスライド内に埋め込み、直接操作することができます。この記事では、.NETアプリケーションでPowerPointファイルをシームレスに統合し、操作できる多機能ライブラリであるAspose.Slides for .NETを使用して、PowerPointでActiveXコントロールを管理する方法を説明します。
@@ -157,11 +151,3 @@ ActiveXコントロールによってトリガーされたイベントは、対�
 ### スライドから ActiveX コントロールを削除できますか?
 
 はい、スライドからActiveXコントロールを削除するには、 `Remove` の方法 `Shapes` コレクションへの参照を渡します `IOleObjectFrame` コントロールを引数として表す `Remove` メソッドが実行され、コントロールはスライドから削除されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

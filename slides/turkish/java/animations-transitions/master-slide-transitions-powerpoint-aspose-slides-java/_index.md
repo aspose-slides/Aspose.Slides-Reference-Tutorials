@@ -77,10 +77,6 @@ url: /tr/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java kullanarak geçişlerle PowerPoint kaydet
 ## Adım adım rehber
 
@@ -262,11 +258,3 @@ C: Slayt indeksinin mevcut olduğundan emin olun (ör. sadece iki slayt varsa in
 - [Aspose.Slides for Java kullanarak PowerPoint slaytlarında geçişleri ayarlama](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Java'da gelişmiş slayt animasyonlarını yönetme](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint kütüphanesi: Aspose.Slides ile slayt geçişleri](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

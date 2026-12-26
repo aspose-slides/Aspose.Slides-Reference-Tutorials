@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tùy chỉnh SmartArt Bullets bằng hình ảnh bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -125,11 +120,3 @@ if (node.getBulletFillFormat() != null) {
 ```java
 presentation.save("YOUR_OUTPUT_DIRECTORY/out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

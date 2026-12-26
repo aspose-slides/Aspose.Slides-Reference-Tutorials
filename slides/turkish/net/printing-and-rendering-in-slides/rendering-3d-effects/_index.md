@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Efektlerde Ustalaşma - Aspose.Slides Eğitimi
 
 ## giriiş
@@ -85,11 +79,3 @@ Aspose.Slides belgelerini keşfedin [Burada](https://reference.aspose.com/slides
 Evet, Aspose.Slides'ın ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
 ### Sorun yaşarsam nasıl destek alabilirim?
 Aspose.Slides forumunu ziyaret edin [Burada](https://forum.aspose.com/c/slides/11) Toplum desteği ve yardımı için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

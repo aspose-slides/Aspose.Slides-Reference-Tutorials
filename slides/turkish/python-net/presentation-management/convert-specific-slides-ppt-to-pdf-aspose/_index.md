@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak Belirli PowerPoint Slaytlarını PDF'ye Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط زاوية الدوران في شرائح جافا
-
 
 ## مقدمة لضبط زاوية الدوران في شرائح جافا
 
@@ -108,11 +101,3 @@ finally
 ### هل من الممكن تحريك دوران النص في عنوان محور الرسم البياني؟
 
 نعم، يمكنك إضافة تأثيرات متحركة إلى عناصر النص، بما في ذلك عناوين محاور المخطط، باستخدام Aspose.Slides لجافا. راجع الوثائق لمزيد من المعلومات حول إضافة الرسوم المتحركة إلى عروضك التقديمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

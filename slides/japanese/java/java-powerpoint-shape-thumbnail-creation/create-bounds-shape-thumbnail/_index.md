@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 境界シェイプのサムネイルを作成
 
 ## 導入
@@ -65,11 +59,3 @@ Aspose.Slides for Java は、PPT、PPTX、PPS、PPSX など、さまざまな Po
 はい、Aspose.Slides for Java は、スライドの操作、テキストの抽出、グラフの生成など、PowerPoint プレゼンテーションを操作するための広範な機能を提供します。
 ### Aspose.Slides for Java の試用版はありますか?
 はい、無料試用版は以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

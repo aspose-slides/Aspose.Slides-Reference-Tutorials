@@ -46,10 +46,6 @@ url: /zh-hant/java/animations-transitions/mastering-pptx-transitions-java-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通在 Java 中使用 Aspose.Slides 修改 PPTX 轉場
 
 在本指南中，您將了解 **如何新增 Aspose Slides Maven 相依性**，並使用它 **以程式方式修改 PPTX 轉場**。無論您需要變更動畫時間、套用統一的轉場樣式，或為 CI/CD 管線自動化投影片組，以下步驟皆可讓您在基於 Java 的工作流程中完整掌控每個投影片效果。
@@ -270,11 +266,3 @@ A: 可以——請遵循最佳實踐，如及時釋放物件與批次變更，�
 - [aspose slides maven dependency：在簡報中新增與設定圖表（使用 Aspose.Slides for Java）](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [進階投影片動畫（Aspose Slides Java）](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [將 PPTX 轉換為帶動畫的 HTML5（使用 Aspose.Slides for Java）](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

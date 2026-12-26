@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกการนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การสร้างงานนำเสนอระดับมืออาชีพอย่างรวดเร็วถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังเตรียมการนำเสนอหรือรวบรวมรายงาน การทำให้กระบวนการนี้เป็นอัตโนมัติจะช่วยประหยัดเวลาและรับประกันความสม่ำเสมอ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ "Aspose.Slides สำหรับ Python" เพื่อสร้างงานนำเสนอ PowerPoint ที่มีรูปร่างวงรีและบันทึกได้อย่างง่ายดาย
@@ -147,11 +142,3 @@ Aspose.Slides สามารถใช้งานได้ในสถานก
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

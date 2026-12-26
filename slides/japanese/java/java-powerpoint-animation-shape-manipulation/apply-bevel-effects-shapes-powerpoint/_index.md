@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint の図形にベベル効果を適用する
 
 ## 導入
@@ -100,11 +94,3 @@ Aspose.Slides for Java を使用すると、四角形、楕円、線、カスタ
 はい、Aspose.Slides for Java を使用すると、深度、照明、カメラ効果など、さまざまな 3D 効果を適用できます。
 ### Aspose.Slides for Java のサポートはどこで受けられますか?
 Asposeコミュニティとサポートチームからサポートを受けることができます。 [サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

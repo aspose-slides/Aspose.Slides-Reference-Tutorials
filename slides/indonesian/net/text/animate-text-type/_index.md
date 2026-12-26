@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animasikan Teks Berdasarkan Huruf di PowerPoint dengan Aspose.Slides untuk .NET
 
 Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat animasi tingkat lanjut dalam presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara membuat animasi teks yang menampilkan teks huruf demi huruf dengan pengaturan waktu yang dapat disesuaikan di antara kemunculan setiap huruf.
@@ -19,11 +13,6 @@ Dengan pendekatan ini, Anda dapat membuat presentasi menarik yang teksnya muncul
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal Aspose.Slides untuk .NET melalui Manajer Paket NuGet:
@@ -42,11 +31,3 @@ Dengan pendekatan ini, Anda dapat membuat presentasi menarik yang teksnya muncul
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

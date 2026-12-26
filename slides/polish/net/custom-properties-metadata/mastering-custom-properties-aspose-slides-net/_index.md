@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie niestandardowych właściwości dokumentu w Aspose.Slides dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -175,11 +170,3 @@ Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Slides lub zi
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby opanować niestandardowe właściwości dokumentu w Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

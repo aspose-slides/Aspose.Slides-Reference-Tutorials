@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadź pliki ZIP w programie PowerPoint za pomocą Aspose.Slides Java
 
 dzisiejszym świecie opartym na danych płynna integracja plików z prezentacjami może usprawnić przepływy pracy i usprawnić współpracę. Ten kompleksowy przewodnik przeprowadzi Cię przez proces osadzania pliku ZIP jako obiektu OLE w slajdzie programu PowerPoint przy użyciu Aspose.Slides for Java — potężnej biblioteki, która zapewnia rozbudowaną funkcjonalność do obsługi plików programu PowerPoint w aplikacjach Java.
@@ -205,12 +200,3 @@ Sprawdź, czy użyto prawidłowej ścieżki do pliku i typu MIME, a także czy n
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license)
 - [Poznaj funkcje](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

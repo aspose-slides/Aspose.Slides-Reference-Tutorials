@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер управления презентациями: загрузка и преобразование презентаций с помощью Aspose.Slides для Java
 
 ## Введение
@@ -156,11 +151,3 @@ opts.setSaveMetafilesAsPng(true);
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/slides/11)
 
 Воспользуйтесь возможностями Aspose.Slides для Java и откройте новые возможности в управлении презентациями!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить легенды диаграммы и значения осей с помощью Aspose.Slides .NET
 
 Хотите улучшить визуальную привлекательность презентаций PowerPoint, настроив легенды диаграмм и значения осей? Независимо от того, являетесь ли вы разработчиком, стремящимся создавать динамические отчеты, или тем, кому поручено улучшить эстетику презентаций, освоение этих функций в Aspose.Slides для .NET может быть преобразующим. Это руководство проведет вас через использование Aspose.Slides .NET для настройки размера шрифта легенды и настройки минимальных и максимальных значений вертикальной оси в ваших диаграммах.
@@ -173,11 +168,3 @@ pres.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

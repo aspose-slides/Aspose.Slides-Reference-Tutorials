@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico a scatola in Java Slides
-
 
 ## Introduzione al grafico a scatola in Aspose.Slides per Java
 
@@ -156,11 +149,3 @@ Sì, puoi aggiungere più serie di dati al grafico a scatola creandone altre `IC
 ### Cosa significa QuartileMethodType.Exclusive?
 
 IL `QuartileMethodType.Exclusive` L'impostazione specifica che i calcoli dei quartili devono essere eseguiti utilizzando il metodo esclusivo. È possibile scegliere diversi metodi di calcolo dei quartili a seconda dei dati e delle esigenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

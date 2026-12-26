@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 中複製投影片：完整指南
 
 ## 介紹
@@ -169,11 +164,3 @@ using (Presentation srcPres = new Presentation(dataDir + "/CloneAtEndOfAnotherSp
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用 Aspose.Slides for .NET，您可以顯著增強簡報能力並簡化工作流程。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

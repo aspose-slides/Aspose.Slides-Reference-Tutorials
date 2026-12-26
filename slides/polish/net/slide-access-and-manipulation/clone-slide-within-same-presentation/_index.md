@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonuj slajd w tej samej prezentacji
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -113,11 +106,3 @@ Tak, możesz klonować slajdy między różnymi prezentacjami, używając podobn
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla .NET?
 
 Aby uzyskać bardziej szczegółową dokumentację i przykłady, odwiedź stronę [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s pozadím snímku pomocí Aspose.Slides
-
 
 ## Zavedení
 
@@ -45,11 +38,3 @@ Naučte se, jak nastavit obrázek jako pozadí snímku pomocí Aspose.Slides pro
 Naučte se v tomto podrobném návodu, jak zvládnout nastavení pozadí snímků pomocí Aspose.Slides. Posuňte své prezentace na další úroveň pomocí poutavých vizuálů.
 ### [Změnit normální pozadí snímku](./change-slide-background-normal/)
 Naučte se, jak změnit běžné pozadí snímku a zaujmout tak své publikum. Řiďte se tímto komplexním návodem k používání Aspose.Slides pro .NET, který obsahuje podrobné pokyny a příklady kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

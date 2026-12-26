@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การพิมพ์งานนำเสนอด้วยเครื่องพิมพ์เริ่มต้นใน Aspose.Slides
 
 ## การแนะนำ
@@ -59,11 +53,3 @@ presentation.Print();
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อการทดสอบและประเมินผล
 ### ฉันจะขอความช่วยเหลือหรือเชื่อมต่อกับชุมชน Aspose.Slides ได้อย่างไร
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อถามคำถาม แบ่งปันข้อมูลเชิงลึก และเชื่อมต่อกับนักพัฒนาคนอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

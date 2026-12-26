@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中呈現註釋
 
 ## 介紹
@@ -80,11 +74,3 @@ try {
 是的，使用 Aspose.Slides，您無需打開 PowerPoint 應用程式即可對圖像進行註釋。
 ### 有沒有辦法將註解直接呈現到 PDF 文件中？
 是的，Aspose.Slides 提供將註釋直接呈現到 PDF 文件的功能，從而可以無縫整合到您的文件工作流程中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

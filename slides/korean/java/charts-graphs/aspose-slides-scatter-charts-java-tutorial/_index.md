@@ -44,11 +44,6 @@ url: /ko/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose를 사용한 산점도 차트 사용자 지정
 
 이 튜토리얼에서는 **차트를 사용자 지정하는 방법** — 특히 산점도 차트 — 을 강력한 Aspose.Slides for Java 라이브러리를 사용해 알아봅니다. 프로젝트 설정, 산점도 차트 생성, 시리즈 유형 및 마커 조정, 최종 프레젠테이션 저장 과정을 단계별로 진행합니다. 끝까지 따라오면 프로그래밍으로 전문적인 산점도 차트를 생성하고 브랜드 또는 보고 요구에 맞게 모든 시각적 요소를 맞춤 설정할 수 있게 됩니다.
@@ -228,16 +223,8 @@ A: Aspose.Slides는 애니메이션 효과를 지원합니다. `chart.getTimelin
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Slides를 사용하여 Java에서 PowerPoint 차트 만들기 및 사용자 지정](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Aspose.Slides for Java를 사용해 PowerPoint에서 버블 차트 만드는 방법 (튜토리얼)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Java에서 추세선이 포함된 차트 만들기 및 사용자 지정](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

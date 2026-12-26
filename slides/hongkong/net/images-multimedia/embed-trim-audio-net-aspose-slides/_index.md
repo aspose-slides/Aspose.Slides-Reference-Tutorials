@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 簡報中嵌入和修剪音頻
 
 ## 介紹
@@ -170,11 +165,3 @@ Aspose 社群論壇是一個極好的資源。訪問 [支援論壇](https://foru
 - **免費試用**： [臨時執照](https://purchase.aspose.com/temporary-license/)
 
 本綜合指南可協助您使用 Aspose.Slides 將音訊整合到您的 .NET 應用程式中。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

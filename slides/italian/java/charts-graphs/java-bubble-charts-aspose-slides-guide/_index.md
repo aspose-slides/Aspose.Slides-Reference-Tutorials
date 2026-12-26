@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i grafici a bolle Java con Aspose.Slides: la tua guida completa
 
 ## Introduzione
@@ -163,11 +158,3 @@ A: Assicurare la compatibilità tra la versione di Aspose.Slides e il JDK. Una c
 - **Prova gratuita:** [Inizia la tua prova gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose per le diapositive](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés az Open Doc-hoz Java Slides-ben
-
 
 ## Bevezetés az Access Open Doc használatába Java Slides nyelven
 
@@ -94,11 +87,3 @@ Igen, az Aspose.Slides for Java kiterjedt dokumentációt és kódpéldákat biz
 ### Hogyan vehetem fel a kapcsolatot az Aspose ügyfélszolgálatával, ha kérdéseim vagy problémáim vannak?
 
 Az Aspose ügyfélszolgálatát a weboldalukon felsorolt támogatási csatornáikon keresztül érheted el. Dedikált támogatást nyújtanak, hogy segítsenek bármilyen kérdéssel vagy problémával kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ve Aspose.Slides Kullanarak PDF Slaytları PowerPoint'e Nasıl Aktarılır
 
 ## giriiş
@@ -151,11 +146,3 @@ Sunumlarınızı daha da geliştirmek için slayt düzenleme ve gelişmiş biçi
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzun faydalı olduğunu umuyoruz. Başka sorularınız varsa, kaynakları keşfetmekten veya Aspose topluluğuyla destek forumunda etkileşim kurmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 도형 서식 및 기하학
 
 ## 소개
@@ -82,11 +76,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint에서 사용자 지정 도형�
 Aspose.Slides for Java를 사용하여 PowerPoint에서 셰이프 베벨 효과를 적용한 데이터를 가져오는 방법을 알아보세요. 놀라운 시각 효과로 프레젠테이션을 더욱 풍성하게 만들어 보세요.
 ### [PowerPoint에서 도형 숨기기](./hide-shapes-powerpoint/)
 자세한 단계별 가이드를 통해 Aspose.Slides for Java를 사용하여 PowerPoint에서 도형을 숨기는 방법을 알아보세요. 모든 수준의 Java 개발자에게 적합합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

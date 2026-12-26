@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup ke snímkům a manipulace s nimi
 
 ## Zavedení:
@@ -52,11 +46,3 @@ Naučte se, jak upravovat pozice snímků v prezentacích pomocí Aspose.Slides 
 Naučte se krok za krokem, jak mazat snímky PowerPointu pomocí Aspose.Slides pro .NET. Náš průvodce poskytuje jasné pokyny a kompletní zdrojový kód, které vám pomohou programově odstraňovat snímky podle jejich sekvenčního indexu.
 ### [Smazat snímek pomocí odkazu](./remove-slide-using-reference/)
 Naučte se, jak programově mazat snímky v prezentacích v PowerPointu pomocí Aspose.Slides pro .NET. Zjednodušte si manipulaci s prezentacemi s tímto podrobným návodem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Sunum Özelliklerini Keşfetme
-
 
 Sürekli gelişen dijital iletişim dünyasında, ilgi çekici sunumlar bir zorunluluktur. İster deneyimli bir profesyonel olun, ister Java slayt sunumlarına yeni başlıyor olun, sunum özellikleri sanatında ustalaşmak çok önemlidir. Neyse ki, Aspose.Slides for Java, sunumlarınızı parlatmak için güçlü bir araç ve özellik seti sunar.
 
@@ -65,11 +58,3 @@ Java slaytlarında sunum korumasını Aspose.Slides for Java kullanarak nasıl k
 Java Slayt Gösterinizi Aspose.Slides ile optimize edin. Özelleştirilmiş ayarlarla ilgi çekici sunumlar oluşturun. Adım adım kılavuzları ve SSS'leri keşfedin.
 ### [Java Slaytlarında Salt Okunur Önerilen Özellikler](./read-only-recommended-properties-in-java-slides/)
 Java PowerPoint sunumlarında Aspose.Slides for Java kullanarak Salt Okunur Önerilen özelliklerinin nasıl etkinleştirileceğini öğrenin. Gelişmiş sunum güvenliği için kaynak kod örnekleriyle adım adım kılavuzumuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la sostituzione dei font nelle presentazioni con Aspose.Slides .NET
 
 ## Introduzione
@@ -155,11 +150,3 @@ Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) p
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare Aspose.Slides e rivoluziona il modo in cui gestisci le presentazioni su diverse piattaforme!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

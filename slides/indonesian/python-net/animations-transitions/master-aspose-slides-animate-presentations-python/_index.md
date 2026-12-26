@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Slides: Animasikan Presentasi PowerPoint dengan Python
 
 ## Perkenalan
@@ -173,11 +168,3 @@ Kini Anda telah membekali diri dengan pengetahuan untuk memanfaatkan Aspose.Slid
 ### Langkah Berikutnya
 - Bereksperimenlah dengan menambahkan animasi dan efek pada slide Anda.
 - Jelajahi lebih jauh kemampuan Aspose.Slides untuk menyempurnakan presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

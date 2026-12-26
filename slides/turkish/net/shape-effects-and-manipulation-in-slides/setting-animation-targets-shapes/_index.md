@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Animasyon Hedeflerinde Ustalaşma
 
 ## giriiş
@@ -70,11 +64,3 @@ Hayır, Aspose.Slides bir sunumdaki neredeyse sınırsız sayıda şekli canland
 Evet, Aspose.Slides her animasyonun süresini ve zamanlamasını özelleştirmek için seçenekler sunar.
 ### Aspose.Slides için daha fazla örnek ve dokümanı nerede bulabilirim?
 Keşfedin [Aspose.Slides for .NET belgeleri](https://reference.aspose.com/slides/net/) Detaylı bilgi ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides 마스터하기: PowerPoint 슬라이드에서 멋진 그라데이션 배경 만들기
 
 ## 소개
@@ -176,11 +171,3 @@ Aspose.Slides for Java를 사용하면 PowerPoint 슬라이드에 그라데이�
 - **임시 면허:** https://purchase.aspose.com/temporary-license/
 
 이 튜토리얼을 통해 더욱 매력적이고 전문적인 프레젠테이션을 제작할 수 있기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

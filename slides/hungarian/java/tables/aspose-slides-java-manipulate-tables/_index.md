@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fő tábla manipulációja Java prezentációkban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -208,11 +203,3 @@ Készen állsz a kezdésre? Próbáld ki ezeket a megoldásokat a következő pr
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval minden szükséges eszközzel elkezdheted fejleszteni prezentációidat az Aspose.Slides Java verziójával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 向け PowerPoint データ統合チュートリアル
 
 データ統合チュートリアルでは、.NETでAspose.Slidesを用いてデータドリブンなプレゼンテーションを作成する方法を解説します。これらの詳細なガイドでは、様々なデータソースへの接続、動的なチャート生成の実装、データにバインドされたテーブルの作成、プレゼンテーションコンテンツの自動入力といった手法を解説します。各チュートリアルには、一般的なデータ統合シナリオに対応した実用的なC#コード例が含まれており、最小限の手作業でビジネスデータを魅力的なビジュアルプレゼンテーションに変換できるアプリケーションを構築できます。
@@ -35,11 +30,3 @@ Aspose.Slides .NET を使ってプレゼンテーションを強化する方法�
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

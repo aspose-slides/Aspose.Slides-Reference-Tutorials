@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قوالب PowerPoint ودروس إعداد التقارير لـ Aspose.Slides Python
 
 تعلم كيفية بناء حلول تقارير فعّالة باستخدام دروسنا التعليمية لقوالب Aspose.Slides بلغة بايثون. توضح هذه الأدلة التفصيلية كيفية إنشاء قوالب PowerPoint واستخدامها، وتطبيق ربط البيانات، وإنشاء عروض تقديمية ديناميكية، وبرمجة أنظمة تقارير آلية. يتضمن كل درس أمثلة عملية على أكواد بايثون لسيناريوهات إعداد التقارير الشائعة، مما يساعدك على بناء أنظمة مرنة لإنشاء المستندات تُنتج تقارير PowerPoint متسقة واحترافية من بيانات تطبيقك.
@@ -26,11 +21,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

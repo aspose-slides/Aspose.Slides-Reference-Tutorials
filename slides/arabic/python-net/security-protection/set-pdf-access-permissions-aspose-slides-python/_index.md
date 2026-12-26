@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين أذونات الوصول إلى ملفات PDF باستخدام Aspose.Slides في Python
 
 في عصرنا الرقمي، أصبح تأمين مستنداتك أكثر أهمية من أي وقت مضى. سواء كنتَ محترفًا في مجال الأعمال أو عاملًا مستقلًا، فإن ضمان سرية المعلومات الحساسة مع السماح بالوصول الضروري قد يكون أمرًا صعبًا. سيرشدك هذا الدليل الشامل إلى كيفية ضبط أذونات الوصول لمستند PDF مُنشأ من عرض تقديمي على PowerPoint باستخدام Aspose.Slides في Python.
@@ -167,11 +162,3 @@ with slides.Presentation() as presentation:
 - **تحميل**:يمكنك الوصول إلى أحدث إصدار على [إصدارات Aspose](https://releases.aspose.com/slides/python-net/).
 - **الشراء والترخيص**:استكشف خيارات الشراء أو اطلب ترخيصًا مؤقتًا على [شراء Aspose](https://purchase.aspose.com/buy) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)، على التوالى.
 - **يدعم**:للحصول على مساعدة إضافية، راجع منتدى دعم Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

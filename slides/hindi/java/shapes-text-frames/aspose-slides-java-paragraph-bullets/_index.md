@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में पैराग्राफ बुलेट्स में महारत हासिल करना: बेहतर प्रस्तुतियों के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -179,11 +174,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

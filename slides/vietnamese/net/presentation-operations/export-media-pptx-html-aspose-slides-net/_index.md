@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất phương tiện từ PowerPoint sang HTML bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã được trang bị kiến thức này, hãy bắt đầu xuất phương tiện từ bản trình bày PowerPoint sang HTML một cách tự tin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

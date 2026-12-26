@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les cadres de texte dans PowerPoint avec Aspose.Slides .NET
 
 ## Création et configuration de cadres de texte dans PowerPoint à l'aide d'Aspose.Slides .NET
@@ -150,11 +145,3 @@ A : Suivez les meilleures pratiques telles que l’élimination des objets inuti
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans la création de présentations PowerPoint soignées et automatisées avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

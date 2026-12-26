@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Vytváření dynamických prezentací v PowerPointu
 
 ## Zavedení
@@ -217,11 +212,3 @@ A: Ano, Aspose.Slides je samostatná knihovna, která nevyžaduje instalaci Micr
 
 **Otázka: Jak efektivně zvládnu velké prezentace?**
 A: Využijte techniky správy paměti a optimalizujte obsah snímků pro zvýšení výkonu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

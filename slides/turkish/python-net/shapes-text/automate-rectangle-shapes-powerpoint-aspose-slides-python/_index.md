@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python kullanarak PowerPoint'te Dikdörtgen Şekli Nasıl Oluşturulur ve Biçimlendirilir
 ## giriiş
 PowerPoint sunumlarınıza hızlıca özel şekiller eklemeniz gerektiğini ama otomasyon eksikliğiyle boğuştuğunuzu hiç fark ettiniz mi? Dikdörtgenleri slayt slayt manuel olarak biçimlendirmekten bıktıysanız, o zaman bu eğitim günü kurtarmak için burada. "Python için Aspose.Slides"tan yararlanarak, sadece birkaç satır kodla dikdörtgen şekli eklemeyi ve biçimlendirmeyi otomatikleştireceğiz. Bu kılavuzun sonunda şunlarda ustalaşacaksınız:
@@ -90,11 +85,3 @@ Daha sonra dikdörtgen şeklimize dolgu rengi ve çizgi stili gibi biçimlendirm
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

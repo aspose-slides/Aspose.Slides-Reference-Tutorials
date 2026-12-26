@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakú alakzatok létrehozása és forgatása PowerPointban
 
 Az Aspose.Slides for .NET egy hatékony API, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, módosítását és konvertálását a Microsoft PowerPoint telepítése nélkül. Ez a példa bemutatja, hogyan hozhat létre egy elforgatott téglalap alakú bemutatót, bemutatva a könyvtár alakzatmanipulációs képességeit.
@@ -19,11 +13,6 @@ Az Aspose.Slides segítségével programozottan adhatsz hozzá különféle alak
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/rotating-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
@@ -45,11 +34,3 @@ Az Aspose.Slides segítségével programozottan adhatsz hozzá különféle alak
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

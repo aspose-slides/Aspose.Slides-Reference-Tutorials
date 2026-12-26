@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح إمكانيات جديدة مع دروس Aspose.Slides لـ Java
 
 هل أنت مستعد للارتقاء بعروضك التقديمية بلغة جافا سليدز إلى مستوى جديد؟ يوفر Aspose.Slides لجافا مجموعةً غنيةً من الأدوات والميزات الإضافية التي تُحوّل شرائحك إلى روائع فنية آسرة. في هذه المقالة، سنستكشف المجموعة المتنوعة من الأدوات والتقنيات التي يُقدمها Aspose.Slides لجافا، مما يُمكّنك من إنشاء عروض تقديمية تترك انطباعًا لا يُنسى.
@@ -56,11 +50,3 @@ Aspose.Slides for Java هي مكتبة فعّالة تُزوّد مطوري Java
 تعرّف على كيفية تأمين مستندات PDF الخاصة بك بأذونات الوصول في Java Slides باستخدام Aspose.Slides. يغطي هذا الدليل خطوة بخطوة حماية كلمة المرور والمزيد.
 ### [التحقق من العرض التقديمي دون تحميله في شرائح Java](./verify-presentation-without-loading-in-java-slides/)
 تعرّف على كيفية التحقق من العروض التقديمية دون تحميلها في Java Slides باستخدام Aspose.Slides for Java. تأكّد من سلامة الملفات بكفاءة من خلال هذا الدليل المفصّل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

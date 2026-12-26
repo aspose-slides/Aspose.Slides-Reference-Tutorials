@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 从幻灯片注释生成缩略图
 ## 介绍
 当您需要诸如幻灯片注释之类的详细信息（缩略图形式）时，从演示文稿创建可视化内容至关重要。本指南将演示如何使用 Aspose.Slides for .NET（一个功能强大的库，可简化演示文稿管理任务）生成幻灯片注释的缩略图。
@@ -118,11 +113,3 @@ img.Save(outputDir + "/Notes_thumbnail_out.jpg", ImageFormat.Jpeg);
 - [免费试用版下载](https://releases.aspose.com/slides/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

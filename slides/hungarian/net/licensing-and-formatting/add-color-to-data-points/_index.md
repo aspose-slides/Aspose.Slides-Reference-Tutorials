@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram színezése az Aspose.Slides for .NET segítségével
-
 
 Ebben a lépésről lépésre haladó útmutatóban végigvezetjük Önt azon, hogyan adhat színt az adatpontokhoz egy diagramban az Aspose.Slides for .NET használatával. Az Aspose.Slides egy hatékony könyvtár, amely PowerPoint-bemutatókkal való munkához használható .NET-alkalmazásokban. A diagram adatpontjainak színezése vizuálisan vonzóbbá és könnyebben érthetővé teheti a bemutatóit.
 
@@ -39,7 +32,6 @@ Mielőtt elkezdhetnéd használni az Aspose.Slides for .NET programot, importál
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 Ebben a példában a Sunburst diagramtípus használatával színt adunk a diagram adatpontjaihoz.
 
@@ -123,11 +115,3 @@ A diagramok adatpontjainak színezése hatékony módja annak, hogy a prezentác
 
 ### Hogyan kaphatok támogatást az Aspose.Slides for .NET-hez?
    Támogatásért és beszélgetésekért látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

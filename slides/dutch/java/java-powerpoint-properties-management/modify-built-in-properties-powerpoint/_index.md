@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingebouwde eigenschappen in PowerPoint wijzigen
 
 ## Invoering
@@ -73,11 +67,3 @@ Absoluut! Je kunt scripts of applicaties maken om eigenschapswijzigingen voor ba
 Hoewel Aspose.Slides uitgebreide functionaliteit biedt, kunnen sommige geavanceerde functies beperkingen hebben, afhankelijk van de PowerPoint-indeling en -versie.
 ### Is er technische ondersteuning beschikbaar voor Aspose.Slides?
 Ja, u kunt hulp zoeken en deelnemen aan discussies op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

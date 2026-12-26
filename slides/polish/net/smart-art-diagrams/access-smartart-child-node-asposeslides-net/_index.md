@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp i manipulowanie węzłami podrzędnymi SmartArt w Aspose.Slides .NET | Przewodnik i samouczek
 
 ## Jak programowo uzyskać dostęp do określonego węzła podrzędnego SmartArt za pomocą Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Upewnij się, że indeks mieści się w granicach, sprawdzając jego rozmiar
 - **Forum wsparcia:** [Wsparcie Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie uzyskać dostęp i manipulować węzłami podrzędnymi SmartArt w swoich prezentacjach, używając Aspose.Slides .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

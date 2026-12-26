@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 增強您的 PowerPoint 簡報：將斜角效果套用到形狀
 
 ## 介紹
@@ -185,12 +180,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - **免費試用：** 開始免費試用 [Aspose 試驗](https://releases。aspose.com/slides/net/).
 - **臨時執照：** 取得臨時執照 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援論壇：** 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Επεξεργασία σχημάτων PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -204,11 +199,3 @@ import aspose.pydrawing as drawing
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/python-net/).
 - **Αγορά και Άδεια Χρήσης**Επίσκεψη [Αγορά Aspose](https://purchase.aspose.com/buy) για επιλογές αδειοδότησης.
 - **Φόρουμ Υποστήριξης**Συμμετέχετε σε συζητήσεις ή υποβάλετε ερωτήσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

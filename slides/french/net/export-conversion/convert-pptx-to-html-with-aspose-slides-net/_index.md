@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir des présentations PowerPoint en HTML avec les polices d'origine à l'aide d'Aspose.Slides .NET
 
 ## Introduction
@@ -153,11 +148,3 @@ Prêt à mettre vos compétences en présentation en ligne ? Essayez cette solu
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/slides/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

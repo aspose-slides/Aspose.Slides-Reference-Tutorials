@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers het aanpassen van lettertypen in PowerPoint-grafieken met Aspose.Slides voor .NET
 
 ## Hoe u lettertype-eigenschappen voor grafiekteksten instelt met Aspose.Slides .NET
@@ -189,11 +184,3 @@ A: Aspose.Slides kent geen inherente beperkingen, maar houd bij zeer grote besta
 - **Gratis proefperiode**: Probeer functies uit met de [Gratis proefversie](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Krijg meer tijd om mogelijkheden te verkennen via [Tijdelijke licenties](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Neem deel aan discussies of stel vragen op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

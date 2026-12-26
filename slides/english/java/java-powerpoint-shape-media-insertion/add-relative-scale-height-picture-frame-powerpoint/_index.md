@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-shape-media-insertion/add-relative-scale-height-picture-frame-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Relative Scale Height Picture Frame in PowerPoint
 
 ## Introduction
@@ -76,11 +70,3 @@ Absolutely, you can adjust the position and size parameters in the `addPictureFr
 Yes, Aspose.Slides for Java supports various image formats, including PNG, GIF, BMP, and more.
 ### Is there a community forum or support channel available for Aspose.Slides users?
 Yes, you can visit the Aspose.Slides forum for any questions, discussions, or assistance regarding the library.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

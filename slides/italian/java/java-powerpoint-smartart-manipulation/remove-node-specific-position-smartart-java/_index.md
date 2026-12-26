@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi nodo in posizione specifica in SmartArt
 
 ## Introduzione
@@ -70,11 +64,3 @@ Sì, puoi ottenere una licenza temporanea da [Qui](https://purchase.aspose.com/t
 Per acquistare Aspose.Slides per Java, visita la pagina di acquisto [Qui](https://purchase.aspose.com/buy).
 ### Dove posso trovare la documentazione dettagliata per Aspose.Slides per Java?
 Puoi accedere alla documentazione completa [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

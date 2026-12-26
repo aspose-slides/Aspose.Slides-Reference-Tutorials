@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides في Java: إعداد أرقام الشرائح والحصول عليها
 
 ## مقدمة
@@ -163,11 +158,3 @@ presentation.save(dataDir + "Set_Slide_Number_out.pptx", com.aspose.slides.SaveF
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لإدارة ترقيم الشرائح في تطبيقات جافا باستخدام Aspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

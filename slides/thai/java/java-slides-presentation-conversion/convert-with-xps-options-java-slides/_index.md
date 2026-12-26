@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงด้วยตัวเลือก XPS ใน Java Slides
-
 
 ## บทนำเกี่ยวกับการแปลงด้วยตัวเลือก XPS ใน Java Slides
 
@@ -122,12 +115,3 @@ finally
 ### ฉันจะจัดการข้อยกเว้นในขณะที่ใช้ Aspose.Slides สำหรับ Java ได้อย่างไร
 
 ในการจัดการข้อยกเว้น คุณสามารถใช้บล็อก try-catch รอบๆ โค้ดของคุณเมื่อทำงานกับ Aspose.Slides โปรดดูเอกสารประกอบสำหรับแนวทางการจัดการข้อยกเว้นโดยเฉพาะ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

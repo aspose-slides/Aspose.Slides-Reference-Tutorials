@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Hubungkan Bentuk dengan Sempurna di .NET
 
 ## Perkenalan
@@ -85,11 +79,3 @@ Aspose.Slides untuk .NET mendukung penyambungan berbagai bentuk, termasuk bentuk
 Jelajahi dokumentasi Aspose.Slides untuk metode menyesuaikan tampilan konektor, seperti gaya garis dan warna.
 ### Apakah ada forum komunitas untuk dukungan Aspose.Slides?
 Ya, Anda dapat menemukan bantuan dan berbagi pengalaman Anda di [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

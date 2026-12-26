@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ثقب مخطط الدونات في شرائح جافا
-
 
 ## مقدمة إلى مخطط الدونات مع وجود ثقب في شرائح جافا
 
@@ -102,11 +95,3 @@ finally
 ### هل من الممكن إضافة عنوان للرسم البياني؟
 
 بالتأكيد! يمكنك إضافة عنوان للرسم البياني باستخدام `setTitle` الطريقة على `IChart` الكائن وتوفير نص العنوان المطلوب.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

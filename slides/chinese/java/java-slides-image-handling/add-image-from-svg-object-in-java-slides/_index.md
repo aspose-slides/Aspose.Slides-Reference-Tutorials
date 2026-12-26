@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中从 SVG 对象添加图像
-
 
 ## Java 幻灯片中从 SVG 对象添加图像的介绍
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java 可以处理各种 SVG 图像。但是，对于非常大�
 ### 将 SVG 图像添加到幻灯片后，我可以自定义其外观（例如颜色或样式）吗？
 
 是的，您可以使用 Aspose.Slides for Java 丰富的 API 自定义 SVG 图像的外观。您可以根据需要更改颜色、应用样式以及进行其他调整。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

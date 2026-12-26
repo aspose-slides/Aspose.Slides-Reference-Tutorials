@@ -94,10 +94,6 @@ url: /el/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε συγκεντρωτικό γράφημα στήλης και να προσθέσετε γραμμές τάσης χρησιμοποιώντας το Aspose.Slides για Java
 
 Η δημιουργία εντυπωσιακών παρουσιάσεων συχνά ξεκινά με μια σαφή οπτική των δεδομένων σας. Σε αυτόν τον οδηγό θα **create clustered column chart** αντικείμενα, έπειτα θα τα εμπλουτίσετε με μια ποικιλία γραμμών τάσης—exponential, linear, logarithmic, moving average, polynomial, και power—χρησιμοποιώντας το ισχυρό Aspose.Slides for Java API.
@@ -278,10 +274,3 @@ A: Ναι, μια αγορασμένη άδεια Aspose.Slides αφαιρεί �
 - [aspose slides maven dependency: Προσθήκη και διαμόρφωση γραφημάτων σε παρουσιάσεις χρησιμοποιώντας Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Προσθήκη animation σε γράφημα PowerPoint χρησιμοποιώντας Aspose.Slides for Java – Οδηγός βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Δημιουργία PowerPoint Chart Java – Αποθήκευση παρουσιάσεων με γραφήματα χρησιμοποιώντας Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

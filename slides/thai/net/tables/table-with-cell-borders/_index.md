@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างตารางแบบไม่มีขอบในงานนำเสนอ PowerPoint
 
 Aspose.Slides สำหรับ .NET เป็นไลบรารีอันทรงพลังที่ช่วยให้นักพัฒนาสามารถสร้าง จัดการ และแปลงงานนำเสนอ PowerPoint ได้ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการสร้างตารางในงานนำเสนอและปรับแต่งรูปลักษณ์ของตารางโดยการลบเส้นขอบทั้งหมดออกจากเซลล์
@@ -19,11 +13,6 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีอัน
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-with-cell-borders" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet:
@@ -46,11 +35,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีอัน
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

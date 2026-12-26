@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中设置段落缩进
 
 ## 介绍
@@ -93,11 +87,3 @@ Aspose.Slides for Java 是一个功能强大的库，可以通过编程方式处
 是的，你可以从 [这里](https://releases。aspose.com/).
 ### 在哪里可以获得 Aspose.Slides for Java 的支持？
 您可以从社区论坛获得支持 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

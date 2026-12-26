@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使って Java で円グラフを作成する
 
 ## 導入
@@ -181,11 +176,3 @@ Aspose.Slides for Javaを使った円グラフの作成とカスタマイズを�
 - **購入**ライセンスを取得する [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**無料トライアルから始めるか、拡張使用のために一時ライセンスをリクエストしてください。
 - **サポート**Aspose フォーラムでサポートを求めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

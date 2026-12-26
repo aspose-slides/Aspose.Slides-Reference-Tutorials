@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de hipervínculos mutables en Aspose.Slides para .NET
-
 
 En el mundo del desarrollo de software moderno, crear presentaciones dinámicas con hipervínculos interactivos es crucial para captar la atención de la audiencia. Aspose.Slides para .NET es una potente herramienta que permite manipular y personalizar presentaciones de PowerPoint, incluyendo la creación de hipervínculos mutables. En esta guía paso a paso, le guiaremos en el proceso de creación de hipervínculos mutables con Aspose.Slides para .NET. 
 
@@ -104,11 +97,3 @@ Por supuesto. Aspose.Slides para .NET ofrece amplias opciones para personalizar 
 
 ### 5. ¿Aspose.Slides para .NET es adecuado para crear contenido de aprendizaje electrónico interactivo?
 Sí, Aspose.Slides para .NET es una herramienta versátil que se puede utilizar para crear contenido de aprendizaje electrónico interactivo, incluidos hipervínculos, cuestionarios y elementos multimedia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

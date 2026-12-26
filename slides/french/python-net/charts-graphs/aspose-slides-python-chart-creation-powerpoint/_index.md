@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création de graphiques dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -32,7 +27,6 @@ Avant de commencer, assurez-vous d’avoir les éléments suivants :
 ### Bibliothèques requises
 - **Aspose.Slides pour Python**:Vous aurez besoin de la version 22.10 ou ultérieure pour suivre ce tutoriel.
   
-
 ### Configuration requise pour l'environnement
 - Un environnement de développement Python (version 3.7+ recommandée).
 - Compréhension de base de la programmation Python.
@@ -112,11 +106,3 @@ Après avoir apporté des modifications à votre graphique, enregistrez votre pr
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

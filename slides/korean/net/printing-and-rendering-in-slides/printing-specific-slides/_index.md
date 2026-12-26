@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Aspose.Slides를 사용하여 프레젠테이션 슬라이드 인쇄
 
 ## 소개
@@ -67,11 +61,3 @@ A: Aspose.Slides를 방문하세요 [지원 포럼](https://forum.aspose.com/c/s
 A: 물론입니다! 무료 체험판을 다운로드하실 수 있습니다. [여기](https://releases.aspose.com/).
 ### 질문: Aspose.Slides for .NET을 구매하려면 어떻게 해야 하나요?
 A: 도서관을 살 수 있어요 [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

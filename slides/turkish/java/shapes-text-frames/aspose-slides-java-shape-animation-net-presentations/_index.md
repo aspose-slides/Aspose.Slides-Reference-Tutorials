@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ı Ustalaştırma: .NET Sunumlarında Şekiller Oluşturma ve Animasyon Yapma
 
 Sunularınızda şekiller oluşturmaya ve canlandırmaya odaklanarak Aspose.Slides for Java'nın güçlü özelliklerini derinlemesine incelediğimiz bu kapsamlı rehbere hoş geldiniz. İster bir iş sunumu hazırlıyor olun, ister bir eğitim slayt gösterisi tasarlıyor olun, bu işlevlerde ustalaşmak çıktınızı önemli ölçüde artırabilir.
@@ -188,11 +183,3 @@ A5: Katılın [Aspose forumu](https://forum.aspose.com/c/slides/11) Topluluk des
 - **Ücretsiz Deneme:** [Hemen Başla](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans:** [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

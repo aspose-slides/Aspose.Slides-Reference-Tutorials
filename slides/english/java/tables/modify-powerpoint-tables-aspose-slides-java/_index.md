@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Efficiently Modify PowerPoint Tables Using Aspose.Slides for Java
 
 ## Introduction
@@ -185,11 +180,3 @@ A: Yes, you can use methods like `getRows().addClone()` to duplicate existing ro
 - **Free Trial:** Start with a free trial by downloading from [Aspose releases](https://releases.aspose.com/slides/java/).
 - **Temporary License:** Obtain a temporary license for full access to features via [temporary license page](https://purchase.aspose.com/temporary-license/).
 - **Support:** Visit the [Aspose forum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides'ı Ustalaştırma: SmartArt'tan Metin Çıkarma
 
 PowerPoint sunumlarındaki SmartArt grafiklerinden metni sorunsuz bir şekilde çıkarmak için Python için Aspose.Slides'ın gücünü açığa çıkarın. Bu kapsamlı kılavuz, bu işlevselliği etkili bir şekilde uygulama konusunda size yol gösterecek ve projelerinizin verimli ve profesyonel olmasını sağlayacaktır.
@@ -146,11 +141,3 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'teki SmartArt düğümleri
    - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 Aspose.Slides for Python ile yolculuğunuza bugün başlayın ve PowerPoint sunumlarınızı programatik olarak yönetme şeklinizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 SmartArt 中添加自定义子节点
 
 ## 介绍
@@ -87,11 +81,3 @@ Aspose.Slides for Java 旨在与不同版本的 PowerPoint 无缝协作，确保
 是的，您可以在 Aspose 网站上找到全面的文档并访问社区支持论坛。
 ### Aspose.Slides for Java 有试用版吗？
 是的，您可以从网站下载 Aspose.Slides for Java 的免费试用版，以便在购买之前了解其特性和功能 [这里](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

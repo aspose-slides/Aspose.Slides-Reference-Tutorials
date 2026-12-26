@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में फ़ाइल प्रबंधन और आकार हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -212,11 +207,3 @@ Aspose.Slides आपको आसानी से प्रोग्रामे
 
 **प्रश्न 3: यदि मैं Aspose.Slides में किसी प्रेजेंटेशन ऑब्जेक्ट को हटाना भूल जाऊं तो क्या होगा?**
 निपटान करना भूल जाने से मेमोरी लीक और संसाधनों का अकुशल उपयोग हो सकता है, जिससे अनुप्रयोग का प्रदर्शन प्रभावित हो सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verwalten Sie eingebettete Schriftarten in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -169,11 +164,3 @@ Wir empfehlen Ihnen, diese Techniken in Ihren Projekten zu implementieren und di
 - **Kostenlose Testversion:** [Aspose.Slides Python .NET Downloads](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz:** [Erwerben Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

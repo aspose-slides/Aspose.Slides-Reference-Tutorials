@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides für Python meistern: Trendlinien zu Diagrammen in Präsentationen hinzufügen
 
 ## Einführung
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Abschluss
 
 In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Python Trendlinien in Diagrammen in Präsentationen erstellen und anpassen. Diese Techniken können die visuelle Attraktivität und die analytische Tiefe Ihrer datenbasierten Folien deutlich verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

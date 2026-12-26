@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir diapositivas individuales en Java Slides
-
 
 ## Introducción a la conversión de diapositivas individuales en Java Slides
 
@@ -178,11 +171,3 @@ Sí, puedes modificar el código para recorrer varios archivos de presentación 
 ### ¿Cómo puedo manejar el formato adicional para formas y texto dentro de las diapositivas?
 
 Puedes extender el `CustomFormattingController` Clase para manejar el formato específico de la forma implementando la `writeShapeStart` y `writeShapeEnd` métodos y aplicar lógica de formato personalizada dentro de ellos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

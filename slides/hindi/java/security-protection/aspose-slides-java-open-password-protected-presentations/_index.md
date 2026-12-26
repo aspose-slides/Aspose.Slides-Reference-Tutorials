@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में पासवर्ड-संरक्षित प्रस्तुतियाँ कैसे खोलें
 
 ## परिचय
@@ -159,11 +154,3 @@ if (pres != null) pres.dispose();
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह ट्यूटोरियल मददगार रहा होगा। Aspose.Slides का उपयोग करने के बारे में अधिक टिप्स और ट्रिक्स के लिए, हमारे ब्लॉग पर बने रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

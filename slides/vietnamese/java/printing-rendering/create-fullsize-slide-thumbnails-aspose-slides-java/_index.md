@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình thu nhỏ Slide kích thước đầy đủ bằng Aspose.Slides cho Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Bạn đã sẵn sàng triển khai các giải pháp này chưa? Hãy bắt đ�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu khám phá toàn bộ khả năng của Aspose.Slides for Java ngay hôm nay và đưa khả năng xử lý bài thuyết trình của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

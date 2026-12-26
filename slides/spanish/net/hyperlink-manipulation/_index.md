@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de hipervínculos
-
 
 ## Introducción:
 
@@ -35,11 +28,3 @@ Aprenda a agregar hipervínculos a diapositivas de PowerPoint con Aspose.Slides 
 Aprenda a gestionar eficazmente los hipervínculos en presentaciones con Aspose.Slides para .NET. Automatice tareas, cree menús interactivos y mejore la interacción del usuario.
 ### [Creación de hipervínculos mutables](./mutable-hyperlink/)
 Aprenda a crear hipervínculos mutables con Aspose.Slides para .NET. Guía paso a paso con código fuente para presentaciones dinámicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

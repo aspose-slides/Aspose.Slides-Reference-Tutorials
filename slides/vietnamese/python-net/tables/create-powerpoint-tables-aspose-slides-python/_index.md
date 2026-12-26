@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bảng PowerPoint với Aspose.Slides và Python
 
 Tạo bảng trong bản trình bày PowerPoint theo chương trình có thể giúp bạn tiết kiệm thời gian và đảm bảo tính nhất quán trên các tài liệu. Cho dù bạn đang tạo báo cáo, tạo tài liệu đào tạo hay phát triển các công cụ trình bày tự động, việc sử dụng Aspose.Slides for Python sẽ đơn giản hóa quy trình này bằng cách cho phép tích hợp liền mạch việc tạo bảng vào cơ sở mã của bạn. Hướng dẫn từng bước này sẽ hướng dẫn bạn các bước để tạo bảng PowerPoint trên trang chiếu đầu tiên bằng Aspose.Slides và Python.
@@ -111,11 +106,3 @@ Cuối cùng, lưu bài thuyết trình của bạn vào một vị trí cụ th
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

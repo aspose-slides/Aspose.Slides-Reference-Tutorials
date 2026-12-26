@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA makrók eltávolítása PowerPoint prezentációkból az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ A5: Igen, de szüksége van megfelelő engedélyre. Nézze meg a [vásárlási l
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlás és licencelés**: Tudjon meg többet a vásárlási lehetőségekről és a licenc beszerzéséről a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Közösségi támogatás**Csatlakozz a beszélgetéshez a következőn: [Aspose Fórumok](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

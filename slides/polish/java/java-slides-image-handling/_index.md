@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa obrazów w slajdach Java przy użyciu Aspose.Slides dla Java
-
 
 Czy jesteś gotowy, aby ulepszyć swoje slajdy Java za pomocą oszałamiających obrazów? W tym artykule zagłębimy się w świat obsługi obrazów za pomocą samouczków Aspose.Slides for Java. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz swoją przygodę, ten kompleksowy przewodnik przeprowadzi Cię przez ten proces krok po kroku.
 
@@ -50,11 +43,3 @@ Dowiedz się, jak dodawać obrazy SVG do slajdów Java za pomocą Aspose.Slides 
 Dowiedz się, jak dodawać obrazy SVG oparte na wektorach z zasobów zewnętrznych do slajdów Java za pomocą Aspose.Slides. Twórz oszałamiające prezentacje z wysokiej jakości wizualizacjami.
 ### [Konwertuj obiekt obrazu SVG na grupę kształtów w slajdach Java](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Dowiedz się, jak konwertować obrazy SVG na grupę kształtów w Java Slides przy użyciu Aspose.Slides for Java. Przewodnik krok po kroku z przykładami kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

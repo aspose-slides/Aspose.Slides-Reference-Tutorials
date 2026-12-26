@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar nós filhos personalizados no SmartArt usando Java
 
 ## Introdução
@@ -87,11 +81,3 @@ Com certeza! Com o Aspose.Slides para Java, você pode personalizar programatica
 Sim, você pode encontrar documentação abrangente e acesso aos fóruns de suporte da comunidade no site da Aspose.
 ### Existe uma versão de teste disponível para o Aspose.Slides para Java?
 Sim, você pode baixar uma versão de teste gratuita do Aspose.Slides para Java no site para explorar seus recursos e capacidades antes de fazer uma compra [aqui](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

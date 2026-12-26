@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bearbeiten Sie Diagrammdaten in einer externen Arbeitsmappe in Java Slides
-
 
 ## Einführung in das Bearbeiten von Diagrammdaten in externen Arbeitsmappen in Java-Folien
 
@@ -111,11 +104,3 @@ Sie können den Code anpassen, um verschiedene externe Arbeitsmappenformate zu v
 ### Wie kann ich diesen Prozess für mehrere Präsentationen automatisieren?
 
 Sie können eine Schleife erstellen, um mehrere Präsentationen zu verarbeiten, indem Sie jede einzelne laden, die gewünschten Änderungen vornehmen und die geänderten Präsentationen nacheinander speichern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

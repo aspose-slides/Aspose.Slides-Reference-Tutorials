@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 將 PPTX 儲存為投影片母版
 
 在演示的世界中，效率和控制至關重要。無論您準備的是商業提案還是教育講座，能夠以程式設計方式操作投影片可以節省時間並確保一致性。本教學將指導您使用 Aspose.Slides for Python 在投影片母版檢視中儲存 PowerPoint 簡報。非常適合希望自動化幻燈片管理流程的開發人員。
@@ -130,11 +125,3 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/save_as_predefined_view_type_out.pptx',
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 使用 Aspose.Slides for Python 深入自動化簡報管理的世界並改變您處理投影片的方式。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

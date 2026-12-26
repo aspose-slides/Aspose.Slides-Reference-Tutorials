@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε την κανονική κατάσταση προβολής παρουσίασης χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ pres.save(dataDir, SaveFormat.Pptx);
 - **Αγορά**Για αγορά άδειας χρήσης, επισκεφθείτε τη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δοκιμή στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/slides/java/).
 - **Υποστήριξη**: Γίνετε μέλος του [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/slides/11) για υποστήριξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

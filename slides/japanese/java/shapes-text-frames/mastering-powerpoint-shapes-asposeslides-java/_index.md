@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使って Java で PowerPoint の図形をマスターする: 動的なプレゼンテーションのための図形の作成と接続
 
 **ダイナミックなプレゼンテーションのパワーを解き放つ: Aspose.Slides for Java で図形の作成と接続をマスターする**
@@ -184,11 +179,3 @@ Aspose.Slides for Javaを使用してPowerPointで図形を作成し、接続す
 - [無料トライアル](https://releases.aspose.com/slides/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

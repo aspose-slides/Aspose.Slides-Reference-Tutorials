@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia diapositiva in nuova presentazione con diapositiva master
-
 
 Nel mondo della progettazione e della gestione delle presentazioni, l'efficienza è fondamentale. Come content writer, sono qui per guidarvi attraverso il processo di copia di una diapositiva in una nuova presentazione con una diapositiva master utilizzando Aspose.Slides per .NET. Che siate sviluppatori esperti o alle prime armi, questo tutorial passo passo vi aiuterà a padroneggiare questa competenza essenziale. Cominciamo subito.
 
@@ -109,7 +102,6 @@ Questo codice salva la presentazione di destinazione con la diapositiva copiata.
 
 In questa guida passo passo, hai imparato come copiare una diapositiva in una nuova presentazione con una diapositiva master utilizzando Aspose.Slides per .NET. Questa competenza è preziosa per chiunque lavori con le presentazioni, poiché consente di riutilizzare in modo efficiente il contenuto delle diapositive e di mantenere un design coerente. Ora puoi creare presentazioni dinamiche e coinvolgenti più facilmente.
 
-
 ## Domande frequenti
 
 ### Che cos'è Aspose.Slides per .NET?
@@ -126,11 +118,3 @@ Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.asp
 
 ### Dove posso ottenere supporto dalla community e discutere di Aspose.Slides per .NET?
 Puoi unirti alla comunità Aspose e cercare supporto su [Forum di supporto di Aspose.Slides per .NET](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

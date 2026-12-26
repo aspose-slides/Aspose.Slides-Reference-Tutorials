@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό του .NET PowerPoint με το Aspose.Slides
 
 ## Εισαγωγή
@@ -202,11 +197,3 @@ A2: Ναι, το Aspose.Slides υποστηρίζει ένα ευρύ φάσμα
 
 **Ε3: Ποιες είναι μερικές συνήθεις περιπτώσεις χρήσης για το Aspose.Slides στο .NET;**
 A3: Συνήθεις περιπτώσεις χρήσης περιλαμβάνουν την αυτοματοποίηση της δημιουργίας αναφορών, τη δημιουργία προτύπων παρουσίασης, την ενημέρωση διαφανειών με δεδομένα από βάσεις δεδομένων και τη βελτίωση παρουσιάσεων με SmartArt και άλλα οπτικά στοιχεία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

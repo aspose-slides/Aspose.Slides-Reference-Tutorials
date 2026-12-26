@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στήλης σε πλαίσια κειμένου με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ try {
 Όχι, το Aspose.Slides δεν απαιτεί την εγκατάσταση του Microsoft Office στον υπολογιστή.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση σχετικά με το Aspose.Slides για Java;
 Διατίθεται λεπτομερής τεκμηρίωση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

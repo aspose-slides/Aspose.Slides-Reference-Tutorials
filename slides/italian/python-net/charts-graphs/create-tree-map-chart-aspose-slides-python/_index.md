@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea e personalizza grafici TreeMap con Aspose.Slides per Python
 
 ## Introduzione
@@ -179,11 +174,3 @@ A5: Assolutamente! Utilizza i loop per generare e configurare programmaticamente
 ## Risorse
 - **Documentazione:** Visita il [Documentazione di Aspose.Slides](https://docs.aspose.com/slides/python/) per informazioni dettagliate su tutte le funzionalità.
 - **Forum della comunità:** Partecipa alle discussioni o fai domande nel [Forum della comunità Aspose](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

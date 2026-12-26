@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar la creación de gráficos con Aspose.Slides en Python: una guía completa
 
 ## Cómo crear y validar un diseño de gráfico con Aspose.Slides para Python
@@ -157,11 +152,3 @@ En este tutorial, aprendiste a crear y validar el diseño de un gráfico con Asp
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Comienza a explorar Aspose.Slides para Python hoy y lleva tus habilidades de presentación al siguiente nivel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

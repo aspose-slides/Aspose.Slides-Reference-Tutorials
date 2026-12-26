@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 访问演示属性
 
 ## 介绍
@@ -72,11 +66,3 @@ System.out.println("Name of Application: " + docProps.getNameOfApplication());
 如有任何疑问或需要帮助，您可以访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11)，专家和社区随时准备提供帮助。
 ### 我可以获得 Aspose.Slides 的临时许可证吗？
 是的，临时许可证可用于评估或测试目的。您可以从 [购买页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX konvertálása XPS-be az Aspose.Slides .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -146,11 +141,3 @@ V: Igen, az Aspose.Slides széleskörű lehetőségeket kínál a kimenetek test
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Alakítsa át dokumentumkezelési folyamatát még ma az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

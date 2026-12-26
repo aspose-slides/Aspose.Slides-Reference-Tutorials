@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 文字方塊操作
 
 ## 介紹
@@ -60,11 +54,3 @@
 了解如何使用 Aspose.Slides for Java 在 Java PowerPoint 中套用項目符號填色格式。掌握項目符號樣式並增強您的簡報。
 ### [Java PowerPoint 中的效果文字方塊段落](./effect-text-box-paragraph-java-powerpoint/)
 了解如何使用 Aspose.Slides 透過動態文字效果增強 Java 中的 PowerPoint 簡報，實現無縫整合和客製化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

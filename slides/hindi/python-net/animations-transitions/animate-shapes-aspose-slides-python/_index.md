@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Python का उपयोग करके प्रस्तुतियों में आकृतियों को एनिमेट करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -184,11 +179,3 @@ def save_presentation():
    यह प्रोग्रामेटिक रूप से स्लाइड बनाने और एनिमेट करने के लिए व्यापक सुविधाएँ प्रदान करता है।
 5. **मैं Python के लिए Aspose.Slides पर अधिक संसाधन कहां पा सकता हूं?**  
    दौरा करना [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/) विस्तृत मार्गदर्शिका और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

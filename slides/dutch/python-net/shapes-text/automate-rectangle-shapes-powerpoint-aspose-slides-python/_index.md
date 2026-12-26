@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een rechthoekige vorm maken en opmaken in PowerPoint met Aspose.Slides voor Python
 ## Invoering
 Heb je ooit snel aangepaste vormen aan je PowerPoint-presentaties moeten toevoegen, maar worstelde je met het gebrek aan automatisering? Ben je het zat om rechthoeken dia voor dia handmatig op te maken? Dan is deze tutorial de oplossing. Met behulp van "Aspose.Slides voor Python" automatiseren we het toevoegen en stylen van een rechthoekige vorm in slechts een paar regels code. Aan het einde van deze handleiding beheers je:
@@ -90,11 +85,3 @@ Vervolgens passen we opmaak toe op onze rechthoekige vorm, waaronder opvulkleur 
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

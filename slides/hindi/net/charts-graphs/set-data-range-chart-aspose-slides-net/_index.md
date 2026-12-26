@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके चार्ट में डेटा रेंज कैसे सेट करें
 
 ## परिचय
@@ -141,11 +136,3 @@ Aspose.Slides के साथ, आप विभिन्न परिदृश�
 - **सहयता मंच:** [Aspose.Slides समर्थन](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides के साथ अपनी यात्रा शुरू करें और पावरपॉइंट प्रस्तुतियों के प्रबंधन में क्रांतिकारी बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

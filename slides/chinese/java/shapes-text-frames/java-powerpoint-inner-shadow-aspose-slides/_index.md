@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java PowerPoint：使用 Aspose.Slides 将内阴影应用于文本
 
 ## 介绍
@@ -192,11 +187,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/ApplyInnerShadow_out.pptx", SaveFormat.Pptx);
 - **文档**：查看详细指南 [Aspose.Slides文档](https://reference。aspose.com/slides/java/).
 - **下载**：从获取最新版本 [发布](https://releases。aspose.com/slides/java/).
 - **购买**：直接通过 [Aspose 购买页面](https://www。aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u Aspose.Slides .NET gebruikt om een externe werkmap in te stellen als grafiekgegevensbron
 ## Invoering
 Het maken van visueel aantrekkelijke grafieken in presentaties is cruciaal voor het effectief communiceren van datagedreven inzichten. Het apart beheren van grafiekgegevens en presentatiebestanden kan lastig zijn. Met Aspose.Slides voor .NET kunt u een externe werkmap koppelen als gegevensbron voor uw grafieken, waardoor uw workflow wordt gestroomlijnd en uw gegevens overzichtelijk blijven. Deze tutorial begeleidt u bij het implementeren van de functie 'Grafiekgegevens instellen vanuit externe werkmap' met Aspose.Slides .NET.
@@ -143,11 +138,3 @@ We moedigen u aan om deze technieken in uw projecten te implementeren. Voor meer
 - [Gratis proefperiode voor evaluatie](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animation et mise en page des diapositives Java
-
 
 Vous souhaitez donner vie à vos présentations et créer des diapositives captivantes avec Java ? Aspose.Slides pour Java est la solution idéale. Dans ce guide complet, nous vous expliquerons comment maîtriser l'animation et la mise en page de diapositives Java pour que vos présentations se démarquent.
 
@@ -50,11 +43,3 @@ Optimisez vos présentations Java avec Aspose.Slides pour Java. Apprenez à anim
 Optimisez vos présentations grâce aux animations en série dans Aspose.Slides pour Java. Suivez notre guide étape par étape avec des exemples de code source pour créer des animations PowerPoint captivantes.
 ### [Animation d'éléments de série dans des diapositives Java](./animating-series-elements-java-slides/)
 Apprenez à animer des éléments de série dans des diapositives PowerPoint avec Aspose.Slides pour Java. Suivez ce guide complet, étape par étape, avec code source, pour améliorer vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

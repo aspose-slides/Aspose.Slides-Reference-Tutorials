@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder aux nœuds enfants SmartArt avec Aspose.Slides pour Java : guide étape par étape
 
 ## Introduction
@@ -176,11 +171,3 @@ A5 : Oui, il prend en charge une large gamme de formats PowerPoint de différen
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

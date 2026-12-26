@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern mit Fallback-Schriftart in Java PowerPoint
 
 ## Einführung
@@ -96,11 +90,3 @@ Fallback-Schriftarten sind alternative Schriftarten, die verwendet werden, wenn 
 Ja, Sie können mehrere Fallback-Regeln hinzufügen, um verschiedene Unicode-Bereiche und Schriftarten zu verarbeiten.
 ### Wo erhalte ich Support für Aspose.Slides?
 Unterstützung erhalten Sie von der [Aspose.Slides-Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

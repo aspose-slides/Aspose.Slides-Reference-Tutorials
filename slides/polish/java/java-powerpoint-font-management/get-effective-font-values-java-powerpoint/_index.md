@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj efektywne wartości czcionek w programie Java PowerPoint
 
 ## Wstęp
@@ -70,11 +64,3 @@ Można wdrożyć mechanizmy obsługi błędów, takie jak bloki try-catch, aby p
 Tak, Aspose.Slides umożliwia dostęp do wartości czcionek z prezentacji chronionych hasłem, pod warunkiem podania prawidłowych danych uwierzytelniających.
 ### Czy istnieją jakieś ograniczenia odnośnie właściwości czcionki, które można pobrać?
 Aspose.Slides oferuje rozbudowane możliwości pobierania właściwości czcionek, obejmujące większość typowych aspektów formatowania. Jednak niektóre zaawansowane lub specjalistyczne funkcje czcionek mogą być niedostępne za pomocą tej metody.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

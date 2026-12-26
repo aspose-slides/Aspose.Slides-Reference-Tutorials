@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de comentarios en PowerPoint con Aspose.Slides Java
 
 **Agregue y elimine eficientemente comentarios principales en presentaciones de PowerPoint usando Aspose.Slides Java**
@@ -191,11 +186,3 @@ Este tutorial le ha guiado en la adición y eliminación de comentarios principa
    - Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para obtener apoyo de la comunidad o comuníquese con su servicio de atención al cliente para obtener más ayuda.
 
 ## Recursos
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

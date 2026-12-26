@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ses ve Video Çıkarımı
-
 
 ## Giriiş:
 
@@ -39,11 +32,3 @@ Aspose.Slides for .NET kullanarak köprü metinlerinden ses çıkarmayı öğren
 Aspose.Slides for .NET kullanarak PowerPoint zaman çizelgelerinden ses çıkarmayı öğrenin. Kod örnekleriyle adım adım bir kılavuz.
 ### [Slayttan Videoyu Çıkar](./extract-video/)
 Aspose.Slides for .NET kullanarak PowerPoint slaytlarından video çıkarma konusunda uzmanlaşın. Kod örnekleriyle kılavuzumuzu takip edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

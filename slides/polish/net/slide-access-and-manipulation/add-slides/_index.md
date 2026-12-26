@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw dodatkowe slajdy do prezentacji
-
 
 ## Wprowadzenie do wstawiania dodatkowych slajdów do prezentacji
 
@@ -115,11 +108,3 @@ Oczywiście. Możesz zmienić układ, projekt i formatowanie wstawionych slajdó
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla .NET?
 
 Aby uzyskać szczegółową dokumentację i przykłady, zapoznaj się z [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

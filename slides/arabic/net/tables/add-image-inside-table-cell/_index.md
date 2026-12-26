@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة الصور إلى خلايا الجدول في PowerPoint باستخدام Aspose.Slides
 
 يوضح هذا الدليل كيفية إضافة صور برمجيًا إلى خلايا الجدول في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. يوضح المثال كيفية إنشاء عرض تقديمي، وإضافة جدول بأبعاد مخصصة، وتحميل صورة، ووضعها داخل خلية جدول بتنسيق مناسب. تُعد هذه التقنية مفيدة لإنشاء عروض تقديمية احترافية ذات محتوى مرئي غني وبيانات جدولية منظمة.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/add-image-inside-table-cell" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. قم بتثبيت Aspose.Slides لـ .NET باستخدام إحدى الطرق التالية:
@@ -38,11 +27,3 @@
 3. تنزيل الوثائق ومرجع واجهة برمجة التطبيقات:
    - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
    - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

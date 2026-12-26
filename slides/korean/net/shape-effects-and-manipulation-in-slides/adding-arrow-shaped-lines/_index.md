@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션 슬라이드에 화살표 모양 선 추가
 
 ## 소개
@@ -87,11 +81,3 @@ pres.Save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 네, Aspose.Slides를 무료 체험판으로 체험해 보실 수 있습니다. 지금 다운로드하세요. [여기](https://releases.aspose.com/).
 ### Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
 커뮤니티를 방문하세요 [법정](https://forum.aspose.com/c/slides/11) 도움이나 질문이 있으시면 언제든지 문의해 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

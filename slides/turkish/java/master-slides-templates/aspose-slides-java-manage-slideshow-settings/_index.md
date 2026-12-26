@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ı Yönetin: Slayt Gösterisi Ayarlarını ve Şablonlarını Verimli Şekilde Yönetin
 
 ## giriiş
@@ -193,11 +188,3 @@ Aspose.Slides ile çalışırken en iyi performansı elde etmek için şu ipuçl
 
 ## Çözüm
 Bu eğitimde, Java için Aspose.Slides kullanarak slayt gösterisi ayarlarını etkili bir şekilde nasıl yöneteceğinizi öğrendiniz. Zamanlamaları ve kalem renklerini yapılandırmaktan slaytları klonlamaya ve belirli görüntüleme aralıklarını ayarlamaya kadar, bu teknikler geliştiricilerin sunum kalitesini ve otomasyonunu geliştirmelerine olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

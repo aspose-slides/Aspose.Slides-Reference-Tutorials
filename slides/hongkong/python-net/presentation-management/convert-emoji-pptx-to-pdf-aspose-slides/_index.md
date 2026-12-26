@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 將表情符號增強的 PowerPoint 簡報轉換為 PDF
 
 ## 介紹
@@ -147,11 +142,3 @@ def render_emoji_to_pdf():
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 請隨意探索這些資源以獲取更深入的資訊和支援。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recuperar dados de uma pasta de trabalho a partir de gráficos usando Aspose.Slides em Python
 
 ## Introdução
@@ -133,11 +128,3 @@ Agora você aprendeu a recuperar dados de uma pasta de trabalho a partir de um c
 - **Teste gratuito:** [Downloads de teste](https://releases.aspose.com/slides/python-net/)
 - **Licença temporária:** [Adquirir Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

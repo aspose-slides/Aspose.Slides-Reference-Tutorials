@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как использовать Aspose.Slides для .NET: значения ячеек Excel в качестве меток диаграммы PPT
 
 ## Введение
@@ -150,11 +145,3 @@ pres.Save(dataDir + "resultchart.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/net/)
 
 Готовы вывести свои презентации на новый уровень? Погрузитесь в Aspose.Slides для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के लिए PowerPoint कस्टम गुण और मेटाडेटा ट्यूटोरियल
 
 हमारे कस्टम प्रॉपर्टी ट्यूटोरियल प्रदर्शित करते हैं कि जावा में Aspose.Slides का उपयोग करके दस्तावेज़ मेटाडेटा को कैसे प्रबंधित किया जाए। ये व्यावहारिक मार्गदर्शिकाएँ आपको दिखाती हैं कि अंतर्निहित दस्तावेज़ गुणों को कैसे पढ़ा और लिखा जाए, कस्टम मेटाडेटा फ़ील्ड कैसे बनाएँ, वर्गीकरण प्रणाली को कैसे लागू करें और दस्तावेज़ प्रबंधन के लिए मेटाडेटा का लाभ कैसे उठाएँ। प्रत्येक ट्यूटोरियल में सामान्य मेटाडेटा परिदृश्यों के लिए कार्यशील जावा कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो बेहतर संगठन और खोज क्षमता के लिए व्यापक प्रस्तुति जानकारी बनाए रखते हैं।
@@ -53,11 +48,3 @@ Aspose.Slides for Java का उपयोग करके प्रस्तु
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

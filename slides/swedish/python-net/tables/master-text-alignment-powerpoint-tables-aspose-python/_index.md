@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra vertikal textjustering i PowerPoint-tabeller med Aspose.Slides för Python
 
 ## Introduktion
@@ -162,11 +157,3 @@ För vidare utforskning, se dessa länkar:
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att skapa fängslande presentationer med Aspose.Slides för Python idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

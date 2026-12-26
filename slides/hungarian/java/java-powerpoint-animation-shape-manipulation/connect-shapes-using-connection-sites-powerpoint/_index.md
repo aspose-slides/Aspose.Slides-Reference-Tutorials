@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok összekapcsolása a PowerPointban található kapcsolati webhelyek használatával
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Igen, kaphatsz támogatást az Aspose közösségi fórumain. [itt](https://foru
 Igen, ideiglenes licencek állnak rendelkezésre tesztelési és értékelési célokra. Szerezhet egyet. [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol vásárolhatok Aspose.Slides licencet Java-hoz?
 Licenc vásárlása az Aspose weboldalán lehetséges. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

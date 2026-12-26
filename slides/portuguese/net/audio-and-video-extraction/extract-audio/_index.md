@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair áudio do slide
-
 
 No mundo das apresentações, adicionar áudio aos seus slides pode aumentar o impacto e o engajamento geral. O Aspose.Slides para .NET oferece um poderoso conjunto de ferramentas para trabalhar com apresentações e, neste tutorial, exploraremos como extrair áudio de um slide em um guia passo a passo. Seja você um desenvolvedor que busca automatizar esse processo ou simplesmente interessado em entender como ele é feito, este tutorial o guiará por todo o processo.
 
@@ -95,11 +88,3 @@ Sim, o Aspose.Slides para .NET oferece uma ampla gama de recursos para trabalhar
 
 ### 5. Onde posso encontrar suporte adicional ou tirar dúvidas relacionadas ao Aspose.Slides para .NET?
 Você pode visitar o [Fórum de Suporte do Aspose.Slides para .NET](https://forum.aspose.com/) para buscar ajuda, fazer perguntas ou compartilhar suas experiências com a comunidade Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

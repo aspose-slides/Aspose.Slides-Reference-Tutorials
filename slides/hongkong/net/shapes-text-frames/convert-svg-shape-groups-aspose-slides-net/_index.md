@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 轉換您的簡報：使用 Aspose.Slides .NET 將 SVG 影像轉換為形狀群組
 
 ## 介紹
@@ -30,7 +25,6 @@
 ### 所需的庫和依賴項
 - **Aspose.Slides for .NET**：此程式庫對於以程式設計方式操作 PowerPoint 檔案至關重要。確保您擁有 21.7 或更高版本。
   
-
 ### 環境設定要求
 - 支援 C# 的開發環境（例如 Visual Studio）。
 - .NET 程式設計的基本知識。
@@ -150,11 +144,3 @@ Presentation pres = new Presentation();
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/slides/net/).
 - **購買和免費試用**： 訪問 [Aspose 購買頁面](https://purchase.aspose.com/buy) 有關獲取許可證的更多資訊。
 - **支援**：加入討論或尋求協助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

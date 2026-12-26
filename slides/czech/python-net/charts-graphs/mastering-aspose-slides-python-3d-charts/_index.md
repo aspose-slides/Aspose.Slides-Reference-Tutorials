@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Pythonu: Vytváření a úprava 3D grafů pro dynamické prezentace
 
 ## Zavedení
@@ -206,11 +201,3 @@ Vyzkoušejte implementovat tato řešení ve svém příštím prezentačním pr
 ## Sekce Často kladených otázek
 1. **Jak nainstaluji Aspose.Slides pro Python?**
    - Použití `pip install aspose.slides` přidat ho do svého prostředí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

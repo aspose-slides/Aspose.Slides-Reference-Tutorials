@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中自動建立表格
 
 在 PowerPoint 中建立結構化表格可以增強資料呈現的清晰度和影響力。使用“Aspose.Slides for Python”，您可以使用 Python 以程式設計方式自動執行此程序。本指南將協助您設定 Aspose.Slides，從頭開始建立表格，並使用特定的格式選項進行自訂。
@@ -170,11 +165,3 @@ A4：確保所有檔案路徑正確且您具有必要的寫入權限。檢查運
 
 **Q5：Aspose.Slides 可以與其他 Python 函式庫同時使用嗎？**
 A5：是的，只要正確管理依賴關係，它就可以與其他函式庫整合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

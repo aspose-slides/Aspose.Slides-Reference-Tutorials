@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PowerPoint باستخدام الخط العادي الافتراضي باستخدام Java
 
 ## مقدمة
@@ -77,11 +71,3 @@ try {
 نعم، يمكنك الحصول على دعم المجتمع [هنا](https://forum.aspose.com/c/slides/11).
 ### هل يمكنني تجربة Aspose.Slides لـJava مجانًا؟
 نعم، قم بتنزيل النسخة التجريبية المجانية [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

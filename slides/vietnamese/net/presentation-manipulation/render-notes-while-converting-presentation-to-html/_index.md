@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị Ghi chú trong khi Chuyển đổi Bài thuyết trình sang HTML
-
 
 Trong thời đại kỹ thuật số ngày nay, việc chuyển đổi bài thuyết trình sang định dạng HTML đã trở thành một yêu cầu phổ biến. Nó cho phép bạn dễ dàng chia sẻ bài thuyết trình của mình trên web, giúp nhiều đối tượng hơn có thể truy cập được. Aspose.Slides for .NET là một công cụ mạnh mẽ giúp đơn giản hóa quy trình này. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình chuyển đổi bài thuyết trình sang HTML bằng Aspose.Slides for .NET.
 
@@ -87,12 +80,3 @@ Có, Aspose.Slides for .NET hỗ trợ nhiều định dạng PowerPoint khác n
 Nếu bạn gặp bất kỳ vấn đề hoặc có thắc mắc nào, bạn có thể tìm kiếm sự trợ giúp trên [Diễn đàn Aspose.Slides](https://forum.aspose.com/).
 
 Bằng cách làm theo các bước này, bạn có thể dễ dàng chuyển đổi bài thuyết trình PowerPoint của mình sang HTML bằng Aspose.Slides for .NET. Hãy tận hưởng việc chia sẻ bài thuyết trình trực tuyến với nhiều đối tượng hơn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen von gruppierten Säulendiagrammen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -159,11 +154,3 @@ Bereit für den nächsten Schritt? Setzen Sie diese Techniken in Ihrer nächsten
 - **Kostenlose Testversion**: [Jetzt kostenlos testen](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni dati efficaci sull'impianto di illuminazione in PowerPoint
 
 ## Introduzione
@@ -74,11 +68,3 @@ Sì, puoi utilizzare Aspose.Slides senza avere installato Microsoft PowerPoint.
 La documentazione è disponibile all'indirizzo [questo collegamento](https://reference.aspose.com/slides/java/).
 ### Come posso ottenere supporto per Aspose.Slides?
 Puoi ottenere supporto dal forum di supporto di Aspose.Slides [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

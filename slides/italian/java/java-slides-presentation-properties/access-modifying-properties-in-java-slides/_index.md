@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accesso alla modifica delle proprietà in Java Slides
-
 
 ## Introduzione all'accesso alla modifica delle proprietà in Java Slides
 
@@ -125,11 +118,3 @@ Le proprietà personalizzate sono metadati definiti dall'utente associati a una 
 ### Dove posso trovare ulteriore documentazione ed esempi?
 
 Puoi trovare documentazione completa ed esempi di codice per Aspose.Slides per Java su [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint のスライドの背景を取得する方法
 
 Aspose.Slides for Javaを使用してPowerPointプレゼンテーションからスライドの背景情報を取得する方法を解説する包括的なガイドへようこそ。レポートの自動化、ダイナミックなプレゼンテーションの作成、あるいは単にPowerPointファイルをプログラムで管理したい場合でも、このチュートリアルはスライドの重要な情報を抽出する方法を習得するのに役立ちます。
@@ -162,11 +157,3 @@ Aspose.Slidesのさらなる機能については、豊富な機能をご覧く�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションを自動化し、強化する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

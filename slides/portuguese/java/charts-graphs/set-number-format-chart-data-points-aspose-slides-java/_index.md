@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir formatos numéricos em pontos de dados de gráficos usando Aspose.Slides para Java
 
 Você tem dificuldades para formatar pontos de dados em gráficos usando Java? Seja para preparar apresentações ou para formatos numéricos precisos, este tutorial o guiará pela configuração e personalização dos pontos de dados do seu gráfico com o Aspose.Slides. 
@@ -215,11 +210,3 @@ Pronto para se aprofundar? Confira mais recursos:
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este guia tenha sido útil. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

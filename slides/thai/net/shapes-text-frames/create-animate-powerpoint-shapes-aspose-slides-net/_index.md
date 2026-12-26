@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและเคลื่อนไหวรูปทรง PowerPoint ด้วย Aspose.Slides สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -34,7 +29,6 @@
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - สภาพแวดล้อมการพัฒนาที่มีการติดตั้ง .NET (เช่น Visual Studio)
   
-
 ### ข้อกำหนดเบื้องต้นของความรู้
 - ความเข้าใจพื้นฐานเกี่ยวกับ C# และความคุ้นเคยกับการเขียนโปรแกรมเชิงวัตถุ
 - ความรู้บางประการเกี่ยวกับการทำงานกับการนำเสนอใน PowerPoint จะเป็นประโยชน์
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // บันทึกการนำเสนอไปยังเส้นทางที่ระบุในรูปแบบ PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

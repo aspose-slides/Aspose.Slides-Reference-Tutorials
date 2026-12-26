@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách quản lý phông chữ nhúng trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Chúng tôi khuyến khích bạn triển khai các kỹ thuật này vào dự 
 - **Dùng thử miễn phí:** [Tải xuống Aspose.Slides Python .NET](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

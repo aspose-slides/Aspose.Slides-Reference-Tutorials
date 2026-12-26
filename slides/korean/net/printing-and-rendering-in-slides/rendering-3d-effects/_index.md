@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D 효과 마스터하기 - Aspose.Slides 튜토리얼
 
 ## 소개
@@ -85,11 +79,3 @@ Aspose.Slides 문서를 살펴보세요 [여기](https://reference.aspose.com/sl
 네, Aspose.Slides의 무료 평가판 버전을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 Aspose.Slides 포럼을 방문하세요 [여기](https://forum.aspose.com/c/slides/11) 지역사회의 지원과 도움을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

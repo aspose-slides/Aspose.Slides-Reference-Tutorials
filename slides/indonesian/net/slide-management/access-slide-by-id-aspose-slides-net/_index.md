@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Slide berdasarkan ID di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Implementasi Komprehensif
 
 ## Perkenalan
@@ -152,11 +147,3 @@ Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Slides lainnya untuk lebih me
 - **Uji Coba Gratis**: [Unduh di sini](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

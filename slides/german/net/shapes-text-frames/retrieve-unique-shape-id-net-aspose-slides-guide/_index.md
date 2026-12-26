@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie mit Aspose.Slides eindeutige Shape-IDs in .NET ab: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -171,11 +166,3 @@ Weitere Informationen und Tools finden Sie in den folgenden Ressourcen:
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Durch die Implementierung dieser Anleitung sind Sie nun in der Lage, die Formerkennung in .NET-Anwendungen mit Aspose.Slides durchzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

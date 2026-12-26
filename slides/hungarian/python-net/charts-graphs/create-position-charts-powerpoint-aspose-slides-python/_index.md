@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok létrehozása és elhelyezése PowerPointban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Készen állsz arra, hogy a gyakorlatban is alkalmazd a képességeidet? Próbá
 - **Ingyenes próbaverzió és ideiglenes licenc**: Korlátozások nélkül tesztelheti a funkciókat ingyenes próbaverzió vagy ideiglenes licenc beszerzésével a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/slides/python-net/) vagy [Ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 
 Jó diagramkészítést! Ha kérdésed van, látogasd meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

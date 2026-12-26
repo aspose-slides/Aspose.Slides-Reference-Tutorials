@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 动画和效果
 
 ## 介绍
@@ -43,11 +37,3 @@ Java PowerPoint 演示文稿可以通过合适的动画和效果，展现动感�
 学习如何使用 Aspose.Slides 将内阴影效果应用于 Java PowerPoint 演示文稿中的形状。遵循本分步指南，提升您的幻灯片效果。
 ### [使用 Java 在 PowerPoint 中应用外阴影](./apply-outer-shadow-powerpoint-java/)
 学习如何使用 Java 和 Aspose.Slides 在 PowerPoint 中应用外阴影效果。增强演示文稿的深度和视觉吸引力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

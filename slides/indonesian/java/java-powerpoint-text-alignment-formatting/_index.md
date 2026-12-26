@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyelarasan dan Pemformatan Teks PowerPoint Java
 
 ## Perkenalan
@@ -53,11 +47,3 @@ Pelajari cara mengganti teks secara efisien dalam presentasi PowerPoint mengguna
 Pelajari cara mengekstrak teks dari simpul SmartArt dalam presentasi PowerPoint Java menggunakan Aspose.Slides. Panduan langkah demi langkah yang mudah bagi pengembang.
 ### [Menyorot Teks menggunakan Regex di Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Pelajari cara menyorot teks di PowerPoint menggunakan pola regex dengan Aspose.Slides untuk Java. Sempurnakan presentasi Anda secara dinamis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

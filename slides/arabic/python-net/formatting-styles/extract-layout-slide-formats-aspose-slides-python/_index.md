@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides في بايثون: استخراج تنسيقات شرائح التخطيط من PowerPoint
 
 ## مقدمة
@@ -148,11 +143,3 @@ def access_layout_slide_formats():
 - **رخصة مؤقتة:** [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 من خلال اتباع هذا الدليل، ستكون مجهزًا بشكل جيد لتحسين عروض PowerPoint الخاصة بك من خلال الوصول البرمجي والتلاعب بتنسيقات شرائح التخطيط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

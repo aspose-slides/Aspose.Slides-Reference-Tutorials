@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat text z uzlů SmartArt pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -157,11 +152,3 @@ Chcete-li svou aplikaci dále vylepšit, zvažte prozkoumání dalších funkcí
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste nyní vybaveni k automatizaci extrakce textu z uzlů SmartArt v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

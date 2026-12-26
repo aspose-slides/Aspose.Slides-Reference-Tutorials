@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的动画后效果
 
 ## 介绍
@@ -191,11 +186,3 @@ A1：使用 pip 安装 `pip install aspose。slides`.
 
 **Q2：我可以一次更改所有幻灯片上的动画效果吗？**
 A2：是的，您可以通过遍历演示文稿中的每张幻灯片来将更改应用于多张幻灯片。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

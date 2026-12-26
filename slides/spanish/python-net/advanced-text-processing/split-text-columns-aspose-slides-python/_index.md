@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dividir texto en columnas con Aspose.Slides para Python: guía paso a paso
 
 Bienvenido a esta guía completa sobre cómo automatizar la división de texto en varias columnas en presentaciones de PowerPoint con Aspose.Slides para Python. Este tutorial está diseñado tanto para desarrolladores experimentados como para principiantes y te guía para aprovechar Aspose.Slides y transformar marcos de texto de forma eficiente.
@@ -140,11 +135,3 @@ Ahora tienes una sólida comprensión de cómo dividir texto en columnas con Asp
 - **Prueba gratuita:** Comience con una evaluación en [Prueba gratuita de Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal:** Solicita tu licencia [aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** Únase a las discusiones de la comunidad en [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

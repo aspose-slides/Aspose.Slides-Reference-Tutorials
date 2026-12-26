@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj dynamiczne tabele w programie PowerPoint za pomocą Aspose.Slides dla Java: przewodnik krok po kroku
 
 W dzisiejszym świecie opartym na danych, możliwość tworzenia wizualnie atrakcyjnych prezentacji może znacznie poprawić przekazywanie wiadomości. Niezależnie od tego, czy prezentujesz raporty sprzedaży, czy aktualizacje projektu, organizowanie informacji w dynamicznych tabelach zapewnia przejrzystość i skuteczną komunikację. Ten przewodnik krok po kroku przeprowadzi Cię przez korzystanie z Aspose.Slides for Java, aby bez wysiłku tworzyć i formatować tabele w slajdach programu PowerPoint.
@@ -222,11 +217,3 @@ W tym samouczku nauczyłeś się, jak tworzyć i formatować tabele w programie 
 ## Zasoby
 - [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)
 - [Pobierz Aspose.Slides dla wydań Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

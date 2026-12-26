@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить порядок фигур в PowerPoint
 
 ## Введение
@@ -81,11 +75,3 @@ Aspose.Slides для Java — это API Java для создания и упр�
 Вы можете загрузить бесплатную пробную версию с сайта [Страница загрузки Aspose.Slides для Java](https://releases.aspose.com/).
 ### Где я могу найти дополнительную документацию по Aspose.Slides для Java?
 Подробную документацию вы можете найти на [Страница документации Aspose.Slides для Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

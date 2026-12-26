@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint で 3D 図形のレンダリングをマスターする
 
 ## 導入
@@ -171,11 +166,3 @@ Aspose.Slides を使用する場合は、パフォーマンスを向上させる
 - [無料トライアルとライセンス情報](https://releases.aspose.com/slides/python-net/)
 
 このガイドが、プレゼンテーションで3D図形の力を最大限に活用する一助になれば幸いです。楽しいプレゼンテーションを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

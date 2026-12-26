@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके टेक्स्ट भाग के निर्देशांक कैसे प्राप्त करें: एक व्यापक गाइड
 
 ## परिचय
@@ -170,11 +165,3 @@ A5: यद्यपि Aspose.Slides मजबूत है, लेकिन ब
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 अपनी परियोजनाओं में इन समाधानों को लागू करना शुरू करें और .NET के लिए Aspose.Slides की पूरी क्षमता का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

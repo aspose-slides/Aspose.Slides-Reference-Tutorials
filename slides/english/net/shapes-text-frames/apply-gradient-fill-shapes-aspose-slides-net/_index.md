@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply Gradient Fill to Shapes Using Aspose.Slides for .NET
 
 Creating visually compelling presentations is crucial in today's digital landscape. Whether you're preparing slides for business meetings or educational purposes, adding gradient fills can elevate your PowerPoint shapes from ordinary to extraordinary. This comprehensive guide will walk you through using Aspose.Slides for .NET to apply a gradient fill to an ellipse shape in a PowerPoint presentation.
@@ -161,11 +156,3 @@ You've now learned how to apply gradient fills to shapes in PowerPoint presentat
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to create stunning presentations today by leveraging the power of Aspose.Slides for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

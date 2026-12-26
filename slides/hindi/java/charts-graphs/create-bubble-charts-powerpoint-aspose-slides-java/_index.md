@@ -72,10 +72,6 @@ url: /hi/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java के साथ बबल चार्ट पॉवरपॉइंट बनाएं
 
 ## परिचय
@@ -252,11 +248,3 @@ A: बिल्कुल। आप चार्ट के `ChartSeries` और `
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides का उपयोग करके Java में PowerPoint चार्ट बनाएं](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [PowerPoint चार्ट Java – Aspose.Slides का उपयोग करके चार्ट के साथ प्रस्तुतियों को सहेजें](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

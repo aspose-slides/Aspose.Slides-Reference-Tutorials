@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドの段落の直交座標を取得する
-
 
 ## Aspose.Slides for Java で段落の直角座標を取得する方法の紹介
 
@@ -120,11 +113,3 @@ Aspose.Slides for Javaのコード例や詳細なドキュメントは、 [Aspos
 ### Aspose.Slides for Java を使用するにはライセンスが必要ですか?
 
 はい、通常、Aspose.Slides for Java を本番環境で使用するには有効なライセンスが必要です。ライセンスは Aspose の Web サイトから取得できます。ただし、テストおよび評価目的で試用版が提供される場合もあります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

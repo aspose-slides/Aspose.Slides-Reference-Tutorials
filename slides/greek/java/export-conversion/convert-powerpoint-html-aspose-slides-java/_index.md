@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή παρουσιάσεων PowerPoint σε HTML με το Aspose.Slides για Java
 
 **Κατανόηση της μετατροπής παρουσιάσεων: Μετατροπή PowerPoint σε HTML χρησιμοποιώντας το Aspose.Slides για Java**
@@ -182,11 +177,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/ConvertWholePresentationToHTML_out.html
 - **Απόδειξη με έγγραφα:** Εξερευνήστε λεπτομερείς οδηγούς και αναφορές API στη διεύθυνση [Τεκμηρίωση για τις διαφάνειες Aspose](https://reference.aspose.com/slides/java/).
 - **Λήψη:** Αποκτήστε την πιο πρόσφατη βιβλιοθήκη Aspose.Slides από [εδώ](https://releases.aspose.com/slides/java/).
 - **Αγορά:** Ενδιαφέρεστε για μια πλήρη άδεια χρήσης; Επισκεφθείτε την ιστοσελίδα μας [Αγορά Aspose](https://purchase.aspose.com/slides) για περισσότερες πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

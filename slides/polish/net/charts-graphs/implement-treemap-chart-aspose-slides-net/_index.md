@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zaimplementować wykres TreeMap w prezentacji za pomocą Aspose.Slides .NET
 ## Wstęp
 Tworzenie wizualnie angażujących prezentacji jest kluczowe dla przyciągnięcia uwagi odbiorców i skutecznego przekazywania złożonych danych. Jednym z potężnych narzędzi do tego celu jest wykres TreeMap, który może pomóc w przedstawieniu hierarchicznych danych w łatwo przyswajalnym formacie. W tym samouczku przeprowadzimy Cię przez proces dodawania wykresu TreeMap do prezentacji PowerPoint przy użyciu Aspose.Slides .NET, wszechstronnej biblioteki zaprojektowanej w celu uproszczenia pracy z prezentacjami programowo.
@@ -166,11 +161,3 @@ Aby uzyskać dalsze informacje i zasoby, zapoznaj się z poniższymi informacjam
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być na dobrej drodze do opanowania wykresów TreeMap w prezentacjach przy użyciu Aspose.Slides .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

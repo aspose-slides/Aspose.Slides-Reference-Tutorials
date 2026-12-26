@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sematkan Font dalam HTML menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -66,11 +60,3 @@ Ya, Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.
 Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas atau hubungi dukungan Aspose untuk bantuan profesional.
 ### Bisakah saya membeli lisensi sementara untuk Aspose.Slides untuk Java?
 Ya, Anda dapat memperoleh lisensi sementara dari [halaman pembelian](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 속성 관리
-
 
 ## 소개
 
@@ -46,11 +39,3 @@ Java용 Aspose.Slides의 강력한 기능을 활용하세요. 이 튜토리얼�
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 기본 속성을 수정하는 방법을 알아보세요. 프로그래밍 방식으로 프레젠테이션을 더욱 향상시켜 보세요.
 ### [새 템플릿으로 프레젠테이션 속성 업데이트](./update-presentation-properties-new-template/)
 Aspose.Slides for Java를 사용하여 프레젠테이션 속성을 업데이트하는 방법을 알아보세요. 원활한 메타데이터 수정으로 Java 프로젝트를 더욱 풍성하게 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

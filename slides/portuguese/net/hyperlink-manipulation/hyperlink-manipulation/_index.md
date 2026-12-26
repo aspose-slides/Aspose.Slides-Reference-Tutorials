@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de hiperlinks no Aspose.Slides
-
 
 Os hiperlinks são elementos essenciais em apresentações, pois proporcionam uma maneira conveniente de navegar entre slides ou acessar recursos externos. O Aspose.Slides para .NET oferece recursos poderosos para adicionar e remover hiperlinks nos slides da sua apresentação. Neste tutorial, guiaremos você pelo processo de manipulação de hiperlinks usando o Aspose.Slides para .NET. Abordaremos como adicionar e remover hiperlinks de um slide. Então, vamos lá!
 
@@ -129,11 +122,3 @@ Para documentação detalhada e suporte da comunidade, visite o [Documentação 
 
 ### Como posso obter uma licença temporária para o Aspose.Slides?
 Se você precisar de uma licença temporária para Aspose.Slides, você pode obter uma [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

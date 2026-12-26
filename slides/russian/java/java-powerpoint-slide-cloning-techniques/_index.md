@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Методы клонирования слайдов Java PowerPoint
 
 ##  Введение
@@ -57,11 +51,3 @@
 Клонируйте слайды в той же презентации, используя Aspose.Slides для Java с нашим руководством. Идеально подходит для разработчиков, желающих оптимизировать манипуляции PowerPoint.
 ### [Клонировать слайд в конец той же презентации](./clone-slide-end-within-same-presentation-powerpoint/)
 Узнайте, как клонировать слайд в конец презентации с помощью Aspose.Slides для Java с помощью этого пошагового руководства. Идеально подходит для разработчиков Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

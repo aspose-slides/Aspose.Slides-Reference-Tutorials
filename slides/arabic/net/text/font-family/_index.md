@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مربعات نص منسقة في PowerPoint باستخدام Aspose.Slides
 
 Aspose.Slides for .NET هي واجهة برمجة تطبيقات فعّالة تُمكّن المطورين من إنشاء عروض تقديمية من Microsoft PowerPoint وتعديلها وتحويلها دون الحاجة إلى تثبيت Microsoft Office. يوضح هذا المثال كيفية إنشاء عرض تقديمي بمربع نص مُنسّق، مع استخدام أنماط وأحجام وألوان خطوط مخصصة لتحسين المظهر.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. التثبيت عبر مدير حزمة NuGet:
@@ -49,11 +39,3 @@ Aspose.Slides for .NET هي واجهة برمجة تطبيقات فعّالة ت
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
 - [منتدى دعم Aspose.Slides المجاني](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

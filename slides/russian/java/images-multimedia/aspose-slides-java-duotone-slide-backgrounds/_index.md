@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: добавление и оформление фонов слайдов с помощью эффектов Duotone
 
 ## Введение
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Заключение
 Следуя этому руководству, вы узнали, как улучшить свои презентации с помощью Aspose.Slides для Java. Теперь вы можете добавлять пользовательские изображения в качестве фона слайдов и применять стильные эффекты дуотона для создания визуально привлекательных слайдов. Экспериментируйте с различными цветами и изображениями, чтобы найти идеальное сочетание для своих презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

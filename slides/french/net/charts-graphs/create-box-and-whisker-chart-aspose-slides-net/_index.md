@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique en boîte et à moustaches dans PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ Assurez-vous que votre `dataDir` le chemin est précis et accessible depuis le c
 - **Achat:** [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Obtenez une licence temporaire gratuite](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

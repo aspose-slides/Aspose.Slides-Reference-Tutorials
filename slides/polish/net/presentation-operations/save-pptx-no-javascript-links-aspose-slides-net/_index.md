@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisać prezentację programu PowerPoint bez hiperłączy JavaScript za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -146,11 +141,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak używać Aspose.
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Wdrażając to rozwiązanie, zwiększasz bezpieczeństwo swoich prezentacji PowerPoint, wykorzystując jednocześnie potężne funkcje Aspose.Slides dla .NET. Wypróbuj je już dziś i dowiedz się więcej o tym, co Aspose.Slides może zaoferować!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

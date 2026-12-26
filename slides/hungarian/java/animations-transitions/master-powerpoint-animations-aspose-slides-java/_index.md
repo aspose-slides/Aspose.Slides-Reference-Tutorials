@@ -78,10 +78,6 @@ url: /hu/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint animációk elsajátítása Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -324,12 +320,3 @@ Ezzel az útmutatóval most már tudod, **hogyan animálj PPTX-et Java-ban**, é
 - [Hogyan állíts be átmeneteket PowerPoint diákban az Aspose.Slides for Java használatával](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Fly animáció hozzáadása Powerpointhoz Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Dinamikus Powerpoint létrehozása Java – Aspose.Slides animáció típusok útmutató](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

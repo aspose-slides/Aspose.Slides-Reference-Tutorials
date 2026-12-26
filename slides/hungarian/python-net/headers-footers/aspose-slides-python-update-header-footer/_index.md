@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fejléc- és láblécfrissítések automatizálása prezentációkban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Az útmutató követésével megtanultad, hogyan automatizálhatod a fejlécek �
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Szerezd meg ingyenes próbaverziódat vagy ideiglenes licencedet](https://releases.aspose.com/slides/python-net/)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides Pythonhoz való megértését és alkalmazását. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

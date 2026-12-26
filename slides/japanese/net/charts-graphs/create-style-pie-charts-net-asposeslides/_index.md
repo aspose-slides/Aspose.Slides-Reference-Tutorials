@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET プレゼンテーションで円グラフを作成およびカスタマイズする方法
 
 ## 導入
@@ -241,11 +236,3 @@ Aspose.Slides を使用して .NET プレゼンテーションで円グラフを
 Aspose.Slides for .NET の機能をさらに詳しく調べるには、他の種類のグラフを作成したり、より複雑なデザイン要素をスライドに統合したりするなどの追加機能を検討してください。
 
 楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

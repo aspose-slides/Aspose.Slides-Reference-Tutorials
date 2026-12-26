@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 차트 플롯 영역 레이아웃 설정
 
 ## 소개
@@ -150,11 +145,3 @@ Aspose.Slides의 기능을 더욱 자세히 알아보려면 추가 차트 유형
 - **지원 포럼**: 커뮤니티에 참여하고 지원을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼을 통해 Aspose.Slides .NET을 사용하여 프레젠테이션을 더욱 멋지게 만들 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

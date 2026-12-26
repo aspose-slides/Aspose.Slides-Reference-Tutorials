@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera PowerPoint med Aspose.Slides .NET
 
 Bemästra effektiv PowerPoint-bildhantering med hjälp av det kraftfulla Aspose.Slides-biblioteket i .NET. Den här handledningen guidar dig genom att automatisera uppgifter som att öppna befintliga presentationer för att hämta bildantal och skapa nya från grunden.
@@ -168,11 +163,3 @@ I den här handledningen har du lärt dig hur du automatiserar PowerPoint-presen
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att bemästra PowerPoint-automation med Aspose.Slides för .NET och öka din produktivitet idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

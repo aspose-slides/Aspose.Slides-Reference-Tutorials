@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Раздел Aspose.Slides Zoom — поднимите свои презентации на новый уровень
 
 ## Введение
@@ -78,11 +72,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 Да, вы можете изучить возможности Aspose.Slides, используя [бесплатная пробная версия](https://releases.aspose.com/).
 ### Где я могу получить поддержку по вопросам, связанным с Aspose.Slides?
 Для любой поддержки или вопросов посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

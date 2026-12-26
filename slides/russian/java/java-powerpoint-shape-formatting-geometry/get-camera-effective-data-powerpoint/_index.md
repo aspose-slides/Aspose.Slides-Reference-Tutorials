@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получите эффективные данные камеры в PowerPoint
 
 ## Введение
@@ -78,11 +72,3 @@ Aspose.Slides доступен для нескольких языков прог
 Да, коммерческие лицензии можно приобрести [здесь](https://purchase.aspose.com/buy).
 ### Где я могу найти документацию по Aspose.Slides для Java?
 Документация доступна. [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

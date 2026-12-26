@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn định dạng và tạo kiểu PowerPoint cho Aspose.Slides .NET
 
 Tìm hiểu cách tạo các bài thuyết trình PowerPoint theo phong cách chuyên nghiệp với hướng dẫn định dạng Aspose.Slides .NET của chúng tôi. Các hướng dẫn toàn diện này trình bày cách áp dụng và quản lý các chủ đề thuyết trình, làm việc với các lược đồ màu, triển khai kiểu dáng nhất quán và kiểm soát các thành phần bố cục theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã C# thực tế cho thấy cách tạo các slide hấp dẫn về mặt thị giác với định dạng nhất quán giúp nâng cao khả năng trình bày thông tin và duy trì bản sắc thương hiệu.
@@ -77,11 +72,3 @@ Tìm hiểu cách truy cập và sửa đổi nền slide theo chương trình t
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

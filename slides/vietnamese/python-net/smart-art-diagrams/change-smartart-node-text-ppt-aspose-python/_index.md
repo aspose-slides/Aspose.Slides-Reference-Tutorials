@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sửa đổi văn bản SmartArt Node trong PowerPoint bằng Python và Aspose.Slides
 
 ## Giới thiệu
@@ -133,11 +128,3 @@ A: Khám phá các tính năng bổ sung như hoạt ảnh, chuyển tiếp và 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Việc triển khai giải pháp này không chỉ cải thiện bài thuyết trình PowerPoint của bạn mà còn hợp lý hóa quy trình cập nhật nội dung, giúp bạn tiết kiệm thời gian và công sức. Hãy thử ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Ustalaşma: PowerPoint Sunumlarına Grafikler ve Formüller Ekleme
 
 ## giriiş
@@ -194,11 +189,3 @@ Artık Aspose.Slides for .NET'i kullanarak PowerPoint sunumlarına dinamik grafi
   Evet, Aspose Java, C++, Python ve daha fazlası için benzer kütüphaneler sağlıyor.
 - **Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**
   Ziyaret edin [Aspose belgeleri](https://docs.aspose.com/slides/net/) veya destek için topluluk forumlarına katılın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

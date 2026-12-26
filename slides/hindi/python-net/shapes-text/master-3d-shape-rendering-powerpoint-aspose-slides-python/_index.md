@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में 3D आकार रेंडरिंग में महारत हासिल करना
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - [निःशुल्क परीक्षण और लाइसेंसिंग जानकारी](https://releases.aspose.com/slides/python-net/)
 
 हमें उम्मीद है कि यह मार्गदर्शिका आपको अपनी प्रस्तुतियों में 3D आकृतियों की शक्ति का उपयोग करने में मदद करेगी। प्रस्तुतिकरण का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

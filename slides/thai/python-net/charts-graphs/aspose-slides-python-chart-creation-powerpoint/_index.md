@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -32,7 +27,6 @@
 ### ห้องสมุดที่จำเป็น
 - **Aspose.Slides สำหรับ Python**คุณต้องมีเวอร์ชัน 22.10 ขึ้นไปจึงจะทำตามบทช่วยสอนนี้ได้
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - สภาพแวดล้อมการพัฒนา Python (แนะนำเวอร์ชัน 3.7 ขึ้นไป)
 - ความเข้าใจพื้นฐานเกี่ยวกับการเขียนโปรแกรม Python
@@ -112,11 +106,3 @@ cchart.chart_data.switch_row_column()
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

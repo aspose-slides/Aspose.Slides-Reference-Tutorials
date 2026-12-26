@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การควบคุมสื่อการนำเสนอภาพนิ่งใน Java Slides
-
 
 ## บทนำเกี่ยวกับการควบคุมสื่อการนำเสนอภาพนิ่งใน Java Slides
 
@@ -116,11 +109,3 @@ try {
 ### มีวิธีเพิ่มคำบรรยายหรือคำอธิบายภาพลงในวิดีโอใน Java Slides หรือไม่
 
 ใช่ คุณสามารถเพิ่มคำบรรยายหรือคำอธิบายภาพลงในวิดีโอใน Java Slides ได้โดยการเพิ่มกรอบข้อความหรือรูปร่างลงในสไลด์ที่มีวิดีโอ จากนั้นคุณสามารถซิงโครไนซ์ข้อความกับการเล่นวิดีโอโดยใช้การตั้งค่าเวลา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniaturansicht aus Folie in Notizen generieren
-
 
 In der Welt moderner Präsentationen sind visuelle Inhalte das A und O. Die Erstellung ansprechender Folien ist für eine effektive Kommunikation unerlässlich. Eine Möglichkeit, Ihre Präsentationen zu verbessern, ist die Erstellung von Miniaturansichten aus Folien, insbesondere wenn Sie bestimmte Details hervorheben oder einen Überblick vermitteln möchten. Aspose.Slides für .NET ist ein leistungsstarkes Tool, das Ihnen dabei hilft, dies nahtlos zu erreichen. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die Erstellung von Miniaturansichten aus Folien im Notizenbereich einer Präsentation mit Aspose.Slides für .NET.
 
@@ -122,11 +115,3 @@ Absolut! Aspose.Slides für .NET bietet Optionen zum Anpassen des Erscheinungsbi
 
 ### Wo erhalte ich Support oder weitere Hilfe zu Aspose.Slides für .NET?
 Sie finden Hilfe und können sich mit der Aspose-Community austauschen unter [Aspose Support Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

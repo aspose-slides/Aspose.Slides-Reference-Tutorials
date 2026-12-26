@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Anpassen von Kreisdiagrammen in PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -189,11 +184,3 @@ A3: Optimieren Sie die Datenverarbeitung und berücksichtigen Sie Speicherverwal
 
 **F4: Ist es möglich, Kreisdiagramme in andere Formate zu exportieren?**
 A4: Ja, Aspose.Slides unterstützt den Export von Diagrammen in verschiedene Bild- und Dokumentformate für eine breitere Kompatibilität.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

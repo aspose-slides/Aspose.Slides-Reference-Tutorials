@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení výšky lokálního písma v prezentacích pomocí Aspose.Slides pro Python
 
 V dnešním světě, který je zaměřen na prezentace, je přizpůsobení slajdů nezbytné. Ať už prezentujete investorům nebo na konferencích, způsob prezentace může být stejně důležitý jako to, co prezentujete. A právě tam **Aspose.Slides pro Python** a nabízí nástroje pro snadné vytváření vizuálně ohromujících prezentací. Tento tutoriál vás provede nastavením výšky písma v textových rámech pomocí Aspose.Slides – funkce, která zajistí, že vaše klíčová sdělení vyniknou.
@@ -139,11 +134,3 @@ A5: Použijte smyčky k iteraci kolekcí snímků a aplikujte kód pro přizpůs
 - **Nákup**Chcete-li si zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/python-net/).
 - **Podpora**V případě dotazů nebo potřeby podpory navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

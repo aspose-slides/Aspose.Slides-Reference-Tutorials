@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان محاذاة الأشكال في عروض PowerPoint باستخدام Aspose.Slides لـ Java
 يُعد إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية للتواصل الفعال. ومن التحديات الشائعة محاذاة الأشكال بدقة لضمان مظهر احترافي ومنظم للشرائح. يوضح لك هذا البرنامج التعليمي كيفية استخدام Aspose.Slides لجافا لإنشاء الأشكال ومحاذاةها في عروض PowerPoint التقديمية بكفاءة.
 
@@ -195,11 +190,3 @@ Presentation pres = new Presentation();
 - "محاذاة الأشكال في PowerPoint"
 - "دليل Aspose.Slides لجافا"
 - "مكتبة العروض التقديمية Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

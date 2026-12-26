@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar fuentes incrustadas en PowerPoint con Java
 
 ## Introducción
@@ -112,11 +106,3 @@ Aspose.Slides para Java es compatible con JDK 8 y versiones posteriores.
 La administración de fuentes integradas garantiza que sus presentaciones se vean consistentes en diferentes dispositivos y plataformas, y ayuda a reducir el tamaño del archivo al eliminar fuentes innecesarias.
 ### ¿Dónde puedo obtener soporte para Aspose.Slides para Java?
 Puede obtener ayuda de la [Foro de soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit makro pro kliknutí na hypertextový odkaz v Aspose.Slides pro .NET
-
 
 Ve světě moderního vývoje softwaru je vytváření dynamických a interaktivních prezentací klíčovým aspektem. Aspose.Slides pro .NET je výkonná knihovna, která vám umožňuje bezproblémově pracovat s prezentacemi. Ať už vytváříte firemní prezentaci nebo vzdělávací prezentaci, možnost nastavit kliknutí na makro hypertextové odkazy může výrazně vylepšit uživatelský zážitek. V tomto podrobném návodu vás provedeme procesem nastavení kliknutí na makro hypertextové odkazy pomocí Aspose.Slides pro .NET. 
 
@@ -114,11 +107,3 @@ Ano, vzhled automatického tvaru můžete přizpůsobit úpravou jeho vlastnost�
 
 ### Kde mohu získat pomoc nebo podporu pro Aspose.Slides pro .NET?
 Pokud narazíte na problémy nebo máte dotazy, můžete vyhledat pomoc na fóru podpory Aspose. [zde](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

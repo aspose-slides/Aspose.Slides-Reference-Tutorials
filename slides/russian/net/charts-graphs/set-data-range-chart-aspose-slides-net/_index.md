@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как задать диапазон данных в диаграмме с помощью Aspose.Slides .NET
 
 ## Введение
@@ -141,11 +136,3 @@ presentation.Save(dataDir + "/SetDataRange_out.pptx", SaveFormat.Pptx);
 - **Форум поддержки:** [Поддержка Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие с Aspose.Slides и измените свой подход к управлению презентациями PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

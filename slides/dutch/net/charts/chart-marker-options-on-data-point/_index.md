@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste afbeeldingsmarkeringen in PowerPoint-lijndiagrammen met Aspose.Slides
 
 Aspose.Slides voor .NET biedt uitgebreide mogelijkheden voor het programmatisch maken van PowerPoint-presentaties met veel functies. Dit voorbeeld laat zien hoe u een lijndiagram maakt met aangepaste afbeeldingsmarkeringen, zodat u de datavisualisatie kunt verbeteren met merk- of betekenisvolle afbeeldingen in plaats van standaardmarkeringen. De bibliotheek biedt volledige controle over grafiekelementen, waardoor ontwikkelaars met minimale inspanning professionele presentaties kunnen maken.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie-instructies
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Aanvullende bronnen
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

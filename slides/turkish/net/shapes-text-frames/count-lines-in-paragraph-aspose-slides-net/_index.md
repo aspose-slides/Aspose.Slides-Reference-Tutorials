@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Paragraflardaki Satırları Nasıl Sayabilirim?
 
 ## giriiş
@@ -161,11 +156,3 @@ Daha derine dalmaya hazır mısınız? Bu çözümü bir sonraki projenizde uygu
 - [Ücretsiz Deneme Bilgileri](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

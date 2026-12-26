@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumu HTML5 Formatına Dönüştür
 
 ## Aspose.Slides for .NET kullanarak Sunumu HTML5 Formatına Dönüştürün
@@ -89,11 +83,3 @@ Evet, Aspose.Slides for .NET animasyon ve geçiş içeren sunumların HTML5 form
 ### Aspose.Slides'ın deneme sürümü mevcut mu?
 
 Evet, Aspose.Slides for .NET'in ücretsiz deneme sürümünü şu adresten edinebilirsiniz: [indirme sayfası](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

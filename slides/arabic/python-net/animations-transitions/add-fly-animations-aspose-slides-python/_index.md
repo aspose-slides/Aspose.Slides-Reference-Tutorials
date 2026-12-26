@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة رسوم متحركة متحركة إلى PowerPoint باستخدام Aspose.Slides للغة Python
 
 ## مقدمة
@@ -186,11 +181,3 @@ def save_presentation(presentation):
    - قم بالتحسين عن طريق معالجة الأقسام الأصغر بشكل فردي أو ضبط محتوى الشريحة حسب الحاجة.
 5. **كيف يمكنني أتمتة المهام المتكررة باستخدام Aspose.Slides؟**
    - استخدم نصوص Python لأتمتة المهام الشائعة وتبسيط سير عملك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

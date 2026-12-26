@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Zaman Tabanlı Veri Görselleştirmesi için TimeUnitType Kullanılarak Grafik Eksen Ölçeği Nasıl Ayarlanır
 
 ## giriiş
@@ -154,11 +149,3 @@ Farklı şeyler deneyin `TimeUnitType` Aspose.Slides'ın değerlerini keşfedin 
 - **Ücretsiz Deneme:** [Geçici Lisans](https://purchase.aspose.com/temporary-license/) 
 
 Artık Aspose.Slides for .NET'te TimeUnitType kullanarak grafik eksen ölçeklerini ayarlama konusunda sağlam bir anlayışa sahip olduğunuza göre, bu bilgiyi projelerinize uygulayabilirsiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

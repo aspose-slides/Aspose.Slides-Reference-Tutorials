@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में कस्टम प्रॉम्प्ट टेक्स्ट जोड़ें
 
 ## परिचय
@@ -79,11 +73,3 @@ Aspose.Slides PowerPoint संस्करणों की एक विस्�
 आप प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) Aspose.Slides की सम्पूर्ण विशेषताओं का मूल्यांकन करने के लिए.
 ### क्या Aspose.Slides for Java स्लाइडों में कस्टम एनिमेशन जोड़ने का समर्थन करता है?
 हां, Aspose.Slides स्लाइड एनिमेशन को प्रोग्रामेटिक रूप से प्रबंधित करने के लिए API प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

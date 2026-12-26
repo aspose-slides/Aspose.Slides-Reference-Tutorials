@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint SmartArt संशोधन को स्वचालित करना: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -194,11 +189,3 @@ Aspose.Slides .NET के साथ काम करते समय, इन प
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड का पालन करके, आप Aspose.Slides .NET के साथ अपनी प्रस्तुति प्रबंधन क्षमताओं को बढ़ाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

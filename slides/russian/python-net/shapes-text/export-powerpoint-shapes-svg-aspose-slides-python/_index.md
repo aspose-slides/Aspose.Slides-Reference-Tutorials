@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать фигуры PowerPoint в SVG с помощью Aspose.Slides в Python
 
 ## Введение
@@ -164,11 +159,3 @@ The `write_as_svg` Метод эффективно преобразует фиг
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/python-net/)
 
 Для получения дополнительной помощи присоединяйтесь к [Форум сообщества Aspose](https://forum.aspose.com/c/slides/11) для связи с другими разработчиками. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

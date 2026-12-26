@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中添加视频帧
 
 ## 介绍
@@ -68,11 +62,3 @@ Aspose.Slides 支持多种视频格式，例如 AVI、WMV、MP4 等。请确保�
 是的，您可以根据自己的喜好设置视频帧的播放模式和音量。
 ### 在哪里可以找到有关 Aspose.Slides 的更多支持和资源？
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 寻求帮助、文档和社区支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

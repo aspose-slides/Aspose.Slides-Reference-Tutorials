@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖表中新增自訂誤差線
-
 
 在動態演示的世界中，圖表在以易於理解的方式傳達複雜數據方面發揮關鍵作用。 Aspose.Slides for .NET 讓您能夠將示範遊戲提升到一個新的水平。在本逐步指南中，我們將深入研究使用 Aspose.Slides for .NET 在圖表中新增自訂誤差線的過程。無論您是經驗豐富的開發人員還是新手，本教學都將引導您順利完成整個過程。
 
@@ -136,11 +129,3 @@ Aspose.Slides for .NET 為創建帶有自訂圖表和誤差線的引人入勝的
 現在，是時候運用您新獲得的知識並創建引人入勝、給人留下深刻印象的簡報了。
 
 請記住，使用 Aspose.Slides for .NET，簡報客製化和創新將無所不能。祝您演講愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

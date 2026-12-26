@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides pro Javu: Kompletní průvodce tvorbou prezentací a správou snímků
 
 Vítejte u vašeho komplexního průvodce používáním **Aspose.Slides pro Javu**, výkonná knihovna navržená pro zjednodušení vytváření a manipulace s prezentacemi v aplikacích Java. Pokud jste někdy měli potíže s programovou správou snímků nebo potřebovali robustní řešení pro vylepšení funkcí prezentací, je tento tutoriál vytvořen právě pro vás.
@@ -181,11 +176,3 @@ Jste připraveni posunout správu prezentací na další úroveň? Experimentujt
 - [Bezplatný zkušební přístup](https://releases.aspose.com/slides/java/)
 - [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

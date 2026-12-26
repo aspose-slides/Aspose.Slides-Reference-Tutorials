@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση γραμματοσειρών ρητά στο Java PowerPoint
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ presentation.save(dataDir + "UpdatedFont_out.pptx", SaveFormat.Pptx);
 Όχι, αφού κατεβάσετε και συμπεριλάβετε τη βιβλιοθήκη Aspose.Slides στο έργο σας, μπορείτε να τη χρησιμοποιήσετε εκτός σύνδεσης.
 ### Πού μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα με το Aspose.Slides;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

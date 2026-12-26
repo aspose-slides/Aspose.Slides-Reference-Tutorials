@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de cabeçalhos e rodapés em apresentações Python com Aspose.Slides
 
 ## Introdução
@@ -180,11 +175,3 @@ Experimente outros recursos do Aspose.Slides para personalizar ainda mais suas a
 ## Seção de perguntas frequentes (H2)
 1. **Como defino um texto de rodapé personalizado?**
    - Use o `set_footer_and_child_footers_text` método com o texto desejado como parâmetro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

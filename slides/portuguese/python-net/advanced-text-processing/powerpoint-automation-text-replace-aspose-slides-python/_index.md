@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize a substituição de texto do PowerPoint: encontre e substitua com Aspose.Slides para Python
 
 ## Introdução
@@ -170,11 +165,3 @@ Explore outras funcionalidades do Aspose.Slides, como adicionar elementos multim
 - **Teste gratuito:** [Testes gratuitos do Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licença temporária:** [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Comunidade de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

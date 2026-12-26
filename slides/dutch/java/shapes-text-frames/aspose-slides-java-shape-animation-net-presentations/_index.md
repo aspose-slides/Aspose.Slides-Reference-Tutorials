@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides voor Java onder de knie krijgen: vormen maken en animeren in .NET-presentaties
 
 Welkom bij deze uitgebreide gids waarin we dieper ingaan op de krachtige functies van Aspose.Slides voor Java, met de nadruk op het creëren en animeren van vormen in uw presentaties. Of u nu een zakelijke presentatie voorbereidt of een educatieve diavoorstelling ontwerpt, het beheersen van deze functies kan uw output aanzienlijk verbeteren.
@@ -188,11 +183,3 @@ A5: Sluit je aan bij de [Aspose-forum](https://forum.aspose.com/c/slides/11) Voo
 - **Gratis proefperiode:** [Begin nu](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

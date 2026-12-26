@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์ 3D ใน PowerPoint
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ try {
 แม้ว่า Aspose.Slides จะมีคุณลักษณะการเรนเดอร์ภาพ 3 มิติขั้นสูง แต่การพิจารณาถึงผลกระทบด้านประสิทธิภาพก็ถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อทำงานกับฉากที่ซับซ้อนหรือการนำเสนอขนาดใหญ่
 ### ฉันสามารถค้นหาทรัพยากรเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ใด
 คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับความช่วยเหลือ เอกสาร และการสนับสนุนจากชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k snímkům podle indexu v Javě: Kompletní průvodce pomocí Aspose.Slides
 
 ## Jak v Javě přistupovat ke snímku pomocí indexu pomocí Aspose.Slides
@@ -153,11 +148,3 @@ Prozkoumejte dále experimentováním s dalšími funkcemi Aspose.Slides, jako j
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides pro Javu ještě dnes a využijte sílu programové správy prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

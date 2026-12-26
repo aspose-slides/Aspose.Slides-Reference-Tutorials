@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie das Erstellen von PowerPoint-Folien mit innerem Schattentext mit Aspose.Slides .NET
 ## Einführung
 Visuell ansprechende Präsentationen sind unerlässlich, insbesondere wenn Ihre Folien hervorstechen sollen. Durch das Hinzufügen raffinierter Texteffekte wie Innenschatten können Sie die visuelle Attraktivität Ihrer Folien deutlich steigern. Dieses Tutorial führt Sie durch die Erstellung einer PowerPoint-Folie mit Aspose.Slides für .NET und das Anwenden eines beeindruckenden Innenschatteneffekts auf Ihren Text.
@@ -152,11 +147,3 @@ A4: Absolut. Sie können Folien erstellen und Effekte dynamisch anwenden, was As
 
 **F5: Wie erwerbe ich eine Lizenz für erweiterte Funktionen?**
 A5: Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) um Lizenzierungsoptionen zu erkunden, die Ihren Anforderungen entsprechen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

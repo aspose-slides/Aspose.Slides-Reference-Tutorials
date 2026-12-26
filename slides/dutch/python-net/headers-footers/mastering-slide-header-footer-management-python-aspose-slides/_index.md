@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van header- en footerbeheer in Python-presentaties met Aspose.Slides
 
 ## Invoering
@@ -180,11 +175,3 @@ Experimenteer met andere functies van Aspose.Slides om je presentaties verder te
 ## FAQ-sectie (H2)
 1. **Hoe stel ik een aangepaste voettekst in?**
    - Gebruik de `set_footer_and_child_footers_text` met de gewenste tekst als parameter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

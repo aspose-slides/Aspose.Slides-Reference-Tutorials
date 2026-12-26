@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment manipuler les propriétés de police de PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -163,11 +158,3 @@ Expérimentez différents styles de police et couleurs pour voir ce qui vous con
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Bénéficiez de la puissance d'Aspose.Slides pour .NET pour faire passer vos compétences en matière de présentation au niveau supérieur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

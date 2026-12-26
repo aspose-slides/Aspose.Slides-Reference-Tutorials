@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 访问演示幻灯片中的 OLE 对象框架
-
 
 ## 介绍
 
@@ -107,11 +100,3 @@ Aspose.Slides 支持多种 OLE 对象类型，包括嵌入式文档、电子表�
 在演示文稿领域，利用 OLE 对象框架的强大功能可以将您的内容提升到互动性和吸引力的新高度。Aspose.Slides for .NET 简化了访问和操作 OLE 对象框架的过程，使您能够无缝集成来自其他应用程序的内容并丰富您的演示文稿。通过遵循分步指南并利用提供的代码示例，您将解锁制作动态且引人入胜的幻灯片的无限可能。
 
 使用 Aspose.Slides 释放 OLE 对象框架的潜力，并将您的演示文稿转变为吸引观众注意力的交互式体验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

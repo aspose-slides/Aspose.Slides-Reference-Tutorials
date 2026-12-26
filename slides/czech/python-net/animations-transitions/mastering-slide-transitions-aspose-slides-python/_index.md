@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí typů přechodů mezi snímky s Aspose.Slides pro Python
 
 Vítejte v tomto komplexním průvodci, jak vylepšit vaše prezentace v PowerPointu pomocí Aspose.Slides pro Python! Tento tutoriál vás provede používáním různých přechodů mezi snímky, které jsou ideální pro dynamičtější a poutavější snímky.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Uložit prezentaci
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

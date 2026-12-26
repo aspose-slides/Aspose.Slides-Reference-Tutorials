@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มจุดแสดงภาพใน Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -221,11 +216,3 @@ Aspose.Slides รองรับรูปแบบต่างๆ รวมถ�
 - **เอกสารประกอบ:** [อ้างอิง Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด:** [ข่าวล่าสุด](https://releases.aspose.com/slides/java/)
 - **ซื้อ:** ซื้อลิขสิทธิ์เต็ม [ที่นี่](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diák elérése index alapján Java-ban: Teljes útmutató az Aspose.Slides használatával
 
 ## Hogyan lehet index alapján diát elérni Java-ban az Aspose.Slides használatával
@@ -153,11 +148,3 @@ Fedezz fel többet más Aspose.Slides funkciókkal kísérletezve, mint példáu
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásra még ma az Aspose.Slides Java verziójával, és használd ki a programozott prezentációkezelés erejét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

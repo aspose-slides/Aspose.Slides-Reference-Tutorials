@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Tablolar Nasıl Oluşturulur
 
 ## giriiş
@@ -171,11 +166,3 @@ Tebrikler! Artık Aspose.Slides for .NET kullanarak PowerPoint'te tabloları nas
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET'te ustalaşma yolculuğunuza başlayın ve sunumlarınızı bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

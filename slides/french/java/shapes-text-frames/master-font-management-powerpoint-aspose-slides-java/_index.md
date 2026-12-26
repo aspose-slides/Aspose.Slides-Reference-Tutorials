@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des polices dans PowerPoint avec Aspose.Slides Java
 
 Une gestion efficace des polices est essentielle pour créer des présentations cohérentes et professionnelles, notamment pour une uniformité de l'affichage de vos documents sur différentes plateformes et appareils. Ce tutoriel explique en détail comment charger, afficher et intégrer des polices dans une présentation PowerPoint avec Aspose.Slides pour Java.
@@ -180,11 +175,3 @@ En suivant ce guide, vous avez appris à exploiter Aspose.Slides Java pour gére
    - La taille des fichiers peut augmenter, donc intégrez uniquement les caractères et les polices nécessaires.
 5. **Est-il possible d’automatiser la gestion des polices sur plusieurs présentations ?**
    - Oui, en intégrant ce code dans des scripts ou des applications de traitement par lots.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

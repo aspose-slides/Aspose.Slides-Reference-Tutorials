@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Normál nézet állapotának elsajátítása prezentációkban az Aspose.Slides for Python használatával
 ## Bevezetés
 prezentációs nézetek hatékony kezelése kulcsfontosságú a felhasználói elköteleződés fokozása és a munkafolyamatok egyszerűsítése érdekében. Ez az oktatóanyag bemutatja, hogyan szabható testre a normál nézet beállításai az Aspose.Slides Pythonhoz való használatával, megkönnyítve a vízszintes és függőleges sávállapotok beállítását, a felső visszaállítási tulajdonságok konfigurálását és a körvonal ikon láthatóságának kezelését.
@@ -119,11 +114,3 @@ Következő lépésként fontold meg más Aspose.Slides funkciókkal való kís�
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

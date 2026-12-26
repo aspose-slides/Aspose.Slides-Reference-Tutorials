@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fotolijsten toevoegen en opmaken in PowerPoint met behulp van de Aspose.Slides Python-bibliotheek
 
 ## Invoering
@@ -196,11 +191,3 @@ Gefeliciteerd met het beheersen van de kunst van het toevoegen en opmaken van fo
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/slides/python-net/).
 - **Aankoop**: Overweeg de aanschaf van een licentie voor uitgebreid gebruik op [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Probeer Aspose.Slides uit met een gratis proefversie of tijdelijke licentie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Manipulation and Presentation Saving with Aspose.Slides Java
 
 ## Introduction
@@ -218,11 +213,3 @@ For further exploration:
 - **Free Trial:** Try out features with a free trial at [Aspose Releases](https://releases.aspose.com/slides/java/).
 - **Temporary License:** Get an extended test version from [Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support Forum:** Join the discussion on Aspose's [support forum](https://forum.aspose.com/) for any queries.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

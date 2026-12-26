@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Zellrändern zu Tabellen in Java PowerPoint
 
 ## Einführung
@@ -104,11 +98,3 @@ Absolut! Sie können mit Aspose.Slides Bilder in Tabellenzellen einfügen.
 Ja, Sie können den Vorgang automatisieren, indem Sie die Folien durchlaufen und die Tabellenerstellungslogik auf jede Folie anwenden.
 ### Welche Dateiformate unterstützt Aspose.Slides?
 Aspose.Slides unterstützt verschiedene Formate, darunter PPT, PPTX, PDF und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

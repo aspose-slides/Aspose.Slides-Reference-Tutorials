@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงและบันทึกภาพในงานนำเสนอโดยใช้ Aspose.Slides Java
 
 ในโลกดิจิทัลทุกวันนี้ การจัดการเนื้อหาการนำเสนออย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการถ่ายทอดข้อมูลอย่างชัดเจนและมีประสิทธิภาพ บทช่วยสอนนี้ให้คำแนะนำที่ครอบคลุมเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java เพื่อเข้าถึง บันทึก และปรับแต่งรูปภาพจากการนำเสนอ
@@ -177,11 +172,3 @@ image.save(outputPath, ImageFormat.Jpeg, qualityLevel);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

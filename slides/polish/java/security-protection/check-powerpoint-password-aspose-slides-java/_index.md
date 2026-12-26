@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Weryfikacja haseł do programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -182,11 +177,3 @@ Gotowy do wdrożenia? Zanurz się w kodzie i zobacz go w akcji!
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy masz już wiedzę i zasoby, spróbuj wdrożyć to rozwiązanie w swoich projektach Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

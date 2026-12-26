@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint のテキストから直角座標を抽出する方法
 
 ## 導入
@@ -179,11 +174,3 @@ def get_paragraph_coordinates(shape):
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/slides/python-net/).
 - **購入と無料トライアル**より多くのリソースにアクセスするには [Aspose 購入](https://purchase.aspose.com/buy) または無料トライアルをご利用ください [Aspose ダウンロード](https://releases。aspose.com/slides/python-net/).
 - **サポート**コミュニティに参加してサポートを受ける [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

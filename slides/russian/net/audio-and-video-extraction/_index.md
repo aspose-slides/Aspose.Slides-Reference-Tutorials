@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение аудио и видео
-
 
 ## Введение:
 
@@ -39,11 +32,3 @@
 Узнайте, как извлекать аудио из временных шкал PowerPoint с помощью Aspose.Slides для .NET. Пошаговое руководство с примерами кода.
 ### [Извлечь видео из слайда](./extract-video/)
 Мастер извлечения видео из слайдов PowerPoint с помощью Aspose.Slides для .NET. Следуйте нашему руководству с примерами кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

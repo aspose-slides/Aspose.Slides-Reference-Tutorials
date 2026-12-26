@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκμάθηση ενσωμάτωσης καρέ βίντεο με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 Ναι, μπορείτε να ενσωματώσετε πολλά βίντεο προσθέτοντας επιπλέον καρέ βίντεο σε μια διαφάνεια.
 ### Πού μπορώ να βρω υποστήριξη για ερωτήματα που σχετίζονται με το Aspose.Slides;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και συζήτηση από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

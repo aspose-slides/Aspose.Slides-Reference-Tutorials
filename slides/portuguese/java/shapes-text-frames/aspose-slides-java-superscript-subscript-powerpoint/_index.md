@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando texto sobrescrito e subscrito no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -219,12 +214,3 @@ Pronto para levar suas apresentações para o próximo nível? Comece a implemen
 ## Recursos adicionais
 - [Documentação do Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Guia de configuração do ambiente de desenvolvimento Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

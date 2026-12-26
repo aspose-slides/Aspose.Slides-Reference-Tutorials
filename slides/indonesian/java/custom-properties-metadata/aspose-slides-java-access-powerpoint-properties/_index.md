@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengakses Properti PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan solusi ini pada proyek Anda 
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides Java untuk kebutuhan manajemen presentasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

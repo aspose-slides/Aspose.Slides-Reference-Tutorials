@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer Inner Shadow dans les présentations PowerPoint Java
 
 ## Introduction
@@ -102,11 +96,3 @@ Vous pouvez ajouter différentes formes en utilisant le `addAutoShape` méthode 
 Oui, vous pouvez personnaliser divers paramètres de l'effet d'ombre, tels que le rayon de flou, la direction, la distance et la couleur, en fonction de vos besoins.
 ### Où puis-je trouver une documentation plus détaillée ?
 Vous pouvez vous référer à la [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des informations détaillées et des exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie dynamicznych wykresów radarowych programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -222,11 +217,3 @@ A5: Ten [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) jest gotow
 - **Wsparcie**: [Uzyskaj pomoc na forum](https://forum.aspose.com/c/slides/11)
 
 Poznaj Aspose.Slides dla platformy .NET i uatrakcyjnij swoje prezentacje, dodając niesamowite wykresy Radar i nie tylko!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

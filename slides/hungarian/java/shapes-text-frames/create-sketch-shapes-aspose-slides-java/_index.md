@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre vázlatstílusokat PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -200,11 +195,3 @@ Gratulálunk! Megtanultad, hogyan hozhatsz létre vázlatszerű alakzatokat Powe
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlás**: Vásároljon licencet kereskedelmi használatra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

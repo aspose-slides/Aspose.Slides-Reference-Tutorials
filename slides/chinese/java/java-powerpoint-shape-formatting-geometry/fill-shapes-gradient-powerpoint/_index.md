@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中使用渐变填充形状
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose.Slides for Java 是一个强大的 API，用于以编程方式创建和�
 如需支持，请访问 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
 ### 在哪里可以下载最新版本的 Aspose.Slides for Java？
 您可以从 [Aspose.Slides下载页面](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Data Biner Tertanam dari File PPTX Menggunakan Aspose.Slides .NET | Panduan Langkah demi Langkah
 ## Perkenalan
 Apakah Anda ingin merapikan presentasi PowerPoint dengan menghapus data biner tertanam yang tidak diperlukan? Apakah tujuan Anda adalah mengoptimalkan ukuran file atau menyiapkan presentasi untuk didistribusikan, tugas ini dapat disederhanakan dengan alat yang tepat. Dalam panduan ini, kami akan menunjukkan cara meningkatkan alur kerja Anda menggunakan Aspose.Slides .NET—pustaka canggih yang dirancang untuk memanipulasi file PowerPoint di lingkungan .NET.
@@ -167,11 +162,3 @@ J: Uji coba gratis menawarkan fungsionalitas terbatas dan mungkin menyertakan ta
 
 **T: Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan sistem atau platform lain?**
 A: Gunakan API-nya untuk terhubung dengan layanan web, basis data, atau solusi penyimpanan cloud untuk alur kerja pemrosesan dokumen otomatis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

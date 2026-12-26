@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση γραμματοσειρών σε Java PowerPoint
 
 ## Εισαγωγή
@@ -98,11 +92,3 @@ if (pres != null) pres.dispose();
 
 ### Είναι διαθέσιμη τεχνική υποστήριξη για τους χρήστες του Aspose.Slides;
 Ναι, η Aspose προσφέρει ολοκληρωμένη τεχνική υποστήριξη για την Aspose. Παρακολουθεί τους χρήστες μέσω των ειδικών φόρουμ της, παρέχοντας βοήθεια και καθοδήγηση για την εφαρμογή και την αντιμετώπιση προβλημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

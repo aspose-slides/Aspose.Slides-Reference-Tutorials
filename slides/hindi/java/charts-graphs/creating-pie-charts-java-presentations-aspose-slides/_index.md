@@ -75,11 +75,6 @@ url: /hi/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा प्रस्तुतियों में पाई चार्ट कैसे बनाएं
 
 ## परिचय
@@ -256,12 +251,3 @@ A: Aspose.Slides को डेटा स्रोत (जैसे SQL क्व
 - [Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में चार्ट जोड़ना और कॉन्फ़िगर करना](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides का उपयोग करके जावा प्रस्तुतियों में चार्ट बनाना और कस्टमाइज़ करना](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Aspose.Slides Java के साथ प्रस्तुतियों को बनाना और कॉन्फ़िगर करना: चरण‑दर‑चरण गाइड](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

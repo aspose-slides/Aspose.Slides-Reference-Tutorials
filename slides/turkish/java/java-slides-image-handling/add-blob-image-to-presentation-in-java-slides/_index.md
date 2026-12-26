@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Sunuma Blob Görüntüsü Ekleme
-
 
 ## Java Slaytlarında Sunuya Blob Görüntüsü Eklemeye Giriş
 
@@ -141,11 +134,3 @@ Eklenen Blob görüntüsünün konumunu ve boyutunu, parametreleri değiştirere
 ### Aspose.Slides gelişmiş PowerPoint otomasyon görevleri için uygun mudur?
 
 Kesinlikle! Aspose.Slides, slayt oluşturma, değiştirme ve veri çıkarma gibi gelişmiş PowerPoint otomasyonu yetenekleri sunar. PowerPoint ile ilgili görevlerinizi kolaylaştırmak için güçlü bir araçtır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

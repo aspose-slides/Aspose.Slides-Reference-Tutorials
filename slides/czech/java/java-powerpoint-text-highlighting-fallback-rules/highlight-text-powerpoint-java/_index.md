@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvýraznění textu v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -70,11 +64,3 @@ Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-l
 Aspose.Slides pro Javu podporuje ukládání prezentací v různých formátech, včetně PPTX, PPT, PDF a dalších.
 ### Je Aspose.Slides pro Javu kompatibilní s vývojářskou sadou Java SE?
 Ano, Aspose.Slides pro Javu je kompatibilní s vývojářskou sadou Java SE.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

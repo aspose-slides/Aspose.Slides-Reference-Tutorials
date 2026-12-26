@@ -66,11 +66,6 @@ url: /ar/java/charts-graphs/add-charts-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # aspose slides maven dependency: إضافة وتكوين المخططات في العروض التقديمية باستخدام Aspose.Slides للـ Java
 
 ## المقدمة
@@ -276,11 +271,3 @@ pres.save(outputDir + "/resultchart.pptx", SaveFormat.Pptx);
 - [كيفية إنشاء وتكوين العروض التقديمية باستخدام Aspose.Slides Java: دليل خطوة بخطوة](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
 - [إنشاء PPTX باستخدام Java و Aspose.Slides Maven – دليل الأتمتة](/slides/java/batch-processing/aspose-slides-java-automate-presentation-management/)
 - [كيفية إنشاء مخطط في Java باستخدام Aspose.Slides: دليل شامل](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

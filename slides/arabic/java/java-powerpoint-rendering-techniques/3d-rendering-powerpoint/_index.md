@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العرض ثلاثي الأبعاد في PowerPoint
 
 ## مقدمة
@@ -80,11 +74,3 @@ try {
 على الرغم من أن Aspose.Slides يوفر ميزات عرض ثلاثية الأبعاد متقدمة، فمن الضروري مراعاة التأثيرات على الأداء، خاصة عند العمل مع مشاهد معقدة أو عروض تقديمية كبيرة.
 ### أين يمكنني العثور على موارد ودعم إضافي لـ Aspose.Slides؟
 يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على المساعدة والتوثيق ودعم المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

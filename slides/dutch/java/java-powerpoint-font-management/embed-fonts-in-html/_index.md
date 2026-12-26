@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen in HTML insluiten met Aspose.Slides voor Java
 
 ## Invoering
@@ -66,11 +60,3 @@ Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.
 kunt de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor community-ondersteuning of neem contact op met Aspose-ondersteuning voor professionele hulp.
 ### Kan ik een tijdelijke licentie voor Aspose.Slides voor Java kopen?
 Ja, u kunt een tijdelijke licentie verkrijgen bij de [aankooppagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

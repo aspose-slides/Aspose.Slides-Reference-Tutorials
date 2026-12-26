@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Slide melalui Referensi
-
 
 Sebagai penulis SEO yang ahli, saya di sini untuk memberi Anda panduan lengkap tentang penggunaan Aspose.Slides for .NET untuk menghapus slide dari presentasi PowerPoint. Dalam tutorial langkah demi langkah ini, kami akan membagi proses menjadi beberapa langkah yang mudah dikelola, memastikan bahwa Anda dapat mengikutinya dengan mudah. Jadi, mari kita mulai!
 
@@ -109,11 +102,3 @@ Jika Anda mengalami masalah atau memiliki pertanyaan, Anda dapat mencari bantuan
 
 ### Bisakah saya membatalkan penghapusan slide menggunakan Aspose.Slides untuk .NET?
 Setelah slide dihapus, slide tersebut tidak dapat dibatalkan dengan mudah. Sebaiknya Anda menyimpan cadangan presentasi Anda sebelum melakukan perubahan tersebut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

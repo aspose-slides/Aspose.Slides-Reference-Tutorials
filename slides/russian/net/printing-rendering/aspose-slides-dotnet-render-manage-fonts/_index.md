@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как использовать Aspose.Slides для .NET для визуализации и управления слайдами PowerPoint
 
 ## Введение
@@ -175,11 +170,3 @@ foreach (IFontData fontData in embeddedFonts)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь экспериментировать и интегрировать эти решения в свои проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

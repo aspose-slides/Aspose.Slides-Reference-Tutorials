@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides للغة Python: تعديل عناصر تحكم ActiveX في PowerPoint
 
 في ظلّ المشهد الرقمي المتغيّر اليوم، يُعدّ تخصيص عروض مايكروسوفت باوربوينت التقديمية أمرًا أساسيًا لإنشاء محتوى جذاب. سواء كنت تُطوّر وحدات تدريبية تفاعلية أو تُحسّن عروضك التقديمية التجارية بإمكانيات إدخال المستخدم، فإن تعديل عناصر تحكم ActiveX في PowerPoint يُحسّن أداء عرضك التقديمي بشكل ملحوظ. يستكشف هذا البرنامج التعليمي استخدام Aspose.Slides في بايثون لتغيير نص مربع النص وتسميات الأزرار، واستبدال الصور، وإعادة وضع عناصر تحكم ActiveX، أو إزالتها من الشرائح.
@@ -191,11 +186,3 @@ def move_active_x_controls_and_save():
 - "Aspose.Slides لـ Python"
 - "تغيير نص مربع النص في PowerPoint"
 - "استبدال الصور في عناصر تحكم ActiveX"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

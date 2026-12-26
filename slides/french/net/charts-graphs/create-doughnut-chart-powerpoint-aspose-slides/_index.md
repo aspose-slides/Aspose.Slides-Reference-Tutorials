@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique en anneau dans PowerPoint avec Aspose.Slides pour .NET
 Créer des graphiques attrayants est essentiel pour une présentation efficace des données. Les graphiques en anneau sont parfaits pour illustrer les parties d'un tout, ce qui les rend parfaits pour la visualisation de données en pourcentage. Ce tutoriel vous guidera dans la création d'un graphique en anneau dynamique dans PowerPoint grâce à la puissante bibliothèque Aspose.Slides pour .NET.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Conclusion
 En suivant ce guide, vous avez appris à créer un graphique en anneau dynamique dans PowerPoint avec Aspose.Slides pour .NET. Cette puissante bibliothèque offre une personnalisation complète, vous permettant d'adapter précisément vos graphiques à vos besoins de présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint SmartArt Küçük Resimleri Oluşturma İşlemini Otomatikleştirin
 
 ## giriiş
@@ -162,11 +157,3 @@ PowerPoint otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısın�
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 PowerPoint sunumlarınızı bugünden itibaren otomatikleştirmeye başlayın ve Aspose.Slides for .NET'in tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java投影片圖表元素
-
 
 您準備好將您的演講技巧提升到一個新的水平了嗎？使用 Aspose.Slides for Java 深入了解 Java 投影片中的動態圖表世界。在本綜合指南中，我們將引導您了解掌握圖表元素和使您的簡報真正脫穎而出所需的一切知識。
 
@@ -66,11 +59,3 @@ Aspose.Slides for Java 是一個強大的 API，可協助開發人員和簡報�
 使用 Aspose.Slides for Java 在 PowerPoint 簡報中建立令人驚嘆的地圖圖表。為 Java 開發人員提供逐步指南和原始程式碼。
 ### [Java 投影片中的旭日圖](./sunburst-chart-java-slides/)
 使用 Aspose.Slides 在 Java Slides 中建立令人驚嘆的旭日圖。學習逐步建立圖表和資料處理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

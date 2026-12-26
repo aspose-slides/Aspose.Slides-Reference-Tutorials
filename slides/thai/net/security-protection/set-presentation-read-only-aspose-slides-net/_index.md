@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตั้งค่าการนำเสนอให้เป็นโหมดอ่านอย่างเดียวโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -142,11 +137,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เมื่อเข้าใจขั้นตอนและทรัพยากรเหล่านี้แล้ว คุณก็พร้อมที่จะจัดการความปลอดภัยในการนำเสนออย่างมีประสิทธิภาพด้วย Aspose.Slides สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

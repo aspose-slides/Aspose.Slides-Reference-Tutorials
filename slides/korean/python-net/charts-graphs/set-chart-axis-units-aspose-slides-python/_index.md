@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 축 단위를 설정하는 방법
 
 ## 소개
@@ -142,11 +137,3 @@ Aspose.Slides를 사용하여 차트 축 표시 단위를 설정하면 PowerPoin
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides를 활용하면 사용자 지정 차트 축 단위를 사용하여 PowerPoint 프레젠테이션을 더욱 풍성하게 만들 수 있으며, 데이터의 접근성과 전문성을 모두 확보할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

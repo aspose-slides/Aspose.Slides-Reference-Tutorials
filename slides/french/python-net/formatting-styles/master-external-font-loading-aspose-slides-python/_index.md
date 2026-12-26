@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chargement de polices externes dans des présentations Python avec Aspose.Slides
 
 Personnaliser les polices peut considérablement améliorer l'impact visuel de vos présentations. Ce guide complet vous apprendra à charger des polices externes avec Aspose.Slides pour Python, garantissant ainsi des diapositives à la fois professionnelles et uniques.
@@ -141,11 +136,3 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous serez en mesure d'améliorer vos présentations avec des polices personnalisées et d'exploiter tout le potentiel d'Aspose.Slides pour Python. Essayez-le et découvrez comment il transforme vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

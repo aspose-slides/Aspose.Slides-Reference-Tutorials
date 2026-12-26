@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 刪除 PowerPoint 表格中的行或列
 
 ## 介紹
@@ -82,11 +76,3 @@ Aspose.Slides 為建立、修改和轉換 PowerPoint 簡報提供全面支持，
 是的，Aspose.Slides 憑藉其強大的功能和效能，被廣泛用於企業環境中的 PowerPoint 任務自動化。
 ### 我可以在購買之前試用 Aspose.Slides 嗎？
 是的，您可以從下載 Aspose.Slides 的免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

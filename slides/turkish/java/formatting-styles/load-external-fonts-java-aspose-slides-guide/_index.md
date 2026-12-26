@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java'da Harici Yazı Tipleri Nasıl Yüklenir: Adım Adım Kılavuz
 
 ## giriiş
@@ -177,11 +172,3 @@ Yazı tipleri gibi harici kaynaklarla çalışırken şunları göz önünde bul
 
 ## Çözüm
 Artık Aspose.Slides for Java'ya harici yazı tiplerini nasıl yükleyeceğinizi öğrendiniz ve sunumlarınızın görsel çekiciliğini artırdınız. Bu adımları izleyerek, özel yazı tiplerini sorunsuz bir şekilde entegre edebilir ve belgelerinize profesyonel bir dokunuş katabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

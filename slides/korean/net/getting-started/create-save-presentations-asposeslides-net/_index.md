@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 프레젠테이션을 만들고 저장하는 방법
 
 ## 소개
@@ -148,11 +143,3 @@ A: 해결책을 찾으려면 설명서와 커뮤니티 포럼을 확인하거나
 - **라이센스 구매:** 프로덕션 사용을 위한 라이센스를 구매하세요 [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판을 사용해 보세요:** 무료 체험판을 통해 기능을 평가해보세요. [Aspose 시험](https://releases.aspose.com/slides/net/).
 - **임시 면허:** 임시 면허를 요청하세요 [임시 라이센스를 Aspose합니다](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

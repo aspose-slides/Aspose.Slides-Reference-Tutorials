@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozás-manipuláció az Aspose.Slides-ben
-
 
 A hiperhivatkozások elengedhetetlen elemek a prezentációkban, mivel kényelmes módot biztosítanak a diák közötti navigálásra vagy a külső források elérésére. Az Aspose.Slides for .NET hatékony funkciókat kínál a hiperhivatkozások hozzáadásához és eltávolításához a prezentációs diákon. Ebben az oktatóanyagban végigvezetünk a hiperhivatkozások manipulálásának folyamatán az Aspose.Slides for .NET segítségével. Szó lesz arról, hogyan adhatunk hozzá hiperhivatkozásokat egy diákhoz, és hogyan távolíthatunk el hiperhivatkozásokat egy diákról. Akkor vágjunk bele!
 
@@ -129,11 +122,3 @@ Részletes dokumentációért és közösségi támogatásért látogassa meg a 
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?
 Ha ideiglenes licencre van szüksége az Aspose.Slides-hez, szerezhet egyet. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

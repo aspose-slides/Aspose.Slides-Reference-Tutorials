@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε μορφοποίηση κειμένου μέσα σε μια γραμμή πίνακα PowerPoint χρησιμοποιώντας το Aspose.Slides Python
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ table.save(output_presentation, slides.export.SaveFormat.PPTX)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ανεβάστε αυτούς τους πόρους στο επόμενο επίπεδο και ξεκινήστε να δημιουργείτε εκπληκτικές παρουσιάσεις με ευκολία!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt- en diagramtutorials voor Aspose.Slides Python
 
 Leer hoe u visuele diagrammen kunt maken met onze gedetailleerde Aspose.Slides SmartArt-tutorials voor Python. Deze stapsgewijze handleidingen laten zien hoe u verschillende SmartArt-typen kunt genereren, diagramelementen kunt aanpassen, organigrammen kunt implementeren en procesvisualisaties programmatisch kunt maken. Elke tutorial bevat complete Python-codevoorbeelden voor het werken met deze krachtige PowerPoint-functies, waarmee u presentaties kunt maken die complexe relaties en hiërarchische informatie effectief communiceren via visuele diagrammen.
@@ -86,11 +81,3 @@ Leer hoe u SmartArt-knooppunttekst in PowerPoint-presentaties kunt wijzigen met 
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

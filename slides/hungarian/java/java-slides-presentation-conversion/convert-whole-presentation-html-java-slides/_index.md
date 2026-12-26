@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teljes prezentáció konvertálása HTML-be Java diákban
-
 
 ## Bevezetés a teljes prezentáció HTML-be konvertálásához Java diákban
 
@@ -125,11 +118,3 @@ Igen, az Aspose.Slides Java-hoz különféle kimeneti formátumokat támogat, be
 ### Konvertálhatok adott diákat a teljes prezentáció helyett?
 
 Igen, konvertálhatsz bizonyos diákat úgy, hogy a prezentáció mentése előtt kijelölöd őket a kódban. Így szabályozhatod, hogy mely diák konvertálódjanak HTML-be.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

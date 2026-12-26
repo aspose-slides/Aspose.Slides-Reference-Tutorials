@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fyll former med bild i PowerPoint
 
 ## Introduktion
@@ -88,11 +82,3 @@ Du kan ändra storlek på bilden inom formen genom att justera formens dimension
 Aspose.Slides för Java stöder ett brett utbud av bildformat, inklusive JPEG, PNG, GIF, BMP och TIFF, bland andra.
 ### Kan jag tillämpa effekter på de fyllda formerna?
 Ja, Aspose.Slides för Java tillhandahåller omfattande API:er för att tillämpa olika effekter, såsom skuggor, reflektioner och 3D-rotationer, på fyllda former.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

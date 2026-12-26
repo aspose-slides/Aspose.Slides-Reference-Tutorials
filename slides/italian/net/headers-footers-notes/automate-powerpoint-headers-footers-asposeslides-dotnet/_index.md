@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza intestazioni e piè di pagina di PowerPoint con Aspose.Slides per .NET
 ## Gestione di intestazioni, piè di pagina, numeri di diapositiva e segnaposto data e ora nelle diapositive di PowerPoint con Aspose.Slides per .NET
 ### Introduzione
@@ -129,11 +124,3 @@ Sentiti libero di implementare queste tecniche nel tuo prossimo progetto!
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/slides/net/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

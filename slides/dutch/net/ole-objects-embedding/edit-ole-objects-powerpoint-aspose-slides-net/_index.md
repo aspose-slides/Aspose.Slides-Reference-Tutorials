@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE-objecten bewerken in PowerPoint met Aspose.Slides .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -200,11 +195,3 @@ Volgende stappen kunnen bestaan uit het verkennen van geavanceerdere functies va
 - [Aspose-documentatie](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides .NET downloaden](https://downloads.aspose.com/slides/net)
 - [Gemeenschapsforum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

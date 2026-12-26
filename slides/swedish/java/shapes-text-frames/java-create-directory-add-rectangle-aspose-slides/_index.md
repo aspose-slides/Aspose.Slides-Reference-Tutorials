@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar Java: Skapa en katalog och lägg till en rektangelform med Aspose.Slides
 
 ## Introduktion
@@ -195,11 +190,3 @@ Redo att testa det? Läs mer i dokumentationen på [Aspose-dokumentation](https:
 - **Köplicens:** [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Kom igång med gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens:** [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

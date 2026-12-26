@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 레이아웃 형식 액세스
-
 
 ## Java Slides의 Access 레이아웃 형식 소개
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // 레이아웃 슬라이드
 ```
 
 그런 다음 다음을 사용할 수 있습니다. `IFillFormat` 그리고 `ILineFormat` 이전 답변에서 보여준 것과 같은 방법을 사용하여 도형의 채우기와 선 서식을 수정합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

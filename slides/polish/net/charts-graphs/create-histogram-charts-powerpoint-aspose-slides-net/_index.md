@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wykresów histogramu w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 ## Wstęp
 Tworzenie wizualnych reprezentacji danych jest niezbędne w prezentacjach, a histogramy są doskonałymi narzędziami do wyświetlania rozkładów częstotliwości. Ręczne tworzenie tych wykresów w programie PowerPoint może być czasochłonne. Ten samouczek wykorzystuje **Aspose.Slides dla .NET**, potężna biblioteka, która automatyzuje tworzenie wykresów histogramów w prezentacjach PowerPoint. Integrując Aspose.Slides ze swoim przepływem pracy, zaoszczędzisz czas i poprawisz jakość prezentacji.
@@ -129,11 +124,3 @@ Dołącz do [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) zadawa
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny za pośrednictwem [strona wydań](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzoną ocenę za pośrednictwem tego [połączyć](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**:Współpracuj z innymi programistami na [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

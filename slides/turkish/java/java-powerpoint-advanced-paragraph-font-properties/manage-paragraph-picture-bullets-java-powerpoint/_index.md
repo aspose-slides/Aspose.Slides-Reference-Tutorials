@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Paragraf Resim Madde İşaretlerini Yönetin
 
 ## giriiş
@@ -112,11 +106,3 @@ Aspose.Slides for Java'nın tam işlevselliği için bir lisansa ihtiyacı vard�
 Evet, her paragrafı ayrı ayrı oluşturup yapılandırarak tek bir Otomatik Şekle farklı madde işareti stillerine sahip birden fazla paragraf ekleyebilirsiniz.
 ### Daha fazla örnek ve desteği nerede bulabilirim?
 Daha fazla örnek için buraya bakabilirsiniz. [belgeleme](https://reference.aspose.com/slides/java/) ve Aspose topluluğundan destek alın [forumlar](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

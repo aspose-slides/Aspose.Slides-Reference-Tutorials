@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides में बबल चार्ट स्केलिंग में महारत हासिल करना
 
 ## परिचय
@@ -163,11 +158,3 @@ Aspose.Slides के साथ काम करते समय, निम्न
 - **लाइसेंस खरीदें:** [अभी खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** [शुरू हो जाओ](https://releases.aspose.com/slides/net/) और [अस्थायी लाइसेंसिंग](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

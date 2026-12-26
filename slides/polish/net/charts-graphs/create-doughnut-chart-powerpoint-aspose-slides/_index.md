@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć wykres pierścieniowy w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 Tworzenie wizualnie angażujących wykresów jest niezbędne do skutecznej prezentacji danych. Wykresy pierścieniowe są idealne do ilustrowania części całości, co czyni je idealnymi do wizualizacji danych opartych na procentach. Ten samouczek przeprowadzi Cię przez proces tworzenia dynamicznego wykresu pierścieniowego w programie PowerPoint przy użyciu potężnej biblioteki Aspose.Slides for .NET.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Wniosek
 Dzięki temu przewodnikowi nauczyłeś się, jak utworzyć dynamiczny wykres pierścieniowy w programie PowerPoint przy użyciu Aspose.Slides dla .NET. Ta potężna biblioteka umożliwia szeroką personalizację, dzięki czemu możesz dostosować wykresy dokładnie do potrzeb prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

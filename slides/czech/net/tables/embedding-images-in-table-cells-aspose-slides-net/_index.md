@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit obrázky do buněk tabulky PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -192,11 +187,3 @@ A: I když je Aspose.Slides výkonný nástroj, při práci s obrázky ve vysok�
 - **Bezplatná zkušební verze**: [Získejte bezplatnou zkušební verzi Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**V případě jakýchkoli dotazů nebo problémů navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติแบบอักษรใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ pres.save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
 ### ฉันสามารถหาการสนับสนุนและทรัพยากรเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ใด
 คุณสามารถเยี่ยมชมฟอรั่ม Aspose.Slides ได้ [ที่นี่](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการจัดทำเอกสาร [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

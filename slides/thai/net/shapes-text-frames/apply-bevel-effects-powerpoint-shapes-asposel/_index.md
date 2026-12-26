@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วย Aspose.Slides .NET: การใช้เอฟเฟกต์เอียงกับรูปร่าง
 
 ## การแนะนำ
@@ -185,12 +180,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีที่ [การทดลอง Aspose](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวจาก [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มการสนับสนุน:** เยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení šířky mezery v Javě Slides
-
 
 ## Úvod do nastavení šířky mezery v Aspose.Slides pro Javu
 
@@ -166,11 +159,3 @@ Ano, Aspose.Slides pro Javu nabízí rozsáhlé možnosti pro přizpůsobení gr
 ### Kde najdu další zdroje a dokumentaci?
 
 Komplexní dokumentaci a další zdroje k Aspose.Slides pro Javu naleznete na [Webové stránky Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

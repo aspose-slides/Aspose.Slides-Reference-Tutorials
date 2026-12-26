@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint フォントを圧縮し、ファイルサイズを小さくする
 
 ## 導入
@@ -167,11 +162,3 @@ pres.save(outPath, SaveFormat.Pptx);
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このソリューションを独自のプレゼンテーションに実装する準備はできましたか? Aspose.Slides for Java を詳しく調べて、自動フォント圧縮の可能性を最大限に探ってみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez de superbes graphiques à bulles dynamiques dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -171,11 +166,3 @@ Prêt à aller plus loin ? Explorez d'autres types de graphiques ou personnalis
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce guide, vous êtes désormais équipé pour créer des graphiques à bulles dynamiques et percutants qui optimiseront vos présentations de données. Bon travail graphique !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ Aspose.Slides في بايثون: إنشاء مخططات مصنفات خارجية في PowerPoint
 
 ## مقدمة
@@ -186,11 +181,3 @@ def create_presentation_with_external_chart():
 
 5. **كيف يمكنني الحصول على ترخيص مؤقت للوصول إلى الميزات الكاملة؟**
    - يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) لطلب واحد، مما يوفر وقتًا إضافيًا لتقييم قدرات المنتج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

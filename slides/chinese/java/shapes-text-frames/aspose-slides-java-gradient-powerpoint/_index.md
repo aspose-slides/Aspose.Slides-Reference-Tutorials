@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：在 PowerPoint 幻灯片中创建令人惊叹的渐变背景
 
 ## 介绍
@@ -176,11 +171,3 @@ if (pres != null) pres.dispose();
 - **临时执照：** https://purchase.aspose.com/temporary-license/
 
 希望本教程能帮助您创建更具吸引力、更专业的演示文稿。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter largura e altura da área do gráfico em slides Java
-
 
 ## Introdução
 
@@ -117,12 +110,3 @@ Sim, o Aspose.Slides para Java é uma biblioteca poderosa para automatizar taref
 ### Como posso aprender mais sobre o Aspose.Slides para Java?
 
 Você pode encontrar ampla documentação e exemplos na página de documentação do Aspose.Slides para Java [aqui](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

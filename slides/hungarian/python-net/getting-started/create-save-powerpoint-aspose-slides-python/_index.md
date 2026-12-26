@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint létrehozása és mentése az Aspose.Slides segítségével Pythonban
 
 ## Aspose.Slides elsajátítása Pythonban: PowerPoint prezentációk létrehozása és mentése közvetlenül egy adatfolyamba
@@ -162,11 +157,3 @@ Javasoljuk, hogy próbálja ki az ebben az útmutatóban tárgyalt megvalósít�
 - **Letöltés**: [Szerezd meg az Aspose.Slides-t Pythonhoz](https://releases.aspose.com/slides/python-net/)
 - **Vásárlás és ingyenes próbaverzió**: [Szerezd meg a licenced](https://purchase.aspose.com/buy) és kezdj egy [ingyenes próba](https://releases.aspose.com/slides/python-net/).
 - **Támogatás**További segítségért csatlakozzon a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

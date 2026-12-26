@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Slaytlardaki Madde İşaretlerini Aspose.Slides .NET ile Özelleştirin
 
 ## giriiş
@@ -208,11 +203,3 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve y
 - **Belgeler:** [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)
 - **İndirmek:** [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/net/)
 - **Satın almak:** [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

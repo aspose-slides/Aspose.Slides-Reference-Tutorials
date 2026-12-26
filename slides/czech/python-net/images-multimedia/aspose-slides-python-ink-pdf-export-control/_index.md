@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí ovládání rukopisu při exportu PDF pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -156,11 +151,3 @@ Zvládnutím ovládání rukopisu pomocí Aspose.Slides pro Python můžete výr
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Experimentujte s těmito funkcemi a prozkoumejte další možnosti, které nabízí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

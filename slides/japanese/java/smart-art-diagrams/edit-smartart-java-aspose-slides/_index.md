@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java で SmartArt を編集する: 包括的なガイド
 
 ## 導入
@@ -215,11 +210,3 @@ Aspose.Slides for Javaを使用して、SmartArtを使用したプレゼンテ�
 - **ダウンロード：** [Aspose.Slides for Java を入手する](https://releases.aspose.com/slides/java/)
 - **購入：** [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **ライセンス取得:** [Aspose ライセンス オプション](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

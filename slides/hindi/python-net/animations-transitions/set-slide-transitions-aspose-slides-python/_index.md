@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के साथ Aspose.Slides का उपयोग करके स्लाइड ट्रांज़िशन प्रभाव कैसे सेट करें
 
 ## परिचय
@@ -148,11 +143,3 @@ Aspose.Slides सिर्फ़ ट्रांज़िशन सेट कर
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

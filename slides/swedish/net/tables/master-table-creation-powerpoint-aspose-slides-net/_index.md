@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra skapande och anpassning av tabeller i PowerPoint med Aspose.Slides för .NET
 
 ## Introduktion
@@ -204,11 +199,3 @@ Redo att ta det ett steg längre? Testa dessa funktioner i ditt nästa projekt e
 ## Resurser
 - [Officiell Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides produktsida](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

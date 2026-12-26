@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुति हेरफेर और रूपांतरण की शक्ति को उन्मुक्त करना
 
 .NET ट्यूटोरियल के लिए Aspose.Slides के व्यापक संग्रह में आपका स्वागत है, जहाँ आप प्रेजेंटेशन हेरफेर, रूपांतरण और PowerPoint प्रोसेसिंग की कला की खोज करेंगे। ये ट्यूटोरियल Aspose.Slides की क्षमताओं में महारत हासिल करने के लिए आपके मार्गदर्शक के रूप में काम करते हैं, जिससे आप प्रेजेंटेशन निर्माण, अनुकूलन और रूपांतरण के विभिन्न पहलुओं के माध्यम से सहजता से नेविगेट कर सकते हैं। चाहे आप PowerPoint कार्यों को स्वचालित करना चाहते हों, प्रेजेंटेशन को विभिन्न प्रारूपों में बदलना चाहते हों, या मल्टीमीडिया के साथ स्लाइड्स को बढ़ाना चाहते हों, ये ट्यूटोरियल आपकी विकास यात्रा को सशक्त बनाने के लिए चरण-दर-चरण निर्देश प्रदान करते हैं।
@@ -22,113 +16,18 @@ Aspose.Slides for .NET के साथ प्रेजेंटेशन रू
 ## प्रस्तुतिकरण में हेरफेर: गतिशील प्रस्तुतियों के जादू का अनावरण
 Aspose.Slides for .NET का उपयोग करके प्रस्तुतिकरण में अपनी रचनात्मकता और दक्षता को उजागर करें। ऐसे ट्यूटोरियल देखें जो आपको प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों को गतिशील रूप से बनाने, संशोधित करने और बढ़ाने की प्रक्रिया से परिचित कराते हैं। स्लाइड लेआउट और सामग्री को प्रबंधित करने से लेकर एनिमेशन और मल्टीमीडिया को शामिल करने तक, ये ट्यूटोरियल आपको आकर्षक और इंटरैक्टिव प्रस्तुतियाँ तैयार करने के कौशल से लैस करते हैं जो आपके दर्शकों को आकर्षित करती हैं।
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Slides के साथ PowerPoint में तालिकाओं पर महारत हासिल करें](./tables/)
 हमारे विस्तृत गाइड से PowerPoint में टेबल बनाने, फ़ॉर्मेट करने और प्रबंधित करने का तरीका जानें। व्यवस्थित डेटा और विज़ुअल के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ।
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="Aspose.Slides के साथ PowerPoint में तालिका कक्षों में छवियाँ जोड़ना" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="Aspose.Slides के साथ PowerPoint में तालिकाएँ बनाएँ और प्रारूपित करें" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="Aspose.Slides के साथ PowerPoint में मानकीकृत तालिकाएँ बनाएँ" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="Aspose.Slides के साथ PowerPoint में तालिका पारदर्शिता सेट करें" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="पावरपॉइंट प्रेजेंटेशन में बिना बॉर्डर वाली टेबल बनाना" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="पावरपॉइंट प्रेजेंटेशन में वर्टिकल टेक्स्ट के साथ टेबल बनाना" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [आवश्यक पावरपॉइंट आकार श्रेणियाँ](./shapes/)
 Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों में शक्तिशाली चार्ट बनाना और उनमें हेरफेर करना सीखें। सभी कौशल स्तरों के डेवलपर्स के लिए संपूर्ण ट्यूटोरियल।
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="Aspose.Slides के साथ PowerPoint में कस्टम लाइन आकृतियाँ बनाना" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="Aspose.Slides के साथ PowerPoint स्लाइड में छवियाँ जोड़ना" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="Aspose.Slides के साथ PowerPoint में एनिमेटेड टेक्स्ट प्रभाव बनाना" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title=".NET के लिए Aspose.Slides के साथ PowerPoint में समूह आकृतियाँ बनाएँ" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="Aspose.Slides के साथ PowerPoint में ज़ूम फ़्रेम बनाना" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="Aspose.Slides के साथ PowerPoint में ग्रेडिएंट से भरी दीर्घवृत्ताकार आकृतियाँ बनाना" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="Aspose.Slides का उपयोग करके PowerPoint में टाइल्ड इमेज फ़िल के साथ आकृतियाँ बनाना" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="पावरपॉइंट में कस्टम लाइन फ़ॉर्मेटिंग के साथ आयताकार आकार बनाना" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="Aspose.Slides के साथ PowerPoint में अण्डाकार आकृतियाँ बनाना" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="पावरपॉइंट प्रेजेंटेशन में जियोमेट्रीशेप में सेगमेंट जोड़ना" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="Aspose.Slides के साथ PowerPoint आकृतियों में ज्यामिति पथ संशोधित करें" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="पावरपॉइंट में आयताकार आकृतियाँ बनाना और घुमाना" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="पावरपॉइंट प्रस्तुतियों में आकृतियों को संरेखित और समूहीकृत करना" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="Aspose.Slides के साथ PowerPoint में टाइल वाली छवि पृष्ठभूमि बनाएं" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET के लिए Aspose.Slides के साथ मास्टर चार्ट निर्माण](./charts/)
 Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों में शक्तिशाली चार्ट बनाना और उनमें हेरफेर करना सीखें। सभी कौशल स्तरों के डेवलपर्स के लिए संपूर्ण ट्यूटोरियल।
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="Aspose.Slides के साथ PowerPoint में चार्ट डेटा बिंदु रंग अनुकूलित करें" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="Aspose.Slides के साथ PowerPoint लाइन चार्ट में कस्टम छवि मार्कर" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="Aspose.Slides का उपयोग करके PowerPoint चार्ट में ट्रेंड लाइन्स जोड़ें" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="Aspose.Slides के साथ PowerPoint में चार्ट संशोधित करना" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="Aspose.Slides के साथ क्लस्टर्ड कॉलम चार्ट बनाना" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title=".NET के लिए Aspose.Slides के साथ कस्टम कॉलम चार्ट बनाना" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="Aspose.Slides का उपयोग करके PowerPoint में पाई चार्ट बनाएं" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="Aspose.Slides का उपयोग करके PowerPoint में ट्रीमैप चार्ट बनाएं" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [फ़ॉर्मेटिंग और स्टाइलिंग के लिए व्यापक गाइड](./text/)
 PowerPoint प्रस्तुतियों में टेक्स्ट जोड़ने, फ़ॉर्मेट करने और स्टाइल करने का तरीका जानें। प्रभावशाली स्लाइड बनाने के लिए टेक्स्ट संरेखण, फ़ॉन्ट और प्रभावों में महारत हासिल करें।
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title=".NET के लिए Aspose.Slides के साथ PowerPoint में टेक्स्ट कॉलम बनाना" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="Aspose.Slides के साथ PowerPoint में अक्षर द्वारा टेक्स्ट एनिमेट करें" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="Aspose.Slides में टेक्स्टबॉक्स के साथ पावरपॉइंट प्रेजेंटेशन बनाएं" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="Aspose.Slides में PowerPoint में आंतरिक छाया प्रभाव के साथ टेक्स्ट बनाएं" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="Aspose.Slides के साथ PowerPoint में चार्ट शीर्षक और लेबल घुमाना" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="स्वरूपित पाठ के साथ पावरपॉइंट प्रस्तुतियाँ बनाना" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="Aspose.Slides के साथ PowerPoint में फ़ॉर्मेटेड टेक्स्ट बॉक्स बनाना" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="Aspose.Slides के साथ PowerPoint में बहु-स्तरीय बुलेट पॉइंट बनाना" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="पावरपॉइंट प्रस्तुतियों में कस्टम बुलेट पॉइंट बनाना" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="Aspose.Slides के साथ PowerPoint स्लाइड में टेक्स्ट को केन्द्रित करना" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="Aspose.Slides का उपयोग करके PowerPoint में वर्टिकल टेक्स्ट बनाना" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="Aspose.Slides के साथ PowerPoint में छाया प्रभाव के साथ टेक्स्ट जोड़ना" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## .NET ट्यूटोरियल के लिए Aspose.Slides
 ### [शुरू करना](./getting-started/)
 हमारे व्यापक आरंभिक ट्यूटोरियल के साथ .NET के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें। जानें कि कैसे इंस्टॉल करें, लाइसेंसिंग सेट करें, और प्रोग्रामेटिक रूप से अपनी पहली प्रस्तुति बनाएं। PowerPoint ऑटोमेशन के लिए नए डेवलपर्स के लिए बिल्कुल सही!
@@ -216,11 +115,3 @@ Aspose.Slides for .NET के साथ डेटा-संचालित प�
 Aspose.Slides for .NET के साथ PowerPoint में दस्तावेज़ गुण और मेटाडेटा प्रबंधित करें। बेहतर दस्तावेज़ प्रबंधन के लिए प्रस्तुति मेटाडेटा को पढ़ना, लिखना और उसका लाभ उठाना सीखें।
 ### [प्रचय संसाधन](./batch-processing/)
 Aspose.Slides for .NET के साथ कई PowerPoint फ़ाइलों को कुशलतापूर्वक प्रोसेस करें। हमारे ट्यूटोरियल बल्क कन्वर्जन, ऑटोमेशन वर्कफ़्लो और हाई-वॉल्यूम प्रेजेंटेशन प्रोसेसिंग तकनीकों का प्रदर्शन करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

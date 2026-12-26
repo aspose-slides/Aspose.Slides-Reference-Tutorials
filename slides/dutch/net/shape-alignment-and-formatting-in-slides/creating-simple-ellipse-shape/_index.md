@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creëer eenvoudig ellipsvormen met Aspose.Slides .NET
 
 ## Invoering
@@ -73,11 +67,3 @@ Bezoek de [documentatie](https://reference.aspose.com/slides/net/) voor uitgebre
 Volg de [tijdelijke licentielink](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie voor testdoeleinden aan te vragen.
 ### Heeft u hulp nodig of specifieke vragen?
 Bezoek de [Aspose.Slides ondersteuningsforum](https://forum.aspose.com/c/slides/11) om hulp te krijgen van de community en experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

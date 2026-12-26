@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Java: evidenziare il testo in PowerPoint usando Regex
 
 Benvenuti a questa guida completa su come manipolare le presentazioni di PowerPoint utilizzando Aspose.Slides Java evidenziando il testo con espressioni regolari (regex). Questo tutorial vi guiderà nel caricamento di una presentazione, nella compilazione di modelli regex, nella loro applicazione per evidenziare il testo nelle diapositive e nel salvataggio del file aggiornato. Seguendo questa guida passo passo, otterrete preziose informazioni sull'automazione delle modifiche alle presentazioni.
@@ -182,11 +177,3 @@ Per approfondire ulteriormente, si consiglia di approfondire altre funzionalità
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Speriamo che questo tutorial ti sia stato utile. Inizia a sperimentare con Aspose.Slides Java e scopri come può trasformare il tuo flusso di lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

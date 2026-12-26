@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में गुण चार्ट प्रबंधित करें
-
 
 ## Aspose.Slides का उपयोग करके जावा स्लाइड्स में गुण और चार्ट प्रबंधित करने का परिचय
 
@@ -206,11 +199,3 @@ X और Y अक्षों के लिए अलग घूर्णन क�
 ### मैं अन्य कौन से 3D गुण अनुकूलित कर सकता हूँ?
 
 आप Aspose.Slides दस्तावेज़न का संदर्भ लेकर चार्ट के अन्य 3D गुणों, जैसे गहराई, परिप्रेक्ष्य और प्रकाश व्यवस्था का पता लगा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

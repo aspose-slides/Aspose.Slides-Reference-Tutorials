@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление каталогами и добавление изображений в презентации с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -174,11 +169,3 @@ using (Presentation pres = new Presentation()) {
 - **Поддерживать:** Получите доступ к поддержке сообщества на [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Цель этого руководства — вооружить вас практическими навыками управления каталогами и улучшения презентаций с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

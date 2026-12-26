@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で図形を装飾としてマークする方法: 包括的なガイド
 
 プレゼンテーションのペースが速い世界では、細部に至るまでコントロールすることが不可欠です。会議用やチームミーティング用のスライドを作成する場合でも、視覚的に魅力的なコンテンツは大きな違いを生みます。プレゼンテーションデザインにおいて見落とされがちですが、強力な機能の一つが、特定の図形を装飾としてマークすることです。このチュートリアルでは、Aspose.Slides for Python を使用して、シームレスに図形を作成し、装飾としてマークする方法を説明します。これにより、スライドの基本的な機能を変えることなく、見た目の美しさを高めることができます。
@@ -138,11 +133,3 @@ Aspose.Slides for Python を利用して、図形を追加したり装飾とし�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、Aspose.Slides for Python を使って図形を装飾的にマークする方法を包括的に理解することを目的としています。ぜひ試してみて、プレゼンテーションのデザインをいかに向上できるかを実感してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

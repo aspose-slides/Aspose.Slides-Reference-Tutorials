@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのカスタマイズとフォーマット
-
 
 この記事では、Aspose.Slides for Java を使った Java スライドのカスタマイズとフォーマットの世界を深く掘り下げます。経験豊富な開発者の方でも、Java プレゼンテーションを始めたばかりの方でも、この記事のチュートリアルは Aspose.Slides の潜在能力を最大限に活用するためのガイドとなるでしょう。 |
 
@@ -57,11 +50,3 @@ Aspose.Slides for Javaを使用して、Javaスライドのフォントプロパ
 Aspose.Slides for Javaでグラフを強化。Javaスライドで軸の位置を設定する方法、魅力的なプレゼンテーションを作成する方法、グラフのレイアウトを簡単にカスタマイズする方法を学びましょう。
 ### [Javaスライドで回転角度を設定する](./setting-rotation-angle-java-slides/)
 Aspose.Slides for JavaでJavaスライドを最適化しましょう。テキスト要素の回転角度の設定方法を学びましょう。ソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

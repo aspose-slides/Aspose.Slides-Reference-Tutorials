@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le format de remplissage des puces dans SmartArt à l'aide de Java
 
 ## Introduction
@@ -79,11 +73,3 @@ En effet, Aspose.Slides vous permet de personnaliser chaque aspect des formes Sm
 Oui, vous pouvez explorer les fonctionnalités d'Aspose.Slides grâce à un essai gratuit. Téléchargez-le simplement depuis le [site web](https://releases.aspose.com/slides/java/) et commencez à explorer.
 ### Où puis-je trouver du support pour Aspose.Slides pour Java ?
 Pour toute question ou assistance, vous pouvez visiter le forum Aspose.Slides à l'adresse [ce lien](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

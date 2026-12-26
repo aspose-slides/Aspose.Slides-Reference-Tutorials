@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer du HTML avec une mise en page réactive à partir d'une présentation
 
-
 À l'ère du numérique, la création de contenu web réactif est une compétence essentielle pour les développeurs et les concepteurs web. Heureusement, des outils comme Aspose.Slides pour .NET facilitent la génération de contenu HTML avec des mises en page réactives à partir de présentations. Dans ce tutoriel, nous vous guiderons pas à pas pour y parvenir grâce au code source fourni.
-
 
 ## 1. Introduction
 À l'ère des présentations multimédias, il est essentiel de pouvoir les convertir en HTML réactif pour un partage en ligne. Aspose.Slides pour .NET est un outil puissant qui permet aux développeurs d'automatiser ce processus, leur permettant ainsi de gagner du temps et de garantir une expérience utilisateur fluide sur tous les appareils.
@@ -80,11 +72,3 @@ Bien que des connaissances de base en programmation soient utiles, Aspose.Slides
 Oui, vous pouvez obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
 Maintenant que vous disposez d'un guide complet pour créer du HTML responsive à partir de présentations, vous êtes sur la bonne voie pour améliorer l'accessibilité et l'attrait de votre contenu web. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

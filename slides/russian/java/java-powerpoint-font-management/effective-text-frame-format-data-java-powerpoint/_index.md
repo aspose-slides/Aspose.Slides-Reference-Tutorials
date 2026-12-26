@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективный формат текстового фрейма данных в Java PowerPoint
 
 ## Введение
@@ -80,11 +74,3 @@ System.out.println("   Bottom: " + effectiveTextFrameFormat.getMarginBottom());
 Да, вы можете применять анимацию к текстовым фреймам и другим элементам в презентациях PowerPoint с помощью Aspose.Slides для Java.
 ### Доступна ли техническая поддержка для Aspose.Slides для Java?
 Да, техническая поддержка Aspose.Slides для Java доступна через [форум](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

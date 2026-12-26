@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-text-box-manipulation/add-superscript-subscript-text-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Superscript and Subscript Text in Java PowerPoint
 
 ## Introduction
@@ -97,11 +91,3 @@ You can get a temporary license [here](https://purchase.aspose.com/temporary-lic
 Yes, you can download a free trial version from [here](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides for Java?
 For support and discussions, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

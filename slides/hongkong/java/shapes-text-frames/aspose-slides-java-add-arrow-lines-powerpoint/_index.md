@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：在 PowerPoint 投影片中加入箭頭形線條
 
 ## 介紹
@@ -175,12 +170,3 @@ A5：從下載最新版本 [Aspose.Slides for Java 發布](https://releases.aspo
 - **下載：** [最新發布](https://releases.aspose.com/slides/java/)
 - **購買：** [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免費試用：** [Aspose 免費試用](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

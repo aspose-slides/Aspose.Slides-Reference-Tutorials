@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melestarikan Font Asli - Mengubah Presentasi ke HTML
-
 
 Dalam panduan lengkap ini, kami akan memandu Anda melalui proses mempertahankan font asli saat mengonversi presentasi ke HTML menggunakan Aspose.Slides for .NET. Kami akan memberi Anda kode sumber C# yang diperlukan dan menjelaskan setiap langkah secara terperinci. Di akhir tutorial ini, Anda akan dapat memastikan bahwa font dalam dokumen HTML yang dikonversi tetap sesuai dengan presentasi asli.
 
@@ -106,12 +99,3 @@ Aspose.Slides untuk .NET terutama berfokus pada presentasi PowerPoint. Untuk men
 ### Q5: Di mana saya dapat mengakses sumber daya dan dukungan tambahan?
 
 Anda dapat menemukan lebih banyak dokumentasi, tutorial, dan dukungan di situs web Aspose. Kunjungi [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/) untuk informasi lebih rinci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

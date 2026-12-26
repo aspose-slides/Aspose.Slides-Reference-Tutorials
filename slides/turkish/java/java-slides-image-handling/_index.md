@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slayt Görüntü İşleme Aspose.Slides For Java Kullanarak
-
 
 Java slaytlarınızı çarpıcı görsellerle zenginleştirmeye hazır mısınız? Bu makalede, Aspose.Slides for Java eğitimlerini kullanarak görsel işleme dünyasına dalacağız. İster deneyimli bir geliştirici olun, ister yolculuğunuza yeni başlıyor olun, bu kapsamlı kılavuz sizi adım adım süreçte yönlendirecektir.
 
@@ -50,11 +43,3 @@ Aspose.Slides for Java ile Java Slaytlarına SVG resimlerinin nasıl ekleneceği
 Aspose.Slides kullanarak harici kaynaklardan Java slaytlarına vektör tabanlı SVG görselleri eklemeyi öğrenin. Yüksek kaliteli görsellerle çarpıcı sunumlar oluşturun.
 ### [Java Slaytlarında SVG Görüntü Nesnesini Şekil Grubuna Dönüştürme](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Java Slaytlarında Aspose.Slides for Java kullanarak SVG görsellerini bir grup şekle nasıl dönüştüreceğinizi öğrenin. Kod örnekleriyle adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

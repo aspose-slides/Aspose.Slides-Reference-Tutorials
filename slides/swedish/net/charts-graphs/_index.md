@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för diagram och grafer för Aspose.Slides .NET
 
 Lär dig hur du skapar övertygande datavisualiseringar med våra Aspose.Slides .NET-diagramhandledningar. Dessa detaljerade guider visar hur du skapar olika diagramtyper, anpassar diagramelement, formaterar visuella komponenter och ansluter till dynamiska datakällor. Varje handledning innehåller fungerande C#-kodexempel som visar hur du implementerar professionellt utseende diagram som effektivt visualiserar dina data och förbättrar de analytiska funktionerna i dina PowerPoint-baserade .NET-applikationer.
@@ -266,11 +261,3 @@ Lär dig hur du växlar rader och kolumner i diagram med Aspose.Slides för .NET
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

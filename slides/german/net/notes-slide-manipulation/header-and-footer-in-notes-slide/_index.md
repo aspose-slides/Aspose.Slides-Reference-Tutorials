@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopf- und Fußzeilen in Notizen mit Aspose.Slides .NET verwalten
-
 
 Im heutigen digitalen Zeitalter ist die Erstellung ansprechender und informativer Präsentationen unerlässlich. Dabei müssen Sie häufig Kopf- und Fußzeilen in Ihre Notizenfolien einfügen, um zusätzlichen Kontext und Informationen bereitzustellen. Aspose.Slides für .NET ist ein leistungsstarkes Tool, mit dem Sie Kopf- und Fußzeileneinstellungen in Notizenfolien mühelos verwalten können. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie dies mit Aspose.Slides für .NET erreichen.
 
@@ -128,11 +121,3 @@ Auf jeden Fall. Aspose.Slides für .NET ermöglicht Ihnen die Automatisierung vo
 
 ### Gibt es technischen Support für Aspose.Slides für .NET-Benutzer?
 Ja, Sie finden Unterstützung und Hilfe von der Aspose-Community und Experten auf der [Aspose-Supportforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

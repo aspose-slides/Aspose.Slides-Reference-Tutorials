@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des en-têtes et pieds de page dans les notes avec Aspose.Slides .NET
-
 
 À l'ère du numérique, créer des présentations engageantes et informatives est une compétence essentielle. Dans ce cadre, vous aurez souvent besoin d'inclure des en-têtes et des pieds de page dans vos diapositives de notes pour apporter du contexte et des informations supplémentaires. Aspose.Slides pour .NET est un outil puissant qui vous permet de gérer facilement les paramètres d'en-tête et de pied de page dans vos diapositives de notes. Dans ce guide étape par étape, nous allons découvrir comment y parvenir avec Aspose.Slides pour .NET.
 
@@ -128,11 +121,3 @@ Absolument, Aspose.Slides pour .NET vous permet d'automatiser les présentations
 
 ### Le support technique est-il disponible pour les utilisateurs d'Aspose.Slides pour .NET ?
 Oui, vous pouvez trouver du soutien et de l'assistance auprès de la communauté Aspose et des experts sur le [Forum d'assistance Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

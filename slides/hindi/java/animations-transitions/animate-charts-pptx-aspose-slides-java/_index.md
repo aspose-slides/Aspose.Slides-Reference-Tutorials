@@ -73,10 +73,6 @@ url: /hi/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint चार्ट में एनीमेशन जोड़ें Aspose.Slides for Java का उपयोग करके
 
 ## परिचय
@@ -312,10 +308,3 @@ PPTX लोड करें, चार्ट को locate करें, प्�
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [डायनामिक PowerPoint Java बनाएं – Aspose.Slides एनीमेशन प्रकार गाइड](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint को GIF में कैसे कनवर्ट करें: चरण‑दर‑चरण गाइड](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

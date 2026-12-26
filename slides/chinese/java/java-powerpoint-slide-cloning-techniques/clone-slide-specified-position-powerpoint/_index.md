@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中的指定位置克隆幻灯片
 
 ## 介绍
@@ -88,11 +82,3 @@ destPres.save(dataDir + "CloneAnotherPresentationAtSpecifiedPosition_out.pptx", 
 Aspose.Slides 提供强大的功能、丰富的文档和出色的支持，使其成为 PowerPoint 操作的首选。
 ### 在哪里可以找到有关 Aspose.Slides 的更多教程？
 查看 [文档](https://reference.aspose.com/slides/java/) 提供全面的教程和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

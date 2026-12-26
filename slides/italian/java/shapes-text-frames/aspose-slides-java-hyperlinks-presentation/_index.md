@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides per Java: aggiungere collegamenti ipertestuali nelle presentazioni
 
 Benvenuti alla guida completa su come sfruttare la potenza di Aspose.Slides per Java per creare e formattare collegamenti ipertestuali nelle presentazioni di PowerPoint. Che siate sviluppatori esperti o alle prime armi, questo tutorial vi fornirà tutto il necessario per migliorare le vostre diapositive a livello di programmazione.
@@ -210,11 +205,3 @@ R: Tra i problemi più comuni rientrano la formattazione errata degli URL e la m
 
 **D: Dove posso trovare altri esempi di utilizzo di Aspose.Slides per Java?**
 A: Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.com/slides/java/) per guide complete ed esempi di codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

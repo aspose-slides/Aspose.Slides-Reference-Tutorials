@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET elsajátítása: Betűtípus-helyettesítés és diakép-exportálási technikák
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Ismételje át a `Slides` gyűjteményt, és alkalmazza a feldolgozási logikát
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose Slides-t](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

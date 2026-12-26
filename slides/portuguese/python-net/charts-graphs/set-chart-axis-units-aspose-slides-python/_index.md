@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir unidades de eixo de gráfico no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -142,11 +137,3 @@ Experimente diferentes tipos e configurações de gráficos para aprimorar ainda
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Ao utilizar o Aspose.Slides para Python, você pode aprimorar suas apresentações do PowerPoint com unidades de eixo de gráfico personalizadas, garantindo que seus dados sejam acessíveis e profissionais. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

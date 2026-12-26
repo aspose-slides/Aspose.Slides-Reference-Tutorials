@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το διάστιχο στις διαφάνειες του PowerPoint με το Aspose.Slides για .NET
 ## Εισαγωγή
 Βελτιώστε την αναγνωσιμότητα των παρουσιάσεών σας στο PowerPoint, τελειοποιώντας τις ρυθμίσεις της απόστασης μεταξύ γραμμών. Είτε δημιουργείτε μια επαγγελματική παρουσίαση διαφανειών είτε μια εκπαιδευτική παρουσίαση, η σωστή μορφοποίηση κειμένου είναι το κλειδί για τη βελτίωση της σαφήνειας και της εμπλοκής του κοινού. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Slides για .NET για να ρυθμίσετε την απόσταση μεταξύ γραμμών απρόσκοπτα.
@@ -137,11 +132,3 @@ document.Presentation.Save(outputDir + "/LineSpacing_out.pptx", SaveFormat.Pptx)
 ## Πόροι
 - **Απόδειξη με έγγραφα**Εξερευνήστε την λεπτομερή τεκμηρίωση του API στη διεύθυνση [Αναφορά Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Λήψη**: Αποκτήστε πρόσβαση στην τελευταία έκδοση του Aspose.Slides για .NET από το NuGet ή [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

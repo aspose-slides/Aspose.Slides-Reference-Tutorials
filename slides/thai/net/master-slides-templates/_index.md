@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับสไลด์หลักและเทมเพลตของ PowerPoint สำหรับ Aspose.Slides .NET
 
 บทช่วยสอนเกี่ยวกับสไลด์หลักและเทมเพลตของเราให้คำแนะนำเชิงลึกสำหรับการสร้างการออกแบบงานนำเสนอที่สอดคล้องกันโดยใช้ Aspose.Slides ใน .NET คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการสร้างและปรับเปลี่ยนสไลด์หลัก การใช้เลย์เอาต์ที่กำหนดเอง การออกแบบเทมเพลตที่นำมาใช้ซ้ำได้ และการรักษาความสม่ำเสมอของการจัดรูปแบบในงานนำเสนอต่างๆ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# โดยละเอียดสำหรับการสร้างงานนำเสนอตามเทมเพลต ช่วยให้คุณสร้างแอปพลิเคชันที่สร้างสไลด์ที่ออกแบบอย่างมืออาชีพพร้อมการสร้างแบรนด์และเลย์เอาต์ที่สอดคล้องกัน
@@ -68,11 +63,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

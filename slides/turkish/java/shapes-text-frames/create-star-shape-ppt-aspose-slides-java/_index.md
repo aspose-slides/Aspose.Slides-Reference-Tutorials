@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Özel Yıldız Şekilleri Oluşturun
 ## giriiş
 Görsel olarak çekici PowerPoint sunumları oluşturmak genellikle dikkat çeken ve mesajınızı etkili bir şekilde ileten özel şekiller içerir. Java kullanarak slaytlarınıza benzersiz yıldız şekilli yollar eklemek istiyorsanız, bu eğitim sizi güçlü Aspose.Slides kütüphanesiyle bu süreçte yönlendirecektir.
@@ -164,11 +159,3 @@ A3: Slaytlar arasında gezinmek için şunu kullanın: `pres.getSlides()` ve yı
 
 **S4: Yıldız şeklinin rengini nasıl değiştirebilirim?**
 C4: Şekli oluşturduktan sonra renkleri ve stilleri özelleştirmek için Aspose.Slides'ın dolgu biçimi ayarlarını kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

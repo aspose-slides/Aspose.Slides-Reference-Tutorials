@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση γραμμών παρουσίασης με το Aspose.Slides .NET Tutorial
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ pres.Save(dataDir + "RectShpLn_out.pptx", SaveFormat.Pptx);
 Μπορείτε να λάβετε προσωρινή άδεια από [Προσωρινή Άδεια Χρήσης Aspose.Slides](https://purchase.aspose.com/temporary-license/).
 ### Ε5: Πού μπορώ να αγοράσω το Aspose.Slides για .NET;
 Μπορείτε να αγοράσετε το προϊόν από [Αγορά Aspose.Slides](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint に矢印線を追加する方法
 
 ## 導入
@@ -178,11 +173,3 @@ Aspose.Slides Java は、様々なアプリケーションに自動プレゼン�
 1. **プロジェクト管理：** 進行状況を視覚化するために、方向矢印付きのタイムラインとタスクの依存関係を自動的に生成します。
 2. **教育ツール:** 複雑な概念を、明確な矢印で示された経路で説明するインタラクティブな図を作成します。
 3. **事業レポート:** カスタマイズ可能な矢印線を使用してレポート内のフローチャートとプロセス マップを強化し、わかりやすくします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

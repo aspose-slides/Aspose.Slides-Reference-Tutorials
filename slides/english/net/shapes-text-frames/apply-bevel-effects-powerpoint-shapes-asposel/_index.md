@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enhance Your PowerPoint Presentations with Aspose.Slides .NET: Applying Bevel Effects to Shapes
 
 ## Introduction
@@ -190,12 +185,3 @@ In this tutorial, we explored how to apply bevel effects to shapes in PowerPoint
 - **Free Trial:** Start with a free trial at [Aspose Trials](https://releases.aspose.com/slides/net/).
 - **Temporary License:** Obtain a temporary license from [Temporary License Page](https://purchase.aspose.com/temporary-license/).
 - **Support Forum:** Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

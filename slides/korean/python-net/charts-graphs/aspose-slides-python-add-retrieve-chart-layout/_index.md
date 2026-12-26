@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides 마스터하기: 차트 레이아웃 추가 및 검색
 
 시각적 요소는 프레젠테이션에서 시선을 사로잡고 정보를 효과적으로 전달하는 데 중요한 역할을 합니다. Aspose.Slides for Python을 사용하면 슬라이드에 정교한 차트를 프로그래밍 방식으로 추가하고 레이아웃 크기를 원활하게 가져올 수 있습니다. 이 튜토리얼은 Aspose.Slides를 사용하여 차트 레이아웃을 추가하고 관리하는 방법을 안내하며, 이를 통해 매력적인 프레젠테이션을 손쉽게 제작할 수 있도록 도와줍니다.
@@ -156,11 +151,3 @@ print(f"Plot area - X: {x}, Y: {y}, Width: {w}, Height: {h}")
 - [무료 체험](https://releases.aspose.com/slides/python-net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

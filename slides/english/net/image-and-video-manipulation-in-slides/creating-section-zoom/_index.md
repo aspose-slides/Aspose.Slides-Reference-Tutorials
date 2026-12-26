@@ -7,12 +7,6 @@ weight: 13
 url: /net/image-and-video-manipulation-in-slides/creating-section-zoom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Section Zoom - Elevate Your Presentations
 
 ## Introduction
@@ -78,11 +72,3 @@ Absolutely! You have full control over the dimensions, positioning, and styling 
 Yes, you can explore the features of Aspose.Slides by using the [free trial](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides-related queries?
 For any support or queries, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

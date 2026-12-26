@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 簡報中建立無邊框表格
 
 Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員以程式設計方式建立、操作和轉換 PowerPoint 簡報。此範例顯示如何在簡報中建立表格並透過刪除儲存格的所有邊框來自訂其外觀。
@@ -19,11 +13,6 @@ Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員以
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-with-cell-borders" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 透過 NuGet 套件管理器安裝：
@@ -46,11 +35,3 @@ Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員以
 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

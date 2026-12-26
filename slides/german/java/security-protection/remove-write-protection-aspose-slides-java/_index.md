@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie den Schreibschutz von PowerPoint-Präsentationen mit Aspose.Slides Java
 
 ## Einführung
@@ -191,11 +186,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihr Präsentationsmanagem
 - **Kaufen**: [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Probieren Sie Aspose.Slides aus](https://downloads.aspose.com/slides/java)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

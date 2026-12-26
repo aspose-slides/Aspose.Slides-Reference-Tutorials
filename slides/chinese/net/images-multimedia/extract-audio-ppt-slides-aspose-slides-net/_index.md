@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 从 PowerPoint 幻灯片中提取音频
 
 ## 介绍
@@ -192,11 +187,3 @@ A5：Aspose.Slides for .NET 与平台无关，但请务必检查与特定操作�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即使用 Aspose.Slides for .NET 踏上您的音频提取之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

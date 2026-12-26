@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κινήσεων σε σχήματα στο PowerPoint
 
 ## Εισαγωγή
@@ -116,11 +110,3 @@ if (pres != null) pres.dispose();
 Μπορείτε να προσθέσετε διαφορετικές κινούμενες εικόνες σε πολλά σχήματα επαναλαμβάνοντας τα βήματα για κάθε σχήμα και καθορίζοντας διαφορετικά εφέ, όπως απαιτείται.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/) και [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11) για περισσότερα παραδείγματα και βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

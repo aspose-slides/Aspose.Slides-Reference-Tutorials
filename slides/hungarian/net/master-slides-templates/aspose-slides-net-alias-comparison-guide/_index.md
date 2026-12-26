@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alias-összehasonlítások elsajátítása az Aspose.Slides .NET-ben: Átfogó útmutató
 
 ## Bevezetés
@@ -140,11 +135,3 @@ Próbáld ki ezt a megoldást a saját prezentációidban még ma!
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Indulj el az utazásra még ma az Aspose.Slides for .NET segítségével, és emeld animációs készségeidet a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

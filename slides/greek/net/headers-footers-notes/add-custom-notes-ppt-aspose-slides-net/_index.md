@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη προσαρμοσμένων σημειώσεων σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 ## Εισαγωγή
 Βελτιώστε τις παρουσιάσεις PowerPoint σας προσθέτοντας προσαρμοσμένες σημειώσεις απρόσκοπτα. Είτε είστε έμπειρος προγραμματιστής είτε μόλις ξεκινάτε, αυτός ο οδηγός θα σας βοηθήσει να ενσωματώσετε εξατομικευμένες σημειώσεις χρησιμοποιώντας το Aspose.Slides για .NET.
@@ -124,11 +119,3 @@ presentation.Save(System.IO.Path.Combine(outputDir, "ModifiedPresentation.pptx")
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/slides/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

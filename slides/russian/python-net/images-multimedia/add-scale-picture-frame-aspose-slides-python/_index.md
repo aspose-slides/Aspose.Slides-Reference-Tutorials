@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить и масштабировать рамку изображения в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -166,11 +161,3 @@ def load_and_add_image():
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии здесь [связь](https://releases.aspose.com/slides/python-net/).
 - **Временная лицензия**: Получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 - **Форум поддержки**: Для запросов и поддержки, проверьте [Форумы Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

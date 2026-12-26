@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kết nối các hình dạng với các kết nối trong Python bằng Aspose.Slides
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Truy cập tài liệu Aspose.Slides để biết hướng dẫn toàn diện v�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với kiến thức này, bạn đã được trang bị đầy đủ để bắt đầu tạo các bài thuyết trình phức tạp bằng Aspose.Slides cho Python. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

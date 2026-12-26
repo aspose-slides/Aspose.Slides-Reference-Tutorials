@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání efektů stínů k tvarům v PowerPointu pomocí Aspose.Slides v Pythonu
 ## Zavedení
 Vylepšete své prezentace v PowerPointu přidáním vizuálně atraktivních stínových efektů k tvarům pomocí Pythonu a výkonné knihovny Aspose.Slides. Tento tutoriál vás provede programově aplikováním dynamických stínů, čímž zlepšíte jak estetiku, tak i poutavost.
@@ -109,11 +104,3 @@ Uložte prezentaci do souboru v zadaném výstupním adresáři:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

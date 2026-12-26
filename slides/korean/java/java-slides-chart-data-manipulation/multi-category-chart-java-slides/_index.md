@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 다중 카테고리 차트
-
 
 ## Aspose.Slides를 사용한 Java Slides의 다중 카테고리 차트 소개
 
@@ -165,11 +158,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### 차트에 제목을 추가하려면 어떻게 해야 하나요?
 
 차트에 제목을 추가하려면 다음을 사용하십시오. `ch.getChartTitle().getTextFrame().setText("Chart Title");` 방법.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

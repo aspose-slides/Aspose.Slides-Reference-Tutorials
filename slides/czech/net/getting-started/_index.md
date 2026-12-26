@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Návody pro začátečníky s Aspose.Slides pro .NET vývojáře
 
 Začněte svou cestu s těmito základními tutoriály o Aspose.Slides, které vás provedou instalací, konfigurací licencování a vytvořením vašich prvních prezentací v PowerPointu v .NET. Naše průvodce pro začátečníky ukazují, jak nastavit vývojové prostředí, inicializovat knihovnu Aspose.Slides a provádět základní operace s prezentacemi. Postupujte podle těchto tutoriálů, abyste si rychle osvojili základy a připravili se na pokročilejší úlohy automatizace prezentací ve vašich aplikacích .NET.
@@ -41,11 +36,3 @@ Naučte se, jak automatizovat prezentace v PowerPointu pomocí Aspose.Slides pro
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

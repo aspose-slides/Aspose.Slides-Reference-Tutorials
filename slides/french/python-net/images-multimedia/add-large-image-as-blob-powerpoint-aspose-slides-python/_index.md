@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter efficacement une grande image sous forme de blob dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -134,11 +129,3 @@ A5 : Vous pouvez le connecter à des bases de données ou à des plateformes de
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 N'hésitez pas à explorer ces ressources pour obtenir des informations plus détaillées et du soutien. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

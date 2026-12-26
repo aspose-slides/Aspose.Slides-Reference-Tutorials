@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضبط حجم صفحة PDF باستخدام Aspose.Slides في Python: دليل المطور
 
 ## مقدمة
@@ -170,11 +165,3 @@ presentation.save(output_path, slides.export.SaveFormat.PDF, pdf_options)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 قم بتنفيذ هذا الحل اليوم وعزز قدرات إدارة العرض التقديمي لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint에 화살표 선을 추가하는 방법
 
 ## 소개
@@ -178,11 +173,3 @@ Aspose.Slides Java는 자동화된 프레젠테이션 기능을 다양한 애플
 1. **프로젝트 관리:** 진행 상황을 시각화하기 위해 방향 화살표를 사용하여 자동으로 타임라인과 작업 종속성을 생성합니다.
 2. **교육 도구:** 복잡한 개념을 설명하는 데 도움이 되는 대화형 다이어그램을 만들고, 화살표로 명확하게 경로를 표시하세요.
 3. **사업 보고서:** 명확성을 위해 사용자 정의 가능한 화살표 선을 사용하여 보고서의 흐름도와 프로세스 맵을 향상시킵니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

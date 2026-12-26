@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Slides का उपयोग करके जावा स्लाइड छवि प्रबंधन
-
 
 क्या आप अपनी जावा स्लाइड्स को शानदार इमेज से बेहतर बनाने के लिए तैयार हैं? इस लेख में, हम Aspose.Slides for Java ट्यूटोरियल का उपयोग करके इमेज हैंडलिंग की दुनिया में उतरेंगे। चाहे आप एक अनुभवी डेवलपर हों या अभी अपनी यात्रा शुरू कर रहे हों, यह व्यापक गाइड आपको प्रक्रिया के माध्यम से, चरण दर चरण मार्गदर्शन करेगी।
 
@@ -50,11 +43,3 @@ Aspose.Slides for Java के साथ Java स्लाइड में SVG �
 Aspose.Slides का उपयोग करके बाहरी संसाधनों से वेक्टर आधारित SVG छवियों को Java स्लाइड में जोड़ना सीखें। उच्च-गुणवत्ता वाले दृश्यों के साथ शानदार प्रस्तुतियाँ बनाएँ।
 ### [जावा स्लाइड्स में SVG इमेज ऑब्जेक्ट को आकृतियों के समूह में बदलें](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Aspose.Slides for Java का उपयोग करके Java Slides में SVG छवियों को आकृतियों के समूह में परिवर्तित करना सीखें। कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

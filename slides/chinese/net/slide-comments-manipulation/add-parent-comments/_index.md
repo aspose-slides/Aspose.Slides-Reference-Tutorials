@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 将父注释添加到幻灯片
-
 
 您是否希望通过交互式功能增强您的 PowerPoint 演示文稿？Aspose.Slides for .NET 允许您添加评论和回复，为您的观众打造动态且引人入胜的体验。在本分步教程中，我们将向您展示如何使用 Aspose.Slides for .NET 为幻灯片添加父级评论。让我们深入探索这一激动人心的功能。
 
@@ -168,11 +161,3 @@ Aspose.Slides for .NET 设计用于与各种 PowerPoint 版本兼容，确保与
 
 ### Aspose.Slides for .NET 是否有可用的许可选项？
 是的，您可以在 Aspose 网站上探索许可选项，包括临时许可证 [这里](https://purchase.aspose.com/buy) 或尝试免费试用 [这里](https://releases。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

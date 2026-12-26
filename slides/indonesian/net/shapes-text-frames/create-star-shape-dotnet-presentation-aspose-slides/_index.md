@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Bentuk Bintang Kustom dalam Presentasi .NET Menggunakan Aspose.Slides
 
 Menggabungkan bentuk-bentuk unik seperti bintang dapat mengubah slide presentasi Anda dari biasa menjadi luar biasa. Tutorial ini memandu Anda dalam membuat dan menyimpan geometri berbentuk bintang menggunakan Aspose.Slides for .NET, sehingga presentasi Anda menjadi lebih menarik dan memikat secara visual.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

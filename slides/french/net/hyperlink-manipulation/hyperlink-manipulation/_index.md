@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation des hyperliens dans Aspose.Slides
-
 
 Les hyperliens sont des éléments essentiels des présentations, car ils permettent de naviguer facilement entre les diapositives ou d'accéder à des ressources externes. Aspose.Slides pour .NET offre de puissantes fonctionnalités pour ajouter et supprimer des hyperliens dans vos diapositives de présentation. Dans ce tutoriel, nous vous guiderons dans la manipulation des hyperliens avec Aspose.Slides pour .NET. Nous aborderons l'ajout et la suppression d'hyperliens dans une diapositive. Alors, c'est parti !
 
@@ -129,11 +122,3 @@ Pour une documentation approfondie et un soutien communautaire, visitez le [Docu
 
 ### Comment puis-je obtenir une licence temporaire pour Aspose.Slides ?
 Si vous avez besoin d'une licence temporaire pour Aspose.Slides, vous pouvez en obtenir une [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

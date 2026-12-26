@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер экспорта SVG с Aspose.Slides для .NET: руководство по форматированию фигур и текста
 
 ## Введение
@@ -177,11 +172,3 @@ A: Следите за отсутствием шрифтов и убедитес
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свое путешествие в мир SVG с Aspose.Slides уже сегодня и повысьте качество своих презентационных проектов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

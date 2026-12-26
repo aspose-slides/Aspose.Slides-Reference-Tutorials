@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj slajdy PPT do formatu PDF z notatkami za pomocą Aspose.Slides dla platformy .NET
 
 ## Opanuj operacje prezentacji: bezproblemowa konwersja slajdów dzięki Aspose.Slides
@@ -175,11 +170,3 @@ Gotowy na kolejny krok? Odkryj więcej funkcjonalności Aspose.Slides, zagłębi
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu przewodnikowi jesteś przygotowany do łatwego obsługiwania prezentacji przy użyciu Aspose.Slides dla .NET. Zanurz się głębiej w możliwościach biblioteki i zmień sposób zarządzania i udostępniania treści prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

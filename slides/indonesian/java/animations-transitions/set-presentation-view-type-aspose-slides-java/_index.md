@@ -15,11 +15,6 @@ url: /id/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Tampilan Slide Master di PowerPoint Secara Programatis Menggunakan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -203,11 +198,3 @@ A: Verifikasi bahwa konstanta tipe tampilan cocok dengan mode yang diinginkan da
 **Terakhir Diperbarui:** 2026-04-12  
 **Diuji Dengan:** Aspose.Slides 25.4 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

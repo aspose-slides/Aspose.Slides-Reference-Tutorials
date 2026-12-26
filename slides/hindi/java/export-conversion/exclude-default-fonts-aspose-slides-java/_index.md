@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके HTML रूपांतरण से डिफ़ॉल्ट फ़ॉन्ट्स को कैसे बाहर निकालें
 ## परिचय
 प्रेजेंटेशन को HTML में बदलते समय, डिफ़ॉल्ट फ़ॉन्ट सेटिंग के कारण अपने कस्टम फ़ॉन्ट को बनाए रखना महत्वपूर्ण है। यह गाइड दर्शाता है कि कैसे Aspose.Slides for Java इन डिफ़ॉल्ट को बाहर करने और विभिन्न प्लेटफ़ॉर्म पर सुसंगत टाइपोग्राफी सुनिश्चित करने में आपकी मदद कर सकता है।
@@ -123,11 +118,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/pres.html", SaveFormat.Html, htmlOptionsEmbed);
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

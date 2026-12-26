@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE-objecten en ingebedde inhoud tutorials voor Aspose.Slides Python
 
 Onze OLE-objecttutorials laten zien hoe u met ingesloten content in PowerPoint-presentaties kunt werken met Aspose.Slides voor Python. Deze uitgebreide handleidingen behandelen het invoegen van Excel-spreadsheets, Word-documenten en andere bestandstypen als ingesloten objecten, het beheren van gekoppelde bestanden en het programmatisch aansturen van objectgedrag. Elke tutorial bevat praktische Python-codevoorbeelden voor veelvoorkomende insluitingsscenario's, zodat u rijke presentaties kunt maken die content uit meerdere bronnen naadloos integreren.
@@ -47,11 +42,3 @@ Leer hoe je tekst in tekstvakken, knopbijschriften en afbeeldingen in PowerPoint
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

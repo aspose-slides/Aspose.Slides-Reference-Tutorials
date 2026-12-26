@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar uma apresentação do PowerPoint com configurações de fonte personalizadas usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -172,11 +167,3 @@ Seguindo este guia, você aprendeu a carregar apresentações do PowerPoint com 
 - **Teste grátis**: [Teste gratuito de 30 dias](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

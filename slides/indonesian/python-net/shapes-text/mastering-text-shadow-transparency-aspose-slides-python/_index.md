@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sesuaikan Transparansi Bayangan Teks di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan efek lain di Aspose.Slides atau 
 - **Lisensi Sementara**:Dapatkan satu di sini: [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Panduan ini membantu Anda menyempurnakan presentasi PowerPoint secara efektif menggunakan Aspose.Slides for Python. Nikmati pembuatan visual yang memukau dengan mudah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

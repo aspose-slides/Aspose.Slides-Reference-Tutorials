@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Ana Tablo ve Metin Biçimlendirme
 
 ## giriiş
@@ -240,11 +235,3 @@ Sonraki adımlar arasında farklı tablo düzenleri, şekil stilleri denemek ve 
 
 2. **Şekillerin içindeki metni biçimlendirebilir miyim?**
    - Evet, önemli noktaları vurgulamak için çeşitli şekillerde metin ekleyebilir ve biçimlendirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

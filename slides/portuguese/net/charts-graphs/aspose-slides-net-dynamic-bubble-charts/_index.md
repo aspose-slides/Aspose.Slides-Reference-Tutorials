@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gráficos de bolhas dinâmicos em .NET com Aspose.Slides: um guia completo
 
 ## Introdução
@@ -150,11 +145,3 @@ Pronto para levar suas habilidades de apresentação para o próximo nível? Imp
 - **Fórum de Suporte**: [Junte-se à Comunidade](https://forum.aspose.com/c/slides/11)
 
 Mergulhe na criação de gráficos dinâmicos com o Aspose.Slides e descubra novas possibilidades em visualização de dados hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

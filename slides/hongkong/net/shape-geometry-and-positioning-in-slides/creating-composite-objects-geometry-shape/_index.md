@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握簡報中的複合幾何形狀
 
 ## 介紹
@@ -92,11 +86,3 @@ Aspose.Slides 支援各種程式語言，包括 Java 和 Python。但本教程�
 訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求社區支持和援助。
 ### Q：我可以購買臨時許可證嗎？
 是的，您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

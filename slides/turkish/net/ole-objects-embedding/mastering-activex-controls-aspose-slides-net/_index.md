@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te ActiveX Denetimlerinde Ustalaşma
 
 ## giriiş
@@ -199,11 +194,3 @@ Becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bir sonraki proje
 
 1. **Aspose.Slides for .NET nedir?**
    Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve üzerinde değişiklik yapmalarına olanak tanıyan bir kütüphanedir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

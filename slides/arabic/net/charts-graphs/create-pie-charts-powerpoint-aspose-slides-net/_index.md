@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط دائري في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -164,11 +159,3 @@ using (Presentation pres = new Presentation())
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يساعدك هذا البرنامج التعليمي في تحسين عروضك التقديمية باستخدام Aspose.Slides. جرّب استخدام هذه الميزات واستكشف الإمكانيات المتاحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

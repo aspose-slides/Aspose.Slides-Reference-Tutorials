@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Normal dalam Slide Java
-
 
 ## Pengenalan Grafik Normal di Slide Java
 
@@ -248,11 +241,3 @@ Anda dapat menyesuaikan judul grafik lebih lanjut dengan memodifikasi properti `
 ### Bagaimana cara menyimpan grafik ke format file yang berbeda?
 
 Untuk menyimpan grafik ke format file yang berbeda, ubah `SaveFormat` parameternya di dalam `pres.save()` metode ke format yang diinginkan (misalnya, PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

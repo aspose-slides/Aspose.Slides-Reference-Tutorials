@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat šipky do PowerPointu pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -178,11 +173,3 @@ Aspose.Slides v Javě nabízí řadu možností pro integraci funkcí automatizo
 1. **Řízení projektu:** Automaticky generujte časové osy a závislosti úkolů se směrovými šipkami pro vizualizaci průběhu.
 2. **Vzdělávací nástroje:** Vytvářejte interaktivní diagramy, které pomáhají vysvětlit složité koncepty pomocí jasných, šipkami naznačených postupů.
 3. **Obchodní zprávy:** Vylepšete vývojové diagramy a mapy procesů v sestavách pomocí přizpůsobitelných šipek pro větší přehlednost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

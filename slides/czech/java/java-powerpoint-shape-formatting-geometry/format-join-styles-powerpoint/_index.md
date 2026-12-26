@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styly formátování spojení v PowerPointu
 
 ## Zavedení
@@ -120,11 +114,3 @@ Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspo
 Styly spojů čar označují tvar rohů, kde se setkávají dvě čáry. Mezi běžné styly patří pokos, zkosení a zaoblení.
 ### Kde najdu další dokumentaci k Aspose.Slides pro Javu?
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول كائنات PowerPoint OLE والمحتوى المضمن لـ Aspose.Slides Python
 
 توضح دروسنا التعليمية حول كائنات OLE كيفية العمل مع المحتوى المضمّن في عروض PowerPoint التقديمية باستخدام Aspose.Slides للغة Python. تغطي هذه الأدلة الشاملة إدراج جداول بيانات Excel ومستندات Word وأنواع ملفات أخرى ككائنات مضمّنة، وإدارة الملفات المرتبطة، والتحكم في سلوك الكائنات برمجيًا. يتضمن كل درس أمثلة عملية على أكواد Python لحالات التضمين الشائعة، مما يساعدك على إنشاء عروض تقديمية غنية تدمج بسلاسة المحتوى من مصادر متعددة.
@@ -47,11 +42,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

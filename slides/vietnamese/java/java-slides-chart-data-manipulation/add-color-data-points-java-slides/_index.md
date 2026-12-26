@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm màu cho các điểm dữ liệu trong Java Slides
-
 
 ## Giới thiệu về Thêm Màu cho Điểm Dữ liệu trong Java Slides
 
@@ -125,11 +118,3 @@ Có, bạn có thể tùy chỉnh nhiều khía cạnh khác nhau của biểu �
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 
 Bạn có thể tìm thêm ví dụ và tài liệu chi tiết về cách sử dụng Aspose.Slides cho Java trên [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) trang web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

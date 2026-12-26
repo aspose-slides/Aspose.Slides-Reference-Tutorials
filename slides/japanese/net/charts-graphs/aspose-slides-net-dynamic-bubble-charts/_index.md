@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した .NET での動的なバブルチャート: 完全ガイド
 
 ## 導入
@@ -150,11 +145,3 @@ using (Presentation pres = new Presentation())
 - **サポートフォーラム**： [コミュニティに参加する](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides で動的なチャートを作成し、データ視覚化の新たな可能性を今すぐ実現しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

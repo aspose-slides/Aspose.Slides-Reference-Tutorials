@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的树形图
-
 
 ## Java 幻灯片中的树形图图表介绍
 
@@ -160,11 +153,3 @@ finally
 ### 如何保存带有树状图的演示文稿？
 
 使用 `pres.save()` 方法以所需格式（例如 PPTX）保存带有树状图的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

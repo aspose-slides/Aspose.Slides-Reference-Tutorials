@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do właściwości modyfikujących w slajdach Java
-
 
 ## Wprowadzenie do dostępu Modyfikowanie właściwości w slajdach Java
 
@@ -125,11 +118,3 @@ Możesz obsługiwać błędy, używając mechanizmów obsługi wyjątków Javy. 
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów?
 
 Pełną dokumentację i przykłady kodu dla Aspose.Slides dla Java można znaleźć pod adresem [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

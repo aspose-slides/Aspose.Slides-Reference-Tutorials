@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドでOpen Docにアクセスする
-
 
 ## JavaスライドでOpen Docにアクセスする方法の紹介
 
@@ -94,11 +87,3 @@ Aspose.Slides for Java は、PowerPoint プレゼンテーションの作成、�
 ### 質問や問題がある場合、Aspose サポートに問い合わせるにはどうすればよいでしょうか?
 
 Aspose のサポートには、ウェブサイトに掲載されているサポートチャネルからお問い合わせいただけます。お問い合わせや問題が発生した場合には、専用のサポート体制で対応いたします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

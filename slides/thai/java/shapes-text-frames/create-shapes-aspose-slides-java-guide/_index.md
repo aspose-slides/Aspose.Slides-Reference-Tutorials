@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างรูปทรงด้วย Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์สำหรับการออกแบบงานนำเสนอแบบกำหนดเอง
 
 ## การแนะนำ
@@ -194,11 +189,3 @@ public class SavePresentationFeature {
 1. **เนื้อหาการศึกษา**:ปรับปรุงเนื้อหาการเรียนรู้ด้วยแผนภาพและผังงาน
 2. **รายงานทางธุรกิจ**:สร้างสไลด์ที่น่าสนใจด้วยกราฟและการแสดงภาพข้อมูลที่ไม่ซ้ำใคร
 3. **การเล่าเรื่องอย่างสร้างสรรค์**:ใช้รูปทรงที่กำหนดเองเพื่อแสดงเรื่องราวหรือแนวคิดอย่างมีชีวิตชีวา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

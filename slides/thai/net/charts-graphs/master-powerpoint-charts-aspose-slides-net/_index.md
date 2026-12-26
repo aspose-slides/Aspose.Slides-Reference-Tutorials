@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างแผนภูมิ PowerPoint ด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -276,11 +271,3 @@ class Program
 ## บทสรุป
 
 หากทำตามคู่มือที่ครอบคลุมนี้ คุณจะสามารถสร้างและปรับแต่งแผนภูมิ PowerPoint ได้โดยใช้ **Aspose.Slides สำหรับ .NET**บทช่วยสอนนี้ครอบคลุมทุกอย่างตั้งแต่การตั้งค่าสภาพแวดล้อมไปจนถึงการปรับปรุงภาพแผนภูมิและการบันทึกการนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

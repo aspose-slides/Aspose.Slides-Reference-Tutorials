@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come esportare una presentazione in PDF nel layout Handout utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -166,12 +161,3 @@ A5: Sì, puoi personalizzare l'output PDF con filigrane utilizzando opzioni aggi
 - **Forum di supporto**: [Comunità di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Questa guida completa ti aiuterà a implementare in modo efficace Aspose.Slides: Esporta PPT in PDF Handout in C#. Provalo e scopri la differenza che può fare!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

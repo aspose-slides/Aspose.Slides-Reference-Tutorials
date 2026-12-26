@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come collegare una cartella di lavoro Excel esterna a un grafico di PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -173,11 +168,3 @@ A4: Problemi comuni includono errori nel percorso dei file o dati non aggiornati
 
 **D5: Come posso gestire file Excel di grandi dimensioni con molti set di dati collegati a una presentazione?**
 R5: Per ottimizzare le prestazioni, valuta la possibilità di suddividere grandi set di dati in più cartelle di lavoro e di collegare a ciascun grafico solo i fogli necessari.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

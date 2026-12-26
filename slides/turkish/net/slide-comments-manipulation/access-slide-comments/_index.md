@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides kullanarak Slayt Yorumlarına Erişim
-
 
 Dinamik ve etkileşimli sunumların dünyasında, slaytlarınızdaki yorumları yönetmek iş birliği sürecinin önemli bir parçası olabilir. Aspose.Slides for .NET, slayt yorumlarına erişmek ve bunları düzenlemek için sağlam ve çok yönlü bir çözüm sunarak sunum iş akışınızı geliştirir. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak slayt yorumlarına erişme sürecini derinlemesine inceleyeceğiz.
 
@@ -120,11 +113,3 @@ Belgelere şu adresten ulaşabilirsiniz: [referans.aspose.com/slides/net/](https
 
 ### Aspose.Slides for .NET için lisans satın alabilir miyim?
 Evet, Aspose.Slides for .NET için bir lisans satın alabilirsiniz [bu bağlantı](https://purchase.aspose.com/buy) Projelerinizde kütüphanenin tüm potansiyelini ortaya çıkarmak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

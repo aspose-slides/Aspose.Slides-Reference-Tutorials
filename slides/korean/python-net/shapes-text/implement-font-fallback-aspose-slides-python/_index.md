@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션에서 글꼴 대체 기능을 구현하는 방법
 ## 소개
 프레젠테이션을 제작할 때 다양한 언어와 문자 집합에서 텍스트가 올바르게 표시되는지 확인하는 것은 매우 중요합니다. 특정 글꼴이 특정 유니코드 범위를 지원하지 않는 경우 이 작업이 어려울 수 있습니다. **Python용 Aspose.Slides**, 사용된 문자에 관계없이 슬라이드의 시각적 무결성을 유지하기 위해 글꼴 대체 규칙을 효과적으로 관리할 수 있습니다.
@@ -106,11 +101,3 @@ Python에서 Aspose.Slides를 사용할 때 성능을 최적화하려면:
 - [무료 체험](https://releases.aspose.com/slides/python-net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

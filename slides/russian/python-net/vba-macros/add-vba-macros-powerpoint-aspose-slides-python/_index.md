@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить макросы VBA в PowerPoint с помощью Aspose.Slides и Python
 
 ## Введение
@@ -200,11 +195,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/vba_AddVBAMacros_out.pptm", slides.export.S
 - **Покупка**: Изучите варианты лицензирования на [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Попробуйте функции бесплатно на [Бесплатные пробные версии Aspose](https://releases.aspose.com/slides/python-net/).
 - **Временная лицензия**: Подайте заявку на временную лицензию на сайте Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

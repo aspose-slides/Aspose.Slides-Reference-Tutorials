@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε εύκολα σχήμα έλλειψης με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -73,11 +67,3 @@ pres.Save(dataDir + "EllipseShp1_out.pptx", SaveFormat.Pptx);
 Ακολουθήστε το [σύνδεσμος προσωρινής άδειας χρήσης](https://purchase.aspose.com/temporary-license/) να ζητήσετε προσωρινή άδεια για δοκιμαστικούς σκοπούς.
 ### Χρειάζεστε βοήθεια ή έχετε συγκεκριμένες ερωτήσεις;
 Επισκεφθείτε το [Φόρουμ υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11) για να λάβετε βοήθεια από την κοινότητα και τους ειδικούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

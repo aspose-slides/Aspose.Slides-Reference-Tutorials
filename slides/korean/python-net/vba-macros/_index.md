@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint VBA 매크로 관리 튜토리얼
 
 Python 개발자를 위한 Aspose.Slides의 상세한 튜토리얼을 통해 VBA 매크로 처리 방법을 마스터하세요. 이 포괄적인 가이드는 PowerPoint 프레젠테이션에서 VBA 프로젝트와 매크로를 프로그래밍 방식으로 추출, 보존, 수정 및 관리하는 방법을 보여줍니다. 각 튜토리얼에는 일반적인 매크로 관리 시나리오에 대한 Python 코드 예제가 포함되어 있어, 적절한 보안 제어를 유지하면서 자동화 코드가 포함된 프레젠테이션을 효과적으로 처리할 수 있는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -35,11 +30,3 @@ Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 VBA
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Καταμέτρηση και διαγραφή πλαισίων αντικειμένων OLE με το Aspose.Slides για Python
 
 Στο σύγχρονο ψηφιακό τοπίο, η αποτελεσματική διαχείριση παρουσιάσεων είναι ζωτικής σημασίας. Αυτό το σεμινάριο θα σας διδάξει πώς να το χρησιμοποιείτε. **Aspose.Slides για Python** για την καταμέτρηση και διαγραφή πλαισίων OLE (Σύνδεση και Ενσωμάτωση Αντικειμένων) σε παρουσιάσεις PowerPoint, βελτιστοποιώντας τόσο την ποιότητα του περιεχομένου όσο και την απόδοση των αρχείων.
@@ -149,11 +144,3 @@ def delete_embedded_binary_objects():
 - [Λήψη Aspose.Slides για Python](https://releases.aspose.com/slides/python-net/)
 - [Αγορά Άδειας Χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में टेबल सेल के अंदर छवि जोड़ें
 
 ## परिचय
@@ -112,11 +106,3 @@ Aspose.Slides JPEG, PNG, BMP, आदि सहित विभिन्न छ�
 आप इसका संदर्भ ले सकते हैं [प्रलेखन](https://reference.aspose.com/slides/java/) अधिक विस्तृत जानकारी और उदाहरण के लिए.
 ### मैं Java के लिए Aspose.Slides कैसे खरीद सकता हूँ?
 आप इसे यहाँ से खरीद सकते हैं [Aspose वेबसाइट](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

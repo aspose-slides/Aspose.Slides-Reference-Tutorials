@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บีบอัดรูปภาพใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -197,11 +192,3 @@ Aspose.Slides มีคุณสมบัติหลากหลาย ทำ�
 - “การบีบอัดรูปภาพใน PowerPoint”
 - "Aspose.Slides สำหรับ Java"
 - “เครื่องมือเพิ่มประสิทธิภาพ PowerPoint”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

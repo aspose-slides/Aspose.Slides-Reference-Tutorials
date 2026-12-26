@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides .NET: personalizando as cores dos hiperlinks no PowerPoint
 
 ## Introdução
@@ -193,11 +188,3 @@ Explore outros recursos do Aspose.Slides para personalizar e automatizar ainda m
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia completo, você agora está preparado para aprimorar suas apresentações do PowerPoint com hiperlinks vibrantes usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

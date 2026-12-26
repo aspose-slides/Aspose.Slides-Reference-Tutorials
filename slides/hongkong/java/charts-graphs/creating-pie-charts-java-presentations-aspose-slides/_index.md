@@ -71,11 +71,6 @@ url: /zh-hant/java/charts-graphs/creating-pie-charts-java-presentations-aspose-s
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 簡報中使用 Aspose.Slides 建立圓形圖表
 
 ## 簡介
@@ -255,11 +250,3 @@ A: 可將 Aspose.Slides 與資料來源（例如 SQL 查詢）整合，於執行
 - [如何在 Aspose.Slides for Java 中新增與設定圖表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [在 Java 簡報中使用 Aspose.Slides 建立與自訂圖表](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [如何使用 Aspose.Slides Java 建立與設定簡報：逐步指南](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

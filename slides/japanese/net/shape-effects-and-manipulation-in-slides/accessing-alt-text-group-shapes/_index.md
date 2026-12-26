@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してグループ図形内の代替テキストにアクセスする
-
 
 プレゼンテーションの管理と操作に関しては、Aspose.Slides for .NET が強力なツールセットを提供します。この記事では、この API の特定の側面である、グループ図形内の代替テキストへのアクセスについて詳しく説明します。経験豊富な開発者の方でも、Aspose.Slides を使い始めたばかりの方でも、この包括的なガイドは、ステップバイステップの手順とコード例を示しながら、プロセスをわかりやすく解説します。最後まで読めば、Aspose.Slides を使用してグループ図形内の代替テキストを効果的に操作する方法をしっかりと理解できるようになります。
 
@@ -126,11 +119,3 @@ Aspose.Slides for .NETは以下からダウンロードできます。  [Aspose 
 ### Aspose.Slides は初心者と経験豊富な開発者の両方に適していますか?
 
 はい、Aspose.Slides はあらゆるスキルレベルの開発者に対応できるように設計されています。初心者の方はドキュメントに記載されているステップバイステップのガイドに従って操作でき、経験豊富な開発者の方は高度な機能を活用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

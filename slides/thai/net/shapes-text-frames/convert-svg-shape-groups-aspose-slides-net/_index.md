@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงงานนำเสนอของคุณ: แปลงภาพ SVG เป็นกลุ่มรูปร่างโดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -30,7 +25,6 @@
 ### ไลบรารีและการอ้างอิงที่จำเป็น
 - **Aspose.Slides สำหรับ .NET**:ไลบรารีนี้จำเป็นสำหรับการจัดการไฟล์ PowerPoint ด้วยโปรแกรม โปรดตรวจสอบว่าคุณมีเวอร์ชัน 21.7 ขึ้นไป
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - สภาพแวดล้อมการพัฒนาที่รองรับ C# (เช่น Visual Studio)
 - ความรู้พื้นฐานเกี่ยวกับการเขียนโปรแกรม .NET
@@ -150,11 +144,3 @@ Presentation pres = new Presentation();
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/slides/net/).
 - **สั่งซื้อและทดลองใช้งานฟรี**เยี่ยม [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy) สำหรับข้อมูลเพิ่มเติมในการซื้อใบอนุญาต
 - **สนับสนุน**: เข้าร่วมการสนทนาหรือขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

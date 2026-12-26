@@ -52,10 +52,6 @@ url: /ar/java/animations-transitions/advanced-slide-animations-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven: إتقان الرسوم المتحركة المتقدمة للشرائح في Java
 
 في عالم العروض التقديمية سريع الحركة اليوم، تعلم **كيفية إضافة الرسوم المتحركة** باستخدام Aspose Slides Maven يمنحك القدرة على إنشاء تأثيرات شرائح جذابة دون التعامل مع واجهات برمجة التطبيقات منخفضة المستوى. سواء كنت تبني محاضرة تعليمية، أو عرضًا للمنتج، أو عرضًا تقديميًا عالي المخاطر للمستثمرين، فإن الرسوم المتحركة المناسبة تحافظ على تركيز الجمهور وتعزز استيعاب الرسالة. يشرح هذا الدليل كيفية استخدام **Aspose.Slides** للغة Java مع **Maven** لإنشاء وتخصيص وحفظ الرسوم المتحركة المتقدمة للشرائح بسرعة وموثوقية.
@@ -334,10 +330,3 @@ A: الأمثلة تستهدف Aspose.Slides 25.4 (jdk16) لكن الإصدا�
 - [إضافة رسوم متحركة إلى مخطط PowerPoint باستخدام Aspose.Slides للغة Java – دليل خطوة بخطوة](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [إضافة حركة طيران إلى PowerPoint باستخدام Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [إنشاء PowerPoint ديناميكي Java – دليل أنواع الرسوم المتحركة في Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Python을 사용하여 PowerPoint 표 만들기
 
 PowerPoint 프레젠테이션에서 프로그래밍 방식으로 표를 만들면 시간을 절약하고 문서 전체의 일관성을 유지할 수 있습니다. 보고서 생성, 교육 자료 제작, 자동화된 프레젠테이션 도구 개발 등 어떤 작업을 하든 Aspose.Slides for Python을 사용하면 코드베이스에 표 생성 기능을 원활하게 통합하여 프로세스를 간소화할 수 있습니다. 이 단계별 가이드는 Aspose.Slides와 Python을 사용하여 첫 번째 슬라이드에 PowerPoint 표를 만드는 단계를 안내합니다.
@@ -111,11 +106,3 @@ for row in table.rows:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

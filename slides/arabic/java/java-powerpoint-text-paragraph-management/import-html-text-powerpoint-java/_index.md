@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد نص HTML في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -76,11 +70,3 @@ pres.save(dataDir + "output_out.pptx", SaveFormat.Pptx);
 نعم، يوفر Aspose.Slides واجهات برمجة التطبيقات لمعالجة دفعات فعالة من ملفات PowerPoint في Java.
 ### أين يمكنني العثور على المزيد من الأمثلة والدعم لـ Aspose.Slides؟
 قم بزيارة [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/) و [منتدى الدعم](https://forum.aspose.com/c/slides/11) للحصول على أمثلة مفصلة والمساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

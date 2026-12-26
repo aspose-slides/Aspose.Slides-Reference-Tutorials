@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Animasyonu ve Şekil Düzenlemesi
-
 
 ## giriiş
 
@@ -98,11 +91,3 @@ Aspose.Slides for Java'yı kullanarak PowerPoint'teki resimlere Duotone efektler
 Bu adım adım eğitimle Aspose.Slides for Java'yı kullanarak PowerPoint'e video karelerinin nasıl yerleştirileceğini öğrenin. Sunumlarınızı kolayca geliştirin.
 ### [PowerPoint'te OLE Nesnesinden Gömülü Dosya Verilerini Çıkarma](./extract-embedded-file-data-ole-object-powerpoint/)
 Aspose.Slides for Java'yı kullanarak PowerPoint sunumlarından gömülü dosya verilerini nasıl çıkaracağınızı öğrenin ve belge yönetimi yeteneklerini geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

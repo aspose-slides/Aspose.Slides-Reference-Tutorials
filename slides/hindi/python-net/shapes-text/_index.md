@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के लिए PowerPoint आकृतियाँ और पाठ हेरफेर ट्यूटोरियल
 
 हमारे आकार और टेक्स्ट ट्यूटोरियल, पायथन के साथ पावरपॉइंट प्रेजेंटेशन में विज़ुअल तत्वों में हेरफेर करने के लिए विस्तृत मार्गदर्शन प्रदान करते हैं। विभिन्न आकृतियों को बनाने, फ़ॉर्मेट करने और उनकी स्थिति निर्धारित करने, आकृतियों के भीतर टेक्स्ट जोड़ने और स्टाइल करने, टेक्स्ट बॉक्स के साथ काम करने और उन्नत टेक्स्ट फ़ॉर्मेटिंग को लागू करने के तरीके जानने के लिए इन व्यावहारिक गाइड का पालन करें। इन ट्यूटोरियल में सामान्य आकार और टेक्स्ट संचालन के लिए संपूर्ण पायथन कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो प्रेजेंटेशन सामग्री को अलग-अलग विज़ुअल तत्वों तक सटीक रूप से नियंत्रित कर सकते हैं।
@@ -257,11 +252,3 @@ Aspose.Slides Python का उपयोग करके PowerPoint आकृत
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra extraktion av punktfyllningsformat i PowerPoint med Aspose.Slides för Python-utvecklare
 
 ## Introduktion
@@ -171,11 +166,3 @@ A4: Absolut. Aspose.Slides tillåter inställning och uppdatering av punktformat
 
 **F5: Finns det en gräns för antalet bilder jag kan bearbeta med den här metoden?**
 A5: Den praktiska gränsen beror på systemets minne och prestanda, särskilt för mycket stora presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

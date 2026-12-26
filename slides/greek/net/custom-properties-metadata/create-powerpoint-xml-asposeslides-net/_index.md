@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να εξαγάγετε παρουσιάσεις PowerPoint ως XML χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -102,11 +97,3 @@ using (Presentation pres = new Presentation())
     // Αποθήκευση της παρουσίασης σε αρχείο
     pres.Save("output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

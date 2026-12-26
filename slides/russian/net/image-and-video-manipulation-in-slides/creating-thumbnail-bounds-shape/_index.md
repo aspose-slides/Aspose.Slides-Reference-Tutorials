@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание миниатюры с границами для формы в Aspose.Slides
 
 ## Введение
@@ -68,11 +62,3 @@ Aspose.Slides для .NET упрощает процесс работы с пре
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) связаться с сообществом и обратиться за помощью к опытным разработчикам.
 ### Могу ли я получить временную лицензию на Aspose.Slides?
 Да, вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/) для краткосрочных проектных нужд.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

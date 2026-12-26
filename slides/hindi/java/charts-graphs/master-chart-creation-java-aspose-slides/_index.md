@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा स्लाइड्स में चार्ट निर्माण और अनुकूलन में महारत हासिल करें
 
 Aspose.Slides for Java का उपयोग करके चार्ट निर्माण और अनुकूलन में महारत हासिल करके डेटा विज़ुअलाइज़ेशन की शक्ति को अनलॉक करें। यह व्यापक ट्यूटोरियल आपको अपने डेटा को आकर्षक और व्यावहारिक बनाने के लिए PowerPoint स्लाइड में चार्ट बनाने, कॉन्फ़िगर करने और सहेजने के बारे में मार्गदर्शन करता है।
@@ -219,11 +214,3 @@ Aspose.Slides for Java का उपयोग विभिन्न परिद
 
 ## संसाधन
 - [Aspose.Slides दस्तावेज़ीकरण](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

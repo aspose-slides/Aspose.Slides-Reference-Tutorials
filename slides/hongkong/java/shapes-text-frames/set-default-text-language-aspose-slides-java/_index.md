@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 簡報中實作預設文字語言
 
 ## 介紹
@@ -186,12 +181,3 @@ public class Main {
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 如有任何疑問，請隨時在下面的評論中提出或分享您使用 Aspose.Slides 的經驗。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

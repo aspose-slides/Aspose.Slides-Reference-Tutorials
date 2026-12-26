@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการไฟล์ PPT ด้วย Aspose.Slides สำหรับ Java
 
 ในยุคดิจิทัลทุกวันนี้ การนำเสนอถือเป็นสิ่งสำคัญสำหรับการสื่อสารทั้งทางวิชาชีพและทางวิชาการ การจัดการไฟล์เหล่านี้อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเพื่อให้มั่นใจถึงความปลอดภัยและประสิทธิภาพการทำงานที่เหมาะสมที่สุด พบกับ "Aspose.Slides for Java" ซึ่งเป็นเครื่องมืออันทรงพลังที่ช่วยให้คุณสร้าง จัดการ และรักษาความปลอดภัยไฟล์การนำเสนอได้อย่างง่ายดาย
@@ -187,11 +182,3 @@ A: ใช่ คุณสามารถรวมเข้ากับ Spring Bo
 - [เอกสารประกอบ Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [ฟอรั่มชุมชน](https://forum.aspose.com/c/slides/)
 - [เอกสารอ้างอิง API](https://apireference.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

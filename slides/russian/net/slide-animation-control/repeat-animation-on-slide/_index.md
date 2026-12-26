@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение анимации PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -74,11 +68,3 @@ Aspose.Slides поддерживает широкий спектр версий 
 Посещать [здесь](https://purchase.aspose.com/temporary-license/) для получения информации о получении временной лицензии.
 ### Нужна помощь или у вас есть еще вопросы?
 Присоединяйтесь к сообществу Aspose.Slides на [форум поддержки](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

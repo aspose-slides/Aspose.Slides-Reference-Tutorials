@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงความคิดเห็นสไลด์ใน Aspose.Slides
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ A: แน่นอน! บทช่วยสอนนี้มีตัวเล
 A: คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ถาม: ฉันสามารถขอความช่วยเหลือและการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ใด
 ก. เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อการสนับสนุนชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

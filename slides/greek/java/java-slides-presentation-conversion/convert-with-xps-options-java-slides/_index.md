@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή με τις Επιλογές XPS σε Διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή με επιλογές XPS σε διαφάνειες Java
 
@@ -122,12 +115,3 @@ finally
 ### Πώς μπορώ να χειριστώ εξαιρέσεις κατά τη χρήση του Aspose.Slides για Java;
 
 Για να χειριστείτε εξαιρέσεις, μπορείτε να χρησιμοποιήσετε μπλοκ try-catch γύρω από τον κώδικά σας όταν εργάζεστε με το Aspose.Slides. Ανατρέξτε στην τεκμηρίωση για συγκεκριμένες οδηγίες χειρισμού εξαιρέσεων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

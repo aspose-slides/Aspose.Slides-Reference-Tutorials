@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션에서 하이퍼링크를 제거하는 방법
 
 ## 소개
@@ -169,11 +164,3 @@ A5: 네, 디렉토리를 순환하고 각 파일에 동일한 논리를 프로�
 - **지원 포럼:** 토론에 참여하고 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
 
 Aspose.Slides를 구현하여 PowerPoint 파일을 관리하면 문서 처리 능력이 크게 향상됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

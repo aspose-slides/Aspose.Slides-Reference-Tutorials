@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 표의 텍스트 세로 정렬 마스터하기
 
 ## 소개
@@ -162,11 +157,3 @@ A5: 항상 리소스를 효과적으로 관리하고 지원을 위해 커뮤니�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Python용 Aspose.Slides를 사용하여 매력적인 프레젠테이션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

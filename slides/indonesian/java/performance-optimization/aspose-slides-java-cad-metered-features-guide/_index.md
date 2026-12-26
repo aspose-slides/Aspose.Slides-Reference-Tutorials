@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Fitur Terukur CAD di Aspose.Slides Java untuk Manajemen Data yang Efektif
 
 ## Perkenalan
@@ -206,11 +201,3 @@ Langkah selanjutnya termasuk mengeksplorasi fungsi pustaka yang lebih canggih at
 - **Mendukung**:Untuk pertanyaan apa pun, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan kekuatan Java Aspose.Slides dan fitur pengukurannya. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

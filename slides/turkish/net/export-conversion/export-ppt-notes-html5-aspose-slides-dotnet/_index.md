@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Notlu Sunumları HTML5'e Nasıl Aktarabilirsiniz
 
 ## giriiş
@@ -174,11 +169,3 @@ Sunum ihtiyaçlarınız için Aspose.Slides'ı tam olarak kullanmak üzere diğe
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Keyifli kodlamalar ve sunumlar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

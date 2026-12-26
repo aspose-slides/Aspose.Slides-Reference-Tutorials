@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Genereer miniaturen van PowerPoint-diavormen met Aspose.Slides .NET
 
 ## Invoering
@@ -148,11 +143,3 @@ Ontdek de extra functies van Aspose.Slides en overweeg de integratie ervan in gr
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 De implementatie van Aspose.Slides voor .NET in uw project opent talloze mogelijkheden. Probeer het uit en begin vandaag nog met het verbeteren van uw applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

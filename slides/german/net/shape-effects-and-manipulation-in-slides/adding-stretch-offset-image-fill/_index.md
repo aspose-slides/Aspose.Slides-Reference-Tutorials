@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen eines Streckungsversatzes zum Ausfüllen von Bildern in PowerPoint-Präsentationen
 
 ## Einführung
@@ -79,11 +73,3 @@ Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) fü
 Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/slides/net/) für detaillierte Informationen.
 ### Kann ich Aspose.Slides für .NET kaufen?
 Ja, Sie können das Produkt kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

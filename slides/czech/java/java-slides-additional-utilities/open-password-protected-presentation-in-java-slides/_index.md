@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevření prezentace chráněné heslem v aplikaci Java Slides
-
 
 ## Úvod do otevírání prezentací chráněných heslem v aplikaci Java Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides nabízí možnost nastavit a změnit heslo pro prezentaci, ale nen
 ### Kde najdu další příklady a dokumentaci k Aspose.Slides pro Javu?
 
 Podrobnou dokumentaci a další příklady naleznete v [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/) a na [Fórum Aspose.Slides](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

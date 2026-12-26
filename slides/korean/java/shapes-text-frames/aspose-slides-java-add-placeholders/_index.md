@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java Slides에 플레이스홀더 추가: 개발자를 위한 종합 가이드
 
 ## 소개
@@ -187,11 +182,3 @@ A5: 사용하지 않는 객체를 삭제하고 메모리를 효과적으로 관�
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides Java 문서](https://reference.aspose.com/slides/java/)
 - **다운로드**: [Java용 Aspose.Slides 받기](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

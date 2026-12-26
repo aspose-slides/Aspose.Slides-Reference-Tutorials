@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में सामान्य दृश्य स्थिति को मास्टर करें
 ## परिचय
 प्रेजेंटेशन दृश्यों को प्रभावी ढंग से प्रबंधित करना उपयोगकर्ता की सहभागिता को बढ़ाने और वर्कफ़्लो को सुव्यवस्थित करने के लिए महत्वपूर्ण है। यह ट्यूटोरियल प्रदर्शित करेगा कि पायथन के लिए Aspose.Slides का उपयोग करके सामान्य दृश्य सेटिंग्स को कैसे अनुकूलित किया जाए, जिससे क्षैतिज और ऊर्ध्वाधर बार स्थितियों को समायोजित करना, शीर्ष पुनर्स्थापना गुणों को कॉन्फ़िगर करना और आउटलाइन आइकन दृश्यता को प्रबंधित करना आसान हो जाता है।
@@ -119,11 +114,3 @@ Aspose.Slides के साथ काम करते समय, इन सु�
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

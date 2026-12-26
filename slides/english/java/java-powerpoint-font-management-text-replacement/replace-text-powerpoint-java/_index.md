@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-font-management-text-replacement/replace-text-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Text in PowerPoint using Java
 
 ## Introduction
@@ -88,11 +82,3 @@ Download the JAR file from the [download page](https://releases.aspose.com/slide
 Yes, Aspose.Slides for Java is designed to handle large and complex presentations efficiently.
 ### Where can I find more examples and documentation?
 You can find detailed documentation and examples on the [Aspose.Slides for Java documentation page](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

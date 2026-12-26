@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 教程：设置、幻灯片格式和文档管理
 ## Aspose.Slides for Java 入门
 **使用 Aspose.Slides 在 Java 中自动创建 PowerPoint 演示文稿**
@@ -214,11 +209,3 @@ This is third line");
 ## 性能考虑
 处理大型演示文稿时：
 - **优化内存使用：** 使用内存高效的数据结构和技术来处理大型数据集。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

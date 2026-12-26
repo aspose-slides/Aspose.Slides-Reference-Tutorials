@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effekttextruteparagraf i Java PowerPoint
 
 ## Introduktion
@@ -68,11 +62,3 @@ Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/
 Du kan få en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).
 ### Stöder Aspose.Slides för Java andra PowerPoint-filformat än .pptx?
 Ja, den stöder olika PowerPoint-format, inklusive .ppt, .pptx, .pptm, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

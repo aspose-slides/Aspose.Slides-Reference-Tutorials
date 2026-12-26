@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Regex kullanarak Metni Vurgulama
 
 ## giriiş
@@ -70,11 +64,3 @@ Ayrıntılı örnekleri ve kapsamlı belgeleri inceleyebilirsiniz [Burada](https
 Kesinlikle, vurgulamanın ötesinde, yazı tipi stili, hizalama ve daha fazlası dahil olmak üzere kapsamlı metin düzenleme özellikleri sunar.
 ### Satın almadan önce Aspose.Slides for Java'yı deneyebilir miyim?
 Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/) yeteneklerini değerlendirmek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

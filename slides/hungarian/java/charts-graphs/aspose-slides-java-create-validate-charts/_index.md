@@ -63,11 +63,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adjunk hozzá csoportosított oszlopdiagramot Java-ban az Aspose.Slides használatával
 
 A mai adat‑központú világban a diagramok segítségével történő információábrázolás elengedhetetlen a nyers számok világos betekintéssé alakításához. Ha **add clustered column chart**‑t szeretnél programozottan egy PowerPoint prezentációba illeszteni, az Aspose.Slides for Java tiszta, teljesen kezelt API‑t biztosít, amely lehetővé teszi a diagramok létrehozását, konfigurálását és validálását anélkül, hogy megnyitnád a PowerPointot. Akár jelentéskészítő motor, oktatási alkalmazás vagy valós‑idő műszerfal fejlesztésén dolgozol, ez az útmutató minden lépésen végigvezet – a könyvtár beállításától a végső prezentáció mentéséig.
@@ -250,17 +245,8 @@ A: A Java verzió platformfüggetlen, és fut Windows, Linux és macOS rendszere
 **Tesztelve:** Aspose.Slides for Java 25.4  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre diagramot Java-ban az Aspose.Slides használatával: Átfogó útmutató](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Diagram elrendezések létrehozása és validálása PowerPointban az Aspose.Slides for Java segítségével | SEO-optimalizált útmutató](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Hogyan adjunk hozzá és konfiguráljunk diagramokat prezentációkban az Aspose.Slides for Java használatával](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

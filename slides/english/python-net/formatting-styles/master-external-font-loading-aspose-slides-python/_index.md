@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Loading External Fonts in Python Presentations with Aspose.Slides
 
 Customizing fonts can significantly enhance the visual impact of your presentations. This comprehensive guide will teach you how to load external fonts using Aspose.Slides for Python, ensuring your slides are both professional and unique.
@@ -146,11 +141,3 @@ As next steps, consider exploring other advanced features of Aspose.Slides or in
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 By following this guide, you are equipped to enhance your presentations with custom fonts, leveraging the full potential of Aspose.Slides for Python. Give it a try and see how it transforms your projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

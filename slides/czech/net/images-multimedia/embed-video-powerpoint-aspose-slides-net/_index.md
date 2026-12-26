@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit video do snímku PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -183,11 +178,3 @@ Pro další čtení a zdroje:
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Zvládnutím těchto kroků budete dobře vybaveni k vytváření dynamických a multimediálně bohatých prezentací pomocí Aspose.Slides pro .NET. Začněte experimentovat ještě dnes a uvidíte, jaký rozdíl to může přinést ve vaší prezentaci!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

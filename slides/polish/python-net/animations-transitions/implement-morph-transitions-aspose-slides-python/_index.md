@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja przejść Morph w prezentacjach PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -166,11 +161,3 @@ A5: Regularnie zapisuj prezentacje, efektywnie zarządzaj pamięcią i unikaj pr
 - **Forum wsparcia**: [Wsparcie Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Dzięki tym zasobom jesteś dobrze wyposażony, aby odkryć pełne możliwości Aspose.Slides dla Pythona i przenieść swoje prezentacje PowerPoint na wyższy poziom. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

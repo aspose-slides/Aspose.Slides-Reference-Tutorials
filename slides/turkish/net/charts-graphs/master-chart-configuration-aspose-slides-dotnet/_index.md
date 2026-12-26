@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile .NET'te Grafik Yapılandırmasında Ustalaşma
 
 ## giriiş
@@ -207,11 +202,3 @@ Bu adımlarla, Aspose.Slides for .NET kullanarak grafikleri etkili bir şekilde 
 - ".NET için Aspose.Slides"
 - ".NET'te grafik yapılandırması"
 - "Aspose.Slides grafik özelleştirme"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

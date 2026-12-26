@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengkloning Slide PowerPoint dan Tata Letak Master Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -32,7 +27,6 @@ Sebelum memulai, pastikan lingkungan pengembangan Anda telah disiapkan dengan be
 ### Pustaka dan Versi yang Diperlukan
 - **Aspose.Slides untuk Java** versi 25.4 atau lebih baru.
   
-
 ### Persyaratan Pengaturan Lingkungan
 - Pastikan Anda telah mengonfigurasi Maven atau Gradle, atau bersiaplah untuk mengunduh JAR secara langsung.
 
@@ -180,12 +174,3 @@ Siap mencoba menerapkan solusi ini? Mulailah dengan menyiapkan Aspose.Slides di 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memperluas kemampuan aplikasi Java Anda menggunakan Aspose.Slides. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

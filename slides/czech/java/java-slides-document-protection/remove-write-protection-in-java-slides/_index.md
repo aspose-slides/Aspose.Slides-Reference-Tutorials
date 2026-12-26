@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění ochrany proti zápisu v Java Slides
-
 
 ## Úvod do odstranění ochrany proti zápisu v Javě Slides
 
@@ -116,11 +109,3 @@ Ano, programově odstraňovat ochranu proti zápisu by se mělo s opatrností a 
 ### Kde najdu více informací o Aspose.Slides pro Javu?
 
 Dokumentaci k Aspose.Slides pro Javu naleznete na adrese [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

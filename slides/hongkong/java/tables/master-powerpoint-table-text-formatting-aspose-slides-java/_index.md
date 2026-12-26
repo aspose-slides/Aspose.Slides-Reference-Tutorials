@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 表格文字格式
 ## 介紹
 您是否曾努力以程式設計方式設定 PowerPoint 表格中的文字格式？無論是對齊文字、調整字體大小或設定邊距，手動執行這些操作都很繁瑣且容易出錯。透過 Aspose.Slides for Java 的強大功能，您可以精確、輕鬆地自動執行這些任務。
@@ -155,11 +150,3 @@ A3：使用 try-catch 區塊來管理 IOException 或特定的 Aspose.Slides 異
 A4：雖然沒有明確限制，但簡報非常大時效能可能會下降。如果需要，透過處理較小的段進行最佳化。
 **Q5：我如何為改進 Aspose.Slides 做出貢獻？**
 A5：加入 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 討論功能或報告錯誤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

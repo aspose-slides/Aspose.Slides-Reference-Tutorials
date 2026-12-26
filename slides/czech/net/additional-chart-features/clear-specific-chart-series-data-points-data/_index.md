@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vymazání specifických datových bodů řady grafů pomocí Aspose.Slides .NET
-
 
 Aspose.Slides pro .NET je výkonná knihovna, která vám umožňuje programově pracovat s prezentacemi v PowerPointu. V tomto tutoriálu vás provedeme procesem mazání konkrétních datových bodů řady grafů v prezentaci v PowerPointu pomocí knihovny Aspose.Slides pro .NET. Po skončení tohoto tutoriálu budete schopni snadno manipulovat s datovými body grafů.
 
@@ -103,11 +96,3 @@ Ano, vzhled grafů si můžete přizpůsobit úpravou jejich vlastností, jako j
 
 ### Existuje nějaká komunita nebo komunita vývojářů pro Aspose.Slides pro .NET?
 Ano, můžete se připojit ke komunitě Aspose na jejich fóru, kde můžete diskutovat, klást otázky a sdílet své zkušenosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Inner Shadow trong Java PowerPoint Presentations
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ Bạn có thể thêm nhiều hình dạng khác nhau bằng cách sử dụng `
 Có, bạn có thể tùy chỉnh nhiều thông số khác nhau của hiệu ứng đổ bóng, chẳng hạn như bán kính làm mờ, hướng, khoảng cách và màu sắc, để phù hợp với nhu cầu của bạn.
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Bạn có thể tham khảo [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết thông tin chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

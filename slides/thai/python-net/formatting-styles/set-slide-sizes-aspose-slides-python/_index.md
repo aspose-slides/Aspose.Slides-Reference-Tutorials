@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าขนาดสไลด์โดยใช้ Aspose.Slides สำหรับ Python
 
 คุณกำลังมองหาวิธีปรับขนาดสไลด์ของงานนำเสนอ PowerPoint โดยใช้ Python แบบโปรแกรมอยู่ใช่หรือไม่ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการตั้งค่าขนาดสไลด์ในไฟล์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python หากทำตามบทช่วยสอนนี้ คุณจะสามารถปรับแต่งเค้าโครงงานนำเสนอให้ตรงตามความต้องการของคุณได้อย่างแม่นยำ
@@ -141,11 +136,3 @@ license.set_license("path_to_your_license.lic")
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/python-net/)
 
 สำรวจทรัพยากรเหล่านี้เพื่อปรับปรุงทักษะการนำเสนออัตโนมัติของคุณด้วย Aspose.Slides สำหรับ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

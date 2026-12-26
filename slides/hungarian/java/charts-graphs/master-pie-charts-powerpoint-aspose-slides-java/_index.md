@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kördiagramok létrehozása és testreszabása PowerPointban az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -189,11 +184,3 @@ A3: Optimalizálja az adatkezelést, és vegye figyelembe a memóriakezelési te
 
 **4. kérdés: Lehetséges a kördiagramokat más formátumokba exportálni?**
 A4: Igen, az Aspose.Slides támogatja a diagramok exportálását különféle kép- és dokumentumformátumokba a szélesebb körű kompatibilitás érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

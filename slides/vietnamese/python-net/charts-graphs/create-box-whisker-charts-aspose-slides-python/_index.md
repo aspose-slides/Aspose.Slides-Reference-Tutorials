@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ hộp và biểu đồ râu trong Python bằng Aspose.Slides
 
 ## Cách tạo biểu đồ hộp và râu bằng Aspose.Slides cho Python
@@ -221,11 +216,3 @@ Tích hợp Aspose.Slides với Python cho phép tạo các bài thuyết trình
 - **Tối ưu hóa dữ liệu đầu vào:** Đảm bảo rằng tập dữ liệu của bạn sạch và có cấu trúc tốt trước khi tạo biểu đồ để tránh lỗi trong quá trình trực quan hóa.
 - **Tối ưu hóa tùy chỉnh biểu đồ:** Sử dụng các tùy chọn tùy chỉnh của Aspose.Slides một cách khôn ngoan để tăng khả năng đọc biểu đồ mà không làm bài thuyết trình quá tải với quá nhiều thành phần.
 - **Tự động hóa các tác vụ lặp đi lặp lại:** Tận dụng các tập lệnh Python để tự động hóa các tác vụ lặp đi lặp lại như định dạng dữ liệu và tạo biểu đồ, giúp tiết kiệm thời gian và giảm lỗi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

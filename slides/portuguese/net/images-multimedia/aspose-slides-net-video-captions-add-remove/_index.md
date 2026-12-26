@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adicionar e remover legendas de vídeo no Aspose.Slides .NET: um guia completo
 
 Na era digital atual, capturar a atenção do público durante as apresentações é mais importante do que nunca. Adicionar legendas aos vídeos em slides pode aumentar significativamente o engajamento e a acessibilidade. Seja você um desenvolvedor ou designer de apresentações, dominar o gerenciamento de legendas de vídeo com o Aspose.Slides para .NET é essencial.
@@ -192,11 +187,3 @@ R5: Embora o Aspose.Slides lide com arquivos grandes de forma eficiente, conside
 - **Licença de compra**: [Comprar agora](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Iniciar teste gratuito](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

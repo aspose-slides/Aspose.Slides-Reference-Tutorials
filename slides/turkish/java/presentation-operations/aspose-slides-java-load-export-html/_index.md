@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Sunumları HTML'ye Yükleme ve Dışa Aktarma
 
 Günümüzün dijital çağında, dinamik içerik paylaşımına bağımlı olan işletmeler ve bireyler için sunum dosyalarını etkin bir şekilde yönetmek hayati önem taşır. İster bir eğitim kılavuzunu güncelleyin, ister bir pazarlama konuşması dağıtın, sunumları sorunsuz bir şekilde yükleyip dışa aktarabilme yeteneği zamandan tasarruf sağlayabilir ve üretkenliği artırabilir. Bu eğitimde, mevcut sunum dosyalarını HTML'ye dönüştürmek için Aspose.Slides for Java'yı nasıl kullanabileceğinizi keşfedeceğiz; bu, içerik dağıtımı için yeni yollar açan çok yönlü bir biçimdir.
@@ -206,11 +201,3 @@ Sunum içeriğinin, özellikle metnin HTML'e aktarılması, web yayıncılığı
 ## Performans Hususları
 
 - **Bellek Yönetimi:** Kullanmak `dispose()` Kaynakları serbest bırakmak ve bellek sızıntılarını önlemek için özenle çalışıyoruz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

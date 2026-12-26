@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrazione audio e video
-
 
 ## Introduzione:
 
@@ -39,11 +32,3 @@ Scopri come estrarre l'audio dai collegamenti ipertestuali utilizzando Aspose.Sl
 Scopri come estrarre l'audio dalle timeline di PowerPoint utilizzando Aspose.Slides per .NET. Una guida passo passo con esempi di codice.
 ### [Estrarre video dalla diapositiva](./extract-video/)
 Padroneggia l'estrazione video dalle diapositive di PowerPoint utilizzando Aspose.Slides per .NET. Segui la nostra guida con esempi di codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Alakzatok zökkenőmentes összekapcsolása .NET-ben
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Az Aspose.Slides for .NET támogatja a különféle alakzatok összekapcsolásá
 Az Aspose.Slides dokumentációjában megtalálod a csatlakozók megjelenésének, például a vonalstílusnak és a színnek a testreszabására szolgáló módszereket.
 ### Van közösségi fórum az Aspose.Slides támogatásához?
 Igen, segítséget kérhetsz és megoszthatod a tapasztalataidat a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

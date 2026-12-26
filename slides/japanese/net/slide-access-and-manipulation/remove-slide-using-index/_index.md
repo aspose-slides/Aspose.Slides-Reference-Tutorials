@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 連続インデックスによるスライドの消去
-
 
 ## シーケンシャルインデックスによるスライド消去の紹介
 
@@ -94,11 +87,3 @@ Aspose.Slides for .NETライブラリはAsposeのウェブサイトからダウ�
 ### Aspose.Slides for .NET について詳しく知るにはどうすればよいですか?
 
 Aspose.Slides for .NETの詳細なドキュメントとAPIリファレンスは、 [ドキュメントページ](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

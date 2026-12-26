@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Slide Catatan menggunakan Aspose.Slides
-
 
 Di era digital saat ini, membuat presentasi yang menarik merupakan keterampilan yang penting. Aspose.Slides for .NET adalah alat yang hebat yang memungkinkan Anda untuk memanipulasi dan menyesuaikan slide presentasi Anda dengan mudah. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui beberapa tugas penting menggunakan Aspose.Slides for .NET. Kami akan membahas cara mengelola header dan footer dalam slide catatan, menghapus catatan pada slide tertentu, dan menghapus catatan dari semua slide.
 
@@ -173,12 +166,3 @@ Ya, Anda dapat memperoleh lisensi sementara untuk tujuan pengujian dari [tautan 
 ### Bisakah saya memanipulasi aspek lain dari presentasi PowerPoint dengan Aspose.Slides untuk .NET?
 
 Ya, Aspose.Slides untuk .NET menawarkan berbagai fitur untuk manipulasi presentasi PowerPoint, termasuk slide, bentuk, teks, dan banyak lagi. Jelajahi dokumentasi untuk detailnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

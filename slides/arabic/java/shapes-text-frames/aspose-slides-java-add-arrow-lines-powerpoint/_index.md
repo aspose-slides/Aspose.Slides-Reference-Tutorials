@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: إضافة خطوط على شكل أسهم إلى شرائح PowerPoint
 
 ## مقدمة
@@ -175,12 +170,3 @@ A5: قم بتنزيل الإصدار الأحدث من [إصدارات Aspose.Sl
 - **تحميل:** [أحدث الإصدارات](https://releases.aspose.com/slides/java/)
 - **شراء:** [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

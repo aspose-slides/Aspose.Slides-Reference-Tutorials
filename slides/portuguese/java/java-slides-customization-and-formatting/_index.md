@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalização e formatação de slides Java
-
 
 Neste artigo, vamos nos aprofundar no mundo da personalização e formatação de slides em Java usando o Aspose.Slides para Java. Seja você um desenvolvedor experiente ou iniciante em apresentações em Java, nossa lista de tutoriais será seu guia para aproveitar todo o potencial do Aspose.Slides.
 
@@ -57,11 +50,3 @@ Aprenda a definir propriedades de fonte em slides Java usando o Aspose.Slides pa
 Aprimore seus gráficos com o Aspose.Slides para Java. Aprenda a definir o eixo de posição em slides Java, criar apresentações incríveis e personalizar layouts de gráficos com facilidade.
 ### [Definindo o ângulo de rotação em slides Java](./setting-rotation-angle-java-slides/)
 Otimize seus slides Java com o Aspose.Slides para Java. Aprenda a definir ângulos de rotação para elementos de texto. Guia passo a passo com código-fonte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg beolvasása SmartArt Node-ból Java PowerPointban
 
 ## Bevezetés
@@ -74,11 +68,3 @@ Igen, az Aspose.Slides for Java kereskedelmi forgalomban is használható. Licen
 Igen, ingyenesen kipróbálhatod az Aspose.Slides-t Java-ban. [itt](https://releases.aspose.com/).
 ### Hol találok támogatást az Aspose.Slides Java-hoz?
 Technikai segítségért és közösségi támogatásért látogassa meg a következőt: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

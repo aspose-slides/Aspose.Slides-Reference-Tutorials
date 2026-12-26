@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドにおける図形効果と操作
-
 
 ## 導入
 
@@ -71,11 +64,3 @@ Aspose.Slides for .NET を使用してコネクタラインの角度を調整し
 Aspose.Slides を使って、プレゼンテーションスライドでコネクタを使って図形を接続する方法を学び、プレゼンテーションのスキルを向上させましょう。今すぐビジュアルストーリーテリングのレベルアップを目指しましょう！
 ### [Aspose.Slides を使用したプレゼンテーション スライドの接続サイトを使用して図形を接続する](./connecting-shape-using-connection-site/)
 Aspose.Slides を使って、プレゼンテーションスライド内の接続サイトを使って図形を繋げる方法を学び、プレゼンテーションスキルを向上させましょう。詳細なガイドとコード例をご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

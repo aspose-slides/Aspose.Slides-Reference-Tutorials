@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF formátum konvertálása Jegyzet segítségével Java Slides-ben
-
 
 ## Bevezetés a TIFF fájlok konvertálásához Jegyzetekkel Java Slides-ben
 
@@ -119,11 +112,3 @@ Igen, az Aspose.Slides for Java egy robusztus és megbízható könyvtár, amely
 ### Vannak-e licencelési szempontok az Aspose.Slides for Java használatához a projektemben?
 
 Igen, az Aspose.Slides Java-hoz való kereskedelmi célú felhasználásához érvényes licenc szükséges. A licencelési részleteket az Aspose weboldalán találja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

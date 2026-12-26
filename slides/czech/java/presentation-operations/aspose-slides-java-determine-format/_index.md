@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Určení formátů prezentačních souborů pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -162,11 +157,3 @@ Nyní máte znalosti o určování formátů prezentačních souborů pomocí As
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k dalšímu prozkoumání Aspose.Slides a k využití jeho plného potenciálu ve vašich projektech v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

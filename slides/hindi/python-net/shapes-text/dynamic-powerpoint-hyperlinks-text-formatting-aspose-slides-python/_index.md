@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में हाइपरलिंक कैसे जोड़ें और टेक्स्ट को फ़ॉर्मेट करें
 
 ## परिचय
@@ -216,11 +211,3 @@ def create_and_format_text():
    - हां, आप Aspose.Slides का उपयोग करके PowerPoint के भीतर विभिन्न पाठ तत्वों पर हाइपरलिंक लागू कर सकते हैं।
 3. **Python के लिए Aspose.Slides सेट करते समय कुछ सामान्य समस्याएं क्या हैं?**
    - सुनिश्चित करें कि आपके पास पायथन का सही संस्करण है और सभी निर्भरताएं ठीक से स्थापित हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

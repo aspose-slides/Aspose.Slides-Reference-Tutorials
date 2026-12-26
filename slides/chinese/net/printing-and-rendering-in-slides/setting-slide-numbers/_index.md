@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 设置演示文稿的幻灯片编号
 
 ## 介绍
@@ -71,11 +65,3 @@ Aspose.Slides for .NET 让您能够轻松设置幻灯片编号，掌控演示文
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 获得社区支持或探索高级支持选项。
 ### 我可以在购买之前试用 Aspose.Slides 吗？
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

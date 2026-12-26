@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية فتح وحفظ عروض PowerPoint المحمية بكلمة مرور باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -167,11 +162,3 @@ pres.Save(outputPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **تحميل**:الوصول إلى الإصدارات عبر [إصدارات Aspose](https://releases.aspose.com/slides/net/).
 - **شراء**:فكر في شراء ترخيص كامل إذا كنت بحاجة إلى ميزات ودعم موسع.
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة المجانية لاستكشاف إمكانيات Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Paragraf Yazı Tipi Özelliklerinde Ustalaşma
 
 Python kullanarak paragraf yazı tiplerini dinamik olarak özelleştirerek PowerPoint sunumlarınızı geliştirin. Bu eğitim, güçlü Aspose.Slides kütüphanesini kullanarak PowerPoint slaytlarındaki paragraf yazı tipi özelliklerini yönetmenizde size rehberlik ederek görsel olarak çekici ve profesyonelce tasarlanmış sunumları zahmetsizce oluşturmanızı sağlar.
@@ -190,11 +185,3 @@ A: Bu örnek belirli slaytları değiştirirken, değişiklikleri sunumunuzun ta
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimi tamamladığınıza göre, sunum içeriğinizi canlandırmak için Aspose.Slides'ı denemeye başlayabilirsiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

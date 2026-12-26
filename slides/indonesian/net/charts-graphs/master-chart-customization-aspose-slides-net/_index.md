@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kustomisasi Bagan Utama di Aspose.Slides .NET: Menyembunyikan dan Meningkatkan Elemen Bagan
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Coba
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Panduan ini menyediakan pendekatan komprehensif untuk menyesuaikan grafik dalam presentasi Anda menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

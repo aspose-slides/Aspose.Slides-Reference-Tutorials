@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός προεπιλεγμένης γλώσσας κειμένου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -74,11 +68,3 @@ finally {
 Ναι, το Aspose.Slides για Java παρέχει API που υποστηρίζουν την ενσωμάτωση με δημοφιλείς πλατφόρμες cloud.
 ### Μπορώ να αξιολογήσω το Aspose.Slides για Java πριν το αγοράσω;
 Ναι, μπορείτε να αποκτήσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για Java από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

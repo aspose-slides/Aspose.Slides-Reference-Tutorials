@@ -70,11 +70,6 @@ url: /th/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การทำอัตโนมัติสไลด์ PowerPoint ด้วย Aspose.Slides Java
 
 ## บทนำ
@@ -306,11 +301,3 @@ Aspose.Slides for Java มีประโยชน์ในหลายสถา
 - [การประมวลผล PowerPoint เป็นชุดด้วย Java - บทแนะนำสำหรับ Aspose.Slides](/slides/java/batch-processing/)
 - [สร้าง Presentation ด้วยโปรแกรมใน Java - ทำอัตโนมัติการเปลี่ยนภาพ PowerPoint ด้วย Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [วิธีเพิ่มแผนภูมิลงใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอน](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

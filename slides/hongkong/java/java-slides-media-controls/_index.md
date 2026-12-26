@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides For Java 進行媒體控制
-
 
 在當今數位時代，簡報不僅僅是帶有文字和圖像的靜態幻燈片。它們已經演變成吸引和迷住觀眾的動態、互動體驗。如果您是 Java 開發人員，希望為您的簡報添加新的維度，那麼您來對地方了。在本文中，我們將探討如何使用 Aspose.Slides for Java 教學在 Java 投影片中實現媒體控制。
 
@@ -59,11 +52,3 @@
 了解如何使用 Aspose.Slides for Java 更新 Java 投影片中的簡報屬性。自訂作者、標題等，以獲得有影響力的簡報。
 ### [在 Java Slides 中使用另一個簡報作為範本來更新簡報屬性](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 使用 Aspose.Slides for Java 透過更新的元資料增強 PowerPoint 簡報。學習使用 Java Slides 中的模板更新作者、標題和關鍵字等屬性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

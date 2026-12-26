@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de imágenes y vídeos en diapositivas
-
 
 ## Introducción a la manipulación de imágenes y vídeos en Aspose.Slides
 
@@ -34,7 +27,6 @@ A lo largo de este tutorial, profundizaremos en las complejidades de la manipula
 - Animación y transición: sumérjase en el mundo de las animaciones y las transiciones, y vea cómo se pueden usar las imágenes y los videos para crear secuencias visuales cautivadoras.
 
 Al finalizar este tutorial, tendrás una base sólida para usar Aspose.Slides y manipular imágenes y vídeos en tus presentaciones, mejorando el atractivo visual y la interacción de tu contenido. Tanto si eres un desarrollador que busca mejorar sus presentaciones empresariales como un educador que busca formas innovadoras de transmitir conceptos, este tutorial es tu puerta de entrada para descubrir el potencial del contenido multimedia en las diapositivas.
-
 
 ## Tutoriales de manipulación de imágenes y vídeos en diapositivas
 ### [Creación de una miniatura con límites de forma en Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Aprenda a mejorar las diapositivas de sus presentaciones añadiendo fotogramas d
 Aprenda a extraer datos de archivos incrustados de objetos OLE en presentaciones de PowerPoint con Aspose.Slides para .NET. Siga esta guía paso a paso con el código fuente para recuperar y procesar datos incrustados sin problemas.
 ### [Rellenar formas con degradado en diapositivas de presentación con Aspose.Slides](./filling-shapes-gradient/)
 Aprende a mejorar tus diapositivas con degradados cautivadores usando Aspose.Slides para .NET. Sigue esta guía paso a paso con el código fuente completo para rellenar formas con degradados, desde lineales hasta radiales, añadiendo profundidad y dimensión.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

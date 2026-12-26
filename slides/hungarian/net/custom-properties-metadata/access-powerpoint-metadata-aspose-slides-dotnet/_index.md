@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint metaadatok elérése az Aspose.Slides for .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan érheti el a beépített pr
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Nyugodtan fedezd fel ezeket az erőforrásokat, és fejleszd prezentációkezelési képességeidet az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

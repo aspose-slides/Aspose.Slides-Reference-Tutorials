@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera utan XPS-alternativ i Java Slides
-
 
 ## Introduktion Konvertera PowerPoint till XPS utan XPS-alternativ i Aspose.Slides för Java
 
@@ -101,11 +94,3 @@ Ja, Aspose.Slides för Java erbjuder olika utdataformat förutom XPS, till exemp
 ### Hur kan jag hantera undantag under konverteringsprocessen?
 
 Du kan implementera undantagshantering för att smidigt hantera eventuella fel som kan uppstå under konverteringsprocessen. Som visas i koden, en `try` och `finally` block används för att säkerställa korrekt resurshantering även om ett undantag inträffar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

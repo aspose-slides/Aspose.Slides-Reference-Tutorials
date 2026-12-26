@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képkeretek hozzáadása és formázása PowerPointban az Aspose.Slides Python könyvtár használatával
 
 ## Bevezetés
@@ -196,11 +191,3 @@ Gratulálunk, hogy elsajátítottad a képkeretek hozzáadásának és formázá
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/slides/python-net/).
 - **Vásárlás**: Fontolja meg egy licenc megvásárlását a kiterjesztett használathoz a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Teszteld az Aspose.Slides-t ingyenes próbaverzióval vagy ideiglenes licenccel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

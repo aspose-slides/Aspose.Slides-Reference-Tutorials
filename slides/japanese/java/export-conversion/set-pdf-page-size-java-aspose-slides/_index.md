@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してプレゼンテーションの PDF ページ サイズを設定する方法
 ## 導入
 Javaを使ってプレゼンテーションからエクスポートしたPDFのページサイズをカスタマイズしたいとお考えですか？スライドを印刷用に準備する場合でも、デジタルで共有する場合でも、適切なページサイズを設定することは非常に重要です。このチュートリアルでは、Aspose.Slides for Javaを使ってプレゼンテーションをPDFにエクスポートする際のページサイズを設定する方法を説明します。このスキルを習得すれば、プレゼンテーションが特定の書式設定要件をシームレスに満たすことができるようになります。
@@ -107,11 +102,3 @@ A3: 定期的に最新バージョンに更新し、ライセンスを適切に�
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/java/)
 これらのリソースを活用して、Aspose.Slides for Java に関する知識と能力を広げましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

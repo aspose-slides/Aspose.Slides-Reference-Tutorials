@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un gráfico de mapa interactivo en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -158,11 +153,3 @@ Siguiendo esta guía, ha aprendido a crear un gráfico de mapa interactivo en Po
 - **Apoyo**: https://forum.aspose.com/c/slides/11
 
 ¡Comience hoy mismo su viaje hacia la creación de gráficos de mapas dinámicos e informativos con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

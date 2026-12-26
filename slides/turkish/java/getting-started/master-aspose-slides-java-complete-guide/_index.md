@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides: Sunum Oluşturma ve Slayt Yönetimine İlişkin Tam Kılavuz
 
 Kullanıma ilişkin kapsamlı kılavuzunuza hoş geldiniz. **Java için Aspose.Slides**, Java uygulamalarında sunumların oluşturulmasını ve düzenlenmesini basitleştirmek için tasarlanmış güçlü bir kütüphanedir. Slaytları programatik olarak yönetmekte zorluk çektiyseniz veya sunum özelliklerini geliştirmek için sağlam bir çözüme ihtiyaç duyduysanız, bu eğitim tam size göre hazırlanmıştır.
@@ -181,11 +176,3 @@ Sunum yönetiminizi bir üst seviyeye taşımaya hazır mısınız? Daha fazla �
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

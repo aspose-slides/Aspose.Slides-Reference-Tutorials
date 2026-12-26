@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 문단에 '비행' 애니메이션 효과를 추가하는 방법
 ## 소개
 아이디어를 발표하든 기조 연설을 하든 매력적인 프레젠테이션을 만드는 것은 매우 중요합니다. 청중을 사로잡는 한 가지 방법은 PowerPoint의 "날아라" 효과와 같은 역동적인 애니메이션을 사용하는 것입니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 슬라이드의 특정 단락에 이러한 애니메이션을 추가하는 방법을 안내합니다.
@@ -126,11 +121,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 다음 리소스를 참
 - **지원 포럼**: [질문하기](https://forum.aspose.com/c/slides/11)
 
 다음 리소스를 탐색하여 Aspose.Slides에 대한 이해를 높이고 프로젝트에서 잠재력을 극대화하세요. 즐거운 애니메이션 제작 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

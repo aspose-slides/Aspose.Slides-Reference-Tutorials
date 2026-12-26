@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de traitement de texte avancé pour PowerPoint (Aspose.Slides) et Python
 
 Maîtrisez les opérations textuelles complexes grâce à nos tutoriels Python Aspose.Slides pour un traitement de texte avancé. Ces guides détaillés vous expliquent comment implémenter la fonctionnalité de recherche et de remplacement, extraire du contenu textuel, effectuer une analyse de contenu et automatiser la manipulation de texte dans des présentations complètes. Chaque tutoriel inclut des exemples de code Python fonctionnels qui illustrent comment traiter et transformer efficacement le contenu textuel dans des présentations PowerPoint, vous aidant ainsi à créer de puissantes solutions d'automatisation de documents.
@@ -62,11 +57,3 @@ Apprenez à automatiser la mise en forme du texte dans vos présentations PowerP
 - [Télécharger Aspose.Slides pour Python-net](https://releases.aspose.com/slides/python-net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

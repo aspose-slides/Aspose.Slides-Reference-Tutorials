@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-shape-formatting-geometry/fill-shapes-solid-color-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fill Shapes with Solid Color in PowerPoint
 
 ## Introduction
@@ -93,11 +87,3 @@ Yes, Aspose.Slides for Java allows you to open, edit, and save existing PowerPoi
 Yes, you can download a free trial from the [Aspose website](https://releases.aspose.com/).
 ### Where can I find more documentation and support?
 Detailed documentation is available on the [Aspose website](https://reference.aspose.com/slides/java/), and you can seek support on the [Aspose forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby SmartArt a změn rozvržení s Aspose.Slides .NET
 
 Vytváření vizuálně poutavých prezentací je klíčové pro efektivní komunikaci, ať už prezentujete obchodní nápad nebo vedete technický seminář. Jedním z účinných způsobů, jak vylepšit své snímky, je začlenění obrázků SmartArt – funkce v PowerPointu, která umožňuje snadno přidávat profesionálně vypadající diagramy. Co když si ale chcete tyto obrázky dále přizpůsobit? Tento tutoriál se zabývá tím, jak vytvářet a upravovat rozvržení SmartArt pomocí Aspose.Slides .NET, pokročilé knihovny pro programovou manipulaci se soubory prezentací.
@@ -149,11 +144,3 @@ Proč nezkusit tyto techniky implementovat ve své příští prezentaci? Poděl
 - „Nákup“: https://purchase.aspose.com/buy
 - **Bezplatná zkušební verze**https://releases.aspose.com/slides/net/
 - **Dočasná licence**https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

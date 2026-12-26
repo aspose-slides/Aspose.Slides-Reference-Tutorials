@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κλωνοποιήσετε διαφάνειες σε .NET χρησιμοποιώντας το Aspose.Slides: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ using (Presentation srcPres = new Presentation(dataDir + "/CloneAtEndOfAnotherSp
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας το Aspose.Slides για .NET, μπορείτε να βελτιώσετε σημαντικά τις δυνατότητες παρουσιάσεών σας και να βελτιστοποιήσετε τις ροές εργασίας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

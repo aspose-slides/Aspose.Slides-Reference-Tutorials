@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # スライドとノートのビューをマスターする: Aspose.Slides .NET を使用して PowerPoint でズーム レベルを設定およびカスタマイズする
 
 ## 導入
@@ -178,11 +173,3 @@ Aspose.Slides .NET を使用して PowerPoint プレゼンテーションのズ�
 - **無料トライアル**機能をテストする [無料試用版](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**評価用の一時ライセンスを取得する [Aspose 一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート**サポートが必要な場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

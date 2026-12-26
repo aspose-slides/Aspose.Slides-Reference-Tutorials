@@ -69,10 +69,6 @@ url: /th/java/animations-transitions/retrieve-powerpoint-animations-aspose-slide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงเอฟเฟกต์การเคลื่อนไหวของ PowerPoint ด้วย Aspose.Slides Java
 
 ## บทนำ
@@ -272,10 +268,3 @@ A: ตรวจสอบเวอร์ชันของไลบรารี, 
 - [สร้าง PowerPoint แบบไดนามิกด้วย Java – คู่มือประเภทการเคลื่อนไหวของ Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [เพิ่มการเคลื่อนไหวให้แผนภูมิ PowerPoint ด้วย Aspose.Slides for Java – คู่มือขั้นตอนโดยละเอียด](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [เชี่ยวชาญการทำอัตโนมัติ PowerPoint ด้วย Aspose.Slides Java: คู่มือขั้นตอนโดยละเอียด](/slides/java/getting-started/mastering-presentation-loading-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

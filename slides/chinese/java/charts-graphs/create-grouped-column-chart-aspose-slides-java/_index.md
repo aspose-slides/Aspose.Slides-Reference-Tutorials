@@ -48,10 +48,6 @@ url: /zh/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PowerPoint 中使用 Aspose.Slides for Java 添加簇状柱形图
 
 ## 介绍
@@ -230,10 +226,3 @@ A5: 该库支持超过 **50 种图表类型**，并持续添加新类型；请�
 - [在 Java 中使用 Aspose.Slides 创建图表指南](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [使用 Aspose.Slides for Java 为 PowerPoint 图表添加动画 – 分步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

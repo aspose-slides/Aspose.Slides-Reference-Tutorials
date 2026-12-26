@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Notes 将演示文稿转换为 TIFF 格式
-
 
 在数字演示文稿领域，能够将其转换为不同的格式至关重要。TIFF 就是其中一种格式，它代表标记图像文件格式 (Tagged Image File Format)。TIFF 文件以其高质量的图像和与各种应用程序的兼容性而闻名。在本分步教程中，我们将向您展示如何使用 Aspose.Slides for .NET API 将演示文稿转换为 TIFF 格式，并附带注释。
 
@@ -86,11 +79,3 @@ pres.Save(destFileName, SaveFormat.TiffNotes);
  是的，Aspose.Slides for .NET 支持多种输出格式，包括 PDF、图像等。详情请参阅文档。
 
 现在您已经掌握了使用 Aspose.Slides for .NET 将演示文稿转换为带有注释的 TIFF 格式的知识，请继续在您的项目中探索这个强大的 API 的可能性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarına Eklenen Grafik Düzenini Doğrula
-
 
 ## Java için Aspose.Slides'ta Grafik Düzenini Doğrulamaya Giriş
 
@@ -105,12 +98,3 @@ Evet, veri serilerini, kategorileri ve değerleri ekleyerek ve değiştirerek gr
 ### Diğer grafik özelliklerini değiştirmek istersem ne olur?
 
 Çeşitli grafik özelliklerine erişebilir ve bunları gereksinimlerinize göre özelleştirebilirsiniz. Grafik manipülasyonu hakkında kapsamlı bilgi için Aspose.Slides belgelerini inceleyin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

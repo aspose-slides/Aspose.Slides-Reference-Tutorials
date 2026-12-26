@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-font-management/embed-fonts-in-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts in HTML using Aspose.Slides for Java
 
 ## Introduction
@@ -66,11 +60,3 @@ Yes, you can download a free trial from [here](https://releases.aspose.com/).
 You can visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support or contact Aspose support for professional assistance.
 ### Can I purchase a temporary license for Aspose.Slides for Java?
 Yes, you can acquire a temporary license from the [purchase page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء الأشكال وتنسيقها في جافا باستخدام Aspose.Slides
 
 **إتقان أتمتة العروض التقديمية باستخدام Aspose.Slides لـ Java: أنشئ أدلة بكفاءة، وأنشئ عروضًا تقديمية، وأضف أشكالًا بيضاوية بتنسيق احترافي**
@@ -213,11 +208,3 @@ public class AddAndFormatEllipse {
 - "Aspose.Slides لـ Java"
 - "إنشاء الدلائل في جافا"
 - تنسيق الأشكال باستخدام Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

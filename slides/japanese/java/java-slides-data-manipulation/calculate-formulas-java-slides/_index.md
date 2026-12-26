@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで数式を計算する
-
 
 ## Aspose.Slides を使用した Java スライドでの計算式の概要
 
@@ -122,12 +115,3 @@ try {
 ### ワークブック内の数式を計算するにはどうすればよいですか?
 
 ワークブック内の数式を計算するには、 `calculateFormulas` 方法 `IChartDataWorkbook` Aspose.Slides で。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

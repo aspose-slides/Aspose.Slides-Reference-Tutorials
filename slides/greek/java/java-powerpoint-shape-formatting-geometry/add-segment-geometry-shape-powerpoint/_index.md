@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη τμήματος σε γεωμετρικό σχήμα στο PowerPoint
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 Μπορείτε να προσθέσετε διάφορα σχήματα, όπως ορθογώνια, ελλείψεις, γραμμές και προσαρμοσμένα γεωμετρικά σχήματα.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) όπου μπορείτε να κάνετε ερωτήσεις και να λάβετε βοήθεια από την κοινότητα και τους προγραμματιστές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládací prvky médií pomocí Aspose.Slides pro Javu
-
 
 dnešní digitální době už prezentace nejsou jen o statických slajdech s textem a obrázky. Vyvinuly se v dynamické, interaktivní zážitky, které zaujmou a uchvátí publikum. Pokud jste vývojář v Javě, který chce svým prezentacím dodat nový rozměr, jste na správném místě. V tomto článku se podíváme na to, jak implementovat ovládací prvky médií do slajdů v Javě pomocí tutoriálů Aspose.Slides pro Javu.
 
@@ -59,11 +52,3 @@ Zvládněte práci s přerušeními v Javě pomocí Aspose.Slides pro Javu. Tato
 Naučte se, jak aktualizovat vlastnosti prezentace v Javě pomocí Aspose.Slides pro Javu. Upravte si autora, název a další informace pro působivé prezentace.
 ### [Aktualizace vlastností prezentace pomocí jiné prezentace jako šablony v aplikaci Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Vylepšete prezentace v PowerPointu aktualizovanými metadaty pomocí Aspose.Slides pro Javu. Naučte se aktualizovat vlastnosti, jako je autor, název a klíčová slova, pomocí šablon v Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

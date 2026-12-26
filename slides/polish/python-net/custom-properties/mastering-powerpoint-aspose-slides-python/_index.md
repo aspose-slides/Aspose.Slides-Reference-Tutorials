@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać niestandardowe właściwości do plików programu PowerPoint za pomocą Aspose.Slides w Pythonie
 ## Wstęp
 Zarządzanie prezentacjami PowerPoint wymagającymi szczegółowych, niestandardowych metadanych, takich jak dane dotyczące autorstwa lub śledzenie wersji, może być trudne. **Aspose.Slides dla Pythona** upraszcza to, umożliwiając bezproblemowe dodawanie niestandardowych właściwości dokumentu do plików PowerPoint. Wykorzystując tę potężną bibliotekę, możesz z łatwością automatyzować i dostosowywać zadania zarządzania prezentacjami.
@@ -122,11 +117,3 @@ Zachęcamy do wypróbowania tych rozwiązań w kolejnym projekcie. Jeśli masz d
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

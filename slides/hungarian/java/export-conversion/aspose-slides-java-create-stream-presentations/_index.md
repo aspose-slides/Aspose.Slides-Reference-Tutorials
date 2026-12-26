@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációk készítésének és streamelésének elsajátítása Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -167,11 +162,3 @@ V: Természetesen. A prezentációt közvetlenül hálózatba vagy felhőalapú 
 ## Erőforrás
 További információkért és támogatásért:
 - **Dokumentáció:** [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 添加图片框架教程
 
 ## 介绍
@@ -72,11 +66,3 @@ Aspose.Slides 主要支持 .NET 语言，但您可以探索其他 Aspose 产品�
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 寻求社区和 Aspose 专家的帮助。
 ### 我可以在哪里购买 Aspose.Slides for .NET？
 您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

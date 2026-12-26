@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по работе с фигурами и текстом PowerPoint для Aspose.Slides Java
 
 Наши руководства по работе с фигурами и текстом предоставляют подробные инструкции по созданию и изменению элементов презентации с помощью Java. Следуйте этим практическим руководствам, чтобы узнать, как добавлять различные фигуры, создавать и форматировать текстовые фреймы, применять текстовые эффекты и внедрять динамический текстовый контент. Эти руководства включают полные примеры кода Java для распространенных операций с фигурами и текстом, помогая вам создавать приложения, которые могут точно управлять контентом PowerPoint с помощью профессиональной типографики и элементов дизайна.
@@ -269,11 +264,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

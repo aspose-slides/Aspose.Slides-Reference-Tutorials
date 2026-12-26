@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение геометрических фигур в Java с помощью Aspose.Slides
 ## Введение
 Создание и управление презентациями PowerPoint программным способом может быть мощным активом, особенно при автоматизации создания презентаций или настройке слайдов. С Aspose.Slides для Java добавление сложных фигур становится бесшовным и эффективным. Это руководство проведет вас через процесс добавления и изменения геометрических фигур в ваших приложениях Java.
@@ -130,11 +125,3 @@ core pres.save("YOUR_OUTPUT_DIRECTORY/GeometryShapeAddSegment.pptx", SaveFormat.
 **5. Где я могу найти больше примеров использования Aspose.Slides для Java?**
 Посещать [Документация Aspose](https://reference.aspose.com/slides/java/) для получения подробных руководств и примеров кода.
 Надеемся, этот урок оказался для вас полезным. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menanamkan Header dan Font HTML Kustom di Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Siap untuk mencobanya? Terapkan solusinya pada proyek Anda berikutnya!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menyempurnakan presentasi dokumen dengan Aspose.Slides dan ambil kendali penuh atas bagaimana konten Anda ditampilkan secara daring!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

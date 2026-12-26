@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ajustar a transparência da sombra do texto no PowerPoint usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -36,7 +31,6 @@ Antes de começar a codificar, certifique-se do seguinte:
 - Um ambiente de desenvolvimento com suporte a C#, como o Visual Studio.
 - .NET Core ou .NET Framework, dependendo das necessidades do seu projeto.
   
-
 ### Pré-requisitos de conhecimento
 - Noções básicas de programação em C# e princípios de orientação a objetos.
 - Experiência trabalhando com arquivos do PowerPoint programaticamente é benéfica, mas não obrigatória.
@@ -83,11 +77,3 @@ Carregue seu arquivo do PowerPoint usando o Aspose.Slides para .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

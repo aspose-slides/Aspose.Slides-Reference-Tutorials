@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة الخطوط في PowerPoint باستخدام Aspose.Slides Java
 
 تُعد إدارة الخطوط بفعالية أمرًا بالغ الأهمية لإنشاء عروض تقديمية متناسقة واحترافية، خاصةً إذا كنت ترغب في أن تبدو مستنداتك موحدة على مختلف المنصات والأجهزة. يقدم هذا البرنامج التعليمي دليلاً شاملاً حول كيفية تحميل الخطوط وعرضها وتضمينها في عرض تقديمي على PowerPoint باستخدام Aspose.Slides لـ Java.
@@ -180,11 +175,3 @@ public class AddEmbeddedFonts {
    - قد تزيد أحجام الملفات، لذا قم بتضمين الأحرف والخطوط الضرورية فقط.
 5. **هل من الممكن أتمتة إدارة الخطوط عبر عروض تقديمية متعددة؟**
    - نعم، عن طريق دمج هذا الكود في نصوص أو تطبيقات معالجة الدفعات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してスライドの段落をフォーマットする
 
 ## 導入
@@ -163,11 +158,3 @@ Aspose.Slides を Microsoft PowerPoint などの他のシステムと統合す�
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python を活用することで、ダイナミックで視覚的に魅力的なテキスト書式設定でプレゼンテーションの質を高めることができます。これらの機能を今すぐ実装して、スライド作成を次のレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

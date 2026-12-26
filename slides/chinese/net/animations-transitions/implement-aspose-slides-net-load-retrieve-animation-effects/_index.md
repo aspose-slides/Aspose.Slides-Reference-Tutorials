@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET：在 PowerPoint 演示文稿中加载和检索动画效果
 
 在当今快节奏的数字世界中，演示文稿是有效传达信息的重要工具。然而，以编程方式管理和操作这些演示文稿可能颇具挑战性。本教程将指导您使用 Aspose.Slides for .NET 加载 PowerPoint 演示文稿并从形状中获取动画效果，从而简化您的工作流程并开启演示文稿管理的全新可能性。
@@ -169,11 +164,3 @@ IEffect[] masterShapeEffects = slide.LayoutSlide.MasterSlide.Timeline.MainSequen
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 本教程为您提供了有效使用 Aspose.Slides for .NET 的工具和知识。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

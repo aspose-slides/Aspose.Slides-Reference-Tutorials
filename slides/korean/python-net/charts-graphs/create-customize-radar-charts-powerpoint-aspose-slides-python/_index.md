@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 레이더 차트 만들기 및 사용자 지정
 
 ## 소개
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### 결론
 
 이 가이드를 따라 하면 Python용 Aspose.Slides를 사용하여 PowerPoint에서 레이더 차트를 만들고, 구성하고, 사용자 지정하는 방법을 배우게 됩니다. 이러한 기술은 복잡한 데이터를 더욱 효과적으로 표현하고 프레젠테이션을 더욱 매력적이고 유익하게 만드는 데 도움이 됩니다. 추가 사용자 지정 옵션은 다음을 참조하세요. [Aspose.Slides 문서](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

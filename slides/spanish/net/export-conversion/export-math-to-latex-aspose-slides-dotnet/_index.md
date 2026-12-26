@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportar expresiones matemáticas a LaTeX con Aspose.Slides para .NET
 
 ## Introducción
@@ -165,11 +160,3 @@ Aprendió a convertir párrafos matemáticos a LaTeX con Aspose.Slides para .NET
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de las presentaciones matemáticas con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

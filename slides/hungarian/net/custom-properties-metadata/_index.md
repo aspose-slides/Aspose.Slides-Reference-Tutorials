@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint egyéni tulajdonságok és metaadatok oktatóanyagai az Aspose.Slides .NET-hez
 
 Egyéni tulajdonságokkal foglalkozó oktatóanyagaink bemutatják, hogyan kezelheti a dokumentumok metaadatait az Aspose.Slides használatával .NET-ben. Ezek a gyakorlati útmutatók bemutatják, hogyan olvashat és írhat beépített dokumentumtulajdonságokat, hogyan hozhat létre egyéni metaadatmezőket, hogyan valósíthat meg kategorizálási rendszereket, és hogyan használhatja ki a metaadatokat a dokumentumkezelésben. Minden oktatóanyag működő C# kódpéldákat tartalmaz a gyakori metaadat-forgatókönyvekhez, segítve olyan alkalmazások létrehozását, amelyek átfogó prezentációs információkat tartanak fenn a jobb szervezés és kereshetőség érdekében.
@@ -59,11 +54,3 @@ Ismerje meg, hogyan frissítheti programozottan a PowerPoint-bemutatók tulajdon
 - [Aspose.Slides letöltése netre](https://releases.aspose.com/slides/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

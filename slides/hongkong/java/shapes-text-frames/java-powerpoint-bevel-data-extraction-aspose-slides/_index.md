@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java PowerPoint 操作：使用 Aspose.Slides 擷取形狀斜角數據
 
 ## 介紹
@@ -31,7 +26,6 @@
 要實現此功能，您需要：
 - **Aspose.Slides for Java**：專為管理 PowerPoint 文件而設計的強大的庫。本教學使用的版本是 `25.4` 與 `jdk16` 分類器。
   
-
 ### 環境設定要求
 
 確保您的機器上有以下設定：
@@ -190,11 +184,3 @@ System.out.println("Height: " + threeDEffectiveData.getBevelTop().getHeight());
 - **免費試用**： [開始免費試用](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

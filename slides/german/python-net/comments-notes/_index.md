@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Kommentare und Notizen-Tutorials für Aspose.Slides Python
 
 Unsere Tutorials zu Kommentaren und Notizen zeigen Ihnen, wie Sie mit Aspose.Slides für Python kollaborative Funktionen in PowerPoint-Dokumenten implementieren. Diese Schritt-für-Schritt-Anleitungen behandeln das Erstellen und Formatieren von Sprechernotizen, das Verwalten von Review-Kommentaren, die Steuerung der Sichtbarkeit von Notizen und Kommentaren sowie die programmgesteuerte Arbeit mit Kollaborationstools. Jedes Tutorial enthält praktische Python-Codebeispiele, die zeigen, wie Sie Ihre Präsentationen mit erläuternden Notizen und Feedback-Mechanismen verbessern und so die Teamzusammenarbeit unterstützen.
@@ -44,11 +39,3 @@ Erfahren Sie, wie Sie Kommentarhierarchien in PowerPoint-Präsentationen mit Asp
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

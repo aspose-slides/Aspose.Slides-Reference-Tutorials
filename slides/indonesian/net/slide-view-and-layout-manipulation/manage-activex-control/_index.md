@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Kontrol ActiveX di PowerPoint
 
 Kontrol ActiveX merupakan elemen hebat yang dapat meningkatkan fungsionalitas dan interaktivitas presentasi PowerPoint Anda. Kontrol ini memungkinkan Anda untuk menyematkan dan memanipulasi objek seperti pemutar multimedia, formulir entri data, dan lainnya secara langsung di dalam slide Anda. Dalam artikel ini, kita akan membahas cara mengelola kontrol ActiveX di PowerPoint menggunakan Aspose.Slides for .NET, pustaka serbaguna yang memungkinkan integrasi dan manipulasi file PowerPoint yang lancar di aplikasi .NET Anda.
@@ -157,11 +151,3 @@ Tentu saja, Anda dapat menyesuaikan tampilan kontrol ActiveX menggunakan `SetPro
 ### Bisakah saya menghapus kontrol ActiveX dari slide?
 
 Ya, Anda dapat menghapus kontrol ActiveX dari slide menggunakan `Remove` metode dari `Shapes` koleksi. Lewatkan referensi ke `IOleObjectFrame` mewakili kontrol sebagai argumen untuk `Remove` metode, dan kontrol akan dihapus dari slide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,11 +50,6 @@ url: /de/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man eine Präsentation mit Aspose Slides initialisiert und ein Blasendiagramm mit benutzerdefinierten Fehlbalken in Java erstellt
 
 ## Einleitung
@@ -322,12 +317,3 @@ In diesem Tutorial haben Sie gelernt, wie man **initialize presentation aspose s
 - [Wie man Blasendiagramme in PowerPoint mit Aspose.Slides für Java erstellt (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Diagramm in Java mit Aspose.Slides erstellen – Hinzufügen & Validieren von Diagrammen](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Wie man ein Diagramm in Java mit Aspose.Slides erstellt: Ein umfassender Leitfaden](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

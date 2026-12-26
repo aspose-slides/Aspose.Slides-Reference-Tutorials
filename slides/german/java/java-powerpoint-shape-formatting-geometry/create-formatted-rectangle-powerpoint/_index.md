@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein formatiertes Rechteck in PowerPoint
 
 ## Einführung
@@ -99,11 +93,3 @@ Sie können eine kostenlose Testversion von Aspose.Slides für Java herunterlade
 Ja, die Entsorgung der `Presentation` Objekt hilft, Ressourcen freizugeben und Speicherlecks zu vermeiden.
 ### Wo finde ich die Dokumentation für Aspose.Slides für Java?
 Die Dokumentation ist verfügbar [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildvisning och layoutmanipulation
-
 
 ## Introduktion
 
@@ -37,11 +30,3 @@ Lär dig hur du hanterar presentationer i normalvy med Aspose.Slides för .NET. 
 Lär dig hur du länkar videor till PowerPoint-bilder med hjälp av Aspose.Slides för .NET. Den här steg-för-steg-guiden innehåller källkod och tips för att skapa interaktiva och engagerande presentationer med länkade videor.
 ### [Hantera ActiveX-kontroll i presentation](./manage-activex-control/)
 Lär dig hur du förbättrar PowerPoint-presentationer med ActiveX-kontroller med Aspose.Slides för .NET. Vår steg-för-steg-guide täcker infogning, manipulation, anpassning, händelsehantering och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

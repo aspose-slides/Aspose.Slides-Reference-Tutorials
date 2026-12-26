@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sorok és oszlopok váltása diagramokban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -183,11 +178,3 @@ A5: Segítséget kérhet a következőn keresztül: [Aspose Támogatási Fórum]
 - **Vásárlási és próbalicencek:** Információk elérhetők a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverziók](https://releases.aspose.com/slides/net/).
 
 Ez az átfogó útmutató segít hatékonyan váltani a sorokat és oszlopokat a diagramokban az Aspose.Slides for .NET használatával, javítva az adatprezentációs képességeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

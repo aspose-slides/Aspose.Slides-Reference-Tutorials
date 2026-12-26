@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentatiecreatie en streaming onder de knie krijgen met Aspose.Slides Java
 
 ## Invoering
@@ -167,11 +162,3 @@ A: Absoluut. Je kunt de presentatie rechtstreeks streamen naar een netwerk- of c
 ## Bronnen
 Voor verdere verkenning en ondersteuning:
 - **Documentatie:** [Aspose.Slides voor Java-referentie](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

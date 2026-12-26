@@ -71,11 +71,6 @@ url: /id/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi Slide PowerPoint dengan Aspose.Slides Java
 
 ## Pendahuluan
@@ -307,11 +302,3 @@ A: Ya, gunakan metode `Slide.getThumbnail()` untuk merender setiap slide sebagai
 - [Pemrosesan Batch PowerPoint Java - Tutorial untuk Aspose.Slides](/slides/java/batch-processing/)
 - [Buat Presentasi Secara Programatik di Java - Otomatisasi Transisi PowerPoint dengan Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Cara Menambahkan Grafik ke PowerPoint Menggunakan Aspose.Slides for Java: Panduan Langkah demi Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak PowerPoint Sunumlarından Köprüler Nasıl Kaldırılır
 
 ## giriiş
@@ -165,11 +160,3 @@ Denemeye hazır mısınız? Çözümü projelerinize uygulayın ve ne kadar zama
 - **Ücretsiz Deneme:** Ücretsiz deneme sürümüyle başlayın [İndirme Sayfası](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans:** Geçici bir lisans alın [Aspose Lisanslama](https://purchase.aspose.com/temporary-license/)
 - **Destek:** Sorularınızı sorun ve destek alın [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

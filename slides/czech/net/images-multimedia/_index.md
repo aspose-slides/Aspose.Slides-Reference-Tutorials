@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obrázky v PowerPointu a multimediální tutoriály pro Aspose.Slides .NET
 
 Naše tutoriály o obrázcích a multimédiích vám ukážou, jak vylepšit prezentace v PowerPointu o bohatá média pomocí Aspose.Slides v .NET. Tyto praktické průvodce vás provedou vkládáním a formátováním obrázků, přidáváním zvukových a videoklipů, vytvářením alb obrázků a správou nastavení přehrávání médií. Každý tutoriál obsahuje podrobné příklady kódu C# pro běžné multimediální scénáře, které vám pomohou vytvářet poutavější prezentační aplikace, které efektivně kombinují snímky s vizuálními a zvukovými prvky.
@@ -131,11 +126,3 @@ Naučte se, jak efektivně převádět soubory SVG do formátu EMF pomocí Aspos
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses dan Memanipulasi Node Anak SmartArt di Aspose.Slides .NET | Panduan & Tutorial
 
 ## Cara Mengakses Node Anak SmartArt Tertentu Secara Terprogram Menggunakan Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Pastikan indeks berada dalam batasan dengan memeriksa ukuran `ChildNodes` pe
 - **Forum Dukungan:** [Dukungan Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda dapat mengakses dan memanipulasi simpul anak SmartArt secara efektif dalam presentasi Anda menggunakan Aspose.Slides .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

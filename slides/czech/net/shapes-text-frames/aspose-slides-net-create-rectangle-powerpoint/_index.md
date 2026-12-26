@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření obdélníku v PowerPointu pomocí Aspose.Slides .NET: Podrobný návod
 
 ## Zavedení
@@ -199,11 +194,3 @@ Vyzkoušejte tyto techniky ve svém dalším projektu a uvidíte, jak automatiza
 - **Bezplatná zkušební verze**: [Získejte bezplatnou zkušební verzi Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

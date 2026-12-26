@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit poznámky z konkrétního snímku pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -138,11 +133,3 @@ A: Aspose.Slides nenabízí funkci přímého náhledu. Zvažte generování do�
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides pro .NET ještě dnes a transformujte způsob, jakým spravujete prezentace v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

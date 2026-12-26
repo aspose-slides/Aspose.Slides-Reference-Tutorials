@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Not Slayt Görünümünü Dönüştür
-
 
 ## Aspose.Slides Kullanarak Java Slaytlarında Not Slayt Görünümünü Dönüştürmeye Giriş
 
@@ -109,12 +102,3 @@ Aspose.Slides, en son sürümler de dahil olmak üzere çeşitli PowerPoint form
 ### Java için Aspose.Slides için daha fazla kod örneği ve öğreticiyi nerede bulabilirim?
 
 Çok sayıda kod örneği ve öğretici bulabilirsiniz [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)Bu güçlü kütüphanenin yetenekleri hakkında daha fazla bilgi edinmek için belgeleri inceleyin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man säkrar Aspose.Slides-presentationer med skrivskydd med hjälp av Java
 
 Välkommen till den här omfattande guiden om hur du säkrar dina presentationer med hjälp av det kraftfulla Aspose.Slides-biblioteket i Java! Idag ska vi fördjupa oss i hur du konfigurerar kataloger, instansierar presentationsobjekt, tillämpar lösenord för skrivskydd och sparar dina presentationer säkert. Oavsett om du är en erfaren utvecklare eller precis har börjat, kommer den här handledningen att utrusta dig med viktiga färdigheter för att skydda känslig information i dina presentationer.
@@ -170,11 +165,3 @@ A5: Kontrollera att katalogen finns och att du har skrivbehörighet. Kontrollera
 - **Köplicens**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Aspose.Slides gratis provperioder](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

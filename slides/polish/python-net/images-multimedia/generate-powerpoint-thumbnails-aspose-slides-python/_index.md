@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak generować miniatury slajdów programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -145,11 +140,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Wykorzystaj potencjał Aspose.Slides dla języka Python i odkryj nowy potencjał w swoich projektach prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

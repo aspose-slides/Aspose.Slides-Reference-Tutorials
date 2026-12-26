@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके आकृतियों में ग्रेडिएंट भरण कैसे लागू करें
 
 आज के डिजिटल परिदृश्य में आकर्षक प्रस्तुतिकरण बनाना महत्वपूर्ण है। चाहे आप व्यावसायिक मीटिंग या शैक्षणिक उद्देश्यों के लिए स्लाइड तैयार कर रहे हों, ग्रेडिएंट फिल जोड़ने से आपके पावरपॉइंट आकार सामान्य से असाधारण हो सकते हैं। यह व्यापक गाइड आपको पावरपॉइंट प्रस्तुति में दीर्घवृत्त आकार पर ग्रेडिएंट फिल लागू करने के लिए Aspose.Slides for .NET का उपयोग करने के बारे में बताएगा।
@@ -156,11 +151,3 @@ pres.Save(Path.Combine(dataDir, "GradientEllipse.pptx"), SaveFormat.Pptx);
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET की शक्ति का लाभ उठाकर आज ही शानदार प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

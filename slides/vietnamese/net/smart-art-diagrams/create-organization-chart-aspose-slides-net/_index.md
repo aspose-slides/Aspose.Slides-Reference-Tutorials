@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ tổ chức bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện
 Việc tạo sơ đồ tổ chức có thể cồng kềnh nếu thực hiện thủ công, đặc biệt là đối với các nhóm lớn hoặc cấu trúc phức tạp. Với **Aspose.Slides cho .NET**, bạn có thể tự động hóa quy trình này một cách hiệu quả và chính xác. Hướng dẫn này hướng dẫn bạn cách tạo sơ đồ tổ chức cơ bản bằng Aspose.Slides cho .NET.
 
@@ -135,11 +130,3 @@ Bây giờ bạn đã học cách tạo sơ đồ tổ chức cơ bản với As
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Sẵn sàng dùng thử chưa? Bắt đầu bằng cách thiết lập môi trường và tích hợp Aspose.Slides vào dự án tiếp theo của bạn để tạo biểu đồ tổ chức liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

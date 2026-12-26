@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับความกว้างและความสูงจากพื้นที่พล็อตแผนภูมิใน Java Slides
-
 
 ## การแนะนำ
 
@@ -117,12 +110,3 @@ finally
 ### ฉันจะเรียนรู้เพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้อย่างไร
 
 คุณสามารถค้นหาเอกสารประกอบและตัวอย่างเพิ่มเติมได้ที่หน้าเอกสารประกอบ Aspose.Slides สำหรับ Java [ที่นี่](https://reference-aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

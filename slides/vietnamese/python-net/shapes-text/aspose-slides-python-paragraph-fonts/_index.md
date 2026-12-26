@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Thuộc tính Phông chữ Đoạn văn trong PowerPoint với Aspose.Slides cho Python
 
 Cải thiện bài thuyết trình PowerPoint của bạn bằng cách tùy chỉnh động phông chữ đoạn văn bằng Python. Hướng dẫn này hướng dẫn bạn cách quản lý các thuộc tính phông chữ đoạn văn trong các slide PowerPoint bằng thư viện Aspose.Slides mạnh mẽ, cho phép bạn tạo các bài thuyết trình hấp dẫn về mặt hình ảnh và theo phong cách chuyên nghiệp một cách dễ dàng.
@@ -190,11 +185,3 @@ A: Trong khi ví dụ này sửa đổi các slide cụ thể, bạn có thể l
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã hoàn tất hướng dẫn này, hãy bắt đầu thử nghiệm với Aspose.Slides để thổi hồn vào nội dung bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

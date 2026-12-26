@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thao tác bảng chính trong bài thuyết trình Java với Aspose.Slides
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử áp dụng các giải pháp này và
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu cải thiện bài thuyết trình của mình bằng Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

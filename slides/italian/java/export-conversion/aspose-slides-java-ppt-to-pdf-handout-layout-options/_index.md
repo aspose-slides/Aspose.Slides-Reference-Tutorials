@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converti PowerPoint in PDF con layout di dispense utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -163,11 +158,3 @@ R: Le opzioni di layout consentono configurazioni come quattro o nove diapositiv
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Questo tutorial ti fornirà le conoscenze necessarie per implementare sofisticate funzionalità di conversione delle presentazioni utilizzando Aspose.Slides per Java. Inizia subito a sperimentare e integrare queste funzionalità nei tuoi progetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

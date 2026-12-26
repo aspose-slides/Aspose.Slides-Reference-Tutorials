@@ -93,10 +93,6 @@ url: /sv/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar stapeldiagram med grupperade kolumner och lägger till trendlinjer med Aspose.Slides för Java
 
 Att skapa övertygande presentationer börjar ofta med en tydlig visualisering av dina data. I den här guiden kommer du att **skapa stapeldiagram med grupperade kolumner**‑objekt och sedan berika dem med en mängd trendlinjer – exponentiell, linjär, logaritmisk, glidande medelvärde, polynom och power – med hjälp av det kraftfulla Aspose.Slides för Java‑API:et.
@@ -275,11 +271,3 @@ A: Ja, en köpt Aspose.Slides‑licens tar bort utvärderingsgränser och låser
 - [aspose slides maven‑beroende: Lägg till och konfigurera diagram i presentationer med Aspose.Slides för Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Lägg till animation till PowerPoint‑diagram med Aspose.Slides för Java – En steg‑för‑steg‑guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Skapa PowerPoint‑diagram Java – Spara presentationer med diagram med Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

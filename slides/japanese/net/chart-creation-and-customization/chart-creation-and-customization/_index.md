@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でのグラフ作成とカスタマイズ
-
 
 ## 導入
 
@@ -118,11 +111,3 @@ Aspose サポートフォーラムをご覧ください [ここ](https://forum.a
 
 ### Aspose.Slides for .NET の一時ライセンスを購入できますか?
 はい、Asposeのウェブサイトから一時ライセンスを取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

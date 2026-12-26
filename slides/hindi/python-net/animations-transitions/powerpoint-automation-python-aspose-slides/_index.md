@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के साथ पावरपॉइंट प्रस्तुतियों को स्वचालित करना: पायथन के लिए Aspose.Slides का उपयोग करके आकृतियाँ और एनिमेशन जोड़ना
 
 ## परिचय
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 इस ट्यूटोरियल में, आपने सीखा है कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को कैसे स्वचालित किया जाए। अब आप टेक्स्ट के साथ आकृतियाँ जोड़ सकते हैं, एनीमेशन प्रभाव लागू कर सकते हैं, और कस्टम पथ एनिमेशन के साथ इंटरैक्टिव तत्व बना सकते हैं। इन सुविधाओं को और अधिक जानने के लिए, विभिन्न आकार प्रकारों और एनीमेशन प्रभावों के साथ प्रयोग करने पर विचार करें।
 
 **अगले कदम**इन तकनीकों को अपनी परियोजनाओं में लागू करने का प्रयास करें और नीचे टिप्पणियों में अपने अनुभव साझा करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

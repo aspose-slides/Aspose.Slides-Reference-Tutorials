@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere una casella di testo alla diapositiva tramite programmazione con Java
 
 ## Introduzione
@@ -75,11 +69,3 @@ Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/
 Puoi ottenere un [licenza temporanea](https://purchase.aspose.com/temporary-license/) da Aspose.
 ### Aspose.Slides supporta la conversione di presentazioni in altri formati?
 Sì, supporta vari formati, tra cui PDF e immagini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

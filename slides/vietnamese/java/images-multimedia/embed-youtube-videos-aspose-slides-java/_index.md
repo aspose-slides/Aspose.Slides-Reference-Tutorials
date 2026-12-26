@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng Video YouTube vào PowerPoint bằng Aspose.Slides cho Java
 
 Trong thời đại kỹ thuật số ngày nay, việc kết hợp các yếu tố đa phương tiện như video vào bài thuyết trình có thể tăng đáng kể sự tham gia và hiểu biết của khán giả. Nếu bạn đang muốn tích hợp liền mạch các video YouTube vào slide PowerPoint của mình bằng Aspose.Slides for Java, hướng dẫn toàn diện này được thiết kế dành riêng cho bạn.
@@ -158,11 +153,3 @@ Bây giờ, bạn hẳn đã hiểu rõ cách nhúng video YouTube vào slide Po
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/java/)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để nâng cao bài thuyết trình của mình bằng nội dung video động bằng Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

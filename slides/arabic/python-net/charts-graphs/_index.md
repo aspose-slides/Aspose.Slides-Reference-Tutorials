@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس إنشاء مخططات ورسوم بيانية في PowerPoint باستخدام Aspose.Slides Python
 
 أتقن تصوّر البيانات في PowerPoint مع دروسنا الشاملة للمخططات البيانية Aspose.Slides بلغة Python. توضح لك هذه الأدلة العملية كيفية إنشاء أنواع مختلفة من المخططات، وتخصيص عناصرها، وتنسيق مكوناتها المرئية، والعمل مع مصادر بيانات ديناميكية. يوفر كل درس أمثلة شيفرة مفصلة بلغة Python لإنشاء مخططات بيانية احترافية تُصوّر بياناتك بفعالية، مما يُعزز القدرات التحليلية لتطبيقات Python التي تعمل على PowerPoint.
@@ -251,11 +246,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

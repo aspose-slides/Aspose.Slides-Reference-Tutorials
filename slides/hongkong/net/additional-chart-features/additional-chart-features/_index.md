@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 探索進階圖表功能
-
 
 在資料視覺化和簡報設計領域，Aspose.Slides for .NET 是一款出色的強大工具，可用於建立令人驚嘆的圖表並增強您的 PowerPoint 簡報。本逐步指南將引導您了解 Aspose.Slides for .NET 提供的各種進階圖表功能。無論您是開發人員還是演示愛好者，本教學都將幫助您充分利用該程式庫的潛力。
 
@@ -156,11 +149,3 @@ Aspose.Slides for .NET 為處理 PowerPoint 簡報中的圖表提供了一個強
 ### 如何獲得 Aspose.Slides for .NET 的支援或協助？
 
 如有任何技術問題或需要支持，您可以訪問 [Aspose.Slides論壇](https://forum.aspose.com/)，在這裡您可以找到常見問題的答案並獲得社區的幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

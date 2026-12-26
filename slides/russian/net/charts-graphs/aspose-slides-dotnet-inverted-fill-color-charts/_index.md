@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Инвертировать цвет заливки в диаграммах .NET с помощью Aspose.Slides: руководство разработчика
 ## Введение
 Создание визуально привлекательных презентаций часто требует добавления диаграмм, которые эффективно передают информацию о данных. Если вы разрабатываете презентации с помощью Aspose.Slides для .NET, это руководство покажет вам, как создать простую диаграмму и реализовать функцию инвертированного цвета заливки — мощный инструмент для выделения отрицательных значений в ваших наборах данных. Это руководство предназначено для разработчиков, которые хотят улучшить свои презентации, используя надежные функции Aspose.Slides.
@@ -141,11 +136,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/SetInvertFillColorChart_out.pptx", SaveFormat
 - **Покупка**: Покупайте лицензии напрямую через [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Тестовые функции через [пробная страница](https://releases.aspose.com/slides/net/) или получить временную лицензию на их [страница лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Для получения помощи посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

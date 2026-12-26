@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中用图片填充形状
 
 ## 介绍
@@ -88,11 +82,3 @@ Aspose.Slides for Java 生成与 PowerPoint 97 及更高版本兼容的演示文
 Aspose.Slides for Java 支持多种图像格式，包括 JPEG、PNG、GIF、BMP 和 TIFF 等。
 ### 我可以对填充的形状应用效果吗？
 是的，Aspose.Slides for Java 提供了全面的 API，可将各种效果（例如阴影、反射和 3D 旋转）应用于填充形状。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

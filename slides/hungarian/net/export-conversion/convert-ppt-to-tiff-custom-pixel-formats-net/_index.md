@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT konvertálása TIFF-be egyéni pixelformátumokkal az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -161,11 +156,3 @@ A4: Hatékonyan dolgoz fel, de a memóriahasználat optimalizálása érdekében
 - **Letöltés**: [Aspose.Slides letöltések](https://releases.aspose.com/slides/net/)
 - **Vásárlás**: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

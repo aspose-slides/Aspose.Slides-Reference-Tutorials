@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報中的媒體檔案匯出為 HTML
-
 
 在本教學中，我們將引導您完成使用 Aspose.Slides for .NET 將簡報中的媒體檔案匯出為 HTML 的過程。 Aspose.Slides 是一個強大的 API，可讓您以程式設計方式處理 PowerPoint 簡報。完成本指南後，您將能夠輕鬆地將簡報轉換為 HTML 格式。那麼，就讓我們開始吧！
 
@@ -92,11 +85,3 @@ A4：您可以在 Aspose 論壇上尋求支援並提出問題 [這裡](https://f
 A5：您可以從 [此連結](https://purchase。aspose.com/buy).
 
 現在您已經完成本教學課程，您已經掌握了使用 Aspose.Slides for .NET 將媒體檔案從 PowerPoint 簡報匯出為 HTML 的技能。享受在線分享您的多媒體豐富的簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

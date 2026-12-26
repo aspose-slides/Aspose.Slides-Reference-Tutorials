@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimaliseer PPTX-bestanden met Aspose.Slides voor Java: een complete gids voor prestatie-optimalisatie
 
 **Beheer uw PowerPoint-presentaties efficiënt in Java met Aspose.Slides**
@@ -179,11 +174,3 @@ Je hebt geleerd hoe je Aspose.Slides voor Java kunt gebruiken om PPTX-bestanden 
 - **Gratis proefperiode:** [Gratis proefperiode starten](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

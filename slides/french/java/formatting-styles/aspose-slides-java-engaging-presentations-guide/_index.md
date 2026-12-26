@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez des présentations attrayantes avec Aspose.Slides pour Java : un guide complet
 
 ## Introduction
@@ -208,11 +203,3 @@ Les prochaines étapes incluent l’expérimentation de différents types de gra
 ## Section FAQ
 **Q1 : Qu'est-ce qu'Aspose.Slides pour Java ?**
 A1 : Il s’agit d’une bibliothèque robuste qui permet aux applications Java de créer, de manipuler et de convertir des documents de présentation sans nécessiter Microsoft PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

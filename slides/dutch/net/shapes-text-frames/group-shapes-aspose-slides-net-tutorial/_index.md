@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Groepsvormen onder de knie krijgen in Aspose.Slides .NET: een uitgebreide tutorial
 
 ## Invoering
@@ -137,11 +132,3 @@ A: Gebruik methoden zoals `FillFormat`, `LineFormat`, En `TextFrame` Eigenschapp
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

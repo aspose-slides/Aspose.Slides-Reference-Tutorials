@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके चार्ट डेटा बिंदुओं में संख्या प्रारूप कैसे सेट करें
 
 क्या आप जावा का उपयोग करके चार्ट में डेटा पॉइंट्स को फ़ॉर्मेट करने में संघर्ष कर रहे हैं? चाहे आप प्रेजेंटेशन तैयार कर रहे हों या सटीक संख्या फ़ॉर्मेट की आवश्यकता हो, यह ट्यूटोरियल आपको Aspose.Slides के साथ अपने चार्ट डेटा पॉइंट्स को सेट अप करने और कस्टमाइज़ करने में मार्गदर्शन करेगा। 
@@ -215,11 +210,3 @@ public class DirectoryManagement {
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह गाइड आपके लिए मददगार साबित होगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

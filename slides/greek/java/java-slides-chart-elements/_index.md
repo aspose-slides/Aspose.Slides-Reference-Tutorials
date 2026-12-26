@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία γραφήματος διαφανειών Java
-
 
 Είστε έτοιμοι να βελτιώσετε τις δεξιότητές σας στις παρουσιάσεις; Βυθιστείτε στον κόσμο των δυναμικών γραφημάτων σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides για Java. Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε σε όλα όσα πρέπει να γνωρίζετε για να κατακτήσετε τα στοιχεία γραφημάτων και να κάνετε τις παρουσιάσεις σας να ξεχωρίζουν πραγματικά.
 
@@ -66,11 +59,3 @@
 Δημιουργήστε εκπληκτικά γραφήματα χαρτών σε παρουσιάσεις PowerPoint με το Aspose.Slides για Java. Οδηγός βήμα προς βήμα και πηγαίος κώδικας για προγραμματιστές Java.
 ### [Γράφημα Sunburst σε διαφάνειες Java](./sunburst-chart-java-slides/)
 Δημιουργήστε εκπληκτικά γραφήματα Sunburst σε διαφάνειες Java με το Aspose.Slides. Μάθετε βήμα προς βήμα τη δημιουργία γραφημάτων και τον χειρισμό δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

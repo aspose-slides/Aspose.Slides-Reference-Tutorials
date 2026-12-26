@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स में आधुनिक टिप्पणियाँ कैसे जोड़ें
 
 ## परिचय
@@ -172,11 +167,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/comments_add_modern_comment_out.pptx", slides.e
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अब, आगे बढ़ें और आधुनिक टिप्पणी क्षमताओं के साथ अपनी प्रस्तुतियों को बेहतर बनाने के लिए इन तकनीकों को लागू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

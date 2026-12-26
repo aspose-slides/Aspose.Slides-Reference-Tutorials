@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de mise en forme et de style PowerPoint pour Aspose.Slides Java
 
 Apprenez à créer des présentations PowerPoint professionnelles grâce à nos tutoriels de mise en forme Java Aspose.Slides. Ces guides complets expliquent comment appliquer et gérer les thèmes de présentation, utiliser les palettes de couleurs, mettre en œuvre un style cohérent et contrôler les éléments de mise en page par programmation. Chaque tutoriel comprend des exemples pratiques de code Java qui montrent comment créer des diapositives visuellement attrayantes avec une mise en forme cohérente, améliorant ainsi la présentation des informations et préservant l'identité de la marque.
@@ -77,11 +72,3 @@ Apprenez à définir les couleurs d'arrière-plan des diapositives dans vos pré
 - [Télécharger Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

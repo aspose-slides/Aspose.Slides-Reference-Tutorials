@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat tvar čáry do slidů v PowerPointu pomocí Aspose.Slides pro Python
 
 ### Zavedení
@@ -149,11 +144,3 @@ Jste připraveni jít o krok dál? Zkuste tyto techniky implementovat ve svých 
 - **Fórum podpory**https://forum.aspose.com/c/slides/11
 
 Využitím Aspose.Slides pro Python můžete efektivně automatizovat a vylepšit své prezentace v PowerPointu. Začněte tyto techniky začleňovat do svého pracovního postupu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření tabulek PPTX v Pythonu pomocí Aspose.Slides: Komplexní průvodce
 
 ## Zavedení
@@ -198,11 +193,3 @@ Při práci s Aspose.Slides zvažte následující tipy pro optimalizaci výkonu
 ## Závěr
 
 Nyní jste se naučili, jak vytvářet a upravovat tabulky PPTX pomocí knihovny Aspose.Slides pro Python. Tato výkonná knihovna nabízí rozsáhlou kontrolu nad návrhy vašich prezentací a umožňuje vám efektivně automatizovat složité úkoly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

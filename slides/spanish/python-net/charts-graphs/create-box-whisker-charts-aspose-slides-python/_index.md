@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear gráficos de caja y bigotes en Python con Aspose.Slides
 
 ## Cómo crear un gráfico de cajas y bigotes con Aspose.Slides para Python
@@ -221,11 +216,3 @@ La integración de Aspose.Slides con Python permite la creación fluida de prese
 - **Agilizar la entrada de datos:** Asegúrese de que sus conjuntos de datos estén limpios y bien estructurados antes de generar gráficos para evitar errores durante la visualización.
 - **Optimizar la personalización de gráficos:** Utilice las opciones de personalización de Aspose.Slides de manera inteligente para mejorar la legibilidad del gráfico sin sobrecargar la presentación con elementos excesivos.
 - **Automatizar tareas repetitivas:** Aproveche los scripts de Python para automatizar tareas repetitivas como el formato de datos y la generación de gráficos, ahorrando tiempo y reduciendo errores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

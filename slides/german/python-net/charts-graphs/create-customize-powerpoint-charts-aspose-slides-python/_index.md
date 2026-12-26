@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammerstellung und -anpassung in PowerPoint mit Aspose.Slides für Python meistern
 
 ## Einführung
@@ -207,11 +202,3 @@ Mit diesem Tutorial verfügen Sie nun über eine solide Grundlage für die Erste
 - „PowerPoint-Diagrammanpassung“
 - „Diagramme in PowerPoint mit Python erstellen“
 - „Python-Präsentationsverbesserung“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

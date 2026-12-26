@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по созданию диаграмм и графиков PowerPoint с помощью Aspose.Slides Python
 
 Освойте визуализацию данных в PowerPoint с помощью наших всеобъемлющих учебных пособий по диаграммам Aspose.Slides для Python. Эти практические руководства покажут вам, как создавать различные типы диаграмм, настраивать элементы диаграмм, форматировать визуальные компоненты и работать с динамическими источниками данных. Каждое учебное пособие содержит подробные примеры кода Python для реализации профессионально выглядящих диаграмм, которые эффективно визуализируют ваши данные, улучшая аналитические возможности ваших приложений Python на основе PowerPoint.
@@ -251,11 +246,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

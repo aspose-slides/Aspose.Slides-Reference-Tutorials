@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에서 오디오를 추출하는 방법
 
 ## 소개
@@ -192,11 +187,3 @@ A5: Aspose.Slides for .NET은 플랫폼에 독립적이지만 항상 특정 OS �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘 Aspose.Slides for .NET으로 오디오 추출 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

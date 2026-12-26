@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Catatan dari Semua Slide
-
 
 Jika Anda seorang pengembang .NET yang bekerja dengan presentasi PowerPoint, Anda mungkin merasa perlu menghapus catatan dari semua slide dalam presentasi Anda. Hal ini berguna saat Anda ingin membersihkan slide dan menghilangkan informasi tambahan yang tidak ditujukan untuk audiens Anda. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses penggunaan Aspose.Slides for .NET untuk mencapai tugas ini secara efisien.
 
@@ -105,11 +98,3 @@ Anda dapat meminta lisensi sementara untuk tujuan pengujian dan pengembangan dar
 ### 5. Apakah Aspose.Slides untuk .NET mendukung format PowerPoint terbaru?
 
 Ya, Aspose.Slides untuk .NET mendukung berbagai format PowerPoint, termasuk versi terbaru. Anda dapat merujuk ke dokumentasi untuk detailnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

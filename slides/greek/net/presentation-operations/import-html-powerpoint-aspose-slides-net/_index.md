@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εισαγάγετε HTML στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ A5: Επαληθεύστε ότι η HTML σας είναι σωστά μορφ�
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας τη δύναμη του Aspose.Slides για .NET, μπορείτε να μεταμορφώσετε τις παρουσιάσεις σας με ευκολία και επαγγελματισμό. Καλές παρουσιάσεις!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

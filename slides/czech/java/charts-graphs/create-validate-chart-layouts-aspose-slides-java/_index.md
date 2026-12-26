@@ -67,11 +67,6 @@ url: /cs/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření rozvržení grafů PowerPoint pomocí Aspose.Slides pro Java
 
 Vytvoření **grafu PowerPoint**, který vypadá profesionálně a odpovídá vašemu příběhu o datech, může být při ruční práci časově náročné. S **Aspose.Slides pro Java** můžete programově generovat a ověřovat rozvržení grafů, což zaručuje konzistenci napříč rozsáhlými sadami snímků. Tento tutoriál vás provede celým procesem – od nastavení knihovny po přidání seskupeného sloupcového grafu, ověření jeho rozvržení a získání rozměrů oblasti vykreslování pro precizní umístění.
@@ -259,12 +254,3 @@ A: Oficiální dokumentace Aspose.Slides poskytuje rozsáhlé ukázky a referenc
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑by‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [How to add clustered column chart in PowerPoint using Aspose.Slides for Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Animate Charts PowerPoint Using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

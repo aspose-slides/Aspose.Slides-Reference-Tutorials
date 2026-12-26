@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ استبدال الخطوط استنادًا إلى القواعد في العروض التقديمية باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -171,11 +166,3 @@ img.save("YOUR_OUTPUT_DIRECTORY/text_rule_based_font_replacement_out.jpg", slide
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 هل أنت مستعد لتطبيق مهاراتك الجديدة؟ ابدأ باستكشاف الإمكانات الكاملة لـ Aspose.Slides لـ Python اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

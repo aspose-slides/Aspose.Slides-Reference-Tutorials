@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak przekonwertować PowerPoint do Markdown za pomocą Aspose.Slides dla Pythona: przewodnik krok po kroku
 
 ## Wstęp
@@ -180,11 +175,3 @@ W kolejnym kroku spróbuj poeksperymentować z różnymi prezentacjami lub zinte
 - [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/slides/python-net/)
 - [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a úpravy tabulek v PowerPointu s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -204,11 +199,3 @@ Jste připraveni jít ještě dál? Vyzkoušejte tyto funkce ve svém dalším p
 ## Zdroje
 - [Oficiální dokumentace k Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Stránka produktu Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

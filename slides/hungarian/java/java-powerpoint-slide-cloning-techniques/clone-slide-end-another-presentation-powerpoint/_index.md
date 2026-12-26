@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klónozása egy másik prezentáció végére
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Az Aspose.Slides for Java egy kereskedelmi termék, de letölthet egy ingyenes p
 Nem, miután letöltötte a könyvtárat, nincs szüksége internetkapcsolatra a használatához.
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Támogatást kaphatsz az Aspose közösségi fórumain [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

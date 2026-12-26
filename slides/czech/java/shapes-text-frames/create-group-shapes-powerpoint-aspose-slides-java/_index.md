@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit skupinový tvar v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -169,11 +164,3 @@ Naučili jste se, jak vytvářet a konfigurovat skupinové tvary v PowerPointu p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Tato komplexní příručka by vám měla pomoci efektivně využívat Aspose.Slides pro Javu k vytváření a správě skupinových tvarů ve vašich prezentacích v PowerPointu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionner des cellules dans un tableau PowerPoint avec Java
 
 ## Introduction
@@ -100,11 +94,3 @@ Oui, vous pouvez obtenir un essai gratuit d'Aspose.Slides pour Java à partir de
 Vous pouvez trouver la documentation [ici](https://reference.aspose.com/slides/java/).
 ### Comment puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir de l'aide sur le forum communautaire Aspose.Slides [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

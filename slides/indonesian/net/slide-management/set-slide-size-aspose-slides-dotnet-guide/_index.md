@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Ukuran Slide dengan Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Jelajahi lebih jauh dengan sumber daya berikut:
 - **Unduh**: [Rilis Terbaru Aspose.Slides untuk .NET](https://releases.aspose.com/slides/net/)
 - **Pembelian dan Lisensi**: [Beli atau Dapatkan Lisensi Sementara](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Mulailah dengan Evaluasi Gratis](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

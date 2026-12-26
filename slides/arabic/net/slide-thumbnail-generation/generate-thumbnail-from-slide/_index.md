@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صور مصغرة للشرائح باستخدام Aspose.Slides لـ .NET
-
 
 في عالم العروض التقديمية الرقمية، يُعد إنشاء صور مصغرة جذابة وغنية بالمعلومات جزءًا أساسيًا من جذب انتباه جمهورك. Aspose.Slides for .NET مكتبة فعّالة تُمكّنك من إنشاء صور مصغرة من الشرائح في تطبيقات .NET. في هذا الدليل المُفصّل، سنوضح لك كيفية تحقيق ذلك باستخدام Aspose.Slides for .NET.
 
@@ -114,12 +107,3 @@ using (Presentation pres = new Presentation(dataDir + "ThumbnailFromSlide.pptx")
 
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Slides لـ .NET إذا واجهت مشكلات أو كان لدي أسئلة؟
 يمكنك طلب المساعدة والانضمام إلى المناقشات على منتدى دعم مجتمع Aspose [هنا](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

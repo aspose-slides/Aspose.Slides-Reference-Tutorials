@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Trend Çizgileri
-
 
 ## Java Slaytlarında Grafik Trend Çizgilerine Giriş: Adım Adım Kılavuz
 
@@ -198,11 +191,3 @@ Evet, trend çizgisi denklemi görüntüsünü kullanarak özelleştirebilirsini
 ### Aspose.Slides for Java için daha fazla kaynağa ve örneğe nasıl erişebilirim?
 
 Java için Aspose.Slides'a ilişkin ek kaynaklara, belgelere ve örneklere şu adresten erişebilirsiniz: [Aspose web sitesi](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

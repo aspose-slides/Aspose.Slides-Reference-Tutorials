@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके कस्टम फ़ॉन्ट्स के साथ HTML के रूप में प्रेजेंटेशन को कैसे सेव करें
 
 ## परिचय
@@ -154,11 +149,3 @@ Aspose.Slides for .NET के साथ कस्टम फ़ॉन्ट क�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही .NET के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें, और आत्मविश्वास के साथ प्रस्तुति रूपांतरणों को प्रबंधित करने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

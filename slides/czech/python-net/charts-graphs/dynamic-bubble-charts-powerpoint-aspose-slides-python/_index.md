@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte úžasné dynamické bublinové grafy v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -171,11 +166,3 @@ Jste připraveni jít ještě dál? Prozkoumejte další typy grafů nebo si př
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 touto příručkou jste nyní vybaveni k vytváření poutavých dynamických bublinových grafů, které vylepší vaše prezentace dat. Přejeme vám příjemné vytváření grafů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

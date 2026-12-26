@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides - Εκπαιδευτικά βίντεο για προγραμματιστές Python
 
 Ξεκινήστε το ταξίδι σας με αυτά τα βασικά εκπαιδευτικά βίντεο για το Aspose.Slides που σας καθοδηγούν στην εγκατάσταση, τη διαμόρφωση αδειών χρήσης και τη δημιουργία των πρώτων σας εγγράφων PowerPoint σε Python. Οι οδηγοί μας, κατάλληλοι για αρχάριους, δείχνουν πώς να ρυθμίσετε το περιβάλλον ανάπτυξής σας, να αρχικοποιήσετε τη βιβλιοθήκη Aspose.Slides και να εκτελέσετε βασικές λειτουργίες παρουσίασης. Ακολουθήστε αυτά τα εκπαιδευτικά βίντεο για να κατανοήσετε γρήγορα τα βασικά και να προετοιμαστείτε για πιο προηγμένες εργασίες αυτοματοποίησης PowerPoint στις εφαρμογές Python που διαθέτετε.
@@ -38,11 +33,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

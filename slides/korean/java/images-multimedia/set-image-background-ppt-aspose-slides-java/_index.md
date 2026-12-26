@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 이미지를 배경으로 설정하는 방법
 
 ## 소개
@@ -161,11 +156,3 @@ A: 방문 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/
 - **지원하다:** [도움이 필요하면 커뮤니티 포럼에 가입하세요](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 이제 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 더욱 멋지게 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงข้อมูลเมตาของการนำเสนอโดยไม่ต้องใช้รหัสผ่านโดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -104,11 +99,3 @@ public class SlideInitialization {
    // การเปิดไฟล์นำเสนอด้วยตัวเลือกการโหลดที่ระบุ
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

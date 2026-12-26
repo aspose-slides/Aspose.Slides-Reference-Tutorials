@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでの3Dレンダリング
 
 ## 導入
@@ -80,11 +74,3 @@ try {
 Aspose.Slides は高度な 3D レンダリング機能を提供しますが、特に複雑なシーンや大規模なプレゼンテーションを扱う場合には、パフォーマンスへの影響を考慮することが重要です。
 ### Aspose.Slides に関する追加のリソースとサポートはどこで入手できますか?
 訪問することができます [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) 支援、ドキュメント、コミュニティ サポート。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

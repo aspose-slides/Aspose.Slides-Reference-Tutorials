@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatok és szövegek formázása PowerPointban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -240,11 +235,3 @@ A következő lépések közé tartozik a különböző táblázatelrendezések,
 
 2. **Formázhatok szöveget az alakzatokon belül?**
    - Igen, különféle formájú szöveget adhatsz hozzá és formázhatsz a fontos pontok kiemelése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

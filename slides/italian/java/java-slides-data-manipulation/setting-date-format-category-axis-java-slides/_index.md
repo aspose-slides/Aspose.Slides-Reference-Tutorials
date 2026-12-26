@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del formato data per l'asse delle categorie in Java Slides
-
 
 ## Introduzione all'impostazione del formato data per l'asse delle categorie in Java Slides
 
@@ -147,11 +140,3 @@ Sì, puoi impostare formati di data diversi per gli assi delle categorie in graf
 ### Come posso aggiungere altri punti dati al grafico?
 
 Per aggiungere più punti dati al grafico, utilizzare `getDataPoints().addDataPointForLineSeries` metodo sulla serie di dati e fornire i valori dei dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

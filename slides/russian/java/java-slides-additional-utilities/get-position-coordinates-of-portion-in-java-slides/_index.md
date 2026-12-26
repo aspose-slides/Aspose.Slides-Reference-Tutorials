@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить координаты положения части в слайдах Java
-
 
 ## Введение в получение координат положения части в слайдах Java
 
@@ -128,11 +121,3 @@ finally
 ### Как я могу получить дополнительную поддержку или помощь по Aspose.Slides для Java?
 
 Вы можете получить доступ к дополнительной поддержке и ресурсам на сайте Aspose. Они предоставляют форумы, документацию и премиум-опции поддержки для пользователей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

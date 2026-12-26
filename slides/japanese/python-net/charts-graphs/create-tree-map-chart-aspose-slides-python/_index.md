@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python でツリーマップ チャートを作成し、カスタマイズする
 
 ## 導入
@@ -179,11 +174,3 @@ A5: もちろんです! ループを使用して、動的なデータセット�
 ## リソース
 - **ドキュメント:** 訪問 [Aspose.Slides ドキュメント](https://docs.aspose.com/slides/python/) すべての機能の詳細情報については、こちらをご覧ください。
 - **コミュニティフォーラム:** ディスカッションに参加したり、質問したりしてください [Aspose コミュニティフォーラム](https://forum。aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

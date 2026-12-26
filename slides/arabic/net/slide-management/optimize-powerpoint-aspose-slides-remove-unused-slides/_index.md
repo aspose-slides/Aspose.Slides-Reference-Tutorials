@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة الشرائح الرئيسية والتخطيطية غير المستخدمة في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -177,11 +172,3 @@ Aspose.Slides.LowCode.Compress.RemoveUnusedLayoutSlides(pres);
 - **منتدى الدعم:** [انضم إلى المجتمع](https://forum.aspose.com/c/slides/11)
 
 هل أنت مستعد لتحسين عروض PowerPoint التقديمية؟ ابدأ بتطبيق هذه الحلول مع Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

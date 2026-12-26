@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でドーナツ グラフを作成する方法
 視覚的に魅力的なグラフを作成することは、効果的なデータプレゼンテーションに不可欠です。ドーナツグラフは全体の一部を視覚的に表現するのに最適で、パーセンテージベースのデータビジュアライゼーションに最適です。このチュートリアルでは、強力なAspose.Slides for .NETライブラリを使用して、PowerPointでダイナミックなドーナツグラフを作成する方法を説明します。
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## 結論
 このガイドでは、Aspose.Slides for .NET を使用して PowerPoint で動的なドーナツグラフを作成する方法を学習しました。この強力なライブラリは幅広いカスタマイズに対応しており、プレゼンテーションのニーズに合わせてグラフを正確にカスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

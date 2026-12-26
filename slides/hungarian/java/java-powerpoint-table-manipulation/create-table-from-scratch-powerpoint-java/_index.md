@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat létrehozása a semmiből PowerPointban Java segítségével
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Ideiglenes engedélyt kérhet a [telek](https://purchase.aspose.com/temporary-li
 Az Aspose.Slides kompatibilis a Java SE 6-os és újabb verzióival.
 ### Hol találom az Aspose.Slides dokumentációját?
 A dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

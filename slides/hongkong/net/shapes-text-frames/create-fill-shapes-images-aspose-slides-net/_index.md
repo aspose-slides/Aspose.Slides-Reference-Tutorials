@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for .NET 中使用圖片建立和填滿形狀
 
 ## 介紹
@@ -174,11 +169,3 @@ A5：驗證所有檔案路徑是否有效、目錄是否存在，並確保您具
 - **免費試用：** [開始](https://releases.aspose.com/slides/net/)
 - **臨時執照：** [點擊此處獲取](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

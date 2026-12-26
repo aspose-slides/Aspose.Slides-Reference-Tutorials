@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wykresu głównego w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -219,11 +214,3 @@ O: Tak, wykresy utworzone za pomocą Aspose.Slides są kompatybilne z różnymi 
 
 **P: W jaki sposób mogę jeszcze bardziej dostosować wygląd mojego wykresu?**
 A: Zapoznaj się z dokumentacją Aspose.Slides, aby uzyskać informacje na temat zaawansowanych opcji dostosowywania, takich jak schematy kolorów i formatowanie etykiet danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的動畫後效果
 
 ## 介紹
@@ -191,11 +186,3 @@ A1：使用 pip 安裝 `pip install aspose。slides`.
 
 **Q2：我可以一次更改所有投影片上的動畫效果嗎？**
 A2：是的，您可以透過遍歷簡報中的每張投影片來將變更套用至多張投影片。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

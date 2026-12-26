@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriétés de fin de paragraphe dans Java PowerPoint
 
 ## Introduction
@@ -93,11 +87,3 @@ Absolument, Aspose.Slides fournit des API pour ajouter et manipuler des graphiqu
 Oui, vous pouvez ajouter des animations et des transitions aux diapositives via l'API Aspose.Slides.
 ### Où puis-je trouver de l’aide si je rencontre des problèmes ou si j’ai des questions ?
 Vous pouvez visiter le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien et les discussions communautaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een gegevensbereik in een grafiek instellen met Aspose.Slides .NET
 
 ## Invoering
@@ -141,11 +136,3 @@ Klaar om te implementeren? Probeer de oplossing vandaag nog uit en stroomlijn uw
 - **Ondersteuningsforum:** [Aspose.Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Ga op reis met Aspose.Slides en verander de manier waarop u PowerPoint-presentaties beheert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

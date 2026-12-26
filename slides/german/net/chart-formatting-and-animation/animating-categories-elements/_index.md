@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leistungsstarke Diagrammanimationen mit Aspose.Slides für .NET
-
 
 In der Welt der Präsentationen können Animationen Ihre Inhalte zum Leben erwecken, insbesondere bei Diagrammen. Aspose.Slides für .NET bietet eine Reihe leistungsstarker Funktionen, mit denen Sie beeindruckende Animationen für Ihre Diagramme erstellen können. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die Animation von Kategorieelementen in einem Diagramm mit Aspose.Slides für .NET.
 
@@ -131,12 +124,3 @@ Sie können eine temporäre Lizenz für Aspose.Slides für .NET erhalten [Hier](
 
 ### 5. Gibt es ein Community-Forum für Aspose.Slides für .NET-Support?
 Ja, Sie finden ein unterstützendes Community-Forum für Aspose.Slides für .NET [Hier](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

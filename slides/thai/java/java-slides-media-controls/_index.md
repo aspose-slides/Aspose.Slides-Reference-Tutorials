@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การควบคุมสื่อโดยใช้ Aspose.Slides สำหรับ Java
-
 
 ในยุคดิจิทัลทุกวันนี้ การนำเสนอไม่ได้เป็นเพียงการนำเสนอภาพนิ่งที่มีข้อความและรูปภาพเท่านั้น แต่ยังได้พัฒนาไปสู่ประสบการณ์แบบโต้ตอบที่ดึงดูดและดึงดูดผู้ฟังอีกด้วย หากคุณเป็นนักพัฒนา Java ที่ต้องการเพิ่มมิติใหม่ให้กับการนำเสนอของคุณ คุณมาถูกที่แล้ว ในบทความนี้ เราจะมาสำรวจวิธีการนำตัวควบคุมสื่อไปใช้งานในสไลด์ Java โดยใช้บทช่วยสอน Aspose.Slides สำหรับ Java
 
@@ -59,11 +52,3 @@
 เรียนรู้วิธีอัปเดตคุณสมบัติการนำเสนอในสไลด์ Java โดยใช้ Aspose.Slides สำหรับ Java ปรับแต่งผู้เขียน ชื่อเรื่อง และอื่นๆ เพื่อการนำเสนอที่มีประสิทธิภาพ
 ### [อัปเดตคุณสมบัติการนำเสนอโดยใช้การนำเสนออื่นเป็นเทมเพลตใน Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 ปรับปรุงการนำเสนอ PowerPoint ด้วยข้อมูลเมตาที่อัปเดตโดยใช้ Aspose.Slides สำหรับ Java เรียนรู้การอัปเดตคุณสมบัติ เช่น ผู้เขียน ชื่อเรื่อง และคำสำคัญโดยใช้เทมเพลตใน Java Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

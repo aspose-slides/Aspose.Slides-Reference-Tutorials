@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'espacement des lignes dans les diapositives PowerPoint avec Aspose.Slides pour .NET
 ## Introduction
 Améliorez la lisibilité de vos présentations PowerPoint en maîtrisant l'espacement des lignes. Que vous rédigiez un diaporama professionnel ou une présentation pédagogique, une mise en forme appropriée du texte est essentielle pour améliorer la clarté et captiver l'audience. Ce tutoriel vous guide dans l'utilisation d'Aspose.Slides pour .NET pour ajuster l'espacement des lignes en toute simplicité.
@@ -137,11 +132,3 @@ Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/sli
 ## Ressources
 - **Documentation**: Explorez la documentation détaillée de l'API sur [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Télécharger**: Accédez à la dernière version d'Aspose.Slides pour .NET depuis NuGet ou [Sorties d'Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

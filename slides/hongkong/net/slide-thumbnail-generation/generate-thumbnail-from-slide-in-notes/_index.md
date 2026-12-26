@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從筆記中的幻燈片產生縮圖
-
 
 在現代示範世界中，視覺內容為王。製作吸引人的幻燈片對於有效溝通至關重要。增強簡報的一種方法是從投影片產生縮圖，尤其是當您想要強調特定細節或分享概述時。 Aspose.Slides for .NET 是一款功能強大的工具，可以幫助您無縫實現這一目標。在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 從簡報的註解部分中的投影片產生縮圖的過程。
 
@@ -122,11 +115,3 @@ bmp.Save(dataDir + "Notes_tnail_out.jpg", System.Drawing.Imaging.ImageFormat.Jpe
 
 ### 我可以在哪裡獲得有關 Aspose.Slides for .NET 的支援或進一步協助？
 您可以在以下位置尋求協助並參與 Aspose 社區 [Aspose 支援論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

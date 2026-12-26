@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja funkcji Font Fallback w Aspose.Slides dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -175,11 +170,3 @@ W celu dalszych eksploracji:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci skutecznie radzić sobie z zapasowymi czcionkami w aplikacjach .NET przy użyciu Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

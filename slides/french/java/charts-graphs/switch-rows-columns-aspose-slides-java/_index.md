@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment changer les lignes et les colonnes d'un graphique avec Aspose.Slides pour Java
 
 ## Introduction
@@ -170,11 +165,3 @@ Découvrez davantage de fonctionnalités d'Aspose.Slides, telles que l'ajout d'a
 - Essai gratuit : [Essayez Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)
 - Licence temporaire : [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

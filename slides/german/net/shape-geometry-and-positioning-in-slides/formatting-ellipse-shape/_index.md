@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial zum Formatieren von Ellipsenformen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -89,11 +83,3 @@ Besuchen [dieser Link](https://purchase.aspose.com/temporary-license/) eine vorl
 Bitten Sie die Community um Hilfe bei der [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
 ### Gibt es eine direkte Kaufoption für Aspose.Slides für .NET?
 Ja, Sie können die Bibliothek direkt kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

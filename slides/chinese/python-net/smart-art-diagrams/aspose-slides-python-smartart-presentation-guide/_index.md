@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的 SmartArt
 ## 介绍
 PowerPoint 是商务沟通中至关重要的工具，能够以视觉化的方式呈现想法。然而，制作引人入胜的幻灯片可能非常耗时。 **Aspose.Slides for Python** 通过使用 SmartArt 形状自动化和增强幻灯片创建来简化此过程。
@@ -181,11 +176,3 @@ A5：使用try-except块来捕获和管理创建过程中的异常。
 - **免费试用**： [获取免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

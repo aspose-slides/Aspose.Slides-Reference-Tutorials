@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animace série grafů v PowerPointu pomocí Pythonu
 
 ## Zavedení
@@ -158,11 +153,3 @@ A5: Ověřte indexy prvků a typy efektů. Zkontrolujte nastavení prostředí P
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí na [Soubory ke stažení Aspose](https://releases.aspose.com/slides/python-net/).
 - **Dočasná licence:** Požádejte o dočasnou licenci na jejich [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Získejte pomoc od komunity na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

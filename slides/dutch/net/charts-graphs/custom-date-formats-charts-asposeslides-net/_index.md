@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Datumnotaties op categorie-assen in grafieken aanpassen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -254,11 +249,3 @@ A3: Ja, u kunt het integreren met systemen als Excel of SQL-databases om het pro
 - "Pas datumnotaties in grafieken aan"
 - "Aspose.Slides voor .NET"
 - "Handleiding voor het aanpassen van grafieken"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

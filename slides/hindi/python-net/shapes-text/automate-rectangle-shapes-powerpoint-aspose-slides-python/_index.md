@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में एक आयत आकार कैसे बनाएं और प्रारूपित करें
 ## परिचय
 क्या आपने कभी अपने PowerPoint प्रेजेंटेशन में कस्टम शेप को जल्दी से जोड़ने की ज़रूरत महसूस की है, लेकिन ऑटोमेशन की कमी से जूझ रहे हैं? अगर आप स्लाइड दर स्लाइड आयतों को मैन्युअल रूप से फ़ॉर्मेट करने से थक गए हैं, तो यह ट्यूटोरियल आपकी मदद करेगा। "Aspose.Slides for Python" का लाभ उठाते हुए, हम कोड की कुछ ही पंक्तियों में आयताकार आकार को जोड़ने और स्टाइल करने को स्वचालित कर देंगे। इस गाइड के अंत तक, आप निम्न में महारत हासिल कर लेंगे:
@@ -90,11 +85,3 @@ with slides.Presentation() as pres:
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

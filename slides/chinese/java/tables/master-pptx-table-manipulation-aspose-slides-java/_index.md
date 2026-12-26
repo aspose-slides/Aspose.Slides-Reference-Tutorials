@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint PPTX 文件中的表格操作
 使用 Aspose.Slides for Java 掌握 PowerPoint (PPTX) 文件中表格的操作，释放演示文稿的无限潜力。本详细指南将指导您如何在 PPTX 文档中创建、访问和修改表格。
 
@@ -175,11 +170,3 @@ if (shp instanceof ITable) {
 - **支持：** https://forum.aspose.com/c/slides/11
 
 立即踏上 Aspose.Slides for Java 之旅，改变您在项目中处理演示文件的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

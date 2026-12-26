@@ -61,11 +61,6 @@ url: /it/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come formattare le etichette dei dati del grafico per linee precise in Java
 
 ## Introduzione
@@ -243,11 +238,3 @@ Ora hai a disposizione un **java line chart example** completo che formatta le e
 - [Crea grafici a linee con marcatori predefiniti usando Aspose.Slides per Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Crea e formatta grafici in Java usando Aspose.Slides: Guida completa](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Come aggiungere e configurare grafici nelle presentazioni usando Aspose.Slides per Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

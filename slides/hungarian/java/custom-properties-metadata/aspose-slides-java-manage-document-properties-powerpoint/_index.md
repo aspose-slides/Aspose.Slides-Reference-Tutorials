@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni dokumentumtulajdonságok kezelése PowerPointban az Aspose.Slides for Java segítségével
 ## Bevezetés
 Javítsa PowerPoint-bemutatóit egyéni dokumentumtulajdonságok hozzáadásával, elérésével és eltávolításával az Aspose.Slides for Java segítségével. Ez az oktatóanyag végigvezeti Önt a prezentációk metaadatainak zökkenőmentes kezelésén, hogy a tartalmat az adott üzleti igényekhez igazítsa.
@@ -144,11 +139,3 @@ Következő lépések? Kísérletezz ezen technikák integrálásával a projekt
 - **Ingyenes próbaverzió:** [Aspose.Slides ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

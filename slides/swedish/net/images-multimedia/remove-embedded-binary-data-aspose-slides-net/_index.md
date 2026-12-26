@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort inbäddad binär data från PPTX-filer med Aspose.Slides .NET | Steg-för-steg-guide
 ## Introduktion
 Vill du rensa upp en PowerPoint-presentation genom att ta bort onödiga inbäddade binära data? Oavsett om ditt mål är att optimera filstorlekar eller förbereda presentationer för distribution, kan den här uppgiften effektiviseras med rätt verktyg. I den här guiden visar vi hur du förbättrar ditt arbetsflöde med Aspose.Slides .NET – ett kraftfullt bibliotek utformat för att manipulera PowerPoint-filer i .NET-miljöer.
@@ -167,11 +162,3 @@ A: Den kostnadsfria testversionen erbjuder begränsad funktionalitet och kan inn
 
 **F: Hur kan jag integrera Aspose.Slides med andra system eller plattformar?**
 A: Använd dess API:er för att ansluta till webbtjänster, databaser eller molnlagringslösningar för automatiserade dokumentbehandlingsarbetsflöden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

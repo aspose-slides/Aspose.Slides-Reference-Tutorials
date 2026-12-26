@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ عرض تقديمي في PowerPoint بدون ارتباطات تشعبية JavaScript باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -146,11 +141,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions()
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بتطبيق هذا الحل، ستعزز أمان عروض PowerPoint التقديمية الخاصة بك مع الاستفادة من الميزات القوية لـ Aspose.Slides لـ .NET. جرّبه اليوم واكتشف المزيد حول ما يقدمه Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

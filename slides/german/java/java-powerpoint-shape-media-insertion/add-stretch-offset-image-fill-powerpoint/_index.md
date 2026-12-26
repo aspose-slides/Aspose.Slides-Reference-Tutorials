@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dehnungsversatz für Bildfüllung in PowerPoint hinzufügen
 
 ## Einführung
@@ -72,11 +66,3 @@ Aspose.Slides für Java kann Bilder verschiedener Größen verarbeiten, es wird 
 Ja, Sie können mit der umfangreichen API von Aspose.Slides für Java eine Vielzahl von Effekten und Transformationen auf Bilder anwenden.
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Slides für Java?
 Besuchen Sie die [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/) für detaillierte Anleitungen und erkunden Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für die Unterstützung der Gemeinschaft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

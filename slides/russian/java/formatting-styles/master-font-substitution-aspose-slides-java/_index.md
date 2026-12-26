@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение замены шрифтов в презентациях Java с помощью Aspose.Slides
 
 ## Введение
@@ -180,11 +175,3 @@ A5: Бесплатная пробная версия может накладыв
 - **Бесплатная пробная версия**: [Начните здесь](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Запросить один](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

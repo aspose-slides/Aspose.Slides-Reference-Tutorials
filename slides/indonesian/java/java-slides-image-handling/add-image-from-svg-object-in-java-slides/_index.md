@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Gambar dari Objek SVG di Java Slides
-
 
 ## Pengantar untuk Menambahkan Gambar dari Objek SVG di Java Slides
 
@@ -128,11 +121,3 @@ Aspose.Slides untuk Java dapat menangani berbagai macam gambar SVG. Namun, gamba
 ### Dapatkah saya menyesuaikan tampilan gambar SVG, seperti warna atau gaya, setelah menambahkannya ke slide?
 
 Ya, Anda dapat menyesuaikan tampilan gambar SVG menggunakan API Aspose.Slides for Java yang lengkap. Anda dapat mengubah warna, menerapkan gaya, dan membuat penyesuaian lain sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

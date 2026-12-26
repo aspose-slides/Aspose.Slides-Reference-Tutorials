@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando as fontes do PowerPoint: um guia completo para modificar parágrafos com o Aspose.Slides .NET
 
 ## Introdução
@@ -171,11 +166,3 @@ R: Certifique-se de que as fontes especificadas estejam instaladas no seu sistem
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial tenha sido útil. Se tiver alguma dúvida ou precisar de mais ajuda, sinta-se à vontade para entrar em contato pelo fórum de suporte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

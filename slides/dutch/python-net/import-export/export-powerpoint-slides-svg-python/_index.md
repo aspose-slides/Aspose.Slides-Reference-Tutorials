@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-dia's exporteren naar SVG met Python
 ## Invoering
 Wilt u PowerPoint-dia's programmatisch converteren naar hoogwaardige SVG-bestanden? Of u nu een ontwikkelaar bent die geautomatiseerde rapportagetools bouwt of schaalbare vectorafbeeldingen voor presentaties nodig hebt, Aspose.Slides voor Python is de ideale oplossing. Deze uitgebreide handleiding laat u zien hoe u presentatiedia's exporteert naar SVG met Aspose.Slides, een krachtige bibliotheek voor het verwerken van PowerPoint-bestanden in Python.
@@ -130,11 +125,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Duik in de aanvullende documenta
 - [Gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

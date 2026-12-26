@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 사용자 지정 속성에 액세스하고 수정
 
 ## 소개
@@ -175,11 +170,3 @@ Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - **선적 서류 비치**: [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/)
 - **다운로드**: 최신 버전을 받으세요 [Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/)
 - **구입**: 라이센스를 구매하세요 [Aspose 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

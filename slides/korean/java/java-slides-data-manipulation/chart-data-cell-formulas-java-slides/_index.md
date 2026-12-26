@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 차트 데이터 셀 수식
-
 
 ## Aspose.Slides for Java의 차트 데이터 셀 수식 소개
 
@@ -130,11 +123,3 @@ finally
 ### 차트 유형을 어떻게 변경합니까?
 
 차트 유형은 다음을 사용하여 변경할 수 있습니다. `setChartType` 방법에 대한 `IChart` 객체를 지정하고 원하는 것을 지정합니다. `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على إحداثيات مستطيلة للفقرة في شرائح Java
-
 
 ## مقدمة لاسترداد إحداثيات مستطيلة لفقرة في Aspose.Slides لـ Java
 
@@ -120,11 +113,3 @@ finally
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Slides لـ Java؟
 
 نعم، عادةً ما تحتاج إلى ترخيص صالح لاستخدام Aspose.Slides لـ Java في بيئة إنتاجية. يمكنك الحصول على الترخيص من موقع Aspose الإلكتروني. مع ذلك، قد يُقدّمون نسخة تجريبية لأغراض الاختبار والتقييم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

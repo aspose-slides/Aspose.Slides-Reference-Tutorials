@@ -69,11 +69,6 @@ url: /ar/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير لون خط وسيلة الإيضاح في Aspose.Slides for Java
 
 ## مقدمة
@@ -257,11 +252,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [تحسين مخططات PowerPoint: تخصيص الخط والمحور باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)  
 - [Aspose.Slides for Java: دليل إطارات النص الديناميكية وتخصيص الخط](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)  
 - [تحريك مخططات PowerPoint باستخدام Aspose.Slides for Java – دليل خطوة بخطوة](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste geometrie maken in C# met Aspose.Slides voor .NET
 
 ## Invoering
@@ -102,11 +96,3 @@ Ja, je kunt een [gratis proefperiode](https://releases.aspose.com/) om de functi
 Zoek hulp en neem contact op met de gemeenschap op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
 ### 5. Waar kan ik Aspose.Slides voor .NET kopen?
 U kunt Aspose.Slides voor .NET kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

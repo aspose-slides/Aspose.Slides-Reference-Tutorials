@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hang beágyazása PowerPoint diákba az Aspose.Slides .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Készségeid fejlesztéséhez kísérletezz más multimédiás elemekkel, vagy a
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezt az átfogó útmutatót követve most már felkészülhetsz arra, hogy az Aspose.Slides for .NET-et kihasználd a projektjeidben, és magával ragadó PowerPoint-bemutatókat készíts. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

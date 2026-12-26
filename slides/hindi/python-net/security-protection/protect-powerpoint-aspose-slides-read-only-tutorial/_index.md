@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ पावरपॉइंट प्रेजेंटेशन को केवल पढ़ने योग्य कैसे बनाएं
 
 ## परिचय
@@ -147,11 +142,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 अपनी समझ को गहरा करने और अपनी परियोजनाओं में Aspose.Slides की पूरी क्षमता का लाभ उठाने के लिए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Custom Bullet Image ใน SmartArt โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ Install-Package Aspose.Slides
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ใช้พลังของ Aspose.Slides สำหรับ .NET เพื่อสร้างงานนำเสนอที่โดดเด่นและสื่อสารข้อความของคุณได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

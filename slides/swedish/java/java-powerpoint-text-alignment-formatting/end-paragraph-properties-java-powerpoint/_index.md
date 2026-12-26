@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egenskaper för slutstycke i Java PowerPoint
 
 ## Introduktion
@@ -93,11 +87,3 @@ Absolut, Aspose.Slides tillhandahåller API:er för att lägga till och manipule
 Ja, du kan lägga till animationer och övergångar till bilder via Aspose.Slides API.
 ### Var kan jag hitta support om jag stöter på problem eller har frågor?
 Du kan besöka [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och diskussioner i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

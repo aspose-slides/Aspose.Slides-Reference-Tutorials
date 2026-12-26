@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint betűtípus-kezelés
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Tanuld meg, hogyan helyettesíthetsz betűtípusokat Java PowerPoint prezentáci
 Tanuld meg a szövegkeretek formázását Java PowerPoint prezentációkban az Aspose.Slides for Java segítségével. Növeld diák vizuális megjelenését könnyedén.
 ### [Hatékony szövegstílus adatok Java PowerPointban](./effective-text-style-data-java-powerpoint/)
 Sajátítsd el a szövegstílusok kezelését Java PowerPoint prezentációkban az Aspose.Slides for Java segítségével. Testreszabhatod a formázást dinamikusan a hatásos tartalomkészítés érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

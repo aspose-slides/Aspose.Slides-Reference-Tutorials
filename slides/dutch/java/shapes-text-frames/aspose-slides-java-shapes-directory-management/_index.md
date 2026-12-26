@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentatiecreatie onder de knie krijgen met Aspose.Slides Java: vormen toevoegen en mappen beheren
 
 Welkom bij je uitgebreide gids over het gebruik van Aspose.Slides voor Java! Als je moeite hebt met het programmatisch maken van presentaties of het efficiënt beheren van mappen, laat deze tutorial je zien hoe je vormen zoals ellipsen aan dia's toevoegt en ervoor zorgt dat mappen naadloos worden verwerkt. Aan het einde van deze gids beheers je Aspose.Slides Java om je workflow voor het maken van presentaties te verbeteren.
@@ -214,11 +209,3 @@ Het optimaliseren van uw gebruik van Aspose.Slides Java is essentieel:
 In deze tutorial heb je geleerd hoe je mappen kunt aanmaken als ze nog niet bestaan en hoe je ellipsvormen kunt toevoegen aan je presentatieslides met Aspose.Slides voor Java. Deze vaardigheden kunnen de manier waarop je presentaties automatiseert en beheert aanzienlijk verbeteren. 
 
 Volgende stappen? Probeer deze functies te integreren in een groter project of verken de geavanceerdere mogelijkheden van Aspose.Slides voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

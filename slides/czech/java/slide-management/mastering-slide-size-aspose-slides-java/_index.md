@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak porovnávat a klonovat velikosti snímků pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -183,11 +178,3 @@ A5: Ano, Aspose.Slides podporuje více formátů včetně PDF, ODP a dalších. 
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Získat dočasný přístup](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

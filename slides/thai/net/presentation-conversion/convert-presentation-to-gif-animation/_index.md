@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็นภาพเคลื่อนไหว GIF
-
 
 ในยุคดิจิทัลทุกวันนี้ เนื้อหาวิดีโอมีบทบาทสำคัญในการสื่อสาร บางครั้งคุณอาจต้องแปลงงานนำเสนอเป็นแอนิเมชั่น GIF เพื่อให้ดึงดูดใจและแชร์ได้มากขึ้น โชคดีที่ Aspose.Slides สำหรับ .NET ช่วยให้งานนี้ง่ายขึ้น ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการแปลงงานนำเสนอเป็นแอนิเมชั่น GIF โดยใช้โค้ดต้นฉบับต่อไปนี้
 
@@ -88,11 +81,3 @@ presentation.Save(outPath, SaveFormat.Gif, new GifOptions
 
 ### คำถามที่ 5: ฉันสามารถเข้าถึงโค้ดต้นฉบับของบทช่วยสอนนี้ได้ที่ไหน
 คุณสามารถค้นหาซอร์สโค้ดและบทช่วยสอนเพิ่มเติมได้ใน Aspose.Slides ในเอกสารประกอบ [ที่นี่](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

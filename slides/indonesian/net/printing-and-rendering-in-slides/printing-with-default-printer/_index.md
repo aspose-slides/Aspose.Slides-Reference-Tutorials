@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mencetak Presentasi dengan Printer Default di Aspose.Slides
 
 ## Perkenalan
@@ -59,11 +53,3 @@ Jelajahi dokumentasi [Di Sini](https://reference.aspose.com/slides/net/) untuk c
 Ya, Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/) untuk pengujian dan evaluasi.
 ### Bagaimana saya dapat mencari bantuan atau terhubung dengan komunitas Aspose.Slides?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk mengajukan pertanyaan, berbagi wawasan, dan terhubung dengan sesama pengembang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

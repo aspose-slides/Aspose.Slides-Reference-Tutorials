@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrytí tvarů v PowerPointu pomocí Aspose.Slides .NET tutoriál
 
 ## Zavedení
@@ -81,11 +75,3 @@ Prozkoumejte dokumentaci [zde](https://reference.aspose.com/slides/net/) pro pod
 Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/) pro účely testování.
 ### Jak mohu získat podporu komunity pro Aspose.Slides?
 Připojte se ke komunitě Aspose.Slides na [forum](https://forum.aspose.com/c/slides/11) pro diskuze a pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση στον θυγατρικό κόμβο σε συγκεκριμένη θέση στο SmartArt
 
 ## Εισαγωγή
@@ -106,11 +100,3 @@ System.out.println(outString);
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ κοινότητας Aspose](https://forum.aspose.com/c/slides/11) ή ανατρέξτε στο εκτενές [απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/).
 ### Μπορώ να αγοράσω μια πλήρη άδεια χρήσης για το Aspose.Slides για Java;
 Ναι, μπορείτε να αγοράσετε μια πλήρη άδεια χρήσης από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

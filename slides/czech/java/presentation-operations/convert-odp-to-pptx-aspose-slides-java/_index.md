@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod ODP na PPTX pomocí Aspose.Slides v Javě: Podrobný průvodce pro vývojáře
 
 ## Zavedení
@@ -158,11 +153,3 @@ Jste připraveni začít s převodem vlastních souborů? Vyzkoušejte to a proz
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 V případě dalších dotazů nebo potřeby pomoci se obraťte na fórum podpory. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

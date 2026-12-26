@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer un publipostage dans les présentations
 
 ## Introduction
@@ -158,11 +152,3 @@ Pour obtenir de l'aide et de l'assistance, vous pouvez visiter le [Forum Aspose.
 Bien sûr ! Vous pouvez bénéficier d'un essai gratuit d'Aspose.Slides pour .NET à partir de [ici](https://releases.aspose.com/).
 ## Conclusion
 Dans ce tutoriel, nous avons exploré les fonctionnalités intéressantes d'Aspose.Slides pour .NET pour le publipostage dans les présentations. En suivant le guide étape par étape, vous pouvez créer facilement des présentations dynamiques et personnalisées. Améliorez votre expérience de développement .NET avec Aspose.Slides pour une génération de présentations fluide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

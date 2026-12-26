@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere nodi figlio personalizzati in SmartArt utilizzando Java
 
 ## Introduzione
@@ -87,11 +81,3 @@ Assolutamente sì! Con Aspose.Slides per Java, puoi personalizzare a livello di 
 Sì, puoi trovare una documentazione completa e accedere ai forum di supporto della community sul sito web di Aspose.
 ### Esiste una versione di prova disponibile per Aspose.Slides per Java?
 Sì, puoi scaricare una versione di prova gratuita di Aspose.Slides per Java dal sito Web per esplorare le sue funzionalità e capacità prima di effettuare un acquisto [Qui](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

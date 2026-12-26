@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać obraz SVG do prezentacji PowerPoint za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -191,11 +186,3 @@ Aby nadal odkrywać możliwości Aspose.Slides, rozważ zapoznanie się z bardzi
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z tworzeniem dynamicznych i angażujących prezentacji z Aspose.Slides for Java już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

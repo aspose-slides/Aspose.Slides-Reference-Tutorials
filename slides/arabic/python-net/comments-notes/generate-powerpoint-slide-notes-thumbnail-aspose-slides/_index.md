@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء صورة مصغرة من ملاحظات الشريحة باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -148,11 +143,3 @@ def generate_thumbnail():
 - [نسخة تجريبية مجانية من Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [ترخيص مؤقت لـ Aspose.Slides](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

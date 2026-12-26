@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε υπερσυνδέσμους σε κείμενο σε διαφάνειες .NET χρησιμοποιώντας το Aspose.Slides για βελτιωμένη διαδραστικότητα
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ presentation.Save(Path.Combine(YOUR_OUTPUT_DIRECTORY, "presentation-out.pptx"), 
 - **Υποστήριξη:** [Γίνετε μέλος του φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο ολοκληρωμένος οδηγός διασφαλίζει ότι είστε πλήρως εξοπλισμένοι για να προσθέτετε υπερσυνδέσμους αποτελεσματικά, κάνοντας τις παρουσιάσεις σας πιο δυναμικές και εύχρηστες. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

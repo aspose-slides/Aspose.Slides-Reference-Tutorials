@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memodifikasi Jalur Geometri dalam Bentuk PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan kemampuan canggih untuk memodifikasi presentasi PowerPoint secara terprogram, termasuk manipulasi bentuk tingkat lanjut. Contoh ini menunjukkan cara membuat bentuk kustom dengan memodifikasi jalur geometri bentuk yang sudah ada - khususnya dengan menghapus segmen dari bentuk hati untuk membuat varian yang unik.
@@ -19,11 +13,6 @@ Jalur geometri menentukan garis bentuk melalui serangkaian titik dan segmen. Den
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal melalui Manajer Paket NuGet:
@@ -52,11 +41,3 @@ Jalur geometri menentukan garis bentuk melalui serangkaian titik dan segmen. Den
 ## Sumber Daya Dokumentasi
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Specifieke dia's naar PDF converteren met Aspose.Slides voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -149,11 +144,3 @@ Voor verdere verkenning en ondersteuning:
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Ga aan de slag met Aspose.Slides .NET en transformeer de manier waarop u presentaties in uw applicaties verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

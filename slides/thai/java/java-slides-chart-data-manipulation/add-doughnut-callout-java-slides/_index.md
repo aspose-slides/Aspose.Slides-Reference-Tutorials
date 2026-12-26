@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคำอธิบายโดนัทใน Java Slides
-
 
 ## การแนะนำการเพิ่มคำอธิบายโดนัทใน Java Slides โดยใช้ Aspose.Slides สำหรับ Java
 
@@ -188,11 +181,3 @@ pres.save(dataDir + "chart.pptx", SaveFormat.Pptx);
 ### ฉันจะปรับตำแหน่งและขนาดของแผนภูมิโดนัทบนสไลด์ได้อย่างไร
 
 คุณสามารถเปลี่ยนตำแหน่งและขนาดของแผนภูมิโดนัทได้โดยการแก้ไขพารามิเตอร์ใน `addChart` วิธีการ ตัวเลขทั้งสี่ตัวในวิธีนั้นสอดคล้องกับพิกัด X และ Y ของมุมบนซ้ายของแผนภูมิ และความกว้างและความสูงตามลำดับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

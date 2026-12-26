@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中新增嵌入式視訊幀
 
 ## 介紹
@@ -101,11 +95,3 @@ Aspose.Slides 支援各種視訊格式，包括 MP4、AVI 和 WMV。
 是的，您需要有效的許可證才能使用 Aspose.Slides。您可以獲得臨時許可證以進行評估。
 ### 我可以自訂視訊畫面的大小和位置嗎？
 是的，您可以在新增視訊畫面時透過設定適當的參數來自訂大小和位置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

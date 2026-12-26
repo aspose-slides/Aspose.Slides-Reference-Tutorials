@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPointu do HTML pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -201,11 +196,3 @@ Zkuste toto řešení implementovat ve svém dalším projektu a uvidíte, jaký
 - Stáhnout: [Stránka s vydáními](https://releases.aspose.com/slides/net/)
 - Nákup: [Koupit nyní](https://purchase.aspose.com/buy)
 - Bezplatná zkušební verze: [Vyzkoušejte zdarma](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

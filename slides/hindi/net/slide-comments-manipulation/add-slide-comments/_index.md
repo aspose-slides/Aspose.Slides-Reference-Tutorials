@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड में टिप्पणियाँ जोड़ें
-
 
 प्रेजेंटेशन मैनेजमेंट की दुनिया में, स्लाइड्स में टिप्पणियाँ जोड़ने की क्षमता गेम-चेंजर हो सकती है। टिप्पणियाँ न केवल सहयोग को बढ़ाती हैं बल्कि स्लाइड की सामग्री को समझने और संशोधित करने में भी सहायता करती हैं। Aspose.Slides for .NET, एक शक्तिशाली और बहुमुखी लाइब्रेरी के साथ, आप आसानी से अपनी प्रेजेंटेशन स्लाइड्स में टिप्पणियाँ शामिल कर सकते हैं। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Slides for .NET का उपयोग करके स्लाइड में टिप्पणियाँ जोड़ने की प्रक्रिया से अवगत कराएँगे। चाहे आप एक अनुभवी डेवलपर हों या .NET डेवलपमेंट की दुनिया में नए हों, यह ट्यूटोरियल आपको सभी आवश्यक जानकारी प्रदान करेगा।
 
@@ -112,11 +105,3 @@ using (Presentation pres = new Presentation())
 ### 5. क्या मैं खरीदने से पहले Aspose.Slides for .NET को आज़मा सकता हूँ?
 
 हां, आप एक निःशुल्क परीक्षण का उपयोग करके .NET के लिए Aspose.Slides का पता लगा सकते हैं। [Aspose.Slides निःशुल्क परीक्षण पृष्ठ](https://releases.aspose.com/) प्रारंभ करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So entfernen Sie Notizen auf einer bestimmten Folie mit Aspose.Slides .NET
-
 
 In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch das Entfernen von Notizen auf einer bestimmten Folie einer PowerPoint-Präsentation mit Aspose.Slides für .NET. Aspose.Slides ist eine leistungsstarke Bibliothek, mit der Sie programmgesteuert mit PowerPoint-Dateien arbeiten können. Egal, ob Sie Entwickler sind oder Aufgaben in PowerPoint-Präsentationen automatisieren möchten – dieses Tutorial hilft Ihnen dabei, dies mühelos zu erreichen.
 
@@ -90,11 +83,3 @@ Obwohl einige Programmierkenntnisse hilfreich sind, bietet Aspose.Slides Dokumen
 
 ### Gibt es eine Testversion von Aspose.Slides für .NET?
 Ja, Sie können Aspose.Slides erkunden, indem Sie eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

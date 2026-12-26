@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать диаграмму Sunburst в .NET с помощью Aspose.Slides
 
 ## Введение
@@ -173,11 +168,3 @@ IChartCategory leaf = chart.ChartData.Categories.Add(wb.GetCell(0, "C1", "Catego
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

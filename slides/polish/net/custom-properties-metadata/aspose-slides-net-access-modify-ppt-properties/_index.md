@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp i modyfikacja właściwości programu PowerPoint za pomocą Aspose.Slides .NET
 
 W dzisiejszej erze cyfrowej skuteczne zarządzanie dokumentami prezentacyjnymi jest kluczowe dla profesjonalistów z różnych branż. Niezależnie od tego, czy jesteś programistą automatyzującym przepływy pracy dokumentów, czy profesjonalistą biznesowym poszukującym wydajności, zrozumienie, jak uzyskać dostęp do właściwości dokumentu i je modyfikować, może znacznie zwiększyć produktywność. Ten kompleksowy przewodnik pokaże Ci, jak używać Aspose.Slides dla .NET do płynnego zarządzania metadanymi prezentacji.
@@ -230,11 +225,3 @@ Następne kroki? Zapoznaj się z obszerną dokumentacją dostępną na stronie [
 
 **P4: Jak skutecznie prowadzić długie prezentacje?**
 - Przetwarzaj w partiach i zapewnij właściwe zarządzanie zasobami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come personalizzare i punti elenco nelle presentazioni utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -208,11 +203,3 @@ A4: Verifica la configurazione dell'ambiente Python, assicurati che tutte le dip
 
 **D5: Ci sono limitazioni nell'utilizzo di Aspose.Slides nella versione di prova gratuita?**
 A5: La prova gratuita potrebbe limitare alcune funzionalità; per usufruire di tutte le funzionalità, si consiglia di acquistare una licenza temporanea.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

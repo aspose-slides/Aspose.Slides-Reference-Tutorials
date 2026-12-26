@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides لـ Java: إدارة إعدادات وقوالب عرض الشرائح بكفاءة
 
 ## مقدمة
@@ -193,11 +188,3 @@ try {
 
 ## خاتمة
 في هذا البرنامج التعليمي، تعلمت كيفية إدارة إعدادات عرض الشرائح بفعالية باستخدام Aspose.Slides لجافا. من ضبط التوقيتات وألوان الأقلام إلى استنساخ الشرائح وتحديد نطاقات عرض محددة، تُمكّن هذه التقنيات المطورين من تحسين جودة العرض وأتمتته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

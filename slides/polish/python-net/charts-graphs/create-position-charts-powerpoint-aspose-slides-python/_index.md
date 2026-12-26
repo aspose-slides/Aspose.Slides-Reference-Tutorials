@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i pozycjonowanie wykresów w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -163,11 +158,3 @@ Gotowy, aby wykorzystać swoje umiejętności w działaniu? Spróbuj wdrożyć t
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Możliwość testowania funkcji bez ograniczeń poprzez uzyskanie bezpłatnej wersji próbnej lub tymczasowej licencji od [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/slides/python-net/) Lub [Licencje tymczasowe](https://purchase.aspose.com/temporary-license/).
 
 Miłego tworzenia wykresów! Jeśli masz pytania, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

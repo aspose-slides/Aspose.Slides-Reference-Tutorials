@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa miniatyrbilder av bilder med anteckningar med hjälp av Aspose.Slides Java
 ## Utskrift och rendering
 ### En steg-för-steg-guide
@@ -159,11 +154,3 @@ Vid det här laget bör du ha en god förståelse för hur man använder Aspose.
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utforska gärna dessa resurser för mer detaljerad information och support när du börjar implementera Aspose.Slides i dina Java-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

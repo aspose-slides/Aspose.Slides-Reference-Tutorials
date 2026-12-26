@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động xử lý ghi chú trình bày PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Hãy thử triển khai các giải pháp này trong các dự án của bạn v
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tích hợp liền mạch tính năng tự động hóa PowerPoint vào các ứng dụng .NET của mình bằng Aspose.Slides. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

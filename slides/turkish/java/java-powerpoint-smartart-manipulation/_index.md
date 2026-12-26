@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint SmartArt Manipülasyonu
-
 
 ## giriiş
 
@@ -79,11 +72,3 @@ Java ile Aspose.Slides kullanarak SmartArt'ta grafik düzeni türlerini düzenle
 Aspose.Slides for Java'yı kullanarak PowerPoint sunumlarındaki SmartArt'lardan düğümleri etkili ve programlı bir şekilde nasıl kaldıracağınızı öğrenin.
 ### [SmartArt'ta Belirli Bir Konumdaki Düğümü Kaldır](./remove-node-specific-position-smartart-java/)
 Aspose.Slides for Java kullanarak SmartArt'ta belirli bir konumdaki bir düğümü nasıl kaldıracağınızı öğrenin. Sunum özelleştirmesini zahmetsizce geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

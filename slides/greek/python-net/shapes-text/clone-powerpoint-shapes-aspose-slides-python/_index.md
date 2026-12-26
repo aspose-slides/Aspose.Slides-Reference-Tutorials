@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κλωνοποίηση σχημάτων PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ pres.save(dir + "shapes_clone_out.pptx", slides.export.SaveFormat.PPTX)
 - **Αγορά**: [Αγοράστε μια άδεια χρήσης σήμερα](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Διαθέσιμο στην επίσημη ιστοσελίδα της Aspose
 - **Φόρουμ Υποστήριξης**Επίσκεψη [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11) για βοήθεια
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

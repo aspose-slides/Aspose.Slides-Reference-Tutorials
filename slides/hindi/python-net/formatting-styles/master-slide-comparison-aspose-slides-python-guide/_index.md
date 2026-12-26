@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके पायथन में मास्टर स्लाइड तुलना
 
 ## परिचय
@@ -157,11 +152,3 @@ def compare_master_slides(presentation1, presentation2):
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही स्लाइड तुलना में निपुणता प्राप्त करने की अपनी यात्रा शुरू करें और अपने पावरपॉइंट प्रबंधन कार्यों को पहले से कहीं अधिक सरल बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

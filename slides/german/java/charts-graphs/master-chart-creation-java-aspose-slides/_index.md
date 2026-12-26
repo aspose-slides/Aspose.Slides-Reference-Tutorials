@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammerstellung und -anpassung in Java-Folien mit Aspose.Slides meistern
 
 Entfesseln Sie die Leistungsfähigkeit der Datenvisualisierung, indem Sie Diagramme mit Aspose.Slides für Java erstellen und anpassen. Dieses umfassende Tutorial führt Sie durch das Erstellen, Konfigurieren und Speichern von Diagrammen in PowerPoint-Folien, um Ihre Daten ansprechend und aufschlussreich zu gestalten.
@@ -219,11 +214,3 @@ Bereit, Ihre Präsentationen zu verbessern? Versuchen Sie noch heute, diese Lös
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

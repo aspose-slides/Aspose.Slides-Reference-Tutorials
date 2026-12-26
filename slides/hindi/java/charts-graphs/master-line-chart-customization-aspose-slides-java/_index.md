@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में लाइन चार्ट अनुकूलन में महारत हासिल करें
 
 ## परिचय
@@ -291,11 +286,3 @@ class LineChartExample {
 ## निष्कर्ष
 
 इस गाइड का पालन करके, आप अपनी प्रस्तुतियों में लाइन चार्ट बनाने और उन्हें कस्टमाइज़ करने के लिए Aspose.Slides for Java का प्रभावी ढंग से उपयोग कर सकते हैं। अपने डेटा की दृश्य अपील को बढ़ाने के लिए विभिन्न चार्ट तत्वों और शैलियों के साथ प्रयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

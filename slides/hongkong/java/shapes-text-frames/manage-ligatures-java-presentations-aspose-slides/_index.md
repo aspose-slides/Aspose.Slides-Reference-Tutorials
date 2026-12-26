@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 管理 Java 簡報中的連字
 
 歡迎閱讀我們關於使用 Java 簡報管理連字的綜合指南 **Aspose.Slides**。無論您是經驗豐富的開發人員還是剛剛入門，本教學都將引導您使用連字設定初始化和自訂簡報。了解如何利用這些功能來增強演示輸出。
@@ -178,12 +173,3 @@ try {
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/slides/11)
 
 既然您已經掌握了簡報中連字的管理，為什麼不測試一下這些技能呢？探索 Aspose.Slides 提供的更多功能並提升您的簡報等級！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

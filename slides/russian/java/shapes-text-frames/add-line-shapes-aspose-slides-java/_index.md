@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить линейную форму на слайд PowerPoint с помощью Aspose.Slides для Java
 
 Добро пожаловать в наше пошаговое руководство по улучшению презентаций PowerPoint путем добавления линейных фигур с помощью мощной библиотеки Aspose.Slides for Java. Независимо от того, автоматизируете ли вы создание презентаций или программно настраиваете слайды, овладение манипуляцией элементами слайдов имеет решающее значение. В этом руководстве мы покажем вам, как с легкостью добавить простую линейную фигуру к слайдам PowerPoint.
@@ -179,11 +174,3 @@ public class DirectoryManagement {
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Форумы Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по управлению слайдами PowerPoint для Aspose.Slides Python
 
 Освойте манипуляции слайдами с помощью наших подробных руководств по Python от Aspose.Slides. Эти пошаговые руководства показывают, как создавать новые слайды, дублировать существующие слайды, переставлять слайды, управлять макетами слайдов и организовывать презентации PowerPoint программным способом. Каждое руководство включает рабочие примеры кода Python, заметки по реализации и передовые методы, которые помогут вам создавать приложения, эффективно управляющие содержимым презентации с помощью чистого, поддерживаемого кода.
@@ -65,11 +60,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zamienić czcionki w prezentacjach PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -169,11 +164,3 @@ Zachęcamy Państwa do wypróbowania tego rozwiązania w swoich projektach!
 - **Wsparcie**: https://forum.aspose.com/c/slides/11
 
 Jeśli masz jakiekolwiek pytania lub potrzebujesz pomocy, skontaktuj się z nami na forum Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

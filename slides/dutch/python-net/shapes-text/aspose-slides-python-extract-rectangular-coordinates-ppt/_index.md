@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rechthoekige coördinaten uit tekst in PowerPoint extraheren met Aspose.Slides voor Python
 
 ## Invoering
@@ -179,11 +174,3 @@ Probeer deze oplossing eens uit in uw volgende presentatieverwerkingstaak!
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/slides/python-net/).
 - **Aankoop & gratis proefperiode**: Krijg toegang tot meer bronnen via [Aspose Aankoop](https://purchase.aspose.com/buy) of begin met een gratis proefperiode op [Aspose-downloads](https://releases.aspose.com/slides/python-net/).
 - **Steun**: Sluit je aan bij de community voor ondersteuning op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

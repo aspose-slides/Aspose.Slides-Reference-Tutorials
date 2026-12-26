@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中创建饼图
 
 Aspose.Slides for .NET 是一个功能强大的库，使开发人员能够无缝地创建、编辑和操作 PowerPoint 演示文稿。在本教程中，您将学习如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建自定义饼图。本指南涵盖了从初始化演示文稿到添加数据点、格式化标签以及保存最终演示文稿的所有内容。按照本分步指南操作，您将能够快速构建出美观的 PowerPoint 图表。有关详细文档，请访问
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 要开始使用 Aspose.Slides for .NET，请按照以下步骤操作：
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET 是一个功能强大的库，使开发人员能够无缝
 ## 资源
 [Aspose.Slides文档](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API 参考](https://reference。aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

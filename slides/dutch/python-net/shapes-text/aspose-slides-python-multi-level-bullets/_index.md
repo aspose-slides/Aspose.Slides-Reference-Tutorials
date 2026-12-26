@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u opsommingstekens op meerdere niveaus in presentaties kunt maken met Aspose.Slides voor Python
 
 ## Invoering
@@ -194,11 +189,3 @@ Je hebt geleerd hoe je opsommingstekens met meerdere niveaus in een presentatie 
 ## Bronnen
 
 - **Documentatie**Ontdek gedetailleerde handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

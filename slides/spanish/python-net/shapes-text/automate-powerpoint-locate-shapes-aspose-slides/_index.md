@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar PowerPoint: Localizar y manipular formas en diapositivas con Aspose.Slides para Python
 
 ## Introducción
@@ -174,12 +169,3 @@ Para explorar más a fondo lo que ofrece Aspose.Slides, considere explorar funci
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial está diseñado para ayudarte a empezar a automatizar presentaciones de PowerPoint con Python. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

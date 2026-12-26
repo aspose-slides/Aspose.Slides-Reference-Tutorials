@@ -7,12 +7,6 @@ keywords: [Aspose.Slides, PowerPoint, .NET, C#, presentation, text formatting, p
 url: /net/text/end-para-graph-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating PowerPoint Presentations with Formatted Text
 
 Aspose.Slides for .NET is a powerful API that allows developers to create, manipulate, and convert PowerPoint presentations without requiring Microsoft PowerPoint. This example demonstrates how to create a simple presentation containing a rectangular shape with formatted text paragraphs.
@@ -21,11 +15,6 @@ The code creates a new presentation, adds a rectangular shape to the first slide
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 
 1. Install via NuGet Package Manager:
@@ -55,11 +44,3 @@ The code creates a new presentation, adds a rectangular shape to the first slide
 - [Aspose.Slides for .NET Documentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Reference](https://reference.aspose.com/slides/net/)
 - [Download Free Trial](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

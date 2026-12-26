@@ -57,11 +57,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wykresów PowerPoint w Javie: zapisywanie prezentacji z wykresami przy użyciu Aspose.Slides
 
 ## Wprowadzenie
@@ -183,12 +178,3 @@ Masz teraz kompletną, gotową do produkcji mapę drogową dla projektów **crea
 - [Jak tworzyć wykresy PowerPoint przy użyciu Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Tworzenie wykresu w Javie z Aspose.Slides – dodawanie i weryfikacja wykresów](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Tworzenie dynamicznych wykresów w prezentacjach Java: łączenie z zewnętrznymi skoroszytami przy użyciu Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

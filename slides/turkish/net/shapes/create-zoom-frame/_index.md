@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PowerPoint'te Yakınlaştırma Çerçeveleri Oluşturma
 
 Aspose.Slides for .NET, geliştiricilerin Zoom Frames ile etkileşimli PowerPoint sunumları oluşturmasını sağlar - kullanıcıların görsel küçük resimlerle slaytlar arasında gezinmesine olanak tanıyan güçlü bir özellik. Bu örnek, birden fazla slaytla bir sunum oluşturmayı, arka planlarını özelleştirmeyi, metin içeriği eklemeyi ve gezinmeyi ve görsel çekiciliği geliştirmek için farklı biçimlendirme seçenekleriyle zoom frame'leri uygulamayı gösterir.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/create-zoom-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET, geliştiricilerin Zoom Frames ile etkileşimli PowerPoin
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

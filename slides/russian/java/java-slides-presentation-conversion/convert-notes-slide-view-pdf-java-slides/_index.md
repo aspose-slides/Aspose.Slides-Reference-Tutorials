@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать Notes Slide View в PDF в Java Slides
-
 
 ## Введение в преобразование представления слайдов заметок в PDF в Java Slides
 
@@ -114,11 +107,3 @@ options.setNotesPosition(NotesPositions.RightFull);
 ### Где я могу найти больше документации и примеров?
 
 Подробную документацию и примеры для Aspose.Slides для Java можно найти на сайте [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

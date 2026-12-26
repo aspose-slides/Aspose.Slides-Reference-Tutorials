@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปแบบการรวมสไตล์ใน PowerPoint
 
 ## การแนะนำ
@@ -120,11 +114,3 @@ Aspose.Slides สำหรับ Java เป็น API อันทรงพล�
 รูปแบบการเชื่อมเส้นหมายถึงรูปร่างของมุมที่เส้นสองเส้นมาบรรจบกัน รูปแบบทั่วไปได้แก่ มุมเฉียง มุมเฉียง และมุมโค้งมน
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถค้นหาเอกสารรายละเอียดได้ [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

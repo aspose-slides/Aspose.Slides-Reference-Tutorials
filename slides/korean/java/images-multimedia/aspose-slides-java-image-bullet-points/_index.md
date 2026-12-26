@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides에 이미지 글머리 기호 추가: 포괄적인 가이드
 
 ## 소개
@@ -221,11 +216,3 @@ Aspose.Slides는 PPTX, PPT, PDF 등 다양한 형식을 지원합니다.
 - **선적 서류 비치:** [Java용 Aspose.Slides 참조](https://reference.aspose.com/slides/java/)
 - **다운로드:** [최신 릴리스](https://releases.aspose.com/slides/java/)
 - **구입:** 정식 라이센스를 구매하세요 [여기](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट अक्ष इकाइयाँ कैसे सेट करें
 
 ## परिचय
@@ -142,11 +137,3 @@ Aspose.Slides का उपयोग करके चार्ट अक्ष �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides का लाभ उठाकर, आप अपने पावरपॉइंट प्रेजेंटेशन को कस्टम चार्ट अक्ष इकाइयों के साथ बढ़ा सकते हैं, यह सुनिश्चित करते हुए कि आपका डेटा सुलभ और पेशेवर दोनों है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

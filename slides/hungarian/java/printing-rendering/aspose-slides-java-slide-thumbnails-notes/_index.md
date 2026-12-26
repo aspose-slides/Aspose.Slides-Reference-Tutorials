@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diabélyegképek létrehozása jegyzetekkel az Aspose.Slides Java használatával
 ## Nyomtatás és renderelés
 ### Lépésről lépésre útmutató
@@ -159,11 +154,3 @@ Mostanra már alaposan ismerned kell az Aspose.Slides Java-beli használatát di
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat részletesebb információkért és támogatásért, miközben elkezded implementálni az Aspose.Slides-t a Java projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

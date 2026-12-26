@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a manipulace se SmartArt objekty pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -160,11 +155,3 @@ Experimentujte s různými rozvrženími a manipulacemi s uzly a objevte kreativ
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento průvodce pomůže vytvářet ve vašich prezentacích úžasné grafiky SmartArt. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

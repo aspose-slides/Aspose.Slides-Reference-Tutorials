@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides पायथन लाइब्रेरी का उपयोग करके PowerPoint में पिक्चर फ्रेम जोड़ें और फ़ॉर्मेट करें
 
 ## परिचय
@@ -196,11 +191,3 @@ Aspose.Slides for Python के साथ PowerPoint में पिक्च�
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/slides/python-net/).
 - **खरीदना**: विस्तारित उपयोग के लिए लाइसेंस खरीदने पर विचार करें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: Aspose.Slides को उनके निःशुल्क परीक्षण या अस्थायी लाइसेंस के साथ परखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

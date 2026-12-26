@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Löschen Sie Diagrammserien-Datenpunkte in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -153,11 +148,3 @@ Sind Sie bereit, dieses Wissen in die Tat umzusetzen? Versuchen Sie, die Lösung
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um die grundlegenden Funktionen kennenzulernen.
 - **Temporäre Lizenz**: Schalten Sie alle Funktionen vorübergehend frei über diese [Link](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Treten Sie der Community bei und erhalten Sie Hilfe zu ihren [Support-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

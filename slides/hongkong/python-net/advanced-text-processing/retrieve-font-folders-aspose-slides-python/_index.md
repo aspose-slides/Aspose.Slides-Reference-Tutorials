@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Python 中檢索字型資料夾：綜合指南
 
 ## 介紹
@@ -144,11 +139,3 @@ def get_fonts_folder():
 - **支援**： [加入 Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您可以使用 Aspose.Slides for Python 有效地管理字體目錄。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

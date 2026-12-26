@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir la transparence d'un tableau dans PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -153,11 +148,3 @@ Vérifiez les indices de forme en inspectant la structure de votre présentation
 - **Essai gratuit :** [Commencez un essai gratuit](https://releases.aspose.com/slides/net/)
 - **Licence temporaire :** [Obtenir temporairement](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Communauté Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

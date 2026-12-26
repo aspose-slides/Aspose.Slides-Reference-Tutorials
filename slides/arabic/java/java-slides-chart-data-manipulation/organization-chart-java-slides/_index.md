@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط تنظيمي في شرائح جافا
-
 
 ## مقدمة لإنشاء مخطط تنظيمي في Java Slides باستخدام Aspose.Slides
 
@@ -111,11 +104,3 @@ finally
 ### هل من الممكن إنشاء هياكل تنظيمية معقدة ذات مستويات متعددة؟
 
 نعم، يتيح لك Aspose.Slides إنشاء هياكل تنظيمية معقدة ذات مستويات متعددة عن طريق إضافة الأشكال وترتيبها داخل المخطط التنظيمي. يمكنك تحديد علاقات هرمية بين الأشكال لتمثيل الهيكل المطلوب.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

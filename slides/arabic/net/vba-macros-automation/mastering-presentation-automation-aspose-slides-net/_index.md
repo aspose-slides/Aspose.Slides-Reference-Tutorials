@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة العروض التقديمية باستخدام Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -189,11 +184,3 @@ A2: قم بتغليف الكود الخاص بك في كتل try-catch للتع�
 
 **س4: هل يمكنني دمج Aspose.Slides في تطبيق ويب؟**
 ج4: نعم، Aspose.Slides متوافق مع تطبيقات ASP.NET، مما يسمح بالتكامل القوي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

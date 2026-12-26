@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Clone a Slide with a Master Slide Using Aspose.Slides for Python
 
 ## Introduction
@@ -167,11 +162,3 @@ Next steps include exploring other features of Aspose.Slides such as slide trans
 - **Free Trial**: Start with a free trial to test features at [Aspose Downloads](https://releases.aspose.com/slides/python-net/).
 - **Temporary License**: Apply for a temporary license [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the community forum for questions and discussions at [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

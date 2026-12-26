@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में श्रृंखला तत्वों को एनिमेट करना
-
 
 ## जावा स्लाइड्स में श्रृंखला तत्वों को एनिमेट करने का परिचय
 
@@ -134,11 +127,3 @@ Aspose.Slides for Java को अपने प्रोजेक्ट में
 ### क्या Aspose.Slides for Java में अधिक उन्नत एनीमेशन विकल्प उपलब्ध हैं?
 
 हां, Aspose.Slides for Java मोशन पाथ, टाइमिंग और इंटरैक्टिव एनिमेशन सहित उन्नत एनिमेशन विकल्पों की एक विस्तृत श्रृंखला प्रदान करता है। आप अपनी प्रस्तुतियों में उन्नत एनिमेशन लागू करने के लिए Aspose.Slides द्वारा प्रदान किए गए दस्तावेज़ों और उदाहरणों का पता लगा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

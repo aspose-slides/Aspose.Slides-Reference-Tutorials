@@ -60,10 +60,6 @@ url: /vi/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm các đường tùy chỉnh vào biểu đồ Aspose Slides trong Java
 
 ## Giới thiệu
@@ -249,11 +245,3 @@ A5: Bản dùng thử có thể thêm watermark và giới hạn một số tín
 - [Tạo và Tùy chỉnh Đường xu hướng cho Biểu đồ Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [Cách chỉnh sửa dữ liệu biểu đồ PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Cách xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

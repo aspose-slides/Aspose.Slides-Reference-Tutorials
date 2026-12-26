@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็น PDF ที่ได้รับการป้องกันด้วยรหัสผ่าน
-
 
 ในยุคดิจิทัลทุกวันนี้ การรักษาความปลอดภัยให้กับงานนำเสนอที่ละเอียดอ่อนของคุณถือเป็นสิ่งสำคัญที่สุด วิธีที่มีประสิทธิภาพวิธีหนึ่งในการรักษาความลับของงานนำเสนอ PowerPoint ของคุณคือการแปลงงานนำเสนอเป็น PDF ที่ได้รับการป้องกันด้วยรหัสผ่าน ด้วย Aspose.Slides สำหรับ .NET คุณสามารถทำสิ่งนี้ได้อย่างราบรื่น ในคู่มือที่ครอบคลุมนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการแปลงงานนำเสนอเป็น PDF ที่ได้รับการป้องกันด้วยรหัสผ่านโดยใช้ Aspose.Slides สำหรับ .NET API เมื่ออ่านบทช่วยสอนนี้จบ คุณจะมีความรู้และเครื่องมือในการปกป้องงานนำเสนอของคุณได้อย่างง่ายดาย
 
@@ -85,11 +78,3 @@ presentation.Save(outPath + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pdfO
 ### ฉันสามารถเข้าถึงเอกสาร API ของ Aspose.Slides สำหรับ .NET ได้ที่ไหน
 
 คุณสามารถเข้าถึงเอกสารสำหรับ Aspose.Slides สำหรับ .NET ได้ที่ [ที่นี่](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

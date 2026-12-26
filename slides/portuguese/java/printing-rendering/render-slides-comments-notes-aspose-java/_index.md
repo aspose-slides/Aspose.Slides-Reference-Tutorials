@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como renderizar slides com comentários e notas em Java usando Aspose.Slides
 ## Introdução
 Renderizar slides com comentários e notas é crucial para aprimorar apresentações. O Aspose.Slides para Java permite visualizar todos os aspectos da apresentação, garantindo que nenhum feedback ou informação crítica seja esquecido. Seja preparando um relatório ou revisando o feedback da equipe, integrar comentários e notas diretamente na renderização dos slides pode agilizar seu processo.
@@ -132,11 +127,3 @@ Para explorar mais os recursos do Aspose.Slides, considere experimentar diferent
 - **Download:** Obtenha a versão mais recente em [Downloads do Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Licenças de compra e teste:** Visita [Página de compra da Aspose](https://purchase.aspose.com/buy) ou comece com um teste gratuito em [Teste gratuito do Aspose](https://releases.aspose.com/slides/java/).
 - **Fórum de suporte:** Para dúvidas, consulte o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

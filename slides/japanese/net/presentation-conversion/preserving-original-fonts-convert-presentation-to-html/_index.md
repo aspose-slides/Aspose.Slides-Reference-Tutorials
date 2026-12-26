@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 元のフォントを保持 - プレゼンテーションをHTMLに変換する
-
 
 この包括的なガイドでは、Aspose.Slides for .NET を使用してプレゼンテーションを HTML に変換する際、元のフォントを保持するプロセスを詳しく説明します。必要な C# ソースコードを提供し、各ステップを詳細に説明します。このチュートリアルを完了すると、変換された HTML ドキュメントのフォントが元のプレゼンテーションのフォントに忠実であることを確認できるようになります。
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NETは主にPowerPointプレゼンテーションに特化し
 ### Q5: 追加のリソースやサポートにはどこでアクセスできますか?
 
 詳細なドキュメント、チュートリアル、サポートについては、Aspose の Web サイトをご覧ください。 [Aspose.Slides for .NET ドキュメント](https://reference.aspose.com/slides/net/) 詳細情報については。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

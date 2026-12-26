@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PPTX を HTML に変換する方法
 
 今日のデジタル環境において、PowerPointプレゼンテーションをHTMLなどのWeb対応フォーマットに変換することで、アクセシビリティとリーチを大幅に向上させることができます。このチュートリアルでは、Aspose.Slides for Javaを使用してPPTXファイルをHTMLドキュメントに効率的に変換する方法を説明します。
@@ -172,11 +167,3 @@ Aspose.Slides for Javaを使用して、画像の埋め込みやリソース管�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/java/)
 
 このガイドに従うことで、Aspose.Slides for Java をプロジェクトに導入し、プレゼンテーションを汎用性の高い HTML ドキュメントに変換できるようになります。他のシステムとの統合や、特定のニーズに合わせて変換プロセスをカスタマイズすることで、さらに活用の幅を広げることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

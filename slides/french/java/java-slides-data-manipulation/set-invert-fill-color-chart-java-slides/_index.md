@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le graphique de couleurs de remplissage inversé dans les diapositives Java
-
 
 ## Introduction à la définition du graphique de couleurs de remplissage inversé dans les diapositives Java
 
@@ -161,11 +154,3 @@ Oui, vous pouvez personnaliser divers aspects de l'apparence du graphique, notam
 ### Puis-je enregistrer le graphique dans différents formats ?
 
 Oui, vous pouvez enregistrer le graphique dans différents formats avec Aspose.Slides pour Java. Dans l'exemple de code fourni, nous avons enregistré la présentation au format PPTX. Vous pouvez utiliser différents formats. `SaveFormat` options pour l'enregistrer dans d'autres formats comme PDF, PNG ou SVG, selon vos besoins.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

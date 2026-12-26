@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA-macro's in PowerPoint insluiten met Aspose.Slides voor Java
 
 In de huidige, snelle zakelijke omgeving kan het automatiseren van repetitieve taken de productiviteit aanzienlijk verhogen en tijd besparen. Een effectieve manier om dit te bereiken, is door Visual Basic for Applications (VBA)-macro's in uw PowerPoint-dia's in te sluiten met Aspose.Slides voor Java. Deze tutorial begeleidt u door het proces van het maken van een presentatieobject, het toevoegen van VBA-projecten, het configureren ervan met de benodigde referenties en het opslaan van uw uiteindelijke presentatie met macro's in PPTM-formaat.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

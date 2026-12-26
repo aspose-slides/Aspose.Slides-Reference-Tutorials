@@ -55,11 +55,6 @@ url: /de/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint mit Übergängen speichern mit Aspose.Slides für Java
 
 Ein professionell gestaltetes Deck bedeutet oft mehr als nur guten Inhalt – Sie möchten auch flüssige Folienwechsel, die Ihr Publikum fesseln. **Mit der Aspose Slides Maven‑Abhängigkeit** können Sie PowerPoint‑Präsentationen programmgesteuert mit Übergängen speichern, Folienwechsel automatisieren und dynamische PowerPoint‑Präsentationen in großem Umfang erzeugen. In diesem Tutorial lernen Sie, wie Sie die Bibliothek einrichten, verschiedene Übergangseffekte anwenden und schließlich die Präsentation speichern.
@@ -232,12 +227,3 @@ A7: Absolut – Aspose.Slides verarbeitet sowohl das ältere `.ppt`‑ als auch 
 - [Präsentation programmgesteuert in Java erstellen – PowerPoint‑Übergänge mit Aspose.Slides automatisieren](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [PowerPoint‑Formen in Java mit Aspose.Slides meistern: Formen erstellen und verbinden für dynamische Präsentationen](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven – Fortgeschrittene Folienanimationen in Java beherrschen](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

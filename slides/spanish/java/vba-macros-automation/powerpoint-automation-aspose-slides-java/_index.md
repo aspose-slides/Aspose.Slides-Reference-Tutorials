@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar presentaciones de PowerPoint con Aspose.Slides para Java: una guía completa
 
 ## Introducción
@@ -187,11 +182,3 @@ R: Sí, Aspose.Slides admite varios formatos de presentación, incluidos PDF, OD
 
 **P4: ¿Cómo puedo obtener ayuda si tengo problemas?**
 A: Visita el [Foro de soporte de Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

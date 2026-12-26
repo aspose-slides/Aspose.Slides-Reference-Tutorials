@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in anpassade förklaringsalternativ i PowerPoint-diagram med Aspose.Slides för .NET
 
 ## Introduktion
@@ -178,11 +173,3 @@ Att anpassa diagramförklaringar med Aspose.Slides för .NET kan avsevärt förb
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att utnyttja funktionerna i Aspose.Slides för .NET kan du förvandla dina PowerPoint-presentationer till dynamiska och informativa skärmar. Börja experimentera idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /hu/java/animations-transitions/aspose-slides-java-presentation-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció létrehozása programozott módon Java-ban: PowerPoint átmenetek automatizálása az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -271,11 +267,3 @@ Merülj el, kísérletezz különböző átmenet típusokkal, és hagyd, hogy a 
 - [Dia átmenetek hozzáadása – Aspose.Slides for Java oktatóanyagok](/slides/java/animations-transitions/)
 - [Hogyan hozzunk létre prezentáció átmeneteket Java-ban az Aspose.Slides segítségével](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [Hogyan készíts animált PowerPoint-ot az Aspose.Slides segítségével Java-ban – Prezentációk betöltése és animálása könnyedén](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน PowerPoint VBA Macros และการทำงานอัตโนมัติสำหรับ Aspose.Slides Java
 
 เรียนรู้การทำงานอัตโนมัติของงานนำเสนอด้วยบทช่วยสอน Aspose.Slides ของเราสำหรับ VBA และการจัดการแมโครใน Java คำแนะนำที่ครอบคลุมเหล่านี้จะสาธิตวิธีการทำงานกับแมโครที่มีอยู่ การนำการทำงานอัตโนมัติของงานนำเสนอไปใช้ การสร้างลำดับสคริปต์ และการควบคุมพฤติกรรมของ PowerPoint ด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java โดยละเอียดสำหรับสถานการณ์การทำงานอัตโนมัติทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถใช้ประโยชน์จากการทำงานอัตโนมัติของ PowerPoint ที่มีอยู่ได้ พร้อมทั้งขยายความสามารถให้เกินขีดจำกัดของ PowerPoint ดั้งเดิม
@@ -50,11 +45,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

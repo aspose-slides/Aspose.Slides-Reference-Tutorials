@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint का आकार A4 में बदलें: चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -183,11 +178,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 
 5. **मैं इसे अन्य प्रणालियों के साथ कैसे एकीकृत करूं?**
    - बाहरी सेवाओं से जुड़ने के लिए .NET की इंटरऑपरेबिलिटी सुविधाओं या REST API का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

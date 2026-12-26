@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava grafů v PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET poskytuje výkonná API pro programovou tvorbu a úpravu prezentací v PowerPointu. Tento příklad ukazuje, jak pracovat s grafy v existujících prezentacích aktualizací dat grafu, přidáním nových řad a změnou typů grafů – to vše bez nutnosti instalace aplikace Microsoft PowerPoint.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Pokyny k instalaci
 
@@ -45,11 +33,3 @@ Aspose.Slides pro .NET poskytuje výkonná API pro programovou tvorbu a úpravu 
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

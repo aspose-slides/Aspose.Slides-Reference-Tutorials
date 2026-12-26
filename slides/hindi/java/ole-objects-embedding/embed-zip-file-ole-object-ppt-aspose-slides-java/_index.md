@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PowerPoint में ज़िप फ़ाइलें एम्बेड करें
 
 आज की डेटा-संचालित दुनिया में, फ़ाइलों को प्रस्तुतियों में सहजता से एकीकृत करने से कार्यप्रवाह को सुव्यवस्थित किया जा सकता है और सहयोग को बढ़ाया जा सकता है। यह व्यापक मार्गदर्शिका आपको Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड के भीतर एक OLE ऑब्जेक्ट के रूप में ZIP फ़ाइल एम्बेड करने की प्रक्रिया से परिचित कराएगी - एक शक्तिशाली लाइब्रेरी जो Java अनुप्रयोगों में PowerPoint फ़ाइलों को संभालने के लिए व्यापक कार्यक्षमता प्रदान करती है।
@@ -205,12 +200,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint में 
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license)
 - [विशेषताएं देखें](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hasilkan Thumbnail Dimensi Kustom di Java dengan Aspose.Slides
 
 ## Perkenalan
@@ -171,11 +166,3 @@ A: Ya, dengan mempertahankan rasio aspek dan memilih dimensi yang tepat, Anda da
 - **Uji Coba Gratis**: Uji fitur dengan [uji coba gratis](https://releases.aspose.com/slides/java/).
 - **Lisensi Sementara**: Ajukan akses tambahan melalui [lisensi sementara](https://purchase.aspose.com/temporary-license/).
 - **Forum Dukungan**: Bergabunglah dalam diskusi dan dapatkan bantuan mengenai [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

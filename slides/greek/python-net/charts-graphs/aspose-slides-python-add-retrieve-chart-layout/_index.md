@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides για Python: Προσθήκη και ανάκτηση διάταξης γραφήματος
 
 Τα οπτικά στοιχεία παίζουν κρίσιμο ρόλο στην προσέλκυση της προσοχής και στην αποτελεσματική μεταφορά πληροφοριών στις παρουσιάσεις. Με το Aspose.Slides για Python, μπορείτε να προσθέσετε μέσω προγραμματισμού εξελιγμένα γραφήματα στις διαφάνειές σας και να ανακτήσετε τις διαστάσεις διάταξής τους απρόσκοπτα. Αυτό το σεμινάριο σας καθοδηγεί στην προσθήκη και διαχείριση διατάξεων γραφημάτων χρησιμοποιώντας το Aspose.Slides, επιτρέποντάς σας να δημιουργείτε ελκυστικές παρουσιάσεις χωρίς κόπο.
@@ -156,11 +151,3 @@ print(f"Plot area - X: {x}, Y: {y}, Width: {w}, Height: {h}")
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

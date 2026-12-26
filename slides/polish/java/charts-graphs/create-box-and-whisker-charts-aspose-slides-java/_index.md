@@ -68,10 +68,6 @@ url: /pl/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres pudełkowy w Javie z Aspose.Slides dla PowerPoint
 
 W tym przewodniku **utworzysz wykres pudełkowy w Javie** przy użyciu Aspose.Slides, a następnie osadzisz wykres bezpośrednio na slajdzie PowerPoint. Generowanie wykresów pudełkowo‑wąsowych programowo pozwala przekształcić surowe dane statystyczne w przejrzyste wizualizacje bez opuszczania kodu Java. Jeśli potrzebujesz automatyzować raportowanie w PowerPoint, Aspose.Slides for Java zapewnia niezawodne, wysokowydajne API.
@@ -307,11 +303,3 @@ Postępując zgodnie z tym przewodnikiem, jesteś gotowy do programowego generow
 - [Jak dodać wykres do PowerPoint przy użyciu Aspose.Slides for Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java tworzenie wykresu PowerPoint przy użyciu Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Dodaj animację do wykresu PowerPoint przy użyciu Aspose.Slides for Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

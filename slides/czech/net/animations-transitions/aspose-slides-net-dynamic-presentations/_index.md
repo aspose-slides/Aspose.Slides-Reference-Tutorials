@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamické prezentace s Aspose.Slides: Přidávání slidů a přiblížení v .NET
 
 ## Zavedení
@@ -166,11 +161,3 @@ Prozkoumejte další funkce Aspose.Slides ponořením se do jeho [dokumentace](h
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na [Aspose Trials](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**Požádejte o dočasnou licenci od [Licencování Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Zapojte se do komunity nebo vyhledejte pomoc na [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

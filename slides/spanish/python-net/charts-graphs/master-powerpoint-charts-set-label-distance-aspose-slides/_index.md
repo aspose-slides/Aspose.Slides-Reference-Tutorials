@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los gráficos de PowerPoint: Configurando la distancia de las etiquetas del eje de categorías con Aspose.Slides para Python
 
 ## Introducción
@@ -185,11 +180,3 @@ Los próximos pasos podrían incluir explorar otras opciones de personalización
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Aprovecha el poder de Aspose.Slides para mejorar tus presentaciones y no dudes en explorar más posibilidades con esta versátil herramienta. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

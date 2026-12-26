@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить свойства презентации PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -167,11 +162,3 @@ A: Убедитесь, что пути к файлам указаны верно
 - **Форум поддержки:** [Форумы поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь по автоматизации и улучшению презентаций PowerPoint с помощью Aspose.Slides для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

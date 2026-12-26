@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε διαφάνεια με μοναδικό αναγνωριστικό
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -120,11 +113,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση και πόρους;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση, δείγματα κώδικα, εκπαιδευτικά βίντεο και πολλά άλλα στο Aspose.Slides για .NET στο [απόδειξη με έγγραφα](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

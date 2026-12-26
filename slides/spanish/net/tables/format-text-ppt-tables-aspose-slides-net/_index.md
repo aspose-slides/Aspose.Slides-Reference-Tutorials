@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine el formato de texto en tablas de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -156,11 +151,3 @@ Para explorar más a fondo las capacidades de Aspose.Slides, considere explorar 
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, estarás bien preparado para dar formato al texto en columnas de tablas con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

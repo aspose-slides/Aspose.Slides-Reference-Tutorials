@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí klonování a úpravy snímků pomocí Aspose.Slides v Pythonu
 
 Vítejte v tomto kompletním průvodci nastavením velikosti snímků a klonováním snímků pomocí Aspose.Slides pro Python! Pokud jste někdy měli potíže s udržením konzistentních rozměrů snímků při duplikování prezentačních snímků, tento tutoriál vám ukáže, jak na to. Využitím Aspose.Slides si můžete zajistit, aby vaše klonované snímky dokonale odpovídaly zdrojovému snímku z hlediska velikosti, což vám poskytne bezproblémový zážitek z jakéhokoli úkolu automatizace PowerPointu.
@@ -185,11 +180,3 @@ A5: Mnoho knihoven funguje dobře společně. Například použijte PANDY ke zpr
 - **Bezplatná zkušební verze:** [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

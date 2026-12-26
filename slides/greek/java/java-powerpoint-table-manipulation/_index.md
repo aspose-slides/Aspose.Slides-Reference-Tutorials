@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός Πινάκων PowerPoint σε Java
 
 ## Εισαγωγή
@@ -68,11 +62,3 @@
 Μάθετε πώς να μορφοποιείτε κείμενο μέσα σε πίνακες PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Οδηγός βήμα προς βήμα με παραδείγματα κώδικα για προγραμματιστές.
 ### [Δημιουργήστε τυπικούς πίνακες στο PowerPoint με Java](./create-standard-tables-powerpoint-java/)
 Μάθετε πώς να δημιουργείτε τυπικούς πίνακες στο PowerPoint με Java χρησιμοποιώντας το Aspose.Slides. Ακολουθήστε τον λεπτομερή, βήμα προς βήμα οδηγό μας για μια απρόσκοπτη εμπειρία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

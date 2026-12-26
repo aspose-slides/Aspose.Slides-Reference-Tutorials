@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Slides ile Slayt Boyutu Nasıl Ayarlanır: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -175,11 +170,3 @@ Bu kaynaklarla daha fazlasını keşfedin:
 - **İndirmek**: [Aspose.Slides for .NET'in Son Sürümleri](https://releases.aspose.com/slides/net/)
 - **Satın Alma ve Lisanslama**: [Geçici Lisans Satın Alın veya Edinin](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Değerlendirmeyle Başlayın](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

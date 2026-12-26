@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj slajdy do formatu PDF z notatkami w Java Slides
-
 
 ## Wprowadzenie do konwersji slajdów do formatu PDF z notatkami w języku Java
 
@@ -132,11 +125,3 @@ Oczywiście! Możesz przeglądać slajdy w swojej prezentacji i klonować je do 
 ### Gdzie mogę znaleźć więcej dokumentacji dla Aspose.Slides dla Java?
 
 Szczegółową dokumentację Aspose.Slides dla Java można znaleźć na stronie: [Aspose.Slides dla Java API Reference](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

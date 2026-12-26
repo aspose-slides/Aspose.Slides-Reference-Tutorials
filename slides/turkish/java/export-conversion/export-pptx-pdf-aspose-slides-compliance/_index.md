@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX'i Aspose.Slides for Java ile PDF'ye Nasıl Aktarırsınız: A1a, A1b ve UA Uyumluluğuna Ulaşın
 
 ## giriiş
@@ -226,11 +221,3 @@ A5: Ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/j
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/java/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
 - **Destek**: https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

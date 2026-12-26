@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytlarda Etkili Eğim Verisi Alma Sihrinin Ortaya Çıkarılması
 
 ## giriiş
@@ -77,11 +71,3 @@ Geçici bir lisans edinin [Burada](https://purchase.aspose.com/temporary-license
 Evet, Aspose.Slides for .NET'i satın alabilirsiniz [Burada](https://purchase.aspose.com/buy) Ticari projeler için premium özelliklerinin kilidini açmak için.
 ### Uygulama sırasında sorunlarla karşılaşırsam ne olur?
 .NET topluluğu için Aspose.Slides'tan yardım isteyin [destek forumu](https://forum.aspose.com/c/slides/11) Hızlı ve faydalı çözümler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

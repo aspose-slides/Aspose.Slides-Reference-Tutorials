@@ -7,14 +7,7 @@ weight: 21
 url: /java/presentation-conversion/convert-to-animation-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert to Animation in Java Slides
-
 
 # Introduction to Convert to Animation in Java Slides with Aspose.Slides for Java
 
@@ -138,12 +131,3 @@ Yes, you can customize the file format of the exported frames. In our example, w
 ### Where can I find more resources and documentation for Aspose.Slides for Java?
 
 You can find extensive documentation and resources for Aspose.Slides for Java on the [Aspose.Slides for Java API Reference](https://reference.aspose.com/slides/java/) page.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

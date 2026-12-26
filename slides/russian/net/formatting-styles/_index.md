@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по форматированию и стилю PowerPoint для Aspose.Slides .NET
 
 Узнайте, как создавать профессионально оформленные презентации PowerPoint с помощью наших учебных пособий по форматированию Aspose.Slides .NET. Эти исчерпывающие руководства показывают, как применять и управлять темами презентаций, работать с цветовыми схемами, внедрять последовательный стиль и программно управлять элементами макета. Каждое учебное пособие включает практические примеры кода C#, которые показывают, как создавать визуально привлекательные слайды с последовательным форматированием, которое улучшает представление информации и поддерживает индивидуальность бренда.
@@ -77,11 +72,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

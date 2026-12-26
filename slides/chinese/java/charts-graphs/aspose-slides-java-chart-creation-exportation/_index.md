@@ -69,11 +69,6 @@ url: /zh/java/charts-graphs/aspose-slides-java-chart-creation-exportation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 将图表导出到 Excel 并使用 Aspose.Slides 创建图表
 
 **使用 Aspose.Slides for Java 掌握数据可视化技术**
@@ -302,17 +297,8 @@ public class Feature4 {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Java 中使用 Aspose.Slides 创建图表 – 添加和验证图表](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [使用 Aspose.Slides Java 从 PowerPoint 图表恢复工作簿数据](/slides/java/charts-graphs/recover-workbook-data-powerpoint-charts-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 更新 PowerPoint 图表数据范围](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

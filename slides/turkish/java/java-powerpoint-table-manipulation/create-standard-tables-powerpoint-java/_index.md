@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PowerPoint'te Standart Tablolar Oluşturun
 
 ## giriiş
@@ -109,11 +103,3 @@ Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [web sitesi](
 Lisansı şuradan satın alabilirsiniz: [Aspose Satınalma sayfası](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java tüm PowerPoint formatlarını destekliyor mu?
 Evet, Aspose.Slides for Java, PPT, PPTX, PPS ve daha fazlası dahil olmak üzere tüm önemli PowerPoint formatlarını destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

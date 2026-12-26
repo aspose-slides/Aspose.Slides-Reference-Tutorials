@@ -58,11 +58,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven Dependency for Java का उपयोग कैसे करें: चार्ट में इमेज मार्कर जोड़ें
 
 ## परिचय
@@ -318,17 +313,8 @@ A: Aspose.Slides for Java JDK 8 से लेकर JDK 21 तक सपो�
 **परीक्षित संस्करण:** Aspose.Slides for Java 25.4 (jdk16)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Slides के साथ जावा में चार्ट बनाएं – जोड़ें और वैध करें](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Aspose.Slides for Java का उपयोग करके डिफ़ॉल्ट मार्कर के साथ लाइन चार्ट बनाएं](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Aspose.Slides Java का उपयोग करके कस्टम लाइन्स के साथ PowerPoint चार्ट को बेहतर बनाएं](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

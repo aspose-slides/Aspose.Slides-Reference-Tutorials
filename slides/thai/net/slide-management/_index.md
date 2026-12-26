@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดการสไลด์ PowerPoint สำหรับ Aspose.Slides .NET
 
 จัดการสไลด์อย่างเชี่ยวชาญด้วยบทช่วยสอน Aspose.Slides .NET ของเราโดยละเอียด คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการสร้างสไลด์ใหม่ คัดลอกสไลด์ระหว่างการนำเสนอ จัดการเค้าโครงสไลด์และสไลด์ต้นแบบ และจัดระเบียบการนำเสนอ PowerPoint ของคุณตามโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้ บันทึกการใช้งาน และแนวทางปฏิบัติที่ดีที่สุดเพื่อช่วยให้คุณสร้างแอปพลิเคชันที่จัดการการนำเสนอแบบหลายสไลด์ได้อย่างมีประสิทธิภาพด้วยโค้ดที่สะอาดและบำรุงรักษาได้
@@ -74,11 +69,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

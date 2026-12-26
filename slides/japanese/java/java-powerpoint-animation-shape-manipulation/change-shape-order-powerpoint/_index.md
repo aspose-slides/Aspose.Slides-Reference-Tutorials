@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで図形の順序を変更する
 
 ## 導入
@@ -81,11 +75,3 @@ Aspose.Slides for Java は、Microsoft PowerPoint を使用せずに PowerPoint 
 無料トライアルは以下からダウンロードできます。 [Aspose.Slides for Java のダウンロード ページ](https://releases。aspose.com/).
 ### Aspose.Slides for Java に関する詳細なドキュメントはどこで入手できますか?
 詳細なドキュメントは [Aspose.Slides for Java ドキュメント ページ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

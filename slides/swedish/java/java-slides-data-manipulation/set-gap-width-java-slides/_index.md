@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in mellanrumsbredd i Java-bilder
-
 
 ## Introduktion till att ställa in mellanrumsbredd i Aspose.Slides för Java
 
@@ -166,11 +159,3 @@ Ja, Aspose.Slides för Java erbjuder omfattande möjligheter för anpassning av 
 ### Var kan jag hitta fler resurser och dokumentation?
 
 Du hittar omfattande dokumentation och ytterligare resurser om Aspose.Slides för Java på [Asposes webbplats](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

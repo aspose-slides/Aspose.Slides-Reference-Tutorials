@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D forgatás implementálása PowerPointban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -191,11 +186,3 @@ Készen állsz az alkotásra? Alkalmazd ezeket a technikákat a következő prez
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el útját, hogy vizuálisan lenyűgöző prezentációkat készíthessen az Aspose.Slides Python segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

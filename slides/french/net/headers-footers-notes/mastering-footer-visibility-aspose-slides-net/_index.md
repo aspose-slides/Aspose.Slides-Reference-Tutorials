@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la visibilité du pied de page dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -186,11 +181,3 @@ Nous vous encourageons à essayer d'implémenter ces solutions dans vos propres 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ces ressources, vous êtes prêt à améliorer vos présentations PowerPoint avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างและการตรวจสอบแผนภูมิคอลัมน์แบบกลุ่มด้วย Aspose.Slides .NET
 
 ในโลกของการนำเสนอข้อมูลที่มีพลวัต แผนภูมิเป็นเครื่องมือที่ขาดไม่ได้ซึ่งถ่ายทอดข้อมูลที่ซับซ้อนได้อย่างมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างและการตรวจสอบแผนภูมิคอลัมน์แบบคลัสเตอร์โดยใช้ **Aspose.Slides สำหรับ .NET**-
@@ -143,11 +138,3 @@ A5: สำรวจเอกสาร Aspose.Slides เพื่อเรีย�
 - **ฟอรั่มสนับสนุน**- [รองรับสไลด์ Aspose](https://forum.aspose.com/c/slides/11)
 
 การฝึกฝนเทคนิคเหล่านี้จะช่วยให้คุณสร้างแผนภูมิที่สวยงามและใช้งานได้จริง ซึ่งจะช่วยเพิ่มประสิทธิภาพในการนำเสนอของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการบันทึกงานนำเสนอเป็น HTML โดยใช้แบบอักษรที่กำหนดเองโดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -154,11 +149,3 @@ pres.Save(outPath + "/Presentation-out-ArialBlack.html", SaveFormat.Html, htmlOp
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ .NET วันนี้ และเปลี่ยนแปลงวิธีการจัดการการแปลงงานนำเสนอของคุณด้วยความมั่นใจ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

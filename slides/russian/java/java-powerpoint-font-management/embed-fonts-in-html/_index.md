@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов в HTML с помощью Aspose.Slides для Java
 
 ## Введение
@@ -66,11 +60,3 @@ pres.save(outPath + "pres.html", SaveFormat.Html, htmlOptionsEmbed);
 Вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для получения поддержки сообщества или обратитесь в службу поддержки Aspose для получения профессиональной помощи.
 ### Могу ли я приобрести временную лицензию на Aspose.Slides для Java?
 Да, вы можете получить временную лицензию в [страница покупки](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

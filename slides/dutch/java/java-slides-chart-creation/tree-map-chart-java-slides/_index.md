@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boomdiagram in Java-dia's
-
 
 ## Inleiding tot Tree Map Chart in Java-dia's
 
@@ -160,11 +153,3 @@ Ja, u kunt meerdere Tree Map-grafieken in één presentatie maken door dezelfde 
 ### Hoe sla ik de presentatie met de Tree Map-grafiek op?
 
 Gebruik de `pres.save()` Methode om de presentatie met de Tree Map-grafiek op te slaan in het gewenste formaat (bijvoorbeeld PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diák klónozása .NET-ben az Aspose.Slides használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -172,11 +167,3 @@ A: A klónozáson túl az Aspose.Slides segítségével programozottan is egyes�
 - **Támogatási fórum**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat, hogy bővítsd az Aspose.Slides for .NET ismereteidet és képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

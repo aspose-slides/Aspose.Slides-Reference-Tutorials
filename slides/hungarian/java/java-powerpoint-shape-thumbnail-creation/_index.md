@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint alakzatok és bélyegképek létrehozása
 
 ## Bevezetés
@@ -60,11 +54,3 @@ Tanuld meg, hogyan hozhatsz létre SmartArt gyermekjegyzet-bélyegképeket Java 
  Tanuld meg, hogyan hozhatsz létre Összefoglaló Nagyítást PowerPointban az Aspose.Slides for Java használatával ezzel az átfogó, lépésről lépésre szóló oktatóanyaggal.
 ### [Zoom keret létrehozása PowerPointban](./create-zoom-frame-powerpoint/)
 Tanuld meg, hogyan hozhatsz létre lebilincselő Zoom kereteket PowerPointban az Aspose.Slides for Java használatával. Kövesd az útmutatónkat, hogy interaktív elemeket adj a prezentációidhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

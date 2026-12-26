@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar HTML met behoud van originele lettertypen in Java-dia's
-
 
 ## Inleiding tot het converteren van presentaties naar HTML met behoud van originele lettertypen in Java-dia's
 
@@ -119,11 +112,3 @@ Dit codevoorbeeld is bedoeld voor PPTX-bestanden. Als u oudere PPT-bestanden wil
 ### Hoe kan ik de HTML-uitvoer verder aanpassen?
 
 Je kunt de `HtmlOptions` klasse om verschillende aspecten van de HTML-uitvoer aan te passen, zoals diaformaat, afbeeldingskwaliteit en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

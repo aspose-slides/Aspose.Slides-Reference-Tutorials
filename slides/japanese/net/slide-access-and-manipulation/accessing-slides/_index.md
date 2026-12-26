@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でスライドにアクセスする
-
 
 ## Aspose.Slides for .NET の紹介
 
@@ -142,11 +135,3 @@ Aspose.Slides for .NETは、このガイドで紹介した以外にも幅広い�
 ### Aspose.Slides はプレゼンテーションをゼロから作成するのに適していますか?
 
 もちろんです！Aspose.Slides を使用すると、新しいプレゼンテーションを最初から作成し、スライドを追加し、レイアウトを設定し、コンテンツを挿入することができ、プレゼンテーション作成プロセスを完全に制御できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

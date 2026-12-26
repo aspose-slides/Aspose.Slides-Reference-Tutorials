@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Диаграммы сущностей в слайдах Java
-
 
 ## Введение в сущности диаграмм в слайдах Java
 
@@ -309,11 +302,3 @@ finally
 ### Совместим ли Aspose.Slides для Java с последними версиями Java?
 
 Да, Aspose.Slides для Java регулярно обновляется для поддержки последних версий Java и обеспечивает совместимость с широким спектром сред Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

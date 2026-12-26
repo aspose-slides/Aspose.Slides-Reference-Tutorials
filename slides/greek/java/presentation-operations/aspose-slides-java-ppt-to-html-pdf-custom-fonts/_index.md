@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PPT σε HTML/PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας το Aspose.Slides για Java
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό σχετικά με την αξιοποίηση του Aspose.Slides για Java για τη μετατροπή παρουσιάσεων PowerPoint σε μορφές HTML και PDF, καθορίζοντας παράλληλα μια προεπιλεγμένη κανονική γραμματοσειρά. Είτε στοχεύετε σε ομοιόμορφη τυπογραφία σε όλες τις πλατφόρμες είτε θέλετε να βελτιστοποιήσετε τη ροή εργασίας διαχείρισης εγγράφων, αυτό το σεμινάριο θα σας βοηθήσει να αξιοποιήσετε τη δύναμη του Aspose.Slides χωρίς κόπο.
@@ -146,11 +141,3 @@ pres.save(outPath + "Presentation-out-ArialBlack.pdf", SaveFormat.Pdf, pdfOpts);
 - **Λήψη:** Αποκτήστε τη βιβλιοθήκη από [Εκδόσεις Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Αγορά και δοκιμαστικές άδειες χρήσης:** Επίσκεψη [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy) για περισσότερες λεπτομέρειες.
 - **Υποστήριξη:** Επικοινωνήστε μέσω του [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11) αν χρειάζεστε βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте верхние и нижние колонтитулы PowerPoint с помощью Aspose.Slides для .NET
 ## Управление верхними и нижними колонтитулами, номерами слайдов и заполнителями даты и времени в слайдах PowerPoint с помощью Aspose.Slides для .NET
 ### Введение
@@ -129,11 +124,3 @@ presentation.Save(outputDir + "ModifiedPresentation.pptx", SaveFormat.Pptx);
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/net/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /zh-hant/java/batch-processing/automate-directory-creation-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中使用 Aspose.Slides 自動建立目錄：完整指南
 
 ## 介紹
@@ -248,12 +243,3 @@ A: 前往 [Aspose 文件中心](https://reference.aspose.com/slides/java/) 查�
 - [Java：建立目錄並使用 Aspose.Slides 加入矩形形狀 | 完整指南](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [使用 Aspose.Slides for Java 自動化 PowerPoint 簡報：批次處理完整指南](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 自動化 PowerPoint 任務：批次處理 PPTX 檔案完整指南](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoom keret létrehozása PowerPointban
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Igen, az Aspose.Slides lehetővé teszi a Zoom Frame-ek különböző tulajdons�
 Természetesen! Egyéni képeket adhatsz hozzá a Zoom Frames-hez a képfájlok beolvasásával és a prezentációhoz való hozzáadásával.
 ### Hol találok további példákat és dokumentációt?
 Átfogó dokumentációt és példákat talál a következő címen: [Aspose.Slides Java-hoz dokumentációs oldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

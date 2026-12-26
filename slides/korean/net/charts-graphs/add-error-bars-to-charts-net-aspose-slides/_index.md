@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET 차트에 오차 막대를 추가하는 방법
 
 ## 소개
@@ -155,11 +150,3 @@ Aspose.Slides에서 차트 작업을 할 때 다음 팁을 고려하세요.
 - **다운로드:** 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/slides/net/)
 - **구매 또는 무료 체험:** 무료 체험판으로 시작하세요 [Aspose 구매](https://purchase.aspose.com/buy)
 - **지원하다:** 도움이 필요하신가요? 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

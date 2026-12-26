@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Präsentationserstellung meistern mit Aspose.Slides Java: Formen hinzufügen und Verzeichnisse verwalten
 
 Willkommen zu Ihrem umfassenden Leitfaden zur Nutzung von Aspose.Slides für Java! Wenn Sie Schwierigkeiten mit der programmatischen Erstellung von Präsentationen oder der effizienten Verwaltung von Verzeichnissen haben, zeigt Ihnen dieses Tutorial, wie Sie Formen wie Ellipsen zu Folien hinzufügen und gleichzeitig die nahtlose Verwaltung von Verzeichnissen gewährleisten. Am Ende dieses Leitfadens beherrschen Sie die Verwendung von Aspose.Slides Java, um Ihren Workflow bei der Präsentationserstellung zu verbessern.
@@ -214,11 +209,3 @@ Die Optimierung Ihrer Nutzung von Aspose.Slides Java ist der Schlüssel:
 In diesem Tutorial haben Sie gelernt, wie Sie Verzeichnisse erstellen, falls diese noch nicht vorhanden sind, und Ihren Präsentationsfolien mit Aspose.Slides für Java Ellipsenformen hinzufügen. Diese Kenntnisse können die Automatisierung und Verwaltung von Präsentationen erheblich verbessern. 
 
 Nächste Schritte? Versuchen Sie, diese Funktionen in ein größeres Projekt zu integrieren oder erkunden Sie die erweiterten Funktionen von Aspose.Slides für Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

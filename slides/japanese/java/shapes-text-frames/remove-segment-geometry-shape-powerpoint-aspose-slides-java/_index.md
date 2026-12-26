@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint のジオメトリ図形からセグメントを削除する方法
 ## 導入
 アイデアのプレゼンテーションでも講義でも、視覚的に魅力的なプレゼンテーションを作成することは不可欠です。しかし、スライド内の図形を細かく調整する必要がある場合はどうすればよいでしょうか？このチュートリアルでは、Aspose.Slides for Javaを使用して、幾何学図形から特定のセグメントを削除する方法を説明します。プレゼンテーションデザイナーとソフトウェア開発者の両方に最適なこの機能は、図形の操作をきめ細かく制御できます。
@@ -124,11 +119,3 @@ A: もちろんです。プロジェクトの完全な機能を確保するに�
 - **無料トライアル**： [Aspose.Slides 無料ダウンロード](https://releases.aspose.com/slides/java/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

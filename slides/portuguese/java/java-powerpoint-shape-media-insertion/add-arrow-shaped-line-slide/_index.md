@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar linha em forma de seta ao slide
 
 ## Introdução
@@ -82,11 +76,3 @@ O Aspose.Slides suporta vários formatos do PowerPoint, garantindo compatibilida
 Sim, você pode adicionar texto à linha criando um TextFrame e definindo suas propriedades adequadamente.
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Slides?
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para obter suporte e explorar o [documentação](https://reference.aspose.com/slides/java/) para obter informações detalhadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

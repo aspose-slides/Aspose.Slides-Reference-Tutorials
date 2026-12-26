@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj Aspose.Slides dla Java: efektywne zarządzanie ustawieniami i szablonami pokazu slajdów
 
 ## Wstęp
@@ -193,11 +188,3 @@ Podczas pracy z Aspose.Slides należy wziąć pod uwagę poniższe wskazówki, a
 
 ## Wniosek
 W tym samouczku dowiedziałeś się, jak skutecznie zarządzać ustawieniami pokazu slajdów za pomocą Aspose.Slides for Java. Od konfigurowania czasów i kolorów pióra po klonowanie slajdów i ustawianie określonych zakresów wyświetlania, te techniki pozwalają programistom na poprawę jakości prezentacji i automatyzacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

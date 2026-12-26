@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ chứng khoán với Aspose.Slides trong Python
 
 Trong thế giới dữ liệu ngày nay, việc trực quan hóa thông tin tài chính là rất quan trọng để đưa ra quyết định sáng suốt. Cho dù bạn đang trình bày các cơ hội đầu tư hay phân tích xu hướng thị trường, biểu đồ chứng khoán cung cấp một cách rõ ràng và súc tích để biểu diễn các tập dữ liệu phức tạp. Hướng dẫn từng bước này sẽ giúp bạn tạo biểu đồ chứng khoán bằng thư viện Aspose.Slides mạnh mẽ trong Python.
@@ -162,11 +157,3 @@ Tạo biểu đồ chứng khoán bằng Aspose.Slides for Python là cách tr�
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/python-net/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

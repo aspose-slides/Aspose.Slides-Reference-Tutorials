@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar un formato de fecha personalizado en el eje de categorías en Aspose.Slides Java | Guía de visualización de datos
 
 En el mundo actual, impulsado por los datos, presentar la información con claridad es crucial para tomar decisiones impactantes. Al crear gráficos con Aspose.Slides para Java, personalizar el formato de fecha en el eje de categorías puede mejorar considerablemente la comprensión y la calidad de la presentación. Esta guía le guiará en la configuración de un formato de fecha personalizado en Aspose.Slides para mejorar el atractivo visual de sus diapositivas y la claridad de los datos.
@@ -187,11 +182,3 @@ La personalización de formatos de fecha puede ser especialmente útil en situac
 - **Cronograma del proyecto:** Destacando marcos temporales o hitos específicos.
 
 Siguiendo esta guía, podrá mejorar sus presentaciones con formatos de fecha precisos y visualmente atractivos utilizando Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

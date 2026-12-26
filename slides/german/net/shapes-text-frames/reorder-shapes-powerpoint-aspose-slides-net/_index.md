@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formen in PowerPoint mit Aspose.Slides für .NET neu anordnen
 ## Einführung
 Verbessern Sie Ihre PowerPoint-Präsentationen durch die dynamische Neuanordnung von Formen mit Aspose.Slides für .NET, einer leistungsstarken Bibliothek zur programmgesteuerten Verwaltung von Präsentationsdateien.
@@ -123,11 +118,3 @@ Erkunden Sie die Möglichkeiten noch weiter, indem Sie mit anderen Techniken zur
 - **Kostenlose Testversion:** [Probieren Sie Aspose.Slides aus](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-animation-shape-manipulation/change-shape-order-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Shape Order in PowerPoint
 
 ## Introduction
@@ -81,11 +75,3 @@ Yes, Aspose.Slides for Java supports PPT, PPTX, and other PowerPoint formats.
 You can download a free trial from the [Aspose.Slides for Java download page](https://releases.aspose.com/).
 ### Where can I find more documentation on Aspose.Slides for Java?
 You can find detailed documentation on the [Aspose.Slides for Java documentation page](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

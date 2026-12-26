@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách truy cập và quản lý bình luận trang chiếu PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Bây giờ bạn đã biết cách truy cập vào các bình luận slide trong
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Trang phát hành](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời từ [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tham gia thảo luận và tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع الشرائح باستخدام Aspose.Slides لـ Java: إضافة الأشكال وتعديلها
 
 ## مقدمة
@@ -193,11 +188,3 @@ class ModifyShapeProperties {
    - استخدم كتل try-catch حول الكود الخاص بك لإدارة الاستثناءات بسلاسة وتوفير آليات احتياطية.
 2. **هل يمكنني إضافة أشكال مخصصة باستخدام Aspose.Slides لـ Java؟**
    - نعم، يمكنك إنشاء أشكال مخصصة عن طريق تحديد إحداثياتها وخصائصها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

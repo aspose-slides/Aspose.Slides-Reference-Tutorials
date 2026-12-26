@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do animace GIF
-
 
 dnešní digitální době hraje vizuální obsah zásadní roli v komunikaci. Někdy budete potřebovat převést prezentaci do animace GIF, aby byla poutavější a sdílitelnější. Naštěstí s pomocí Aspose.Slides pro .NET se tento úkol stává snadným. V tomto tutoriálu vás provedeme procesem převodu prezentace do animace GIF pomocí následujícího zdrojového kódu.
 
@@ -88,11 +81,3 @@ Ano, můžete si v kódu přizpůsobit přechodové efekty a další parametry a
 
 ### Q5: Kde mohu získat přístup ke zdrojovému kódu tohoto tutoriálu?
 Zdrojový kód a další návody na Aspose.Slides najdete v dokumentaci. [zde](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

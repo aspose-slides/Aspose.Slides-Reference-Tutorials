@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके स्लाइड पृष्ठभूमि में हेरफेर
-
 
 ## परिचय
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET का उपयोग करके स्लाइड �
 इस चरण-दर-चरण मार्गदर्शिका में Aspose.Slides का उपयोग करके स्लाइड पृष्ठभूमि सेट करने में महारत हासिल करना सीखें। आकर्षक दृश्यों के साथ अपनी प्रस्तुतियों को अगले स्तर तक ले जाएँ।
 ### [सामान्य स्लाइड पृष्ठभूमि बदलें](./change-slide-background-normal/)
 अपने दर्शकों को आकर्षित करने के लिए सामान्य स्लाइड पृष्ठभूमि को बदलना सीखें। .NET के लिए Aspose.Slides का उपयोग करते हुए इस व्यापक गाइड का पालन करें, जिसमें चरण-दर-चरण निर्देश और कोड उदाहरण शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

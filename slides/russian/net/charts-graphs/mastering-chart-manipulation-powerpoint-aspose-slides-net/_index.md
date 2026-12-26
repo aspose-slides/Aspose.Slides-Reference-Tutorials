@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение работы с диаграммами в PowerPoint с использованием Aspose.Slides для .NET
 
 ## Введение
@@ -163,11 +158,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/ChartsPresentation.pptx", Aspose.Slides.Expor
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к мастерству работы с диаграммами в PowerPoint с помощью Aspose.Slides .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

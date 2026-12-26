@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie stylów dołączania w programie PowerPoint
 
 ## Wstęp
@@ -120,11 +114,3 @@ Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.asp
 Style łączenia linii odnoszą się do kształtu narożników, w których spotykają się dwie linie. Typowe style to Miter, Bevel i Round.
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Slides dla Java?
 Szczegółową dokumentację można znaleźć [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على نطاق بيانات الرسم البياني في Aspose.Slides لـ .NET
-
 
 هل ترغب في استخراج نطاق البيانات من مخطط في عرض PowerPoint التقديمي باستخدام Aspose.Slides for .NET؟ أنت في المكان المناسب. في هذا الدليل المفصل، سنشرح لك عملية الحصول على نطاق بيانات المخطط من عرضك التقديمي. Aspose.Slides for .NET مكتبة فعّالة تُمكّنك من العمل مع مستندات PowerPoint برمجيًا، والحصول على نطاق بيانات المخطط ما هو إلا إحدى المهام العديدة التي تُساعدك على إنجازها.
 
@@ -101,11 +94,3 @@ Console.WriteLine("GetRange result: {0}", result);
 
 ### ما هي خيارات الدعم المتاحة لمستخدمي Aspose.Slides لـ .NET؟
 يمكنك الحصول على الدعم والمساعدة من مجتمع Aspose على [منتدى الدعم](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

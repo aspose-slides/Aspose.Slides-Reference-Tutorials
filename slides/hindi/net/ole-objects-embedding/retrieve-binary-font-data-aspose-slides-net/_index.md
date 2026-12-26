@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint से बाइनरी फ़ॉन्ट डेटा कैसे निकालें
 ## परिचय
 क्या आपको कभी अपने पावरपॉइंट प्रेजेंटेशन से सीधे फ़ॉन्ट डेटा निकालने की ज़रूरत पड़ी है? चाहे कस्टम डिज़ाइन बनाने के लिए हो या दस्तावेज़ों में एकरूपता सुनिश्चित करने के लिए, बाइनरी फ़ॉन्ट डेटा प्राप्त करना अमूल्य हो सकता है। यह ट्यूटोरियल इसकी शक्ति का लाभ उठाता है **.NET के लिए Aspose.Slides** इस कार्य को आसानी से पूरा करने के लिए।
@@ -115,11 +110,3 @@ File.WriteAllBytes(outFilePath, bytes);
 - **सहायता**: [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET के साथ प्रस्तुतियों की पूरी क्षमता का दोहन करने के लिए अपनी यात्रा शुरू करें। आज ही इन तकनीकों को लागू करने का प्रयास करें और अपने अनुप्रयोगों में नई क्षमताओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

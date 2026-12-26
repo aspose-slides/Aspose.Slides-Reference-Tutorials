@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة شفافية جداول PowerPoint باستخدام Aspose.Slides في Java
 
 ## مقدمة
@@ -210,11 +205,3 @@ A5: استخدم دائمًا إصدار JDK متوافقًا مع إصدار م
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 انغمس في هذه الموارد لتعزيز فهمك وقدراتك في استخدام Aspose.Slides Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

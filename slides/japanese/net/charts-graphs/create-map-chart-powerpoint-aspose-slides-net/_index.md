@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint でインタラクティブ マップ チャートを作成する方法
 
 ## 導入
@@ -158,11 +153,3 @@ Aspose.Slides で複雑なグラフを操作する場合:
 - **サポート**https://forum.aspose.com/c/slides/11
 
 今すぐ Aspose.Slides for .NET を使用して、ダイナミックで情報豊富なマップ チャートの作成を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에 큰 이미지를 Blob으로 효율적으로 추가하는 방법
 
 ## 소개
@@ -134,11 +129,3 @@ A5: 데이터베이스나 콘텐츠 관리 플랫폼에 연결하여 슬라이�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 더 자세한 정보와 지원을 원하시면 다음 리소스를 자유롭게 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

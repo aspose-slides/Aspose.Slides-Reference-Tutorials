@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη Διαχείριση Παρουσιάσεων σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ try {
 ## Πόροι
 - **Απόδειξη με έγγραφα:** [Αναφορά Java για το Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Λήψη:** [Εκδόσεις Aspose.Slides](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

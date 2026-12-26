@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de formas elípticas en PowerPoint con Aspose.Slides
 
 Aspose.Slides para .NET es una potente API que permite a los desarrolladores crear, leer, escribir, modificar y convertir presentaciones de PowerPoint sin necesidad de Microsoft PowerPoint. Este ejemplo muestra cómo crear una forma elíptica en una presentación, aplicar formato, incluyendo color de relleno y propiedades de línea, y guardar el resultado como un archivo PPTX. El código muestra la capacidad de Aspose.Slides para manipular formas con un control preciso sobre su apariencia y posicionamiento.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/formatted-ellipse" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instalar a través del Administrador de paquetes NuGet:
@@ -53,11 +42,3 @@ Aspose.Slides para .NET es una potente API que permite a los desarrolladores cre
 
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

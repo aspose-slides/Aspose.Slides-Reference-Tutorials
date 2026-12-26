@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λάβετε αποτελεσματικές τιμές πίνακα στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -69,11 +63,3 @@ try {
 Επισκεφθείτε το φόρουμ υποστήριξης της κοινότητας [εδώ](https://forum.aspose.com/c/slides/11) για βοήθεια.
 ### Μπορώ να αγοράσω μια προσωρινή άδεια χρήσης για το Aspose.Slides για Java;
 Ναι, μπορείτε να αγοράσετε μια προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

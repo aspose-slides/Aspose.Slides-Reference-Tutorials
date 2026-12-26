@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan töltsünk be egy prezentációt az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -150,11 +145,3 @@ Megtanultad, hogyan tölthetsz be prezentációt az Aspose.Slides for Java segí
 - **Dokumentáció:** Átfogó útmutatók és API-referenciák a következő címen: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 - **Letöltés:** Az Aspose.Slides legújabb verziójának elérése innen: [Aspose kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlás:** Kereskedelmi célú vásárlási lehetőségek felfedezése [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

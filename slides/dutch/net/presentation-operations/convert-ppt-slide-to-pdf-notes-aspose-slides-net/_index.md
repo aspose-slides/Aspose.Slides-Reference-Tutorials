@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PPT-dia's naar PDF met notities met Aspose.Slides voor .NET
 
 ## Presentatiebewerkingen onder de knie krijgen: dia's naadloos converteren met Aspose.Slides
@@ -175,11 +170,3 @@ Klaar voor de volgende stap? Ontdek meer functionaliteiten van Aspose.Slides doo
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u klaar om eenvoudig presentaties te maken met Aspose.Slides voor .NET. Duik dieper in de mogelijkheden van de bibliotheek en transformeer de manier waarop u uw presentatie-inhoud beheert en deelt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

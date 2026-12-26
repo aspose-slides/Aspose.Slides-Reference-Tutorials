@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een fotolijst met relatieve schaalhoogte toe in PowerPoint
 
 ## Invoering
@@ -76,11 +70,3 @@ Absoluut, u kunt de positie- en grootteparameters in de `addPictureFrame` een me
 Ja, Aspose.Slides voor Java ondersteunt verschillende afbeeldingsformaten, waaronder PNG, GIF, BMP en meer.
 ### Is er een communityforum of ondersteuningskanaal beschikbaar voor Aspose.Slides-gebruikers?
 Ja, u kunt het Aspose.Slides-forum bezoeken voor vragen, discussies of hulp met betrekking tot de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

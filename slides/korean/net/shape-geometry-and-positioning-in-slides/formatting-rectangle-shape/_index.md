@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션 향상 - Aspose.Slides를 사용하여 사각형 모양 서식 지정
 
 ## 소개
@@ -84,11 +78,3 @@ pres.Save(dataDir + "RectShp2_out.pptx", SaveFormat.Pptx);
 네, 무료 체험판을 이용하실 수 있습니다. [여기](https://releases.aspose.com/).
 ### 질문 5: Aspose.Slides for .NET은 어디에서 구매할 수 있나요?
 .NET용 Aspose.Slides를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでPowerPointプレゼンテーションを安全に作成：Aspose.Slidesによるディレクトリ管理とパスワード暗号化
 
 ## 導入
@@ -223,11 +218,3 @@ Aspose.Slides を使用する場合は、最適なパフォーマンスを得る
 - [無料試用版](https://releases.aspose.com/slides/java/)
 - [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

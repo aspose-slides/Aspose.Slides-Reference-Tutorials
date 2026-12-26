@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ta Makro Bağlantıları Nasıl Uygulanır ve Alınır
 
 Dijital sunumların modern çağında, makro köprüler gibi dinamik öğeler eklemek slaytlarınızı etkileşimli araçlara dönüştürebilir. Bu kapsamlı kılavuz, sunum yeteneklerinizi zenginleştiren güçlü bir kütüphane olan Aspose.Slides for Java kullanarak makro köprü işlevselliğini uygulama ve alma konusunda size yol gösterecektir.
@@ -170,11 +165,3 @@ Bu eğitimde, Java için Aspose.Slides kullanarak makro köprülerinin nasıl ek
 - **Satın Alma Seçenekleri**: Satın alma seçeneklerini buradan keşfedin: [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz denemeye başlayın veya geçici lisans alın: [Ücretsiz Denemeler](https://releases.aspose.com/slides/java/) | [Geçici Lisanslar](https://purchase.aspose.com/temporary-license/)
 - **Destek**:Destek için topluluk forumuna katılın: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

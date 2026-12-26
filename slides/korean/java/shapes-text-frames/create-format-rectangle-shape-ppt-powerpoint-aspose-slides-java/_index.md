@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 사각형 모양 만들기 및 서식 지정
 
 ## 소개
@@ -202,11 +197,3 @@ A: 디렉토리 경로가 유효하고 쓰기 가능한지 확인하세요. `cre
 
 **질문: Java에서 Aspose.Slides를 사용할 때 제한 사항이 있나요?**
 답변: 라이브러리는 기능이 풍부하지만, 사용상의 제약 사항이 있는지 항상 최신 문서를 검토하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

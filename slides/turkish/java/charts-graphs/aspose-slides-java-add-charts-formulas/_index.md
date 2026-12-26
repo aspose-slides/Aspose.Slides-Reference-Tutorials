@@ -72,10 +72,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-add-charts-formulas/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Java'da Ustalık: PowerPoint sunumlarına grafikler ve formüller ekleme
 
 ## Giriş
@@ -305,17 +301,8 @@ Aşağıda sağlanan bağlantılar aracılığıyla daha fazla kaynağa göz at�
 **Test Edilen Sürüm:** Aspose.Slides 25.4 (JDK 16)  
 **Yazar:** Aspose  
 
-
 ## İlgili Eğitimler
 
 - [aspose slides maven dependency: Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Create Chart Creation Guide in Java with Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Java create powerpoint chart using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

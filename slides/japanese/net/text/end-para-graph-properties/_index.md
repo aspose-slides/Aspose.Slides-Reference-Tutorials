@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 書式付きテキストを使用したPowerPointプレゼンテーションの作成
 
 Aspose.Slides for .NETは、Microsoft PowerPointを必要とせずにPowerPointプレゼンテーションを作成、操作、変換できる強力なAPIです。この例では、書式設定されたテキスト段落を含む長方形の図形を含むシンプルなプレゼンテーションを作成する方法を説明します。
@@ -19,11 +13,6 @@ Aspose.Slides for .NETは、Microsoft PowerPointを必要とせずにPowerPoint�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由でインストールします。
@@ -53,11 +42,3 @@ Aspose.Slides for .NETは、Microsoft PowerPointを必要とせずにPowerPoint�
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
 - [無料トライアルをダウンロード](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

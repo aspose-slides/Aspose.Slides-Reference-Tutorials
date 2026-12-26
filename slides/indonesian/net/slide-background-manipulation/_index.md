@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Latar Belakang Slide menggunakan Aspose.Slides
-
 
 ## Perkenalan
 
@@ -45,11 +38,3 @@ Pelajari cara menetapkan gambar sebagai latar belakang slide menggunakan Aspose.
 Pelajari cara menguasai pengaturan latar belakang slide menggunakan Aspose.Slides dalam panduan langkah demi langkah ini. Tingkatkan presentasi Anda ke tingkat berikutnya dengan visual yang menarik.
 ### [Ubah Latar Belakang Slide Normal](./change-slide-background-normal/)
 Pelajari cara mengubah latar belakang slide normal untuk memikat audiens Anda. Ikuti panduan lengkap ini menggunakan Aspose.Slides untuk .NET, lengkap dengan petunjuk langkah demi langkah dan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

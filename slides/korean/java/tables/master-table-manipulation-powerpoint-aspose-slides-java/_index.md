@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 테이블 조작 마스터하기
 
 ## 소개
@@ -249,11 +244,3 @@ PowerPoint에서 표 조작을 마스터하면 다음과 같은 이점이 있습
 - **데이터 분석 프레젠테이션**: 복잡한 데이터 세트를 효율적으로 표시합니다.
 
 이러한 작업을 자동화하면 시간을 절약하고 프레젠테이션 전체의 일관성을 보장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

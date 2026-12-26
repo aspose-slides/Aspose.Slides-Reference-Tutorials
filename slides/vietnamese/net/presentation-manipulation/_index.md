@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác trình bày
 
 Trong lĩnh vực xử lý PowerPoint, Aspose.Slides for .NET nổi lên như một công cụ mạnh mẽ để thao tác trình bày. Bộ sưu tập hướng dẫn này cung cấp hướng dẫn toàn diện về cách khai thác các khả năng của Aspose.Slides để thao tác và nâng cao các bài thuyết trình theo chương trình. Từ việc tạo, sửa đổi và sắp xếp các slide đến quản lý văn bản, hình ảnh và các thành phần đa phương tiện, các hướng dẫn này cung cấp hành trình từng bước vào thế giới tạo và tùy chỉnh bài thuyết trình động. Cho dù bạn đang tự động hóa các tác vụ trình bày, tạo báo cáo hay xây dựng các trình chiếu tương tác, các hướng dẫn này cung cấp cho các nhà phát triển kiến thức để sử dụng Aspose.Slides một cách hiệu quả.
@@ -59,11 +53,3 @@ Tìm hiểu cách xuất bản trình bày PowerPoint sang HTML với các tệp
 Tìm hiểu cách thực hiện chuyển đổi SVG cho bài thuyết trình bằng Aspose.Slides cho .NET. Hướng dẫn toàn diện này bao gồm hướng dẫn từng bước, ví dụ về mã nguồn và nhiều tùy chọn chuyển đổi SVG khác nhau.
 ### [Định dạng SVG trong bài thuyết trình](./formatting-svgs-in-presentations/)
 Tối ưu hóa bài thuyết trình của bạn với SVG tuyệt đẹp bằng Aspose.Slides cho .NET. Tìm hiểu từng bước cách định dạng SVG để có hình ảnh ấn tượng. Nâng cao trò chơi thuyết trình của bạn ngay hôm nay! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

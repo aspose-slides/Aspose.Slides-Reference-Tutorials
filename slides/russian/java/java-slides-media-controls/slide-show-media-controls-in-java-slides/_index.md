@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Элементы управления слайд-шоу в Java Slides
-
 
 ## Введение в элементы управления мультимедиа слайд-шоу в Java Slides
 
@@ -116,11 +109,3 @@ try {
 ### Есть ли способ добавлять субтитры или подписи к видео в Java Slides?
 
 Да, вы можете добавлять субтитры или подписи к видео в Java Slides, добавляя текстовые рамки или фигуры к слайду, содержащему видео. Затем вы можете синхронизировать текст с воспроизведением видео, используя настройки времени.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

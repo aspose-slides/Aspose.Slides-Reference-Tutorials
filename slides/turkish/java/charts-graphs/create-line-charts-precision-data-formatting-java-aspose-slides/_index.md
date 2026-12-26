@@ -60,11 +60,6 @@ url: /tr/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Kesin Çizgi Grafikleri için Grafik Veri Etiketlerini Nasıl Biçimlendirirsiniz
 
 ## Giriş
@@ -238,12 +233,3 @@ Artık **java çizgi grafik örneği** ile grafik veri etiketlerini hassas bir �
 - [Java için Aspose.Slides Kullanarak Varsayılan İşaretçilerle Çizgi Grafikler Oluşturun](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Java'da Aspose.Slides Kullanarak Grafik Oluşturma ve Biçimlendirme: Kapsamlı Kılavuz](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Aspose.Slides for Java Kullanarak Sunumlara Grafik Ekleme ve Yapılandırma](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Formen mit Aspose.Slides für Java: Ein vollständiger Leitfaden zum benutzerdefinierten Präsentationsdesign
 
 ## Einführung
@@ -194,11 +189,3 @@ Benutzerdefinierte Formen in Präsentationen können verschiedenen Zwecken diene
 1. **Bildungsinhalte**: Erweitern Sie Lernmaterialien mit Diagrammen und Flussdiagrammen.
 2. **Geschäftsberichte**: Erstellen Sie ansprechende Folien mit einzigartigen Diagrammen und Datenvisualisierungen.
 3. **Kreatives Geschichtenerzählen**: Verwenden Sie benutzerdefinierte Formen, um Geschichten oder Konzepte dynamisch zu veranschaulichen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

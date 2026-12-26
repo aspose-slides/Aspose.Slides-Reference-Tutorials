@@ -60,10 +60,6 @@ url: /ja/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose Slidesチャートにカスタムラインを追加する方法
 
 ## はじめに
@@ -249,11 +245,3 @@ A5: トライアルはウォーターマークが付加され、一部のプレ�
 - [Aspose Slides Javaでチャートのトレンドラインをカスタマイズして作成](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [Aspose.Slides for Javaを使用したPowerPointチャートデータ編集の包括的ガイド](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Aspose.Slides for Javaを使用したPowerPointでチャート軸タイトルを回転させるステップバイステップガイド](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

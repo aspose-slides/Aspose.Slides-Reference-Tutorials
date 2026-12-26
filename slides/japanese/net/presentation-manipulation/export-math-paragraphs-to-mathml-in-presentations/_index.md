@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションで数式段落を MathML にエクスポートする
-
 
 現代のプレゼンテーションの世界では、複雑なアイデアやデータを伝える上で、数学的なコンテンツが重要な役割を果たします。Aspose.Slides for .NET をお使いの方は、まさにうってつけです！このチュートリアルでは、数式段落をMathMLにエクスポートする手順を解説し、プレゼンテーションに数学的なコンテンツをシームレスに統合できるようにします。それでは、MathMLとAspose.Slidesの世界へ飛び込んでみましょう。
 
@@ -81,12 +74,3 @@ using (Presentation pres = new Presentation())
 はい、Aspose.Slides for .NET を使用すると、MathML コンテンツを既存のプレゼンテーションに簡単に統合できます。
 
 Aspose.Slides for .NET を使って数式段落を MathML にエクスポートする方法を学習しました。これで、数学的なコンテンツを使ったダイナミックで魅力的なプレゼンテーションを作成できるようになりました。プレゼンテーションを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

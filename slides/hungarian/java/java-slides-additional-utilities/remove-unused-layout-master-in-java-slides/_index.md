@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem használt elrendezésmester eltávolítása Java diákból
-
 
 ## Bevezetés a nem használt elrendezésmester eltávolításához Java diákban
 
@@ -131,11 +124,3 @@ Nem, a nem használt elrendezésmesterek eltávolítása nem befolyásolja a di�
 ### Hol tudom elérni a cikkben használt forráskódot?
 
 cikkben használt forráskódot az egyes lépésekben megadott kódrészletekben találod. Egyszerűen másold ki és illeszd be a kódot a Java-projektedbe, hogy eltávolítsd a nem használt elrendezési mintákat a prezentációidból.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

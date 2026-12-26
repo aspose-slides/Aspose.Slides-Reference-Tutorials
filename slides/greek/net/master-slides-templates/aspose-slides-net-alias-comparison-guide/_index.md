@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τις συγκρίσεις ψευδωνύμων στο Aspose.Slides .NET: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -140,11 +135,3 @@ Console.WriteLine(type == EffectType.FloatUp);   // Αναμενόμενο: αλ
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides για .NET σήμερα και αναβαθμίστε τις δεξιότητές σας στην κινούμενη εικόνα στο επόμενο επίπεδο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

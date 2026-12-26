@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tô màu cho hình dạng trong PowerPoint
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Có, Aspose.Slides for Java cho phép bạn mở, chỉnh sửa và lưu các b�
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ [Trang web Aspose](https://releases.aspose.com/).
 ### Tôi có thể tìm thêm tài liệu và hỗ trợ ở đâu?
 Tài liệu chi tiết có sẵn trên [Trang web Aspose](https://reference.aspose.com/slides/java/)và bạn có thể tìm kiếm sự hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

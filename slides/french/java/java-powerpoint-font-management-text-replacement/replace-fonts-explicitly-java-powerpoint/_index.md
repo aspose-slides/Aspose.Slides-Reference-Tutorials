@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer explicitement les polices dans Java PowerPoint
 
 ## Introduction
@@ -94,11 +88,3 @@ Aspose.Slides pour Java est une bibliothèque commerciale, mais vous pouvez tél
 Non, une fois que vous avez téléchargé et inclus la bibliothèque Aspose.Slides dans votre projet, vous pouvez l'utiliser hors ligne.
 ### Où puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Slides ?
 Vous pouvez obtenir du soutien auprès du [Forum d'assistance Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

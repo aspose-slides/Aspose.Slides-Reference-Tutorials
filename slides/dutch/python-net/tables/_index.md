@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zelfstudies voor PowerPoint-tabelbeheer met Aspose.Slides voor Python
 
 Ontdek hoe u efficiënt tabellen kunt bewerken in PowerPoint met onze uitgebreide Aspose.Slides Python-tutorials. Deze stapsgewijze handleidingen leren u hoe u tabellen kunt maken, rijen en kolommen kunt toevoegen en opmaken, de celweergave kunt aanpassen, cellen kunt samenvoegen en tabellen kunt vullen met gegevens. Elke tutorial biedt praktische Python-codevoorbeelden voor veelvoorkomende taken voor tabelbewerking, waardoor u efficiëntere applicaties kunt bouwen die tabelgegevens effectief kunnen verwerken en presenteren in PowerPoint-presentaties.
@@ -80,11 +75,3 @@ Leer hoe je dynamisch tabellen in PowerPoint-presentaties kunt maken en beheren 
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

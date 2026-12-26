@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Python'da Şekilleri Bağlayıcılarla Bağlayın
 
 ## giriiş
@@ -161,11 +156,3 @@ Kapsamlı kılavuzlar ve ek kullanım örnekleri için Aspose.Slides belgelerini
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu bilgiyle, Python için Aspose.Slides'ı kullanarak karmaşık sunumlar oluşturmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

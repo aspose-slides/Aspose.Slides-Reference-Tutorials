@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的圖表建立和公式計算
 
 在 PowerPoint 簡報中建立動態圖表和執行公式計算可以顯著增強投影片的視覺吸引力和資料驅動的洞察力。和 **Aspose.Slides for Python**，您可以有效地自動執行這些任務，這使其成為希望以程式設計方式產生專業簡報的開發人員的寶貴工具。本教學將指導您使用 Aspose.Slides for Python 建立聚集長條圖並在圖表資料工作簿中計算公式。
@@ -209,11 +204,3 @@ def calculate_formulas():
 - **主要關鍵字**Aspose.Slides for Python
 - **次要關鍵字 1**：PowerPoint 圖表創建
 - **次要關鍵字 2**：PowerPoint 中的公式計算
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

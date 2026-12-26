@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تخصيص النقاط في العروض التقديمية باستخدام Aspose.Slides للغة بايثون
 
 ## مقدمة
@@ -208,11 +203,3 @@ A4: تحقق من إعداد بيئة Python لديك، وتأكد من تثبي
 
 **س5: هل هناك أي قيود على استخدام Aspose.Slides في النسخة التجريبية المجانية؟**
 ج5: قد تحد النسخة التجريبية المجانية من بعض الميزات؛ لذا فكر في الحصول على ترخيص مؤقت للاستفادة من الوظائف الكاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

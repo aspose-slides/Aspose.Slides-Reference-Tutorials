@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Presentasi Dinamis dengan Bagan Kolom Berkelompok di .NET menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -192,11 +187,3 @@ Untuk terus meningkatkan keterampilan Anda:
    - Gunakan NuGet Package Manager atau .NET CLI untuk menambahkan paket ke proyek Anda, seperti yang dijelaskan secara rinci di bagian instalasi.
 3. **Dapatkah saya menggunakan Aspose.Slides untuk aplikasi komersial?**
    - Ya, Anda dapat membeli lisensi untuk penggunaan komersial dari [Halaman Pembelian Aspose](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

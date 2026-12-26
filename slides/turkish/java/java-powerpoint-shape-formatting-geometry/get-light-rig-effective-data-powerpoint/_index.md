@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Light Rig Etkili Verilerini Alın
 
 ## giriiş
@@ -74,11 +68,3 @@ Geçici lisansı şuradan alabilirsiniz: [Burada](https://purchase.aspose.com/te
 Belgeler şu adreste mevcuttur: [bu bağlantı](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides için nasıl destek alabilirim?
 Aspose.Slides destek forumundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

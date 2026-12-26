@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 埋め込み画像を含むHTMLプレゼンテーションを変換する
-
 
 今日のデジタル世界では、PowerPointプレゼンテーションをHTMLに変換する必要性がますます高まっています。オンラインでコンテンツを共有する場合でも、Webベースのプレゼンテーションを作成する場合でも、PowerPointファイルをHTMLに変換する機能は貴重な資産となります。Aspose.Slides for .NETは、このような変換をシームレスに実行できる強力なライブラリです。このステップバイステップガイドでは、Aspose.Slides for .NETを使用して、画像が埋め込まれたHTMLプレゼンテーションを変換するプロセスを詳しく説明します。
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET は、アニメーションを含む様々な要素を含
 
 ### Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションを他のどのような形式に変換できますか?
 Aspose.Slides for .NET は、PDF、画像など、様々な形式への変換をサポートしています。サポートされている形式の包括的なリストについては、ドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

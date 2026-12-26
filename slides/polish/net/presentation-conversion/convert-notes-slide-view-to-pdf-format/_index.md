@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj widok slajdu notatek do formatu PDF
-
 
 W tym kompleksowym przewodniku przeprowadzimy Cię przez proces konwersji widoku slajdów Notes do formatu PDF przy użyciu Aspose.Slides dla .NET. Znajdziesz szczegółowe instrukcje i fragmenty kodu, aby bez wysiłku wykonać to zadanie.
 
@@ -86,11 +79,3 @@ Oczywiście! Aspose.Slides dla .NET oferuje różne opcje dostosowywania wyjści
 Możesz zapoznać się z dodatkowymi samouczkami i przykładami na stronie [Dokumentacja Aspose.Slides dla interfejsu API .NET](https://reference.aspose.com/slides/net/).
 
 Teraz, gdy pomyślnie przekonwertowałeś widok slajdu Notatek do formatu PDF, możesz odkryć więcej funkcji i możliwości Aspose.Slides dla .NET, aby ulepszyć zadania automatyzacji programu PowerPoint. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

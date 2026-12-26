@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε μια διαφάνεια στο .NET χρησιμοποιώντας το Aspose.Slides: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -155,11 +150,3 @@ pres.Save(dataDir + "/modified_out.pptx");
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/slides/net/)
 - [Πληροφορίες Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

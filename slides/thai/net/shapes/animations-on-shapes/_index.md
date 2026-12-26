@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างเอฟเฟกต์ข้อความเคลื่อนไหวใน PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET มีความสามารถอันทรงพลังในการสร้างเอฟเฟกต์ข้อความเคลื่อนไหวในงานนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการสร้างกล่องข้อความที่มีเอฟเฟกต์แอนิเมชัน รวมถึงเส้นทางการเคลื่อนไหวแบบกำหนดเองที่เรียกใช้ได้เมื่อคลิกปุ่ม โค้ดนี้จะสร้างงานนำเสนอที่มีรูปสี่เหลี่ยมผืนผ้าที่มีข้อความ ใช้แอนิเมชัน PathFootball และเพิ่มเส้นทางการเคลื่อนไหวที่ผู้ใช้กำหนดเองซึ่งสามารถเรียกใช้แบบโต้ตอบได้
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้ง Aspose.Slides สำหรับ .NET โดยใช้หนึ่งในวิธีต่อไปนี้:
@@ -53,11 +42,3 @@ Aspose.Slides สำหรับ .NET มีความสามารถอั
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

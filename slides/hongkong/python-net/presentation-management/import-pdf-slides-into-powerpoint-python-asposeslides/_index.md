@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 和 Aspose.Slides 將 PDF 投影片匯入 PowerPoint
 
 ## 介紹
@@ -151,11 +146,3 @@ with slides.Presentation() as pres:
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 我們希望本指南對您有所幫助。如果您還有其他問題，請隨時瀏覽資源或在 Aspose 社群的支援論壇上與社群互動。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

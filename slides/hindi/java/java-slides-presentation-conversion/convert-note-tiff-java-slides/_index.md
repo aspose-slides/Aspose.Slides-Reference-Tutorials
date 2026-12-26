@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में नोट को TIFF में बदलें
-
 
 ## जावा स्लाइड्स में नोट को TIFF में बदलने का परिचय
 
@@ -119,11 +112,3 @@ finally
 ### क्या मेरे प्रोजेक्ट में Java के लिए Aspose.Slides का उपयोग करने के लिए कोई लाइसेंसिंग संबंधी विचारणीय बातें हैं?
 
 हां, Aspose.Slides for Java को व्यावसायिक उपयोग के लिए वैध लाइसेंस की आवश्यकता होती है। आप Aspose वेबसाइट पर लाइसेंसिंग विवरण पा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

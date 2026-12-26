@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Retrieve Font Folders in Python Using Aspose.Slides: A Comprehensive Guide
 
 ## Introduction
@@ -149,11 +144,3 @@ In this tutorial, we've covered how to retrieve font folders using Aspose.Slides
 - **Support**: [Join the Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 By following this guide, you're well-equipped to manage font directories effectively using Aspose.Slides for Python. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

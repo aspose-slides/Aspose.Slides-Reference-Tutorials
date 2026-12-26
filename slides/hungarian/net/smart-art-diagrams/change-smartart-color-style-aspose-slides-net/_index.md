@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosíthatjuk a SmartArt alakzat színstílusát az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -170,11 +165,3 @@ A3: Használja a `SmartArtColorType` előre definiált témák felsorolása, sz�
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Kezdje el PowerPoint prezentációinak fejlesztését az Aspose.Slides segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

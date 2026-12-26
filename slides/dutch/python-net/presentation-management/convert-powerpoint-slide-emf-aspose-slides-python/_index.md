@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PowerPoint-dia's naar EMF-indeling met Aspose.Slides voor Python
 
 ## Invoering
@@ -138,11 +133,3 @@ Voor verdere verkenning:
 - **Gratis proefversie en licentie**: [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 
 Ga op reis met Aspose.Slides voor Python en ontdek vandaag nog nieuwe mogelijkheden voor documentconversie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

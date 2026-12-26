@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET을 사용하여 타원 모양을 쉽게 만드세요
 
 ## 소개
@@ -73,11 +67,3 @@ pres.Save(dataDir + "EllipseShp1_out.pptx", SaveFormat.Pptx);
 를 따르세요 [임시 라이센스 링크](https://purchase.aspose.com/temporary-license/) 테스트 목적으로 임시 면허를 요청합니다.
 ### 도움이 필요하거나 구체적인 질문이 있으신가요?
 방문하세요 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11) 지역 사회와 전문가로부터 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات عرض Aspose.Slides - ارتقِ بعروضك التقديمية
 
 غالبًا ما يتطلب إنشاء عروض تقديمية مبهرة ضبطًا دقيقًا لخيارات العرض لتحقيق التأثير البصري المطلوب. في هذا البرنامج التعليمي، سنتعمق في عالم خيارات عرض شرائح العروض التقديمية باستخدام Aspose.Slides لـ .NET. تابع معنا لاكتشاف كيفية تحسين عروضك التقديمية بخطوات وأمثلة مفصلة.
@@ -78,11 +72,3 @@ pres.Slides[0].GetThumbnail(renderingOpts, 4 / 3f, 4 / 3f).Save(Path.Combine(Run
 ج: نعم، حدد مسار ملف الخط باستخدام `AddFonts` الطريقة في `FontsLoader` فصل.
 ### س: أين يمكنني طلب المساعدة أو التواصل مع المجتمع؟
 أ: قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على الدعم والمشاركة المجتمعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

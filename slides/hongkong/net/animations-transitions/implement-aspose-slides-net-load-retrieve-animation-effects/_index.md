@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET：在 PowerPoint 簡報中載入和擷取動畫效果
 
 在當今快節奏的數位世界中，簡報是有效傳達訊息的重要工具。然而，以程式方式管理和操作這些簡報可能具有挑戰性。本教學將指導您使用 Aspose.Slides for .NET 載入 PowerPoint 簡報並從形狀中擷取動畫效果 - 簡化您的工作流程並開啟簡報管理的新可能性。
@@ -169,11 +164,3 @@ IEffect[] masterShapeEffects = slide.LayoutSlide.MasterSlide.Timeline.MainSequen
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 本教學課程為您提供了有效使用 Aspose.Slides for .NET 的工具和知識。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

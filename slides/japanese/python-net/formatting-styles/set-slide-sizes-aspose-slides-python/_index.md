@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してスライドのサイズを設定する方法
 
 Pythonを使ってPowerPointプレゼンテーションのスライドサイズをプログラムでカスタマイズしたいとお考えですか？この包括的なガイドでは、Aspose.Slides for Pythonを使ってPowerPointファイルのスライドサイズを設定する方法を詳しく説明します。このチュートリアルに従うことで、プレゼンテーションのレイアウトをニーズに合わせて正確にカスタマイズできるようになります。
@@ -141,11 +136,3 @@ output_path = 'YOUR_OUTPUT_DIRECTORY/layout_slide_size_scale_out.pptx'
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/python-net/)
 
 Aspose.Slides for Python を使用したプレゼンテーション自動化スキルをさらに強化するには、これらのリソースを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

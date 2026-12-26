@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PowerPoint till PDF med handoutlayout med Aspose.Slides Java
 
 ## Introduktion
@@ -163,11 +158,3 @@ A: Layoutalternativen tillåter konfigurationer som fyra eller nio bilder per si
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Den här handledningen ger dig kunskapen för att implementera sofistikerade presentationskonverteringsfunktioner med Aspose.Slides för Java. Börja experimentera och integrera dessa funktioner i dina projekt idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

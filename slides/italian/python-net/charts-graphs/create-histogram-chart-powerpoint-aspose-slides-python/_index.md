@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a istogramma in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -177,11 +172,3 @@ Pronti a migliorare le vostre capacità di presentazione? Provate a implementare
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Questo tutorial fornisce un approccio strutturato alla creazione di grafici a istogrammi in PowerPoint utilizzando Aspose.Slides per Python, fornendoti gli strumenti necessari per creare presentazioni efficaci basate sui dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

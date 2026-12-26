@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 通过 ID 访问 PowerPoint 幻灯片：综合指南
 
 ### 介绍
@@ -144,11 +139,3 @@ IBaseSlide slide = presentation.getSlideById(id);
 - **支持论坛**： [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
 
 立即拥抱 Aspose.Slides for Java 的强大功能并简化您的演示管理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

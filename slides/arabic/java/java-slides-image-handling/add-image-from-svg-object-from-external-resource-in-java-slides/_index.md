@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة من كائن SVG من مورد خارجي في شرائح Java
-
 
 ## مقدمة لإضافة صورة من كائن SVG من مورد خارجي في شرائح Java
 
@@ -126,11 +119,3 @@ p.save(outPptxPath, SaveFormat.Pptx);
 ### هل يمكنني تطبيق الرسوم المتحركة على صور SVG المضافة إلى الشرائح؟
 
 نعم، يمكنك تطبيق الرسوم المتحركة على صور SVG في الشرائح الخاصة بك باستخدام Aspose.Slides لإنشاء عروض تقديمية ديناميكية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

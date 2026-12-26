@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح عرض تقديمي محمي بكلمة مرور في Java Slides
-
 
 ## مقدمة لفتح العروض التقديمية المحمية بكلمة مرور في Java Slides
 
@@ -121,11 +114,3 @@ finally
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.Slides لـ Java؟
 
 يمكنك العثور على وثائق شاملة وأمثلة إضافية في [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/) وعلى [منتدى Aspose.Slides](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

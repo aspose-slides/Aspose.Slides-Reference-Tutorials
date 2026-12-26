@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boxdiagram i Java-presentationer
-
 
 ## Introduktion till Boxdiagram i Aspose.Slides för Java
 
@@ -156,11 +149,3 @@ Ja, du kan lägga till flera dataserier i Boxdiagrammet genom att skapa ytterlig
 ### Vad betyder QuartileMethodType.Exclusive?
 
 De `QuartileMethodType.Exclusive` Inställningen anger att kvartilberäkningarna ska göras med exklusivitetsmetoden. Du kan välja olika kvartilberäkningsmetoder beroende på dina data och krav.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

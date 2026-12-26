@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके PowerPoint में वर्टिकल टेक्स्ट बनाना
 
 Aspose.Slides for .NET, PowerPoint प्रस्तुतियों को प्रोग्रामेटिक रूप से बनाने और उनमें हेरफेर करने के लिए शक्तिशाली क्षमताएँ प्रदान करता है। यह उदाहरण दर्शाता है कि लंबवत घुमाए गए टेक्स्ट के साथ आयताकार आकार वाली प्रस्तुति कैसे बनाई जाए। टेक्स्ट 270 डिग्री के कोण पर उन्मुख है, जिससे इसे नीचे से ऊपर तक पढ़ा जा सकता है। यह तकनीक आपकी प्रस्तुतियों में साइड लेबल, अद्वितीय टेक्स्ट लेआउट या विशेष डिज़ाइन तत्व बनाने के लिए उपयोगी है।
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/rotating-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1. .NET के लिए Aspose.Slides स्थापित करें
@@ -53,11 +42,3 @@ Aspose.Slides for .NET, PowerPoint प्रस्तुतियों को �
 अधिक जानकारी के लिए, निम्नलिखित संसाधन देखें:
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení buněk v tabulce PowerPointu pomocí Javy
 
 ## Zavedení
@@ -100,11 +94,3 @@ Ano, můžete získat bezplatnou zkušební verzi Aspose.Slides pro Javu od [zde
 Dokumentaci najdete [zde](https://reference.aspose.com/slides/java/).
 ### Jak mohu získat podporu pro Aspose.Slides pro Javu?
 Podporu můžete získat na komunitním fóru Aspose.Slides. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

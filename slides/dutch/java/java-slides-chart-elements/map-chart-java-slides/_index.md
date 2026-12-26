@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaartdiagram in Java-dia's
-
 
 ## Inleiding tot kaartdiagrammen in Java-dia's met Aspose.Slides voor Java
 
@@ -139,11 +132,3 @@ Ja, u kunt zoveel datapunten en categorieën toevoegen als nodig is. Gebruik hie
 ### Hoe integreer ik Aspose.Slides voor Java in mijn project?
 
 Download de bibliotheek van [hier](https://releases.aspose.com/slides/java/) en voeg het toe aan het classpath van uw project.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

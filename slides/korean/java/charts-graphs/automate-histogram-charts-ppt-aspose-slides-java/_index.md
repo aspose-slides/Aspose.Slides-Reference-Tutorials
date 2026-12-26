@@ -61,11 +61,6 @@ url: /ko/java/charts-graphs/automate-histogram-charts-ppt-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint에 Aspose.Slides를 사용하여 히스토그램 차트 추가하는 방법
 
 ## 소개
@@ -294,17 +289,8 @@ A: Aspose.Slides는 `.ppt`와 `.pptx` 모두를 읽고 쓸 수 있습니다. `sa
 **테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Slides for Java를 사용해 PowerPoint에 차트 추가하는 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java로 PowerPoint에 파이 차트 추가하기](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Aspose.Slides for Java를 사용한 PowerPoint 차트 애니메이션 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

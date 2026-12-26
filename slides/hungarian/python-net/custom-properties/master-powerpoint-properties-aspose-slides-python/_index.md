@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tulajdonságok elsajátítása az Aspose.Slides segítségével Pythonban: Átfogó útmutató
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Az útmutató követésével megtanultad, hogyan érheted el, módosíthatod és
    - Használat `pip install aspose.slides` hogy hozzáadd a projektedhez.
 3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
    - Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet a teljes hozzáféréshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

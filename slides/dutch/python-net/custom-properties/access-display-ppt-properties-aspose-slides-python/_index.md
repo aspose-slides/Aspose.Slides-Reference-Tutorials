@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang krijgen tot en weergeven van PowerPoint-documenteigenschappen met Aspose.Slides in Python
 
 ## Invoering
@@ -163,11 +158,3 @@ Als volgende stap kunt u overwegen om meer functies van Aspose.Slides te verkenn
 - **Gratis proefperiode**: Begin met een gratis proefperiode op [Aspose's releasepagina](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: Een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Voor hulp, bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

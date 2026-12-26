@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo PowerPoint với Biểu đồ Excel bên ngoài bằng Aspose.Slides cho Python
 
 ## Cách tích hợp biểu đồ Excel vào bài thuyết trình PowerPoint bằng Aspose.Slides cho Python
@@ -160,11 +155,3 @@ Sẵn sàng tiến xa hơn nữa? Hãy thử áp dụng những kỹ thuật nà
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Aspose.Slides cho Python](https://releases.aspose.com/slides/python-net/)
 - [Mua giấy phép](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

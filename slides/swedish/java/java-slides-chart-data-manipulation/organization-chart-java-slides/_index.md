@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organisationsschema i Java-presentationer
-
 
 ## Introduktion till att skapa ett organisationsschema i Java Slides med hjälp av Aspose.Slides
 
@@ -111,11 +104,3 @@ Du kan exportera presentationen som innehåller organisationsschemat till olika 
 ### Är det möjligt att skapa komplexa organisationsstrukturer med flera nivåer?
 
 Ja, Aspose.Slides låter dig skapa komplexa organisationsstrukturer med flera nivåer genom att lägga till och arrangera former i organisationsschemat. Du kan definiera hierarkiska relationer mellan former för att representera önskad struktur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

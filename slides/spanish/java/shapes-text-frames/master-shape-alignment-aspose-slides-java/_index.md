@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la alineación de formas en presentaciones de PowerPoint con Aspose.Slides para Java
 Crear presentaciones visualmente atractivas es crucial para una comunicación eficaz. Un desafío común es alinear las formas con precisión para garantizar que las diapositivas se vean profesionales y organizadas. Este tutorial te guía en el uso de Aspose.Slides para Java para crear y alinear formas en presentaciones de PowerPoint de forma eficiente.
 
@@ -195,11 +190,3 @@ Al dominar la alineación de formas con Aspose.Slides para Java, podrá crear pr
 - Presentación de PowerPoint sobre alineación de formas
 - Tutorial de Java de Aspose.Slides
 - Biblioteca de presentaciones Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

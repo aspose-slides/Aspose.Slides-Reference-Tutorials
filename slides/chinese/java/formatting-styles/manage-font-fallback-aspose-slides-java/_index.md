@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 管理 Java 中的字体回退：完整指南
 
 ## 介绍
@@ -186,11 +181,3 @@ finally {
 
 **问：在哪里可以找到更多使用 Aspose.Slides 的示例？**
 答：探索 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 提供全面的指南、代码示例和教程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

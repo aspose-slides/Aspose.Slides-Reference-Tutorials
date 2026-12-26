@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص ألوان نقاط بيانات الرسم البياني في PowerPoint باستخدام Aspose.Slides
 
 يوفر Aspose.Slides for .NET إمكانيات فعّالة لإنشاء عروض PowerPoint التقديمية وتعديلها برمجيًا. يوضح هذا المثال كيفية إنشاء عرض تقديمي باستخدام مخطط، وتعديل لون نقطة بيانات، وحفظ النتيجة كملف PowerPoint. بتخصيص نقاط بيانات فردية، يمكنك إبراز معلومات محددة داخل مخططاتك لإنشاء عروض تقديمية أكثر تأثيرًا.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/change-color-of-categories" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. قم بتثبيت Aspose.Slides لـ .NET باستخدام إحدى الطرق التالية:
@@ -54,11 +43,3 @@
 
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

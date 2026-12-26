@@ -7,12 +7,6 @@ weight: 21
 url: /net/presentation-manipulation/perform-mail-merge-in-presentations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform Mail Merge in Presentations
 
 ## Introduction
@@ -158,11 +152,3 @@ For support and assistance, you can visit the [Aspose.Slides forum](https://foru
 Certainly! You can avail of a free trial of Aspose.Slides for .NET from [here](https://releases.aspose.com/).
 ## Conclusion
 In this tutorial, we explored the exciting capabilities of Aspose.Slides for .NET in performing mail merge in presentations. By following the step-by-step guide, you can create dynamic and personalized presentations effortlessly. Elevate your .NET development experience with Aspose.Slides for seamless presentation generation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

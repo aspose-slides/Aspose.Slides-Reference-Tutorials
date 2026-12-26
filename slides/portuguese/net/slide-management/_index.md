@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de gerenciamento de slides do PowerPoint para Aspose.Slides .NET
 
 Domine a manipulação de slides com nossos tutoriais detalhados do Aspose.Slides .NET. Estes guias passo a passo demonstram como criar novos slides, copiar slides entre apresentações, gerenciar o layout dos slides e slides mestres e organizar suas apresentações do PowerPoint programaticamente. Cada tutorial inclui exemplos práticos de código C#, notas de implementação e práticas recomendadas para ajudar você a criar aplicativos que gerenciem apresentações com vários slides de forma eficiente, com código limpo e fácil de manter.
@@ -74,11 +69,3 @@ Aprenda a remover slides de apresentações do PowerPoint programaticamente usan
 - [Baixe Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

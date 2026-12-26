@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：從簡報中擷取 OLE 物件數據
 
 在當今的數位環境中，高效管理簡報至關重要，尤其是在處理 PowerPoint 投影片中的嵌入物件（如電子表格或文件）時。本教學將指導您使用 Aspose.Slides for Java 載入示範檔案、存取其內容以及從嵌入的 OLE（物件連結和嵌入）物件中無縫提取資料。
@@ -173,11 +168,3 @@ try (FileOutputStream fstr = new FileOutputStream(extractedPath)) {
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/java/)
 
 本教學將向您解釋使用 Aspose.Slides for Java 管理簡報中的 OLE 物件的知識，簡化您處理複雜文件類型的工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

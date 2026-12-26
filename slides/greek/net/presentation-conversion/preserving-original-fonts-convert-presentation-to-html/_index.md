@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση αρχικών γραμματοσειρών - Μετατροπή παρουσίασης σε HTML
-
 
 Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε στη διαδικασία διατήρησης των αρχικών γραμματοσειρών κατά τη μετατροπή μιας παρουσίασης σε HTML χρησιμοποιώντας το Aspose.Slides για .NET. Θα σας παρέχουμε τον απαραίτητο πηγαίο κώδικα C# και θα εξηγήσουμε κάθε βήμα λεπτομερώς. Μέχρι το τέλος αυτού του σεμιναρίου, θα είστε σε θέση να διασφαλίσετε ότι οι γραμματοσειρές στο έγγραφο HTML που μετατράπηκε παραμένουν πιστές στην αρχική παρουσίαση.
 
@@ -106,12 +99,3 @@ pres.Save("output.html", SaveFormat.Html, htmlOptionsEmbed);
 ### Ε5: Πού μπορώ να έχω πρόσβαση σε πρόσθετους πόρους και υποστήριξη;
 
 Μπορείτε να βρείτε περισσότερη τεκμηρίωση, εκπαιδευτικά βίντεο και υποστήριξη στον ιστότοπο Aspose. Επισκεφθείτε [Aspose.Slides για τεκμηρίωση .NET](https://reference.aspose.com/slides/net/) για λεπτομερείς πληροφορίες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti značek grafu na datových bodech v Java Slides
-
 
 ## Úvod do možností značek grafu na datových bodech v Javě – Slides
 
@@ -162,11 +155,3 @@ Ano, pomocí Aspose.Slides pro Javu si můžete přizpůsobit různé aspekty gr
 ### Kde mohu získat přístup k dokumentaci a souborům ke stažení k Aspose.Slides pro Javu?
 
 Dokumentaci naleznete na adrese [zde](https://reference.aspose.com/slides/java/) a stáhněte si knihovnu na adrese [zde](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

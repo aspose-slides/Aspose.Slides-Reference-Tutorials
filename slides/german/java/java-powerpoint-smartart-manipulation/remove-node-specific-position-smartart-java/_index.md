@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knoten an bestimmter Position in SmartArt entfernen
 
 ## Einführung
@@ -70,11 +64,3 @@ Ja, Sie können eine vorläufige Lizenz erhalten von [Hier](https://purchase.asp
 Um Aspose.Slides für Java zu kaufen, besuchen Sie die Kaufseite [Hier](https://purchase.aspose.com/buy).
 ### Wo finde ich eine ausführliche Dokumentation zu Aspose.Slides für Java?
 Sie können auf die umfassende Dokumentation zugreifen [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

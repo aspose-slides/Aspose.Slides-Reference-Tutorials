@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 슬라이드 차트 생성
-
 
 Java 슬라이드에서 동적 차트의 힘을 활용할 준비가 되셨나요? Aspose.Slides for Java를 사용하면 매력적인 차트를 손쉽게 만들 수 있습니다. 이 종합 가이드는 설치부터 차트 완성까지 필수 단계를 안내합니다.
 
@@ -43,11 +36,3 @@ Aspose.Slides를 사용하여 Java로 분산형 차트를 만드는 방법을 �
 Aspose.Slides for Java를 사용하여 Java Slides에서 차트를 사용자 지정하는 방법을 알아보세요. 두 번째 플롯 옵션을 살펴보고 프레젠테이션을 더욱 풍성하게 만들어 보세요.
 ### [Java 슬라이드의 트리 맵 차트](./tree-map-chart-java-slides/)
 Aspose.Slides for Java를 사용하여 Java 슬라이드에서 트리 맵 차트를 만들어 보세요. 소스 코드와 함께 계층적 데이터를 시각화하는 단계별 가이드를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

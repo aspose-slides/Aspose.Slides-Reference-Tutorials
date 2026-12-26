@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके ID द्वारा PowerPoint स्लाइड्स तक पहुँचें और उन्हें संशोधित करें
 
 ## परिचय
@@ -93,11 +88,3 @@ def access_and_modify_slide_by_id():
         slide_id = first_slide.slide_id
         print("Slide ID:\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

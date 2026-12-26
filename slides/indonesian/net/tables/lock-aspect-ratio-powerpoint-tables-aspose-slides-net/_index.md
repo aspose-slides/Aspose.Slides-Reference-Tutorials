@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengunci Rasio Aspek dalam Tabel PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap
 ## Perkenalan
 Dalam dunia presentasi yang dinamis saat ini, mempertahankan desain yang konsisten sangat penting untuk menghasilkan slide yang tampak profesional. Salah satu tantangan umum yang dihadapi pengembang saat bekerja dengan PowerPoint menggunakan C# adalah menyesuaikan bentuk tabel sambil mempertahankan rasio aspeknya. Panduan ini menunjukkan cara mengunci atau membuka kunci rasio aspek bentuk tabel dalam presentasi PowerPoint menggunakan Aspose.Slides .NET, memastikan tabel Anda tampak sempurna setiap saat.
@@ -108,11 +103,3 @@ A5: Optimalkan dengan memproses hanya elemen yang diperlukan dan pastikan manaje
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 Mulailah perjalanan Anda untuk membuat presentasi profesional dengan Aspose.Slides dan jelajahi semua fiturnya yang hebat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

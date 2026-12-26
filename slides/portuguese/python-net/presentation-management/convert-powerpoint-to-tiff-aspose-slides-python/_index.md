@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter apresentações do PowerPoint em imagens TIFF usando Aspose.Slides em Python
 
 ## Introdução
@@ -162,11 +157,3 @@ Os próximos passos incluem explorar outras funcionalidades do Aspose.Slides e e
 - **Fórum de Suporte**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Pronto para começar a converter suas apresentações? Experimente este tutorial e libere todo o potencial do Aspose.Slides para Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

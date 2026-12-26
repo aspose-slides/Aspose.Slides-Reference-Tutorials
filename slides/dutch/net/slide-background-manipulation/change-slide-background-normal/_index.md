@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De achtergrond van een dia wijzigen in Aspose.Slides .NET
-
 
 In de wereld van presentatieontwerp is het creëren van opvallende en boeiende dia's essentieel. Aspose.Slides voor .NET is een krachtige tool waarmee u PowerPoint-presentaties programmatisch kunt bewerken. In deze stapsgewijze handleiding laten we u zien hoe u de achtergrond van een dia kunt wijzigen met Aspose.Slides voor .NET. Dit kan u helpen de visuele aantrekkingskracht van uw presentaties te vergroten en ze effectiever te maken. 
 
@@ -107,11 +100,3 @@ Ja, u kunt Aspose.Slides voor .NET gratis uitproberen met een proefperiode. U ku
 ### 5. Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides voor .NET?
 
 Als u een tijdelijke licentie voor uw project nodig hebt, kunt u deze verkrijgen bij [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

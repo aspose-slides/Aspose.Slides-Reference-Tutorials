@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-dia's klonen met Aspose.Slides voor Python: een complete handleiding
 
 ## Invoering
@@ -171,11 +166,3 @@ Overweeg om de andere functies van Aspose.Slides te verkennen, zoals het helemaa
 - **Steun**: [Aspose Forum voor Ondersteuning](https://forum.aspose.com/c/slides/11) 
 
 Door deze handleiding te volgen, bent u goed toegerust om de kracht van Aspose.Slides voor Python te benutten bij uw presentatiebeheertaken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

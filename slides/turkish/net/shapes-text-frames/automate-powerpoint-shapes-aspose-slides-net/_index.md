@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Şekillerini Otomatikleştirin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // Örnek: Console.WriteLine("\ {0} noktası için tür \"{1}\"\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

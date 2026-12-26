@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين ألوان الارتباطات التشعبية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة

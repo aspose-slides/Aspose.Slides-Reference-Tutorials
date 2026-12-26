@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides dalam Python: Cara Memodifikasi Properti 'Keep Text Flat' untuk Bentuk dan Teks PowerPoint
 
 ## Perkenalan
@@ -179,11 +174,3 @@ Siap untuk memulai? Terapkan perubahan ini pada proyek presentasi Anda berikutny
 - **Forum Dukungan:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini menyediakan panduan lengkap untuk mengimplementasikan Aspose.Slides Python guna mengelola properti teks di PowerPoint. Selamat membuat kode, dan semoga presentasi Anda semakin berkesan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

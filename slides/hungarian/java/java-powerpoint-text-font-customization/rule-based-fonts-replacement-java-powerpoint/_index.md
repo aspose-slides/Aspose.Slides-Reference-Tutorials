@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szabályalapú betűtípusok cseréje Java PowerPointban
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Igen, az Aspose.Slides lehetővé teszi a fejlesztők számára, hogy egyedi bet
 Igen, az Aspose.Slides robusztus támogatást nyújt a Java alkalmazásokhoz, lehetővé téve a PowerPoint fájlok zökkenőmentes integrációját és kezelését.
 ### Hol találok további forrásokat és támogatást az Aspose.Slides-hez?
 További forrásokért, dokumentációért és támogatásért látogassa meg a következő weboldalt: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

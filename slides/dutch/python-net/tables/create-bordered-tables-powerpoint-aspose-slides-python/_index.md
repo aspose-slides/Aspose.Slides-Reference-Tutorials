@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u tabellen met randen in PowerPoint kunt maken en opmaken met Aspose.Slides voor Python
 
 ## Invoering
@@ -167,11 +162,3 @@ A5: Ja, u kunt individuele breedtes instellen met `border_top.width`, `border_bo
 - **Aankoop**:Veilig een licentie via [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Test functies met een [Gratis proeflicentie](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: Een tijdelijke verkrijgen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

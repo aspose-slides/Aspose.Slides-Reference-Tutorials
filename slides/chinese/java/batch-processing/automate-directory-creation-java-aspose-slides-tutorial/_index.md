@@ -58,11 +58,6 @@ url: /zh/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Java 中自动创建目录：完整指南
 
 ## 介绍
@@ -248,12 +243,3 @@ public class CreateDirectory {
 - [Java：使用 Aspose.Slides 创建目录并添加矩形形状 | 综合指南](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [使用 Aspose.Slides for Java 自动化 PowerPoint 演示文稿：批处理综合指南](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 自动化 PowerPoint 任务：PPTX 文件批处理完整指南](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

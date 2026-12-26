@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中自动设置图表系列颜色
 
 ## 介绍
@@ -191,11 +186,3 @@ presentation.Save(outputDir + "AutomaticColor_out.pptx", SaveFormat.Pptx);
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您现在就可以使用 Aspose.Slides for .NET 在 PowerPoint 演示文稿中创建丰富多彩的专业图表了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

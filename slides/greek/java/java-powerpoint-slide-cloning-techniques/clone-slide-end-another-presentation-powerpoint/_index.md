@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση διαφάνειας στο τέλος μιας άλλης παρουσίασης
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ finally {
 Όχι, αφού κατεβάσετε τη βιβλιοθήκη, δεν χρειάζεστε σύνδεση στο διαδίκτυο για να τη χρησιμοποιήσετε.
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω προβλήματα;
 Μπορείτε να λάβετε υποστήριξη από τα φόρουμ της κοινότητας Aspose [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

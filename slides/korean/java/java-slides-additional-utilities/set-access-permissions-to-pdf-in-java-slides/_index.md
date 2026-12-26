@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 PDF에 대한 액세스 권한 설정
-
 
 ## Java Slides에서 PDF에 대한 액세스 권한 설정 소개
 
@@ -112,11 +105,3 @@ Aspose.Slides for Java는 암호화, 디지털 서명, 워터마킹을 포함한
 ### Java용 Aspose.Slides에 대한 추가 리소스와 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.Slides에 대한 포괄적인 설명서는 다음에서 확인할 수 있습니다. [여기](https://reference.aspose.com/slides/java/). 또한 라이브러리를 다음에서 다운로드할 수 있습니다. [여기](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

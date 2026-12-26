@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Format Teks & Bagian dalam PowerPoint dengan Aspose.Slides untuk .NET
 ## Bentuk & Bingkai Teks
 **URL saat ini:** menguasai-format-porsi-teks-aspose-slides-net
@@ -146,11 +141,3 @@ Aspose.Slides mendukung berbagai format seperti PPT, PPTX, dan lainnya, memastik
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk .NET dan kendalikan sepenuhnya presentasi PowerPoint secara terprogram!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

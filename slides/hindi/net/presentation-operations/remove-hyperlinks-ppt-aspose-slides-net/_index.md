@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों से हाइपरलिंक कैसे हटाएँ
 
 ## परिचय
@@ -165,11 +160,3 @@ Aspose.Slides अन्य प्रणालियों, जैसे कि �
 - **मुफ्त परीक्षण:** पर उपलब्ध निःशुल्क परीक्षण के साथ आरंभ करें [डाउनलोड पृष्ठ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस:** से अस्थायी लाइसेंस प्राप्त करें [Aspose लाइसेंसिंग](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** प्रश्न पूछें और सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

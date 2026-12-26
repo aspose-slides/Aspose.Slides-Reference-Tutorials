@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava geometrických cest v obrazcích PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET poskytuje výkonné funkce pro programovou úpravu prezentací v PowerPointu, včetně pokročilé manipulace s tvary. Tento příklad ukazuje, jak vytvářet vlastní tvary úpravou geometrické cesty existujícího tvaru – konkrétně odstraněním segmentu z tvaru srdce a vytvořením jedinečné varianty.
@@ -19,11 +13,6 @@ Geometrická cesta definuje obrys tvaru pomocí řady bodů a úseček. Přístu
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -52,11 +41,3 @@ Geometrická cesta definuje obrys tvaru pomocí řady bodů a úseček. Přístu
 ## Dokumentační zdroje
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

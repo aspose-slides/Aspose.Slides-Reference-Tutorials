@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคการเรนเดอร์ PowerPoint ด้วย Java
-
 
 ## การแนะนำ
 
@@ -46,11 +39,3 @@
 เรียนรู้วิธีการแสดงอีโมจิในงานนำเสนอ PowerPoint ได้อย่างง่ายดายโดยใช้ Aspose.Slides สำหรับ Java เพิ่มการมีส่วนร่วมด้วยภาพที่สื่ออารมณ์
 ### [ตัวเลือกการแสดงผลใน PowerPoint](./render-options-powerpoint/)
 เรียนรู้วิธีการจัดการตัวเลือกการแสดงผลในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ปรับแต่งสไลด์ของคุณเพื่อสร้างผลกระทบทางภาพที่เหมาะสมที่สุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

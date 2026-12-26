@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana dokumentů pomocí Aspose.Slides pro Javu
 
 neustále se vyvíjejícím světě digitálních dokumentů je zajištění bezpečnosti a integrity vašeho obsahu prvořadé. Dokumenty Java Slides nejsou z tohoto pravidla výjimkou a právě zde přichází na pomoc Aspose.Slides pro Javu. V této komplexní příručce vás provedeme základními tutoriály pro ochranu dokumentů pomocí Aspose.Slides pro Javu.
@@ -42,11 +36,3 @@ V tomto článku jsme se ponořili do důležitosti ochrany dokumentů, předsta
 ## Výukové programy pro ochranu dokumentů v Javě Slides
 ### [Odstranění ochrany proti zápisu v Java Slides](./remove-write-protection-in-java-slides/)
 Naučte se, jak odstranit ochranu proti zápisu v prezentacích Java Slides pomocí Aspose.Slides pro Javu. Podrobný návod se zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

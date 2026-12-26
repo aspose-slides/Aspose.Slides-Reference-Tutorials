@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci i caratteri in modo esplicito in Java PowerPoint
 
 ## Introduzione
@@ -94,11 +88,3 @@ Aspose.Slides per Java è una libreria commerciale, ma è possibile scaricare un
 No, una volta scaricata e inclusa la libreria Aspose.Slides nel tuo progetto, puoi utilizzarla offline.
 ### Dove posso ottenere assistenza se riscontro problemi con Aspose.Slides?
 Puoi ottenere supporto da [Forum di supporto di Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

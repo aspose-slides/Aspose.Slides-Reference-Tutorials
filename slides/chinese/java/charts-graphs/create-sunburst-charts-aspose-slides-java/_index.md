@@ -68,11 +68,6 @@ url: /zh/java/charts-graphs/create-sunburst-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Java 中创建旭辉图
 
 ## 介绍
@@ -162,11 +157,3 @@ A: 单一商业许可证覆盖所有环境（开发、预发布、生产），�
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [掌握使用 Aspose.Slides Java 对 PowerPoint 图表进行自定义以实现动态演示](/slides/java/charts-graphs/master-powerpoint-chart-customization-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 为 PowerPoint 图表类别添加动画 | 分步指南](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

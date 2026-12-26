@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić pozycję zakotwiczenia ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -148,11 +143,3 @@ Na koniec zapisz prezentację w wybranym miejscu:
 ```python
 # Zdefiniuj katalog wyjściowy i zapisz presentation\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

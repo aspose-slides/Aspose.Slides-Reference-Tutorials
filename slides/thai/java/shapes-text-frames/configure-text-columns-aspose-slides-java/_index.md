@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการกำหนดค่าคอลัมน์ข้อความใน Aspose.Slides สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -217,11 +212,3 @@ try {
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วย [ทดลองใช้ฟรี Aspose](https://releases.aspose.com/slides/java/) เพื่อทดสอบคุณสมบัติต่างๆ
 - **ใบอนุญาตชั่วคราว:** รับความสามารถในการทดสอบที่ขยายเพิ่มผ่าน [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เชื่อมต่อกับชุมชนหรือฝ่ายสนับสนุน Aspose ได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

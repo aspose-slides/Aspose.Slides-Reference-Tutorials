@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera med reservteckensnitt i Java PowerPoint
 
 ## Introduktion
@@ -96,11 +90,3 @@ Reservteckensnitt är alternativa teckensnitt som används när det angivna teck
 Ja, du kan lägga till flera reservregler för att hantera olika Unicode-intervall och teckensnitt.
 ### Var kan jag få support för Aspose.Slides?
 Du kan få stöd från [Aspose.Slides supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

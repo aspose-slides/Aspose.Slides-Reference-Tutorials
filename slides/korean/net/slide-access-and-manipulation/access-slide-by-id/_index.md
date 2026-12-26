@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고유 식별자로 슬라이드에 액세스
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -120,11 +113,3 @@ Aspose.Slides는 슬라이드 인덱스와 슬라이드 ID를 식별자로 모�
 ### 더 자세한 문서와 자료는 어디에서 찾을 수 있나요?
 
 .NET용 Aspose.Slides에 대한 포괄적인 설명서, 코드 샘플, 튜토리얼 등을 다음에서 찾을 수 있습니다. [선적 서류 비치](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

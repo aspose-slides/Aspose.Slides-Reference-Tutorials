@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как определить объединенные ячейки в таблицах PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -168,11 +163,3 @@ for (int i = 0; i < table.Rows.Count; i++)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы теперь будете готовы уверенно работать с объединенными ячейками в таблицах PowerPoint. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

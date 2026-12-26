@@ -58,11 +58,6 @@ url: /zh/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 创建图表
 
 创建专业的演示文稿并使用动态图表进行数据可视化对于需要快速、有效展示数据的任何人来说都是必不可少的——无论你是自动化报告生成的开发者还是展示复杂数据集的分析师。在本教程中，你将学习 **如何创建图表** 对象、向 PowerPoint 幻灯片添加聚类柱形图，并使用 Aspose.Slides for Java 验证布局。
@@ -276,12 +271,3 @@ A: 确保幻灯片索引存在 (`pres.getSlides().get_Item(0)`) 并且图表对�
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [使用 Aspose.Slides 创建动画 PowerPoint Java – 为 PowerPoint 图表添加动画](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [如何在 Java 中使用 Aspose.Slides 创建聚类柱形图](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

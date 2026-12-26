@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro správu tabulek v PowerPointu s Aspose.Slides pro Javu
 
 Objevte, jak efektivně pracovat s tabulkami v prezentacích v PowerPointu, s našimi komplexními tutoriály o Aspose.Slides v Javě. Tyto podrobné návody vás naučí, jak programově vytvářet tabulky, formátovat buňky a ohraničení, slučovat buňky, používat styly a programově naplňovat tabulky daty. Každý tutoriál poskytuje praktické příklady kódu v Javě pro běžné úlohy manipulace s tabulkami a pomáhá vám vytvářet efektivnější aplikace, které dokáží ve vašich prezentacích jasně a profesionálně prezentovat tabulková data.
@@ -74,11 +69,3 @@ Naučte se, jak programově aktualizovat tabulky v PowerPointu pomocí Aspose.Sl
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

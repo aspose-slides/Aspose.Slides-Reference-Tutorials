@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und passen Sie Diagramme mit Aspose.Slides .NET an: Prozentsätze als Beschriftungen anzeigen
 
 ## Einführung
@@ -191,11 +186,3 @@ A2: Ja, es kann in ASP.NET-Anwendungen integriert werden. Stellen Sie für optim
 
 **F3: Ist es möglich, mit Aspose.Slides erstellte Diagramme in andere Formate zu exportieren?**
 A3: Auf jeden Fall! Sie können Präsentationen mit Ihren benutzerdefinierten Diagrammen mithilfe der Bibliothek in verschiedene Formate wie PDF und Bilddateien exportieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

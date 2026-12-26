@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 C#에서 사용자 지정 지오메트리 만들기
 
 ## 소개
@@ -102,11 +96,3 @@ private static GeometryPath CreateStarGeometry(float outerRadius, float innerRad
 도움을 요청하고 지역 사회에 참여하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
 ### 5. Aspose.Slides for .NET은 어디에서 구매할 수 있나요?
 .NET용 Aspose.Slides를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

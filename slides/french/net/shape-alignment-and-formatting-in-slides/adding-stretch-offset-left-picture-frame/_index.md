@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'un décalage d'étirement à gauche dans PowerPoint avec Aspose.Slide
 
 ## Introduction
@@ -93,11 +87,3 @@ A : Expérimentez différentes valeurs de décalage pour obtenir l'impact visue
 A : Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) pour des exemples complets et des conseils.
 ### Q : Puis-je appliquer plusieurs décalages d’étirement à une seule forme ?
 R : Oui, vous pouvez combiner plusieurs décalages d’étirement pour obtenir des effets visuels complexes et personnalisés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

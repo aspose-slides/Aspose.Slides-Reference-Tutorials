@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij czcionki z programu PowerPoint za pomocą Aspose.Slides dla Java: przewodnik krok po kroku
 
 W dzisiejszej erze cyfrowej skuteczne zarządzanie stylami prezentacji jest kluczowe dla sukcesu zawodowego. Niezależnie od tego, czy automatyzujesz generowanie raportów, czy zapewniasz spójność projektu, wyodrębnianie czcionek z plików PowerPoint jest niezbędne. Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z Aspose.Slides for Java — solidnej biblioteki zaprojektowanej do obsługi prezentacji PowerPoint.
@@ -184,11 +179,3 @@ A: Wyrzuć `Presentation` obiektów bezpośrednio po użyciu i rozważyć przetw
 - **Forum wsparcia:** Uzyskaj pomoc od społeczności na [Fora Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, poprawisz swoje umiejętności w zakresie obsługi plików PowerPoint programowo za pomocą Java i Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

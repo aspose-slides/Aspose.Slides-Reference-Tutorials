@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách bảo mật bài thuyết trình Aspose.Slides bằng tính năng bảo vệ ghi bằng Java
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về bảo mật bài thuyết trình của bạn bằng thư viện Aspose.Slides mạnh mẽ trong Java! Hôm nay, chúng ta sẽ đi sâu vào việc thiết lập thư mục, khởi tạo đối tượng thuyết trình, áp dụng mật khẩu bảo vệ ghi và lưu bài thuyết trình của bạn một cách an toàn. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu, hướng dẫn này sẽ trang bị cho bạn những kỹ năng thiết yếu để bảo vệ thông tin nhạy cảm trong bài thuyết trình của bạn.
@@ -170,11 +165,3 @@ A5: Đảm bảo thư mục tồn tại và bạn có quyền ghi. Ngoài ra, h�
 - **Mua giấy phép**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

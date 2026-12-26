@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات دائرية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 **فئة:** المخططات والرسوم البيانية
@@ -211,11 +206,3 @@ import aspose.pydrawing as drawing
 - "Aspose.Slides لـ Python"
 - "مخطط دائري في باوربوينت"
 - "مخططات PowerPoint بلغة بايثون"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

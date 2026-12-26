@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET 튜토리얼을 사용하여 프레젠테이션 라인 서식 지정
 
 ## 소개
@@ -83,11 +77,3 @@ Aspose.Slides for .NET은 프레젠테이션 요소를 프로그래밍 방식으
 임시면허를 받을 수 있습니다 [Aspose.Slides 임시 라이선스](https://purchase.aspose.com/temporary-license/).
 ### 질문 5: Aspose.Slides for .NET은 어디에서 구매할 수 있나요?
 제품은 다음에서 구매하실 수 있습니다. [Aspose.Slides 구매](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

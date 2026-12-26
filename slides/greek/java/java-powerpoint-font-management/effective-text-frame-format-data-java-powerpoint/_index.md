@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελεσματικά δεδομένα μορφής πλαισίου κειμένου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ System.out.println("   Bottom: " + effectiveTextFrameFormat.getMarginBottom());
 Ναι, μπορείτε να εφαρμόσετε κινούμενα σχέδια σε πλαίσια κειμένου και άλλα στοιχεία στις παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java.
 ### Είναι διαθέσιμη τεχνική υποστήριξη για το Aspose.Slides για Java;
 Ναι, η τεχνική υποστήριξη για το Aspose.Slides για Java είναι διαθέσιμη μέσω του [δικαστήριο](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

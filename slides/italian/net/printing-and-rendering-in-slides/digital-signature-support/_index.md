@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi firme digitali a PowerPoint con Aspose.Slides
 
 ## Introduzione
@@ -70,11 +64,3 @@ Sì, puoi ottenere una prova gratuita [Qui](https://releases.aspose.com/).
 La documentazione è disponibile [Qui](https://reference.aspose.com/slides/net/).
 ### Hai bisogno di supporto o hai altre domande?
 Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

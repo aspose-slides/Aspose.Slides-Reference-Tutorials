@@ -51,11 +51,6 @@ url: /el/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven Dependency: Διάγραμμα Στήλης Στοίβας σε Java
 
 ## Εισαγωγή
@@ -354,17 +349,8 @@ A: Ναι. Η βιβλιοθήκη είναι καθαρά Java και τρέχ�
 **Δοκιμάστηκε Με:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να δημιουργήσετε συγκεντρωτικό διάγραμμα στήλης σε Java με Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Πώς να ορίσετε μορφές αριθμών σε σημεία δεδομένων διαγράμματος χρησιμοποιώντας Aspose.Slides for Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Πώς να προσθέσετε και να διαμορφώσετε διαγράμματα σε παρουσιάσεις χρησιμοποιώντας Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

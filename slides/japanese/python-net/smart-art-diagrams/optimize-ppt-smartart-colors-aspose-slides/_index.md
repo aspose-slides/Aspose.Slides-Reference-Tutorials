@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint SmartArt の色を変更する方法
 
 ## 導入
@@ -160,11 +155,3 @@ presentation.save(output_directory + "smart_art_change_color_style_out.pptx", sl
 - **無料トライアル:** 無料トライアルでAspose.Slidesを制限なしでお試しください [ここ](https://releases。aspose.com/slides/python-net/).
 - **一時ライセンス:** 一時ライセンスで全機能を評価するには、 [このページ](https://purchase。aspose.com/temporary-license/).
 - **サポート：** ヘルプが必要ですか？ディスカッションに参加してください [Asposeフォーラム](https://forum。aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

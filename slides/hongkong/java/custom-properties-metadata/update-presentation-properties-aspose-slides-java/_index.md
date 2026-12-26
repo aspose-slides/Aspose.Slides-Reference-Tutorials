@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 更新簡報屬性
 
 ## 介紹
@@ -209,11 +204,3 @@ Aspose.Slides Java 高效管理文件屬性的能力可應用於各種場景：
 ## 結論
 
 透過遵循本指南，您可以使用 Aspose.Slides Java 有效地更新簡報屬性。無論您管理的是幾個簡報還是處理大量文件，此工具都可以簡化流程、節省時間並確保文件的一致性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

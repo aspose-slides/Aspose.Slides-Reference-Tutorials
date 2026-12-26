@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή βίντεο και ήχου από παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -192,11 +187,3 @@ using (Presentation pres = new Presentation(hugePresentationWithAudiosAndVideosF
    - Ισχυρό API με εκτενή τεκμηρίωση.
 2. **Μπορώ να εξαγάγω άλλα είδη πολυμέσων από παρουσιάσεις;**
    - Προς το παρόν, αυτό το σεμινάριο επικεντρώνεται σε βίντεο και ηχητικά αρχεία. Ωστόσο, το Aspose.Slides υποστηρίζει την εξαγωγή διαφόρων τύπων μέσων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट डेटा पॉइंट इंडेक्स
-
 
 ## जावा स्लाइड्स में चार्ट डेटा पॉइंट इंडेक्स का परिचय
 
@@ -106,11 +99,3 @@ try {
 ### मैं Aspose.Slides for Java के लिए और अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose प्रलेखन वेबसाइट पर Aspose.Slides for Java के लिए व्यापक उदाहरण और प्रलेखन पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

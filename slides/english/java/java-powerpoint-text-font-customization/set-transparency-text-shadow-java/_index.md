@@ -7,12 +7,6 @@ weight: 20
 url: /java/java-powerpoint-text-font-customization/set-transparency-text-shadow-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Transparency of Text in Shadow using Java
 
 ## Introduction
@@ -78,11 +72,3 @@ Yes, you can obtain a free trial version from [here](https://releases.aspose.com
 The documentation for Aspose.Slides for Java can be found [here](https://reference.aspose.com/slides/java/).
 ### How can I get support for Aspose.Slides for Java?
 For support and community interaction, visit the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

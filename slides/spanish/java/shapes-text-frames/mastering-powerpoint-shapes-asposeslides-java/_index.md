@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando las formas de PowerPoint en Java con Aspose.Slides: Crea y conecta formas para presentaciones dinámicas
 
 **Descubra el poder de las presentaciones dinámicas: Domine la creación de formas y conexiones con Aspose.Slides para Java**
@@ -184,11 +179,3 @@ Ya dominas los conceptos básicos de creación y conexión de formas en PowerPoi
 - [Prueba gratuita](https://releases.aspose.com/slides/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

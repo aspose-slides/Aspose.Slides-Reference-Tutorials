@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hình elip vào trang chiếu PowerPoint bằng Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -136,11 +131,3 @@ Hãy thử nghiệm Aspose.Slides bằng cách tích hợp vào các dự án c�
 - **Diễn đàn hỗ trợ**: [Tham gia cộng đồng](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu cải thiện bài thuyết trình của bạn ngay hôm nay bằng cách tích hợp Aspose.Slides vào quy trình làm việc của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

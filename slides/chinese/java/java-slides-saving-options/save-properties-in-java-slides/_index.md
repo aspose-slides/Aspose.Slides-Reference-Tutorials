@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中保存属性
-
 
 ## Java 幻灯片中保存属性的介绍
 
@@ -178,11 +171,3 @@ finally {
 ### 如何了解有关 Aspose.Slides for Java 及其功能的更多信息？
 
 您可以在以下位置浏览 Aspose.Slides for Java 文档 [这里](https://docs.aspose.com/slides/java/) 有关使用该库的详细信息、教程和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

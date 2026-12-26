@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκμάθηση προσθήκης καρέ βίντεο με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -75,11 +69,3 @@ pres.Save(dataDir + "VideoFrame_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να εξερευνήσετε τις δυνατότητες του Aspose.Slides για .NET κατεβάζοντας τη δοκιμαστική έκδοση. [εδώ](https://releases.aspose.com/).
 ### Ε5: Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για .NET;
 Για οποιαδήποτε απορία ή βοήθεια, επισκεφθείτε την [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

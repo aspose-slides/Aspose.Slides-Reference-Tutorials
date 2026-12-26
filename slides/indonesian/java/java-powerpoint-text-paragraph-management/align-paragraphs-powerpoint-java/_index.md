@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyelaraskan Paragraf di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -80,11 +74,3 @@ Jelajahi dokumentasi dan contoh kode yang komprehensif di [Dokumentasi Aspose.Sl
 Aspose.Slides mendukung berbagai format PowerPoint, memastikan kompatibilitas di berbagai versi.
 ### Bisakah saya mencoba Aspose.Slides sebelum membeli?
 Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

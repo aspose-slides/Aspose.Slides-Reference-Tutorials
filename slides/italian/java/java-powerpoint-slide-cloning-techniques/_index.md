@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tecniche di clonazione delle diapositive di PowerPoint in Java
 
 ##  Introduzione
@@ -57,11 +51,3 @@ Scopri come clonare le diapositive tra le presentazioni in Java utilizzando Aspo
 Clona le diapositive all'interno della stessa presentazione utilizzando Aspose.Slides per Java con la nostra guida. Perfetto per gli sviluppatori che desiderano semplificare le manipolazioni di PowerPoint.
 ### [Clona diapositiva per terminare all'interno della stessa presentazione](./clone-slide-end-within-same-presentation-powerpoint/)
 Scopri come clonare una diapositiva alla fine di una presentazione utilizzando Aspose.Slides per Java con questa guida passo passo. Perfetta per gli sviluppatori Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

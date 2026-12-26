@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzaj nagłówkami i stopkami programu PowerPoint za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -181,11 +176,3 @@ A5: Użyj skryptów Pythona do programowej modyfikacji prezentacji, integrując 
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, możesz sprawnie zarządzać elementami prezentacji, używając Aspose.Slides dla Pythona i z łatwością tworzyć profesjonalne slajdy. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

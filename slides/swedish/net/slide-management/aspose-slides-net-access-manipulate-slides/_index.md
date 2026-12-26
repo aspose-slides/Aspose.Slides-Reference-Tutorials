@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides .NET: Effektiv åtkomst och manipulering av presentationsbilder
 
 ## Introduktion
@@ -171,11 +166,3 @@ För ytterligare utforskning och detaljerad dokumentation, besök följande:
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här guiden är du väl rustad för att utnyttja funktionerna i Aspose.Slides för .NET och förändra hur du arbetar med presentationsfiler i dina applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

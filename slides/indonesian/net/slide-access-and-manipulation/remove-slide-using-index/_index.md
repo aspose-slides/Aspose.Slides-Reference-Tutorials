@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Slide berdasarkan Indeks Berurutan
-
 
 ## Pengantar Hapus Slide dengan Indeks Berurutan
 
@@ -94,11 +87,3 @@ Tentu saja, Anda dapat menghapus slide berdasarkan kondisi seperti konten slide,
 ### Bagaimana cara mempelajari lebih lanjut tentang Aspose.Slides untuk .NET?
 
 Anda dapat menjelajahi dokumentasi terperinci dan referensi API untuk Aspose.Slides untuk .NET di [halaman dokumentasi](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

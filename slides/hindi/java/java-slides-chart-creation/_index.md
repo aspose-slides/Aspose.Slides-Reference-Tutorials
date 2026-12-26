@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड चार्ट निर्माण
-
 
 क्या आप अपने जावा स्लाइड्स में गतिशील चार्ट की शक्ति को अनलॉक करने के लिए तैयार हैं? Aspose.Slides for Java के साथ, आप आसानी से आकर्षक चार्ट बना सकते हैं। यह व्यापक गाइड आपको इंस्टॉलेशन से लेकर चार्ट परफेक्शन तक के आवश्यक चरणों से गुजारेगी।
 
@@ -43,11 +36,3 @@ Aspose.Slides का उपयोग करके जावा में स्�
 Aspose.Slides for Java का उपयोग करके Java Slides में चार्ट को कस्टमाइज़ करना सीखें। दूसरे प्लॉट विकल्पों का अन्वेषण करें और अपनी प्रस्तुतियों को बेहतर बनाएँ।
 ### [जावा स्लाइड्स में ट्री मैप चार्ट](./tree-map-chart-java-slides/)
 Aspose.Slides for Java का उपयोग करके Java स्लाइड्स में ट्री मैप चार्ट बनाएँ। पदानुक्रमित डेटा को विज़ुअलाइज़ करने के लिए स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

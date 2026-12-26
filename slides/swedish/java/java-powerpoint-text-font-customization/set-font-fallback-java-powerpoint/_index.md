@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in alternativa teckensnitt i Java PowerPoint
 
 ## Introduktion
@@ -61,11 +55,3 @@ Ja, Aspose.Slides för Java är kompatibelt med populära Java IDE:er som Intell
 Ja, tillfälliga licenser för Aspose-produkter kan erhållas från [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta support för Aspose.Slides för Java?
 För support relaterad till Aspose.Slides för Java, besök [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

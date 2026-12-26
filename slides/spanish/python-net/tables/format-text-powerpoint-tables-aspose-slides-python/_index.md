@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar formato de texto dentro de una fila de una tabla de PowerPoint usando Aspose.Slides Python
 
 ## Introducción
@@ -180,11 +175,3 @@ Este tutorial ofrece una guía paso a paso sobre cómo dar formato al texto en l
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Lleve estos recursos al siguiente nivel y comience a crear presentaciones impresionantes con facilidad!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

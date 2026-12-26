@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk automatizálása az Aspose.Slides Python használatával: Kötegelt feldolgozási útmutató
 
 ## Bevezetés
@@ -158,11 +153,3 @@ A4: Egyéni elrendezéseket definiálhat a fő dia sablonjában, vagy programozo
 - **Ingyenes próbaverzió**: Próbálja ki a funkciókat ingyenesen a próbaverzióval a következő címen: [Az Aspose kiadási oldala](https://releases.aspose.com/slides/python-net/).
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Kérjen segítséget a közösségtől az Aspose támogatási fórumán a címen [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

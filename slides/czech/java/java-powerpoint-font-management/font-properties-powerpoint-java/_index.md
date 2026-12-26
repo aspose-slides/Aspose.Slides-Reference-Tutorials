@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti písma v PowerPointu s Javou
 
 ## Zavedení
@@ -89,11 +83,3 @@ Ano, Aspose.Slides pro Javu nabízí různé možnosti textových efektů pro vy
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
 ### Kde najdu další podporu a zdroje pro Aspose.Slides pro Javu?
 Můžete navštívit fórum Aspose.Slides [zde](https://forum.aspose.com/c/slides/11) pro podporu a dokumentaci [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

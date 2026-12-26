@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen vullen met patroon in PowerPoint
 
 ## Invoering
@@ -102,11 +96,3 @@ Ja, u kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.co
 Ja, met Aspose.Slides voor Java kunt u bestaande PowerPoint-presentaties openen, bewerken en opslaan.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 U kunt ondersteuning krijgen van de [Aspose.Slides ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

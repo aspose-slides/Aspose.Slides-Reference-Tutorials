@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Erstellen Sie mit Aspose.Slides ein Treemap-Diagramm in PowerPoint
   
 Mit Aspose.Slides für .NET erstellen Sie mühelos ein Treemap-Diagramm in PowerPoint. Diese leistungsstarke API ermöglicht Ihnen die Gestaltung beeindruckender visueller Präsentationen mit Code. In diesem Tutorial erfahren Sie, wie Sie ein Treemap-Diagramm mit hierarchischen Zweigen, Stämmen und Blättern erstellen, um Daten effektiv darzustellen. Ob Sie dynamische Berichte erstellen oder komplexe Datensätze visualisieren – Aspose.Slides macht es einfach und effizient. Folgen Sie der folgenden Schritt-für-Schritt-Anleitung, um diese Lösung in Ihre .NET-Anwendung zu implementieren.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanweisungen:  
 Um mit Aspose.Slides für .NET zu beginnen, führen Sie die folgenden Schritte aus:  
@@ -46,11 +34,3 @@ Um mit Aspose.Slides für .NET zu beginnen, führen Sie die folgenden Schritte a
 [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/)
 
 Für Support und Fragen besuchen Sie die [Aspose.Slides Support-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

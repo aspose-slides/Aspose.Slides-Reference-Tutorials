@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οργανόγραμμα σε διαφάνειες Java
-
 
 ## Εισαγωγή στη δημιουργία οργανογράμματος σε Java Slides χρησιμοποιώντας Aspose.Slides
 
@@ -111,11 +104,3 @@ finally
 ### Είναι δυνατή η δημιουργία σύνθετων οργανωτικών δομών με πολλαπλά επίπεδα;
 
 Ναι, το Aspose.Slides σάς επιτρέπει να δημιουργείτε σύνθετες οργανωτικές δομές με πολλαπλά επίπεδα προσθέτοντας και τακτοποιώντας σχήματα μέσα στο οργανόγραμμα. Μπορείτε να ορίσετε ιεραρχικές σχέσεις μεταξύ σχημάτων για να αναπαραστήσετε την επιθυμητή δομή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

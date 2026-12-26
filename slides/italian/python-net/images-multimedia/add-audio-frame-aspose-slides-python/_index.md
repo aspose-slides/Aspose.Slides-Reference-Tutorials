@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere un fotogramma audio in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -144,11 +139,3 @@ A5: Sì, è possibile accedere alle proprietà della forma dopo averla aggiunta 
 - **Prova gratuita:** [Prova gratuita di Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose per le diapositive](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

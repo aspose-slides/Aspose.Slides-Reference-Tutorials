@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер-класс по конвертации PowerPoint в HTML со встроенными шрифтами с использованием Aspose.Slides для .NET
 
 ## Введение
@@ -168,11 +163,3 @@ Install-Package Aspose.Slides
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Трансформируйте свой опыт обмена презентациями с помощью Aspose.Slides .NET и предоставляйте единообразный, высококачественный контент на всех платформах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

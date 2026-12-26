@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod do SWF v Javě Slides
-
 
 ## Úvod do převodu prezentací PowerPoint do formátu SWF v Javě pomocí Aspose.Slides
 
@@ -132,11 +125,3 @@ Ano, Aspose.Slides podporuje různé výstupní formáty, včetně PDF, HTML, ob
 ### Jak mohu ošetřit chyby během konverze?
 
 Bloky try-catch můžete použít k ošetření výjimek, které mohou nastat během procesu převodu. Nezapomeňte si prostudovat dokumentaci k Aspose.Slides, kde najdete konkrétní doporučení pro ošetření chyb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

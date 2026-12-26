@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai định dạng văn bản bên trong hàng bảng PowerPoint bằng Aspose.Slides Python
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Hướng dẫn này cung cấp hướng dẫn từng bước về định dạng
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Nâng cao trình độ của bạn bằng những tài nguyên này và bắt đầu tạo ra những bài thuyết trình ấn tượng một cách dễ dàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

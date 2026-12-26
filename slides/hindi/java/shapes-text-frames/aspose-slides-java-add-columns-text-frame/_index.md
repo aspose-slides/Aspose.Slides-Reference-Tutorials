@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके टेक्स्ट फ़्रेम में कॉलम कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 प्रस्तुतियों की गतिशील दुनिया में, दक्षता और अनुकूलन को बढ़ाना महत्वपूर्ण है। PowerPoint में टेक्स्ट लेआउट को समायोजित करने से आपकी प्रस्तुति की प्रभावशीलता में काफी सुधार हो सकता है। यह मार्गदर्शिका आपको इसका उपयोग करने के बारे में बताएगी **जावा के लिए Aspose.Slides** प्रस्तुतिकरण स्लाइड के भीतर टेक्स्ट फ्रेम में कॉलम जोड़ना, जबकि प्रस्तुतिकरण ऑब्जेक्ट को हटाकर उचित संसाधन प्रबंधन सुनिश्चित करना।
@@ -176,11 +171,3 @@ Aspose.Slides को एकीकृत करने से अन्य प्�
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप Java के लिए Aspose.Slides का उपयोग करके अपने PowerPoint प्रस्तुतियों को बढ़ाने के लिए पूरी तरह तैयार हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

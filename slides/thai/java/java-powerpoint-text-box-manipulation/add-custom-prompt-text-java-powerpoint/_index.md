@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มข้อความแจ้งเตือนแบบกำหนดเองใน Java PowerPoint
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Aspose.Slides รองรับ PowerPoint เวอร์ชันต่าง
 คุณจะได้รับ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อประเมินคุณสมบัติครบถ้วนของ Aspose.Slides
 ### Aspose.Slides สำหรับ Java รองรับการเพิ่มแอนิเมชันแบบกำหนดเองลงในสไลด์หรือไม่
 ใช่ Aspose.Slides มี API สำหรับจัดการแอนิเมชั่นสไลด์ด้วยโปรแกรม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

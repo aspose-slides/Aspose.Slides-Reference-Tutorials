@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de pizza em slides Java
-
 
 ## Introdução à criação de um gráfico de pizza em slides Java usando Aspose.Slides
 
@@ -291,11 +284,3 @@ Sim, o Aspose.Slides para Java oferece suporte a vários tipos de gráficos, inc
 ### Como posso encontrar mais informações e exemplos para trabalhar com o Aspose.Slides para Java?
 
 Para obter mais informações, documentação detalhada e exemplos adicionais, você pode visitar o [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/). Ele fornece recursos abrangentes para ajudar você a usar a biblioteca de forma eficaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

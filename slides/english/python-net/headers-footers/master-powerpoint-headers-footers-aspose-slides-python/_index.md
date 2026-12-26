@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Header and Footer Management in PowerPoint with Aspose.Slides for Python
 
 In today's digital age, crafting professional presentations is crucial. Whether you're preparing a business pitch or delivering an educational lecture, polished slides with appropriate headers and footers are essential. This tutorial guides you through using Aspose.Slides for Python to manage headers and footers in PowerPoint notes slides efficiently.
@@ -185,11 +180,3 @@ Try implementing these header and footer management techniques in your next proj
 - **Documentation:** [Aspose.Slides Python API Reference](https://reference.aspose.com/slides/python-net/)
 - **Download Library:** [Aspose.Slides Downloads](https://releases.aspose.com/slides/python-net/)
 - **Purchase License:** [Buy Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

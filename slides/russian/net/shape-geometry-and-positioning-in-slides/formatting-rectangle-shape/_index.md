@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Улучшение презентаций — форматирование прямоугольных фигур с помощью Aspose.Slides
 
 ## Введение
@@ -84,11 +78,3 @@ pres.Save(dataDir + "RectShp2_out.pptx", SaveFormat.Pptx);
 Да, вы можете получить доступ к бесплатной пробной версии. [здесь](https://releases.aspose.com/).
 ### В5: Где я могу приобрести Aspose.Slides для .NET?
 Вы можете купить Aspose.Slides для .NET [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

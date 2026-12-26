@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 表格操作
 
 ## 介绍
@@ -68,11 +62,3 @@
 学习如何使用 Aspose.Slides for Java 格式化 PowerPoint 表格中的文本。本指南包含面向开发人员的代码示例，循序渐进。
 ### [使用 Java 在 PowerPoint 中创建标准表格](./create-standard-tables-powerpoint-java/)
 学习如何使用 Aspose.Slides 在 PowerPoint 中用 Java 创建标准表格。遵循我们详细的分步指南，获得无缝体验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

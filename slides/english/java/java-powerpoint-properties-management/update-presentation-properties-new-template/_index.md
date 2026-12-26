@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-properties-management/update-presentation-properties-new-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Presentation Properties with New Template
 
 ## Introduction
@@ -83,11 +77,3 @@ Indeed, Aspose.Slides offers enterprise-grade features and reliability, making i
 Certainly, Aspose.Slides offers extensive customization options for presentation properties, allowing you to tailor them to your specific requirements.
 ### Where can I find additional support and resources for Aspose.Slides?
 You can explore the Aspose.Slides documentation, join the community forums, or reach out to Aspose support for any assistance or inquiries.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

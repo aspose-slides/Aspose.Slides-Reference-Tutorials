@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak Otomatik Şekillerle PowerPoint Slaytları Oluşturun
 ## giriiş
 Programatik olarak dinamik sunumlar oluşturmak zamandan tasarruf sağlayabilir ve projeler arasında tutarlılığı artırabilir. İster raporları otomatikleştirin ister anında slayt desteleri oluşturun, Java'da slayt oluşturma konusunda uzmanlaşmak paha biçilmezdir. Bu kılavuz, dizinler oluşturma, PowerPoint sunumları oluşturma, Otomatik Şekiller ekleme, metni madde işaretleriyle biçimlendirme ve çalışmanızı Java için Aspose.Slides kullanarak kaydetme konusunda size yol gösterir.
@@ -147,11 +142,3 @@ Daha detaylı bilgi ve destek için:
 - **Ücretsiz Deneme ve Geçici Lisans:** [Aspose İndirmeleri](https://releases.aspose.com/slides/java/) & [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Sorularınızı Aspose Forum'da sorun](https://forum.aspose.com/c/slides/11)
 Bu teknikleri deneyin ve bunların projelerinize nasıl uyabileceğini keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

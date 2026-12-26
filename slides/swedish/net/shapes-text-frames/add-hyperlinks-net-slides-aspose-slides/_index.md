@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till hyperlänkar till text i .NET Slides med hjälp av Aspose.Slides för förbättrad interaktivitet
 
 ## Introduktion
@@ -153,11 +148,3 @@ A: Verifiera URL:en och se till att den är korrekt formaterad. Kontrollera nät
 - **Stöd:** [Gå med i Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Den här omfattande guiden säkerställer att du är väl rustad för att lägga till hyperlänkar effektivt, vilket gör dina presentationer mer dynamiska och fyndiga. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

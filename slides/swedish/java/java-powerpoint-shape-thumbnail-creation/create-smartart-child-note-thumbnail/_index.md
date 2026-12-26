@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa miniatyrbild av SmartArt-underanteckning
 
 ## Introduktion
@@ -78,11 +72,3 @@ Ja, Aspose.Slides är utformat för att hantera PowerPoint-automatiseringsuppgif
 Absolut! Aspose.Slides erbjuder omfattande stöd för att skapa och manipulera SmartArt-diagram av varierande komplexitet.
 ### Erbjuder Aspose.Slides teknisk support för utvecklare?
 Ja, Aspose.Slides erbjuder dedikerad teknisk support för utvecklare genom deras [forum](https://forum.aspose.com/c/slides/11) och andra kanaler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Pemformatan Catatan Bergaya dengan Aspose.Slides untuk .NET
-
 
 Dalam dunia presentasi, yang penting bukan hanya konten yang Anda sampaikan, tetapi juga cara Anda menyajikannya. Pemformatan catatan yang bergaya dapat membuat perbedaan yang signifikan dalam dampak presentasi Anda. Dengan Aspose.Slides for .NET, Anda dapat dengan mudah menyempurnakan presentasi PowerPoint Anda dengan menambahkan catatan bergaya dengan poin-poin dan simbol. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses penambahan pemformatan catatan bergaya ke slide PowerPoint Anda.
 
@@ -117,11 +110,3 @@ Ya, Anda dapat memperoleh lisensi sementara untuk tujuan pengujian dan evaluasi 
 
 ### Apakah ada forum komunitas atau dukungan yang tersedia untuk Aspose.Slides untuk .NET?
 Ya, Anda dapat mencari bantuan dan berpartisipasi dalam diskusi di forum komunitas Aspose.Slides untuk .NET [Di Sini](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

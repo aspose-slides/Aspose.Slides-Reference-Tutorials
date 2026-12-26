@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中建立雷達圖
-
 
 ## Java 投影片中雷達圖建立簡介
 
@@ -276,11 +269,3 @@ series.getFormat().getLine().getFillFormat().getSolidFillColor().setColor(Color.
 ### 如何將圖表儲存為不同的文件格式？
 
 您可以透過修改檔案副檔名來變更輸出格式 `outPath` 變數並使用適當的 `SaveFormat`。例如，要儲存為 PDF，請使用 `SaveFormat。Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie formas esboçadas no .NET com Aspose.Slides: um guia passo a passo
 
 ## Introdução
@@ -195,11 +190,3 @@ Pronto para começar a criar formas esboçadas exclusivas? Experimente implement
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Aproveitando esses recursos, você pode aprimorar ainda mais suas habilidades e explorar todo o potencial do Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

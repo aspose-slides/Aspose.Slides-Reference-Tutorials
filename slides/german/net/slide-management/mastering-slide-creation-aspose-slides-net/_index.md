@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienerstellung meistern: Text in .NET-Folien mit Aspose.Slides hinzufügen und anpassen
 
 ## Einführung
@@ -159,11 +154,3 @@ Erkunden Sie die Welt weiter, indem Sie mit verschiedenen Folienelementen wie Bi
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).
 - **Herunterladen:** Zugriff auf die neueste Version von [Seite „Veröffentlichungen“](https://releases.aspose.com/slides/net/).
 - **Kaufen & Testen:** Erfahren Sie mehr über Lizenzoptionen und kostenlose Testversionen auf der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

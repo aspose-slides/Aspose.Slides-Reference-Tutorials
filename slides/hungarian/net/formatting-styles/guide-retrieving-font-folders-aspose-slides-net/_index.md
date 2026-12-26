@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet betűtípus-mappákat lekérni az Aspose.Slides .NET-hez készült verziójában: Teljes körű útmutató
 
 ## Bevezetés
@@ -155,11 +150,3 @@ Miért ne próbálnád meg ezeket a megoldásokat megvalósítani a következő 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével most már képes leszel hatékonyan kezelni a betűtípus-könyvtárakat az Aspose.Slides for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

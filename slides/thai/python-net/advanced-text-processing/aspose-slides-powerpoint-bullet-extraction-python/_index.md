@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแยกรูปแบบการเติมหัวข้อย่อยใน PowerPoint ด้วย Aspose.Slides สำหรับนักพัฒนา Python
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ A4: แน่นอน Aspose.Slides อนุญาตให้ตั้งค�
 
 **คำถามที่ 5: จำนวนสไลด์ที่สามารถประมวลผลด้วยวิธีนี้มีจำกัดหรือไม่**
 A5: ขีดจำกัดในทางปฏิบัติจะขึ้นอยู่กับหน่วยความจำและประสิทธิภาพของระบบ โดยเฉพาะอย่างยิ่งสำหรับการนำเสนอขนาดใหญ่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

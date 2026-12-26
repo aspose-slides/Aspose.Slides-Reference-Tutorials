@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides Java för PowerPoint-presentationsmanipulation
 
 Upptäck kraften hos Aspose.Slides för Java för att automatisera och manipulera PowerPoint-presentationer. Den här omfattande handledningen guidar dig genom viktiga operationer som att ladda presentationer, komma åt bildformer och beräkna formars riktningar.
@@ -199,11 +194,3 @@ A5: Bearbeta en bild i taget och se till att resurser som filreferenser hanteras
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/)
 
 Ge dig ut på din resa mot att bemästra Aspose.Slides Java för effektiv PowerPoint-hantering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dokumenteigenschaftenverwaltung mit Aspose.Slides für Python meistern
 
 ## Einführung
@@ -161,11 +156,3 @@ A5: Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/slides/11) für g
 - **Temporäre Lizenz:** [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung von Aspose.Slides für Python und revolutionieren Sie die Art und Weise, wie Sie PowerPoint-Präsentationen handhaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

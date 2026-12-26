@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa rodin písem v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -74,11 +68,3 @@ Ano, Aspose.Slides vám umožňuje vkládat do prezentací vlastní písma, aby 
 Ano, Aspose.Slides poskytuje API pro vytváření, úpravy a manipulaci s prezentacemi v PowerPointu výhradně prostřednictvím kódu.
 ### Je k dispozici zkušební verze Aspose.Slides pro Javu?
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides pro Javu z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

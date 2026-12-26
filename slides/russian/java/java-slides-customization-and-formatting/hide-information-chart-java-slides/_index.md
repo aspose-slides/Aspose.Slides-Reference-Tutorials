@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть информацию из диаграммы в Java Slides
-
 
 ## Введение в скрытие информации из диаграммы в Java Slides
 
@@ -180,11 +173,3 @@ finally
 ### Как программно изменить заголовок диаграммы и подписи осей?
 
 Вы можете задать заголовок и метки диаграммы и осей, открыв их соответствующие свойства и задав нужный текст и форматирование.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

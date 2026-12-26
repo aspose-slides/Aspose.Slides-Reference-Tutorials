@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia slajdów w .NET przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -250,11 +245,3 @@ Gotowy do zastosowania tych technik w swoich projektach? Zanurz się w dalszej d
 
 3. **Czy istnieje wsparcie dla innych języków programowania poza C#?**  
    Choć Aspose.Slides został zaprojektowany przede wszystkim do użytku w języku C#, można go zintegrować z projektami korzystającymi z innych obsługiwanych języków, np. VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

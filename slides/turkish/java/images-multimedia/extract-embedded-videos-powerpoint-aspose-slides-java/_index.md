@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Sunumlarından Gömülü Videoları Çıkarın
 
 ## giriiş
@@ -173,11 +168,3 @@ Slaytları programlı olarak ekleme veya değiştirme gibi sunum görevlerini da
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuz, Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki gömülü video içeriğini verimli bir şekilde yönetmeniz için gereken bilgiyle sizi donatır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

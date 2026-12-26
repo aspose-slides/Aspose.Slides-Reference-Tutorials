@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى خصائص مستند العرض التقديمي وتعديلها باستخدام Aspose.Slides لـ Java
 
 أهلاً بكم في هذا الدليل المفصل حول استخدام Aspose.Slides لجافا لإدارة خصائص المستندات في العروض التقديمية بفعالية. صُمم هذا البرنامج التعليمي للمطورين ذوي الخبرة والمبتدئين على حد سواء، حيث يوفر المهارات اللازمة للاستفادة من Aspose.Slides في مشاريعكم.
@@ -179,11 +174,3 @@ documentProperties.setLinksUpToDate(صحيح)؛
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، ستكون جاهزًا تمامًا للتعامل مع خصائص المستندات في العروض التقديمية باستخدام Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

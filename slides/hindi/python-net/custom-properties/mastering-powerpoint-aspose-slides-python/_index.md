@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके PowerPoint फ़ाइलों में कस्टम गुण कैसे जोड़ें
 ## परिचय
 ऐसे पावरपॉइंट प्रस्तुतियों का प्रबंधन करना चुनौतीपूर्ण हो सकता है, जिनमें विस्तृत, अनुकूलित मेटाडेटा की आवश्यकता होती है - जैसे कि लेखकीय विवरण या संस्करण ट्रैकिंग। **पायथन के लिए Aspose.Slides** यह आपकी PowerPoint फ़ाइलों में कस्टम दस्तावेज़ गुणों को सहजता से जोड़ने की अनुमति देकर इसे सरल बनाता है। इस शक्तिशाली लाइब्रेरी का लाभ उठाकर, आप आसानी से प्रेजेंटेशन प्रबंधन कार्यों को स्वचालित और अनुकूलित कर सकते हैं।
@@ -122,11 +117,3 @@ Aspose.Slides के साथ काम करते समय, इन सु�
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

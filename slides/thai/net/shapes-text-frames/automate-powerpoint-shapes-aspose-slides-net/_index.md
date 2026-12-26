@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างรูปร่าง PowerPoint อัตโนมัติด้วย Aspose.Slides สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // ตัวอย่าง: Console.WriteLine("\ ประเภทสำหรับจุด {0} คือ \"{1}\"\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 차트 시리즈 겹침 설정
-
 
 ## Java 슬라이드에서 차트 시리즈 오버랩 설정 소개
 
@@ -118,11 +111,3 @@ Aspose.Slides for Java는 차트에 대한 다양한 사용자 지정 옵션을 
 ### Java용 Aspose.Slides에 대한 더 많은 리소스와 예제는 어디에서 찾을 수 있나요?
 
 포괄적인 설명서와 예제를 보려면 Aspose.Slides for Java 참조 페이지를 방문하세요. [Java용 Aspose.Slides API 참조](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

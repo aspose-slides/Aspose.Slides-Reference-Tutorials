@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiza encabezados y pies de página de PowerPoint con Aspose.Slides para .NET
 ## Administración de encabezados, pies de página, números de diapositiva y marcadores de fecha y hora en diapositivas de PowerPoint con Aspose.Slides para .NET
 ### Introducción
@@ -129,11 +124,3 @@ Ya aprendió a automatizar la gestión de encabezados, pies de página, números
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/slides/net/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

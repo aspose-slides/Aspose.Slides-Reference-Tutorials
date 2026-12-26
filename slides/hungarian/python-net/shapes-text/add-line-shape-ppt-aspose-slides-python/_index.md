@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk vonalat PowerPoint diákhoz az Aspose.Slides for Python használatával
 
 ### Bevezetés
@@ -149,11 +144,3 @@ Készen állsz egy lépéssel továbbmenni? Próbáld ki ezeket a technikákat a
 - **Támogatási fórum**https://forum.aspose.com/c/slides/11
 
 Az Aspose.Slides Pythonhoz való felhasználásával hatékonyan automatizálhatod és fejlesztheted PowerPoint prezentációidat. Kezdd el beépíteni ezeket a technikákat a munkafolyamatodba még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

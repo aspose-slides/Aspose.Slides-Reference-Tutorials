@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโคลนสไลด์ใน PowerPoint โดยใช้ Aspose.Slides .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ using Aspose.Slides;
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณมีความรู้และเครื่องมือในการโคลนสไลด์ภายในงานนำเสนอได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET ช่วยเพิ่มประสิทธิภาพการทำงานและคุณภาพการนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

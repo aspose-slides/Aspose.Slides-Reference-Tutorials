@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में सरल स्लाइड ट्रांज़िशन कैसे लागू करें
 
 ## परिचय
@@ -140,11 +135,3 @@ Aspose.Slides को Microsoft PowerPoint के अधिकांश आधु
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 यह व्यापक गाइड आपको Aspose.Slides for Python के साथ आरंभ करने और बेहतरीन प्रस्तुतियाँ बनाने के लिए आवश्यक सभी जानकारी प्रदान करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

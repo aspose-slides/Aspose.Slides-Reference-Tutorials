@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 사용자 정의 크기로 변환
-
 
 ## Java Slides에서 사용자 정의 크기로 변환하는 방법 소개
 
@@ -145,11 +138,3 @@ TIFF 이미지의 노트 위치는 다음을 사용하여 구성할 수 있습�
 ### Java용 Aspose.Slides에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 Aspose.Slides for Java에 대한 자세한 설명서와 추가 정보는 다음 설명서를 참조하세요. [Java용 Aspose.Slides API 참조](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

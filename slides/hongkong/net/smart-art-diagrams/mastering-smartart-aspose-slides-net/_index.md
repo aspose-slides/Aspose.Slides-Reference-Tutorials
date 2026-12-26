@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 SmartArt 建立和佈局更改
 
 無論您是在推銷商業理念還是舉辦技術研討會，創建具有視覺吸引力的簡報對於有效溝通都至關重要。增強投影片效果的有效方法是加入 SmartArt 圖形 - PowerPoint 中的一項功能，可讓您輕鬆新增具有專業外觀的圖表。但是，如果您想進一步自訂這些圖形怎麼辦？本教學課程探討如何使用 Aspose.Slides .NET（一個以程式設計方式操作簡報檔案的進階函式庫）建立和修改 SmartArt 版面配置。
@@ -149,11 +144,3 @@ smart.Layout = SmartArtLayoutType.BasicProcess;
 - 「購買」：https://purchase.aspose.com/buy
 - **免費試用**：https://releases.aspose.com/slides/net/
 - **臨時執照**：https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

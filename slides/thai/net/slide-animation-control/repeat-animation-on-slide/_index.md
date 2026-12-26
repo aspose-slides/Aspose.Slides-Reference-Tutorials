@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้การสร้างภาพเคลื่อนไหว PowerPoint ด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -74,11 +68,3 @@ Aspose.Slides รองรับ PowerPoint เวอร์ชันต่าง
 เยี่ยม [ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อสอบถามข้อมูลในการขอใบอนุญาตชั่วคราว
 ### ต้องการความช่วยเหลือหรือมีคำถามเพิ่มเติมหรือไม่?
 มีส่วนร่วมกับชุมชน Aspose.Slides บน [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

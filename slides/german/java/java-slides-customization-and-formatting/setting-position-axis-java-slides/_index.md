@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der Positionsachse in Java-Folien
-
 
 ## Einführung in das Einstellen der Positionsachse in Aspose.Slides für Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Das war's für dieses Tutorial. Sie haben gelernt, wie Sie die Positionsachse in einem Diagramm mit Aspose.Slides für Java festlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

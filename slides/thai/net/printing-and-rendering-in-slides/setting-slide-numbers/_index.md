@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าหมายเลขสไลด์สำหรับการนำเสนอโดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -71,11 +65,3 @@ Aspose.Slides สำหรับ .NET ช่วยให้คุณสามา
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนตามชุมชนหรือสำรวจตัวเลือกการสนับสนุนระดับพรีเมียม
 ### ฉันสามารถทดลองใช้ Aspose.Slides ก่อนซื้อได้หรือไม่?
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

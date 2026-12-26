@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 存取 Java Slides 中的佈局格式
-
 
 ## Java Slides 中的 Access 版面配置格式簡介
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // 存取佈局投影片上�
 ```
 
 然後您可以使用 `IFillFormat` 和 `ILineFormat` 使用前面答案中所示的方法來修改形狀的填滿和線條格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

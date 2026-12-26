@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten von Absatzbildaufzählungszeichen in Java PowerPoint
 
 ## Einführung
@@ -112,11 +106,3 @@ Aspose.Slides für Java erfordert eine Lizenz für die volle Funktionalität. Si
 Ja, Sie können einer einzelnen AutoForm mehrere Absätze mit unterschiedlichen Aufzählungszeichenstilen hinzufügen, indem Sie jeden Absatz einzeln erstellen und konfigurieren.
 ### Wo finde ich weitere Beispiele und Unterstützung?
 Weitere Beispiele finden Sie im [Dokumentation](https://reference.aspose.com/slides/java/) und erhalten Sie Unterstützung von der Aspose-Community auf der [Foren](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

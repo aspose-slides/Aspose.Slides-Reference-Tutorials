@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabellen- und Textformatierung in PowerPoint mit Aspose.Slides für Python meistern
 
 ## Einführung
@@ -240,11 +235,3 @@ Zu den nächsten Schritten gehört das Experimentieren mit verschiedenen Tabelle
 
 2. **Kann ich Text innerhalb von Formen formatieren?**
    - Ja, Sie können Text in verschiedenen Formen hinzufügen und gestalten, um wichtige Punkte hervorzuheben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как преобразовать PPT в HTML со встроенными шрифтами с помощью Aspose.Slides для Java
 
 ## Введение
@@ -182,11 +177,3 @@ pres.save(outputDir, SaveFormat.Html, htmlOptionsEmbed);
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/java/).
 - **Покупка и пробная версия**: Получите доступ к возможностям покупки и начните бесплатную пробную версию по адресу [Покупка Aspose](https://purchase.aspose.com/buy) и [Бесплатная пробная версия](https://releases.aspose.com/slides/java/).
 - **Форум поддержки**: Присоединяйтесь к сообществу Aspose для вопросов и поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

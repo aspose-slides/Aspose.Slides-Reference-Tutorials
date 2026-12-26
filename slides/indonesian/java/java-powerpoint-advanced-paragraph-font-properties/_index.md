@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Paragraf dan Font Lanjutan PowerPoint Java
 
 ## Perkenalan
@@ -43,11 +37,3 @@ Pelajari cara menambahkan poin gambar kustom ke slide PowerPoint menggunakan Asp
 Pelajari cara membuat persegi panjang di PowerPoint menggunakan Aspose.Slides untuk Java dengan tutorial terperinci dan langkah demi langkah ini. Sempurna untuk pengembang Java.
 ### [Render dengan Font Fallback di Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Pelajari cara merender teks dengan font fallback dalam presentasi PowerPoint Java menggunakan Aspose.Slides. Ikuti panduan langkah demi langkah ini untuk implementasi yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

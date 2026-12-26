@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une image vidéo dans PowerPoint
 
 ## Introduction
@@ -68,11 +62,3 @@ Vous pouvez personnaliser les dimensions et les coordonnées de l'image vidéo e
 Oui, vous pouvez définir le mode de lecture et le volume de l'image vidéo selon vos préférences.
 ### Où puis-je trouver plus d'assistance et de ressources pour Aspose.Slides ?
 Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide, de la documentation et du soutien communautaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

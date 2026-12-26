@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides untuk Python: Menambahkan Garis Tren ke Bagan dalam Presentasi
 
 ## Perkenalan
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Kesimpulan
 
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Slides untuk Python guna membuat dan menyesuaikan garis tren dalam bagan dalam presentasi. Teknik-teknik ini dapat secara signifikan meningkatkan daya tarik visual dan kedalaman analitis slide berbasis data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

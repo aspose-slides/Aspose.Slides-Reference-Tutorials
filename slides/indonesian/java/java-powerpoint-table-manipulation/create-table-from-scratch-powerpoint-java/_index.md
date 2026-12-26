@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tabel dari Awal di PowerPoint dengan Java
 
 ## Perkenalan
@@ -94,11 +88,3 @@ Anda dapat meminta lisensi sementara dari [lokasi](https://purchase.aspose.com/t
 Aspose.Slides kompatibel dengan Java SE 6 dan di atasnya.
 ### Di mana saya dapat menemukan dokumentasi Aspose.Slides?
 Dokumentasinya tersedia [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

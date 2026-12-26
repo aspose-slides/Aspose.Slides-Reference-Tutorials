@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przejść slajdów w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -140,11 +135,3 @@ Nauczyłeś się, jak stosować dynamiczne przejścia slajdów za pomocą Aspose
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ulepsz swoje prezentacje dzięki Aspose.Slides dla języka Python i przenieś swoje prezentacje na wyższy poziom już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

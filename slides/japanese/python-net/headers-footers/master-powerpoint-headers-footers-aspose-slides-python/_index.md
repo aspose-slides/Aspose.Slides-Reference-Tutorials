@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint のヘッダーとフッターの管理をマスターする
 
 今日のデジタル時代において、プロフェッショナルなプレゼンテーションを作成することは非常に重要です。ビジネスプレゼンテーションの準備でも、教育講演でも、適切なヘッダーとフッターを備えた洗練されたスライドは不可欠です。このチュートリアルでは、Aspose.Slides for Python を使用して、PowerPoint ノートのスライドのヘッダーとフッターを効率的に管理する方法を説明します。
@@ -180,11 +175,3 @@ Aspose.Slides for Python を活用して、PowerPoint プレゼンテーショ�
 - **ドキュメント:** [Aspose.Slides Python API リファレンス](https://reference.aspose.com/slides/python-net/)
 - **ライブラリをダウンロード:** [Aspose.Slides のダウンロード](https://releases.aspose.com/slides/python-net/)
 - **ライセンスを購入:** [Aspose.Slides を購入](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

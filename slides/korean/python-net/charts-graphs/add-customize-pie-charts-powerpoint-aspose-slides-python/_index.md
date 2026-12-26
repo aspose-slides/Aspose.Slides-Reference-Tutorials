@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에 원형 차트를 추가하고 사용자 지정하는 방법
 
 ## 소개
@@ -207,11 +202,3 @@ Aspose.Slides와 Python을 사용할 때:
 - "Python용 Aspose.Slides"
 - "파워포인트 원형 차트"
 - "Python을 사용하여 PowerPoint 차트를 자동화합니다"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

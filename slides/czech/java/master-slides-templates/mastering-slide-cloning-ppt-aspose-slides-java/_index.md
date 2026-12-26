@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí klonování snímků v prezentacích PowerPointu s Aspose.Slides pro Javu
 
 Chcete zefektivnit duplikování snímků ve vašich prezentacích v PowerPointu? Tato příručka představuje výkonné řešení využívající Aspose.Slides pro Javu, které vám umožňuje programově klonovat snímky a šetřit čas. Zjistěte, jak tento proces efektivně automatizovat.
@@ -128,11 +123,3 @@ tomto tutoriálu jste se naučili, jak klonovat snímky v prezentaci PowerPoint 
 - Bezplatná zkušební verze: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/slides/java/)
 - Dočasná licence: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

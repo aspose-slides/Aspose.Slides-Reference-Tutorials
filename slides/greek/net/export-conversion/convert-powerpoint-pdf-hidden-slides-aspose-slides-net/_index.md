@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PowerPoint σε PDF συμπεριλαμβανομένων κρυφών διαφανειών με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ presentation.Save(outputDir + "PDFWithHiddenSlides_out.pdf", Aspose.Slides.Expor
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Δοκιμάστε να εφαρμόσετε αυτήν τη λύση σήμερα και βελτιστοποιήστε τη διαδικασία διαχείρισης των παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

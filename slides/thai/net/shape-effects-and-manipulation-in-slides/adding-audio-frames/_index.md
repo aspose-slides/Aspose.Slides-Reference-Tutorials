@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเฟรมเสียงลงในสไลด์การนำเสนอโดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -71,11 +65,3 @@ Aspose.Slides สำหรับ .NET รองรับรูปแบบเส
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อแสวงหาความช่วยเหลือและมีส่วนร่วมกับชุมชน
 ### ฉันจะซื้อ Aspose.Slides สำหรับ .NET ได้อย่างไร?
 คุณสามารถซื้อห้องสมุดได้จาก [ร้านอาสโพเซ่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

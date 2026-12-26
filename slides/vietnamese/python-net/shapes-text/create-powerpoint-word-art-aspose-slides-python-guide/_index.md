@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Word Art PowerPoint tuyệt đẹp với Aspose.Slides cho Python: Hướng dẫn từng bước
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình hấp dẫn về mặt hình ảnh là rất quan trọng để nổi bật. Cho dù bạn là chuyên gia kinh doanh, nhà giáo dục hay người đam mê sáng tạo, việc thành thạo thiết kế bài thuyết trình có thể nâng cao thông điệp của bạn. Hướng dẫn này chỉ cách tạo nghệ thuật chữ PowerPoint năng động và phong cách bằng Aspose.Slides for Python, tận dụng thư viện mạnh mẽ này để thêm các hiệu ứng văn bản hấp dẫn.
@@ -202,11 +197,3 @@ A: Có, bạn có thể cấu hình hiệu ứng 3D cho từng phần văn bản
 
 **H: Có thể thay đổi màu sắc của hiệu ứng bóng đổ không?**
 A: Hoàn toàn đúng! Tùy chỉnh màu của bóng đổ bằng cách sử dụng `shadow_color.color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

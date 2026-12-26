@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Slide ke Lokasi Tepat di Presentasi Berbeda
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -102,11 +95,3 @@ Ya, Aspose.Slides memungkinkan Anda memanipulasi konten slide secara terprogram,
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh untuk Aspose.Slides?
 
 Anda dapat menemukan dokumentasi dan contoh lengkap untuk Aspose.Slides for .NET dalam dokumentasi: [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

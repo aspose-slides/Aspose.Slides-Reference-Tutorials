@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anime séries de gráficos com Aspose.Slides para .NET
-
 
 Quer dar um toque especial às suas apresentações com gráficos animados? O Aspose.Slides para .NET está aqui para dar vida aos seus gráficos. Neste guia passo a passo, mostraremos como animar séries em um gráfico usando o Aspose.Slides para .NET. Mas antes de começarmos, vamos abordar os pré-requisitos.
 
@@ -31,7 +24,6 @@ Certifique-se de ter a biblioteca Aspose.Slides para .NET instalada. Se ainda n�
 Prepare uma apresentação do PowerPoint (PPTX) com um gráfico existente que você deseja animar.
 
 Agora que cobrimos os pré-requisitos, vamos dividir o processo em uma série de etapas para animar a série de gráficos.
-
 
 ## Etapa 1: Importar os namespaces necessários
 
@@ -117,11 +109,3 @@ Sim, você pode experimentar a biblioteca com uma avaliação gratuita do [Site 
 
 ### Onde posso comprar uma licença para o Aspose.Slides para .NET?
 Você pode adquirir uma licença para Aspose.Slides para .NET na página de compra [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

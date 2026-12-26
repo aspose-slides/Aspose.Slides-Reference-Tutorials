@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizace prezentací v PowerPointu: Komprese vložených písem pomocí Aspose.Slides pro .NET
 ## Průvodce optimalizací výkonu
 **URL**optimalizovat-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Jste připraveni na další optimalizaci? Experimentujte s různými prezentacem
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vyzkoušejte Aspose.Slides pro .NET a zefektivnite své pracovní postupy při prezentacích. Podělte se o své úspěšné příběhy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

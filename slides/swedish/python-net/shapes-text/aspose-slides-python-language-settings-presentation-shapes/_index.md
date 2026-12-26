@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in språk i PowerPoint-former med hjälp av Aspose.Slides Python
 ## Introduktion
 Är du trött på att manuellt justera språkinställningar för text i PowerPoint-former? Oavsett om du arbetar med internationella presentationer eller behöver konsekvent stavningskontroll på olika språk kan automatisering av denna process spara tid och förbättra noggrannheten. Den här omfattande guiden visar dig hur du ställer in presentationsspråk och formar text med Aspose.Slides Python, ett kraftfullt bibliotek som förenklar programmatisk hantering av PowerPoint-filer.
@@ -137,11 +132,3 @@ A5: Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net
 - **Köp & Gratis provperiod:** Överväg en prenumeration för full åtkomst eller börja med en gratis provperiod från [Aspose-köp](https://purchase.aspose.com/buy).
 - **Tillfällig licens:** Skaffa en tillfällig licens via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Delta i diskussioner och sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

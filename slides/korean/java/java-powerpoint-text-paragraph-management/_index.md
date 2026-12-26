@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 텍스트 및 단락 관리
 
 ## 소개
@@ -63,11 +57,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 단락 글머�
 Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 단락 들여쓰기를 프로그래밍 방식으로 설정하는 방법을 알아보세요. 프레젠테이션 서식을 손쉽게 개선해 보세요.
 ### [Java를 사용하여 PowerPoint에서 문단 정렬](./align-paragraphs-powerpoint-java/)
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 단락을 정렬하는 방법을 알아보세요. 정확한 서식을 위한 단계별 가이드를 따르세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

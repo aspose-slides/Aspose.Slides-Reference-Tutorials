@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak Sunumlardan Metin Çıkarma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -197,11 +192,3 @@ A5: Bu mod, çıkarılan metnin düzenini koruyup korumayacağını belirler (`A
 - **İndirmek**: [Java Sürümleri için Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisans Satın Al**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Denemeye Başlayın](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

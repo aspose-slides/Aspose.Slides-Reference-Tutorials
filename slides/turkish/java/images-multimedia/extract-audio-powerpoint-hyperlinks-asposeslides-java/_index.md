@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Köprülerinden Ses Nasıl Çıkarılır
 
 ## giriiş
@@ -164,11 +159,3 @@ Bu çözümü denemekten ve ihtiyaçlarınıza göre uyarlamaktan çekinmeyin!
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java ile yolculuğunuza başlayın ve PowerPoint sunumlarını programlı bir şekilde yönetmenin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

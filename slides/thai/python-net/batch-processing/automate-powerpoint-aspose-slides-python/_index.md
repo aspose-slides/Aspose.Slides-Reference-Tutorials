@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างงานนำเสนอ PowerPoint อัตโนมัติโดยใช้ Aspose.Slides Python: คู่มือการประมวลผลแบบแบตช์
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ A5: ต้องมีใบอนุญาตที่ถูกต้องเ�
 - **ทดลองใช้งานฟรี**:ทดลองใช้คุณสมบัติฟรีโดยใช้เวอร์ชันทดลองใช้งานบน [หน้าการเปิดตัวของ Aspose](https://releases-aspose.com/slides/python-net/).
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:รับความช่วยเหลือจากชุมชนในฟอรัมสนับสนุนของ Aspose ได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

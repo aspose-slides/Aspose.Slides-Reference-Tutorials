@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair uma miniatura de slide do PowerPoint usando Java e Aspose.Slides
 
 ## Introdução
@@ -168,11 +163,3 @@ R4: O Aspose.Slides funciona principalmente com formatos de slides como PPTX. Pa
 
 **Q5: E se eu encontrar um `MemoryLeakException` ao processar arquivos grandes?**
 R5: Certifique-se de que você está descartando todos os recursos corretamente e considere aumentar o tamanho do heap alocado para sua JVM.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

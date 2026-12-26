@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint mesterséges intelligenciával vezérelt generálási oktatóanyagok Aspose.Slides Pythonhoz
 
 Fedezd fel a legmodernebb prezentációautomatizálást az Aspose.Slides mesterséges intelligencia integrációs oktatóanyagaival Pythonban. Ezek a haladó útmutatók bemutatják, hogyan valósíthatsz meg gépi tanuláson alapuló tartalomgenerálást, intelligens elrendezés-optimalizálást, automatizált tervezési javaslatokat és tartalom-összefoglalót. Minden oktatóanyag részletes Python kódpéldákat tartalmaz, amelyek bemutatják, hogyan kapcsolhatod össze az Aspose.Slides-t modern mesterséges intelligencia szolgáltatásokkal és könyvtárakkal, segítve a következő generációs prezentációs eszközök létrehozását, amelyek mesterséges intelligenciát használnak a tartalomminőség és a gyártási hatékonyság javítása érdekében.
@@ -26,11 +21,3 @@ Ismerd meg, hogyan automatizálhatsz PowerPoint prezentációkat az Aspose.Slide
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

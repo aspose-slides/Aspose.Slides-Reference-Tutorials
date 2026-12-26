@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Tata Letak Akses di Java Slides
-
 
 ## Pengenalan Format Tata Letak Access di Slide Java
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Akses bentuk pertama pada
 ```
 
 Anda kemudian dapat menggunakan `IFillFormat` Dan `ILineFormat` metode seperti yang ditunjukkan pada jawaban sebelumnya untuk memodifikasi format isian dan garis bentuk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides의 계량형 라이선스
-
 
 ## Aspose.Slides for Java의 계량형 라이선스 소개
 
@@ -115,12 +108,3 @@ Aspose에서 계량형 라이선스 키를 받으실 수 있습니다. 자세한
 ### 미터링 라이선스를 받으려면 인터넷 연결이 필요합니까?
 
 네, 미터링된 라이선스를 설정하고 검증하려면 인터넷 연결이 필요합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

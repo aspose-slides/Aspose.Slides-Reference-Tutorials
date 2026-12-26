@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera presentation till lösenordsskyddad PDF i Java Slides
-
 
 ## Introduktion till att konvertera presentationer till lösenordsskyddade PDF-filer i Java Slides
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Grattis! Du har konverterat en presentation till en lösenordsskyddad PDF med hjälp av Aspose.Slides för Java.
-
 
 ## Komplett källkod för att konvertera presentationer till lösenordsskyddade PDF-filer i Java Slides
 
@@ -154,11 +146,3 @@ Ja, du kan automatisera processen att konvertera flera presentationer till löse
 ### Är Aspose.Slides för Java lämpligt för kommersiellt bruk?
 
 Ja, Aspose.Slides för Java är lämpligt för kommersiellt bruk. Det erbjuder en rad funktioner för att arbeta med PowerPoint-presentationer i Java-applikationer och används flitigt inom branschen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

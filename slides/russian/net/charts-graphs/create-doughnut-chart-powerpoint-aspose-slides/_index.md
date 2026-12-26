@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать кольцевую диаграмму в PowerPoint с помощью Aspose.Slides для .NET
 Создание визуально привлекательных диаграмм необходимо для эффективной презентации данных. Кольцевые диаграммы идеально подходят для иллюстрации частей целого, что делает их идеальными для визуализации данных на основе процентов. Это руководство проведет вас через создание динамической кольцевой диаграммы в PowerPoint с использованием мощной библиотеки Aspose.Slides для .NET.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Заключение
 Следуя этому руководству, вы узнали, как создать динамическую кольцевую диаграмму в PowerPoint с помощью Aspose.Slides для .NET. Эта мощная библиотека обеспечивает обширную настройку, позволяя вам точно адаптировать ваши диаграммы к потребностям вашей презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

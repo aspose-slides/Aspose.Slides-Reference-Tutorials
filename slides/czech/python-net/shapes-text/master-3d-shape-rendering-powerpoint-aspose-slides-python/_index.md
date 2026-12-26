@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí 3D vykreslování tvarů v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -171,11 +166,3 @@ Dalšími kroky by mohlo být prozkoumání pokročilejších funkcí Aspose.Sli
 - [Informace o bezplatné zkušební verzi a licencování](https://releases.aspose.com/slides/python-net/)
 
 Doufáme, že vám tento průvodce pomůže využít sílu 3D tvarů ve vašich prezentacích. Přejeme vám příjemné prezentování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

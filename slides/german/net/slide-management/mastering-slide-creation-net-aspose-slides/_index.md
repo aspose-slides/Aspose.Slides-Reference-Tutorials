@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienerstellung in .NET mit Aspose.Slides meistern
 
 ## Einführung
@@ -250,11 +245,3 @@ Sind Sie bereit, diese Techniken in Ihren Projekten anzuwenden? Lesen Sie weiter
 
 3. **Gibt es Unterstützung für andere Programmiersprachen außer C#?**  
    Obwohl Aspose.Slides in erster Linie für die Verwendung mit C# konzipiert ist, kann es in Projekte integriert werden, die andere unterstützte Sprachen wie VB.NET verwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

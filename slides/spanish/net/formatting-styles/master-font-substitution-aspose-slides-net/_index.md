@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la sustitución de fuentes en presentaciones con Aspose.Slides .NET
 
 ## Introducción
@@ -155,11 +150,3 @@ Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) p
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate hoy mismo en tu viaje para dominar Aspose.Slides y revoluciona tu forma de manejar presentaciones en distintas plataformas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

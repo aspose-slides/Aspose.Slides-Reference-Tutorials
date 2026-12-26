@@ -56,11 +56,6 @@ url: /id/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Diagram PowerPoint Java: Simpan Presentasi dengan Diagram Menggunakan Aspose.Slides
 
 ## Pendahuluan
@@ -182,11 +177,3 @@ Anda kini memiliki peta jalan lengkap dan siap produksi untuk proyek **create Po
 - [Cara membuat diagram PowerPoint dengan Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Buat diagram di Java dengan Aspose.Slides – Tambah & Validasi Diagram](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Buat Diagram Dinamis dalam Presentasi Java: Menautkan ke Workbook Eksternal dengan Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

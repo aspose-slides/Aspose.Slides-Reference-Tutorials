@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Связывание видео с помощью элемента управления ActiveX в PowerPoint
 
 Связывание видео с помощью элемента управления ActiveX в презентации с использованием Aspose.Slides для .NET
@@ -88,11 +82,3 @@ presentation.Save(outputPresentationPath, SaveFormat.Pptx);
 Следуя шагам, описанным в этом руководстве, вы можете легко связать видео через элемент управления ActiveX в презентации с помощью Aspose.Slides for .NET. Эта функция позволяет вам создавать увлекательные и интерактивные презентации, которые легко включают мультимедийный контент.
 
 Для получения более подробной информации и дополнительных опций вы можете обратиться к [Документация Aspose.Slides для .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides Java 创建演示文稿：添加形状和管理目录
 
 欢迎阅读 Aspose.Slides for Java 的全面指南！如果您在以编程方式创建演示文稿或高效管理目录方面遇到困难，本教程将向您展示如何在幻灯片中添加椭圆等形状，同时确保目录的无缝处理。学完本指南后，您将能够熟练使用 Aspose.Slides Java 来增强演示文稿创建工作流程。
@@ -214,11 +209,3 @@ public class AddEllipseShape {
 在本教程中，您掌握了如何使用 Aspose.Slides for Java 创建不存在的目录，以及如何在演示文稿幻灯片中添加椭圆形状。这些技能可以显著提升您的演示文稿自动化和管理能力。 
 
 下一步？尝试将这些功能集成到更大的项目中，或者探索 Aspose.Slides for Java 的更多高级功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

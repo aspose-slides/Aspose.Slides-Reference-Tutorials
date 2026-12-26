@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างรูปดาวแบบกำหนดเองใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 ## การแนะนำ
 การสร้างงานนำเสนอ PowerPoint ที่น่าสนใจมักเกี่ยวข้องกับรูปทรงที่กำหนดเองซึ่งดึงดูดความสนใจและถ่ายทอดข้อความของคุณได้อย่างมีประสิทธิภาพ หากคุณต้องการรวมเส้นทางรูปดาวที่ไม่ซ้ำใครลงในสไลด์ของคุณโดยใช้ Java บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการโดยใช้ไลบรารี Aspose.Slides ที่ทรงพลัง
@@ -164,11 +159,3 @@ A3: วนซ้ำผ่านสไลด์โดยใช้ `pres.getSlides
 
 **คำถามที่ 4: ฉันจะเปลี่ยนสีของรูปดาวได้อย่างไร**
 A4: ใช้การตั้งค่ารูปแบบการเติมของ Aspose.Slides เพื่อปรับแต่งสีและสไตล์หลังจากสร้างรูปร่างแล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

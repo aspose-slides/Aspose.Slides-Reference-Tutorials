@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać hiperłącza do kształtów w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -205,11 +200,3 @@ Nauczyłeś się, jak dodawać hiperłącza do kształtów w programie PowerPoin
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten samouczek był pomocny. Miłego kodowania i prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

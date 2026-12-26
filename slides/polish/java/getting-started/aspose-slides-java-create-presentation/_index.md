@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrz tworzenia prezentacji w Javie: samouczek Aspose.Slides dotyczący dodawania i dostosowywania slajdów
 
 Tworzenie profesjonalnych prezentacji może być trudne, ale z odpowiednimi narzędziami, takimi jak Aspose.Slides for Java, staje się bezproblemowe. Ten przewodnik obejmuje dodawanie slajdów, dostosowywanie tła, wstawianie pól tekstowych, stosowanie ramek powiększania i efektywne zapisywanie pracy.
@@ -235,11 +230,3 @@ Aspose.Slides dla Java jest wszechstronny i można go używać w różnych scena
 
 ## Wniosek
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie używać Aspose.Slides for Java, aby usprawnić tworzenie prezentacji. Niezależnie od tego, czy dodajesz slajdy, dostosowujesz układy, czy integrujesz je z większymi systemami, te techniki zwiększają produktywność i zapewniają profesjonalne rezultaty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

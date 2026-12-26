@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل عرض تقديمي بتنسيق HTML مع الصور المضمنة
-
 
 في عالمنا الرقمي اليوم، تزداد أهمية تحويل عروض PowerPoint التقديمية إلى HTML. سواءً كان ذلك لمشاركة المحتوى عبر الإنترنت أو لإنشاء عروض تقديمية على الويب، تُعدّ إمكانية تحويل ملفات PowerPoint إلى HTML ميزة قيّمة. تُعدّ Aspose.Slides for .NET مكتبة فعّالة تُمكّنك من إجراء هذه التحويلات بسلاسة. في هذا الدليل المُفصّل، سنشرح لك عملية تحويل عرض تقديمي بتنسيق HTML مع صور مُضمّنة باستخدام Aspose.Slides for .NET.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET هي مكتبة تجارية، ولكن يمكنك الح
 
 ### ما هي التنسيقات الأخرى التي يمكنني تحويل عروض PowerPoint إليها باستخدام Aspose.Slides لـ .NET؟
 يدعم Aspose.Slides لـ .NET التحويل إلى صيغ متنوعة، بما في ذلك PDF والصور وغيرها. راجع الوثائق للاطلاع على قائمة شاملة بالصيغ المدعومة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование ShapeUtil для создания геометрических фигур в PowerPoint
 
 ## Введение
@@ -83,11 +77,3 @@ Aspose.Slides предлагает бесплатную пробную верс�
 The `ShapeUtil` Класс в Aspose.Slides предоставляет служебные методы для работы с фигурами, такие как преобразование графических контуров в геометрические контуры.
 ### Где я могу получить поддержку по Aspose.Slides?
 Вы можете получить поддержку от [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

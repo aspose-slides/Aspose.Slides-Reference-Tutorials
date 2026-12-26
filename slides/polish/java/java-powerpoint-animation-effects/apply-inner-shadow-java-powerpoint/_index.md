@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj Wewnętrzny Cień w Prezentacjach PowerPoint w Javie
 
 ## Wstęp
@@ -102,11 +96,3 @@ Możesz dodawać różne kształty za pomocą `addAutoShape` metodę i określen
 Tak, możesz dostosować różne parametry efektu cienia, takie jak promień rozmycia, kierunek, odległość i kolor, według własnych potrzeb.
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 Możesz zapoznać się z [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe informacje i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

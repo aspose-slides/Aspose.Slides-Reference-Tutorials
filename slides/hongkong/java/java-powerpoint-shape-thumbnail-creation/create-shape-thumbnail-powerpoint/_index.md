@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中建立形狀縮圖
 
 ## 介紹
@@ -68,11 +62,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Shape_thumbnail_out.png"));
 絕對地！您可以從以下網址下載 Aspose.Slides 的免費試用版 [這裡](https://releases.aspose.com/) 評估其特性和能力。
 ### 在哪裡可以找到對 Aspose.Slides 的支援？
 如果您對 Aspose.Slides 有任何疑問或需要協助，您可以訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 以獲得支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

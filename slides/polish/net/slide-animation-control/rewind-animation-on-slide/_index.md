@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie animacji przewijania w prezentacjach z Aspose.Slides
 
 ## Wstęp
@@ -88,11 +82,3 @@ Tak, możesz zapoznać się z funkcjami, pobierając bezpłatną wersję próbn�
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby szukać pomocy i angażować się w życie społeczności.
 ### Czy mogę kupić tymczasową licencję na Aspose.Slides dla platformy .NET?
 Tak, możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

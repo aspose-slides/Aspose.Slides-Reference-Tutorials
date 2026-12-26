@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como usar o Aspose.Slides para .NET: valores de células do Excel como rótulos de gráfico PPT
 
 ## Introdução
@@ -150,11 +145,3 @@ Como próximo passo, considere explorar outros tipos de gráficos e funcionalida
 - [Teste gratuito e licença temporária](https://releases.aspose.com/slides/net/)
 
 Pronto para levar suas apresentações para o próximo nível? Mergulhe no Aspose.Slides para .NET hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahieren Sie Diagrammdaten aus PowerPoint mit Aspose.Slides und Python
 
 ## Einführung
@@ -184,11 +179,3 @@ Daten += "FAQs aktualisiert."
 Dieser umfassende Leitfaden soll Ihnen helfen, die Leistungsfähigkeit von Aspose.Slides für Python zu nutzen, um Diagrammdaten effizient zu verwalten und zu extrahieren. Viel Spaß beim Programmieren!
 
 Daten += "Inhalt optimiert."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

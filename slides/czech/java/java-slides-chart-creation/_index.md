@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tvorba grafů v Javě
-
 
 Jste připraveni odemknout sílu dynamických grafů ve vašich slidech v Javě? S Aspose.Slides pro Javu můžete bez námahy vytvářet poutavé grafy. Tato komplexní příručka vás provede základními kroky, od instalace až po dokonalý graf.
 
@@ -43,11 +36,3 @@ Naučte se, jak vytvářet bodové grafy v Javě pomocí Aspose.Slides. Podrobn�
 Naučte se, jak upravovat grafy v Java Slides pomocí Aspose.Slides pro Javu. Prozkoumejte možnosti druhého grafu a vylepšete své prezentace.
 ### [Stromová mapa v Javě Slides](./tree-map-chart-java-slides/)
 Vytvořte stromové mapy v Java Slides pomocí Aspose.Slides pro Javu. Podrobný návod se zdrojovým kódem pro vizualizaci hierarchických dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sima vonalak hozzáadása prezentációs diákhoz az Aspose.Slides használatával
 
 ## Bevezetés
@@ -75,11 +69,3 @@ A: Tekintse meg a dokumentációt [itt](https://reference.aspose.com/slides/net/
 V: Látogatás [itt](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyekért.
 ### K: Problémákkal küzd? Hol kaphatok támogatást?
 A: Kérjen segítséget a következővel kapcsolatban: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

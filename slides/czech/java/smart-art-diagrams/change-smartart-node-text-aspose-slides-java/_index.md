@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit text v uzlu SmartArt pomocí Aspose.Slides pro Javu
 
 Zjistěte, jak snadno upravit text v určitém uzlu obrázku SmartArt v prezentaci PowerPoint pomocí **Aspose.Slides pro Javu**.
@@ -173,11 +168,3 @@ Jste připraveni začít automatizovat úpravy vašich prezentací? Implementujt
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Využijte sílu Aspose.Slides pro Javu a posuňte své dovednosti v automatizaci PowerPointu na novou úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint プレゼンテーションを強化する: Aspose.Slides を使用してグラフやカスタム線を追加する
 ## Aspose.Slides for Python を使用して PowerPoint プレゼンテーションにグラフやカスタム線を追加する方法
 この包括的なガイドへようこそ。Aspose.Slides for Python を使ってグラフやカスタムラインを追加し、PowerPoint プレゼンテーションを魅力的に見せる方法をご紹介します。データアナリスト、ビジネスプロフェッショナル、教育者など、誰にとっても、グラフなどの視覚要素でプレゼンテーションを魅力的にすることは、効果的なコミュニケーションに不可欠です。このチュートリアルでは、集合縦棒グラフを追加し、スライドにグラフィカルな要素を追加してカスタマイズする手順をステップバイステップで学習します。
@@ -182,11 +177,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - **ダウンロード：** Aspose.Slidesを使い始めるには [Pythonリリース](https://releases。aspose.com/slides/python-net/).
 - **購入：** すべての機能にフルアクセスするにはライセンスを購入してください [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアル:** 購入せずに限定版にアクセスするには、 [無料トライアルページ](https://releases。aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

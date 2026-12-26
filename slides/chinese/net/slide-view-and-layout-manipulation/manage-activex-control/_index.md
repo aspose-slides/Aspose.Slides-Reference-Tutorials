@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中管理 ActiveX 控件
 
 ActiveX 控件是功能强大的元素，可以增强 PowerPoint 演示文稿的功能和交互性。这些控件允许您在幻灯片中直接嵌入和操作多媒体播放器、数据输入表单等对象。在本文中，我们将探讨如何使用 Aspose.Slides for .NET 管理 PowerPoint 中的 ActiveX 控件。Aspose.Slides for .NET 是一个多功能库，可在 .NET 应用程序中无缝集成和操作 PowerPoint 文件。
@@ -157,11 +151,3 @@ Aspose.Slides for .NET 提供用户友好的 API，简化了在 PowerPoint 演�
 ### 我可以从幻灯片中删除 ActiveX 控件吗？
 
 是的，您可以使用 `Remove` 方法 `Shapes` 集合。将引用传递给 `IOleObjectFrame` 将控件表示为 `Remove` 方法，控件将从幻灯片中移除。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

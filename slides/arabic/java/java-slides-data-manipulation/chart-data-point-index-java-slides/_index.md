@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مؤشر نقطة بيانات الرسم البياني في شرائح Java
-
 
 ## مقدمة إلى مؤشر نقطة بيانات الرسم البياني في شرائح Java
 
@@ -106,11 +99,3 @@ try {
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.Slides لـ Java؟
 
 يمكنك العثور على أمثلة ووثائق شاملة لـ Aspose.Slides for Java على موقع ويب وثائق Aspose [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

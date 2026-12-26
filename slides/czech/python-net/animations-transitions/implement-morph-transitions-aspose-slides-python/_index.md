@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace morfingových přechodů v prezentacích PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -166,11 +161,3 @@ A5: Pravidelně ukládejte prezentace, efektivně spravujte paměť a vyhněte s
 - **Fórum podpory**: [Podpora Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k prozkoumání všech možností Aspose.Slides pro Python a k posunutí vašich prezentací v PowerPointu na další úroveň. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

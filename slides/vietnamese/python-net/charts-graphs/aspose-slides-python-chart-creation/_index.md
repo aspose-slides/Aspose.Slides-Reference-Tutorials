@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ trong slide PowerPoint bằng Aspose.Slides cho Python
 ## Giới thiệu
 Tạo các bài thuyết trình hấp dẫn về mặt hình ảnh là rất quan trọng để giao tiếp hiệu quả, cho dù bạn đang trình bày ý tưởng với các nhà đầu tư hay chia sẻ hiểu biết tại một hội nghị. Thông thường, hình ảnh hóa dữ liệu thông qua biểu đồ có thể tăng cường đáng kể tác động của bài thuyết trình của bạn. Tuy nhiên, việc thêm và quản lý thủ công các thành phần này có thể tốn nhiều thời gian. Với Aspose.Slides for Python, bạn có thể tự động hóa quy trình này một cách hiệu quả.
@@ -120,11 +115,3 @@ Bạn đã học cách thêm biểu đồ hình tròn vào slide thuyết trình
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Nhận quyền truy cập tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Tham gia cộng đồng hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

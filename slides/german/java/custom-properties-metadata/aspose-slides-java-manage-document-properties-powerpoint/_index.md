@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten Sie benutzerdefinierte Dokumenteigenschaften in PowerPoint mit Aspose.Slides für Java
 ## Einführung
 Optimieren Sie Ihre PowerPoint-Präsentationen durch Hinzufügen, Aufrufen und Entfernen benutzerdefinierter Dokumenteigenschaften mit Aspose.Slides für Java. Dieses Tutorial führt Sie durch die nahtlose Verwaltung von Präsentationsmetadaten, um Inhalte an Ihre Geschäftsanforderungen anzupassen.
@@ -144,11 +139,3 @@ Nächste Schritte? Experimentieren Sie mit der Integration dieser Techniken in I
 - **Kostenlose Testversion:** [Kostenlose Testversion von Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

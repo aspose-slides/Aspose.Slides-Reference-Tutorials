@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Radardiagramok létrehozása Java-ban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## Következtetés
 
 Az útmutató követésével megtanultad, hogyan hozhatsz létre és szabhatsz testre Radar diagramokat Java nyelven az Aspose.Slides segítségével. Ez a hatékony könyvtár széleskörű testreszabást és integrációt tesz lehetővé az alkalmazásaiddal, így kiváló választás azoknak a fejlesztőknek, akik szeretnék fejleszteni prezentációs képességeiket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

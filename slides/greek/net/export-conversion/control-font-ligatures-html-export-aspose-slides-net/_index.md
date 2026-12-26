@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ελέγχετε τα συμπλέγματα γραμματοσειρών κατά την εξαγωγή παρουσιάσεων σε HTML χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ pres.Save(outPathDisabled, SaveFormat.Html, options);
 - **Φόρουμ Υποστήριξης**: [Κοινότητα υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε άρτια εξοπλισμένοι για να διαχειρίζεστε τα σύμβολα γραμματοσειρών στις εξαγωγές παρουσιάσεών σας χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan Excel di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap untuk Bingkai Objek OLE
 
 ## Perkenalan
@@ -22,7 +17,6 @@ Menyisipkan dokumen kompleks seperti lembar kerja Excel ke dalam presentasi Powe
 - Teknik untuk mengganti gambar ikon default dengan gambar ikon khusus.
 - Metode untuk mengatur keterangan pada ikon objek OLE untuk meningkatkan kejelasan dan kualitas presentasi.
   
-
 Sebelum masuk ke kode, mari kita uraikan apa yang Anda perlukan untuk memulai.
 
 ## Prasyarat
@@ -211,11 +205,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menambahkan dan menye
    - Meskipun Anda dapat berinteraksi dengan dokumen yang disematkan, pengeditan memerlukan pembukaan format file asli.
 5. **Bisakah saya menggunakan Aspose.Slides untuk .NET tanpa lisensi?**
    - Anda dapat mencobanya dengan batasan; memperoleh lisensi akan menghapus tanda air dan membuka fungsionalitas penuh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

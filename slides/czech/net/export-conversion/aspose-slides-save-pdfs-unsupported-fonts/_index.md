@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zpracovat nepodporované fonty při ukládání prezentací jako PDF pomocí Aspose.Slides .NET
 ## Zavedení
 dnešní digitální krajině jsou prezentace klíčové pro efektivní sdělování myšlenek. Při exportu prezentací do formátu PDF však nastává častý problém kvůli nepodporovaným stylům písma. Tyto problémy mohou vést k nekonzistencím formátování, které ovlivňují čitelnost obsahu. Tento tutoriál ukazuje, jak tento problém řešit pomocí Aspose.Slides .NET s využitím… `PdfOptions.RasterizeUnsupportedFontStyles` vlastnost, která zajistí, že všechna nepodporovaná písma budou ve výsledném PDF rastrována jako bitmapy.
@@ -120,11 +115,3 @@ Jste připraveni implementovat toto řešení? Vyzkoušejte ho ve svých projekt
 - **Bezplatná zkušební verze**: [Vyzkoušejte bezplatnou zkušební verzi](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

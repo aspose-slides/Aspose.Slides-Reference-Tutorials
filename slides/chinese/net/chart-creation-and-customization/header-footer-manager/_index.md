@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理幻灯片中的页眉和页脚
-
 
 # 在 Aspose.Slides for .NET 中创建动态页眉和页脚
 
@@ -139,11 +132,3 @@ A4：可以获得临时许可证 [这里](https://purchase。aspose.com/temporar
 
 ### Q5：Aspose.Slides for .NET 有社区或支持论坛吗？
 A5：是的，您可以访问 Aspose.Slides for .NET 支持论坛 [这里](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

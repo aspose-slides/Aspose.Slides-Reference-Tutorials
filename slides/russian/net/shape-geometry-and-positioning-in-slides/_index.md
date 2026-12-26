@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Геометрия фигур и позиционирование в слайдах с использованием Aspose.Slides
-
 
 ## Введение
 
@@ -59,11 +52,3 @@
 Узнайте, как улучшить слайды презентации с помощью эффективных данных скоса с помощью Aspose.Slides. Подробное руководство с пошаговыми инструкциями и примером кода.
 ### [Скрытие фигур на слайдах презентации с помощью Aspose.Slides](./hiding-shapes/)
 Узнайте, как скрыть фигуры на слайдах презентации с помощью Aspose.Slides для .NET. Пошаговое руководство с исходным кодом, часто задаваемыми вопросами и рекомендациями для динамических презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

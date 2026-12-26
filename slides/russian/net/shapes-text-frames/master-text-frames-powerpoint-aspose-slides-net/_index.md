@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение текстовых фреймов в PowerPoint с помощью Aspose.Slides .NET
 
 ## Создание и настройка текстовых фреймов в PowerPoint с использованием Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Следуйте передовым практикам, таким как у�
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к созданию безупречных автоматизированных презентаций PowerPoint с помощью Aspose.Slides для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

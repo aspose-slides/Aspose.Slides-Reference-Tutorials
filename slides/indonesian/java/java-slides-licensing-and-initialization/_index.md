@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisensi dan Inisialisasi Java Slides
-
 
 Dalam dunia Java Slides, pemberian lisensi dan inisialisasi merupakan langkah awal yang penting. Aspose.Slides untuk Java menyediakan platform yang hebat untuk membuat presentasi dan tayangan slide yang memukau. Dalam artikel ini, kami akan memandu Anda melalui proses pemberian lisensi dan inisialisasi Aspose.Slides untuk Java, memastikan Anda memiliki semua alat yang Anda butuhkan untuk membuat presentasi yang menarik.
 
@@ -46,11 +39,3 @@ Kesimpulannya, pemberian lisensi dan inisialisasi Aspose.Slides untuk Java adala
 ## Tutorial Lisensi dan Inisialisasi Java Slides
 ### [Lisensi Terukur dalam Java Slides](./metered-licensing-java-slides/)
 Optimalkan Aspose.Slides untuk penggunaan Java dengan Metered Licensing. Pelajari cara mengaturnya dan memantau penggunaan API Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

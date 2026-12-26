@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint Yazı Tipi Özellikleri Nasıl Değiştirilir
 
 ## giriiş
@@ -163,11 +158,3 @@ Sizin için en uygun olanı bulmak için farklı yazı tipleri ve renkleri deney
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunum becerilerinizi bir üst seviyeye taşımak için Aspose.Slides for .NET'in gücünü kucaklayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

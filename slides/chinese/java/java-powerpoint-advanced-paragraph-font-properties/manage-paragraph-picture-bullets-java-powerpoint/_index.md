@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中管理段落图片项目符号
 
 ## 介绍
@@ -112,11 +106,3 @@ Aspose.Slides for Java 需要许可证才能使用完整功能。您可以从以
 是的，您可以通过单独创建和配置每个段落，将具有不同项目符号样式的多个段落添加到单个自选图形中。
 ### 在哪里可以找到更多示例和支持？
 您可以在 [文档](https://reference.aspose.com/slides/java/) 并获得 Aspose 社区的支持 [论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

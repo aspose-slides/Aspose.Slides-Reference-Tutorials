@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: Duotone प्रभाव के साथ स्लाइड पृष्ठभूमि जोड़ें और स्टाइल करें
 
 ## परिचय
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## निष्कर्ष
 इस गाइड का पालन करके, आपने सीखा है कि Aspose.Slides for Java का उपयोग करके अपनी प्रस्तुतियों को कैसे बेहतर बनाया जाए। अब आप स्लाइड पृष्ठभूमि के रूप में कस्टम छवियाँ जोड़ सकते हैं और आकर्षक स्लाइड बनाने के लिए स्टाइलिश डुओटोन प्रभाव लागू कर सकते हैं। अपनी प्रस्तुतियों के लिए सही संयोजन खोजने के लिए विभिन्न रंगों और छवियों के साथ प्रयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

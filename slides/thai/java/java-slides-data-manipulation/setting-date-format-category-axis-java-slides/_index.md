@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่ารูปแบบวันที่สำหรับแกนหมวดหมู่ใน Java Slides
-
 
 ## บทนำเกี่ยวกับการตั้งค่ารูปแบบวันที่สำหรับแกนหมวดหมู่ใน Java Slides
 
@@ -147,11 +140,3 @@ public static String convertToOADate(GregorianCalendar date) throws ParseExcepti
 ### ฉันจะเพิ่มจุดข้อมูลเพิ่มเติมลงในแผนภูมิได้อย่างไร
 
 หากต้องการเพิ่มจุดข้อมูลเพิ่มเติมลงในแผนภูมิ ให้ใช้ `getDataPoints().addDataPointForLineSeries` วิธีการบนชุดข้อมูลและให้ค่าข้อมูล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

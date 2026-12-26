@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer texto de nodos SmartArt con Aspose.Slides para .NET
 
 ## Introducción
@@ -157,11 +152,3 @@ Para mejorar aún más su aplicación, considere explorar características adici
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, ya podrá automatizar la extracción de texto de nodos SmartArt en presentaciones de PowerPoint con Aspose.Slides para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

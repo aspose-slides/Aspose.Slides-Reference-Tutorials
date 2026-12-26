@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドのプレゼンテーションにBlob画像を追加する
-
 
 ## JavaスライドでプレゼンテーションにBlob画像を追加する方法の紹介
 
@@ -141,11 +134,3 @@ Aspose.Slides for Javaは、ウェブサイトからライブラリをダウン�
 ### Aspose.Slides は高度な PowerPoint 自動化タスクに適していますか?
 
 もちろんです！Aspose.Slides は、スライドの作成、変更、データの抽出など、PowerPoint の自動化のための高度な機能を提供します。PowerPoint 関連のタスクを効率化する強力なツールです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí formátování textu v tabulkách PowerPointu s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -167,11 +162,3 @@ Prozkoumejte další funkce Aspose.Slides ponořením se do jeho komplexní doku
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Udělejte první krok k profesionálnímu návrhu prezentací s Aspose.Slides a pozdvihněte své PowerPointové slajdy na novou úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Python'da Halka Grafikleri Nasıl Oluşturulur: Adım Adım Kılavuz
 
 Veri görselleştirme alanında, bilgileri etkili bir şekilde sunmak, anlayışı ve karar vermeyi önemli ölçüde etkileyebilir. İster bir iş sunumu hazırlıyor olun, ister karmaşık veri kümelerini analiz ediyor olun, grafikler temel araçlardır. Çeşitli grafik türleri arasında, halka grafikler, sezgisel bir merkez deliğiyle orantılı verileri temsil etmenin çekici bir yolunu sunar. Bu adım adım kılavuz, sunumları düzenlemek için güçlü bir kütüphane olan Aspose.Slides kullanarak Python'da halka grafik oluşturma konusunda size yol gösterecektir.
@@ -179,11 +174,3 @@ Bu kılavuzu takip ederek, Python için Aspose.Slides kullanarak dinamik halka g
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/python-net/)
 - [Aspose Topluluk Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

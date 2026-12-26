@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektumadatok módosítása a PowerPointban
 
 ## Bevezetés
@@ -108,11 +102,3 @@ Igen, ha az OLE objektum egy Excel táblázat, akkor az Aspose.Cellsre lesz szü
 Igen, kaphatsz egy [ingyenes próba](https://releases.aspose.com/) az Aspose.Slides funkcióinak teszteléséhez.
 ### Hol találom az Aspose.Slides dokumentációját?
 Részletes dokumentációt találhat a [Aspose.Slides dokumentációs oldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

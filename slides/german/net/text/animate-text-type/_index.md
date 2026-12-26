@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animieren Sie Text Buchstaben für Buchstaben in PowerPoint mit Aspose.Slides für .NET
 
 Aspose.Slides für .NET bietet leistungsstarke Funktionen zum programmgesteuerten Erstellen erweiterter Animationen in PowerPoint-Präsentationen. Dieses Beispiel zeigt, wie Sie Textanimationen erstellen, die Text Buchstabe für Buchstabe mit anpassbarem Timing zwischen den Buchstaben anzeigen.
@@ -19,11 +13,6 @@ Mit diesem Ansatz erstellen Sie ansprechende Präsentationen mit dynamisch ersch
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 
 1. Installieren Sie Aspose.Slides für .NET über den NuGet-Paket-Manager:
@@ -42,11 +31,3 @@ Mit diesem Ansatz erstellen Sie ansprechende Präsentationen mit dynamisch ersch
 
 - [Aspose.Slides für .NET-Dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

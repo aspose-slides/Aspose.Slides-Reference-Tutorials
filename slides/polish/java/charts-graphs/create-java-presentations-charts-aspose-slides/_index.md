@@ -11,11 +11,6 @@ url: /pl/java/charts-graphs/create-java-presentations-charts-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać wykres do prezentacji przy użyciu Aspose.Slides for Java
 
 ## Wprowadzenie
@@ -273,11 +268,3 @@ Aby uzyskać więcej zaawansowanych funkcji i opcji dostosowywania, odwołaj si�
 **Ostatnia aktualizacja:** 2026-03-20  
 **Testowano z:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

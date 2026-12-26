@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a umisťování grafů v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -163,11 +158,3 @@ Jste připraveni uvést své dovednosti do praxe? Zkuste tyto techniky implement
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si funkce bez omezení získáním bezplatné zkušební verze nebo dočasné licence od [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/python-net/) nebo [Dočasné licence](https://purchase.aspose.com/temporary-license/).
 
 Přejeme vám příjemné mapování! Máte-li dotazy, navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

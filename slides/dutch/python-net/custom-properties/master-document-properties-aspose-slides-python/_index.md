@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersing van documenteigenschappen met Aspose.Slides voor Python
 
 ## Invoering
@@ -161,11 +156,3 @@ A5: Bezoek de [Aspose-forum](https://forum.aspose.com/c/slides/11) voor gemeensc
 - **Tijdelijke licentie:** [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het onder de knie krijgen van Aspose.Slides voor Python en verander de manier waarop u PowerPoint-presentaties maakt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

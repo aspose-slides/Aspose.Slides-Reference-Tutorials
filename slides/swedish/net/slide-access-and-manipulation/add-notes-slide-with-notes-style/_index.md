@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till snygg anteckningsformatering med Aspose.Slides för .NET
-
 
 I presentationernas värld handlar det inte bara om innehållet du levererar utan också hur du presenterar det. Snygg anteckningsformatering kan göra en betydande skillnad för effekten av din presentation. Med Aspose.Slides för .NET kan du enkelt förbättra dina PowerPoint-presentationer genom att lägga till snygga anteckningar med punktlistor och symboler. I den här steg-för-steg-guiden guidar vi dig genom processen att lägga till snygg anteckningsformatering till dina PowerPoint-bilder.
 
@@ -117,11 +110,3 @@ Ja, du kan få en tillfällig licens för test- och utvärderingsändamål från
 
 ### Finns det ett communityforum eller support tillgänglig för Aspose.Slides för .NET?
 Ja, du kan söka hjälp och delta i diskussioner på Aspose.Slides for .NET communityforum. [här](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

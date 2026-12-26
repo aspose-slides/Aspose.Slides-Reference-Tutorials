@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint のチャートの重なりをマスターする
 
 **導入**
@@ -145,11 +140,3 @@ PythonでAspose.Slidesを使用してチャート系列の重なりを調整し�
 - 無料トライアル: [Aspose Slides リリースのダウンロード](https://releases.aspose.com/slides/python-net/)
 - 一時ライセンス: [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - サポート： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إنشاء الجداول في PowerPoint باستخدام Aspose.Slides لـ Java
 
 في بيئة العمل السريعة اليوم، يُعد إنشاء شرائح جذابة بصريًا ومنظمة جيدًا أمرًا ضروريًا. **Aspose.Slides لـ Java**يمكنك أتمتة إنشاء الجداول وتنسيقها في عروض PowerPoint التقديمية الخاصة بك، مما يوفر الوقت ويعزز جودة العرض التقديمي.
@@ -176,11 +171,3 @@ A3: استخدم كتل try-catch لإدارة استثناءات IO وتأكد 
 
 **س5: كيف يمكنني تطبيق التنسيق الشرطي على خلايا الجدول في PowerPoint باستخدام Aspose.Slides؟**
 A5: على الرغم من عدم توفر الدعم المباشر للتنسيق الشرطي مثل Excel، يمكنك استخدام المنطق في الكود الخاص بك لتنسيق الخلايا استنادًا إلى الشروط عن طريق تغيير الأنماط أو الألوان برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

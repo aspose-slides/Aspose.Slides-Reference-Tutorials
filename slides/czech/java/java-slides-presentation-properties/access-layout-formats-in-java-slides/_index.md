@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k formátům rozvržení v Javě Slides
-
 
 ## Úvod do formátů rozvržení Accessu v aplikaci Java Slides
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Přístup k prvnímu tvar
 ```
 
 Pak můžete použít `IFillFormat` a `ILineFormat` metody, jak je uvedeno v předchozích odpovědích, pro úpravu formátů výplně a čar tvaru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

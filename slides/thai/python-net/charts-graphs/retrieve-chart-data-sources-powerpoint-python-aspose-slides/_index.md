@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงแหล่งข้อมูลแผนภูมิใน PowerPoint โดยใช้ Python และ Aspose.Slides
 
 ## การแนะนำ

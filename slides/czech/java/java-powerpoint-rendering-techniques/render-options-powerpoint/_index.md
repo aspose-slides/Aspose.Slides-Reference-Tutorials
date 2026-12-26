@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti vykreslení v PowerPointu
 
 ## Zavedení
@@ -83,11 +77,3 @@ Ano, můžete ovládat, jak se s animacemi během procesu vykreslování zacház
 Jistě! Aspose.Slides umožňuje nastavit vlastní pozadí pro snímky před jejich vykreslením.
 ### Existuje způsob, jak vykreslit snímky přímo do PDF dokumentu?
 Ano, Aspose.Slides nabízí funkce pro přímý převod prezentací PowerPoint do souborů PDF s vysokou věrností.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

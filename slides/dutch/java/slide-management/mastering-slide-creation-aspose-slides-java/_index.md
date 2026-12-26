@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken van dia's onder de knie krijgen met Aspose.Slides voor Java
 
 **Automatiseer het maken van presentaties met Aspose.Slides voor Java**
@@ -231,11 +226,3 @@ Je beheerst nu de basisprincipes van het maken en beheren van presentaties met A
 - "Aspose.Slides voor Java"
 - "automatisch dia's maken"
 - "presentatiebeheer in Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

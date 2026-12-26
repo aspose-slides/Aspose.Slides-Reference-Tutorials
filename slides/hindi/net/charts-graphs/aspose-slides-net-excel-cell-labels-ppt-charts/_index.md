@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग कैसे करें: PPT चार्ट लेबल के रूप में Excel सेल मान
 
 ## परिचय
@@ -150,11 +145,3 @@ Aspose.Slides for .NET को एकीकृत करके, आप चार�
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/net/)
 
 अपनी प्रस्तुतियों को अगले स्तर पर ले जाने के लिए तैयार हैं? आज ही Aspose.Slides for .NET में गोता लगाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

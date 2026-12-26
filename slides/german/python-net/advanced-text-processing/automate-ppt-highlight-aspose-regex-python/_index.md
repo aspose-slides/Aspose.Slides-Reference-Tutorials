@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie die Texthervorhebung in PowerPoint mithilfe von Aspose.Slides und Regex mit Python
 
 ## Einführung
@@ -156,11 +151,3 @@ Erwägen Sie, weitere von Aspose.Slides angebotene Funktionen zu erkunden, um Ih
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich auf die Reise zur Automatisierung von PowerPoint-Präsentationen und nutzen Sie Ihre Zeit optimal mit Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

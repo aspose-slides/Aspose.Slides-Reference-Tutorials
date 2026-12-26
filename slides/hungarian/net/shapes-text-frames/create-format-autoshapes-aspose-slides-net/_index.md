@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatikus alakzatok létrehozása és formázása PowerPointban az Aspose.Slides for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és formázha
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Ezt az útmutatót követve felkészült leszel arra, hogy az Aspose.Slides for .NET segítségével PowerPoint-bemutatókban automatikus alakzatokat hozz létre és testreszabj. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

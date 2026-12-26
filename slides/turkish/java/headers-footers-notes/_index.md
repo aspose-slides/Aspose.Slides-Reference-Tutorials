@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint Başlıkları, Altbilgileri ve Notlar Eğitimleri
 
 Java'da başlıklar, altbilgiler ve notlar için ayrıntılı Aspose.Slides eğitimlerimizle sunum meta verilerinde ustalaşın. Bu pratik kılavuzlar, başlıkları ve altbilgileri yapılandırarak, slayt numaralarını yöneterek ve kapsamlı konuşmacı notlarını programatik olarak uygulayarak profesyonel sunumların nasıl oluşturulacağını gösterir. Her eğitim, birden fazla slaytta tutarlı tamamlayıcı içeriklerin nasıl uygulanacağını gösteren çalışan Java kod örnekleri içerir ve sunumlarınızın hem izleyiciler hem de sunum yapanlar için gerekli tüm bağlamsal bilgileri içermesini sağlar.
@@ -47,11 +42,3 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarında başlıkları, alt bi
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

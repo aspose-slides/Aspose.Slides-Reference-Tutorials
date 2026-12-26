@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera till PDF med dolda bilder i Java-bilder
-
 
 ## Introduktion till att konvertera PowerPoint-presentationer till PDF med dolda bilder med Aspose.Slides för Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Hur laddar jag ner Aspose.Slides för Java?
 
 Du kan ladda ner Aspose.Slides för Java från Asposes webbplats. Besök [Nedladdningssida för Aspose.Slides för Java](https://releases.aspose.com/slides/java/) för att få den senaste versionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

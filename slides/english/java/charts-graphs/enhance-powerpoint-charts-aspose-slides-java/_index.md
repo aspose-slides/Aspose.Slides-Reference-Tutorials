@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enhancing PowerPoint Charts: Font & Axis Customization with Aspose.Slides for Java
 
 Creating visually appealing charts is crucial when presenting data, but it's equally important that they're readable and accurately convey the intended message. With **Aspose.Slides for Java**, you can easily customize your charts in PowerPoint presentations by adjusting font sizes of legends and configuring axis values. This tutorial will guide you through enhancing chart aesthetics using these features.
@@ -189,11 +184,3 @@ By customizing chart legends and axis values, you can significantly enhance the 
 - Support Forum: [Aspose.Slides Support](https://forum.aspose.com/c/slides/11)
 
 We encourage you to experiment with these features and explore further enhancements that Aspose.Slides for Java offers. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

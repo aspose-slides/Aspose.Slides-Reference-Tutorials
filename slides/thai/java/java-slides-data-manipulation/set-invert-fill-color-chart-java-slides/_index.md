@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าแผนภูมิสีเติมแบบกลับด้านใน Java Slides
-
 
 ## บทนำสู่การตั้งค่าแผนภูมิสีเติมแบบกลับด้านใน Java Slides
 
@@ -161,11 +154,3 @@ if (pres != null) pres.dispose();
 ### ฉันสามารถบันทึกแผนภูมิในรูปแบบที่แตกต่างกันได้หรือไม่
 
 ใช่ คุณสามารถบันทึกแผนภูมิในรูปแบบต่างๆ ได้โดยใช้ Aspose.Slides สำหรับ Java ในตัวอย่างโค้ดที่ให้มา เราบันทึกการนำเสนอเป็นไฟล์ PPTX คุณสามารถใช้ไฟล์ต่างๆ ได้ `SaveFormat` ตัวเลือกในการบันทึกในรูปแบบอื่นเช่น PDF, PNG หรือ SVG ขึ้นอยู่กับความต้องการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

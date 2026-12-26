@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Audio aus PowerPoint-Folienübergängen mit Python und Aspose.Slides
 
 ## Einführung
@@ -174,11 +169,3 @@ Besuchen Sie ihre offizielle [Dokumentation](https://reference.aspose.com/slides
 - **Unterstützung:** [Aspose-Foren](https://forum.aspose.com/c/slides/11) 
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Slides und schöpfen Sie das volle Potenzial von PowerPoint-Präsentationen in Python aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

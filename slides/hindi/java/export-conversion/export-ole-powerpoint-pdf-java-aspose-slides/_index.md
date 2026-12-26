@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint से PDF में OLE ऑब्जेक्ट्स निर्यात करें
 
 आज के डिजिटल युग में, व्यवसायों और पेशेवरों के लिए दस्तावेज़ों को कुशलतापूर्वक प्रबंधित करना और परिवर्तित करना आवश्यक है। यह ट्यूटोरियल दर्शाता है कि आप कैसे लाभ उठा सकते हैं **जावा के लिए Aspose.Slides** एम्बेडेड डेटा को संरक्षित करते हुए पावरपॉइंट (पीपीटीएक्स) फ़ाइलों से ओएलई (ऑब्जेक्ट लिंकिंग और एम्बेडिंग) ऑब्जेक्ट्स को पीडीएफ में निर्यात करना।
@@ -161,11 +156,3 @@ Java के लिए Aspose.Slides के साथ काम करते स�
 - **खरीद लाइसेंस**: यहां खरीद विकल्प खोजें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण के साथ शुरू करें या अस्थायी लाइसेंस के लिए आवेदन करें [अस्थायी लाइसेंस लिंक](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच**: अधिक जानकारी के लिए कृपया यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

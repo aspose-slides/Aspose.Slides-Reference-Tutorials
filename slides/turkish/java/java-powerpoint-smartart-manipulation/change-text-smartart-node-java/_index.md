@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak SmartArt Düğümündeki Metni Değiştirin
 
 ## giriiş
@@ -68,11 +62,3 @@ Elbette Aspose.Slides API'sini kullanarak renk, boyut ve şekil gibi çeşitli �
 Evet, Aspose.Slides çok çeşitli SmartArt düzenlerini destekler ve sunum ihtiyaçlarınıza en uygun olanı seçmenize olanak tanır.
 ### Aspose.Slides için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edebilirsiniz [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı API referansları ve eğitimleri için. Ayrıca, şuradan yardım alabilirsiniz: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) veya satın almayı düşünün [geçici lisans](https://purchase.aspose.com/temporary-license/) Profesyonel destek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

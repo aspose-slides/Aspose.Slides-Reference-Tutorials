@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drucken Sie Präsentationsfolien mit Aspose.Slides in .NET
 
 ## Einführung
@@ -67,11 +61,3 @@ A: Besuchen Sie Aspose.Slides [Support-Forum](https://forum.aspose.com/c/slides/
 A: Absolut! Sie können eine kostenlose Testversion herunterladen [Hier](https://releases.aspose.com/).
 ### F: Wie kaufe ich Aspose.Slides für .NET?
 A: Sie können die Bibliothek kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

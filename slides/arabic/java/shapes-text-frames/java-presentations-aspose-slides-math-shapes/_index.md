@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة الأشكال الرياضية في عروض Java التقديمية باستخدام Aspose.Slides لـ Java
 
 **قم بتعزيز عروض Java التقديمية الخاصة بك عن طريق إضافة التعبيرات الرياضية باستخدام Aspose.Slides for Java**
@@ -197,11 +192,3 @@ pres.save(outPptxFile, SaveFormat.Pptx);
 - [شراء التراخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/java/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

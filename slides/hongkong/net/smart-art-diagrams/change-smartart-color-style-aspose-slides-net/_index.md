@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 變更 SmartArt 形狀顏色樣式
 
 ## 介紹
@@ -170,11 +165,3 @@ A3：使用 `SmartArtColorType` 枚舉預定義主題，根據需要自訂它們
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides 增強您的 PowerPoint 簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

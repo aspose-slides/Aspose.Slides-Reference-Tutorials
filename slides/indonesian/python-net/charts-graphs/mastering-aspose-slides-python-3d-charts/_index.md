@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides dalam Python: Membuat dan Menyesuaikan Bagan 3D untuk Presentasi Dinamis
 
 ## Perkenalan
@@ -206,11 +201,3 @@ Cobalah menerapkan solusi ini dalam proyek presentasi Anda berikutnya dan rasaka
 ## Bagian FAQ
 1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
    - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

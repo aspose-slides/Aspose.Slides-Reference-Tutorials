@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύκολες κινήσεις σχημάτων με το Aspose.Slides
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ pres.Save(dataDir + "AnimExample_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να αποκτήσετε άδεια [εδώ](https://purchase.aspose.com/buy) για να ξεκλειδώσετε όλες τις δυνατότητες του Aspose.Slides.
 ### Μπορώ να δοκιμάσω το Aspose.Slides πριν το αγοράσω;
 Σίγουρα! Χρησιμοποιήστε το [δωρεάν δοκιμή](https://releases.aspose.com/) για να βιώσετε τις δυνατότητες του Aspose.Slides πριν αναλάβετε μια δέσμευση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

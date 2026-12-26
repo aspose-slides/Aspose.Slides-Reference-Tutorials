@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Bagan Gelembung Dinamis yang Menakjubkan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Siap untuk melangkah lebih jauh? Jelajahi jenis bagan tambahan atau sesuaikan pr
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda kini siap membuat bagan gelembung dinamis yang menarik yang menyempurnakan presentasi data Anda. Selamat membuat bagan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

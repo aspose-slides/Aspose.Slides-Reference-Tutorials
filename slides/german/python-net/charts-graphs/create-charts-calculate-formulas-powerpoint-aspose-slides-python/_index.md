@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammerstellung und Formelberechnung in PowerPoint meistern mit Aspose.Slides für Python
 
 Das Erstellen dynamischer Diagramme und das Durchführen von Formelberechnungen innerhalb einer PowerPoint-Präsentation kann die visuelle Attraktivität und die datenbasierten Erkenntnisse Ihrer Folien deutlich verbessern. Mit **Aspose.Slides für Python**Mit Aspose.Slides für Python können Sie diese Aufgaben effizient automatisieren. Dies macht es zu einem unverzichtbaren Werkzeug für Entwickler, die professionelle Präsentationen programmgesteuert erstellen möchten. Dieses Tutorial führt Sie durch die Erstellung gruppierter Säulendiagramme und die Berechnung von Formeln in Diagrammdaten-Arbeitsmappen.
@@ -209,11 +204,3 @@ Mit dieser Anleitung können Sie Aspose.Slides für Python effektiv nutzen, um d
 - **Primäres Schlüsselwort**: Aspose.Slides für Python
 - **Sekundäres Schlüsselwort 1**: PowerPoint-Diagrammerstellung
 - **Sekundärschlüsselwort 2**: Formelberechnungen in PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

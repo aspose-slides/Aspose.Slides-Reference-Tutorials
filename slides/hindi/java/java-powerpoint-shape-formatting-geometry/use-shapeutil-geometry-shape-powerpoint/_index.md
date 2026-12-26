@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में ज्यामिति आकार के लिए ShapeUtil का उपयोग करें
 
 ## परिचय
@@ -83,11 +77,3 @@ Aspose.Slides एक निःशुल्क परीक्षण संस्
 The `ShapeUtil` Aspose.Slides में क्लास आकृतियों के साथ काम करने के लिए उपयोगिता विधियां प्रदान करता है, जैसे कि ग्राफिकल पथों को ज्यामिति पथों में परिवर्तित करना।
 ### मुझे Aspose.Slides के लिए समर्थन कहां मिल सकता है?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

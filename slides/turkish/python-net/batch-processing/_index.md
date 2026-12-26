@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint Toplu İşleme Eğitimleri
 
 Toplu işlem eğitimlerimiz, Python'da Aspose.Slides kullanarak birden fazla PowerPoint dosyasını nasıl verimli bir şekilde işleyeceğinizi gösterir. Bu pratik kılavuzlar, sunum koleksiyonlarını işleme, iş akışı otomasyonunu uygulama ve ölçeklenebilir belge işleme sistemleri oluşturma tekniklerini gösterir. Her eğitim, yüksek hacimli sunum işlemlerini optimum performans ve güvenilirlikle işleyebilen sağlam uygulamalar oluşturmanıza yardımcı olan yaygın toplu işlemler için eksiksiz Python kod örnekleri içerir.
@@ -29,11 +24,3 @@ Aspose.Slides for Python kullanarak PowerPoint slayt düzenlemeyi nasıl otomati
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

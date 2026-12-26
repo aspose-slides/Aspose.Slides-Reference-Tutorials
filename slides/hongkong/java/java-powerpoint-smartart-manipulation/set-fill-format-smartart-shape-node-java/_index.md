@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中設定 SmartArt 形狀節點的填滿格式
 
 ## 介紹
@@ -73,11 +67,3 @@ presentation.save(dataDir + "FillFormat_SmartArt_ShapeNode_out.pptx", SaveFormat
 絕對地！ Aspose.Slides for Java 提供了廣泛的自訂選項，可根據您的喜好自訂 SmartArt 形狀的外觀。
 ### Aspose.Slides for Java 是否適合初學者和有經驗的開發人員？
 是的，Aspose.Slides for Java 適合所有技能水平的開發人員，提供直覺的 API 和全面的文檔，以方便輕鬆整合和使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

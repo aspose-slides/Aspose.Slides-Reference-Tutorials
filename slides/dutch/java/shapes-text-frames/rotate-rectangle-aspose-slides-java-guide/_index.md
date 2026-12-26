@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rechthoek roteren in een presentatie met Aspose.Slides Java
 
 ## Invoering
@@ -172,11 +167,3 @@ De evaluatieversie kent enkele beperkingen, zoals een watermerk op dia's en bepe
 - **Gratis proefperiode**: [Gratis proefperiode starten](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum voor Dia's](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

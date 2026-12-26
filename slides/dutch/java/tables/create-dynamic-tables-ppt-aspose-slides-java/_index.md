@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische tabellen in PowerPoint onder de knie krijgen met Aspose.Slides voor Java: stapsgewijze handleiding
 
 In de huidige datagedreven wereld kan het maken van visueel aantrekkelijke presentaties uw boodschap aanzienlijk verbeteren. Of u nu verkooprapporten of projectupdates presenteert, het organiseren van informatie in dynamische tabellen zorgt voor duidelijkheid en effectieve communicatie. Deze stapsgewijze handleiding begeleidt u bij het gebruik van Aspose.Slides voor Java om moeiteloos tabellen in PowerPoint-dia's te maken en op te maken.
@@ -222,11 +217,3 @@ In deze tutorial heb je geleerd hoe je tabellen in PowerPoint kunt maken en opma
 ## Bronnen
 - [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)
 - [Download Aspose.Slides voor Java-releases](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

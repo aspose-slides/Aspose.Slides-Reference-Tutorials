@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot ingebouwde eigenschappen in PowerPoint
 
 ## Invoering
@@ -109,11 +103,3 @@ Ja, naast ingebouwde eigenschappen kunt u met Aspose.Slides voor Java ook aangep
 Ja, u kunt uitgebreide documentatie vinden en toegang krijgen tot ondersteuningsforums op de [Aspose-website](https://reference.aspose.com/slides/java/).
 ### Is er een proefversie beschikbaar voor Aspose.Slides voor Java?
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

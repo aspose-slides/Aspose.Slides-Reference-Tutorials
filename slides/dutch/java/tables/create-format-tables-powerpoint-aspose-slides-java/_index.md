@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabellen maken en opmaken in PowerPoint met Aspose.Slides Java: een uitgebreide handleiding
 
 ## Invoering
@@ -187,11 +182,3 @@ Wij moedigen u aan om met deze mogelijkheden te experimenteren en ze in uw proje
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze tutorial nuttig was. Veel plezier met coderen en het verbeteren van je PowerPoint-presentaties met Aspose.Slides voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

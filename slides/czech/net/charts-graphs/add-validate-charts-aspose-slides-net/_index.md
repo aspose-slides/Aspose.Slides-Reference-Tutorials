@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání a ověření grafů v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -197,11 +192,3 @@ Jste připraveni vylepšit svou prezentaci? Ponořte se do Aspose.Slides pro .NE
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Získejte dočasný řidičský průkaz](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

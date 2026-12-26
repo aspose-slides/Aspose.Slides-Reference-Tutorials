@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách liên kết sổ làm việc Excel bên ngoài với biểu đồ PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ A4: Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp hoặ
 
 **Câu hỏi 5: Làm thế nào để xử lý các tệp Excel lớn có nhiều tập dữ liệu được liên kết với một bản trình bày?**
 A5: Để tối ưu hóa hiệu suất, hãy cân nhắc việc chia các tập dữ liệu mở rộng thành nhiều sổ làm việc và chỉ liên kết các trang tính cần thiết với mỗi biểu đồ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

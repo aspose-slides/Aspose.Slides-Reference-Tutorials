@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de objetos OLE e incorporação do PowerPoint para Aspose.Slides .NET
 
 Domine componentes complexos de apresentação com nossos tutoriais Aspose.Slides para objetos OLE e incorporação em .NET. Estes guias detalhados demonstram como inserir, extrair e manipular objetos incorporados, gerenciar arquivos vinculados e trabalhar com apresentações compostas programaticamente. Cada tutorial inclui exemplos práticos de código C# que mostram como implementar documentos avançados do PowerPoint com conteúdo incorporado de várias fontes, aprimorando seus slides com elementos interativos e funcionalidades de aplicativos externos.
@@ -53,11 +48,3 @@ Aprenda a extrair hiperlinks falsos e reais de slides do PowerPoint usando o Asp
 - [Baixe Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

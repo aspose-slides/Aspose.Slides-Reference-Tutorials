@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Orijinal Yazı Tiplerini Koruma - Sunumu HTML'ye Dönüştürme
-
 
 Bu kapsamlı kılavuzda, Aspose.Slides for .NET kullanarak bir sunumu HTML'ye dönüştürürken orijinal yazı tiplerini koruma sürecinde size yol göstereceğiz. Size gerekli C# kaynak kodunu sağlayacağız ve her adımı ayrıntılı olarak açıklayacağız. Bu eğitimin sonunda, dönüştürülen HTML belgenizdeki yazı tiplerinin orijinal sunuma sadık kalmasını sağlayabileceksiniz.
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET öncelikli olarak PowerPoint sunumlarına odaklanır. Di�
 ### S5: Ek kaynaklara ve desteğe nereden ulaşabilirim?
 
 Daha fazla doküman, eğitim ve desteği Aspose web sitesinde bulabilirsiniz. Ziyaret edin [Aspose.Slides .NET Belgeleri için](https://reference.aspose.com/slides/net/) Detaylı bilgi için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

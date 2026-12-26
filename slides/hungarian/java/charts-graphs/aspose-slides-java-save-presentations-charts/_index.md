@@ -57,11 +57,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diagram létrehozása Java: Prezentációk mentése diagramokkal az Aspose.Slides használatával
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Most már rendelkezik egy teljes, termelés‑kész útitervvel a **create Power
 - [Hogyan hozzunk létre PowerPoint diagramot az Aspose.Slides for Java‑val](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Diagram létrehozása Java‑ban az Aspose.Slides‑szel – Diagramok hozzáadása és ellenőrzése](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Dinamikus diagramok létrehozása Java prezentációkban: külső munkafüzetekhez való kapcsolódás az Aspose.Slides‑szel](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

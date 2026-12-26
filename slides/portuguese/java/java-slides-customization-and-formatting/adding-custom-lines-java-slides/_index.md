@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando linhas personalizadas em slides Java
-
 
 ## Introdução à adição de linhas personalizadas em slides Java
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Defina a espessura da linha para 2 pontos
 ### É possível adicionar várias linhas a um slide?
 
 Sim, você pode adicionar várias linhas a um slide repetindo os passos mencionados neste tutorial. Cada linha pode ser personalizada de forma independente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

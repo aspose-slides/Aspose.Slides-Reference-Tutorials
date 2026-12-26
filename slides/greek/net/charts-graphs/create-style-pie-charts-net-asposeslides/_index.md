@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να προσαρμόσετε γραφήματα πίτας σε παρουσιάσεις .NET χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -241,11 +236,3 @@ public static void AddCustomLabelsToPieChart(IChart chart)
 Για να εξερευνήσετε περαιτέρω τις δυνατότητες του Aspose.Slides για .NET, σκεφτείτε να εμβαθύνετε σε πρόσθετες λειτουργίες, όπως η δημιουργία άλλων τύπων γραφημάτων ή η ενσωμάτωση πιο σύνθετων στοιχείων σχεδίασης στις διαφάνειές σας.
 
 Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

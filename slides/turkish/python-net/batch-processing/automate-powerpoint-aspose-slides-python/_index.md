@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Kullanarak PowerPoint Sunumlarını Otomatikleştirin: Toplu İşleme Kılavuzu
 
 ## giriiş
@@ -158,11 +153,3 @@ C5: Tüm işlevlerin kilidini açmak için geçerli bir lisansa ihtiyacınız va
 - **Ücretsiz Deneme**: Deneme sürümünü kullanarak özellikleri ücretsiz deneyin [Aspose'un yayın sayfası](https://releases.aspose.com/slides/python-net/).
 - **Geçici Lisans**: Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Aspose'un destek forumundaki topluluktan yardım alın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

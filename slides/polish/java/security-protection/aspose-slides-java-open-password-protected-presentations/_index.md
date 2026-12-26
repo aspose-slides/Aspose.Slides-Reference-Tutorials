@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak otwierać chronione hasłem prezentacje w Javie za pomocą Aspose.Slides
 
 ## Wstęp
@@ -159,11 +154,3 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoich projektach już
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten samouczek był pomocny. Aby uzyskać więcej wskazówek i trików dotyczących korzystania z Aspose.Slides, bądź na bieżąco z naszym blogiem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

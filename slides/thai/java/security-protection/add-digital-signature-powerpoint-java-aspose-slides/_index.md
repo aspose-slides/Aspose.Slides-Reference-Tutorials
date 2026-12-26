@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มลายเซ็นดิจิทัลลงในงานนำเสนอ PowerPoint โดยใช้ Java และ Aspose.Slides
 
 ในยุคดิจิทัลทุกวันนี้ การรับรองความถูกต้องและความสมบูรณ์ของเอกสารของคุณถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะนำเสนอข้อมูลที่ละเอียดอ่อนหรือทำงานร่วมกันระหว่างทีม การเพิ่มลายเซ็นดิจิทัลลงในงานนำเสนอ PowerPoint ของคุณก็จะช่วยเพิ่มระดับความปลอดภัยได้อีกชั้นหนึ่ง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java เพื่อนำลายเซ็นดิจิทัลไปใช้กับไฟล์ PowerPoint ของคุณ
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/SomePresentationSigned.pptx", SaveFormat.Pptx);
 - **สนับสนุน**: หากมีข้อสงสัยใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
 
 ยอมรับการจัดการเอกสารที่ปลอดภัยด้วย Aspose.Slides และยกระดับการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

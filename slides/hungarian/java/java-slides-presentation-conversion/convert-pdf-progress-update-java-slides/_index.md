@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-be konvertálás folyamatfrissítéssel Java Slides-ben
-
 
 ## Bevezetés a PowerPoint PDF-be konvertálásához a folyamatfrissítésekkel Java nyelven az Aspose.Slides for Java használatával
 
@@ -126,12 +119,3 @@ Igen, az Aspose.Slides for Java kiterjedt funkciókat kínál a PowerPoint-bemut
 ### Hogyan szabhatom testre a PDF konvertálási beállításait?
 
 A PDF konvertálási beállításokat testreszabhatja a következő módosításával: `PdfOptions` objektum hívása előtt `presentation.save` metódus. Ez magában foglalja az olyan tulajdonságok beállítását, mint az oldalméret, a minőség és egyebek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

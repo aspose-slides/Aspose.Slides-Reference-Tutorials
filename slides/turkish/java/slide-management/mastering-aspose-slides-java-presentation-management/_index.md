@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: PowerPoint Sunumlarını Yönetin ve Optimize Edin
 
 ## giriiş
@@ -213,11 +208,3 @@ Daha gelişmiş özellikleri keşfetmek için derinlemesine inceleme yapın [Asp
 
 1. **S: Aspose.Slides ile çalışırken istisnaları nasıl ele alabilirim?**
    - A: İstisnaları yönetmek ve kaynakların doğru şekilde atıldığından emin olmak için try-catch-finally bloklarını kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

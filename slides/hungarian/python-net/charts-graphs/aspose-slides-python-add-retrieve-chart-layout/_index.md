@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Pythonban: Diagram elrendezésének hozzáadása és lekérése
 
 A vizuális elemek kulcsszerepet játszanak a figyelemfelkeltésben és az információk hatékony közvetítésében a prezentációkban. Az Aspose.Slides Pythonhoz segítségével programozottan adhatsz hozzá kifinomult diagramokat a diákhoz, és zökkenőmentesen lekérheted azok elrendezési méreteit. Ez az oktatóanyag végigvezet a diagramelrendezések Aspose.Slides használatával történő hozzáadásán és kezelésén, lehetővé téve, hogy könnyedén készíts lebilincselő prezentációkat.
@@ -156,11 +151,3 @@ Készen állsz kipróbálni ennek a megoldásnak a megvalósítását a projektj
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างชุดสีแผนภูมิ PowerPoint อัตโนมัติด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -194,11 +189,3 @@ A4: ใช้ลูปเพื่อเพิ่มชุดข้อมูล�
 
 **คำถามที่ 5: จะเกิดอะไรขึ้นหากข้อมูลแผนภูมิของฉันมาจากแหล่งภายนอก เช่น ฐานข้อมูล?**
 A5: รวม Aspose.Slides เข้ากับตัวเชื่อมต่อฐานข้อมูลของ Python (เช่น SQLAlchemy, PyODBC) เพื่อดึงและแทรกข้อมูลลงในแผนภูมิโดยตรง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

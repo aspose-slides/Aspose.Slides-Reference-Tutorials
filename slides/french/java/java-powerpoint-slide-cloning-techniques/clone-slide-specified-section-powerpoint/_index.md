@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cloner une diapositive dans une section spécifiée dans PowerPoint
 
 ## Introduction
@@ -84,11 +78,3 @@ Vous pouvez télécharger une version d'essai gratuite à partir du [Page d'essa
 La version d'essai présente certaines limitations. Pour bénéficier de toutes les fonctionnalités, envisagez d'en acquérir une. [permis temporaire](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je trouver une documentation plus détaillée ?
 Une documentation détaillée est disponible sur le [Page de documentation d'Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

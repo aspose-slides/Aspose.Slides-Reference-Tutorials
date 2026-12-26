@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT dia konvertálása PDF-be jegyzetekkel az Aspose.Slides for .NET használatával
 
 ## Prezentációs műveletek mestere: Diák zökkenőmentes konvertálása az Aspose.Slides segítségével
@@ -175,11 +170,3 @@ Készen állsz a következő lépésre? Fedezd fel az Aspose.Slides további fun
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével könnyedén kezelheti a prezentációkat az Aspose.Slides for .NET használatával. Merüljön el mélyebben a könyvtár képességeiben, és alakítsa át a prezentációk tartalmának kezelését és megosztását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

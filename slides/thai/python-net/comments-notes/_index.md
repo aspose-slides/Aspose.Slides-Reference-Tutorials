@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับความคิดเห็นและบันทึกของ PowerPoint สำหรับ Aspose.Slides Python
 
 บทช่วยสอนเกี่ยวกับความคิดเห็นและบันทึกของเราจะแสดงให้คุณเห็นถึงวิธีการนำคุณลักษณะการทำงานร่วมกันไปใช้ในเอกสาร PowerPoint โดยใช้ Aspose.Slides สำหรับ Python คำแนะนำทีละขั้นตอนเหล่านี้ครอบคลุมถึงการสร้างและการจัดรูปแบบบันทึกของผู้บรรยาย การจัดการทบทวนความคิดเห็น การควบคุมการมองเห็นบันทึกและความคิดเห็น และการทำงานกับเครื่องมือการทำงานร่วมกันด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ในทางปฏิบัติที่แสดงให้เห็นถึงวิธีการปรับปรุงการนำเสนอของคุณด้วยบันทึกอธิบายและกลไกการให้ข้อเสนอแนะเพื่อรองรับการทำงานร่วมกันเป็นทีม
@@ -44,11 +39,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

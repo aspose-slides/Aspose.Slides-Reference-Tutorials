@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a automação do PowerPoint com Aspose.Slides para .NET: Texto e Formas
 
 ## Introdução
@@ -168,11 +163,3 @@ Experimente implementar esses recursos em seu projeto hoje mesmo!
 - **Fórum de Suporte**: [Suporte Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Explore estes recursos para aprofundar seu conhecimento e aprimorar seus aplicativos usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

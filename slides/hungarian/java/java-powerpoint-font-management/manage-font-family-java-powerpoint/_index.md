@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűcsalád kezelése Java PowerPointban
 
 ## Bevezetés
@@ -74,11 +68,3 @@ Igen, az Aspose.Slides lehetővé teszi egyéni betűtípusok beágyazását a p
 Igen, az Aspose.Slides API-kat biztosít PowerPoint-bemutatók létrehozásához, módosításához és kezeléséhez teljes egészében kódon keresztül.
 ### Van elérhető próbaverzió az Aspose.Slides for Java-hoz?
 Igen, letöltheti az Aspose.Slides ingyenes próbaverzióját Java-hoz innen: [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

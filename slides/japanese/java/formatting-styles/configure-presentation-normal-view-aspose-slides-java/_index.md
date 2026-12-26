@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してプレゼンテーションの通常のビュー状態を構成する方法
 
 ## 導入
@@ -178,11 +173,3 @@ Aspose.Slides for Java プレゼンテーションの Normal View State の設�
 - **購入**ライセンスの購入については、 [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアル**トライアルを開始 [Aspose 無料トライアル](https://releases。aspose.com/slides/java/).
 - **サポート**参加する [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11) サポートのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

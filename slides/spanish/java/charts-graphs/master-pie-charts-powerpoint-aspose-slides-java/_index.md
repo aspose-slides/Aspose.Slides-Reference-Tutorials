@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree y personalice gráficos circulares en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -189,11 +184,3 @@ A3: Optimizar el manejo de datos y considerar técnicas de gestión de memoria p
 
 **P4: ¿Es posible exportar gráficos circulares a otros formatos?**
 A4: Sí, Aspose.Slides admite la exportación de gráficos a varios formatos de imágenes y documentos para una mayor compatibilidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

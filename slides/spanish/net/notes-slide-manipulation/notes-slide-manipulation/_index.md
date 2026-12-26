@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de diapositivas de notas con Aspose.Slides
-
 
 En la era digital actual, crear presentaciones atractivas es una habilidad esencial. Aspose.Slides para .NET es una potente herramienta que te permite manipular y personalizar tus diapositivas con facilidad. En esta guía paso a paso, te guiaremos por algunas tareas esenciales con Aspose.Slides para .NET. Explicaremos cómo administrar el encabezado y el pie de página en las diapositivas de notas, eliminar notas en diapositivas específicas y eliminar notas de todas las diapositivas.
 
@@ -173,12 +166,3 @@ Sí, puede obtener una licencia temporal para fines de prueba de [este enlace](h
 ### ¿Puedo manipular otros aspectos de las presentaciones de PowerPoint con Aspose.Slides para .NET?
 
 Sí, Aspose.Slides para .NET ofrece una amplia gama de funciones para la manipulación de presentaciones de PowerPoint, incluyendo diapositivas, formas, texto y más. Consulte la documentación para obtener más información.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesをマスターする: PowerPointの図形とテキストの「テキストをフラットに保つ」プロパティを変更する方法
 
 ## 導入
@@ -179,11 +174,3 @@ Aspose.Slides for Python を使えば、PowerPoint のテキスト書式を効�
 - **サポートフォーラム:** [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、PowerPointのテキストプロパティを管理するためのAspose.Slides Pythonの実装方法を包括的に解説しました。コーディングを楽しみ、プレゼンテーションのインパクトをさらに高めましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

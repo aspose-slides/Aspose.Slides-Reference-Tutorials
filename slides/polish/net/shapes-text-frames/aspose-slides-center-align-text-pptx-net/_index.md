@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyrównaj tekst do środka w PPTX przy użyciu Aspose.Slides dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -186,11 +181,3 @@ Gotowy na ulepszenie swojej gry prezentacyjnej? Spróbuj wdrożyć te techniki w
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z doskonaleniem obsługi prezentacji slajdów dzięki Aspose.Slides for .NET i obserwuj, jak wzrasta Twoja produktywność!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

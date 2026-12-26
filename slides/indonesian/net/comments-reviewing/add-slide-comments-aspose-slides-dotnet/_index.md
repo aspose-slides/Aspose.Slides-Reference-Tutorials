@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Komentar Slide di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -181,11 +176,3 @@ Jelajahi sumber daya lebih lanjut untuk meningkatkan penguasaan Anda terhadap As
 - **Opsi Pembelian**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis dan Lisensi Sementara**: [Coba Gratis](https://releases.aspose.com/slides/net/)Bahasa Indonesia: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**:Berinteraksi dengan komunitas di [Forum Dukungan Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

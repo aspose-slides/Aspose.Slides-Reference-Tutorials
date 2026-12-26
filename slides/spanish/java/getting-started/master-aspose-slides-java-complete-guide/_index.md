@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides para Java: Una guía completa para la creación de presentaciones y la gestión de diapositivas
 
 Bienvenido a su guía completa sobre el uso **Aspose.Slides para Java**, una potente biblioteca diseñada para simplificar la creación y manipulación de presentaciones en aplicaciones Java. Si alguna vez has tenido dificultades para gestionar diapositivas mediante programación o has necesitado una solución robusta para mejorar las funciones de tus presentaciones, este tutorial está diseñado especialmente para ti.
@@ -181,11 +176,3 @@ Ya dominas los conceptos básicos de Aspose.Slides para Java para crear, manipul
 - [Acceso de prueba gratuito](https://releases.aspose.com/slides/java/)
 - [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

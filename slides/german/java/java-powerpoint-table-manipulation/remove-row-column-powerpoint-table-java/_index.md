@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie Zeilen oder Spalten in einer PowerPoint-Tabelle mit Java
 
 ## Einführung
@@ -82,11 +76,3 @@ Ausführliche Dokumentation und Beispiele finden Sie auf der [Aspose.Slides für
 Ja, Aspose.Slides wird aufgrund seiner robusten Funktionen und Leistung häufig in Unternehmensumgebungen zur Automatisierung von PowerPoint-Aufgaben verwendet.
 ### Kann ich Aspose.Slides vor dem Kauf ausprobieren?
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

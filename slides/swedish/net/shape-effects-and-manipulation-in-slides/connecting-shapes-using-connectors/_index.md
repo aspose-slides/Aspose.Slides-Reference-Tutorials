@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Koppla ihop former sömlöst i .NET
 
 ## Introduktion
@@ -85,11 +79,3 @@ Aspose.Slides för .NET stöder koppling av olika former, inklusive grundläggan
 Utforska Aspose.Slides-dokumentationen för metoder för att anpassa kopplingens utseende, till exempel linjestil och färg.
 ### Finns det ett communityforum för support av Aspose.Slides?
 Ja, du kan få hjälp och dela dina erfarenheter i [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

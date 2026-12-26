@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션 노트 처리 자동화
 
 ## 소개
@@ -156,11 +151,3 @@ using (Presentation pres = new Presentation(pptxFileName))
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides를 사용하여 PowerPoint 자동화를 .NET 애플리케이션에 원활하게 통합할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

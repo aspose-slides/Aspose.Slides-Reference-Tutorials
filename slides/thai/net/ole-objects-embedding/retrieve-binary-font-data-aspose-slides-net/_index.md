@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกข้อมูลฟอนต์ไบนารีจาก PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 คุณเคยจำเป็นต้องดึงข้อมูลแบบอักษรโดยตรงจากงานนำเสนอ PowerPoint ของคุณหรือไม่ ไม่ว่าจะเพื่อสร้างการออกแบบที่กำหนดเองหรือเพื่อให้แน่ใจว่าเอกสารต่างๆ มีความสอดคล้องกัน การดึงข้อมูลแบบอักษรไบนารีก็มีประโยชน์อย่างยิ่ง บทช่วยสอนนี้ใช้ประโยชน์จากพลังของ **Aspose.Slides สำหรับ .NET** เพื่อให้บรรลุภารกิจนี้ได้อย่างง่ายดาย
@@ -115,11 +110,3 @@ File.WriteAllBytes(outFilePath, bytes);
 - **สนับสนุน**- [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อใช้ประโยชน์จากศักยภาพทั้งหมดของการนำเสนอด้วย Aspose.Slides สำหรับ .NET ลองใช้เทคนิคเหล่านี้วันนี้และปลดล็อกความสามารถใหม่ๆ ในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie einer PowerPoint-Folie mit Aspose.Slides in Python eine Ellipsenform hinzu
 
 ## Einführung
@@ -136,11 +131,3 @@ Um tiefer in Aspose.Slides für Python einzutauchen:
 - **Support-Forum**: [Treten Sie der Community bei](https://forum.aspose.com/c/slides/11)
 
 Verbessern Sie Ihre Präsentationen noch heute, indem Sie Aspose.Slides in Ihren Workflow integrieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

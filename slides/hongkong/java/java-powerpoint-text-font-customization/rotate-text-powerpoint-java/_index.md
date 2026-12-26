@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中旋轉文本
 
 ## 介紹
@@ -83,11 +77,3 @@ presentation.save(dataDir + "RotateText_out.pptx", SaveFormat.Pptx);
 如需詳細文檔，請訪問 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)。您也可以透過以下方式獲得社群支持 [Aspose.Slides 論壇](https://forum。aspose.com/c/slides/11).
 ### 如何獲得 Aspose.Slides 的臨時許可證？
 您可以從 [這裡](https://purchase.aspose.com/temporary-license/) 不受限制地評估 Aspose.Slides。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

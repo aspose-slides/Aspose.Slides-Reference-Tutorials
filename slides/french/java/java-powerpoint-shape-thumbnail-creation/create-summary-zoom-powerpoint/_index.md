@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un zoom récapitulatif dans PowerPoint
 
 ## Introduction
@@ -115,11 +109,3 @@ Oui, vous pouvez télécharger une version d'essai gratuite d'Aspose.Slides pour
 Vous pouvez obtenir une licence temporaire auprès du [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je trouver plus d'exemples et de support pour Aspose.Slides pour Java ?
 Vous pouvez trouver plus d'exemples et demander de l'aide sur le [Forum d'assistance Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

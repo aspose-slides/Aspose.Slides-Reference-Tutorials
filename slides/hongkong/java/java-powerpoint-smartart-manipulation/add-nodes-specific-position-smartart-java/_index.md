@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 SmartArt 中的特定位置新增節點
 
 ## 介紹
@@ -78,11 +72,3 @@ Aspose.Slides 支援各種 PowerPoint 格式，確保與大多數版本相容。
 是的，Aspose.Slides 為多種程式語言提供了函式庫，包括 .NET 和 Python。
 ### Aspose.Slides 有試用版嗎？
 是的，您可以從下載免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

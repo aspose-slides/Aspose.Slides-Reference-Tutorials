@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพเคลื่อนไหวข้อความตามตัวอักษรใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ effect.DelayBetweenTextParts = -1.5f; // การเปลี่ยนแปล
 - **ทดลองใช้งานฟรี**:ทดสอบฟีเจอร์ต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**: สมัครได้ที่นี่: [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: ต้องการความช่วยเหลือ? ติดต่อเราได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

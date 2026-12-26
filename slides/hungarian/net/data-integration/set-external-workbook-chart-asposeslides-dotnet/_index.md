@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Külső munkafüzet beállítása diagramhoz az Aspose.Slides .NET-ben: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Igen, a külső munkafüzet rendszeres időközönkénti újbóli lekérésével
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy teljes mértékben kihasználd az Aspose.Slides lehetőségeit .NET projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

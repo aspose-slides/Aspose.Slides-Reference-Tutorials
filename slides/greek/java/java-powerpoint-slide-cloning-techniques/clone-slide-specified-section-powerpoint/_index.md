@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση διαφάνειας σε καθορισμένη ενότητα στο PowerPoint
 
 ## Εισαγωγή
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 Η δοκιμαστική έκδοση έχει ορισμένους περιορισμούς. Για πλήρεις δυνατότητες, σκεφτείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;
 Λεπτομερής τεκμηρίωση είναι διαθέσιμη στο [Σελίδα τεκμηρίωσης Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

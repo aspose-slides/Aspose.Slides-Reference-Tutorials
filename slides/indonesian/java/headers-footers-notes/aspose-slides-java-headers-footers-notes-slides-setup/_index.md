@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Header dan Footer untuk Slide Catatan di Java dengan Aspose.Slides
 
 Selamat datang di panduan lengkap tentang cara menyiapkan header dan footer untuk slide catatan menggunakan Aspose.Slides untuk Java. Baik Anda sedang mempersiapkan presentasi untuk tim atau klien, memiliki informasi header dan footer yang konsisten di semua slide dapat meningkatkan profesionalisme dokumen Anda secara signifikan.
@@ -177,11 +172,3 @@ A: Optimalkan kinerja dengan memuat hanya slide yang diperlukan dan pastikan pra
 - **Unduh**: [Aspose.Slides untuk Rilis Java](https://releases.aspose.com/slides/java/)
 - **Pembelian**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Coba Aspose.Slides Gratis](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

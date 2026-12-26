@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Import a PDF into PowerPoint Using Aspose.Slides for .NET
 
 Welcome to this comprehensive guide on importing PDF documents into PowerPoint presentations seamlessly with Aspose.Slides for .NET. Whether you're aiming to create dynamic presentations from existing documents or streamline your workflow, this tutorial is designed to be your go-to resource.

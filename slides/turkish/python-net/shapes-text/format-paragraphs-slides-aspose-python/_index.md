@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides'ı Kullanarak Slaytlardaki Paragrafları Biçimlendirme
 
 ## giriiş
@@ -163,11 +158,3 @@ Sonraki adımlar olarak Aspose.Slides tarafından sunulan diğer özellikleri ke
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides'ı kullanarak sunumlarınızı dinamik ve görsel olarak çekici metin biçimlendirmeyle geliştirebilirsiniz. Slayt kreasyonlarınızı bir üst seviyeye taşımak için bu özellikleri bugün uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

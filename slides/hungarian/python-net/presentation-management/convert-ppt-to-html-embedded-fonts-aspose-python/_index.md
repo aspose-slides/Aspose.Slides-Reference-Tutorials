@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT konvertálása HTML-be beágyazott betűtípusokkal az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -184,11 +179,3 @@ A: Gyakori problémák lehetnek a hiányzó betűtípusok és a helytelen fájle
 - **Ingyenes próbaverzió**: [Próbáld ki](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

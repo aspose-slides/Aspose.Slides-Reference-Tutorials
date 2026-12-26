@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić oś kategorii wykresu w programie PowerPoint za pomocą Aspose.Slides dla języka Python: przewodnik krok po kroku
 
 ## Wstęp
@@ -160,11 +155,3 @@ Wypróbuj te zmiany w swoim kolejnym projekcie PowerPoint i zobacz różnicę!
 - **Kup licencję:** [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Zacznij tutaj](https://releases.aspose.com/slides/python-net/) / [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

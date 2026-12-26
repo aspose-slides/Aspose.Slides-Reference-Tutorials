@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie miniatur kształtów za pomocą Aspose.Slides dla języka Python
 
 ## Jak utworzyć miniaturę kształtu za pomocą Aspose.Slides dla języka Python
@@ -163,11 +158,3 @@ Gotowy na stworzenie własnych miniatur kształtów? Spróbuj wdrożyć to rozwi
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for Python już dziś i odkryj nowe możliwości efektywnego zarządzania prezentacjami PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

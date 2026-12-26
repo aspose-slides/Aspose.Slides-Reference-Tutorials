@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configurar una presentación en modo de solo lectura con Aspose.Slides para .NET
 
 ## Introducción
@@ -142,11 +137,3 @@ Siguiendo esta guía, ha aprendido a configurar una presentación como de solo l
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Al comprender estos pasos y recursos, estará bien preparado para gestionar eficazmente la seguridad de sus presentaciones con Aspose.Slides para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

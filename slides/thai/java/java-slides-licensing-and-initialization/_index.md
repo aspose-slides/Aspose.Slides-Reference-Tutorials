@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การอนุญาตสิทธิ์และการเริ่มต้น Java Slides
-
 
 ในโลกของ Java Slides การอนุญาตสิทธิ์และการเริ่มต้นใช้งานถือเป็นขั้นตอนแรกที่สำคัญ Aspose.Slides สำหรับ Java มอบแพลตฟอร์มอันทรงพลังสำหรับการสร้างงานนำเสนอและสไลด์โชว์อันน่าทึ่ง ในบทความนี้ เราจะแนะนำคุณตลอดกระบวนการอนุญาตสิทธิ์และการเริ่มต้นใช้งาน Aspose.Slides สำหรับ Java เพื่อให้แน่ใจว่าคุณมีเครื่องมือทั้งหมดที่จำเป็นในการสร้างงานนำเสนอที่น่าดึงดูด
 
@@ -46,11 +39,3 @@
 ## บทช่วยสอนการออกใบอนุญาตและการเริ่มต้น Java Slides
 ### [สไลด์การออกใบอนุญาตแบบวัดปริมาณการใช้งานใน Java](./metered-licensing-java-slides/)
 เพิ่มประสิทธิภาพ Aspose.Slides ของคุณสำหรับการใช้งาน Java ด้วย Metered Licensing เรียนรู้วิธีการตั้งค่าและตรวจสอบการใช้ API ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

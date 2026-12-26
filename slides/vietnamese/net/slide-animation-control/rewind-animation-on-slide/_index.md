@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ hoạt ảnh tua lại trong bài thuyết trình với Aspose.Slides
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Có, bạn có thể khám phá các tính năng bằng cách nhận bản dùng
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để tìm kiếm sự hỗ trợ và tham gia vào cộng đồng.
 ### Tôi có thể mua giấy phép tạm thời cho Aspose.Slides dành cho .NET không?
 Có, bạn có thể xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

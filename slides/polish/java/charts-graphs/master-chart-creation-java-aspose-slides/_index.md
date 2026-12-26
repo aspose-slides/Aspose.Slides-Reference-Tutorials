@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia i dostosowywania wykresów w slajdach Java za pomocą Aspose.Slides
 
 Odblokuj moc wizualizacji danych, opanowując tworzenie wykresów i dostosowywanie ich za pomocą Aspose.Slides for Java. Ten kompleksowy samouczek przeprowadzi Cię przez proces tworzenia, konfigurowania i zapisywania wykresów w slajdach programu PowerPoint, aby Twoje dane były angażujące i wnikliwe.
@@ -219,11 +214,3 @@ Gotowy, aby podnieść poziom swoich prezentacji? Spróbuj wdrożyć te rozwiąz
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

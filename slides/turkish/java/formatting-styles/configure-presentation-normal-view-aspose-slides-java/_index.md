@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanılarak Sunum Normal Görünüm Durumu Nasıl Yapılandırılır
 
 ## giriiş
@@ -178,11 +173,3 @@ Java sunumları için Aspose.Slides'da Normal Görünüm Durumunu yapılandırma
 - **Satın almak**: Lisans satın almak için şu adresi ziyaret edin: [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Bir denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/slides/java/).
 - **Destek**: Katılın [Aspose Topluluk Forumları](https://forum.aspose.com/c/slides/11) destek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

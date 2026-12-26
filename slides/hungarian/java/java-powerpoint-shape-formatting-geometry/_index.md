@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint alakzatformázás és geometria
 
 ## Bevezetés
@@ -82,11 +76,3 @@ Ebben a részletes, lépésről lépésre szóló útmutatóban megtudhatod, hog
 Tanuld meg, hogyan kérhetsz le alakzat-fazetta hatékony adatokat PowerPointban az Aspose.Slides for Java használatával. Dobd fel prezentációidat lenyűgöző vizuális effektekkel.
 ### [Alakzatok elrejtése a PowerPointban](./hide-shapes-powerpoint/)
 Tanuld meg, hogyan rejthetsz el alakzatokat PowerPointban az Aspose.Slides for Java segítségével részletes, lépésről lépésre szóló útmutatónkkal. Tökéletes minden szintű Java-fejlesztő számára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

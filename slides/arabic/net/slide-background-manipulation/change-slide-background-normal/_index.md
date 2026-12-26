@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير خلفية الشريحة في Aspose.Slides .NET
-
 
 في عالم تصميم العروض التقديمية، يُعدّ إنشاء شرائح جذابة وجذابة أمرًا بالغ الأهمية. تُعد Aspose.Slides for .NET أداة فعّالة تُتيح لك التعامل مع عروض PowerPoint التقديمية برمجيًا. في هذا الدليل المُفصّل، سنوضح لك كيفية تغيير خلفية الشريحة باستخدام Aspose.Slides for .NET. يُمكن أن يُساعدك هذا على تحسين المظهر المرئي لعروضك التقديمية وجعلها أكثر تأثيرًا. 
 
@@ -107,11 +100,3 @@ pres.Save(dataDir + "ContentBG_out.pptx", SaveFormat.Pptx);
 ### 5. كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Slides لـ .NET؟
 
 إذا كنت بحاجة إلى ترخيص مؤقت لمشروعك، يمكنك الحصول عليه من [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

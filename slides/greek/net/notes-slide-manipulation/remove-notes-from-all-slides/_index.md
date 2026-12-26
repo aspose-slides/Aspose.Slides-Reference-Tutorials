@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση σημειώσεων από όλες τις διαφάνειες
-
 
 Εάν είστε προγραμματιστής .NET που εργάζεστε με παρουσιάσεις PowerPoint, ενδέχεται να χρειαστεί να αφαιρέσετε σημειώσεις από όλες τις διαφάνειες της παρουσίασής σας. Αυτό μπορεί να είναι χρήσιμο όταν θέλετε να καθαρίσετε τις διαφάνειές σας και να εξαλείψετε τυχόν πρόσθετες πληροφορίες που δεν προορίζονται για το κοινό σας. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία χρήσης του Aspose.Slides για .NET για να ολοκληρώσετε αυτήν την εργασία αποτελεσματικά.
 
@@ -105,11 +98,3 @@ presentation.Save(dataDir + "PresentationWithoutNotes.pptx", SaveFormat.Pptx);
 ### 5. Υποστηρίζει το Aspose.Slides για .NET τις πιο πρόσφατες μορφές PowerPoint;
 
 Ναι, το Aspose.Slides για .NET υποστηρίζει ένα ευρύ φάσμα μορφών PowerPoint, συμπεριλαμβανομένων των πιο πρόσφατων εκδόσεων. Μπορείτε να ανατρέξετε στην τεκμηρίωση για λεπτομέρειες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

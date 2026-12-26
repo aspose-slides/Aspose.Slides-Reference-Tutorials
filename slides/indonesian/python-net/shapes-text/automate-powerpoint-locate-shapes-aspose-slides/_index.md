@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan PowerPoint: Menemukan dan Memanipulasi Bentuk dalam Slide Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -174,12 +169,3 @@ Untuk lebih mengeksplorasi apa yang ditawarkan Aspose.Slides, pertimbangkan untu
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini dirancang untuk membantu Anda memulai mengotomatiskan presentasi PowerPoint menggunakan Python. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

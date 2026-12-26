@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott betűtípusok hozzáadása PowerPointban Java használatával
 
 ## Bevezetés
@@ -77,11 +71,3 @@ Igen, a betűtípusok beágyazása kismértékben növelheti a prezentáció fá
 Az Aspose.Slides for Java támogatja a TrueType betűtípusok beágyazását, amely a prezentációkban gyakran használt betűtípusok széles skáláját lefedi.
 ### Beágyazhatok betűtípusokat programozottan az Aspose.Slides for Java használatával?
 Igen, ahogy ebben az oktatóanyagban is látható, programozottan beágyazhatsz betűtípusokat az Aspose.Slides for Java API használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

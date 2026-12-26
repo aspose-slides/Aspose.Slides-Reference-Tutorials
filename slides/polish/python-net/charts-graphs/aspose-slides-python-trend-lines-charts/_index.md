@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides dla języka Python: dodawanie linii trendu do wykresów w prezentacjach
 
 ## Wstęp
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Wniosek
 
 Dzięki temu przewodnikowi nauczyłeś się, jak używać Aspose.Slides for Python do tworzenia i dostosowywania linii trendu na wykresach w prezentacjach. Te techniki mogą znacznie zwiększyć atrakcyjność wizualną i głębię analityczną Twoich slajdów opartych na danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

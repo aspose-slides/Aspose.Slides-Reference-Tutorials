@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání hypertextového odkazu do textového pole v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -84,11 +78,3 @@ Podporu můžete získat od komunity Aspose [zde](https://forum.aspose.com/c/sli
 Ano, dočasné licence je možné zakoupit. [zde](https://purchase.aspose.com/temporary-license/).
 ### Je Aspose.Slides kompatibilní s jinými knihovnami Java?
 Aspose.Slides se dobře integruje s různými knihovnami Java pro komplexní práci s PowerPointem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y agregar un gráfico circular a una presentación usando Aspose.Slides para .NET
 ## Introducción
 Crear presentaciones atractivas a menudo implica más que solo texto; elementos visuales como gráficos pueden mejorar significativamente el impacto de la narrativa de datos. Si desea agregar gráficos circulares dinámicos a sus presentaciones de PowerPoint mediante programación, **Aspose.Slides para .NET** Es una herramienta potente que facilita y agiliza esta tarea. Este tutorial le guiará en el proceso de agregar un gráfico circular a una diapositiva de presentación y configurarlo con fuentes de datos externas.
@@ -130,11 +125,3 @@ Explore más personalizando estilos de gráficos, agregando más tipos de gráfi
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 ¡Comience hoy mismo a integrar Aspose.Slides en sus proyectos para mejorar y automatizar sus presentaciones de PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

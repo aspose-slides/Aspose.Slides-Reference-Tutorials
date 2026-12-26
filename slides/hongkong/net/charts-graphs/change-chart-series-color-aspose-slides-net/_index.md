@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 變更 PowerPoint 中的圖表系列顏色
 
 ## 介紹
@@ -165,11 +160,3 @@ pres.Save(dataDir + "/output.pptx");
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過掌握 Aspose.Slides，您可以根據您的特定需求創建動態且具有視覺吸引力的簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

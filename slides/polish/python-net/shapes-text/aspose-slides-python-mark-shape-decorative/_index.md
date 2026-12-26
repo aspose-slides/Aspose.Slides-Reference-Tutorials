@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak oznaczać kształty jako dekoracyjne w Aspose.Slides dla Pythona: kompleksowy przewodnik
 
 dynamicznym świecie prezentacji kluczowa jest kontrola nad każdym szczegółem. Niezależnie od tego, czy przygotowujesz slajdy na konferencję, czy spotkanie zespołu, wizualnie atrakcyjna treść może zrobić całą różnicę. Jedną często pomijaną, ale potężną funkcją w projektowaniu prezentacji jest oznaczanie niektórych kształtów jako dekoracyjnych. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Slides dla Pythona, aby płynnie tworzyć i oznaczać kształty jako dekoracyjne, poprawiając estetykę slajdów bez zmiany ich podstawowej funkcjonalności.
@@ -138,11 +133,3 @@ Nauczyłeś się, jak używać Aspose.Slides for Python, aby dodawać i oznacza�
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten samouczek ma na celu zapewnienie kompleksowego zrozumienia oznaczania kształtów jako dekoracyjnych przy użyciu Aspose.Slides dla Pythona. Wypróbuj go i zobacz, jak może ulepszyć Twoje projekty prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

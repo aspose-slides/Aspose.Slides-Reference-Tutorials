@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Schritt-für-Schritt-Anleitung: Erstellen Sie ein Donut-Diagramm mit Aspose.Slides .NET
 
 ## Einführung
@@ -192,11 +187,3 @@ Speichern Sie Ihre Präsentation abschließend in einem angegebenen Verzeichnis:
 ```csharp
 pres.Save(dataDir + "chart.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Voeg tijdelijke aanduidingen toe aan Java-dia's met Aspose.Slides: een uitgebreide handleiding voor ontwikkelaars
 
 ## Invoering
@@ -187,11 +182,3 @@ A5: Optimaliseer door ongebruikte objecten te verwijderen en het geheugen effect
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Java-documentatie](https://reference.aspose.com/slides/java/)
 - **Download**: [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

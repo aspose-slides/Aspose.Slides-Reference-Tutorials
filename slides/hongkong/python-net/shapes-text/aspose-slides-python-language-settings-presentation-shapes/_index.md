@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 在 PowerPoint 形狀中設定語言
 ## 介紹
 您是否厭倦了手動調整 PowerPoint 形狀中的文字的語言設定？無論您正在進行國際演示還是需要跨不同語言進行一致的拼字檢查，自動化此過程都可以節省時間並提高準確性。本綜合指南將向您展示如何使用 Aspose.Slides Python（一個功能強大的函式庫，可簡化以程式設計方式管理 PowerPoint 檔案）設定簡報語言和形狀文字。
@@ -137,11 +132,3 @@ A5：訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以
 - **購買和免費試用：** 考慮訂閱以獲得完整存取權限或從免費試用開始 [Aspose 購買](https://purchase。aspose.com/buy).
 - **臨時執照：** 透過以下方式取得臨時許可證 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入討論並尋求協助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

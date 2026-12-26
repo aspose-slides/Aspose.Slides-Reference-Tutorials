@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء SmartArt واستخراج الصور المصغرة باستخدام Aspose.Slides في Java
 
 إنشاء عروض تقديمية جذابة بصريًا أمر بالغ الأهمية، سواء كنت تُعدّ تقريرًا تجاريًا أو عرض شرائح تعليميًا. إحدى طرق تحسين عروضك التقديمية هي استخدام رسومات SmartArt لعرض المعلومات بفعالية. سيرشدك هذا البرنامج التعليمي إلى كيفية إنشاء شكل SmartArt في عرض تقديمي واستخراج صورة مصغرة من الملاحظة الفرعية باستخدام Aspose.Slides لجافا.
@@ -166,11 +161,3 @@ public class FeatureSmartArtThumbnail {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 جرّب Aspose.Slides لـ Java واكتشف الإمكانات الكاملة لعروضك التقديمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

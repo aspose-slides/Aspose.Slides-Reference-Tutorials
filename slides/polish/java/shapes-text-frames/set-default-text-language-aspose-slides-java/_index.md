@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć domyślny język tekstowy w prezentacjach Java przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -186,12 +181,3 @@ W tym samouczku nauczyłeś się, jak używać Aspose.Slides for Java, aby ustaw
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Możesz swobodnie kontaktować się z nami w razie pytań lub dzielić się swoimi doświadczeniami z Aspose.Slides w komentarzach poniżej. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

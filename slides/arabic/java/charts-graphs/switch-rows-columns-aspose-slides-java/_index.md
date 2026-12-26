@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تبديل الصفوف والأعمدة في مخطط باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -170,11 +165,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/Test_out.pptx", SaveFormat.Pptx);
 - نسخة تجريبية مجانية: [جرب Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - رخصة مؤقتة: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

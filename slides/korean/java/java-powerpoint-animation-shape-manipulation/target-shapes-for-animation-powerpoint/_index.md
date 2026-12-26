@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 애니메이션을 위한 대상 모양
 
 ## 소개
@@ -70,11 +64,3 @@ Aspose.Slides 커뮤니티 포럼에서 지원과 도움을 요청할 수 있습
 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### Java용 Aspose.Slides를 어디서 구매할 수 있나요?
 Aspose.Slides for Java는 웹사이트에서 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งแผนภูมิ PowerPoint ให้เป็นผู้เชี่ยวชาญด้วย Aspose.Slides สำหรับ Python: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ def save_presentation():
    - ใช้ `pip install aspose.slides` เพื่อเพิ่มมันเข้าสู่สภาพแวดล้อมของคุณ
 2. **ฉันสามารถใช้ไลบรารีนี้กับประเภทแผนภูมิอื่นได้หรือไม่**
    - ใช่ Aspose.Slides รองรับแผนภูมิประเภทต่างๆ โปรดอ่านเอกสารประกอบเพื่อดูรายละเอียดเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

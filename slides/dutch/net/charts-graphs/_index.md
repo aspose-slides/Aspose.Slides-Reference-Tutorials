@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken en -tutorials voor Aspose.Slides .NET
 
 Leer hoe u overtuigende datavisualisaties maakt met onze Aspose.Slides .NET-diagramtutorials. Deze gedetailleerde handleidingen laten zien hoe u verschillende diagramtypen maakt, diagramelementen aanpast, visuele componenten opmaakt en verbinding maakt met dynamische gegevensbronnen. Elke tutorial bevat werkende C#-codevoorbeelden die laten zien hoe u professioneel ogende diagrammen implementeert die uw data effectief visualiseren en de analytische mogelijkheden van uw PowerPoint-gebaseerde .NET-applicaties verbeteren.
@@ -266,11 +261,3 @@ Leer hoe u rijen en kolommen in grafieken kunt verwisselen met Aspose.Slides voo
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

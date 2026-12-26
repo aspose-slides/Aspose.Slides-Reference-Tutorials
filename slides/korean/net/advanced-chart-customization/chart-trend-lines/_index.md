@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET에서 차트 추세선 탐색
-
 
 데이터 시각화 및 프레젠테이션 분야에서 차트를 활용하는 것은 정보를 효과적으로 전달하는 강력한 방법이 될 수 있습니다. Aspose.Slides for .NET은 차트에 추세선을 추가하는 기능을 포함하여 차트 작업에 필요한 다양한 기능을 제공합니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 차트에 추세선을 추가하는 과정을 단계별로 자세히 살펴보겠습니다. 
 
@@ -153,11 +146,3 @@ Aspose.Slides for .NET은 차트를 쉽게 만들고 조작할 수 있는 다재
 
 ### Aspose.Slides for .NET을 사용하려면 임시 라이선스가 필요합니까?
 Aspose.Slides for .NET에 대한 임시 라이선스를 다음에서 얻을 수 있습니다. [이 링크](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

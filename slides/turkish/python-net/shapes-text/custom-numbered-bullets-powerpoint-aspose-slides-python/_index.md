@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python kullanılarak PowerPoint'te Özel Numaralı Madde İşaretli Listeler
 
 ## giriiş
@@ -111,11 +106,3 @@ Son olarak yapılandırdığınız sunumu kaydedin:
 ```python
 # Sunuyu kaydet\sunum.save("ÇIKTI_DİZİNİNİZ/metin_ayarla_özel_maddeler_sayısı_çıkış.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

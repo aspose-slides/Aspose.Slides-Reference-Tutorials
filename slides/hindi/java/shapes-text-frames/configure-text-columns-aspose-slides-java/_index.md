@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides में टेक्स्ट कॉलम को कैसे कॉन्फ़िगर करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -217,11 +212,3 @@ Aspose.Slides के साथ काम करते समय, इन सु�
 - **मुफ्त परीक्षण:** के साथ शुरू [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/) सुविधाओं का परीक्षण करने के लिए.
 - **अस्थायी लाइसेंस:** के माध्यम से विस्तारित परीक्षण क्षमताएं प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** समुदाय या Aspose समर्थन से जुड़ें [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

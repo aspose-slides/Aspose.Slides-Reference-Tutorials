@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 Java 簡報中的表格操作
 ## 如何使用 Aspose.Slides for Java 在簡報中建立和操作表格
 在當今快節奏的數位世界中，創建動態簡報比以往任何時候都更加重要。使用 Aspose.Slides for Java，您只需幾行程式碼即可在 PowerPoint 投影片中無縫建立和操作表格。本教學將引導您完成設定 Aspose.Slides for Java 的過程並實作各種功能以增強您的簡報。
@@ -214,11 +209,3 @@ try {
 
 ### 結論
 現在您已經了解如何設定 Aspose.Slides for Java、如何建立和操作 PowerPoint 投影片中的表格、如何自訂儲存格文字、如何垂直對齊文字以及如何儲存簡報。透過掌握這些技能，您可以毫不費力地使用動態、數據豐富的表格來增強您的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

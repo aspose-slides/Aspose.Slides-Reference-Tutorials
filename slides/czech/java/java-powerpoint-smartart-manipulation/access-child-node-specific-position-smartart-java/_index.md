@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k podřízenému uzlu na určité pozici v grafice SmartArt
 
 ## Zavedení
@@ -106,11 +100,3 @@ Aspose.Slides podporuje různá rozvržení SmartArt, jako je seznam, proces, cy
 Podporu můžete získat od [Fórum komunity Aspose](https://forum.aspose.com/c/slides/11) nebo se podívejte na rozsáhlý [dokumentace](https://reference.aspose.com/slides/java/).
 ### Mohu si koupit plnou licenci pro Aspose.Slides pro Javu?
 Ano, můžete si zakoupit plnou licenci od [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

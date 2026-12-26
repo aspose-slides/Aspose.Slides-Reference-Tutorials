@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekstopmaak in PowerPoint-tabellen onder de knie krijgen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -167,11 +162,3 @@ Ontdek meer functies van Aspose.Slides door de uitgebreide documentatie te raadp
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Zet de eerste stap naar professioneel presentatieontwerp met Aspose.Slides en til uw PowerPoint-dia's naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u regelgebaseerde lettertypevervanging in presentaties implementeert met Aspose.Slides voor Python
 
 ## Invoering
@@ -171,11 +166,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u regelgebaseerde lettertype
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Klaar om je nieuwe vaardigheden in de praktijk te brengen? Ontdek vandaag nog de volledige mogelijkheden van Aspose.Slides voor Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

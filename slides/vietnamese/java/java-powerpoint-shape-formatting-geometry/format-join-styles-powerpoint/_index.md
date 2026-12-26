@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng Kiểu nối trong PowerPoint
 
 ## Giới thiệu
@@ -120,11 +114,3 @@ Có, bạn có thể nhận được bản dùng thử miễn phí từ [đây](
 Kiểu nối đường thẳng đề cập đến hình dạng của các góc nơi hai đường thẳng gặp nhau. Các kiểu phổ biến bao gồm Miter, Bevel và Round.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Slides cho Java ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

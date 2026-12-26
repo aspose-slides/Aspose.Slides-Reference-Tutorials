@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj niestandardowy błąd w slajdach Java
-
 
 ## Wprowadzenie do dodawania niestandardowych pasków błędów w slajdach Java przy użyciu Aspose.Slides
 
@@ -158,11 +151,3 @@ Można przechodzić przez punkty danych i ustawiać niestandardowe wartości sł
 ### Czy można ukryć paski błędów dla określonych punktów danych?
 
 Tak, możesz kontrolować widoczność pasków błędów dla poszczególnych punktów danych, ustawiając `setVisible` własność `IErrorBarsFormat` obiekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

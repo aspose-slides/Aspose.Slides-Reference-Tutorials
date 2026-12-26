@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyczyść określone punkty danych serii wykresów za pomocą Aspose.Slides .NET
-
 
 Aspose.Slides for .NET to potężna biblioteka, która umożliwia programową pracę z prezentacjami PowerPoint. W tym samouczku przeprowadzimy Cię przez proces czyszczenia określonych punktów danych serii wykresów w prezentacji PowerPoint przy użyciu Aspose.Slides for .NET. Pod koniec tego samouczka będziesz w stanie z łatwością manipulować punktami danych wykresów.
 
@@ -103,11 +96,3 @@ Tak, możesz dostosować wygląd wykresów, modyfikując ich właściwości, tak
 
 ### Czy istnieje społeczność lub środowisko programistów dla Aspose.Slides dla .NET?
 Tak, możesz dołączyć do społeczności Aspose na ich forum, aby dyskutować, zadawać pytania i dzielić się swoimi doświadczeniami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

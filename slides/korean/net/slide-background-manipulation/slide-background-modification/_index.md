@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 슬라이드 배경 수정
-
 
 시각적으로 매력적인 프레젠테이션을 만들 때 배경은 매우 중요한 역할을 합니다. Aspose.Slides for .NET을 사용하면 슬라이드 배경을 손쉽게 사용자 지정할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 슬라이드 배경을 수정하는 방법을 살펴보겠습니다. 
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NET은 슬라이드 생성, 조작, 다양한 형식으로의
 ### 5. 프레젠테이션의 여러 슬라이드에 대한 슬라이드 배경을 사용자 지정할 수 있나요?
 
 네, Aspose.Slides for .NET을 사용하여 프레젠테이션의 모든 슬라이드 배경을 수정할 수 있습니다. 사용자 지정하려는 슬라이드를 선택하고 이 튜토리얼에 설명된 단계를 따르세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 25
 url: /java/data-manipulation/setting-callout-data-label-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Callout For Data Label in Java Slides
-
 
 ## Introduction to Setting Callout for Data Label in Aspose.Slides for Java
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 These are some common customization options for data labels and callouts in Aspose.Slides for Java. You can further tailor the appearance to your specific needs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

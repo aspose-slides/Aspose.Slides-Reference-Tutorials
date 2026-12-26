@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное разделение текста на столбцы в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -194,11 +189,3 @@ String[] columnsText = textFrame.splitTextByColumns();
 - **Форум поддержки:** [Присоединяйтесь к обсуждению](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь экспериментировать и исследовать дальше с Aspose.Slides для Java, улучшая свои презентации способами, которые вы никогда не считали возможными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

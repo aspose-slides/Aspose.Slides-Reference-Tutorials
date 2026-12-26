@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить встроенный видеокадр в PowerPoint
 
 ## Введение
@@ -101,11 +95,3 @@ Aspose.Slides поддерживает различные видеоформат
 Да, вам нужна действующая лицензия для использования Aspose.Slides. Вы можете получить временную лицензию для оценки.
 ### Могу ли я настроить размер и положение видеокадра?
 Да, вы можете настроить размер и положение, задав соответствующие параметры при добавлении видеокадра.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

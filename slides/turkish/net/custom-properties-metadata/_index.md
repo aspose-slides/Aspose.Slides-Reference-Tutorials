@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET için PowerPoint Özel Özellikler ve Meta Veri Eğitimleri
 
 Özel özellik eğitimlerimiz, .NET'te Aspose.Slides kullanarak belge meta verilerinin nasıl yönetileceğini gösterir. Bu pratik kılavuzlar, yerleşik belge özelliklerini nasıl okuyup yazacağınızı, özel meta veri alanları nasıl oluşturacağınızı, kategorizasyon sistemlerini nasıl uygulayacağınızı ve belge yönetimi için meta verileri nasıl kullanacağınızı gösterir. Her eğitim, daha iyi organizasyon ve aranabilirlik için kapsamlı sunum bilgilerini koruyan uygulamalar oluşturmanıza yardımcı olan yaygın meta veri senaryoları için çalışan C# kod örnekleri içerir.
@@ -59,11 +54,3 @@ Aspose.Slides for .NET kullanarak yazar ve başlık gibi PowerPoint sunum özell
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

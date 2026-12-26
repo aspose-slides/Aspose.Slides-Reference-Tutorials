@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET でプレゼンテーション スライドをリシェイプする
 
 ## 導入
@@ -78,11 +72,3 @@ A: はい、機能については [無料トライアル](https://releases.aspos
 A: をご覧ください [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) サポートを得てコミュニティと関わります。
 ### Q: Aspose.Slides for .NET の一時ライセンスを取得するにはどうすればよいですか?
 A: 取得できます [一時ライセンス](https://purchase.aspose.com/temporary-license/) 評価目的のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

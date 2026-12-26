@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xóa Ghi chú Slide khỏi PowerPoint một cách hiệu quả bằng Aspose.Slides Python
 
 ## Giới thiệu
@@ -140,11 +135,3 @@ Bước tiếp theo, hãy khám phá thêm nhiều tính năng của Aspose.Slid
 - **Diễn đàn hỗ trợ:** [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích trong việc chứng minh cách sử dụng Aspose.Slides với Python cho nhu cầu thuyết trình của bạn. Bắt đầu triển khai ngay hôm nay và khám phá khả năng to lớn của thư viện mạnh mẽ này!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

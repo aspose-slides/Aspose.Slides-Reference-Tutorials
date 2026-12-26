@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segédcsomópont hozzáadása SmartArt-hoz Java PowerPointban
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Az Aspose.Slides a PowerPoint 97-2003-as verzióitól a legújabb verzióig tám
 Igen, testreszabhatod a megjelenést az Aspose.Slides által biztosított különféle tulajdonságok és metódusok használatával.
 ### Van-e korlátozás a SmartArt-ábrákban lévő csomópontok számára?
 A PowerPoint SmartArt-ábrái nagyszámú csomópontot támogatnak, de a jobb olvashatóság érdekében ajánlott ésszerű méretben használni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides में महारत हासिल करना: स्लाइड मैनिपुलेशन को लागू करना
 
 ## परिचय
@@ -33,7 +28,6 @@
 ### आवश्यक लाइब्रेरी और संस्करण
 - **जावा के लिए Aspose.Slides**सुनिश्चित करें कि आपके पास संस्करण 25.4 या बाद का संस्करण है, जो JDK16 के साथ संगत है।
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 - आपके मशीन पर जावा डेवलपमेंट किट (JDK) स्थापित होना चाहिए (लाइब्रेरी की आवश्यकताओं के अनुरूप JDK16 बेहतर होगा)।
 - इंटेलीज आईडिया या एक्लिप्स जैसे एकीकृत विकास वातावरण (आईडीई) लाभकारी हो सकते हैं।
@@ -193,12 +187,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [डाउनलोड करना](https://releases.aspose.com/slides/java/)
 - [खरीद लाइसेंस](https://purchase.aspose.com/buy)
 - [मुफ्त परीक्षण](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

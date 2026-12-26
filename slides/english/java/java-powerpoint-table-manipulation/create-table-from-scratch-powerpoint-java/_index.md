@@ -7,12 +7,6 @@ weight: 22
 url: /java/java-powerpoint-table-manipulation/create-table-from-scratch-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Table from Scratch in PowerPoint with Java
 
 ## Introduction
@@ -94,11 +88,3 @@ You can request a temporary license from the [site](https://purchase.aspose.com/
 Aspose.Slides is compatible with Java SE 6 and above.
 ### Where can I find the Aspose.Slides documentation?
 The documentation is available [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

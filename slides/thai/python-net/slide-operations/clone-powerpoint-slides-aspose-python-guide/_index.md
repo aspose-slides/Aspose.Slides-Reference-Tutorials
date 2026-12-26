@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโคลนสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ def insert_cloned_slide(ปลายทาง, แหล่งที่มา, �
 - **สนับสนุน**- [ฟอรั่ม Aspose สำหรับการสนับสนุน](https://forum.aspose.com/c/slides/11) 
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะใช้ประโยชน์จาก Aspose.Slides สำหรับ Python ในงานการจัดการการนำเสนอของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

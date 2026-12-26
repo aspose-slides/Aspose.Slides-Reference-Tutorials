@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimize PPTX Files Using Aspose.Slides for Java: A Complete Guide to Performance Optimization
 
 **Efficiently Manage Your PowerPoint Presentations in Java with Aspose.Slides**
@@ -184,11 +179,3 @@ You've learned how to use Aspose.Slides for Java to optimize PPTX files by loadi
 - **Free Trial:** [Start Free Trial](https://releases.aspose.com/slides/java/)
 - **Temporary License:** [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

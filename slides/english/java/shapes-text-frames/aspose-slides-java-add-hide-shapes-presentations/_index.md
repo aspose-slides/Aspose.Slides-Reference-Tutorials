@@ -12,11 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: Adding and Hiding Shapes in Presentations
 
 Looking to enhance your PowerPoint presentations by adding dynamic shapes or controlling their visibility programmatically? This tutorial guides you through using Aspose.Slides for Java, a robust library designed to create and manipulate PowerPoint files with ease. Whether you're automating slide creation or tailoring content visibility, mastering these skills can significantly streamline your workflow.
@@ -195,11 +190,3 @@ Try implementing these techniques in your projects today!
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to mastering Aspose.Slides for Java today, and transform how you handle presentation content!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

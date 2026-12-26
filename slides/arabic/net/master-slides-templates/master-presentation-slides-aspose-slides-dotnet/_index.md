@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان شرائح العرض التقديمي باستخدام Aspose.Slides لـ .NET
 
 ## إنشاء شرائح العرض التقديمي وتكوينها باستخدام Aspose.Slides لـ .NET
@@ -185,11 +180,3 @@ pres.Save(dataDir + "/multiParaPort_out.pptx", SaveFormat.Pptx);
 - **[منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)**
 
 استمتع بقوة Aspose.Slides لـ .NET وقم بتحويل طريقة إنشاء العروض التقديمية الخاصة بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

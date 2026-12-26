@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Nyíl alakú vonalak hozzáadása PowerPoint diákhoz
 
 ## Bevezetés
@@ -175,12 +170,3 @@ A5: Töltse le a legújabb kiadást innen: [Aspose.Slides Java kiadásokhoz](htt
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/slides/java/)
 - **Vásárlás:** [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverzió](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

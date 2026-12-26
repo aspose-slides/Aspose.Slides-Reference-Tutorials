@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка формата даты для оси категорий в слайдах Java
-
 
 ## Введение в настройку формата даты для оси категорий в слайдах Java
 
@@ -147,11 +140,3 @@ public static String convertToOADate(GregorianCalendar date) throws ParseExcepti
 ### Как добавить больше точек данных на диаграмму?
 
 Чтобы добавить больше точек данных на диаграмму, используйте `getDataPoints().addDataPointForLineSeries` метод на рядах данных и предоставить значения данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

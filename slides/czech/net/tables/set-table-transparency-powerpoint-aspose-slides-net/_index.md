@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit průhlednost tabulky v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -153,11 +148,3 @@ Ověřte indexy tvarů kontrolou struktury prezentace programově nebo pomocí a
 - **Bezplatná zkušební verze:** [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Získat dočasně](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Aspose Community](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

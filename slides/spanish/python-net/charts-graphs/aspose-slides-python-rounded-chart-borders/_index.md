@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo mejorar gráficos de PowerPoint con bordes redondeados en Aspose.Slides
 
 ## Introducción
@@ -166,11 +161,3 @@ Ya aprendiste a crear presentaciones de PowerPoint con gráficos con bordes redo
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Comience hoy mismo a mejorar sus presentaciones de PowerPoint con Aspose.Slides para Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

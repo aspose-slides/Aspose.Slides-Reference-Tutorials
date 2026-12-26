@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuka dan Menyimpan PowerPoint yang Dilindungi Kata Sandi Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -167,11 +162,3 @@ Langkah selanjutnya termasuk mengeksplorasi fitur-fitur tambahan Aspose.Slides s
 - **Unduh**: Akses rilis melalui [Rilis Aspose](https://releases.aspose.com/slides/net/).
 - **Pembelian**: Pertimbangkan untuk membeli lisensi penuh jika Anda memerlukan fitur dan dukungan tambahan.
 - **Uji Coba Gratis**Mulailah dengan uji coba gratis untuk menjelajahi kemampuan Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

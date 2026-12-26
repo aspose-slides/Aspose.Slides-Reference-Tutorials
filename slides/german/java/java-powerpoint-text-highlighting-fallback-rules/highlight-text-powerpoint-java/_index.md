@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in PowerPoint mit Java hervorheben
 
 ## Einführung
@@ -70,11 +64,3 @@ Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.
 Aspose.Slides für Java unterstützt das Speichern von Präsentationen in verschiedenen Formaten, darunter PPTX, PPT, PDF und mehr.
 ### Ist Aspose.Slides für Java mit dem Java SE Development Kit kompatibel?
 Ja, Aspose.Slides für Java ist mit dem Java SE Development Kit kompatibel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

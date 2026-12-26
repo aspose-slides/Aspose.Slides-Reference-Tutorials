@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu bản trình bày PowerPoint bằng Aspose.Slides cho Python
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, việc tạo các bài thuyết trình chuyên nghiệp một cách nhanh chóng là rất quan trọng. Cho dù bạn đang chuẩn bị một bài thuyết trình hay biên soạn một báo cáo, việc tự động hóa quy trình này sẽ tiết kiệm thời gian và đảm bảo tính nhất quán. Hướng dẫn này sẽ hướng dẫn bạn sử dụng "Aspose.Slides for Python" để tạo một bài thuyết trình PowerPoint có hình elip và lưu nó một cách dễ dàng.
@@ -147,11 +142,3 @@ Hãy thử kết hợp thêm các slide hoặc tích hợp mã này vào các t�
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

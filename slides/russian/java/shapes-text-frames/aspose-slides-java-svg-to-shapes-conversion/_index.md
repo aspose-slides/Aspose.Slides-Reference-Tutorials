@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование SVG в фигуры в Aspose.Slides Java: полное руководство
 ## Введение
 Хотите улучшить свои презентации, интегрировав изображения SVG в группу редактируемых фигур? С помощью Aspose.Slides для Java вы можете легко преобразовать сложную графику SVG в гибкие группы фигур. Это руководство проведет вас через преобразование изображений SVG в коллекции фигур в приложениях для презентаций на основе Java.
@@ -146,11 +141,3 @@ for (int i = 0; i < slide.getShapes().size(); i++) {
 - **Бесплатная пробная версия:** [Попробуйте бесплатную версию](https://releases.aspose.com/slides/java/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форумы Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

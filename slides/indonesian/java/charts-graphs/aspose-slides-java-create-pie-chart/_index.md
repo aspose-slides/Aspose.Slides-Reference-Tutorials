@@ -82,11 +82,6 @@ url: /id/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tambahkan Diagram Lingkaran PowerPoint dengan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -241,17 +236,8 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **menambahkan dia
 **Diuji Dengan:** Aspose.Slides untuk Java 25.4 (klasifier JDK 16)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menambahkan Diagram ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑ demi‑Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animasi Diagram PowerPoint Menggunakan Aspose.Slides untuk Java – Panduan Langkah‑ demi‑Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Buat dan Validasi Tata Letak Diagram di PowerPoint Menggunakan Aspose.Slides untuk Java | Panduan SEO‑Optimized](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

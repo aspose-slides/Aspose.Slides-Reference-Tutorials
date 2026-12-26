@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć osadzone dane binarne z plików PPTX za pomocą Aspose.Slides .NET | Przewodnik krok po kroku
 ## Wstęp
 Czy chcesz oczyścić prezentację PowerPoint, usuwając zbędne osadzone dane binarne? Niezależnie od tego, czy Twoim celem jest optymalizacja rozmiarów plików, czy przygotowanie prezentacji do dystrybucji, zadanie to można usprawnić za pomocą odpowiednich narzędzi. W tym przewodniku pokażemy, jak ulepszyć swój przepływ pracy za pomocą Aspose.Slides .NET — potężnej biblioteki zaprojektowanej do manipulowania plikami PowerPoint w środowiskach .NET.
@@ -167,11 +162,3 @@ A: Bezpłatna wersja próbna oferuje ograniczoną funkcjonalność i może zawie
 
 **P: W jaki sposób mogę zintegrować Aspose.Slides z innymi systemami lub platformami?**
 A: Użyj interfejsów API, aby połączyć się z usługami sieciowymi, bazami danych lub rozwiązaniami do przechowywania danych w chmurze w celu zautomatyzowania przepływów pracy przetwarzania dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でグラフを作成およびカスタマイズする方法: パーセンテージをラベルとして表示する
 
 ## 導入
@@ -191,11 +186,3 @@ A2: はい、ASP.NETアプリケーションに統合できます。最適なパ
 
 **Q3: Aspose.Slides で作成したグラフを他の形式でエクスポートすることは可能ですか?**
 A3: もちろんです！ライブラリの機能を使用して、カスタマイズしたグラフを含むプレゼンテーションを PDF や画像ファイルなどのさまざまな形式でエクスポートできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

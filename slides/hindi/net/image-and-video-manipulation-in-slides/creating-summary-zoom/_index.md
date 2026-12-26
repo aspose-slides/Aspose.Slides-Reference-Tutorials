@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET में मास्टरिंग सारांश ज़ूम
 
 ## परिचय
@@ -87,11 +81,3 @@ Aspose.Slides for .NET आपको अपने प्रेजेंटेश�
 नवीनतम संस्करण के अनुसार, किसी प्रस्तुति में जोड़े जा सकने वाले अनुभागों की संख्या पर कोई सख्त सीमाएं नहीं हैं।
 ### क्या Aspose.Slides के लिए कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप डाउनलोड करके Aspose.Slides की सुविधाओं का पता लगा सकते हैं [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

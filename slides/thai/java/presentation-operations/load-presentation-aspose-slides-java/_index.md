@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ Aspose.Slides สามารถบูรณาการเข้ากับร
 - **เอกสารประกอบ:** คำแนะนำที่ครอบคลุมและการอ้างอิง API ที่ [เอกสารประกอบ Aspose.Slides](https://reference-aspose.com/slides/java/).
 - **ดาวน์โหลด:** เข้าถึง Aspose.Slides เวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/slides/java/).
 - **ซื้อ:** สำรวจตัวเลือกการจัดซื้อสำหรับการใช้งานเชิงพาณิชย์ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

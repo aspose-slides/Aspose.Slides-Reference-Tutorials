@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งออกงานนำเสนอเป็น PDF ในรูปแบบเอกสารแจกโดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -166,12 +161,3 @@ A5: ใช่ คุณสามารถปรับแต่งผลลัพ
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือฉบับสมบูรณ์นี้ควรช่วยให้คุณนำ Aspose.Slides ไปใช้งานได้อย่างมีประสิทธิภาพ: ส่งออก PPT ไปยังเอกสารแจก PDF ใน C# ลองใช้ดูและสัมผัสถึงความแตกต่างที่จะเกิดขึ้น!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

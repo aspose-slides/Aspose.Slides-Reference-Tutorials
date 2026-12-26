@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل PPT إلى HTML باستخدام الخطوط المضمنة باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -182,11 +177,3 @@ pres.save(outputDir, SaveFormat.Html, htmlOptionsEmbed);
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/slides/java/).
 - **الشراء والتجربة**:يمكنك الوصول إلى خيارات الشراء وبدء تجربة مجانية على [شراء Aspose](https://purchase.aspose.com/buy) و [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/).
 - **منتدى الدعم**:انضم إلى مجتمع Aspose للأسئلة والحصول على الدعم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

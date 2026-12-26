@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagian Zoom Aspose.Slides - Tingkatkan Presentasi Anda
 
 ## Perkenalan
@@ -78,11 +72,3 @@ Tentu saja! Anda memiliki kendali penuh atas dimensi, posisi, dan gaya bingkai z
 Ya, Anda dapat menjelajahi fitur Aspose.Slides dengan menggunakan [uji coba gratis](https://releases.aspose.com/).
 ### Di mana saya bisa mendapatkan dukungan untuk kueri terkait Aspose.Slides?
 Untuk dukungan atau pertanyaan apa pun, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

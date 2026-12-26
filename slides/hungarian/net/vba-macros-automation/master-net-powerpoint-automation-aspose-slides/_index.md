@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET PowerPoint manipuláció elsajátítása az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -202,11 +197,3 @@ A2: Igen, az Aspose.Slides számos PowerPoint fájlformátumot támogat, beleér
 
 **3. kérdés: Milyen gyakori felhasználási esetei vannak az Aspose.Slides-nak .NET-ben?**
 A3: A gyakori használati esetek közé tartozik a jelentéskészítés automatizálása, prezentációs sablonok létrehozása, diák frissítése adatbázisokból származó adatokkal, valamint prezentációk javítása SmartArt és más vizuális elemekkel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

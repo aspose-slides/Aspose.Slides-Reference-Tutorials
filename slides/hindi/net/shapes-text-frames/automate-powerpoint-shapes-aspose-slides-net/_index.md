@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint आकृतियों को स्वचालित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // उदाहरण: Console.WriteLine("\ बिंदु {0} के लिए प्रकार \"{1}\"\ है
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

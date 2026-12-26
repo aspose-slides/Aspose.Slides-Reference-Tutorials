@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generieren Sie SVG mit benutzerdefinierten Form-IDs in Präsentationen
-
 
 Möchten Sie die Leistungsfähigkeit von Aspose.Slides für .NET nutzen, um SVG-Dateien mit benutzerdefinierten Shape-IDs zu generieren? Dann sind Sie hier richtig! In diesem Schritt-für-Schritt-Tutorial führen wir Sie anhand des folgenden Quellcode-Ausschnitts durch den Prozess. Am Ende sind Sie bestens gerüstet, um SVG-Dateien mit benutzerdefinierten Shape-IDs in Ihren Präsentationen zu erstellen.
 
@@ -86,12 +79,3 @@ Und da haben Sie es! Sie haben erfolgreich SVG-Dateien mit benutzerdefinierten S
    Weitere Dokumentation finden Sie im [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/).
 
 Entdecken Sie jetzt die endlosen Möglichkeiten der SVG-Generierung mit Aspose.Slides für .NET. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

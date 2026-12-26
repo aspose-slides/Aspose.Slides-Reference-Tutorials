@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa skissade former i .NET med Aspose.Slides: En steg-för-steg-guide
 
 ## Introduktion
@@ -195,11 +190,3 @@ Redo att börja skapa unika skissade former? Försök att implementera den här 
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att utnyttja dessa resurser kan du ytterligare förbättra dina färdigheter och utforska Aspose.Slides fulla potential för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มเซกเมนต์ลงในรูปทรงเรขาคณิตใน Aspose.Slides สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ A5: เยี่ยมชม [หน้าเผยแพร่ของ Aspose]
 - **ทดลองใช้งานฟรี**:เริ่มต้นสำรวจด้วยการทดลองใช้ฟรีบน [หน้าเผยแพร่ของ Aspose](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**: ขอร้องเถอะ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมชุมชนและขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

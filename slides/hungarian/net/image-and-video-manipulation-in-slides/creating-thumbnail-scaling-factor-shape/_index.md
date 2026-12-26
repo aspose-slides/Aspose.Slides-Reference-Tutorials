@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bélyegkép létrehozása méretezési tényezővel az alakzathoz az Aspose.Slides-ban
 
 ## Bevezetés
@@ -63,11 +57,3 @@ Az Aspose.Slides ideiglenes licencét a következő címen szerezheti be: [ez a 
 Bármilyen kérdés vagy segítség esetén látogassa meg az Aspose.Slides támogatói fórumot. [itt](https://forum.aspose.com/c/slides/11).
 ### 5. kérdés: Megvásárolhatom az Aspose.Slides .NET-hez készült verzióját?
 Természetesen! Az Aspose.Slides .NET-hez való megvásárlásához kérjük, látogassa meg a vásárlási oldalt. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

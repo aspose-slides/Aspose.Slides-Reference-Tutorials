@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 优化 PowerPoint 演示文稿
 
 ## 如何使用 Aspose.Slides for Java 删除未使用的母版和布局幻灯片来减小文件大小并提高性能
@@ -173,11 +168,3 @@ try {
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了这份全面的指南，您现在就可以使用 Java 中的 Aspose.Slides 优化您的 PowerPoint 演示文稿了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

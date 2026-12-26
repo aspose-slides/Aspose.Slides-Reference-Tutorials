@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memodifikasi Sumbu Kategori Bagan di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -111,11 +106,3 @@ Terakhir, simpan presentasi Anda dengan bagan yang dimodifikasi ke file baru.
     // Simpan presentasi yang diperbarui
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

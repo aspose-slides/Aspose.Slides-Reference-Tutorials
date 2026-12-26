@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء SmartArt وتغييرات التخطيط باستخدام Aspose.Slides .NET
 
 يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية للتواصل الفعال، سواءً كنت تعرض فكرة عمل أو تُلقي ندوة تقنية. ومن الطرق الفعّالة لتحسين شرائحك دمج رسومات SmartArt، وهي ميزة في PowerPoint تُتيح لك إضافة مخططات ذات مظهر احترافي بسهولة. ولكن، ماذا لو أردت تخصيص هذه الرسومات بشكل أكبر؟ يستكشف هذا البرنامج التعليمي كيفية إنشاء وتعديل تخطيطات SmartArt باستخدام Aspose.Slides .NET، وهي مكتبة متقدمة للتعامل مع ملفات العروض التقديمية برمجيًا.
@@ -149,11 +144,3 @@ smart.Layout = SmartArtLayoutType.BasicProcess;
 - "الشراء": https://purchase.aspose.com/buy
 - **نسخة تجريبية مجانية**: https://releases.aspose.com/slides/net/
 - **رخصة مؤقتة**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

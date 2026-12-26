@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cortar e incorporar vídeos no PowerPoint usando Aspose.Slides Python: um guia completo
 
 ## Introdução
@@ -158,11 +153,3 @@ Agora você já sabe como cortar e incorporar vídeos em slides do PowerPoint us
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mergulhe, explore as possibilidades e aprimore suas apresentações com o Aspose.Slides para Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

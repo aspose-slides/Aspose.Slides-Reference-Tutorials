@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointの表の列内のテキストをフォーマットする
 
 ## 導入
@@ -96,11 +90,3 @@ Aspose.Slides は幅広い PowerPoint 形式をサポートしており、ほと
 無料トライアルは以下からダウンロードできます。 [Aspose無料トライアルページ](https://releases。aspose.com/).
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 チェックしてください [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/) 詳細な例とガイドについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

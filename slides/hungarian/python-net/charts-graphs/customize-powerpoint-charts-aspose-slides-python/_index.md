@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diagramok testreszabása az Aspose.Slides Pythonhoz segítségével: Szabja testre a jelmagyarázatokat és a tengelyeket
 
 ## Bevezetés
@@ -212,11 +207,3 @@ További felfedezéshez merülj el az Aspose.Slides haladóbb funkcióiban, vagy
 - **Ingyenes próbaverzió**: [Ismerkedjen meg az Aspose.Slides ingyenes próbaverziójával](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

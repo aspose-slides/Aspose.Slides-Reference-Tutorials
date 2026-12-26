@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션을 SWF 형식으로 변환
-
 
 오늘날 디지털 시대에 멀티미디어 프레젠테이션은 강력한 소통 수단입니다. 때로는 SWF(Shockwave Flash) 형식으로 변환하는 등 더욱 역동적인 방식으로 프레젠테이션을 공유하고 싶을 수 있습니다. 이 가이드에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션을 SWF 형식으로 변환하는 과정을 안내합니다.
 
@@ -119,12 +112,3 @@ Aspose.Slides for .NET은 무료 평가판을 제공하지만, 모든 기능을 
 
 ### .NET용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 질문이 있거나 도움이 필요하면 다음을 방문하세요. [.NET 포럼용 Aspose.Slides](https://forum.aspose.com/) 지원과 지역 사회의 도움을 요청하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

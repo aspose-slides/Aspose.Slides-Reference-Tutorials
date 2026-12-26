@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте динамические таблицы в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство
 
 В современном мире, где все основано на данных, способность создавать визуально привлекательные презентации может значительно улучшить доставку ваших сообщений. Независимо от того, представляете ли вы отчеты о продажах или обновления проектов, организация информации в динамические таблицы обеспечивает ясность и эффективную коммуникацию. Это пошаговое руководство проведет вас через использование Aspose.Slides для Java для создания и форматирования таблиц в слайдах PowerPoint без особых усилий.
@@ -222,11 +217,3 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 ## Ресурсы
 - [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/)
 - [Загрузите Aspose.Slides для релизов Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

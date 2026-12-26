@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan dan Animasi Bagan di Aspose.Slides
-
 
 Membuat presentasi yang menarik dengan diagram dan animasi yang dinamis dapat meningkatkan dampak pesan Anda secara signifikan. Aspose.Slides for .NET memberdayakan Anda untuk mencapai hal tersebut. Dalam tutorial ini, kami akan memandu Anda melalui proses animasi dan pemformatan diagram menggunakan Aspose.Slides for .NET. Kami akan membagi langkah-langkah tersebut menjadi beberapa bagian yang mudah dikelola untuk memastikan Anda memahami konsepnya secara menyeluruh.
 
@@ -179,13 +172,3 @@ Ya, Anda dapat membeli lisensi sementara di [https://purchase.aspose.com/lisensi
 ### 5. Di mana saya bisa mendapatkan dukungan atau mengajukan pertanyaan tentang Aspose.Slides untuk .NET?
 
 Untuk dukungan dan pertanyaan, kunjungi forum Aspose.Slides di [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

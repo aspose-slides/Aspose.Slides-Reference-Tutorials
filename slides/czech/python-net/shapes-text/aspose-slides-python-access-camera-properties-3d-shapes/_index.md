@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přistupovat k vlastnostem kamery 3D tvarů a zobrazovat je pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -143,11 +138,3 @@ Jste připraveni to vyzkoušet? Ponořte se do níže uvedených zdrojů nebo ex
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k prozkoumání a implementaci pokročilých funkcí pomocí Aspose.Slides v Pythonu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

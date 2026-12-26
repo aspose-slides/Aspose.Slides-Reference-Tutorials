@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Teks HTML di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -86,11 +80,3 @@ Ya, Anda dapat menentukan slide berdasarkan indeks atau rentang untuk operasi ek
 Ya, Anda memerlukan lisensi yang valid untuk menggunakan Aspose.Slides dalam aplikasi komersial.
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Slides?
 Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan referensi API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

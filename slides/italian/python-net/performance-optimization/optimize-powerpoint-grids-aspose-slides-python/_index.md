@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ottimizzare le griglie di PowerPoint con Aspose.Slides Python: una guida passo passo
 ## Introduzione
 Vuoi liberarti dai vincoli della spaziatura predefinita nelle diapositive di PowerPoint? Ottenere proprietà di griglia ottimali può migliorare significativamente le tue presentazioni, rendendole più efficaci e professionali. Questo tutorial ti guiderà nell'ottimizzazione delle proprietà della griglia delle diapositive utilizzando Aspose.Slides per Python.
@@ -120,11 +115,3 @@ Pronti a provarci? Applicate queste tecniche e osservate la trasformazione nelle
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 Sfrutta queste risorse per migliorare la tua padronanza delle presentazioni PowerPoint con Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allineare verticalmente il testo in Java PowerPoint
 
 ## Introduzione
@@ -99,11 +93,3 @@ Aspose.Slides supporta la generazione di presentazioni compatibili con tutte le 
 Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per guide complete, riferimenti API ed esempi di codice.
 ### Come posso ottenere supporto per Aspose.Slides?
 Per assistenza tecnica e supporto della comunità, visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

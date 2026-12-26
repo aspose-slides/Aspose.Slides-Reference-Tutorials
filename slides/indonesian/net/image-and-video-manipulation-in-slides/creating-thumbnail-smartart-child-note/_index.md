@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Thumbnail untuk Catatan Anak SmartArt di Aspose.Slides
 
 ## Perkenalan
@@ -70,11 +64,3 @@ A: Ya, Anda bisa mendapatkan lisensi sementara dari [Di Sini](https://purchase.a
 A: Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk terlibat dengan masyarakat, mengajukan pertanyaan, dan menemukan solusi.
 ### T: Dapatkah saya membeli Aspose.Slides untuk .NET?
 A: Tentu saja! Jelajahi opsi pembelian [Di Sini](https://purchase.aspose.com/buy) untuk membuka potensi penuh Aspose.Slides dalam proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

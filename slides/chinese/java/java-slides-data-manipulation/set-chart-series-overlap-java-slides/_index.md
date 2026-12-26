@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中设置图表系列重叠
-
 
 ## Java 幻灯片中集合图表系列重叠的介绍
 
@@ -118,11 +111,3 @@ Aspose.Slides for Java 提供了丰富的图表自定义选项。您可以调整
 ### 在哪里可以找到更多有关 Aspose.Slides for Java 的资源和示例？
 
 欲获取全面的文档和示例，请访问 Aspose.Slides for Java 参考页面： [Aspose.Slides for Java API参考](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

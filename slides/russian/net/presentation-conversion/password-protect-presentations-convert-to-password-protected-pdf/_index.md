@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте презентации в защищенный паролем PDF-файл
-
 
 В сегодняшнюю цифровую эпоху защита ваших конфиденциальных презентаций имеет первостепенное значение. Один из эффективных способов обеспечить конфиденциальность ваших презентаций PowerPoint — это конвертировать их в защищенные паролем PDF-файлы. С Aspose.Slides for .NET вы можете добиться этого без проблем. В этом подробном руководстве мы проведем вас через процесс конвертации презентаций в защищенные паролем PDF-файлы с помощью API Aspose.Slides for .NET. К концу этого руководства у вас будут знания и инструменты, которые позволят вам с легкостью защитить ваши презентации.
 
@@ -85,11 +78,3 @@ presentation.Save(outPath + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pdfO
 ### Где я могу получить доступ к документации по API Aspose.Slides для .NET?
 
 Документацию по Aspose.Slides для .NET можно получить по адресу [здесь](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

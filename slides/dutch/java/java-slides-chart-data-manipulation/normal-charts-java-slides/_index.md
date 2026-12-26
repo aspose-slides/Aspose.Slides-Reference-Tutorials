@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Normale grafieken in Java-dia's
-
 
 ## Inleiding tot normale grafieken in Java-dia's
 
@@ -248,11 +241,3 @@ U kunt de grafiektitel verder aanpassen door de eigenschappen van `chart.getChar
 ### Hoe kan ik de grafiek opslaan in een ander bestandsformaat?
 
 Om de grafiek in een ander bestandsformaat op te slaan, wijzigt u de `SaveFormat` parameter in de `pres.save()` methode naar het gewenste formaat (bijv. PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

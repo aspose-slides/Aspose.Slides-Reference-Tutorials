@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint in Datei speichern
 
 ## Einführung
@@ -72,11 +66,3 @@ Absolut! Aspose.Slides für Java bietet umfassende Unterstützung für den Expor
 Ja, Sie können Folien mithilfe der umfangreichen Funktionen von Aspose.Slides für Java dynamisch Animationen, Übergänge und andere visuelle Effekte hinzufügen.
 ### Wo erhalte ich Hilfe oder Support, wenn ich Probleme mit Aspose.Slides für Java habe?
 Wenn Sie Fragen haben oder Probleme bei der Verwendung von Aspose.Slides für Java haben, können Sie in den Community-Foren Unterstützung suchen. [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

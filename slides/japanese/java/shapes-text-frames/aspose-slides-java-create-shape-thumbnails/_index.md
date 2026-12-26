@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java で図形のサムネイルを作成する方法: ステップバイステップガイド
 
 PowerPointスライドの視覚的な表現を作成することで、プレゼンテーションのアクセシビリティとユーザビリティを向上させることができます。特にサムネイルやプレビューが必要な場合に効果的です。このチュートリアルでは、強力なAspose.Slides for Javaライブラリを使用して、PowerPointスライド内の図形の外観を示すサムネイル画像を生成する方法を説明します。
@@ -164,11 +159,3 @@ Aspose.Slides for Java を使用して、PowerPoint プレゼンテーション�
 - [無料トライアル情報](https://releases.aspose.com/slides/java/)
 - [一時ライセンスの詳細](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides サポートフォーラム](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

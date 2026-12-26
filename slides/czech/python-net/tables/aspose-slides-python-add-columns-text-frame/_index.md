@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat sloupce do textového rámečku pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -157,11 +152,3 @@ Nyní byste měli mít solidní představu o tom, jak přidávat sloupce do text
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Přeji vám příjemné prezentování a klidně experimentujte s Aspose.Slides a vylepšete své prezentace v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

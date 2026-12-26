@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Şık Not Biçimlendirmesi Ekleme
-
 
 Sunum dünyasında, önemli olan yalnızca sunduğunuz içerik değil, aynı zamanda onu nasıl sunduğunuzdur. Şık not biçimlendirmesi, sunumunuzun etkisinde önemli bir fark yaratabilir. Aspose.Slides for .NET ile, şık notları madde işaretleri ve sembollerle ekleyerek PowerPoint sunumlarınızı kolayca geliştirebilirsiniz. Bu adım adım kılavuzda, PowerPoint slaytlarınıza şık not biçimlendirmesi ekleme sürecinde size yol göstereceğiz.
 
@@ -117,11 +110,3 @@ Evet, test ve değerlendirme amaçlı geçici bir lisans alabilirsiniz. [Burada]
 
 ### Aspose.Slides for .NET için bir topluluk forumu veya desteği var mı?
 Evet, Aspose.Slides for .NET topluluk forumunda yardım arayabilir ve tartışmalara katılabilirsiniz [Burada](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

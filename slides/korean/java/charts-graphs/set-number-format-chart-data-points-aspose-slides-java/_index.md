@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 차트 데이터 포인트에 숫자 형식을 설정하는 방법
 
 Java를 사용하여 차트의 데이터 포인트 서식을 지정하는 데 어려움을 겪고 계신가요? 프레젠테이션을 준비하거나 정확한 숫자 서식이 필요한 경우, 이 튜토리얼은 Aspose.Slides를 사용하여 차트 데이터 포인트를 설정하고 사용자 지정하는 방법을 안내합니다. 
@@ -215,11 +210,3 @@ Aspose.Slides에서 차트 데이터 포인트에 숫자 서식을 설정하고 
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드가 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

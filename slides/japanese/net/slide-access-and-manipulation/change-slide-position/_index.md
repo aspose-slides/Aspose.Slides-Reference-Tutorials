@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してプレゼンテーション内のスライドの位置を調整する
-
 
 プレゼンテーションのスライドを整理したいと思っていて、Aspose.Slides for .NET を使って位置を調整する方法がわからないという方は、このステップバイステップガイドで手順を詳しく説明し、各ステップをわかりやすく説明します。チュートリアルに進む前に、始めるために必要な前提条件とインポート名前空間を確認しましょう。
 
@@ -119,11 +112,3 @@ Aspose.Slides for .NET は、開発者が .NET アプリケーションで Power
 ### 5. 購入前に Aspose.Slides for .NET を試用できますか?
 
 はい、Aspose.Slides for .NETの無料試用版を以下からお試しいただけます。 [Aspose.Slides for .NET 無料トライアル](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

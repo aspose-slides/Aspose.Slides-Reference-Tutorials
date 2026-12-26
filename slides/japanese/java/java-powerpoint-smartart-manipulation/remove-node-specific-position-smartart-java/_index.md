@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt の特定の位置にあるノードを削除する
 
 ## 導入
@@ -70,11 +64,3 @@ Aspose.Slides for Javaは商用ライブラリですが、無料トライアル�
 Aspose.Slides for Javaを購入するには、購入ページにアクセスしてください。 [ここ](https://purchase。aspose.com/buy).
 ### Aspose.Slides for Java の詳細なドキュメントはどこで入手できますか?
 包括的なドキュメントにアクセスできます [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

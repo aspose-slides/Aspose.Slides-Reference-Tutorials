@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 建立和儲存 PowerPoint 簡報
 
 在當今快節奏的商業環境中，快速創建專業的簡報至關重要。無論您是在準備宣傳還是編寫報告，自動化此流程都可以節省時間並確保一致性。本教學將指導您使用「Aspose.Slides for Python」建立具有橢圓形狀的 PowerPoint 簡報並輕鬆儲存。
@@ -147,11 +142,3 @@ Aspose.Slides 可用於各種場景：
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

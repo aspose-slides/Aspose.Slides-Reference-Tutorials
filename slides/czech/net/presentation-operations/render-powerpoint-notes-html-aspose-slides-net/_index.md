@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod poznámek z prezentace PowerPoint do HTML pomocí Aspose.Slides .NET
 ## Zavedení
 Transformace vašich prezentací v PowerPointu a jejich doprovodných poznámek do snadno sdílitelného formátu HTML je s Aspose.Slides .NET hračka. Tato komplexní příručka vás provede vykreslováním snímků a poznámek k prezentacím a snadno převede vaše soubory .pptx do dokumentů HTML.
@@ -117,11 +112,3 @@ Navštivte jejich [dokumentace](https://reference.aspose.com/slides/net/) pro ko
 - **Bezplatná zkušební verze**: [Začít](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Nápověda komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera ActiveX-kontroll i PowerPoint
 
 ActiveX-kontroller är kraftfulla element som kan förbättra funktionaliteten och interaktiviteten i dina PowerPoint-presentationer. Med dessa kontroller kan du bädda in och manipulera objekt som multimediaspelare, datainmatningsformulär och mer direkt i dina bilder. I den här artikeln kommer vi att utforska hur du hanterar ActiveX-kontroller i PowerPoint med hjälp av Aspose.Slides för .NET, ett mångsidigt bibliotek som möjliggör sömlös integration och manipulation av PowerPoint-filer i dina .NET-applikationer.
@@ -157,11 +151,3 @@ Absolut, du kan anpassa utseendet på ActiveX-kontroller med hjälp av `SetPrope
 ### Kan jag ta bort en ActiveX-kontroll från en bild?
 
 Ja, du kan ta bort en ActiveX-kontroll från en bild med hjälp av `Remove` metod för `Shapes` samling. Skicka referensen till `IOleObjectFrame` representerar kontrollen som ett argument till `Remove` metoden, och kontrollen kommer att tas bort från bilden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

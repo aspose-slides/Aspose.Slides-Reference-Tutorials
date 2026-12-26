@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแปลง PPT เป็น HTML ด้วยแบบอักษรฝังตัวโดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ pres.save(outputDir, SaveFormat.Html, htmlOptionsEmbed);
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/slides/java/).
 - **การซื้อและการทดลองใช้**:เข้าถึงตัวเลือกการซื้อและเริ่มทดลองใช้งานฟรีได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases-aspose.com/slides/java/).
 - **ฟอรั่มสนับสนุน**:เข้าร่วมชุมชน Aspose สำหรับคำถามและการสนับสนุน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

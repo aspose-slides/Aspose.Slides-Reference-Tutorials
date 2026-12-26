@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер настройки шрифтов в диаграммах PowerPoint с использованием Aspose.Slides для .NET
 
 ## Как задать свойства шрифта для текстов диаграмм с помощью Aspose.Slides .NET
@@ -189,11 +184,3 @@ A: Aspose.Slides не имеет внутренних ограничений, н
 - **Бесплатная пробная версия**: Попробуйте функции с [Бесплатная пробная версия](https://releases.aspose.com/slides/net/).
 - **Временная лицензия**: Получите больше времени для изучения возможностей с помощью [Временное лицензирование](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям или задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

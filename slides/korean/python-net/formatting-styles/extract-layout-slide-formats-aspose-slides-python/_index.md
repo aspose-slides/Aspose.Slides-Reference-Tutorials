@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 마스터하기: PowerPoint에서 레이아웃 슬라이드 형식 추출
 
 ## 소개
@@ -148,11 +143,3 @@ Aspose.Slides를 다른 시스템과 통합하거나 라이브러리에서 제�
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 이 가이드를 따르면 프로그래밍 방식으로 접근하고 레이아웃 슬라이드 형식을 조작하여 PowerPoint 프레젠테이션을 개선하는 데 큰 도움이 될 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET चार्ट में त्रुटि बार कैसे जोड़ें
 
 ## परिचय
@@ -155,11 +150,3 @@ Aspose.Slides में चार्ट के साथ काम करते 
 - **डाउनलोड करना:** नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/slides/net/)
 - **खरीद या निःशुल्क परीक्षण:** निःशुल्क परीक्षण के साथ आरंभ करें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **सहायता:** मदद चाहिए? [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

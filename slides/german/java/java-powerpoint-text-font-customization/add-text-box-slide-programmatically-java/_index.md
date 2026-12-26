@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textfeld zur Folie programmgesteuert mit Java hinzufügen
 
 ## Einführung
@@ -75,11 +69,3 @@ Besuchen Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slid
 Sie erhalten eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) von Aspose.
 ### Unterstützt Aspose.Slides die Konvertierung von Präsentationen in andere Formate?
 Ja, es unterstützt verschiedene Formate, einschließlich PDF und Bilder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

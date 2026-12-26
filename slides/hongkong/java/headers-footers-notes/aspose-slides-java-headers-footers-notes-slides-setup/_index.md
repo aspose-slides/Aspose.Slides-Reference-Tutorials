@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中設定筆記投影片的頁首和頁尾
 
 歡迎閱讀本綜合指南，了解如何使用 Aspose.Slides for Java 設定筆記投影片的頁首和頁尾。無論您是為團隊還是客戶準備簡報，在所有投影片上使用一致的頁首和頁尾資訊都可以顯著提高文件的專業性。
@@ -177,11 +172,3 @@ if (notesSlide != null) {
 - **下載**： [Aspose.Slides for Java 版本](https://releases.aspose.com/slides/java/)
 - **購買**： [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免費試用**： [免費試用 Aspose.Slides](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

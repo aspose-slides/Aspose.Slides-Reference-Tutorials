@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Vorm- en media-invoeging
-
 
 ## Invoering
 
@@ -61,11 +54,3 @@ Leer hoe je een rekoffset toevoegt voor het opvullen van afbeeldingen in PowerPo
 Leer hoe je videocontent naadloos integreert in PowerPoint-presentaties met Aspose.Slides voor Java. Voeg multimedia-elementen toe aan je dia's om je publiek te boeien.
 ### [Videoframe toevoegen vanuit webbron in PowerPoint](./add-video-frame-web-source-powerpoint/)
 Leer hoe u uw PowerPoint-presentaties kunt verbeteren door videoframes van webbronnen toe te voegen met behulp van Aspose.Slides voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

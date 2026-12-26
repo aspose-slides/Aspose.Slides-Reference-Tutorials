@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε διαφάνεια με διαδοχικό ευρετήριο
-
 
 ## Εισαγωγή στη διαφάνεια της Access με βάση τον ακολουθιακό δείκτη
 
@@ -94,11 +87,3 @@ ISlide slide = presentation.Slides[slideIndex];
 ### Πώς μπορώ να μάθω περισσότερα για τον αυτοματισμό του PowerPoint χρησιμοποιώντας το Aspose.Slides;
 
 Για να μάθετε περισσότερα σχετικά με την αυτοματοποίηση του PowerPoint χρησιμοποιώντας το Aspose.Slides, μπορείτε να εξερευνήσετε την λεπτομερή τεκμηρίωση και τα δείγματα κώδικα που είναι διαθέσιμα στο [απόδειξη με έγγραφα](https://reference.aspose.com/slides/net/) σελίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

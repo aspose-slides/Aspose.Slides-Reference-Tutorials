@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε παρουσιάσεις PowerPoint με πίνακες χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/TestTable_out.pptx");
 - **Υποστήριξη και Φόρουμ**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να βελτιστοποιήσετε τη δημιουργία παρουσιάσεων με το Aspose.Slides για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

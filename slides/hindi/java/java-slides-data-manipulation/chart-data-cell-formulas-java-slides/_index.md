@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट डेटा सेल सूत्र
-
 
 ## Aspose.Slides for Java में चार्ट डेटा सेल फ़ार्मुलों का परिचय
 
@@ -130,11 +123,3 @@ finally
 ### मैं चार्ट का प्रकार कैसे बदलूं?
 
 आप इसका उपयोग करके चार्ट प्रकार बदल सकते हैं `setChartType` विधि पर `IChart` वस्तु और वांछित निर्दिष्ट करना `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

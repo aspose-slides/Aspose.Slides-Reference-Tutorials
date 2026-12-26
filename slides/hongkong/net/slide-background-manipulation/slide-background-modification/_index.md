@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中修改投影片背景
-
 
 在創建視覺上引人入勝的簡報時，背景起著至關重要的作用。 Aspose.Slides for .NET 讓您可以輕鬆自訂投影片背景。在本教學中，我們將探討如何使用 Aspose.Slides for .NET 修改投影片背景。 
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NET 提供了廣泛的功能，包括投影片建立、操作
 ### 5. 我可以為簡報中的多張投影片自訂投影片背景嗎？
 
 是的，您可以使用 Aspose.Slides for .NET 修改簡報中任何投影片的投影片背景。只需定位您想要自訂的幻燈片並按照本教程中概述的相同步驟進行操作。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

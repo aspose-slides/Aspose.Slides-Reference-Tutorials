@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用母版投影片將投影片複製到新簡報
-
 
 在演示設計和管理領域，效率是關鍵。作為內容作者，我將指導您使用 Aspose.Slides for .NET 將投影片複製到具有主投影片的新簡報的過程。無論您是經驗豐富的開發人員還是該領域的新手，本逐步教學都將幫助您掌握這項基本技能。讓我們開始吧。
 
@@ -109,7 +102,6 @@ destPres.Save(dataDir + "YourDestinationPresentation.pptx", SaveFormat.Pptx);
 
 在本逐步指南中，您學習如何使用 Aspose.Slides for .NET 將投影片複製到具有主投影片的新簡報中。對於任何從事簡報的人來說，這項技能都是無價的，因為它可以讓您有效地重複使用投影片內容並保持一致的設計。現在，您可以更輕鬆地建立動態且引人入勝的簡報。
 
-
 ## 常見問題解答
 
 ### 什麼是 Aspose.Slides for .NET？
@@ -126,11 +118,3 @@ Aspose.Slides for .NET 是一個功能強大的函式庫，使 .NET 開發人員
 
 ### 在哪裡可以獲得社群支持並討論 Aspose.Slides for .NET？
 您可以加入 Aspose 社群並尋求支持 [Aspose.Slides for .NET 支援論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

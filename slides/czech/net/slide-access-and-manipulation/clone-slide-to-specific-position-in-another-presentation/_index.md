@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírovat snímek na přesné místo v jiné prezentaci
-
 
 ## Úvod do Aspose.Slides pro .NET
 
@@ -102,11 +95,3 @@ Ano, Aspose.Slides vám umožňuje programově manipulovat s obsahem snímků, v
 ### Kde najdu další dokumentaci a příklady pro Aspose.Slides?
 
 Komplexní dokumentaci a příklady pro Aspose.Slides pro .NET naleznete v dokumentaci: [Dokumentace k Aspose.Slides pro .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

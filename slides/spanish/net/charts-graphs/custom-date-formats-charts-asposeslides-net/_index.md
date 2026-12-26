@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo personalizar formatos de fecha en ejes de categorías en gráficos usando Aspose.Slides para .NET
 
 ## Introducción
@@ -254,11 +249,3 @@ A3: Sí, puedes integrarlo con sistemas como Excel o bases de datos SQL para aut
 - Personalizar formatos de fecha en gráficos
 - "Aspose.Slides para .NET"
 - Tutorial de personalización de gráficos
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

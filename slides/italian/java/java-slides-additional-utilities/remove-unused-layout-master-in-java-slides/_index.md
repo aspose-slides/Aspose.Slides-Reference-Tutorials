@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovere il layout master inutilizzato nelle diapositive Java
-
 
 ## Introduzione alla rimozione del layout master inutilizzato nelle diapositive Java
 
@@ -131,11 +124,3 @@ No, la rimozione dei layout master non utilizzati non influirà sulla formattazi
 ### Dove posso accedere al codice sorgente utilizzato in questo articolo?
 
 Il codice sorgente utilizzato in questo articolo è disponibile negli snippet di codice forniti in ogni passaggio. È sufficiente copiare e incollare il codice nel progetto Java per implementare la rimozione dei layout master inutilizzati nelle presentazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

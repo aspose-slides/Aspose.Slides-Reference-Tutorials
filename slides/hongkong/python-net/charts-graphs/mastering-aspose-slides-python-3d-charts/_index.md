@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Python 中的 Aspose.Slides：建立和自訂動態簡報的 3D 圖表
 
 ## 介紹
@@ -206,11 +201,3 @@ def set_series_overlap_and_save(presentation):
 ## 常見問題部分
 1. **如何安裝 Aspose.Slides for Python？**
    - 使用 `pip install aspose.slides` 將其添加到您的環境中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

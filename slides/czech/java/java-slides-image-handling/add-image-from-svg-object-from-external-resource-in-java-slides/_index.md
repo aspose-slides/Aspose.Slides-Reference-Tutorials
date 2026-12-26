@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrázku z objektu SVG z externího zdroje v Java Slides
-
 
 ## Úvod do přidání obrázku z SVG objektu z externího zdroje v Java Slides
 
@@ -126,11 +119,3 @@ Ano, Aspose.Slides pro Javu je kompatibilní s nejnovějšími verzemi Javy. Uji
 ### Mohu aplikovat animace na obrázky SVG přidané do snímků?
 
 Ano, na obrázky SVG ve slidech můžete pomocí Aspose.Slides aplikovat animace a vytvářet tak dynamické prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

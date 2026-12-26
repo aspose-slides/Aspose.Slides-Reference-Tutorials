@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvarů v PowerPointu v Javě s Aspose.Slides: Vytváření a propojování tvarů pro dynamické prezentace
 
 **Odemkněte sílu dynamických prezentací: Zvládnutí tvorby tvarů a propojení s Aspose.Slides pro Javu**
@@ -184,11 +179,3 @@ Nyní jste zvládli základy vytváření a spojování tvarů v PowerPointu pom
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

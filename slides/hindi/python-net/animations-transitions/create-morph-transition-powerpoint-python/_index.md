@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में मॉर्फ ट्रांज़िशन कैसे बनाएँ
 ## परिचय
 क्या आप अपने पावरपॉइंट प्रेजेंटेशन में डायनेमिक ट्रांजिशन जोड़ना चाहते हैं? Microsoft द्वारा पेश किया गया "मॉर्फ" ट्रांजिशन स्लाइड्स के बीच बदलावों को सहजता से एनिमेट करता है - आकर्षक और पेशेवर प्रेजेंटेशन बनाने के लिए एकदम सही। यह ट्यूटोरियल आपको पायथन के साथ शक्तिशाली Aspose.Slides लाइब्रेरी का उपयोग करके इस सुविधा को लागू करने में मार्गदर्शन करेगा।
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # प्रस्तुति को निर्दिष्ट आउटपुट निर्देशिका में सहेजें.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

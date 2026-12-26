@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استنساخ شرائح PowerPoint باستخدام Aspose.Slides لـ Python: دليل شامل
 
 ## مقدمة
@@ -171,11 +166,3 @@ def insert_cloned_slide(الوجهة، المصدر، الفهرس):
 - **يدعم**: [منتدى Aspose للدعم](https://forum.aspose.com/c/slides/11) 
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من قوة Aspose.Slides لـ Python في مهام إدارة العروض التقديمية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

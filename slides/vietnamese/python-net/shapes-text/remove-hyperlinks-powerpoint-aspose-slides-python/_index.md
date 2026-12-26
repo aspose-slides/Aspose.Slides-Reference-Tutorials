@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xóa siêu liên kết khỏi PowerPoint bằng Aspose.Slides cho Python
 ## Giới thiệu
 Việc điều hướng qua một bản trình bày PowerPoint lộn xộn có thể gây khó chịu, đặc biệt là khi cần xóa các siêu liên kết không cần thiết. Hướng dẫn này sẽ hướng dẫn bạn sử dụng "Aspose.Slides for Python" để xóa hiệu quả tất cả các siêu liên kết khỏi bản trình bày của bạn.
@@ -105,11 +100,3 @@ A5: Các [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/
 - **Dùng thử miễn phí**: Truy cập phiên bản dùng thử thông qua [Liên kết dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: Nộp đơn xin tại [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tiếp cận thông qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

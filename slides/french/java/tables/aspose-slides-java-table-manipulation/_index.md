@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation de tableaux dans les présentations Java avec Aspose.Slides pour Java
 ## Comment créer et manipuler des tableaux dans des présentations avec Aspose.Slides pour Java
 Dans le monde numérique actuel, où tout va très vite, créer des présentations dynamiques est plus crucial que jamais. Avec Aspose.Slides pour Java, créez et manipulez facilement des tableaux dans vos diapositives PowerPoint en quelques lignes de code. Ce tutoriel vous guidera dans la configuration d'Aspose.Slides pour Java et dans l'implémentation de diverses fonctionnalités pour améliorer vos présentations.
@@ -214,11 +209,3 @@ try {
 
 ### Conclusion
 Vous savez maintenant comment configurer Aspose.Slides pour Java, créer et manipuler des tableaux dans une diapositive PowerPoint, personnaliser le texte des cellules, aligner le texte verticalement et enregistrer votre présentation. En maîtrisant ces compétences, vous pourrez enrichir vos présentations avec des tableaux dynamiques et riches en données en toute simplicité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

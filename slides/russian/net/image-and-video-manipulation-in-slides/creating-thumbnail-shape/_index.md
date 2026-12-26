@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание миниатюр фигур PowerPoint - Aspose.Slides .NET
 
 ## Введение
@@ -65,11 +59,3 @@ A: Вы можете реализовать механизмы обработк�
 A: Aspose.Slides обеспечивает гибкость при создании эскизов различных форм, включая текстовые поля, изображения и многое другое.
 ### В: Могу ли я настроить размер и разрешение создаваемых миниатюр?
 A: Да, вы можете настроить параметры при вызове `GetThumbnail` метод управления размером и разрешением.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

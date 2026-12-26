@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efecto de cuadro de texto de párrafo en PowerPoint con Java
 
 ## Introducción
@@ -68,11 +62,3 @@ La documentación detallada está disponible [aquí](https://reference.aspose.co
 Puede obtener una licencia temporal de [aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Aspose.Slides para Java admite formatos de archivos de PowerPoint distintos de .pptx?
 Sí, admite varios formatos de PowerPoint, incluidos .ppt, .pptx, .pptm, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

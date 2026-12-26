@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többszintű felsorolásjelek létrehozása Java PowerPointban
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Az Aspose.Slides olyan prezentációkat generál, amelyek kompatibilisek a Micro
 Igen, az Aspose.Slides API-kat biztosít a PowerPoint-bemutatók létrehozásának, módosításának és kezelésének automatizálásához.
 ### Hol kaphatok támogatást az Aspose.Slides for Java-hoz?
 Az Aspose.Slides közösségétől és szakértőitől támogatást kaphatsz a következő címen: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

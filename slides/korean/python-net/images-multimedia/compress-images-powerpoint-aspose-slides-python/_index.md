@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint에서 이미지를 압축하는 방법
 ## 이미지를 효율적으로 압축하여 PowerPoint 프레젠테이션 최적화
 ### 소개
@@ -123,11 +118,3 @@ Aspose.Slides의 다양한 기능을 살펴보고 프레젠테이션 파일을 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 활용하면 Aspose.Slides for Python에 대한 이해를 높이고 PowerPoint 프레젠테이션을 효과적으로 관리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

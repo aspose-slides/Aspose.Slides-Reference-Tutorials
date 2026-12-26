@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bináris betűtípus-adatok kinyerése PowerPointból az Aspose.Slides for .NET használatával
 ## Bevezetés
 Előfordult már, hogy közvetlenül PowerPoint-bemutatóidból kellett betűtípus-adatokat kinyerned? Akár egyéni tervek létrehozásáról, akár a dokumentumok közötti egységesség biztosításáról van szó, a bináris betűtípus-adatok kinyerése felbecsülhetetlen értékű lehet. Ez az oktatóanyag kihasználja a következők erejét: **Aspose.Slides .NET-hez** hogy könnyedén elvégezze ezt a feladatot.
@@ -115,11 +110,3 @@ A következő lépések közé tartozhat az Aspose.Slides további funkcióinak 
 - **Támogatás**: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az Aspose.Slides for .NET prezentációiban rejlő lehetőségek teljes kiaknázása útján. Próbáld ki ezeket a technikákat még ma, és tárj fel új lehetőségeket alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

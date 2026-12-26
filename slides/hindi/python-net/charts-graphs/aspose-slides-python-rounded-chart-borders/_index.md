@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides में गोल बॉर्डर के साथ पावरपॉइंट चार्ट को बेहतर बनाना
 
 ## परिचय
@@ -166,11 +161,3 @@ presentation.save(
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for Python के साथ अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

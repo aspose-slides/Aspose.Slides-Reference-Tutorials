@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके PowerPoint में टेक्स्ट घुमाएँ: एक व्यापक गाइड
 ## परिचय
 क्या आप अपने PowerPoint प्रेजेंटेशन में कुछ रचनात्मक बदलाव करना चाहते हैं? टेक्स्ट को घुमाने से आपकी स्लाइड्स ज़्यादा आकर्षक और आकर्षक बन सकती हैं, खास तौर पर तब जब आपको सीमित जगह में ज़्यादा जानकारी फ़िट करनी हो या खास सेक्शन को हाइलाइट करना हो। इस ट्यूटोरियल में, हम आपको Aspose.Slides for Java का इस्तेमाल करके PowerPoint में टेक्स्ट को घुमाने के बारे में बताएँगे।
@@ -171,11 +166,3 @@ A5: अनुप्रयोग किसी भी प्लेटफ़ॉर�
 - **मुफ्त परीक्षण:** [अब कोशिश करो](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خطوط مخصصة في شرائح Java
-
 
 ## مقدمة حول إضافة خطوط مخصصة في شرائح Java
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // ضبط سمك الخط إلى نقطتين
 ### هل من الممكن إضافة خطوط متعددة إلى شريحة واحدة؟
 
 نعم، يمكنك إضافة عدة أسطر إلى الشريحة بتكرار الخطوات المذكورة في هذا البرنامج التعليمي. يمكن تخصيص كل سطر على حدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

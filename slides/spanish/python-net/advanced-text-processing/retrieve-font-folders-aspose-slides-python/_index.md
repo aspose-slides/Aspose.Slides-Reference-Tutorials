@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar carpetas de fuentes en Python con Aspose.Slides: una guía completa
 
 ## Introducción
@@ -144,11 +139,3 @@ En este tutorial, explicamos cómo recuperar carpetas de fuentes con Aspose.Slid
 - **Apoyo**: [Únase al foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, estarás bien preparado para gestionar directorios de fuentes eficazmente con Aspose.Slides para Python. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

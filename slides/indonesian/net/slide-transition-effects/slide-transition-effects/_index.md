@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efek Transisi Slide di Aspose.Slides
 
 # Efek Transisi Slide di Aspose.Slides
@@ -126,11 +120,3 @@ Punya pertanyaan atau butuh dukungan? Kunjungi forum Aspose.Slides: [Mendukung](
 
 ### Apakah ada uji coba gratis yang tersedia untuk Aspose.Slides untuk .NET?
    Ya, Anda dapat mencoba Aspose.Slides untuk .NET dengan mengunduh uji coba gratis dari tautan ini: [Uji Coba Gratis](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

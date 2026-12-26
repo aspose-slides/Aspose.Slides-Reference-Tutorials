@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come proteggere la tua presentazione PowerPoint con la protezione tramite password utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -148,11 +143,3 @@ Pronti a provarlo? Implementate la soluzione nel vostro prossimo progetto!
 - **Prova gratuita**: [Inizia la tua prova gratuita](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

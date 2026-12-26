@@ -7,12 +7,6 @@ weight: 14
 url: /net/printing-and-rendering-in-slides/rendering-emoji-special-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering Emoji and Special Characters in Aspose.Slides
 
 ## Introduction
@@ -59,11 +53,3 @@ Yes, explore a free trial [here](https://releases.aspose.com/) to experience the
 Join the Aspose.Slides community [forum](https://forum.aspose.com/c/slides/11) for assistance and discussions.
 ### Can I use Aspose.Slides without a permanent license?
 Yes, obtain a temporary license [here](https://purchase.aspose.com/temporary-license/) for short-term usage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

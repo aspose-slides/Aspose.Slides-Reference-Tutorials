@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη πληροφοριών μορφής αρχείου σε διαφάνειες Java
-
 
 ## Εισαγωγή στη λήψη πληροφοριών μορφής αρχείου σε διαφάνειες Java
 
@@ -121,11 +114,3 @@ switch (info.getLoadFormat())
 ### Πώς μπορώ να επικοινωνήσω με την υποστήριξη της Aspose για βοήθεια;
 
 Μπορείτε να επικοινωνήσετε με την υποστήριξη της Aspose μέσω του ιστότοπού τους. Παρέχουν ειδικά κανάλια υποστήριξης για να σας βοηθήσουν με τυχόν ερωτήσεις ή προβλήματα που ενδέχεται να αντιμετωπίσετε κατά τη χρήση των προϊόντων τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

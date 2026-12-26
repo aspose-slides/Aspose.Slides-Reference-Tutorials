@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Несколько абзацев в Java PowerPoint
 
 ## Введение
@@ -121,11 +115,3 @@ Aspose.Slides поддерживает различные форматы PowerPo
 Да, вы можете загрузить бесплатную пробную версию. [здесь](https://releases.aspose.com/).
 ### Как я могу получить техническую поддержку в случае необходимости?
 Вы можете получить поддержку от сообщества Aspose.Slides [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

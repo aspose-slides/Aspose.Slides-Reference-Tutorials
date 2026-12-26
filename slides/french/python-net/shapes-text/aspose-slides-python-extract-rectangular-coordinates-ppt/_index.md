@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire les coordonnées rectangulaires d'un texte dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -179,11 +174,3 @@ Essayez d’implémenter cette solution dans votre prochaine tâche de traitemen
 - **Télécharger**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/slides/python-net/).
 - **Achat et essai gratuit**:Accédez à plus de ressources grâce à [Achat Aspose](https://purchase.aspose.com/buy) ou commencez avec un essai gratuit sur [Téléchargements d'Aspose](https://releases.aspose.com/slides/python-net/).
 - **Soutien**:Rejoignez la communauté pour obtenir du soutien sur le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

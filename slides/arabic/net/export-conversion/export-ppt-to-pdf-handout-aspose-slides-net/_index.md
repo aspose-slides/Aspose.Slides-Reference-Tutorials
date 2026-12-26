@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصدير عرض تقديمي إلى ملف PDF في تخطيط النشرة الداخلية باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -166,12 +161,3 @@ A4: يتعامل Aspose.Slides مع الكائنات المعقدة مثل ال�
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 سيساعدك هذا الدليل الشامل على تطبيق Aspose.Slides: تصدير نشرة PPT إلى PDF بلغة C# بفعالية. جرّبه ولاحظ الفرق!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

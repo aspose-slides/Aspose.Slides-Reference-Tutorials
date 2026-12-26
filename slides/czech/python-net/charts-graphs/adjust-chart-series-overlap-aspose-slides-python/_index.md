@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí překrývání sérií grafů v PowerPointu s Aspose.Slides pro Python
 
 **Zavedení**
@@ -145,11 +140,3 @@ Připraveni vylepšit své prezentace? Vyzkoušejte to ještě dnes!
 - Bezplatná zkušební verze: [Ke stažení verze Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - Dočasná licence: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

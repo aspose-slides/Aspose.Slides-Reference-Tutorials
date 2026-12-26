@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # หมุนชื่อแกนของแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คำแนะนำทีละขั้นตอน
 ## การแนะนำ
 การสร้างงานนำเสนอที่ดึงดูดสายตาส่วนใหญ่มักเกี่ยวข้องกับการปรับแต่งแผนภูมิเพื่อถ่ายทอดเรื่องราวของข้อมูลของคุณได้ดีขึ้น ความท้าทายทั่วไปอย่างหนึ่งคือการปรับทิศทางของชื่อแกนแผนภูมิ โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับพื้นที่จำกัดหรือมุ่งเน้นไปที่สุนทรียศาสตร์การออกแบบที่เฉพาะเจาะจง บทช่วยสอนนี้มุ่งเน้นที่วิธีที่คุณสามารถตั้งค่ามุมการหมุนของชื่อแกนแผนภูมิได้อย่างง่ายดายโดยใช้ Aspose.Slides สำหรับ .NET
@@ -117,11 +112,3 @@ using (Presentation pres = new Presentation())
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

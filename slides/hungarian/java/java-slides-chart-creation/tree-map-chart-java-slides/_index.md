@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fa térképdiagram Java diákban
-
 
 ## Bevezetés a Java fatérképes diavetítésbe
 
@@ -160,11 +153,3 @@ Igen, több fatérkép-diagramot is létrehozhat egyetlen bemutatón belül ugya
 ### Hogyan menthetem el a fatérképes diagrammal ellátott prezentációt?
 
 Használd a `pres.save()` metódus a fatérképes prezentáció kívánt formátumban (pl. PPTX) történő mentéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

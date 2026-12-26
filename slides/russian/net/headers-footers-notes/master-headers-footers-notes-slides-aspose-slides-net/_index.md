@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить верхние и нижние колонтитулы на слайдах заметок с помощью Aspose.Slides для .NET
 ## Введение
 Вам нужно задать заголовки, нижние колонтитулы, номера слайдов или дату и время последовательно на всех слайдах презентации? С Aspose.Slides для .NET эта задача становится гладкой. Это руководство проведет вас через настройку заголовков и нижних колонтитулов слайдов основных заметок с помощью C#. Независимо от того, готовите ли вы бизнес-отчеты или образовательные материалы, освоение этих функций значительно экономит время.
@@ -140,11 +135,3 @@ presentation.Save(dataDir + "testresult.pptx");
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 С этими ресурсами вы хорошо подготовлены к более глубокому погружению в Aspose.Slides для .NET и раскрытию его полного потенциала в ваших проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

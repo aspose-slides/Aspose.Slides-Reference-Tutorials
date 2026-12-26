@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra kloning och anpassning av bildformat med Aspose.Slides Python
 
 Välkommen till den definitiva guiden om hur du ställer in bildstorlek och klonar bilder med Aspose.Slides för Python! Om du någonsin har haft svårt att bibehålla konsekventa bildstorlekar när du duplicerar presentationsbilder, visar den här handledningen dig hur. Genom att använda Aspose.Slides kan du säkerställa att dina klonade bilder perfekt matchar källan vad gäller storlek, vilket ger en sömlös upplevelse i alla PowerPoint-automatiseringsuppgifter.
@@ -185,11 +180,3 @@ A5: Många bibliotek fungerar bra tillsammans. Använd till exempel pandor för 
 - **Gratis provperiod:** [Starta en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

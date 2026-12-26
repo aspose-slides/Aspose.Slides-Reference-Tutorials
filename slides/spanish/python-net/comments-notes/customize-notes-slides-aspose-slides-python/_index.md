@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personaliza diapositivas de notas de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -193,11 +188,3 @@ Ya dominas la personalización de diapositivas de notas en presentaciones de Pow
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Emprende tu camino para crear presentaciones más profesionales y personalizadas con Aspose.Slides para Python. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een video in een PowerPoint-dia insluiten met Aspose.Slides .NET
 
 ## Invoering
@@ -183,11 +178,3 @@ Voor meer informatie en bronnen:
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/slides/11)
 
 Door deze stappen onder de knie te krijgen, bent u goed toegerust om dynamische en multimediale presentaties te maken met Aspose.Slides voor .NET. Begin vandaag nog met experimenteren en zie het verschil dat het kan maken in uw presentatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken en beheren van grafieken in Java-presentaties onder de knie krijgen met Aspose.Slides
 
 **Invoering**
@@ -200,11 +195,3 @@ A4: Gebruik efficiënte datastructuren, beperk het onnodig aanmaken van objecten
 
 **V5: Waar kan ik meer voorbeelden vinden van Aspose.Slides voor Java-gebruik?**
 A5: De [Aspose-documentatie](https://reference.aspose.com/slides/java) biedt uitgebreide handleidingen en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

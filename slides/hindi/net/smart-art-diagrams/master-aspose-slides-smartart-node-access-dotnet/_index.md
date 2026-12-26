@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides में महारत हासिल करना: .NET में स्मार्टआर्ट नोड एक्सेस
 
 ## परिचय
@@ -177,11 +172,3 @@ Aspose.Slides का उपयोग विभिन्न वास्तवि
 - **सहायता**: [स्लाइड्स के लिए एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही अपनी प्रस्तुति स्वचालन क्षमताओं को उन्नत करने के लिए Aspose.Slides for .NET की शक्ति को अपनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

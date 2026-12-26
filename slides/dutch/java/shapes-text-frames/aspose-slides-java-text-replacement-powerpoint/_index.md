@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisering van tekstvervanging in PowerPoint-dia's met Aspose.Slides voor Java
 **Ontgrendel de kracht van PowerPoint-automatisering: leer hoe u tekst in dia's efficiënt kunt vervangen met Aspose.Slides voor Java**
 
@@ -149,11 +144,3 @@ Door deze handleiding te volgen, beschikt u nu over de vaardigheden om tekstverv
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het automatiseren van uw PowerPoint-taken met Aspose.Slides voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

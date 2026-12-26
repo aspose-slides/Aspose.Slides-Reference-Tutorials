@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmanipuláció és prezentációk mentésének elsajátítása Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -213,11 +208,3 @@ További kutatáshoz:
 - **Ingyenes próbaverzió:** Próbálja ki a funkciókat ingyenes próbaverzióval a következő címen: [Aspose kiadások](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély:** Szerezzen be egy bővített tesztverziót innen: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum:** Csatlakozz az Aspose's-on folytatott beszélgetéshez [támogató fórum](https://forum.aspose.com/) bármilyen kérdés esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

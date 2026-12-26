@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में सापेक्ष स्केलिंग के साथ पिक्चर फ्रेम कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय

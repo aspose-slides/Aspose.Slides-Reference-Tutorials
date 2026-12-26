@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報轉換為 PDF 並更新進度
-
 
 在當今數位時代，將簡報轉換為 PDF 是一項常見的要求，尤其是在商業和教育領域。 Aspose.Slides for .NET 提供了強大的解決方案，可輕鬆完成此任務。在本逐步教學中，我們將引導您完成將簡報轉換為 PDF 的過程，同時追蹤轉換進度。
 
@@ -93,11 +86,3 @@ class ExportProgressHandler : IProgressCallback
 
 ### Q：在哪裡可以獲得 Aspose.Slides for .NET 的支援？
 答：您可以在以下位置找到支持和社群討論 [https://forum.aspose.com/](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

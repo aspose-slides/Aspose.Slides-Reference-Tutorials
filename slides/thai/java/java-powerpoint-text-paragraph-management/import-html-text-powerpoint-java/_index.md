@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำเข้าข้อความ HTML ใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -76,11 +70,3 @@ Aspose.Slides จัดการการจัดรูปแบบ HTML ส่
 ใช่ Aspose.Slides มี API สำหรับการประมวลผลไฟล์ PowerPoint แบบแบตช์ที่มีประสิทธิภาพใน Java
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ใด
 เยี่ยมชม [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/) และ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11) สำหรับตัวอย่างโดยละเอียดและความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

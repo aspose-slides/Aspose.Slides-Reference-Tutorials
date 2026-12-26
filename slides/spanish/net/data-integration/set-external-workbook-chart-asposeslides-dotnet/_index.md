@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar un libro de trabajo externo para un gráfico en Aspose.Slides .NET: guía paso a paso
 
 ## Introducción
@@ -183,11 +178,3 @@ Sí, al recuperar y configurar periódicamente el libro de trabajo externo, sus 
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Con estos recursos, estarás bien preparado para aprovechar al máximo el potencial de Aspose.Slides en tus proyectos .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

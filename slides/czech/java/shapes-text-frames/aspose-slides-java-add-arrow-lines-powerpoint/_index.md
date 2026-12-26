@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Přidání čar ve tvaru šipek do slidů v PowerPointu
 
 ## Zavedení
@@ -175,12 +170,3 @@ A5: Stáhněte si nejnovější verzi z [Aspose.Slides pro verze Java](https://r
 - **Stáhnout:** [Nejnovější vydání](https://releases.aspose.com/slides/java/)
 - **Nákup:** [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Bezplatná zkušební verze Aspose](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

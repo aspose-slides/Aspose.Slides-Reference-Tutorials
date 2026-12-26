@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドの通常のチャート
-
 
 ## Javaスライドでの正規グラフの紹介
 
@@ -248,11 +241,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### チャートを別のファイル形式で保存するにはどうすればよいですか?
 
 チャートを別のファイル形式で保存するには、 `SaveFormat` パラメータの `pres.save()` 方法を希望の形式 (例: PDF、PNG、JPEG) に変更します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

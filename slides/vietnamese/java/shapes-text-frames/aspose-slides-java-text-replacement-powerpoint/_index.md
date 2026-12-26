@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động thay thế văn bản trong các slide PowerPoint với Aspose.Slides cho Java
 **Mở khóa sức mạnh của tự động hóa PowerPoint: Tìm hiểu cách thay thế văn bản trong slide hiệu quả bằng Aspose.Slides cho Java**
 
@@ -149,11 +144,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có kỹ năn
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu tự động hóa các tác vụ PowerPoint của bạn ngay hôm nay với Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

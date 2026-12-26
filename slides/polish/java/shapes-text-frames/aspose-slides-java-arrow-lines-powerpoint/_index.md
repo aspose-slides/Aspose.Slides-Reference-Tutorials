@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać linie strzałek w programie PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -178,11 +173,3 @@ Aspose.Slides Java oferuje liczne możliwości integracji funkcji automatycznej 
 1. **Zarządzanie projektami:** Automatycznie generuj osie czasu i zależności zadań ze strzałkami kierunkowymi, aby wizualizować postępy.
 2. **Narzędzia edukacyjne:** Twórz interaktywne diagramy ułatwiające wyjaśnianie złożonych pojęć za pomocą czytelnych ścieżek oznaczonych strzałkami.
 3. **Raporty biznesowe:** Ulepsz schematy blokowe i mapy procesów w raportach, korzystając z konfigurowalnych linii strzałek zapewniających większą przejrzystość.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

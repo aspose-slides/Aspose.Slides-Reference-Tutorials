@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar como tipo de visualização predefinido em slides Java
-
 
 ## Introdução a Salvar como Tipo de Visualização Predefinido em Slides Java
 
@@ -117,11 +110,3 @@ Sim, o Aspose.Slides para Java é ideal para tarefas de processamento em lote. V
 ### Onde posso encontrar mais informações e documentação sobre o Aspose.Slides para Java?
 
 Para documentação abrangente e referências relacionadas ao Aspose.Slides para Java, visite o site de documentação: [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

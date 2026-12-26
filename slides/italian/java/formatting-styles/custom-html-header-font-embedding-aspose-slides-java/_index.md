@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Intestazione HTML personalizzata e incorporamento di font in Java con Aspose.Slides
 
 ## Introduzione
@@ -184,11 +179,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Slides, ti consigliamo di
    - Sì, Aspose fornisce librerie per .NET, C++, PHP, Python, Android, Node.js e altro ancora.
 4. **Cosa succede se i miei font non vengono visualizzati correttamente dopo la conversione?**
    - Assicurarsi che i file dei font siano accessibili e correttamente referenziati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

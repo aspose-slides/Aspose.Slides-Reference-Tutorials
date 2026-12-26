@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中设置 PDF 的访问权限
-
 
 ## Java Slides 中设置 PDF 访问权限的介绍
 
@@ -112,11 +105,3 @@ Aspose.Slides for Java 提供各种安全功能，包括加密、数字签名和
 ### 在哪里可以找到有关 Aspose.Slides for Java 的更多资源和文档？
 
 您可以在以下位置访问 Aspose.Slides for Java 的综合文档 [这里](https://reference.aspose.com/slides/java/)。此外，您还可以从 [这里](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

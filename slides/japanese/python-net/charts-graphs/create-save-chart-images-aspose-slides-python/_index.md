@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用してチャート画像を作成し保存する方法: ステップバイステップガイド
 
 ## 導入
@@ -174,11 +169,3 @@ A5: Aspose.Slidesは、PDF、XPS、画像ファイルなど、さまざまな形
 ## リソース
 - **ドキュメント**： [Python 用 Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **ダウンロード**： [リリースページ](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

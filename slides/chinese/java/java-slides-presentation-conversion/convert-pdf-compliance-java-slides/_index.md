@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中转换为 PDF 合规性
-
 
 ## Java Slides 中转换为 PDF 合规性的介绍
 
@@ -122,11 +115,3 @@ PDF/A-2a 的功能比之前的合规级别更加丰富。它支持图层、透�
 ## 在哪里可以找到有关 Aspose.Slides for Java 和 PDF 兼容性的更多信息？
 
 有关 Aspose.Slides for Java 及其功能（包括 PDF 合规性设置）的更多详细信息，您可以参考 [Aspose.Slides for Java API参考](https://reference.aspose.com/slides/java/)。此外，您还可以探索代码示例和教程，以进一步增强您对该库的了解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Externe lettertypen laden in Java met Aspose.Slides: een stapsgewijze handleiding
 
 ## Invoering
@@ -177,11 +172,3 @@ Wanneer u met externe bronnen zoals lettertypen werkt, moet u rekening houden me
 
 ## Conclusie
 Je hebt nu geleerd hoe je externe lettertypen in Aspose.Slides voor Java laadt, waardoor je presentaties er visueel aantrekkelijker uitzien. Door deze stappen te volgen, kun je aangepaste lettertypen naadloos integreren en je documenten een professionele uitstraling geven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

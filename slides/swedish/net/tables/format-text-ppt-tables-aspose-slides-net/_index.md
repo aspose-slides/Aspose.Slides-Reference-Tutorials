@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Behärska textformatering i PowerPoint-tabeller med Aspose.Slides för .NET
 
 ## Introduktion
@@ -156,11 +151,3 @@ För att utforska Aspose.Slides funktioner ytterligare, överväg att fördjupa 
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att formatera text i tabellkolumner med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

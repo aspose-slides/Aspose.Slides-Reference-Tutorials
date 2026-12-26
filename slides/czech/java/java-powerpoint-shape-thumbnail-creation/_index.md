@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření tvarů a miniatur v PowerPointu v Javě
 
 ## Zavedení
@@ -60,11 +54,3 @@ Naučte se, jak v Javě vytvářet miniatury podřízených poznámek SmartArt p
  Naučte se, jak vytvořit souhrnný zoom v PowerPointu pomocí Aspose.Slides pro Javu, v tomto komplexním podrobném tutoriálu.
 ### [Vytvořte rámeček pro zvětšení v PowerPointu](./create-zoom-frame-powerpoint/)
 Naučte se, jak vytvářet poutavé rámečky Zoom v PowerPointu pomocí Aspose.Slides pro Javu. Postupujte podle našeho návodu a přidejte do svých prezentací interaktivní prvky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

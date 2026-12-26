@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u omgaat met niet-ondersteunde lettertypen bij het opslaan van presentaties als PDF's met Aspose.Slides .NET
 ## Invoering
 In het huidige digitale landschap zijn presentaties cruciaal voor het effectief communiceren van ideeën. Een veelvoorkomend probleem bij het exporteren van presentaties naar PDF-formaat is echter het gevolg van niet-ondersteunde lettertypen. Deze problemen kunnen leiden tot inconsistenties in de opmaak die de leesbaarheid van de inhoud beïnvloeden. Deze tutorial laat zien hoe u dit probleem kunt aanpakken met Aspose.Slides .NET door gebruik te maken van de `PdfOptions.RasterizeUnsupportedFontStyles` eigenschap, zodat niet-ondersteunde lettertypen in de resulterende PDF als bitmaps worden gerasterd.
@@ -120,11 +115,3 @@ Klaar om deze oplossing te implementeren? Probeer het vandaag nog in uw projecte
 - **Gratis proefperiode**: [Probeer de gratis evaluatieversie](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

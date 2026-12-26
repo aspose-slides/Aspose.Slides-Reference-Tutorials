@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir recuo de parágrafo no PowerPoint Java
 
 ## Introdução
@@ -93,11 +87,3 @@ Você pode baixá-lo de [aqui](https://releases.aspose.com/slides/java/).
 Sim, você pode obter um teste gratuito em [aqui](https://releases.aspose.com/).
 ### Onde posso obter suporte para o Aspose.Slides para Java?
 Você pode obter suporte no fórum da comunidade [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

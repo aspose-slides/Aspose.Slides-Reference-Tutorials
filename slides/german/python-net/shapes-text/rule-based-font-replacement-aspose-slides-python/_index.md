@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie regelbasierten Schriftartenersatz in Präsentationen mit Aspose.Slides für Python
 
 ## Einführung
@@ -171,11 +166,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Python reg
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Sind Sie bereit, Ihre neuen Fähigkeiten in die Tat umzusetzen? Entdecken Sie noch heute das volle Potenzial von Aspose.Slides für Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellen in PowerPoint-Tabellen mit Java teilen
 
 ## Einführung
@@ -103,11 +97,3 @@ Ja, Sie können eine kostenlose Testversion erhalten von [Hier](https://releases
 Sie können Unterstützung vom Aspose.Slides-Forum erhalten [Hier](https://forum.aspose.com/c/slides/11).
 ### Kann ich eine temporäre Lizenz für Aspose.Slides für Java erhalten?
 Ja, Sie können eine vorläufige Lizenz erhalten von [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre l'audio dalla sequenza temporale di una diapositiva di PowerPoint utilizzando Aspose.Slides per .NET
 ## Introduzione
 Stai cercando di farlo in modo efficiente? **estrarre l'audio** dalla timeline delle diapositive di PowerPoint? Che si tratti di riutilizzare contenuti multimediali o di integrare presentazioni in altre applicazioni, l'estrazione dell'audio può essere incredibilmente utile. Questo tutorial ti guida nell'utilizzo **Aspose.Slides per .NET** per raggiungere questo compito.
@@ -128,11 +123,3 @@ A: Il [Forum Aspose](https://forum.aspose.com/c/slides/11) è un'ottima risorsa 
 - **Prova gratuita**: Inizia con una prova gratuita disponibile su [Prova gratuita di Aspose](https://releases.aspose.com/slides/net/).
 - **Licenza temporanea**: Richiedilo da [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Per ulteriore assistenza, visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

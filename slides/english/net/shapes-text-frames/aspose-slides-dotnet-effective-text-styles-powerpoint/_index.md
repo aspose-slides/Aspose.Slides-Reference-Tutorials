@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Effective Text Styles in PowerPoint with Aspose.Slides for .NET
 
 ## Introduction
@@ -190,11 +185,3 @@ Ready to take your presentation management skills to the next level? Implement t
 - **Free Trial**: [Aspose Free Trial](https://releases.aspose.com/slides/net/)
 - **Temporary License**: [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

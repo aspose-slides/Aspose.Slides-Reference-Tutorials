@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienformerkennung meistern: Formen anhand von Alternativtext finden mit Aspose.Slides für .NET
 
 ## Einführung
@@ -164,11 +159,3 @@ A: Erwägen Sie die Verwendung von APIs oder Middleware, die für eine nahtlose 
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/net/)
 
 Durch die Beherrschung dieser Fähigkeiten können Sie Ihre Dokumentenverwaltung mit Aspose.Slides für .NET deutlich verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

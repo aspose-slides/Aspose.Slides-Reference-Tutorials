@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektumadatok módosítása prezentációban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -96,11 +90,3 @@ A könyvtárat a kiadási oldalról töltheti le [itt](https://releases.aspose.c
 Igen, hozzáférhetsz az ingyenes próbaverzióhoz [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides for .NET-hez?
 Támogatásért és beszélgetésekért látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

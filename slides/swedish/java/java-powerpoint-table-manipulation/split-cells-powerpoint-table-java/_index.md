@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela celler i PowerPoint-tabeller med Java
 
 ## Introduktion
@@ -103,11 +97,3 @@ Ja, du kan få en gratis provperiod från [här](https://releases.aspose.com/).
 Du kan få support från Aspose.Slides-forumet [här](https://forum.aspose.com/c/slides/11).
 ### Kan jag få en tillfällig licens för Aspose.Slides för Java?
 Ja, du kan få ett tillfälligt körkort från [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

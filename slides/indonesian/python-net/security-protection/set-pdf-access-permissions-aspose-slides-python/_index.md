@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Izin Akses PDF Menggunakan Aspose.Slides di Python
 
 Di era digital saat ini, mengamankan dokumen Anda lebih penting dari sebelumnya. Baik Anda seorang profesional bisnis atau pekerja lepas, memastikan bahwa informasi sensitif tetap rahasia namun tetap mengizinkan akses yang diperlukan dapat menjadi tantangan. Panduan lengkap ini akan memandu Anda dalam menetapkan izin akses untuk dokumen PDF yang dibuat dari presentasi PowerPoint menggunakan Aspose.Slides dalam Python.
@@ -167,11 +162,3 @@ Siap menerapkan teknik ini dalam proyek Anda? Cobalah hari ini, dan amankan doku
 - **Unduh**:Akses rilis terbaru di [Rilis Aspose](https://releases.aspose.com/slides/python-net/).
 - **Pembelian dan Lisensi**: Jelajahi opsi pembelian atau minta lisensi sementara di [Aspose Pembelian](https://purchase.aspose.com/buy) Dan [Lisensi Sementara](https://purchase.aspose.com/temporary-license/), masing-masing.
 - **Mendukung**: Untuk bantuan tambahan, lihat forum dukungan Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

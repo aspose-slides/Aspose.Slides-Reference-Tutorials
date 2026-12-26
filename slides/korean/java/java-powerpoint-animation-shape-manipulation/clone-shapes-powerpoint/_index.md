@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 도형 복제
 
 ## 소개
@@ -65,11 +59,3 @@ Java용 Aspose.Slides는 강력한 복제 기능을 제공하지만 복잡한 �
 네, Aspose.Slides for Java를 사용하면 PowerPoint 프레젠테이션 내의 슬라이드, 텍스트, 이미지 및 기타 요소를 복제할 수 있습니다.
 ### Java용 Aspose.Slides의 평가판이 있나요?
 예, Aspose.Slides for Java의 무료 평가판 버전을 다운로드할 수 있습니다. [웹사이트](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

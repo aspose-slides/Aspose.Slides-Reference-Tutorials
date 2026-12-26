@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับแผนภูมิและกราฟ PowerPoint สำหรับ Aspose.Slides .NET
 
 เรียนรู้วิธีสร้างการแสดงภาพข้อมูลที่น่าสนใจด้วยบทช่วยสอนแผนภูมิ Aspose.Slides .NET ของเรา คำแนะนำโดยละเอียดเหล่านี้แสดงให้เห็นถึงวิธีการสร้างแผนภูมิประเภทต่างๆ ปรับแต่งองค์ประกอบแผนภูมิ จัดรูปแบบส่วนประกอบภาพ และเชื่อมต่อกับแหล่งข้อมูลแบบไดนามิก บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้จริง ซึ่งแสดงวิธีการนำแผนภูมิที่ดูเป็นมืออาชีพมาใช้ ซึ่งจะแสดงภาพข้อมูลของคุณได้อย่างมีประสิทธิภาพ และเพิ่มความสามารถในการวิเคราะห์ของแอปพลิเคชัน .NET ที่ใช้ PowerPoint
@@ -266,11 +261,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по математическим уравнениям PowerPoint для Aspose.Slides Python
 
 Научитесь работать с математическим контентом в PowerPoint с помощью наших всеобъемлющих учебных пособий по уравнениям Aspose.Slides для Python. Эти пошаговые руководства показывают, как создавать, редактировать и форматировать математические уравнения, научные обозначения и сложные формулы программным способом. Каждое учебное пособие содержит практические примеры кода Python для распространенных сценариев уравнений, помогая вам создавать презентации, которые могут эффективно передавать математические и научные концепции с помощью правильно отформатированных уравнений.
@@ -35,11 +30,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

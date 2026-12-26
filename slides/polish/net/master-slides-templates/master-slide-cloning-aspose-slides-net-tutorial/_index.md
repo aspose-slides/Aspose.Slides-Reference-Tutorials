@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonować slajdy w .NET przy użyciu Aspose.Slides: kompletny przewodnik
 
 ## Wstęp
@@ -169,11 +164,3 @@ A: Uczyń swój kod modułowym, w miarę możliwości wykorzystuj operacje async
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując Aspose.Slides dla .NET, możesz znacznie zwiększyć swoje możliwości prezentacji i usprawnić przepływy pracy. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint bemutató mentése JavaScript hiperhivatkozások nélkül az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -146,11 +141,3 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Slides 
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 A megoldás bevezetésével növelheti PowerPoint-bemutatói biztonságát, miközben kihasználhatja az Aspose.Slides for .NET hatékony funkcióit. Próbálja ki még ma, és fedezze fel jobban az Aspose.Slides előnyeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

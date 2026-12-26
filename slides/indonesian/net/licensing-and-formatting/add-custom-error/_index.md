@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Batang Kesalahan Kustom ke Bagan
-
 
 Dalam dunia presentasi yang dinamis, bagan memainkan peran penting dalam menyampaikan data yang kompleks dengan cara yang mudah dipahami. Aspose.Slides for .NET memberdayakan Anda untuk membawa presentasi Anda ke tingkat berikutnya. Dalam panduan langkah demi langkah ini, kita akan mempelajari proses penambahan bilah kesalahan khusus ke bagan Anda menggunakan Aspose.Slides for .NET. Baik Anda pengembang berpengalaman atau pendatang baru, tutorial ini akan memandu Anda melalui proses tersebut dengan lancar.
 
@@ -136,11 +129,3 @@ Jika Anda siap untuk mengesankan audiens Anda dengan presentasi yang memukau, As
 Sekarang, waktunya untuk menggunakan pengetahuan baru Anda dan membuat presentasi menarik yang meninggalkan kesan abadi.
 
 Ingat, dengan Aspose.Slides untuk .NET, Anda tidak akan kehabisan pilihan dalam hal kustomisasi dan inovasi presentasi. Selamat berpresentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: Lägga till pilformade linjer i PowerPoint-bilder
 
 ## Introduktion
@@ -175,12 +170,3 @@ A5: Ladda ner den senaste versionen från [Aspose.Slides för Java-versioner](ht
 - **Ladda ner:** [Senaste utgåvorna](https://releases.aspose.com/slides/java/)
 - **Köpa:** [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Aspose Gratis Provperiod](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

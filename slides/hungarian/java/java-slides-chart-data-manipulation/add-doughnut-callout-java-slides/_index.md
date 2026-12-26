@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fánk kiemelés hozzáadása Java diákban
-
 
 ## Bevezetés a fánkfelirat hozzáadásához Java diákban az Aspose.Slides for Java használatával
 
@@ -188,11 +181,3 @@ Igen, annyi adatpontot adhatsz hozzá a fánkdiagramhoz, amennyire szükséged v
 ### Hogyan tudom beállítani a fánkdiagram pozícióját és méretét a dián?
 
 A fánkdiagram pozícióját és méretét a paraméterek módosításával módosíthatja a `addChart` metódus. A metódusban szereplő négy szám a diagram bal felső sarkának X és Y koordinátáinak, illetve a szélességének és magasságának felel meg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

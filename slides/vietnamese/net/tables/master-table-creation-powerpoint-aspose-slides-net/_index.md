@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và tùy chỉnh bảng trong PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -204,11 +199,3 @@ Sẵn sàng để đưa nó đi xa hơn? Hãy thử các tính năng này trong 
 ## Tài nguyên
 - [Tài liệu chính thức của Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Trang sản phẩm Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

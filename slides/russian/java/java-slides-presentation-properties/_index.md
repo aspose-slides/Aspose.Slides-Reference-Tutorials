@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изучение свойств презентации с помощью Aspose.Slides
-
 
 В постоянно развивающемся мире цифровой коммуникации захватывающие презентации являются необходимостью. Независимо от того, являетесь ли вы опытным профессионалом или только начинаете свой путь в презентациях Java Slides, овладение искусством свойств презентации имеет решающее значение. К счастью, Aspose.Slides для Java предоставляет мощный набор инструментов и функций, чтобы заставить ваши презентации блистать.
 
@@ -65,11 +58,3 @@
 Оптимизируйте свое Java Slide Show с помощью Aspose.Slides. Создавайте увлекательные презентации с индивидуальными настройками. Изучите пошаговые руководства и часто задаваемые вопросы.
 ### [Рекомендуемые свойства только для чтения в слайдах Java](./read-only-recommended-properties-in-java-slides/)
 Узнайте, как включить свойства Read-Only Recommended в презентациях Java PowerPoint с помощью Aspose.Slides для Java. Следуйте нашему пошаговому руководству с примерами исходного кода для повышения безопасности презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

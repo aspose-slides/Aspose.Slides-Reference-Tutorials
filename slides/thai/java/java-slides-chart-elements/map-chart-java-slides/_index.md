@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิแผนที่ใน Java Slides
-
 
 ## การแนะนำแผนภูมิแผนที่ใน Java สไลด์ที่ใช้ Aspose.Slides สำหรับ Java
 
@@ -139,11 +132,3 @@ try {
 ### ฉันจะรวม Aspose.Slides สำหรับ Java เข้ากับโปรเจ็กต์ของฉันได้อย่างไร
 
 ดาวน์โหลดห้องสมุดได้จาก [ที่นี่](https://releases.aspose.com/slides/java/) และเพิ่มลงใน classpath ของโปรเจ็กต์ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

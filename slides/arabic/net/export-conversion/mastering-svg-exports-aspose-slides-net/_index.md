@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تصدير SVG باستخدام Aspose.Slides لـ .NET: دليل تنسيق الأشكال والنصوص
 
 ## مقدمة
@@ -177,11 +172,3 @@ class MySvgShapeFormattingController : ISvgShapeAndTextFormattingController
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك في مجال SVG مع Aspose.Slides اليوم، وارفع مستوى جودة مشاريع العرض التقديمي الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fő betűtípus-beágyazási szintek PowerPointban Java használatával
 ## Bevezetés
 PowerPoint-bemutatók megosztásakor kihívást jelenthet biztosítani, hogy a betűtípusok megfelelően jelenjenek meg különböző eszközökön és platformokon. Ez az útmutató bemutatja, hogyan kérhetők le egy PowerPoint-fájl betűtípus-beágyazási szintjei az Aspose.Slides for Java segítségével, amely egy hatékony, dokumentumfeldolgozásra tervezett könyvtár.
@@ -133,11 +128,3 @@ Az Aspose.Slides Java-ban történő használatakor a teljesítmény optimalizá
 ## Következtetés
 Ebben az oktatóanyagban megtanultad, hogyan kérheted le a betűtípus-beágyazási szintet PowerPointban az Aspose.Slides for Java használatával, és más betűtípus-kezelési funkciókkal. Ezen technikák megértésével biztosíthatod, hogy prezentációid egységesen jelenjenek meg a különböző platformokon, és megfeleljenek a licencelési követelményeknek.
 További felfedezéshez érdemes lehet belemerülni az Aspose.Slides fejlettebb funkcióiba, vagy kísérletezni a funkció integrálásával a nagyobb dokumentumfeldolgozási munkafolyamatokba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

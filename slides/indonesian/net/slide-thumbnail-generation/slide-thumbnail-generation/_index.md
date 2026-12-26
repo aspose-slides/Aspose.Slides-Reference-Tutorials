@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan Gambar Mini Slide di Aspose.Slides
-
 
 Jika Anda ingin membuat gambar mini slide di aplikasi .NET Anda menggunakan Aspose.Slides, Anda berada di tempat yang tepat. Membuat gambar mini slide dapat menjadi fitur yang berharga dalam berbagai skenario, seperti membuat penampil PowerPoint khusus atau membuat pratinjau gambar presentasi. Dalam panduan lengkap ini, kami akan memandu Anda melalui proses ini langkah demi langkah. Kami akan membahas prasyarat, mengimpor namespace, dan membagi setiap contoh menjadi beberapa langkah, sehingga memudahkan Anda untuk menerapkan pembuatan gambar mini slide dengan lancar.
 
@@ -119,11 +112,3 @@ A: Ya, Anda dapat menyesuaikan dimensi dengan memodifikasi parameter di `GetThum
 A: Ya, Aspose.Slides adalah solusi yang tangguh untuk aplikasi pribadi dan komersial. Anda dapat menemukan detail lisensi di situs web Aspose.
 
 Untuk bantuan lebih lanjut atau pertanyaan, jangan ragu untuk mengunjungi [Forum Dukungan Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

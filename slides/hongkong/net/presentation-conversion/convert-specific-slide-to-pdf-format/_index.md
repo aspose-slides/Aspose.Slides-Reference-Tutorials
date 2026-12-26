@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將特定幻燈片轉換為 PDF 格式
-
-
 
 如果您希望使用 Aspose.Slides for .NET 將 PowerPoint 簡報中的特定投影片轉換為 PDF 格式，那麼您來對地方了。在本綜合教學中，我們將逐步引導您完成整個過程，讓您輕鬆達成目標。
 
@@ -90,11 +82,3 @@ using (Presentation presentation = new Presentation(dataDir + "SelectedSlides.pp
 更多資源和文檔[Aspose.Slides API 參考](https://reference。aspose.com/slides/net/).
 
 現在您已經掌握了使用 Aspose.Slides for .NET 將特定投影片轉換為 PDF 的技術，您已準備好簡化 PowerPoint 自動化任務。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

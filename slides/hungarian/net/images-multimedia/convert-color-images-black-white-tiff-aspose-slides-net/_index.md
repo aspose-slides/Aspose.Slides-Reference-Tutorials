@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Színes képek konvertálása fekete-fehér TIFF fájlokká az Aspose.Slides for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Készen állsz arra, hogy a tanultakat a gyakorlatba is átültesd? Kísérletez
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Kezdje útját az Aspose.Slides for .NET segítségével, és oldja fel alkalmazásai hatékony képfeldolgozási képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

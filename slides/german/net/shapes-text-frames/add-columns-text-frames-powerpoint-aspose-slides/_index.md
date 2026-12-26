@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für .NET Spalten zu Textrahmen in PowerPoint hinzu
 ## Einführung
 Das Organisieren von Inhalten in Spalten innerhalb einer Form in PowerPoint kann Ihre Präsentationen deutlich verbessern. Dieses Tutorial führt Sie durch das Hinzufügen von Spalten zu Textrahmen mit Aspose.Slides für .NET und verbessert so sowohl die Ästhetik als auch die Workflow-Effizienz.
@@ -130,11 +125,3 @@ Versuchen Sie, diese Schritte umzusetzen und mit verschiedenen Konfigurationen z
 - [Lizenzen erwerben](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/net/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

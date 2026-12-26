@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления файлами PPT с помощью Aspose.Slides для Java
 
 В сегодняшнюю цифровую эпоху презентации имеют решающее значение как для профессиональной, так и для академической коммуникации. Эффективное управление этими файлами имеет важное значение, особенно для обеспечения безопасности и оптимальной производительности. Знакомьтесь с "Aspose.Slides for Java" — мощным инструментом, который позволяет вам без усилий создавать, изменять и защищать файлы презентаций.
@@ -187,11 +182,3 @@ A: Да, вы можете легко интегрировать его со Spr
 - [Документация Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Форумы сообщества](https://forum.aspose.com/c/slides/)
 - [Ссылка на API](https://apireference.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

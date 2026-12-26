@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và cấu hình Slides bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -209,11 +204,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và cấu hì
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái liên hệ trên diễn đàn Aspose nếu bạn có thêm câu hỏi hoặc gặp phải những thách thức cụ thể. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

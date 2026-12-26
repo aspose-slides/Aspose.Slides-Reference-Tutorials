@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกรูปสี่เหลี่ยมผืนผ้าธรรมดาใน PowerPoint โดยใช้ Aspose.Slides Python
 ## การแนะนำ
 คุณเคยต้องการสร้างรูปร่างในงานนำเสนอ PowerPoint แบบอัตโนมัติหรือไม่ ไม่ว่าจะเตรียมสไลด์โชว์สำหรับการประชุมทางธุรกิจหรือเพื่อการศึกษา การเพิ่มองค์ประกอบการออกแบบที่สม่ำเสมอ เช่น สี่เหลี่ยมผืนผ้า ก็สามารถเพิ่มความน่าสนใจให้กับงานนำเสนอของคุณได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างและบันทึกรูปร่างสี่เหลี่ยมผืนผ้าที่เรียบง่ายในสไลด์แรกของงานนำเสนอ PowerPoint ใหม่โดยใช้ Aspose.Slides สำหรับ Python
@@ -117,11 +112,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_rectangle_out.pptx", slides.export.S
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรัมสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

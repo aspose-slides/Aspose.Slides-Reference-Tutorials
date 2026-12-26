@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange teckensnitt som används i presentationer med Java
 
 ## Introduktion
@@ -79,11 +73,3 @@ Ja, du kan ange teckensnitt på olika nivåer, inklusive bild-, form- eller text
 Aspose.Slides har inga strikta begränsningar för antalet anpassade teckensnitt, men tänk på prestandakonsekvenser.
 ### Kan jag dynamiskt ladda teckensnitt vid körning utan att bädda in dem i mitt program?
 Ja, du kan ladda teckensnitt från externa källor eller minne som visas i den här handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

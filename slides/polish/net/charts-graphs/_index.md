@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące wykresów i grafów programu PowerPoint dla Aspose.Slides .NET
 
 Dowiedz się, jak tworzyć atrakcyjne wizualizacje danych za pomocą naszych samouczków dotyczących wykresów Aspose.Slides .NET. Te szczegółowe przewodniki pokazują, jak tworzyć różne typy wykresów, dostosowywać elementy wykresów, formatować komponenty wizualne i łączyć się z dynamicznymi źródłami danych. Każdy samouczek zawiera działające przykłady kodu C#, które pokazują, jak implementować profesjonalnie wyglądające wykresy, które skutecznie wizualizują dane, zwiększając możliwości analityczne aplikacji .NET opartych na programie PowerPoint.
@@ -266,11 +261,3 @@ Dowiedz się, jak przełączać wiersze i kolumny na wykresach za pomocą Aspose
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

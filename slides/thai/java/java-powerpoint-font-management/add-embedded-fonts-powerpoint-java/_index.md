@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มแบบอักษรฝังตัวใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -77,11 +71,3 @@ presentation.save(dataDir + "AddEmbeddedFont_out.pptx", SaveFormat.Pptx);
 Aspose.Slides สำหรับ Java รองรับการฝังฟอนต์ TrueType ซึ่งครอบคลุมฟอนต์หลากหลายชนิดที่ใช้กันทั่วไปในงานนำเสนอ
 ### ฉันสามารถฝังแบบอักษรโดยใช้โปรแกรม Aspose.Slides สำหรับ Java ได้หรือไม่
 ใช่ ตามที่สาธิตในบทช่วยสอนนี้ คุณสามารถฝังแบบอักษรโดยโปรแกรมโดยใช้ Aspose.Slides สำหรับ Java API
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

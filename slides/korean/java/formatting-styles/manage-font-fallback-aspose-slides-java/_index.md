@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 글꼴 대체 관리: 완전한 가이드
 
 ## 소개
@@ -186,11 +181,3 @@ A: 사용되지 않는 리소스를 제거하고 불필요한 규칙 복잡성�
 
 **질문: Aspose.Slides를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
 A: 탐색하다 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드, 코드 샘플, 튜토리얼을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

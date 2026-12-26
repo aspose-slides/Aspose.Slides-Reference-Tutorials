@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về tiêu đề và chân trang PowerPoint cho Aspose.Slides Python
 
 Hướng dẫn về tiêu đề và chân trang của chúng tôi sẽ chỉ cho bạn cách triển khai thương hiệu và thông tin nhất quán trên các slide bằng Aspose.Slides trong Python. Những hướng dẫn toàn diện này sẽ trình bày cách thêm logo công ty, số trang, thông tin ngày/giờ và siêu dữ liệu tùy chỉnh vào các bài thuyết trình theo chương trình. Mỗi hướng dẫn đều cung cấp các ví dụ mã Python hoạt động cho các tình huống tiêu đề và chân trang phổ biến, giúp bạn xây dựng các ứng dụng tạo ra các bài thuyết trình có thương hiệu chuyên nghiệp với thông tin nhất quán được hiển thị trên tất cả các slide.
@@ -38,11 +33,3 @@ Tìm hiểu cách quản lý hiệu quả phần đầu trang và phần chân t
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

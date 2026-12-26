@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 차트 범례 및 축 값을 조정하는 방법
 
 차트 범례와 축 값을 조정하여 PowerPoint 프레젠테이션의 시각적 매력을 높이고 싶으신가요? 동적 보고서를 제작하려는 개발자든 프레젠테이션의 미적 감각을 개선해야 하는 담당자든 Aspose.Slides for .NET의 이러한 기능을 숙달하는 것은 큰 변화를 가져올 수 있습니다. 이 튜토리얼에서는 Aspose.Slides .NET을 사용하여 차트의 범례 글꼴 크기를 조정하고 세로축의 최소값과 최대값을 구성하는 방법을 안내합니다.
@@ -173,11 +168,3 @@ Aspose.Slides for .NET을 사용하여 차트 범례와 축 값을 조정하고 
 - [무료 체험](https://releases.aspose.com/slides/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

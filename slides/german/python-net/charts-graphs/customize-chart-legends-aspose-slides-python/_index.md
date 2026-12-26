@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie Diagrammlegenden in PowerPoint mit Aspose.Slides für Python an
 
 ## Einführung
@@ -140,11 +135,3 @@ Als Nächstes erkunden Sie weitere Aspose.Slides-Funktionen oder tauchen tiefer 
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich auf die Reise, um mit Aspose.Slides für Python dynamischere und optisch ansprechendere Präsentationen zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

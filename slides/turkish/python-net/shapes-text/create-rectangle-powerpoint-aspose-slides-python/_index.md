@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Kullanarak PowerPoint'te Basit Bir Dikdörtgen Nasıl Oluşturulur ve Kaydedilir
 ## giriiş
 PowerPoint sunumlarında şekillerin oluşturulmasını otomatikleştirmeniz gerekti mi hiç? İster iş toplantıları için ister eğitim amaçlı slayt gösterileri hazırlıyor olun, dikdörtgenler gibi tutarlı tasarım öğeleri eklemek sunumunuzun görsel çekiciliğini önemli ölçüde artırabilir. Bu eğitim, Python için Aspose.Slides kullanarak yeni bir PowerPoint sunumunun ilk slaydında basit bir dikdörtgen şekli oluşturma ve kaydetme konusunda size rehberlik edecektir.
@@ -117,11 +112,3 @@ Aspose.Slides for Python kullanarak PowerPoint'te basit bir dikdörtgen oluştur
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - [Aspose Topluluk Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

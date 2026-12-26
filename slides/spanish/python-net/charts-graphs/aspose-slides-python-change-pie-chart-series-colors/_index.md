@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cambiar los colores de las series de gráficos circulares en Python con Aspose.Slides: guía paso a paso
 
 ## Introducción
@@ -185,11 +180,3 @@ Aprendiste a cambiar el color de la serie de un punto de datos específico en un
 - **Prueba gratuita:** [Prueba gratuita de Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

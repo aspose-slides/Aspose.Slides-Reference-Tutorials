@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides per forme dinamiche di PowerPoint
 ## Creare e personalizzare le diapositive in Python: una guida completa
 ### Introduzione
@@ -152,11 +147,3 @@ Padroneggiare la creazione e lo stile delle forme con Aspose.Slides per Python c
    - Sì, usa `FillType.GRADIENT` al posto di `FILL_TYPE.SOLID`.
 3. **Cosa succede se le mie forme si sovrappongono?**
    - Regola le posizioni delle forme o l'ordine dei livelli utilizzando la proprietà z-order.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pemformatan dan Gaya PowerPoint untuk Aspose.Slides Python
 
 Pelajari cara membuat presentasi PowerPoint bergaya profesional dengan tutorial format Python Aspose.Slides kami. Panduan terperinci ini menunjukkan cara menerapkan dan mengelola tema presentasi, bekerja dengan master slide, menerapkan format yang konsisten, menyesuaikan skema warna, dan mengontrol gaya teks dan objek. Setiap tutorial menyertakan contoh kode Python yang berfungsi yang menunjukkan cara membuat presentasi yang menarik secara visual dengan gaya konsisten yang meningkatkan keterbacaan konten dan dampak visual.
@@ -107,11 +102,3 @@ Pelajari cara mengatur latar belakang biru solid pada slide PowerPoint menggunak
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

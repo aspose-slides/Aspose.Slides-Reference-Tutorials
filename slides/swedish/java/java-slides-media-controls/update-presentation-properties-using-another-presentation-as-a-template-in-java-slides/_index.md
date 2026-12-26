@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera presentationsegenskaper med hjälp av en annan presentation som mall i Java Slides
-
 
 ## Introduktion till att uppdatera presentationsegenskaper med hjälp av en annan presentation som mall i Java Slides
 
@@ -130,11 +123,3 @@ Ja, du kan anpassa koden för att uppdatera specifika egenskaper baserat på din
 ### Finns det någon begränsning för vilken typ av presentationer som kan uppdateras?
 
 Nej, du kan uppdatera egenskaper för presentationer i olika format, inklusive PPTX, ODP och PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

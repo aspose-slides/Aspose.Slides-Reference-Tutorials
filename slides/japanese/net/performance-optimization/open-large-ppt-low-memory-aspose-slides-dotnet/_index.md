@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して大容量の PowerPoint プレゼンテーションを効率的に開く方法: 低メモリソリューション
 ## 導入
 非常に大きなPowerPointプレゼンテーションを開くと、メモリ消費量の増加によりシステムの速度低下やクラッシュが発生することがあります。このチュートリアルでは、メモリ使用量を最小限に抑える特定の設定を活用し、Aspose.Slides for .NETを使用して大規模なプレゼンテーションを効率的に処理する方法を説明します。
@@ -128,11 +123,3 @@ A5. はい、Aspose のコミュニティ フォーラムを通じてサポー�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 大規模なプレゼンテーションに効率的なメモリ管理を実装することで、特にリソースを大量に消費する環境において、アプリケーションのパフォーマンスを大幅に向上させることができます。Aspose.Slides for .NET は、まさにそれを実現する強力なツールです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

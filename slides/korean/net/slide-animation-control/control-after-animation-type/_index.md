@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint에서 애프터 애니메이션 효과 마스터하기
 
 ## 소개
@@ -95,11 +89,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 Aspose.Slides는 PPTX, PPT, PDF 등 다양한 형식을 지원합니다. 전체 목록은 설명서를 참조하세요.
 ### Aspose.Slides와 관련된 지원이나 질문은 어디에서 받을 수 있나요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지원과 지역 사회 상호 작용을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

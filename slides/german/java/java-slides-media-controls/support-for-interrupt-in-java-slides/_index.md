@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unterstützung für Interrupts in Java-Folien
 
 # Einführung in die Interrupt-Unterstützung in Java-Folien mit Aspose.Slides für Java
@@ -141,11 +135,3 @@ Die Interrupt-Behandlung ist besonders nützlich, wenn Sie umfangreiche Präsent
 ### Wo kann ich auf weitere Ressourcen und Dokumentation für Aspose.Slides für Java zugreifen?
 
 Umfassende Dokumentation, Tutorials und Beispiele für Aspose.Slides für Java finden Sie auf der [Aspose-Website](https://reference.aspose.com/slides/java/)Darüber hinaus können Sie sich an das Aspose-Supportteam wenden, wenn Sie Hilfe zu Ihrem spezifischen Anwendungsfall benötigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

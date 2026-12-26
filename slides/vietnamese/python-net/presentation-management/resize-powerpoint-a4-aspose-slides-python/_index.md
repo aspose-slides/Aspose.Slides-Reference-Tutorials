@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thay đổi kích thước Slide PowerPoint thành A4 bằng Aspose.Slides trong Python: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thay đổi k
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)
 - **Tải xuống Aspose.Slides**: Nhận phiên bản mới nhất từ [Trang web của Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /ja/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Slides を使用した PowerPoint アニメーションのマスター
 
 ## はじめに
@@ -322,11 +318,3 @@ A: 固有の制限はありません。パフォーマンスはプレゼンテ�
 - [Aspose.Slides for Java を使用した PowerPoint スライドのトランジション設定方法](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Aspose Slides Java でフライ アニメーションを追加](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [動的 PowerPoint Java 作成 – Aspose.Slides アニメーションタイプガイド](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Teks pada Node SmartArt menggunakan Java
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Tentu saja, Anda dapat memodifikasi berbagai properti seperti warna, ukuran, dan
 Ya, Aspose.Slides mendukung berbagai tata letak SmartArt, memungkinkan Anda memilih salah satu yang paling sesuai dengan kebutuhan presentasi Anda.
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Slides?
 Anda dapat mengunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk referensi dan tutorial API yang terperinci. Selain itu, Anda dapat mencari bantuan dari [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) atau pertimbangkan untuk membeli [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk dukungan profesional.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

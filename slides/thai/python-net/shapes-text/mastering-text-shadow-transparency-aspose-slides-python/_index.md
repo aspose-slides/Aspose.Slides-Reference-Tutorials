@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับความโปร่งใสของเงาข้อความใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/text_transparency_out.pptx', slides.export.Save
 - **ใบอนุญาตชั่วคราว**: รับหนึ่งอันที่นี่: [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 
 คู่มือนี้จะช่วยให้คุณปรับปรุงการนำเสนอ PowerPoint ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Python เพลิดเพลินกับการสร้างภาพที่สวยงามได้อย่างง่ายดาย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

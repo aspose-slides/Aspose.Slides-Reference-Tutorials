@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mediekontroller med Aspose.Slides för Java
-
 
 dagens digitala tidsålder handlar presentationer inte bara om statiska bilder med text och bilder. De har utvecklats till dynamiska, interaktiva upplevelser som engagerar och fängslar publiken. Om du är en Java-utvecklare som vill lägga till en ny dimension till dina presentationer har du kommit rätt. I den här artikeln kommer vi att utforska hur man implementerar mediekontroller i Java-bilder med hjälp av Aspose.Slides för Java-handledningar.
 
@@ -59,11 +52,3 @@ Bemästra avbrottshantering i Java Slides med Aspose.Slides för Java. Den här 
 Lär dig hur du uppdaterar presentationsegenskaper i Java-bilder med Aspose.Slides för Java. Anpassa författare, titel och mer för effektfulla presentationer.
 ### [Uppdatera presentationsegenskaper med hjälp av en annan presentation som mall i Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Förbättra PowerPoint-presentationer med uppdaterade metadata med hjälp av Aspose.Slides för Java. Lär dig uppdatera egenskaper som författare, titel och nyckelord med hjälp av mallar i Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

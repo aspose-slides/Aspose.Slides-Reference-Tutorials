@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste documenteigenschappen in Aspose.Slides voor .NET onder de knie krijgen: een uitgebreide handleiding
 
 ## Invoering
@@ -175,11 +170,3 @@ Overweeg om de meer geavanceerde functies van Aspose.Slides te verkennen of deze
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze uitgebreide handleiding bent u goed toegerust om aangepaste documenteigenschappen in Aspose.Slides voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

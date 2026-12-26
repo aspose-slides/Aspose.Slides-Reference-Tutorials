@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar datos de objetos OLE en PowerPoint
 
 ## Introducción
@@ -108,11 +102,3 @@ Sí, si el objeto OLE es una hoja de cálculo de Excel, necesitará Aspose.Cells
 Sí, puedes conseguir uno [prueba gratuita](https://releases.aspose.com/) para probar las características de Aspose.Slides.
 ### ¿Dónde puedo encontrar la documentación de Aspose.Slides?
 Puede encontrar documentación detallada en el [Página de documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

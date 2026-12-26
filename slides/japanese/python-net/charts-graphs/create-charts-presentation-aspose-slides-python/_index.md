@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint プレゼンテーションでグラフを作成し、書式設定する
 
 ## 導入
@@ -211,11 +206,3 @@ Aspose.Slides を使用してプレゼンテーションにグラフを追加し
 3. **プロジェクトプレゼンテーション:** グラフを使用してプロジェクトの進捗状況と結果を効果的に示します。
 
 このガイドに従うことで、Aspose.Slides for Python を活用して、目立つインパクトのあるプレゼンテーションを作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

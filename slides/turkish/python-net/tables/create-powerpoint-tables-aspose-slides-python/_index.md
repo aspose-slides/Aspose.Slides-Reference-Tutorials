@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Python ile PowerPoint Tabloları Oluşturun
 
 PowerPoint sunumlarında programatik olarak tablo oluşturmak size zaman kazandırabilir ve belgeler arasında tutarlılık sağlayabilir. İster raporlar üretiyor, ister eğitim materyalleri oluşturuyor veya otomatik sunum araçları geliştiriyor olun, Python için Aspose.Slides kullanmak, tablo oluşturmanın kod tabanınıza sorunsuz bir şekilde entegre edilmesini sağlayarak bu süreci basitleştirir. Bu adım adım kılavuz, Aspose.Slides ve Python kullanarak ilk slaytta bir PowerPoint tablosu oluşturma adımlarında size yol gösterecektir.
@@ -111,11 +106,3 @@ Son olarak sununuzu belirtilen bir konuma kaydedin:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

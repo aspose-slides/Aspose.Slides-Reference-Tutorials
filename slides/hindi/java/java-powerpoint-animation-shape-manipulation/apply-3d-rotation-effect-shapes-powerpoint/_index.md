@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में आकृतियों पर 3D रोटेशन प्रभाव लागू करें
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Slides for Java, पावरपॉइंट प्रस्तुति�
 आप यहां जा सकते हैं [सहयता मंच](https://forum.aspose.com/c/slides/11) सहायता के लिए और किसी भी मुद्दे पर चर्चा करने के लिए।
 ### क्या मैं व्यावसायिक परियोजनाओं में Java के लिए Aspose.Slides का उपयोग कर सकता हूँ?
 हां, लेकिन आपको लाइसेंस खरीदना होगा। आप इसे यहां से खरीद सकते हैं। [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

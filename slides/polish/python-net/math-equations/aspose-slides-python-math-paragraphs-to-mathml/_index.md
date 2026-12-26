@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksportuj akapity matematyczne do MathML za pomocą Aspose.Slides w Pythonie: kompleksowy przewodnik
 
 ## Wstęp
@@ -40,7 +35,6 @@ Upewnij się, że masz następujące rzeczy:
 - Zgodne środowisko IDE lub edytor tekstu (np. VSCode, PyCharm).
 - Podstawowa znajomość programowania w języku Python.
   
-
 ## Konfigurowanie Aspose.Slides dla Pythona
 
 Aby rozpocząć korzystanie z Aspose.Slides dla języka Python, wykonaj następujące proste kroki.
@@ -138,11 +132,3 @@ Na koniec zapisz akapit matematyczny do pliku MathML:
 # Zapisz dane wyjściowe do pliku MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

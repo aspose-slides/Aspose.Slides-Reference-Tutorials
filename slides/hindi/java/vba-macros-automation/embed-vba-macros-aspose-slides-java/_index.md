@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint में VBA मैक्रोज़ एम्बेड करें
 
 आज के तेज़-तर्रार कारोबारी माहौल में, दोहराए जाने वाले कार्यों को स्वचालित करने से उत्पादकता में उल्लेखनीय वृद्धि हो सकती है और समय की बचत हो सकती है। इसे प्राप्त करने का एक प्रभावी तरीका Aspose.Slides for Java का उपयोग करके अपने PowerPoint स्लाइड में Visual Basic for Applications (VBA) मैक्रोज़ को एम्बेड करना है। यह ट्यूटोरियल आपको प्रेजेंटेशन ऑब्जेक्ट बनाने, VBA प्रोजेक्ट जोड़ने, उन्हें आवश्यक संदर्भों के साथ कॉन्फ़िगर करने और PPTM प्रारूप में अपने अंतिम मैक्रो-सक्षम प्रेजेंटेशन को सहेजने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा।
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

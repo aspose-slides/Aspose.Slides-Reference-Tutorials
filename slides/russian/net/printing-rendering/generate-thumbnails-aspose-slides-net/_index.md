@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание миниатюр слайдов PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -148,11 +143,3 @@ using (Presentation p = new Presentation(dataDir + "/HelloWorld.pptx"))
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Внедрение Aspose.Slides для .NET в ваш проект открывает многочисленные возможности. Попробуйте и начните улучшать свои приложения уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

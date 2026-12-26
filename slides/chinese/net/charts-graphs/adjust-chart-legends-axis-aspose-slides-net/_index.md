@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 调整图表图例和轴值
 
 您是否希望通过调整图表图例和轴值来增强 PowerPoint 演示文稿的视觉吸引力？无论您是想要创建动态报表的开发人员，还是致力于提升演示文稿美观度的开发人员，掌握 Aspose.Slides for .NET 中的这些功能都能带来翻天覆地的变化。本教程将指导您使用 Aspose.Slides .NET 调整图例字体大小，并配置图表中垂直轴的最小值和最大值。
@@ -173,11 +168,3 @@ pres.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - [免费试用](https://releases.aspose.com/slides/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

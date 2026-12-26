@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में फ़ाइल प्रारूप जानकारी प्राप्त करें
-
 
 ## जावा स्लाइड्स में फ़ाइल प्रारूप जानकारी प्राप्त करने का परिचय
 
@@ -121,11 +114,3 @@ Aspose.Slides for Java एक व्यावसायिक लाइब्र�
 ### मैं सहायता के लिए Aspose समर्थन से कैसे संपर्क कर सकता हूं?
 
 आप उनकी वेबसाइट के माध्यम से Aspose सहायता तक पहुँच सकते हैं। वे आपको उनके उत्पादों का उपयोग करते समय आने वाली किसी भी पूछताछ या समस्या में मदद करने के लिए समर्पित सहायता चैनल प्रदान करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

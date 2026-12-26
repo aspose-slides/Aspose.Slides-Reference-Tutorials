@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utóanimációs effektek elsajátítása PowerPointban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Lásd a dokumentációt [itt](https://reference.aspose.com/slides/net/) az egyé
 Az Aspose.Slides számos formátumot támogat, beleértve a PPTX, PPT, PDF és egyebeket. A teljes listát a dokumentációban találja.
 ### Hol kaphatok támogatást vagy hol tehetek fel kérdéseket az Aspose.Slides-szel kapcsolatban?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) támogatásért és közösségi interakcióért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

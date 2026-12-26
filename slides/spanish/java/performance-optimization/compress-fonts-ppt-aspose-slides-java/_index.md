@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprimir fuentes de PowerPoint con Aspose.Slides Java para archivos más pequeños
 
 ## Introducción
@@ -167,11 +162,3 @@ Siguiendo esta guía, ha aprendido a comprimir fuentes incrustadas en presentaci
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¿Listo para implementar esta solución en tus presentaciones? ¡Sumérgete en Aspose.Slides para Java y explora todo el potencial de la compresión automatizada de fuentes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

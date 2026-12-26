@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 控制 PowerPoint 動畫中的聲音
 
 歡迎閱讀本指南，了解如何使用 Aspose.Slides .NET 控制動畫效果中的聲音。如果您曾經因重疊的聲音而導致動畫效果不佳而苦惱，那麼本教學適合您！我們將探討 `StopPreviousSound` 屬性可以確保幻燈片之間的無縫音訊過渡。
@@ -158,11 +153,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 - **免費試用**： [試用版下載](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

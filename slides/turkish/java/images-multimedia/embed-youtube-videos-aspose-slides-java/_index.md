@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile YouTube Videolarını PowerPoint'e Gömün
 
 Günümüzün dijital çağında, sunumlara videolar gibi multimedya öğelerini dahil etmek izleyici katılımını ve anlayışını önemli ölçüde artırabilir. Aspose.Slides for Java kullanarak YouTube videolarını PowerPoint slaytlarınıza sorunsuz bir şekilde entegre etmek istiyorsanız, bu kapsamlı eğitim özellikle sizin için tasarlanmıştır.
@@ -158,11 +153,3 @@ Artık, Aspose.Slides for Java kullanarak YouTube videolarını PowerPoint slayt
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/java/)
 
 Bu kılavuzu takip ederek, Aspose.Slides for Java'yı kullanarak sunumlarınızı dinamik video içeriğiyle zenginleştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

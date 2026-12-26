@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى الشريحة عن طريق معرف فريد
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -120,11 +113,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 ### أين يمكنني العثور على المزيد من الوثائق والموارد التفصيلية؟
 
 يمكنك العثور على وثائق شاملة وعينات من التعليمات البرمجية والبرامج التعليمية والمزيد على Aspose.Slides لـ .NET في [التوثيق](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

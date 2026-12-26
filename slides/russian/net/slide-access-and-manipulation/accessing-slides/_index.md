@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к слайдам в Aspose.Slides
-
 
 ## Введение в Aspose.Slides для .NET
 
@@ -142,11 +135,3 @@ Aspose.Slides for .NET предлагает широкий спектр функ
 ### Подходит ли Aspose.Slides для создания презентаций с нуля?
 
 Конечно! Aspose.Slides позволяет вам создавать новые презентации с нуля, добавлять слайды, настраивать макеты и наполнять их содержимым, обеспечивая полный контроль над процессом создания презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

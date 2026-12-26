@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать миниатюру детской заметки SmartArt
 
 ## Введение
@@ -78,11 +72,3 @@ ImageIO.write(bmp, "jpeg", new File(dataDir + "SmartArt_ChildNote_Thumbnail_out.
 Конечно! Aspose.Slides обеспечивает комплексную поддержку создания и обработки диаграмм SmartArt различной сложности.
 ### Предлагает ли Aspose.Slides техническую поддержку разработчикам?
 Да, Aspose.Slides предоставляет специализированную техническую поддержку разработчикам через свои [форум](https://forum.aspose.com/c/slides/11) и другие каналы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

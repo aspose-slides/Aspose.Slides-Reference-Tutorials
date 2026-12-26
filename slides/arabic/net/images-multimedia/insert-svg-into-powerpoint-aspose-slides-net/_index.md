@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدراج SVG في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -145,11 +140,3 @@ p.Save(outPptxPath, SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 جرّب هذه الموارد للاستفادة الكاملة من قوة Aspose.Slides لـ .NET في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

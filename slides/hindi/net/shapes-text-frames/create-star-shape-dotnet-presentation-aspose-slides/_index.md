@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET प्रस्तुतियों में कस्टम स्टार आकृतियाँ कैसे बनाएँ और सहेजें
 
 सितारों जैसी अनूठी आकृतियों को शामिल करने से आपकी प्रेजेंटेशन स्लाइड्स साधारण से असाधारण में बदल सकती हैं। यह ट्यूटोरियल आपको .NET के लिए Aspose.Slides का उपयोग करके कस्टम स्टार-आकार की ज्यामिति बनाने और सहेजने के माध्यम से मार्गदर्शन करता है, जिससे आपकी प्रेजेंटेशन अधिक आकर्षक और दिखने में आकर्षक बन जाती है।
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

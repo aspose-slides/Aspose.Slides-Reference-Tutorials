@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 동적 표 마스터하기: 단계별 가이드
 
 오늘날 데이터 중심의 세상에서 시각적으로 매력적인 프레젠테이션을 제작하는 능력은 메시지 전달력을 크게 향상시킬 수 있습니다. 판매 보고서든 프로젝트 업데이트든, 정보를 동적인 표로 구성하면 명확하고 효과적인 소통을 보장합니다. 이 단계별 가이드는 Java용 Aspose.Slides를 사용하여 PowerPoint 슬라이드에서 표를 손쉽게 만들고 서식을 지정하는 방법을 안내합니다.
@@ -222,11 +217,3 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 ## 자원
 - [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/)
 - [Java 릴리스용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

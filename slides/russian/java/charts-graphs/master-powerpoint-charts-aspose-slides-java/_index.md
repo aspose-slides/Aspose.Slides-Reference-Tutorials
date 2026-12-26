@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение диаграмм PowerPoint на Java: Aspose.Slides для динамических улучшений презентаций
 
 ## Введение
@@ -187,11 +182,3 @@ A: Минимизируйте использование сложной аним
 - **Покупка и лицензирование:** [Купить Aspose.Slides](https://purchase.aspose.com/buy) или [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - **Бесплатная пробная версия:** [Попробуйте сейчас](https://releases.aspose.com/slides/java/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

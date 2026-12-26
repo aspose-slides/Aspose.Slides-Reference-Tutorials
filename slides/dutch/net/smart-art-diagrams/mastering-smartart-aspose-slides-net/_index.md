@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-creatie en lay-outwijzigingen onder de knie krijgen met Aspose.Slides .NET
 
 Het maken van visueel aantrekkelijke presentaties is cruciaal voor effectieve communicatie, of u nu een zakelijk idee presenteert of een technisch seminar geeft. Een krachtige manier om uw dia's te verbeteren, is door SmartArt-afbeeldingen te integreren – een functie in PowerPoint waarmee u moeiteloos professioneel ogende diagrammen kunt toevoegen. Maar wat als u deze afbeeldingen verder wilt aanpassen? In deze tutorial leert u hoe u SmartArt-indelingen kunt maken en aanpassen met Aspose.Slides .NET, een geavanceerde bibliotheek voor het programmatisch bewerken van presentatiebestanden.
@@ -149,11 +144,3 @@ Probeer deze technieken eens uit in uw volgende presentatie. Deel uw resultaten 
 - "Kopen": https://purchase.aspose.com/buy
 - **Gratis proefperiode**: https://releases.aspose.com/slides/net/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

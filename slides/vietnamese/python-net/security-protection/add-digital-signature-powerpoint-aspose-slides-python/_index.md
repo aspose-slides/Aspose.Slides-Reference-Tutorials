@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm chữ ký số vào bài thuyết trình PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu và bảo mật bài thuy�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Triển khai chữ ký số với Aspose.Slides for Python là cách đơn giản để tăng cường tính bảo mật và toàn vẹn cho bài thuyết trình PowerPoint của bạn. Khám phá, tích hợp và bảo mật tài liệu của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

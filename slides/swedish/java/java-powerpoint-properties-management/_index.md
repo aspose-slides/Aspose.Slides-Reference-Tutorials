@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantering av Java PowerPoint-egenskaper
-
 
 ## Introduktion
 
@@ -46,11 +39,3 @@ Lås upp kraften i Aspose.Slides för Java. Bemästra presentationshantering med
 Lär dig hur du ändrar inbyggda egenskaper i PowerPoint-presentationer med Aspose.Slides för Java. Förbättra dina presentationer programmatiskt.
 ### [Uppdatera presentationsegenskaper med ny mall](./update-presentation-properties-new-template/)
 Lär dig hur du uppdaterar presentationsegenskaper med Aspose.Slides för Java. Förbättra dina Java-projekt med sömlös modifiering av metadata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

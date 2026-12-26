@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบสไลด์ตามดัชนีลำดับ
-
 
 ## บทนำการลบสไลด์โดยใช้ดัชนีแบบต่อเนื่อง
 
@@ -94,11 +87,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 ### ฉันจะเรียนรู้เพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ .NET ได้อย่างไร
 
 คุณสามารถสำรวจเอกสารรายละเอียดและการอ้างอิง API สำหรับ Aspose.Slides สำหรับ .NET ได้ที่ [หน้าเอกสาร](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

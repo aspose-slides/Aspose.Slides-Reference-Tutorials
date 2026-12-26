@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi biểu tượng cảm xúc trong PowerPoint sang PDF bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu thực hiện và xem các
 - **Dùng thử miễn phí**: [Bắt đầu tại đây](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ngay](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

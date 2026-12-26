@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel insluiten in PowerPoint met Aspose.Slides voor .NET: een complete gids voor OLE-objectframes
 
 ## Invoering
@@ -22,7 +17,6 @@ Het insluiten van complexe documenten zoals Excel-spreadsheets in PowerPoint-pre
 - Technieken om een standaardpictogram te vervangen door een aangepast pictogram.
 - Methoden voor het instellen van bijschriften bij OLE-objectpictogrammen om de duidelijkheid en presentatiekwaliteit te verbeteren.
   
-
 Voordat we in de code duiken, schetsen we wat je nodig hebt om te beginnen.
 
 ## Vereisten
@@ -211,11 +205,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u OLE-objectkaders kunt toevoeg
    - U kunt met het ingesloten document werken, maar voor bewerking moet u de oorspronkelijke bestandsindeling openen.
 5. **Kan ik Aspose.Slides voor .NET gebruiken zonder licentie?**
    - U kunt het met beperkingen uitproberen, maar als u een licentie aanschaft, worden watermerken verwijderd en krijgt u toegang tot de volledige functionaliteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

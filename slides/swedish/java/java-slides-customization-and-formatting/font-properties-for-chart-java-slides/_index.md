@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Typsnittsegenskaper för diagram i Java-presentationer
-
 
 ## Introduktion till teckensnittsegenskaper för diagram i Java-presentationer
 
@@ -110,11 +103,3 @@ Ja, du kan ändra teckensnittet. Använd `chart.getTextFormat().getPortionFormat
 ### Hur anpassar jag teckensnittsegenskaper för specifika diagramelement?
 
 Om du vill anpassa teckensnittsegenskaper för specifika diagramelement, till exempel axeletiketter eller förklaringstext, kan du komma åt dessa element och ställa in deras teckensnittsegenskaper med liknande metoder som visas ovan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

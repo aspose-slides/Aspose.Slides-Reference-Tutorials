@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang PDF được bảo vệ bằng mật khẩu trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Bài thuyết trình sang PDF được bảo vệ bằng mật khẩu trong Java Slides
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Xin chúc mừng! Bạn đã chuyển đổi thành công một bài thuyết trình sang PDF được bảo vệ bằng mật khẩu bằng Aspose.Slides for Java.
-
 
 ## Mã nguồn đầy đủ để chuyển đổi bài thuyết trình sang PDF được bảo vệ bằng mật khẩu trong Java Slides
 
@@ -154,11 +146,3 @@ Có, bạn có thể tự động hóa quy trình chuyển đổi nhiều bản 
 ### Aspose.Slides for Java có phù hợp để sử dụng cho mục đích thương mại không?
 
 Có, Aspose.Slides for Java phù hợp cho mục đích thương mại. Nó cung cấp nhiều tính năng để làm việc với các bài thuyết trình PowerPoint trong các ứng dụng Java và được sử dụng rộng rãi trong ngành.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

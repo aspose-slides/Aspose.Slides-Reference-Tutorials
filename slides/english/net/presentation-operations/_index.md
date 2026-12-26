@@ -5,11 +5,6 @@ weight: 2
 url: "/net/presentation-operations/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint File Operations Tutorials with Aspose.Slides for .NET
 
 Our presentation operations tutorials provide comprehensive guidance for handling PowerPoint files programmatically in .NET. Follow these step-by-step guides to learn how to create new presentations, open existing files from various sources, save in different formats, and convert between popular presentation types. These practical tutorials include complete code examples for file conversion, presentation properties management, and optimization techniques to build robust PowerPoint processing applications in .NET.
@@ -92,11 +87,3 @@ Learn how to securely save PowerPoint presentations without JavaScript hyperlink
 - [Download Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

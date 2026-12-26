@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับแต่ง PowerPoint SmartArt อัตโนมัติด้วย Aspose.Slides .NET: บทช่วยสอนที่ครอบคลุม
 
 ## การแนะนำ
@@ -194,11 +189,3 @@ Aspose.Slides .NET นำเสนอกรณีการใช้งานท�
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะปรับปรุงความสามารถในการจัดการการนำเสนอด้วย Aspose.Slides .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

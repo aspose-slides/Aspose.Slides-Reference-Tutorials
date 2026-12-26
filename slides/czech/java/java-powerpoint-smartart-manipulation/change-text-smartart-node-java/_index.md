@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna textu v uzlu SmartArt pomocí Javy
 
 ## Zavedení
@@ -68,11 +62,3 @@ Jistě, můžete upravovat různé vlastnosti, jako je barva, velikost a tvar, p
 Ano, Aspose.Slides podporuje širokou škálu rozvržení SmartArt, což vám umožňuje vybrat si to, které nejlépe vyhovuje vašim potřebám při prezentaci.
 ### Kde najdu další zdroje a podporu pro Aspose.Slides?
 Můžete navštívit [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/) pro podrobné reference API a návody. Kromě toho můžete požádat o pomoc od [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) nebo zvažte koupi [dočasná licence](https://purchase.aspose.com/temporary-license/) pro odbornou podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在演示文稿中实现 TreeMap 图表
 ## 介绍
 创建视觉上引人入胜的演示文稿对于吸引观众的注意力并有效地传达复杂数据至关重要。TreeMap 图表是一个强大的工具，它可以帮助您以易于理解的格式呈现分层数据。在本教程中，我们将指导您使用 Aspose.Slides .NET（一个旨在简化演示文稿编程的多功能库）将 TreeMap 图表添加到您的 PowerPoint 演示文稿中。
@@ -166,11 +161,3 @@ TreeMap 图表用途广泛，可用于各种场景：
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您应该能够顺利掌握使用 Aspose.Slides .NET 在演示文稿中绘制 TreeMap 图表的技巧。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar nodos en una posición específica en SmartArt usando Java
 
 ## Introducción
@@ -78,11 +72,3 @@ Sí, puedes personalizar la apariencia de los nodos, incluido su tamaño, color 
 Sí, Aspose.Slides proporciona bibliotecas para múltiples lenguajes de programación, incluidos .NET y Python.
 ### ¿Hay una versión de prueba disponible para Aspose.Slides?
 Sí, puedes descargar una versión de prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

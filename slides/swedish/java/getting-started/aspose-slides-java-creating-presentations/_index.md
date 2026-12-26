@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa PowerPoint-presentationer programmatiskt med Aspose.Slides för Java
 
 ## Introduktion
@@ -182,11 +177,3 @@ För ytterligare utforskning kan du överväga att utforska ytterligare funktion
 - **Gratis provperiod:** Experimentera med funktioner med hjälp av en [gratis provperiod](https://releases.aspose.com/slides/java/).
 - **Tillfällig licens:** Ansök om ett tillfälligt körkort på [Aspose tillfällig licens sida](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Delta i diskussionen eller sök hjälp i [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

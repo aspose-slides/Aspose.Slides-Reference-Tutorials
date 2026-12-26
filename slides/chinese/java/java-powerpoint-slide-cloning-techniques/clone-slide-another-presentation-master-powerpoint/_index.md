@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用母版将幻灯片克隆到另一个演示文稿
 
 ## 介绍
@@ -91,11 +85,3 @@ Aspose.Slides for Java 提供免费试用版。如需完整功能，您需要购
 您可以从 [Aspose购买页面](https://purchase。aspose.com/temporary-license/).
 ### 在哪里可以找到更多示例和文档？  
 访问 [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/) 了解更多示例和详细信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

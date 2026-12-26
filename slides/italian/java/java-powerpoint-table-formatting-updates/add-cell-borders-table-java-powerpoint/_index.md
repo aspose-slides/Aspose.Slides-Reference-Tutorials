@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere bordi cella alla tabella in Java PowerPoint
 
 ## Introduzione
@@ -104,11 +98,3 @@ Assolutamente! Puoi inserire immagini nelle celle di una tabella usando Aspose.S
 Sì, puoi automatizzare il processo scorrendo le diapositive e applicando la logica di creazione della tabella a ciascuna diapositiva.
 ### Quali formati di file supporta Aspose.Slides?
 Aspose.Slides supporta vari formati, tra cui PPT, PPTX, PDF e altri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

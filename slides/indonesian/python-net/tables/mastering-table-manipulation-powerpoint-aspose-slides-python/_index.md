@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Pembaruan Tabel PowerPoint Menggunakan Aspose.Slides dan Python
 
 ## Perkenalan
@@ -134,11 +129,3 @@ Siap mengotomatiskan pembaruan PowerPoint Anda? Terapkan langkah-langkah ini har
 - **Uji Coba Gratis**: [Paket Uji Coba](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Daftar di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

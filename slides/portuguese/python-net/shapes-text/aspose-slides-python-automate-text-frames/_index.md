@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize quadros de texto de slides em Python: dominando o Aspose.Slides para ajuste automático e personalização
 
 ## Introdução
@@ -172,11 +167,3 @@ Exploramos como o Aspose.Slides para Python pode automatizar ajustes de molduras
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Obtenha um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - [Adquira uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

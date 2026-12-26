@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammformatierung und Animation in Aspose.Slides
-
 
 Überzeugende Präsentationen mit dynamischen Diagrammen und Animationen können die Wirkung Ihrer Botschaft deutlich steigern. Aspose.Slides für .NET ermöglicht Ihnen genau das. In diesem Tutorial führen wir Sie durch die Animation und Formatierung von Diagrammen mit Aspose.Slides für .NET. Wir unterteilen die Schritte in überschaubare Abschnitte, damit Sie das Konzept gründlich verstehen.
 
@@ -179,13 +172,3 @@ Ja, Sie können eine temporäre Lizenz erwerben bei [https://purchase.aspose.com
 ### 5. Wo kann ich Support erhalten oder Fragen zu Aspose.Slides für .NET stellen?
 
 Für Support und Fragen besuchen Sie das Aspose.Slides-Forum unter [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

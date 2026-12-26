@@ -61,11 +61,6 @@ url: /ru/java/batch-processing/aspose-slides-java-automation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация задач PowerPoint с помощью Aspose.Slides для Java: Полное руководство по пакетной обработке файлов PPTX
 
 ## Введение
@@ -263,17 +258,8 @@ format.getFillFormat().getSolidFillColor().setColor(Color.RED); // Set text colo
 **Тестировано с:** Aspose.Slides for Java 25.4  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Автоматизация замены текста в PowerPoint с помощью Aspose.Slides для Java | Учебник](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
 - [Автоматизация сохранения презентаций в Java с Aspose.Slides: Пошаговое руководство](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [Оптимизация файлов PPTX с помощью Aspose.Slides для Java: Полное руководство по оптимизации производительности](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

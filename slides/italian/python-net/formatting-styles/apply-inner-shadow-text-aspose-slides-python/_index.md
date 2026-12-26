@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come applicare l'effetto ombra interna al testo in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -143,11 +138,3 @@ Per esplorare ulteriormente le potenzialità di Aspose.Slides, puoi provare a sp
 - **Prova gratuita**: Prova la versione di prova gratuita scaricandola da [Rilasci di Aspose](https://releases.aspose.com/slides/python-net/)
 
 Ora che hai acquisito queste conoscenze, inizia subito a sperimentare con Aspose.Slides per Python per creare fantastiche presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

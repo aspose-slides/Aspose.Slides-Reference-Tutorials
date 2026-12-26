@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi PowerPoint dengan Aspose.Slides .NET: Membuat dan Menyimpan Presentasi
 
 ## Perkenalan
@@ -156,11 +151,3 @@ A5: Ya, Anda dapat mengakses forum komunitas dan saluran dukungan resmi melalui 
 - **Mendukung**:Untuk pertanyaan apa pun, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menguasai otomatisasi PowerPoint dengan Aspose.Slides untuk .NET dan tingkatkan kemampuan presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra kloning av bilder i PowerPoint PPTX med Aspose.Slides och Python
 
 ## Introduktion
@@ -153,11 +148,3 @@ Redo att ta nästa steg? Försök att implementera dessa tekniker i dina projekt
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för Python och förändra hur du hanterar PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

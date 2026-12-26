@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo establecer la escala del eje del gráfico en NINGUNO usando Aspose.Slides Python
 ## Introducción
 Crear gráficos visualmente atractivos suele requerir ajustar las escalas de los ejes. Este tutorial muestra cómo configurar la escala de la unidad principal del eje horizontal a `NONE` para un gráfico usando Aspose.Slides en Python, perfecto para personalizar la visualización de datos en sus presentaciones.
@@ -117,11 +112,3 @@ Aprendió a personalizar las escalas de los ejes de los gráficos con Aspose.Sli
 - [Prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

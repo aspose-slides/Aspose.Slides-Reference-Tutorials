@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia wykresów w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -32,7 +27,6 @@ Zanim zaczniemy, upewnij się, że masz następujące rzeczy:
 ### Wymagane biblioteki
 - **Aspose.Slides dla Pythona**:Aby skorzystać z tego samouczka, potrzebna jest wersja 22.10 lub nowsza.
   
-
 ### Wymagania dotyczące konfiguracji środowiska
 - Środowisko programistyczne Pythona (zalecana wersja 3.7+).
 - Podstawowa znajomość programowania w języku Python.
@@ -112,11 +106,3 @@ Po wprowadzeniu zmian na wykresie zapisz prezentację:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

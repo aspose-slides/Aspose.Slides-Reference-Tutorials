@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง PowerPoint ด้วยแผนภูมิ Excel ภายนอกโดยใช้ Aspose.Slides สำหรับ Python
 
 ## วิธีการผสานรวมแผนภูมิ Excel เข้ากับการนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
@@ -160,11 +155,3 @@ def create_presentation_with_external_chart():
 - [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python](https://releases.aspose.com/slides/python-net/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

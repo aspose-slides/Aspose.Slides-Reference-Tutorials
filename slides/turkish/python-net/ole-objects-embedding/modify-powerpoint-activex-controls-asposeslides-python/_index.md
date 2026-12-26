@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides'ı Ustalaştırma: PowerPoint ActiveX Denetimlerini Değiştirme
 
 Günümüzün dinamik dijital ortamında, Microsoft PowerPoint sunumlarını özelleştirmek ilgi çekici içerik oluşturmak için olmazsa olmazdır. İster etkileşimli eğitim modülleri geliştiriyor olun, ister kullanıcı girişi yetenekleriyle iş sunumlarını geliştiriyor olun, PowerPoint ActiveX denetimlerini değiştirmek sunumunuzun işlevselliğini önemli ölçüde artırabilir. Bu eğitim, TextBox metnini ve düğme başlıklarını değiştirmek, görselleri değiştirmek, slaytlardan ActiveX denetimlerini yeniden konumlandırmak veya kaldırmak için Python için Aspose.Slides'ı kullanmayı araştırır.
@@ -191,11 +186,3 @@ Bu kılavuzu izleyerek, Aspose.Slides for Python kullanarak PowerPoint ActiveX d
 - "Python için Aspose.Slides"
 - "PowerPoint'te TextBox metnini değiştir"
 - "ActiveX denetimlerinde resimleri değiştirin"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

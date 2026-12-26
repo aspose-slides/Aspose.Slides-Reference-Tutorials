@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 선버스트 차트
-
 
 ## Aspose.Slides를 이용한 Java Slides의 Sunburst 차트 소개
 
@@ -176,11 +169,3 @@ finally
 ### 하이퍼링크를 사용하여 대화형 Sunburst 차트를 만드는 것이 가능합니까?
 
 네, 특정 차트 요소나 세그먼트에 하이퍼링크를 추가하여 하이퍼링크가 포함된 대화형 선버스트 차트를 만들 수 있습니다. 하이퍼링크 추가에 대한 자세한 내용은 Aspose.Slides 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

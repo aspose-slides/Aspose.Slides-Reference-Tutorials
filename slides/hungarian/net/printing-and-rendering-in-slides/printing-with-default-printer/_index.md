@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációk nyomtatása az alapértelmezett nyomtatóval az Aspose.Slides-ben
 
 ## Bevezetés
@@ -59,11 +53,3 @@ A dokumentáció áttekintése [itt](https://reference.aspose.com/slides/net/) �
 Igen, szerezhet ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/) teszteléshez és értékeléshez.
 ### Hogyan kérhetek segítséget vagy hogyan léphetek kapcsolatba az Aspose.Slides közösséggel?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) kérdéseket feltenni, meglátásokat megosztani és kapcsolatba lépni más fejlesztőkkel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

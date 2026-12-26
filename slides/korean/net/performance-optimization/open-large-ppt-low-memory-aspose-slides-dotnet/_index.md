@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 대용량 PowerPoint 프레젠테이션을 효율적으로 여는 방법: 메모리 부족 솔루션
 ## 소개
 매우 큰 PowerPoint 프레젠테이션을 열면 메모리 사용량이 많아 시스템 속도 저하나 충돌이 발생할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 메모리 사용량을 최소화하는 특정 구성을 활용하여 대용량 프레젠테이션을 효율적으로 처리하는 방법을 보여줍니다.
@@ -128,11 +123,3 @@ A5. 네, Aspose 커뮤니티 포럼을 통해 지원을 받으시거나 고객 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 대용량 프레젠테이션에 효율적인 메모리 관리를 구현하면 애플리케이션의 성능을 크게 향상시킬 수 있으며, 특히 리소스 사용량이 많은 환경에서 더욱 그렇습니다. Aspose.Slides for .NET을 사용하면 이러한 목표를 달성할 수 있는 강력한 도구를 활용할 수 있습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

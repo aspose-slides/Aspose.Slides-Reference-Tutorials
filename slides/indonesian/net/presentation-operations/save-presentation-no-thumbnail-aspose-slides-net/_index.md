@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Presentasi Tanpa Membuat Thumbnail Baru Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Untuk bacaan lebih lanjut dan dukungan:
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan menjelajahi sumber daya ini, Anda dapat memperdalam pemahaman dan memanfaatkan Aspose.Slides secara maksimal. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

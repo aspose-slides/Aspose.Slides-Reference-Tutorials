@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides For Java 進行文件保護
 
 在不斷發展的數位文件世界中，確保內容的安全性和完整性至關重要。 Java Slides 文件也不例外，這就是 Aspose.Slides for Java 可以解決的問題。在本綜合指南中，我們將引導您完成使用 Aspose.Slides for Java 進行文件保護的基本教學。
@@ -42,11 +36,3 @@ Aspose.Slides for Java 為增強 Java Slides 文件的安全性開闢了無限�
 ## Java Slides 文件保護教學
 ### [刪除 Java 投影片中的寫入保護](./remove-write-protection-in-java-slides/)
 了解如何使用 Aspose.Slides for Java 刪除 Java Slides 簡報中的寫入保護。包含原始碼的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

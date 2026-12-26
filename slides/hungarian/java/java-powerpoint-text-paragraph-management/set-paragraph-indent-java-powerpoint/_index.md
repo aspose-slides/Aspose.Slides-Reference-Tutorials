@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdés behúzásának beállítása Java PowerPointban
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Letöltheted innen [itt](https://releases.aspose.com/slides/java/).
 Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides for Java-hoz?
 Támogatást kaphatsz a közösségi fórumon [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

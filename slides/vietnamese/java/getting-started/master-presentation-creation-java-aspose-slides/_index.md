@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bài thuyết trình chuyên nghiệp bằng Java sử dụng Aspose.Slides: Hướng dẫn toàn diện
 
 **Tạo, tùy chỉnh và lưu bài thuyết trình liền mạch bằng Aspose.Slides cho Java**
@@ -247,11 +242,3 @@ Khả năng tích hợp bao gồm kết nối Aspose.Slides với cơ sở dữ 
 - Tối ưu hóa hình dạng và hiển thị văn bản cho các bài thuyết trình lớn.
 
 Đảm bảo rằng tất cả mã được kiểm tra trong các môi trường khác nhau để đảm bảo khả năng tương thích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Emoji ve Özel Karakterlerin İşlenmesi
 
 ## giriiş
@@ -59,11 +53,3 @@ Evet, ücretsiz denemeyi keşfedin [Burada](https://releases.aspose.com/) Aspose
 Aspose.Slides topluluğuna katılın [forum](https://forum.aspose.com/c/slides/11) yardım ve tartışmalar için.
 ### Kalıcı lisans olmadan Aspose.Slides'ı kullanabilir miyim?
 Evet, geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/) kısa süreli kullanım içindir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda tonad bakgrund på en bild
-
 
 I presentationsdesignens värld är det viktigt att skapa visuellt fantastiska bilder för att fängsla din publik. Ett sätt att uppnå detta är att använda en tonad bakgrund på dina bilder. Aspose.Slides för .NET gör denna uppgift sömlös och låter dig skapa professionella presentationer. I den här steg-för-steg-guiden guidar vi dig genom processen att använda en tonad bakgrund på en bild med Aspose.Slides för .NET.
 
@@ -107,12 +100,3 @@ Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.
 
 ### Vilka andra funktioner erbjuder Aspose.Slides för .NET för presentationsdesign?
 Aspose.Slides för .NET erbjuder ett brett utbud av funktioner, inklusive skapande, redigering och manipulation av bilder, hantering av diagram och tabeller samt export till olika format.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

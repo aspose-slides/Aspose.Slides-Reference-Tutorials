@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang định dạng HTML5
 
 ## Chuyển đổi bài thuyết trình sang định dạng HTML5 bằng Aspose.Slides cho .NET
@@ -89,11 +83,3 @@ Có, Aspose.Slides for .NET hỗ trợ chuyển đổi bài thuyết trình có 
 ### Có phiên bản dùng thử của Aspose.Slides không?
 
 Có, bạn có thể nhận phiên bản dùng thử miễn phí của Aspose.Slides cho .NET từ [trang tải xuống](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

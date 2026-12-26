@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में ActiveX नियंत्रण के माध्यम से वीडियो लिंक करना
 
 .NET के लिए Aspose.Slides का उपयोग करके किसी प्रस्तुति में ActiveX नियंत्रण के माध्यम से वीडियो लिंक करना
@@ -88,11 +82,3 @@ presentation.Save(outputPresentationPath, SaveFormat.Pptx);
 इस गाइड में बताए गए चरणों का पालन करके, आप आसानी से Aspose.Slides for .NET का उपयोग करके किसी प्रस्तुति में ActiveX नियंत्रण के माध्यम से वीडियो लिंक कर सकते हैं। यह सुविधा आपको आकर्षक और इंटरैक्टिव प्रस्तुतिकरण बनाने में सक्षम बनाती है जो मल्टीमीडिया सामग्री को सहजता से शामिल करती है।
 
 अधिक जानकारी और उन्नत विकल्पों के लिए, आप देख सकते हैं [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

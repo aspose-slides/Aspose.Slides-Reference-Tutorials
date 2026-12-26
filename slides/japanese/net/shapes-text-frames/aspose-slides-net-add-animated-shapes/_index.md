@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してプレゼンテーションにアニメーション図形を追加する
 
 ## 導入
@@ -223,11 +218,3 @@ using (Presentation pres = new Presentation())
 
 5. **Aspose.Slides に関するその他のリソースやサポートはどこで見つかりますか?**
    - 訪問 [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11) 質問したり、他のユーザーと経験を共有したりできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok exportálása SVG formátumba a prezentációból
-
 
 mai digitális világban a prezentációk kulcsszerepet játszanak az információk hatékony közvetítésében. Azonban néha előfordul, hogy bizonyos alakzatokat exportálnunk kell a prezentációinkból különböző formátumokba különféle célokra. Az egyik ilyen formátum az SVG (Scalable Vector Graphics), amely skálázhatóságáról és alkalmazkodóképességéről ismert. Ebben az oktatóanyagban végigvezetünk az alakzatok SVG formátumba exportálásának folyamatán egy prezentációból az Aspose.Slides for .NET használatával.
 
@@ -91,11 +84,3 @@ Meglátogathatod a [Aspose.Slides fórum](https://forum.aspose.com/) támogatás
 Most, hogy megtanultad, hogyan exportálhatsz alakzatokat SVG formátumba, javíthatod a prezentációidat, és sokoldalúbbá teheted őket különböző célokra. Jó programozást!
 
 További részletekért és a speciális funkciókért lásd a [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

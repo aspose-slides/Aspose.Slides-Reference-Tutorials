@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में पीडीएफ तक पहुंच अनुमतियाँ सेट करें
-
 
 ## जावा स्लाइड्स में पीडीएफ तक पहुंच अनुमतियाँ सेट करने का परिचय
 
@@ -112,11 +105,3 @@ Aspose.Slides for Java आपके PDF दस्तावेज़ों की
 ### मैं Aspose.Slides for Java के लिए और अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.Slides for Java के लिए विस्तृत दस्तावेज़ यहां से प्राप्त कर सकते हैं [यहाँ](https://reference.aspose.com/slides/java/)इसके अतिरिक्त, आप लाइब्रेरी को यहां से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

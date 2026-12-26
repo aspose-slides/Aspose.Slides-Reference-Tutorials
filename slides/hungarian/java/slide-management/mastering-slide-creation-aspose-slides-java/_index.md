@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diakészítés elsajátítása Aspose.Slides for Java segítségével
 
 **Prezentációk létrehozásának automatizálása az Aspose.Slides for Java használatával**
@@ -231,11 +226,3 @@ Most már elsajátítottad a prezentációk létrehozásának és kezelésének 
 - "Aspose.Slides Java-hoz"
 - "dia létrehozásának automatizálása"
 - "prezentációkezelés Java nyelven"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

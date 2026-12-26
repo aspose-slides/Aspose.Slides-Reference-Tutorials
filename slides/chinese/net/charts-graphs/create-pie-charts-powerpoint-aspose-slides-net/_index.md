@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建饼图
 
 ## 介绍
@@ -164,11 +159,3 @@ using (Presentation pres = new Presentation())
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 我们希望本教程能帮助您使用 Aspose.Slides 增强演示文稿的演示效果。尝试实现这些功能，探索更多可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

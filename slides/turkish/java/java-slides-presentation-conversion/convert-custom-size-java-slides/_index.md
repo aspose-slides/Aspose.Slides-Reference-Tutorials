@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Özel Boyutla Dönüştürme
-
 
 ## Java Slaytlarında Özel Boyutla Dönüştürmeye Giriş
 
@@ -145,11 +138,3 @@ Kesinlikle! Özel bir resim boyutunu şu şekilde ayarlayabilirsiniz: `setImageS
 ### Aspose.Slides for Java hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Aspose.Slides for Java hakkında ayrıntılı belgeler ve ek bilgiler için lütfen belgeleri ziyaret edin: [Java API Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in blobbilder i PowerPoint med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -179,11 +174,3 @@ Försök att implementera den här lösningen i ditt nästa projekt för att upp
 - **Dokumentation**: [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)
 - **Ladda ner**: [Aspose.Slides för .NET-versioner](https://releases.aspose.com/slides/net/)
 - **Köpa**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

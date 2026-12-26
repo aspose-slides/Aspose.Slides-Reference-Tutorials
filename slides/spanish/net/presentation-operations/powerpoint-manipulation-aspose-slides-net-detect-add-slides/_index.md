@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión de archivos de PowerPoint con Aspose.Slides .NET: detecte formatos y agregue diapositivas fácilmente
 
 ## Introducción
@@ -198,11 +193,3 @@ Ya domina la detección de formatos de PowerPoint y la adición de diapositivas 
 - **Apoyo:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 Con esta guía completa, estarás bien preparado para aprovechar Aspose.Slides para .NET en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

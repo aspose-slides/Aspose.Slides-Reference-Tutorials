@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでグラデーションを使って図形を塗りつぶす
 
 ## 導入
@@ -114,11 +108,3 @@ Aspose.Slidesは、 [無料トライアル](https://releases.aspose.com/) ライ
 サポートについては、 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
 ### Aspose.Slides for Java の最新バージョンはどこからダウンロードできますか?
 最新バージョンは以下からダウンロードできます。 [Aspose.Slides のダウンロード ページ](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

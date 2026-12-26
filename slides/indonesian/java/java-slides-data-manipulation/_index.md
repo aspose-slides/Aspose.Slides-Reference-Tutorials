@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Data Slide Java
-
 
 Apakah Anda siap menguasai seni manipulasi data Java Slides? Tidak perlu mencari lebih jauh. Dalam panduan lengkap ini, kami akan memandu Anda melalui seluk-beluk penggunaan Aspose.Slides untuk Java untuk membuat, memodifikasi, dan menyempurnakan presentasi slide Anda. Baik Anda seorang pengembang berpengalaman atau baru memulai perjalanan Anda di dunia Java Slides, tutorial kami akan membekali Anda dengan pengetahuan dan keterampilan yang Anda butuhkan.
 
@@ -104,11 +97,3 @@ Pelajari cara membuat diagram pai dinamis dengan warna irisan otomatis dalam pre
 Pelajari Cara Menyiapkan Callout untuk Label Data di Aspose.Slides untuk Java. Panduan langkah demi langkah dengan kode sumber.
 ### [Mengatur Format Tanggal Untuk Sumbu Kategori di Java Slides](./setting-date-format-category-axis-java-slides/)
 Pelajari cara mengatur format tanggal untuk sumbu kategori dalam bagan PowerPoint menggunakan Aspose.Slides untuk Java. Panduan langkah demi langkah dengan kode sumber.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

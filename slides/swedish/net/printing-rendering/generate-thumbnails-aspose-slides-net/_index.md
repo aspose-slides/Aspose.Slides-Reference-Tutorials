@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generera miniatyrer av PowerPoint-bildformer med Aspose.Slides .NET
 
 ## Introduktion
@@ -148,11 +143,3 @@ Utforska ytterligare funktioner i Aspose.Slides och överväg att integrera det 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Att implementera Aspose.Slides för .NET i ditt projekt öppnar upp många möjligheter. Testa det och börja förbättra dina applikationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

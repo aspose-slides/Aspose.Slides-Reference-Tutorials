@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ 3D प्रेजेंटेशन प्रभाव में महारत हासिल करें
 ## परिचय
 क्या आप अपनी प्रस्तुतियों को आकर्षक त्रि-आयामी प्रभावों के साथ बेहतर बनाना चाहते हैं? .NET के लिए Aspose.Slides के साथ, डेवलपर्स PowerPoint फ़ाइलों के भीतर आकृतियों पर जटिल 3D घुमाव आसानी से लागू कर सकते हैं। यह व्यापक मार्गदर्शिका आपको Aspose.Slides की 3D क्षमताओं का उपयोग करके गतिशील और आकर्षक प्रस्तुतियाँ बनाने में मदद करेगी।
@@ -153,11 +148,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **मुफ्त परीक्षण**: एक परीक्षण के साथ शुरू करें [एस्पोज की रिलीज साइट](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: से एक अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license).
 - **सहयता मंच**चर्चा में शामिल हों या Aspose पर प्रश्न पूछें [सहयता मंच](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

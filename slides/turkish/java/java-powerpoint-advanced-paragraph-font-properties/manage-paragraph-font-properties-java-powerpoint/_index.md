@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Paragraf Yazı Tipi Özelliklerini Yönetme
 
 ## giriiş
@@ -121,11 +115,3 @@ Evet, bir paragrafın her bir bölümünün kendine özgü yazı tipi özellikle
 Evet, Aspose.Slides for Java metin için degrade dolguyu destekler.
 ### Değişiklikleri geri almak istersem ne olur?
 Değişiklik yapmadan önce orijinal sunumu yeniden yükleyin veya yedeğini alın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать и добавить круговую диаграмму в презентацию с помощью Aspose.Slides для .NET
 ## Введение
 Создание убедительных презентаций часто включает в себя не только текст; визуальные элементы, такие как диаграммы, могут значительно усилить воздействие вашего повествования данных. Если вы хотите добавить динамические круговые диаграммы в ваши презентации PowerPoint программным путем, **Aspose.Slides для .NET** — мощный инструмент, который делает эту задачу гладкой и эффективной. Этот урок проведет вас через добавление круговой диаграммы на слайд презентации и ее настройку с внешними источниками данных.
@@ -130,11 +125,3 @@ license.SetLicense("path/to/your/license.lic");
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 Начните интегрировать Aspose.Slides в свои проекты уже сегодня, чтобы улучшить и автоматизировать презентации PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

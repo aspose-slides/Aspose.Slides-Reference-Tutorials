@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการ Font Fall-Back ใน Java โดยใช้ Aspose.Slides: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ A: การตั้งค่ากฎการสำรองแบบอั�
 
 **ถาม: ฉันสามารถหาตัวอย่างเพิ่มเติมเกี่ยวกับการใช้ Aspose.Slides ได้จากที่ไหน**
 ก. สำรวจ [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/) สำหรับคำแนะนำที่ครอบคลุม ตัวอย่างโค้ด และบทช่วยสอน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

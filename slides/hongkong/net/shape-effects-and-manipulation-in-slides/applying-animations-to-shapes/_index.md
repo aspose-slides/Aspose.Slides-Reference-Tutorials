@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 輕鬆製作形狀動畫
 
 ## 介紹
@@ -89,11 +83,3 @@ Aspose.Slides 確保與各種 PowerPoint 版本的兼容性，確保您的簡報
 是的，您可以獲得許可證 [這裡](https://purchase.aspose.com/buy) 釋放 Aspose.Slides 的全部潛力。
 ### 我可以在購買之前試用 Aspose.Slides 嗎？
 當然！利用 [免費試用](https://releases.aspose.com/) 在做出承諾之前體驗 Aspose.Slides 的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

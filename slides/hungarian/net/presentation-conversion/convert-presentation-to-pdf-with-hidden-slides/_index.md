@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció konvertálása PDF-be rejtett diákkal
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -103,11 +96,3 @@ Az Aspose.Slides for .NET könyvtárat letöltheted innen: [itt](https://release
 ### Van bármilyen dokumentáció az Aspose.Slides .NET-hez?
 
 Igen, az Aspose.Slides for .NET dokumentációját és használati példáit itt találja: [itt](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

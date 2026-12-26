@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření složených tvarů v .NET pomocí Aspose.Slides
 ## Zavedení
 Navrhování složitých prezentací často vyžaduje kombinování více geometrických tvarů do souvislých návrhů. S Aspose.Slides pro .NET je vytváření složených vlastních tvarů snadné. Tato knihovna bohatá na funkce umožňuje bezproblémové slučování různých geometrických cest, což je ideální pro vytváření poutavých slajdů pro obchodní nebo akademické prezentace.
@@ -131,11 +126,3 @@ Pro více informací se podívejte na:
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/slides/11)
 
 Šťastné programování a ať jsou vaše prezentace stejně dynamické a poutavé jako vaše nápady!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

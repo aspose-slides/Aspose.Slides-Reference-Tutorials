@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đặt màu nền cho Slide bằng Aspose.Slides Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ A5: Có, lặp lại các slide bằng cách sử dụng `pres.getSlides().get_I
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách thành thạo các kỹ thuật này, bạn đang trên đường tận dụng Aspose.Slides Java để tự động hóa và tùy chỉnh bài thuyết trình mạnh mẽ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

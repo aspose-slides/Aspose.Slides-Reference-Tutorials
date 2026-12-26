@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatar texto dentro de coluna de tabela no PowerPoint usando Java
 
 ## Introdução
@@ -96,11 +90,3 @@ Com certeza! O Aspose.Slides oferece diversas opções de formatação, incluind
 Você pode baixar uma versão de teste gratuita em [Página de teste gratuito do Aspose](https://releases.aspose.com/).
 ### Onde posso encontrar mais exemplos e documentação?
 Confira o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para exemplos e guias detalhados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

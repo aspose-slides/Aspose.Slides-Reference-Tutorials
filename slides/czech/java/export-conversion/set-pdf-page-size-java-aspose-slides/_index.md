@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit velikost stránky PDF pro prezentace pomocí Aspose.Slides pro Javu
 ## Zavedení
 Chcete si přizpůsobit velikost stránky PDF exportovaného z vaší prezentace pomocí Javy? Ať už připravujete snímky k tisku nebo je sdílíte digitálně, nastavení vhodné velikosti stránky je klíčové. Tento tutoriál vás provede používáním Aspose.Slides pro Javu k nastavení velikosti stránky při exportu prezentace do PDF. Zvládnutím této dovednosti zajistíte, že vaše prezentace bezproblémově splňují specifické požadavky na formátování.
@@ -107,11 +102,3 @@ A3: Pravidelně aktualizujte na nejnovější verzi, správně spravujte licence
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/java/)
 Prozkoumejte tyto zdroje a rozšířte si znalosti a schopnosti s Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

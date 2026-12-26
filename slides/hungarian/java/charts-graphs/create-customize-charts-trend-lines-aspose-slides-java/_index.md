@@ -94,10 +94,6 @@ url: /hu/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre csoportosított oszlopdiagramot és adjunk hozzá trendvonalakat az Aspose.Slides for Java használatával
 
 A lenyűgöző prezentációk gyakran egyértelmű adatvizualizációval kezdődnek. Ebben az útmutatóban **csoportosított oszlopdiagram létrehozása** objektumokat hozunk létre, majd gazdagítjuk őket különféle trendvonalakkal – exponenciális, lineáris, logaritmikus, mozgó átlag, polinomiális és hatvány – az Aspose.Slides for Java erőteljes API-jával.
@@ -278,11 +274,3 @@ A: Igen, egy megvásárolt Aspose.Slides licenc eltávolítja az értékelési k
 - [aspose slides maven függőség: Diagramok hozzáadása és konfigurálása prezentációkban az Aspose.Slides for Java használatával](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Animáció hozzáadása PowerPoint diagramhoz az Aspose.Slides for Java‑val – Lépésről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [PowerPoint diagram létrehozása Java‑ban – Prezentációk mentése diagramokkal az Aspose.Slides használatával](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

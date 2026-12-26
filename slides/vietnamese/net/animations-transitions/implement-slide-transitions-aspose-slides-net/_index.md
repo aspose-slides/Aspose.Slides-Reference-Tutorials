@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai hiệu ứng chuyển tiếp slide trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -146,11 +141,3 @@ Bây giờ bạn đã có kỹ năng triển khai chuyển tiếp slide bằng A
 - **Tài liệu:** Truy cập hướng dẫn và tham chiếu API tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 - **Tải xuống:** Tìm các bản phát hành mới nhất qua [Tải xuống Aspose](https://releases.aspose.com/slides/net/).
 - **Mua và dùng thử:** Khám phá các tùy chọn cấp phép tại [Mua Aspose](https://purchase.aspose.com/buy) hoặc bắt đầu dùng thử miễn phí tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

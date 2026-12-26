@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo identificar y gestionar celdas fusionadas en tablas de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -143,11 +138,3 @@ En este tutorial, exploramos cómo identificar celdas combinadas en tablas de Po
 - **Compra:** https://purchase.aspose.com/buy
 - **Prueba gratuita:** https://releases.aspose.com/slides/python-net/
 - **Licencia temporal:** https://purchase.aspose.com/licencia-temporal/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

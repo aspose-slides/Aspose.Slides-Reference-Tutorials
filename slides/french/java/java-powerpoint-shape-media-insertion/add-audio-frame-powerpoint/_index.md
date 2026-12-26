@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un cadre audio dans PowerPoint
 
 ## Introduction
@@ -83,11 +77,3 @@ Oui, vous pouvez créer des présentations PowerPoint avec des cadres audio int�
 Aspose.Slides pour Java offre de nombreuses options de personnalisation, vous permettant d'adapter l'apparence du lecteur audio à vos préférences.
 ### Existe-t-il une version d'essai disponible pour Aspose.Slides pour Java ?
 Oui, vous pouvez accéder à un essai gratuit d'Aspose.Slides pour Java à partir de leur [site web](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

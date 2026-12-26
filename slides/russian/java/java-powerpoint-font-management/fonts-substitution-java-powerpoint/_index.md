@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Замена шрифтов в Java PowerPoint
 
 ## Введение
@@ -98,11 +92,3 @@ Aspose.Slides оптимизирован для повышения произв�
 
 ### Доступна ли техническая поддержка для пользователей Aspose.Slides?
 Да, Aspose предлагает комплексную техническую поддержку для пользователей Aspose.Slides через свои специализированные форумы, предоставляя помощь и рекомендации по внедрению и устранению неполадок.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

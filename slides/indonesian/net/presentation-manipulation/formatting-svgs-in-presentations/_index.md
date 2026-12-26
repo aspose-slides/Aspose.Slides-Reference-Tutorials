@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memformat SVG dalam Presentasi
-
 
 Apakah Anda ingin menyempurnakan presentasi Anda dengan bentuk SVG yang menarik? Aspose.Slides untuk .NET dapat menjadi alat terbaik untuk mencapainya. Dalam tutorial lengkap ini, kami akan memandu Anda melalui proses pemformatan bentuk SVG dalam presentasi menggunakan Aspose.Slides untuk .NET. Ikuti kode sumber yang disediakan dan ubah presentasi Anda menjadi mahakarya yang menarik secara visual.
 
@@ -123,12 +116,3 @@ Anda dapat mengunjungi forum komunitas Aspose (tautan disediakan di atas) untuk 
 Untuk membuat presentasi yang menarik secara visual, fokuslah pada konsistensi desain, gunakan grafik berkualitas tinggi, dan buat konten Anda ringkas dan menarik. Bereksperimenlah dengan berbagai pilihan format, seperti yang ditunjukkan dalam tutorial ini.
 
 Sekarang, lanjutkan dan terapkan teknik ini untuk membuat presentasi menakjubkan yang memikat audiens Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

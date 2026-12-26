@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellaszegélyek hozzáadása táblázathoz Java PowerPointban
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Természetesen! Az Aspose.Slides segítségével képeket szúrhatsz be a tábl�
 Igen, automatizálhatja a folyamatot úgy, hogy végigmegy a diákon, és minden diára alkalmazza a táblázatlétrehozási logikát.
 ### Milyen fájlformátumokat támogat az Aspose.Slides?
 Az Aspose.Slides számos formátumot támogat, beleértve a PPT-t, PPTX-et, PDF-et és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

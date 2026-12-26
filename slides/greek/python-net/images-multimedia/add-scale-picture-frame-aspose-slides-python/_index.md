@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε και να κλιμακώσετε ένα πλαίσιο εικόνας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -166,11 +161,3 @@ def load_and_add_image():
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή σε αυτό το [σύνδεσμος](https://releases.aspose.com/slides/python-net/).
 - **Προσωρινή Άδεια**: Αποκτήστε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Φόρουμ Υποστήριξης**Για ερωτήσεις και υποστήριξη, ελέγξτε το [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

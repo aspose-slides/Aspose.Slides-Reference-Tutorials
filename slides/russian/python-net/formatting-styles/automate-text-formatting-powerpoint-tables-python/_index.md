@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте форматирование текста в таблице PowerPoint с помощью Python и Aspose.Slides
 ## Введение
 Вам надоело вручную настраивать форматы текста в таблицах в презентациях PowerPoint? Будь то изменение размера шрифта, выравнивание текста или настройка вертикального выравнивания, выполнение этих задач вручную может занять много времени и привести к ошибкам. В этом уроке мы рассмотрим, как автоматизировать форматирование текста в определенных столбцах таблицы с помощью Aspose.Slides для Python — мощной библиотеки, которая упрощает эти задачи с точностью.
@@ -133,11 +128,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
    - Aspose.Slides предназначен для презентаций PowerPoint; рассмотрите возможность использования Aspose.Cells для задач, связанных с Excel.
 4. **Как эффективно обрабатывать большие таблицы с помощью Aspose.Slides?**
    - Обрабатывайте данные по частям и оптимизируйте использование ресурсов, оперативно закрывая объекты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

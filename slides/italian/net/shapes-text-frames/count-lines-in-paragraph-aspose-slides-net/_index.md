@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come contare le righe nei paragrafi usando Aspose.Slides .NET
 
 ## Introduzione
@@ -161,11 +156,3 @@ Pronti ad approfondire? Provate a implementare questa soluzione nel vostro pross
 - [Informazioni sulla prova gratuita](https://releases.aspose.com/slides/net/)
 - [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea miniatura della forma dei limiti
 
 ## Introduzione
@@ -65,11 +59,3 @@ Sì, puoi regolare le proprietà delle immagini in miniatura, come dimensioni e 
 Sì, Aspose.Slides per Java offre funzionalità estese per lavorare con le presentazioni PowerPoint, tra cui la manipolazione delle diapositive, l'estrazione di testo e la generazione di grafici.
 ### Esiste una versione di prova disponibile per Aspose.Slides per Java?
 Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

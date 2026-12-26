@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső munkafüzet beállítása Java Slides-ben
-
 
 ## Bevezetés a külső munkafüzet beállításába Java Slides-ben
 
@@ -127,11 +120,3 @@ Az Aspose.Slides Java-hoz rendszeresen frissül, hogy biztosítsa a kompatibilit
 ### Hozzáadhatok több diagramot, amelyek ugyanarra a külső munkafüzetre hivatkoznak?
 
 Igen, több diagramot is hozzáadhat a bemutatójához, amelyek mindegyike ugyanarra a külső munkafüzetre hivatkozik. Egyszerűen ismételje meg az ebben az oktatóanyagban ismertetett lépéseket minden létrehozni kívánt diagramhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

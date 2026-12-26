@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Menambahkan Video Tertanam dalam Presentasi .NET
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Tentu saja! Sesuaikan parameter di `AddVideoFrame(x, y, width, height, video)` s
 Jumlah video yang tertanam biasanya dibatasi oleh kapasitas perangkat lunak presentasi Anda.
 ### Bagaimana saya bisa mencari bantuan lebih lanjut atau berbagi pengalaman saya?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan diskusi komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

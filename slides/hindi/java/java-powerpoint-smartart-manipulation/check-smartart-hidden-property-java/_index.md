@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके स्मार्टआर्ट की छिपी हुई संपत्ति की जाँच करें
 
 ## परिचय
@@ -84,11 +78,3 @@ presentation.save(dataDir + "CheckSmartArtHiddenProperty_out.pptx", SaveFormat.P
 हां, Aspose.Slides for Java पावरपॉइंट फ़ाइल स्वरूपों की एक विस्तृत श्रृंखला का समर्थन करता है, जिसमें PPT, PPTX, POT, POTX, PPS, आदि शामिल हैं।
 ### क्या कोई समुदाय या मंच है जहां मैं Aspose.Slides for Java के लिए सहायता प्राप्त कर सकता हूं?
 हां, आप प्रश्न पूछने, विचार साझा करने और समुदाय से समर्थन प्राप्त करने के लिए Aspose.Slides फ़ोरम (https://forum.aspose.com/c/slides/11) पर जा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

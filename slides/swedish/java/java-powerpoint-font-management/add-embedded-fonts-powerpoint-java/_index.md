@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till inbäddade teckensnitt i PowerPoint med Java
 
 ## Introduktion
@@ -77,11 +71,3 @@ Ja, inbäddning av teckensnitt kan öka presentationens filstorlek något, men d
 Aspose.Slides för Java stöder inbäddning av TrueType-teckensnitt, vilket täcker ett brett utbud av teckensnitt som vanligtvis används i presentationer.
 ### Kan jag bädda in teckensnitt programmatiskt med Aspose.Slides för Java?
 Ja, som visas i den här handledningen kan du bädda in teckensnitt programmatiskt med hjälp av Aspose.Slides för Java API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

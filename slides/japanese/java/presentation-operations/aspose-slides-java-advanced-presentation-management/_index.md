@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: 高度なプレゼンテーションとテキスト管理テクニック
 
 ## 導入
@@ -233,11 +228,3 @@ public class PresentationSetup {
    ```
 
 **パラメータとメソッドの目的:** その `SaveFormat` 列挙体は、PPTX や PDF など、プレゼンテーションを保存する形式を指定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

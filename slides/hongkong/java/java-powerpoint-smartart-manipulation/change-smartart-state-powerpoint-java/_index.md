@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 變更 PowerPoint 中的 SmartArt 狀態
 
 ## 介紹
@@ -70,11 +64,3 @@ presentation.save(dataDir + "ChangeSmartArtState_out.pptx", SaveFormat.Pptx);
 是的，Aspose.Slides 支援多種檔案格式，包括 PPTX、PPT、PDF 等。
 ### 是否有社群論壇可以讓我獲得與 Aspose.Slides 相關問題的協助？
 是的，您可以造訪 Aspose.Slides 論壇 [這裡](https://forum.aspose.com/c/slides/11) 尋求幫助和討論。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

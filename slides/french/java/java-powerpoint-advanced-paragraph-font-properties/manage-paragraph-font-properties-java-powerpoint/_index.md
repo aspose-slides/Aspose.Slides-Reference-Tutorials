@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les propriétés de police des paragraphes dans Java PowerPoint
 
 ## Introduction
@@ -121,11 +115,3 @@ Oui, chaque partie d’un paragraphe peut avoir ses propres propriétés de poli
 Oui, Aspose.Slides pour Java prend en charge le remplissage en dégradé pour le texte.
 ### Que faire si je souhaite annuler les modifications ?
 Rechargez la présentation d’origine ou conservez une sauvegarde avant d’apporter des modifications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

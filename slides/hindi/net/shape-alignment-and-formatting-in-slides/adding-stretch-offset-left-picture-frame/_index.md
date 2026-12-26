@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slide के साथ PowerPoint में बाईं ओर स्ट्रेच ऑफसेट जोड़ना
 
 ## परिचय
@@ -93,11 +87,3 @@ pres.Save(dataDir + "StretchOffsetLeftForPictureFrame_out.pptx", SaveFormat.Pptx
 उत्तर: अन्वेषण करें [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/net/) विस्तृत उदाहरण और मार्गदर्शन के लिए.
 ### प्रश्न: क्या मैं एक ही आकृति पर एकाधिक स्ट्रेच ऑफसेट लागू कर सकता हूँ?
 उत्तर: हां, आप जटिल और अनुकूलित दृश्य प्रभाव प्राप्त करने के लिए कई स्ट्रेच ऑफसेट को संयोजित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

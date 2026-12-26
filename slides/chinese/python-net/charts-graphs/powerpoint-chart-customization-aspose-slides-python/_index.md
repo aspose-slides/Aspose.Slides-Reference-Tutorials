@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 图表定制：分步指南
 
 ## 介绍
@@ -178,11 +173,3 @@ def save_presentation():
    - 使用 `pip install aspose.slides` 将其添加到您的环境中。
 2. **我可以将此库与其他图表类型一起使用吗？**
    - 是的，Aspose.Slides 支持各种图表类型；有关更多详细信息，请参阅文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verwenden Sie Aspose.Slides für .NET: Excel-Zellenwerte als PPT-Diagrammbeschriftungen
 
 ## Einführung
@@ -150,11 +145,3 @@ Erwägen Sie als nächsten Schritt, andere Diagrammtypen und Funktionen in Aspos
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/net/)
 
 Sind Sie bereit, Ihre Präsentationen auf die nächste Stufe zu heben? Tauchen Sie noch heute in Aspose.Slides für .NET ein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

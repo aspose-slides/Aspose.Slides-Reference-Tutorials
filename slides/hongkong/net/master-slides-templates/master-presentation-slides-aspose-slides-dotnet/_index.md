@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 製作簡報投影片
 
 ## 使用 Aspose.Slides for .NET 建立和設定簡報投影片
@@ -185,11 +180,3 @@ pres.Save(dataDir + "/multiParaPort_out.pptx", SaveFormat.Pptx);
 - **[Aspose 支援論壇](https://forum.aspose.com/c/slides/11)**
 
 擁抱 Aspose.Slides for .NET 的強大功能並改變您今天創建簡報的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint'te Pasta Grafikleri Nasıl Eklenir ve Özelleştirilir
 
 ## giriiş
@@ -207,11 +202,3 @@ Bunu daha da ileri götürmek için dinamik veri kaynaklarını entegre etmeyi v
 - "Python için Aspose.Slides"
 - "PowerPoint pasta grafiği"
 - "PowerPoint grafiklerini Python ile otomatikleştirin"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

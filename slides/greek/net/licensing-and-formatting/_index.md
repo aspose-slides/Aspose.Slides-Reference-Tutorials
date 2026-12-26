@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άδειες Χρήσης και Μορφοποίηση
-
 
 ## Εισαγωγή
 
@@ -39,11 +32,3 @@
 Μάθετε πώς να βελτιώνετε τα γραφήματα με το Aspose.Slides για .NET. Προσθέστε δυναμικά χρώματα σε σημεία δεδομένων για πιο εντυπωσιακές παρουσιάσεις.
 ### [Προσθήκη προσαρμοσμένων γραμμών σφάλματος στο γράφημα](./add-custom-error/)
 Μάθετε πώς να προσθέτετε προσαρμοσμένες γραμμές σφάλματος σε γραφήματα χρησιμοποιώντας το Aspose.Slides για .NET. Δημιουργήστε, διαμορφώστε και προσαρμόστε γραμμές σφάλματος για ακριβή οπτικοποίηση δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

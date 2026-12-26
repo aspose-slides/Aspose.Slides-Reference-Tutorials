@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ hiệu ứng 3D: Áp dụng xoay 3D cho hình dạng bằng Aspose.Slides cho Java
 
 Trong thế giới trình bày năng động ngày nay, việc thêm chiều sâu và kích thước có thể làm cho các slide của bạn nổi bật. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay mới làm quen với lập trình, việc áp dụng hiệu ứng xoay 3D cho các hình dạng trong các bài thuyết trình PowerPoint bằng Aspose.Slides for Java có thể tăng cường đáng kể sức hấp dẫn về mặt hình ảnh. Hướng dẫn này sẽ hướng dẫn bạn quy trình tạo hiệu ứng 3D hấp dẫn trên các hình chữ nhật.
@@ -159,11 +154,3 @@ Bạn đã sẵn sàng nâng cao khả năng thuyết trình của mình chưa? 
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

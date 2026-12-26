@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация фигур стала проще с Aspose.Slides
 
 ## Введение
@@ -89,11 +83,3 @@ Aspose.Slides обеспечивает совместимость с разли�
 Да, вы можете приобрести лицензию. [здесь](https://purchase.aspose.com/buy) чтобы раскрыть весь потенциал Aspose.Slides.
 ### Могу ли я попробовать Aspose.Slides перед покупкой?
 Конечно! Используйте [бесплатная пробная версия](https://releases.aspose.com/) чтобы испытать возможности Aspose.Slides, прежде чем принимать решение.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

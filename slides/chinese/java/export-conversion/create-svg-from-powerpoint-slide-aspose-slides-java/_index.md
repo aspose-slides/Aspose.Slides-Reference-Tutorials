@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 将 PowerPoint 幻灯片转换为 SVG
 
 ## 介绍
@@ -191,11 +186,3 @@ A4：常见问题包括路径指定不正确或异常处理不当。请确保路
 
 **Q5：如何确保 Aspose.Slides 的高性能？**
 A5：使用高效的内存管理方法，例如完成后处理对象并利用缓冲流进行文件操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε γέμισμα με διαβάθμιση σε σχήματα χρησιμοποιώντας το Aspose.Slides Java
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων είναι απαραίτητη, είτε παρουσιάζετε μια ιδέα είτε παρουσιάζετε την εργασία σας. Ένας τρόπος για να βελτιώσετε τις διαφάνειες του PowerPoint σας είναι εφαρμόζοντας γεμίσματα διαβάθμισης σε σχήματα. Σε αυτό το σεμινάριο, θα εμβαθύνουμε στο πώς μπορείτε να χρησιμοποιήσετε τη βιβλιοθήκη Aspose.Slides για Java για να εφαρμόσετε ένα εκπληκτικό γέμισμα διαβάθμισης σε ένα σχήμα έλλειψης σε μια παρουσίαση PowerPoint.
 
@@ -168,11 +163,3 @@ A5: Επικοινωνήστε μέσω του [Φόρουμ Υποστήριξ�
 - **Απόδειξη με έγγραφα:** Μάθετε περισσότερα για τις λειτουργίες του Aspose.Slides στη διεύθυνση [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/java/).
 - **Λήψη:** Αποκτήστε την τελευταία έκδοση από [Κυκλοφορίες](https://releases.aspose.com/slides/java/).
 - **Αγοράστε μια άδεια χρήσης:** Αγοράστε μια άδεια χρήσης για εμπορική χρήση στο [Σελίδα αγορών της Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

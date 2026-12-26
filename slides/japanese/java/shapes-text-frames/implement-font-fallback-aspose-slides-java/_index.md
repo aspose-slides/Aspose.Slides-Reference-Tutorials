@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java でフォントフォールバックを実装する
 ## 導入
 プレゼンテーションで正しいフォントが表示されるようにすることは、特に複数の言語やスクリプトを扱う場合、困難な場合があります。Aspose.Slides for Java は、フォントフォールバックルールをシームレスに管理する堅牢なソリューションを提供し、異なるシステムやデバイス間で視覚的な整合性を維持します。
@@ -117,11 +112,3 @@ A5: 商用アプリケーションの場合は、ライセンスを購入して�
 - **ダウンロード**最新バージョンを入手する [Aspose.Slides リリース](https://releases。aspose.com/slides/java/).
 - **購入と試用**ライセンスオプションの詳細については、 [Aspose の購入ページ](https://purchase.aspose.com/buy) まずは無料トライアルから始めましょう。
 - **サポート**ご質問は、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

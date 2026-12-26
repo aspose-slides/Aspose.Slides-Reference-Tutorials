@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và tùy chỉnh biểu đồ
-
 
 ## Giới thiệu:
 
@@ -35,11 +28,3 @@ Tìm hiểu cách so sánh các slide trong bài thuyết trình bằng Aspose.S
 Tìm hiểu cách sử dụng Aspose.Slides cho .NET để tạo các bài thuyết trình PowerPoint động với các chỗ giữ chỗ cơ bản.
 ### [Quản lý Header và Footer trong Slides](./header-footer-manager/)
 Tìm hiểu cách quản lý tiêu đề và chân trang trong slide bằng Aspose.Slides cho .NET. Tùy chỉnh bài thuyết trình của bạn một cách dễ dàng và chính xác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Slide Catatan
 
 ## Perkenalan
@@ -47,11 +41,3 @@ Pelajari cara menyesuaikan header dan footer di slide catatan menggunakan Aspose
 Pelajari cara menghapus catatan dari slide tertentu dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah kami dengan kode sumber lengkap untuk memanipulasi slide Anda secara terprogram dengan lancar.
 ### [Hapus Catatan dari Semua Slide](./remove-notes-from-all-slides/)
 Pelajari cara menghapus catatan dari semua slide dalam presentasi PowerPoint Anda menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini dengan contoh kode sumber lengkap untuk mencapai tujuan Anda dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

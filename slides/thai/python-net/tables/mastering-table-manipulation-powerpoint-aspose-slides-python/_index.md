@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การอัปเดตตาราง PowerPoint อัตโนมัติโดยใช้ Aspose.Slides และ Python
 
 ## การแนะนำ
@@ -134,11 +129,3 @@ import aspose.slides as slides
 - **ทดลองใช้งานฟรี**- [แพ็คเกจทดลองใช้งาน](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**- [สมัครที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξερεύνηση γραμμών τάσης γραφήματος στο Aspose.Slides για .NET
-
 
 Στον κόσμο της οπτικοποίησης και της παρουσίασης δεδομένων, η ενσωμάτωση γραφημάτων μπορεί να αποτελέσει έναν ισχυρό τρόπο για την αποτελεσματική μεταφορά πληροφοριών. Το Aspose.Slides για .NET παρέχει ένα σύνολο εργαλείων πλούσιο σε λειτουργίες για την εργασία με γραφήματα, συμπεριλαμβανομένης της δυνατότητας προσθήκης γραμμών τάσης στα γραφήματά σας. Σε αυτό το σεμινάριο, θα εμβαθύνουμε στη διαδικασία προσθήκης γραμμών τάσης σε ένα γράφημα βήμα προς βήμα χρησιμοποιώντας το Aspose.Slides για .NET. 
 
@@ -153,11 +146,3 @@ pres.Save(dataDir + "ChartTrendLines_out.pptx", SaveFormat.Pptx);
 
 ### Χρειάζομαι προσωρινή άδεια χρήσης για το Aspose.Slides για .NET;
 Μπορείτε να αποκτήσετε μια προσωρινή άδεια χρήσης για το Aspose.Slides για .NET από [αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

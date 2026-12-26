@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datumnotatie instellen voor categorie-as in Java-dia's
-
 
 ## Inleiding tot het instellen van de datumnotatie voor de categorie-as in Java-dia's
 
@@ -147,11 +140,3 @@ Ja, u kunt verschillende datumnotaties instellen voor categorieassen in verschil
 ### Hoe voeg ik meer datapunten toe aan de grafiek?
 
 Om meer datapunten aan de grafiek toe te voegen, gebruikt u de `getDataPoints().addDataPointForLineSeries` methode op de gegevensreeks en geef de gegevenswaarden op.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

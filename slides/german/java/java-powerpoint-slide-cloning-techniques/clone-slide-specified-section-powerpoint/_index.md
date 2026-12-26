@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie in angegebenen Abschnitt in PowerPoint klonen
 
 ## Einführung
@@ -84,11 +78,3 @@ Sie können eine kostenlose Testversion herunterladen von der [Kostenlose Testse
 Die Testversion hat einige Einschränkungen. Für den vollen Funktionsumfang sollten Sie eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/).
 ### Wo finde ich ausführlichere Dokumentation?
 Eine ausführliche Dokumentation finden Sie auf der [Aspose.Slides-Dokumentationsseite](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

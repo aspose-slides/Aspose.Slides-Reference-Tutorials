@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握自定义字体管理
 
 ## 介绍
@@ -157,11 +152,3 @@ public class ClearFontCache {
 - [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 掌握这些技巧后，您将能够使用 Aspose.Slides for Java 创建带有自定义字体的精彩演示文稿。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

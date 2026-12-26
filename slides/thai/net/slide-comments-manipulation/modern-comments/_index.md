@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการความคิดเห็นสมัยใหม่โดยใช้ Aspose.Slides
-
 
 Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถทำงานกับการนำเสนอ PowerPoint ได้ด้วยโปรแกรม หนึ่งในฟีเจอร์ที่ Aspose.Slides นำเสนอคือระบบจัดการความคิดเห็นที่ทันสมัย ซึ่งช่วยให้คุณสามารถเพิ่ม แก้ไข และโต้ตอบกับความคิดเห็นในการนำเสนอของคุณได้อย่างราบรื่น ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการจัดการความคิดเห็นที่ทันสมัยโดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -117,11 +110,3 @@ Aspose.Slides สำหรับ .NET มอบโซลูชันอันแ
 ### 5. ฉันสามารถทดลองใช้ Aspose.Slides สำหรับ .NET ก่อนซื้อได้หรือไม่?
 
 แน่นอน! คุณสามารถเข้าถึงเวอร์ชันทดลองใช้งานฟรีของ Aspose.Slides สำหรับ .NET ได้จาก [ลิงค์ทดลองใช้ฟรี](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

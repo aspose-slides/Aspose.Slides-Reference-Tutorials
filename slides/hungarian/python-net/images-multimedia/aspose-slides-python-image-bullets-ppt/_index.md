@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python elsajátítása: Hogyan adjunk hozzá képfelsorolásokat PowerPoint PPT-khez
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő preze
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Ezekkel az erőforrásokkal és ezzel az útmutatóval jó úton haladsz afelé, hogy dinamikusabb és vizuálisan vonzóbb prezentációkat készíts!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

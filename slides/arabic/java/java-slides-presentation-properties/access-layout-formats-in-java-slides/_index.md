@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيقات تخطيط Access في شرائح Java
-
 
 ## مقدمة إلى تنسيقات تخطيط Access في شرائح Java
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // الوصول إلى ال�
 ```
 
 يمكنك بعد ذلك استخدام `IFillFormat` و `ILineFormat` الطرق كما هو موضح في الإجابات السابقة لتعديل تنسيقات التعبئة والخط للشكل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

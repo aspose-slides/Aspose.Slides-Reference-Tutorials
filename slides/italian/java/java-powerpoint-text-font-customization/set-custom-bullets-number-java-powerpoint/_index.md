@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta numeri di puntatori personalizzati in Java PowerPoint
 
 ## Introduzione
@@ -90,11 +84,3 @@ Visita [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) per assistenz
 Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/).
 ### Dove posso acquistare Aspose.Slides?
 Puoi acquistare Aspose.Slides da [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

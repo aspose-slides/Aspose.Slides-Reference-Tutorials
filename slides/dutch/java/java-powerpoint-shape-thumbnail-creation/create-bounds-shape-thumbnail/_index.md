@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniatuur voor grensvormen maken
 
 ## Invoering
@@ -65,11 +59,3 @@ Ja, u kunt de eigenschappen van de miniatuurafbeeldingen, zoals grootte en kwali
 Ja, Aspose.Slides voor Java biedt uitgebreide functionaliteit voor het werken met PowerPoint-presentaties, waaronder het manipuleren van dia's, het extraheren van tekst en het genereren van grafieken.
 ### Is er een proefversie beschikbaar voor Aspose.Slides voor Java?
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

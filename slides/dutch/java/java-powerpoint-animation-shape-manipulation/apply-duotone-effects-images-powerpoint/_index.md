@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duotone-effecten toepassen op afbeeldingen in PowerPoint
 
 ## Invoering
@@ -94,11 +88,3 @@ Ja, Aspose.Slides voor Java is compatibel met alle belangrijke IDE's, waaronder 
 Ja, u kunt een gratis proefperiode krijgen van de [Aspose.Slides gratis proefpagina](https://releases.aspose.com/).
 ### Waar kan ik meer voorbeelden en documentatie vinden voor Aspose.Slides voor Java?
 Uitgebreide documentatie en voorbeelden vindt u op de [Aspose.Slides documentatiepagina](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

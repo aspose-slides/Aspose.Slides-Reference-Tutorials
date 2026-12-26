@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή PowerPoint σε Responsive HTML χρησιμοποιώντας το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -141,11 +136,3 @@ presentation.Save(outputPath + "SomePresentation-out.html", SaveFormat.Html, sav
 - **Αγορά**: Επιλογές αδειοδότησης που βρίσκονται στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δωρεάν δοκιμή από [Λήψεις Aspose](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτημα για προσωρινή άδεια χρήσης για πρόσβαση σε πλήρεις λειτουργίες στη διεύθυνση [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

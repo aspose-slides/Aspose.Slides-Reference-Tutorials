@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando apresentações envolventes com marcadores de imagem no Aspose.Slides Java
 
 ## Introdução
@@ -221,11 +216,3 @@ Seguindo estes passos, você pode criar apresentações visualmente envolventes 
 - "Criando Apresentações Envolventes"
 - "Marcadores de imagem em gráficos"
 - "Aspose.Slides para Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

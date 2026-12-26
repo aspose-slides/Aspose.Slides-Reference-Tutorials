@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงโหนดย่อยใน SmartArt โดยใช้ Java
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Slides สำหรับ Java นำเสนอการทดลอง
 เอกสารประกอบมีให้ใช้งาน [ที่นี่](https://reference-aspose.com/slides/java/).
 ### IDE ใดดีที่สุดสำหรับการพัฒนาด้วย Aspose.Slides สำหรับ Java?
 IntelliJ IDEA และ Eclipse เป็น IDE ยอดนิยมที่ทำงานได้ดีกับ Aspose.Slides สำหรับ Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

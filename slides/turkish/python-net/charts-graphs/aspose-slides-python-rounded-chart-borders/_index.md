@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides'ta PowerPoint Grafiklerini Yuvarlatılmış Kenarlıklarla Geliştirme
 
 ## giriiş
@@ -166,11 +161,3 @@ Bu teknikleri bir sonraki sunum projenizde uygulamaya çalışın!
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 PowerPoint sunumlarınızı bugün Aspose.Slides for Python ile zenginleştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

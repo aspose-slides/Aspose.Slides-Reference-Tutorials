@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε ένα διάγραμμα πίτας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 Η δημιουργία οπτικά ελκυστικών γραφημάτων όπως το γράφημα πίτας μπορεί να βελτιώσει σημαντικά τις παρουσιάσεις σας στο PowerPoint, καθιστώντας τις σύνθετες πληροφορίες πιο εύπεπτες. Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία ενός γραφήματος πίτας χρησιμοποιώντας το Aspose.Slides για Python.
@@ -152,11 +147,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_second_plot_options_out.pptx", s
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Κυκλοφορίες](https://releases.aspose.com/slides/python-net/).
 - **Αγορά και Δωρεάν Δοκιμή**: Πρόσβαση στις επιλογές άδειας χρήσης στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy) ή δοκιμάστε ένα [Δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/).
 - **Υποστήριξη**: Συμμετέχετε στη συζήτηση στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

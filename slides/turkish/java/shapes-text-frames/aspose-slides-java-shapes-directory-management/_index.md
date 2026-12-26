@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile Sunum Oluşturmada Ustalaşma: Şekiller Ekleme ve Dizinleri Yönetme
 
 Java için Aspose.Slides'ı kullanma konusunda kapsamlı rehberinize hoş geldiniz! Programatik olarak sunumlar oluşturma veya dizinleri verimli bir şekilde yönetme konusunda zorluk çekiyorsanız, bu eğitim size dizinlerin sorunsuz bir şekilde işlenmesini sağlarken slaytlara elips gibi şekiller eklemeyi gösterecektir. Bu rehberin sonunda, sunum oluşturma iş akışınızı geliştirmek için Aspose.Slides Java'yı kullanma konusunda ustalaşacaksınız.
@@ -214,11 +209,3 @@ Aspose.Slides Java kullanımınızı optimize etmek önemlidir:
 Bu eğitimde, Aspose.Slides for Java kullanarak dizinler yoksa nasıl oluşturulacağını ve sunum slaytlarınıza elips şekillerinin nasıl ekleneceğini öğrendiniz. Bu beceriler, sunumları otomatikleştirme ve yönetme şeklinizi önemli ölçüde geliştirebilir. 
 
 Sonraki adımlar? Bu özellikleri daha büyük bir projeye entegre etmeyi deneyin veya Aspose.Slides for Java'nın daha gelişmiş yeteneklerini keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Embed ZIP Files in PowerPoint with Aspose.Slides Java
 
 In today's data-driven world, seamlessly integrating files into presentations can streamline workflows and enhance collaboration. This comprehensive guide will walk you through the process of embedding a ZIP file as an OLE object within a PowerPoint slide using Aspose.Slides for Java—a powerful library that provides extensive functionality for handling PowerPoint files in Java applications.
@@ -210,12 +205,3 @@ Ensure the correct file path and MIME type are used, and check for any errors in
 - [Free Trial](https://releases.aspose.com/slides/java/)
 - [Temporary License](https://purchase.aspose.com/temporary-license)
 - [Explore Features](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

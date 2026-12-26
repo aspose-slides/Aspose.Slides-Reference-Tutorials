@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการไฟล์หลักและการปรับรูปร่างใน Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -212,11 +207,3 @@ Aspose.Slides ช่วยให้คุณสามารถสร้าง �
 
 **คำถามที่ 3: จะเกิดอะไรขึ้นหากฉันลืมกำจัดวัตถุการนำเสนอใน Aspose.Slides?**
 การลืมกำจัดอาจทำให้เกิดการรั่วไหลของหน่วยความจำและการใช้ทรัพยากรที่ไม่มีประสิทธิภาพ ส่งผลกระทบต่อประสิทธิภาพการทำงานของแอปพลิเคชัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

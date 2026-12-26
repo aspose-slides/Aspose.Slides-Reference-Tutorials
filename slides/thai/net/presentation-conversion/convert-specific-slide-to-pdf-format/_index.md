@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงสไลด์เฉพาะเป็นรูปแบบ PDF
-
-
 
 หากคุณต้องการแปลงสไลด์เฉพาะจากงานนำเสนอ PowerPoint เป็นรูปแบบ PDF โดยใช้ Aspose.Slides สำหรับ .NET คุณมาถูกที่แล้ว ในบทช่วยสอนที่ครอบคลุมนี้ เราจะพาคุณผ่านกระบวนการทีละขั้นตอน เพื่อให้คุณบรรลุเป้าหมายได้อย่างง่ายดาย
 
@@ -90,11 +82,3 @@ using (Presentation presentation = new Presentation(dataDir + "SelectedSlides.pp
 สำหรับทรัพยากรและเอกสารเพิ่มเติม[Aspose.Slides สำหรับการอ้างอิง API](https://reference-aspose.com/slides/net/).
 
 ตอนนี้คุณได้เชี่ยวชาญศิลปะการแปลงสไลด์เฉพาะเป็น PDF ด้วย Aspose.Slides สำหรับ .NET แล้ว คุณก็พร้อมที่จะปรับกระบวนการทำงานอัตโนมัติของ PowerPoint ของคุณให้มีประสิทธิภาพแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

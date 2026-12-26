@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python で箱ひげ図を作成する
 
 ## Aspose.Slides for Python を使用して箱ひげ図を作成する方法
@@ -221,11 +216,3 @@ Aspose.Slides を Python と統合すると、リッチでインタラクティ�
 - **データ入力を効率化:** 視覚化中にエラーが発生しないように、グラフを生成する前に、データセットがクリーンで適切に構造化されていることを確認してください。
 - **チャートのカスタマイズを最適化:** Aspose.Slides のカスタマイズ オプションを賢く使用して、過剰な要素でプレゼンテーションを過負荷にすることなく、グラフの読みやすさを向上させます。
 - **反復タスクを自動化:** Python スクリプトを活用して、データのフォーマットやグラフの生成などの反復的なタスクを自動化し、時間を節約してエラーを削減します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

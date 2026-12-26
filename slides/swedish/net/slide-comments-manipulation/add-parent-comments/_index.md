@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till överordnade kommentarer till bilden med hjälp av Aspose.Slides
-
 
 Vill du förbättra dina PowerPoint-presentationer med interaktiva funktioner? Aspose.Slides för .NET låter dig lägga till kommentarer och svar, vilket skapar en dynamisk och engagerande upplevelse för din publik. I den här steg-för-steg-handledningen visar vi dig hur du lägger till överordnade kommentarer till bilder med Aspose.Slides för .NET. Låt oss dyka in och utforska den här spännande funktionen.
 
@@ -168,11 +161,3 @@ Aspose.Slides för .NET är utformat för att fungera med en mängd olika PowerP
 
 ### Finns det några licensalternativ tillgängliga för Aspose.Slides för .NET?
 Ja, du kan utforska licensalternativ, inklusive tillfälliga licenser, på Asposes webbplats. [här](https://purchase.aspose.com/buy) eller prova gratisversionen [här](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

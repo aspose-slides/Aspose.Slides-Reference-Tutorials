@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatkitöltés elsajátítása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Most már elsajátítottad az alakzatok kitöltését tömör színekkel az Aspo
 - **Támogatás**: [Aspose Diák Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval minden szükséges eszközzel felvértezve fejlesztheted prezentációidat az Aspose.Slides for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

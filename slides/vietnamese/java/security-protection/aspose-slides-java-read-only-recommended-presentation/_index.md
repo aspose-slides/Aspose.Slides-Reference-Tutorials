@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập PowerPoint Chỉ đọc được khuyến nghị với Aspose.Slides Java: Bảo mật bài thuyết trình của bạn dễ dàng
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng giải pháp này vào bài 
 - **Dùng thử miễn phí:** [Dùng thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

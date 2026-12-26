@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งแผนภูมิขั้นสูงใน Aspose.Slides
-
 
 การสร้างแผนภูมิที่ดึงดูดสายตาและให้ข้อมูลถือเป็นส่วนสำคัญของการนำเสนอข้อมูลในแอปพลิเคชันต่างๆ Aspose.Slides สำหรับ .NET มอบเครื่องมือที่มีประสิทธิภาพสำหรับการปรับแต่งแผนภูมิ ช่วยให้คุณปรับแต่งทุกแง่มุมของแผนภูมิของคุณได้อย่างละเอียด ในบทช่วยสอนนี้ เราจะมาสำรวจเทคนิคการปรับแต่งแผนภูมิขั้นสูงโดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -312,11 +305,3 @@ Aspose.Slides สำหรับ .NET รองรับ .NET เวอร์ช
 
 ### ฉันสามารถหาบทช่วยสอนและตัวอย่างเพิ่มเติมสำหรับ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 คุณสามารถค้นหาบทช่วยสอน ตัวอย่างโค้ด และเอกสารประกอบมากมายได้ที่ Aspose.Slides [เว็บไซต์](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

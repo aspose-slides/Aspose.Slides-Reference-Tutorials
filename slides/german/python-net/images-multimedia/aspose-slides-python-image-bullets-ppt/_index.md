@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python meistern: So fügen Sie Bildaufzählungszeichen in PowerPoint-PPTs ein
 
 ## Einführung
@@ -184,11 +179,3 @@ Bereit, es auszuprobieren? Setzen Sie diese Techniken in Ihrem nächsten Präsen
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 
 Mit diesen Ressourcen und diesem Leitfaden sind Sie auf dem besten Weg, dynamischere und optisch ansprechendere Präsentationen zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

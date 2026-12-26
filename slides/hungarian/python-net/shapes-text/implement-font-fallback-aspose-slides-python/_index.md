@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan implementáljunk betűtípus-tartalékot prezentációkban az Aspose.Slides for Python használatával?
 ## Bevezetés
 Prezentációk készítésekor kulcsfontosságú, hogy a szöveg helyesen jelenjen meg a különböző nyelveken és karakterkészletekben. Ez kihívást jelenthet, ha bizonyos betűtípusok nem támogatják az adott Unicode-tartományokat. **Aspose.Slides Pythonhoz**, hatékonyan kezelheti a betűtípus-tartalék szabályokat, hogy megőrizze a diák vizuális integritását a használt karakterektől függetlenül.
@@ -106,11 +101,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a következő projek
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

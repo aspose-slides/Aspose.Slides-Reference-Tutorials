@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение межстрочного интервала в презентациях PowerPoint с использованием Aspose.Slides Java
 
 ## Введение
@@ -142,11 +137,3 @@ A5: Контролируйте использование памяти, опти
 - **Скачать**: Получите последние версии библиотек с сайта [Релизы Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Покупка**: Узнайте больше о вариантах покупки на [Купить Aspose.Slides](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Протестируйте функции с временной лицензией, посетив [Временная лицензия](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

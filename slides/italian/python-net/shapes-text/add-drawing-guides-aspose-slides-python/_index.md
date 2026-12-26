@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungere guide di disegno verticali e orizzontali in PowerPoint utilizzando Aspose.Slides e Python
 ## Introduzione
 Creare presentazioni visivamente accattivanti richiede spesso allineamenti e regolazioni precise del layout. Con Aspose.Slides per Python, puoi aggiungere programmaticamente guide di disegno verticali e orizzontali alle tue diapositive, semplificando il processo di progettazione. Questo tutorial ti guiderà nella configurazione e nell'utilizzo di questa funzionalità.
@@ -113,11 +108,3 @@ Ora sai come aggiungere guide di disegno verticali e orizzontali in PowerPoint u
 - [Accesso di prova gratuito](https://releases.aspose.com/slides/python-net/)
 - [Acquisizione di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

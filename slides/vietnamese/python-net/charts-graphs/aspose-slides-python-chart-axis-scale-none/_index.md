@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đặt tỷ lệ trục biểu đồ thành NONE bằng Aspose.Slides Python
 ## Giới thiệu
 Việc tạo ra các biểu đồ hấp dẫn về mặt thị giác thường đòi hỏi phải tinh chỉnh tỷ lệ trục của chúng. Hướng dẫn này trình bày cách thiết lập tỷ lệ đơn vị chính của trục ngang thành `NONE` để tạo biểu đồ bằng Aspose.Slides trong Python, hoàn hảo để tùy chỉnh hình ảnh dữ liệu trong bài thuyết trình của bạn.
@@ -117,11 +112,3 @@ Triển khai giải pháp này vào một dự án để cải thiện khả nă
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

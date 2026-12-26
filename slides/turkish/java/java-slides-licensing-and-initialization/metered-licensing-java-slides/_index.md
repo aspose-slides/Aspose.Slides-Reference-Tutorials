@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Ölçülü Lisanslama
-
 
 ## Java için Aspose.Slides'ta Ölçülü Lisanslamaya Giriş
 
@@ -115,12 +108,3 @@ Evet, Aspose.Slides for Java da dahil olmak üzere çeşitli Aspose ürünleri i
 ### Ölçülü lisanslama için internet bağlantısına ihtiyacım var mı?
 
 Evet, ölçümlü lisanslamanın ayarlanması ve doğrulanması için internet bağlantısı gereklidir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

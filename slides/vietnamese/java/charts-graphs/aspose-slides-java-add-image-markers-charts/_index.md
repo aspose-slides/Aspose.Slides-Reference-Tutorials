@@ -57,11 +57,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Sử Dụng Aspose Slides Maven Dependency cho Java: Thêm Các Dấu Ảnh Vào Biểu Đồ
 
 ## Giới thiệu
@@ -317,17 +312,8 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết **cách sử dụn
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tạo biểu đồ trong Java với Aspose.Slides – Thêm & Xác thực Biểu đồ](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Tạo Biểu đồ Đường với Dấu Mặc định Sử dụng Aspose.Slides for Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Nâng cao Biểu đồ PowerPoint với Đường Tùy chỉnh Sử dụng Aspose.Slides Java](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

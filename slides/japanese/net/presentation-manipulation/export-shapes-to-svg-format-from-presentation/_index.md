@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションから図形をSVG形式にエクスポートする
-
 
 今日のデジタル世界において、プレゼンテーションは情報を効果的に伝える上で重要な役割を果たします。しかし、プレゼンテーションから特定の図形を様々な目的のために別の形式にエクスポートする必要がある場合があります。そのような形式の一つが、高い拡張性と適応性で知られるSVG（Scalable Vector Graphics）です。このチュートリアルでは、Aspose.Slides for .NETを使用して、プレゼンテーションから図形をSVG形式にエクスポートする手順を説明します。
 
@@ -91,11 +84,3 @@ Scalable Vector Graphics (SVG) は、スケーラビリティと Web ブラウ�
 図形をSVG形式にエクスポートする方法を習得しました。これでプレゼンテーションの質を高め、様々な用途に合わせてより汎用性の高いものにすることができます。コーディングを楽しんでください！
 
 詳細と高度な機能については、 [Aspose.Slides for .NET API リファレンス](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

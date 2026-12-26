@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 和 Aspose.Slides 修改 PowerPoint 中的 SmartArt 節點文本
 
 ## 介紹
@@ -133,11 +128,3 @@ A：迭代 `smart.nodes` 根據需要列出並更新每個節點。
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 實施此解決方案不僅可以增強您的 PowerPoint 演示文稿，還可以簡化內容更新流程，節省您的時間和精力。今天就來試試吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

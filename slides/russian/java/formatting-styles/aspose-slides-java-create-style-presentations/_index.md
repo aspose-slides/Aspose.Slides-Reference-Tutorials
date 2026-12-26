@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Пошаговое руководство по созданию и оформлению презентаций с помощью Aspose.Slides для Java
 
 ## Введение
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **Автоматизированная генерация отчетов**: Автоматически создавайте и распространяйте отчеты с динамическими данными.
 2. **Образовательные инструменты**: Разработка приложений, которые генерируют пользовательские презентации для образовательных целей.
 3. **Маркетинговые кампании**: Разработка визуально привлекательных презентаций для поддержки маркетинговых усилий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

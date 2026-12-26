@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε τις στήλες κειμένου στο Aspose.Slides για Java: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -217,11 +212,3 @@ try {
 - **Δωρεάν δοκιμή:** Ξεκινήστε με [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/java/) για να δοκιμάσετε χαρακτηριστικά.
 - **Προσωρινή Άδεια:** Αποκτήστε εκτεταμένες δυνατότητες δοκιμών μέσω [προσωρινές άδειες](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Συνδεθείτε με την κοινότητα ή την υποστήριξη της Aspose στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

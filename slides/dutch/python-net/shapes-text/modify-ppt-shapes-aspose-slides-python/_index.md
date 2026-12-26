@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-vormen aanpassen met Aspose.Slides voor Python: een uitgebreide handleiding
 
 ## Invoering
@@ -141,11 +136,3 @@ Experimenteer verder door te experimenteren met verschillende vormen en aanpassi
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het beheersen van PowerPoint-presentaties met Aspose.Slides en Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Properti Font Paragraf di Java PowerPoint
 
 ## Perkenalan
@@ -121,11 +115,3 @@ Ya, setiap bagian paragraf dapat memiliki properti fonta tersendiri.
 Ya, Aspose.Slides untuk Java mendukung pengisian gradien untuk teks.
 ### Bagaimana jika saya ingin membatalkan perubahan?
 Muat ulang presentasi asli atau simpan cadangan sebelum membuat perubahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

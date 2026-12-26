@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la personnalisation des graphiques PowerPoint avec Aspose.Slides pour Python : votre guide étape par étape
 
 ## Introduction
@@ -178,11 +173,3 @@ Vous disposez désormais de bases solides pour créer, personnaliser et enregist
    - Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
 2. **Puis-je utiliser cette bibliothèque avec d’autres types de graphiques ?**
    - Oui, Aspose.Slides prend en charge différents types de graphiques ; reportez-vous à la documentation pour plus de détails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

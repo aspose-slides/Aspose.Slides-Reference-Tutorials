@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meningkatkan Grafik PowerPoint dengan Batas Bulat di Aspose.Slides
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Cobalah menerapkan teknik ini dalam proyek presentasi Anda berikutnya!
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Mulailah meningkatkan presentasi PowerPoint Anda dengan Aspose.Slides untuk Python hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Dokumentasi Java & Format Teks dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -210,11 +205,3 @@ Jelajahi fitur Aspose.Slides lainnya atau integrasikan ke dalam proyek yang lebi
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan mendalam
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

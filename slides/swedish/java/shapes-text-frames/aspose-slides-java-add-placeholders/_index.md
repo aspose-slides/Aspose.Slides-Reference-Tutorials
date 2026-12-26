@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till platshållare till Java-bilder med Aspose.Slides: En omfattande guide för utvecklare
 
 ## Introduktion
@@ -187,11 +182,3 @@ A5: Optimera genom att kassera oanvända objekt och hantera minne effektivt. Tes
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Java-dokumentation](https://reference.aspose.com/slides/java/)
 - **Ladda ner**: [Hämta Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

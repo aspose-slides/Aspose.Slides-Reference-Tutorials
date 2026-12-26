@@ -94,10 +94,6 @@ url: /hi/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java का उपयोग करके क्लस्टर्ड कॉलम चार्ट कैसे बनाएं और ट्रेंड लाइन्स जोड़ें
 
 आकर्षक प्रस्तुतियों का निर्माण अक्सर आपके डेटा का स्पष्ट दृश्य प्रदान करने से शुरू होता है। इस गाइड में आप **क्लस्टर्ड कॉलम चार्ट** ऑब्जेक्ट बनाएँगे, फिर विभिन्न प्रकार की ट्रेंड लाइन्स—एक्स्पोनेन्शियल, लीनियर, लॉगरिदमिक, मूविंग एवरज, पॉलिनॉमियल, और पावर—को Aspose.Slides for Java API की मदद से जोड़ेंगे।
@@ -283,11 +279,3 @@ Aspose.Slides **50+ चार्ट प्रकार** का समर्थ�
 - [aspose slides maven dependency: Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Create PowerPoint Chart Java – Save Presentations with Charts Using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

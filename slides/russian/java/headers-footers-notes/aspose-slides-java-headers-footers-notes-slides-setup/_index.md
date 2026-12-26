@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить верхние и нижние колонтитулы для слайдов заметок в Java с помощью Aspose.Slides
 
 Добро пожаловать в это всеобъемлющее руководство по настройке верхних и нижних колонтитулов для слайдов заметок с использованием Aspose.Slides для Java. Независимо от того, готовите ли вы презентации для своей команды или клиентов, наличие единообразной информации о верхних и нижних колонтитулах на всех слайдах может значительно повысить профессионализм ваших документов.
@@ -177,11 +172,3 @@ A: Оптимизируйте производительность, загруж
 - **Скачать**: [Aspose.Slides для релизов Java](https://releases.aspose.com/slides/java/)
 - **Покупка**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Slides бесплатно](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

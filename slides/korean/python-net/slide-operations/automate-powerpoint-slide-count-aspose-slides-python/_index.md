@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 PowerPoint 슬라이드 계산 자동화
 
 ## Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 슬라이드를 열고 개수를 세는 방법
@@ -146,11 +141,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - **무료 체험:** [Aspose 무료 체험판](https://releases.aspose.com/slides/python-net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

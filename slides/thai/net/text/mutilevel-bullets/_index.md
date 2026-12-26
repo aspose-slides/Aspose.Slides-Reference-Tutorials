@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างจุดหัวข้อหลายระดับใน PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET มอบ API ที่ทรงพลังสำหรับการสร้างและจัดการการนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการสร้างการนำเสนอด้วยจุดหัวข้อย่อยหลายระดับ โดยแสดงวิธีการเพิ่มรูปร่างอัตโนมัติด้วยกรอบข้อความ และจัดรูปแบบย่อหน้าด้วยรูปแบบจุดหัวข้อย่อยและระดับการย่อหน้าที่แตกต่างกัน คุณสามารถสร้างเนื้อหาแบบลำดับชั้นได้อย่างง่ายดายด้วยสัญลักษณ์จุดหัวข้อย่อยที่กำหนดเองสำหรับแต่ละระดับการย่อหน้า เหมาะอย่างยิ่งสำหรับการสร้างการนำเสนอที่มีโครงสร้างและเป็นมืออาชีพโดยไม่ต้องติดตั้ง Microsoft PowerPoint
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet:
@@ -47,11 +36,3 @@ Aspose.Slides สำหรับ .NET มอบ API ที่ทรงพลั�
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

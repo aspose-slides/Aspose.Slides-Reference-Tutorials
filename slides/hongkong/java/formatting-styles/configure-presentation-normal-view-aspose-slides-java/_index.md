@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 設定簡報的正常視圖狀態
 
 ## 介紹
@@ -178,11 +173,3 @@ pres.save(dataDir, SaveFormat.Pptx);
 - **購買**：如需購買許可證，請訪問 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用**：從試用開始 [Aspose 免費試用](https://releases。aspose.com/slides/java/).
 - **支援**：加入 [Aspose 社群論壇](https://forum.aspose.com/c/slides/11) 以獲得支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

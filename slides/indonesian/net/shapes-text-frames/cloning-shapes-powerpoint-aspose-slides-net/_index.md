@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengklonan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -193,11 +188,3 @@ Untuk bacaan dan sumber lebih lanjut:
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Sekarang Anda telah dibekali dengan pengetahuan ini, lanjutkan dan mulailah mengkloning bentuk pada presentasi PowerPoint Anda seperti seorang profesional!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

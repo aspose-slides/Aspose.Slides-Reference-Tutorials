@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Presentasi PowerPoint Menggunakan Aspose.Slides Python: Panduan Pemrosesan Batch
 
 ## Perkenalan
@@ -158,11 +153,3 @@ A5: Lisensi yang valid diperlukan untuk membuka fungsionalitas penuh; namun, ver
 - **Uji Coba Gratis**: Cobalah fitur-fitur secara gratis menggunakan versi uji coba di [Halaman rilis Aspose](https://releases.aspose.com/slides/python-net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Dapatkan bantuan dari komunitas di forum dukungan Aspose di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

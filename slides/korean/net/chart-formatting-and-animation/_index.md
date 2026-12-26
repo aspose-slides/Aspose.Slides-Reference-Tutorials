@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 서식 및 애니메이션
-
 
 ## 소개
 
@@ -43,11 +36,3 @@ Aspose.Slides for .NET을 사용하여 차트 카테고리 요소에 매력적�
 Aspose.Slides for .NET을 사용하여 차트 시리즈에 애니메이션을 적용하는 방법을 알아보세요. 매력적인 데이터 시각화로 역동적인 프레젠테이션을 만들어 보세요.
 ### [차트에서 시리즈 요소 애니메이션](./animating-series-elements/)
 Aspose.Slides for .NET을 사용하여 차트 시리즈 애니메이션을 만드는 방법을 알아보세요. 역동적인 시각 효과로 매력적인 프레젠테이션을 제작하세요. 코드 예제가 포함된 전문가 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

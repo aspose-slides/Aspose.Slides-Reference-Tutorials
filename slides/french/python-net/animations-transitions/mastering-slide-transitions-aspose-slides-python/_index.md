@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les transitions de diapositives avec Aspose.Slides pour Python
 
 Bienvenue dans ce guide complet pour améliorer vos présentations PowerPoint avec Aspose.Slides pour Python ! Ce tutoriel vous guidera dans l'application de différentes transitions de diapositives, idéales pour rendre vos diapositives plus dynamiques et attrayantes.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Enregistrer la présentation
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

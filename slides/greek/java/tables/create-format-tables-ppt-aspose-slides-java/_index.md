@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να μορφοποιήσετε έναν πίνακα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 Η δημιουργία πινάκων σε παρουσιάσεις PowerPoint είναι μια απαραίτητη δεξιότητα για την οργάνωση δεδομένων με σαφήνεια και αποτελεσματικότητα. Με τη δύναμη του Aspose.Slides για Java, μπορείτε να αυτοματοποιήσετε αυτήν τη διαδικασία μέσω προγραμματισμού, εξοικονομώντας χρόνο και διασφαλίζοντας συνέπεια σε όλες τις παρουσιάσεις σας. Αυτός ο οδηγός βήμα προς βήμα θα σας καθοδηγήσει στη δημιουργία ενός πίνακα, στην προσαρμογή των περιγραμμάτων του και στην αποθήκευσή του ως αρχείο PPTX χρησιμοποιώντας το Aspose.Slides.
 
@@ -167,11 +162,3 @@ pres.save("output.pptx", SaveFormat.Pptx);
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμαστική λήψη Aspose](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

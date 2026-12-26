@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando as transições de slides no PowerPoint com Aspose.Slides .NET
 
 ## Introdução
@@ -158,11 +153,3 @@ Experimente diferentes tipos de transição e explore recursos adicionais do Asp
 - **Teste grátis**: Teste os recursos do Aspose.Slides com um [teste gratuito](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Obtenha uma licença temporária para testes prolongados em [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Obtenha ajuda da comunidade no [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conversión sencilla de PDF a PPTX con detección de tablas mediante Aspose.Slides para Java
 
 ## Introducción
@@ -185,11 +180,3 @@ Compruebe que los bordes estén bien definidos y el formato sea uniforme en el P
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Embárcate en tu viaje para dominar las conversiones de PDF con Aspose.Slides para Java y desbloquea todo el potencial de tus documentos en presentaciones de PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

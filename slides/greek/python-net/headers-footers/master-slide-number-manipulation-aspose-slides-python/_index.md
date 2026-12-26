@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική αρίθμηση διαφανειών στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 Στο σημερινό γρήγορο επαγγελματικό περιβάλλον, οι παρουσιάσεις αποτελούν απαραίτητα εργαλεία επικοινωνίας. Η αποτελεσματική διαχείριση των αριθμών των διαφανειών μπορεί να βελτιώσει σημαντικά τη σαφήνεια και την τάξη των παρουσιάσεων. Αυτό το σεμινάριο θα σας διδάξει πώς να ορίζετε και να αποδίδετε αριθμούς διαφανειών χρησιμοποιώντας το Aspose.Slides για Python, διασφαλίζοντας ότι οι παρουσιάσεις PowerPoint σας διατηρούν την προβλεπόμενη ακολουθία τους.
@@ -160,11 +155,3 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides για Python και μεταμορφώστε τον τρόπο που χειρίζεστε τις παρουσιάσεις!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

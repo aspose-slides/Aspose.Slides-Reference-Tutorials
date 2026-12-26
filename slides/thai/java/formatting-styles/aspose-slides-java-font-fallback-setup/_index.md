@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Font Fallback ใน Aspose.Slides Java: คำแนะนำทีละขั้นตอน
 
 คุณกำลังดิ้นรนเพื่อให้แน่ใจว่างานนำเสนอของคุณแสดงแบบอักษรที่ถูกต้อง โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับชุดอักขระที่หลากหลายหรือไม่ ด้วย Aspose.Slides สำหรับ Java คุณสามารถใช้กฎการสำรองแบบอักษรที่กำหนดเองซึ่งปรับแต่งให้เหมาะกับช่วง Unicode เฉพาะได้ เพื่อให้แน่ใจว่าการแสดงผลข้อความจะราบรื่น ในคู่มือที่ครอบคลุมนี้ เราจะสำรวจวิธีการตั้งค่าและใช้คุณลักษณะที่มีประสิทธิภาพเหล่านี้ภายใน Aspose.Slides สำหรับ Java
@@ -170,11 +165,3 @@ A: กฎสำรองช่วยให้แน่ใจว่าข้อ�
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [Aspose.Slides สำหรับการเปิดตัว Java](https://releases-aspose.com/slides/java/).
 - **การซื้อและการทดลองใช้**:เรียนรู้วิธีการขอรับใบอนุญาตหรือทดลองใช้ได้ที่ [ซื้อ.aspose.com/buy](https://purchase.aspose.com/buy) และ [ลิงค์ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมการสนทนาชุมชนบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してグラフのデータ範囲を設定する方法
 
 ## 導入
@@ -141,11 +136,3 @@ Aspose.Slides を使用すると、さまざまなシナリオでグラフを動
 - **サポートフォーラム:** [Aspose.Slides サポート](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides で旅に乗り出し、PowerPoint プレゼンテーションの管理方法に革命を起こしましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

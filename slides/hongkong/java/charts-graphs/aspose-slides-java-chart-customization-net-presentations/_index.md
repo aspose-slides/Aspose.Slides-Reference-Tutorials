@@ -64,11 +64,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-chart-customization-net-pres
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 精通在 .NET 簡報中使用 Aspose.Slides for Java 進行圖表自訂
 
 ## 簡介
@@ -244,17 +239,8 @@ A: 使用 `new Presentation("existing.pptx")` 載入檔案，使用相同的 API
 **測試環境：** Aspose.Slides for Java 25.4 (JDK 16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 .NET 使用 Aspose.Slides 建立百分比堆疊柱狀圖](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [使用 Aspose.Slides .NET 精通圖表系列建立與操作以實現有效的資料視覺化](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [使用 Aspose.Slides .NET 清除特定圖表系列資料點](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia-overgangstypen beheersen met Aspose.Slides voor Python
 
 Welkom bij deze uitgebreide handleiding voor het verbeteren van je PowerPoint-presentaties met Aspose.Slides voor Python! Deze tutorial begeleidt je bij het toepassen van verschillende dia-overgangen, perfect om je dia's dynamischer en boeiender te maken.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Sla de presentatie op
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

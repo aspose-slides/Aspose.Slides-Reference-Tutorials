@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando la alineación de formas con Aspose.Slides para .NET
 
 ## Introducción
@@ -90,11 +84,3 @@ Aspose.Slides ofrece varias opciones de alineación, incluidas AlignTop, AlignRi
 Aspose.Slides para .NET está diseñado principalmente para aplicaciones de Windows, pero Aspose también proporciona bibliotecas para Java y otras plataformas.
 ### ¿Cómo puedo obtener más ayuda o apoyo?
 Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) Para apoyo y debates de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

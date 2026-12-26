@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memformat Teks di Dalam Baris Tabel di PowerPoint dengan Java
 
 ## Perkenalan
@@ -93,11 +87,3 @@ Anda bisa mendapatkan dukungan dari komunitas Aspose dengan mengunjungi [forum d
 Ya, Anda dapat membeli lisensi dari [halaman pembelian](https://purchase.aspose.com/buy).
 ### Format file apa yang didukung Aspose.Slides untuk Java?
 Aspose.Slides untuk Java mendukung berbagai format termasuk PPT, PPTX, ODP, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

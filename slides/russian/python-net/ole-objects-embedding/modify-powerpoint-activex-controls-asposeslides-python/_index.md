@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Python: изменение элементов управления PowerPoint ActiveX
 
 В сегодняшнем динамичном цифровом ландшафте настройка презентаций Microsoft PowerPoint имеет важное значение для создания увлекательного контента. Независимо от того, разрабатываете ли вы интерактивные учебные модули или улучшаете бизнес-презентации с помощью возможностей пользовательского ввода, изменение элементов управления PowerPoint ActiveX может значительно повысить функциональность вашей презентации. В этом руководстве рассматривается использование Aspose.Slides для Python для изменения текста TextBox и подписей кнопок, замены изображений, перемещения или удаления элементов управления ActiveX со слайдов.
@@ -191,11 +186,3 @@
 - «Aspose.Slides для Python»
 - «Изменить текст TextBox в PowerPoint»
 - «Замена изображений в элементах управления ActiveX»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

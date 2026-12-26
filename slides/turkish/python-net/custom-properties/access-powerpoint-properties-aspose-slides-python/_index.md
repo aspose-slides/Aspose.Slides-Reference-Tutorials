@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python ile Yerleşik Sunum Özelliklerine Nasıl Erişilir ve Görüntülenir
 
 ## giriiş
@@ -152,11 +147,3 @@ Sağlanan kodu denemekten ve projelerinize entegre etmekten çekinmeyin!
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

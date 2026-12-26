@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して外部 Excel ブックを PowerPoint グラフにリンクする方法
 
 ## 導入
@@ -173,11 +168,3 @@ A4: よくある問題としては、ファイルパスのエラーやデータ�
 
 **Q5: プレゼンテーションにリンクされた多数のデータセットを含む大きな Excel ファイルをどのように処理すればよいですか?**
 A5: パフォーマンスを最適化するには、膨大なデータセットを複数のワークブックに分割し、各グラフに必要なシートのみをリンクすることを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

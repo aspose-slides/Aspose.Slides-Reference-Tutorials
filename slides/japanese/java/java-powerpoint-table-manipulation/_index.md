@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 表操作
 
 ## 導入
@@ -68,11 +62,3 @@ Aspose.Slides for Java を使用して、PowerPoint の表の最初の行をヘ�
 Aspose.Slides for Javaを使用して、PowerPointの表内のテキストを書式設定する方法を学びましょう。開発者向けのコード例を交えたステップバイステップガイドです。
 ### [Javaを使用してPowerPointで標準の表を作成する](./create-standard-tables-powerpoint-java/)
 Aspose.Slidesを使って、JavaでPowerPointの標準的な表を作成する方法を学びましょう。詳細なステップバイステップガイドに従って、スムーズに操作を進めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

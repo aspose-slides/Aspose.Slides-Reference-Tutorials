@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملء الأشكال بالتدرج اللوني في PowerPoint
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 للحصول على الدعم، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### أين يمكنني تنزيل الإصدار الأحدث من Aspose.Slides لـ Java؟
 يمكنك تنزيل الإصدار الأحدث من [صفحة تنزيل Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres mapy drzewa w slajdach Java
-
 
 ## Wprowadzenie do wykresu mapy drzewa w slajdach Java
 
@@ -160,11 +153,3 @@ Tak, możesz utworzyć wiele wykresów mapy drzewa w jednej prezentacji, wykonuj
 ### Jak zapisać prezentację z wykresem mapy drzewa?
 
 Użyj `pres.save()` metoda zapisywania prezentacji z wykresem Mapy Drzewa w wybranym formacie (np. PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

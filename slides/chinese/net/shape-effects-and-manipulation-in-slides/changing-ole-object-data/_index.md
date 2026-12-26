@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 更改演示文稿中的 OLE 对象数据
 
 ## 介绍
@@ -96,11 +90,3 @@ Aspose.Slides for .NET 是一个功能强大的库，使开发人员能够以编
 是的，您可以免费试用 [这里](https://releases。aspose.com/).
 ### 在哪里可以获得 Aspose.Slides for .NET 的支持？
 如需支持和讨论，请访问 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

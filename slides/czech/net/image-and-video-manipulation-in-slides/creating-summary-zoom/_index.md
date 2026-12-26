@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Souhrn zvládnutí přiblížení v .NET
 
 ## Zavedení
@@ -87,11 +81,3 @@ Rozhodně! Do snímků můžete vkládat hypertextové odkazy, které budou bez 
 Od nejnovější verze neexistují žádná striktní omezení počtu sekcí, které můžete do prezentace přidat.
 ### Je k dispozici zkušební verze pro Aspose.Slides?
 Ano, funkce Aspose.Slides si můžete prohlédnout stažením [bezplatná zkušební verze](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

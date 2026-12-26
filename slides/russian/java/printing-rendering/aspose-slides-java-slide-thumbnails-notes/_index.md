@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание миниатюр слайдов с заметками с помощью Aspose.Slides Java
 ## Печать и рендеринг
 ### Пошаговое руководство
@@ -159,11 +154,3 @@ try {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь изучать эти ресурсы для получения более подробной информации и поддержки, когда вы начнете внедрять Aspose.Slides в свои проекты Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

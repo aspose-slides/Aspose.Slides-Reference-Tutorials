@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanılarak Varsayılan Yazı Tipleri HTML Dönüşümünden Nasıl Hariç Tutulur
 ## giriiş
 Sunumları HTML'ye dönüştürürken, varsayılan yazı tipi ayarları nedeniyle özel yazı tiplerinizi korumak çok önemlidir. Bu kılavuz, Aspose.Slides for Java'nın bu varsayılanları nasıl hariç tutmanıza ve çeşitli platformlarda tutarlı tipografiyi nasıl sağlamanıza yardımcı olabileceğini gösterir.
@@ -123,11 +118,3 @@ Farklı yazı tipi hariç tutmalarını deneyin ve bunların nihai HTML çıktı
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

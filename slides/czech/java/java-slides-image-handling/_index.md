@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování obrázků v Javě pomocí Aspose.Slides pro Javu
-
 
 Jste připraveni vylepšit své slidy v Javě úžasnými obrázky? V tomto článku se ponoříme do světa práce s obrázky pomocí tutoriálů Aspose.Slides pro Javu. Ať už jste zkušený vývojář, nebo teprve začínáte, tento komplexní průvodce vás celým procesem krok za krokem provede.
 
@@ -50,11 +43,3 @@ Naučte se, jak přidávat obrázky SVG do Java Slides pomocí Aspose.Slides pro
 Naučte se, jak přidávat vektorové obrázky SVG z externích zdrojů do slidů v Javě pomocí Aspose.Slides. Vytvářejte úžasné prezentace s vysoce kvalitními vizuály.
 ### [Převod objektu obrázku SVG do skupiny tvarů v Java Slides](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Naučte se, jak převést obrázky SVG do skupiny tvarů v aplikaci Java Slides pomocí Aspose.Slides pro Javu. Podrobný návod s příklady kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

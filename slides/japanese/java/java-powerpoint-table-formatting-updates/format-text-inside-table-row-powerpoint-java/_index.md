@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointの表の行内のテキストをフォーマットする
 
 ## 導入
@@ -93,11 +87,3 @@ Asposeコミュニティからのサポートを受けるには、 [サポート
 はい、ライセンスは [購入ページ](https://purchase。aspose.com/buy).
 ### Aspose.Slides for Java はどのようなファイル形式をサポートしていますか?
 Aspose.Slides for Java は、PPT、PPTX、ODP など、さまざまな形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

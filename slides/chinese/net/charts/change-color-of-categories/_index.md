@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中自定义图表数据点颜色
 
 Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式创建和操作 PowerPoint 演示文稿。本示例演示了如何创建包含图表的演示文稿、修改数据点的颜色以及将结果保存为 PowerPoint 文件。通过自定义单个数据点，您可以突出显示图表中的特定信息，从而创建更具影响力的演示文稿。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/change-color-of-categories" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 
 1. 使用以下方法之一安装 Aspose.Slides for .NET：
@@ -54,11 +43,3 @@ Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式创建
 
 - [Aspose.Slides for .NET 文档](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 参考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

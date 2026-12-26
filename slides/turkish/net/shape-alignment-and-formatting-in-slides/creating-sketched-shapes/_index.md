@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Çarpıcı Çizilmiş Şekiller Oluşturun
 
 ## giriiş
@@ -82,11 +76,3 @@ Herhangi bir yardım veya soru için şu adresi ziyaret edin: [Aspose.Slides for
 Aspose.Slides for .NET'i satın almak için şu adresi ziyaret edin: [satın alma sayfası](https://purchase.aspose.com/buy).
 ### 5. Geçici lisans veriyor musunuz?
 Evet, geçici lisanslar mevcuttur [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

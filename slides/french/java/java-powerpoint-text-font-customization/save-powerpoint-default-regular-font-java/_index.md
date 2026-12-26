@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer PowerPoint avec la police standard par défaut à l'aide de Java
 
 ## Introduction
@@ -77,11 +71,3 @@ Explorez la documentation complète [ici](https://reference.aspose.com/slides/ja
 Oui, vous pouvez obtenir le soutien de la communauté [ici](https://forum.aspose.com/c/slides/11).
 ### Puis-je essayer Aspose.Slides pour Java gratuitement ?
 Oui, téléchargez une version d'essai gratuite [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

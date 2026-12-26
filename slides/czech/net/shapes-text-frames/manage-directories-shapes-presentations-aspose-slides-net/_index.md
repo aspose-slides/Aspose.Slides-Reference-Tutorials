@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní správa adresářů a přidávání obrazových tvarů do prezentací pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -174,11 +169,3 @@ Jste připraveni vylepšit své aplikace? Zkuste implementovat tato řešení je
 - **Podpora:** Získejte přístup k podpoře komunity na [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Tento tutoriál si klade za cíl vybavit vás praktickými dovednostmi pro správu adresářů a vylepšování prezentací pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

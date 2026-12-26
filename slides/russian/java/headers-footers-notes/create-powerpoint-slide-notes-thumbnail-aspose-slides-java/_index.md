@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание миниатюр заметок к слайдам PowerPoint с помощью Aspose.Slides для Java
 
 В современном быстро меняющемся цифровом мире создание визуально привлекательных и информативных презентаций имеет решающее значение. Один часто упускаемый из виду, но важный аспект улучшения слайдов презентации — это эффективное использование заметок слайдов в качестве миниатюр. В этом руководстве рассматривается, как можно использовать Aspose.Slides для Java для создания миниатюрного изображения из заметок, связанных со слайдом PowerPoint.
@@ -158,11 +153,3 @@ A: Проверьте совместимость в документации Asp
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы будете на пути к улучшению своих презентаций с помощью Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

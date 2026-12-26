@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Sunum Slayt Gösterisi Kurulumu
-
 
 ## Java Slaytlarında Sunum Slayt Gösterisi Kurulumuna Giriş
 
@@ -154,11 +147,3 @@ Yapılandırılan sunumu bir dosyaya kaydetmek için şunu kullanın: `pres.save
 ### Slayt gösterisi ayarlarını nasıl daha fazla özelleştirebilirim?
 
 Aspose.Slides for Java tarafından sağlanan ek slayt gösterisi ayarlarını keşfederek slayt gösterisi deneyimini ihtiyaçlarınıza göre uyarlayabilirsiniz. Belgelere şu adresten bakın: [Burada](https://reference.aspose.com/slides/java/) Mevcut seçenekler ve yapılandırmalar hakkında ayrıntılı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

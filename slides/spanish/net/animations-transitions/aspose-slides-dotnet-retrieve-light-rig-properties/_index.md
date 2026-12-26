@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar las propiedades de Light Rig de PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -136,11 +131,3 @@ En este tutorial, aprendiste a usar Aspose.Slides para .NET para recuperar las p
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Profundice en Aspose.Slides y descubra todo el potencial de sus presentaciones de PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

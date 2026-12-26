@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 自訂投影片中的項目符號
 
 ## 介紹
@@ -208,11 +203,3 @@ if (bulletFormatEffective.Type != BulletType.None)
 - **文件:** [Aspose.Slides .NET 參考](https://reference.aspose.com/slides/net/)
 - **下載：** [Aspose.Slides 發布](https://releases.aspose.com/slides/net/)
 - **購買：** [Aspose 購買頁面](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

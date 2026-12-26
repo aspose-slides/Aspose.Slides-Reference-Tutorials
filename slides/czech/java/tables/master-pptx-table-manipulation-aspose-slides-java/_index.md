@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulace s hlavní tabulkou v souborech PPTX aplikace PowerPoint pomocí Aspose.Slides pro Javu
 Odemkněte potenciál svých prezentací zvládnutím manipulace s tabulkami v souborech PowerPoint (PPTX) pomocí Aspose.Slides pro Javu. Tato podrobná příručka vás provede vytvářením, přístupem k tabulkám a jejich úpravou v dokumentu PPTX.
 
@@ -175,11 +170,3 @@ Nyní jste se naučili, jak efektivně využívat Aspose.Slides pro Javu k sprá
 - **Podpora:** https://forum.aspose.com/c/slides/11
 
 Vydejte se na svou cestu s Aspose.Slides pro Javu ještě dnes a transformujte způsob, jakým pracujete se soubory prezentací ve svých projektech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

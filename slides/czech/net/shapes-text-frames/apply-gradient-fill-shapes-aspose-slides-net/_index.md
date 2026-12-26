@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aplikovat přechodovou výplň na tvary pomocí Aspose.Slides pro .NET
 
 Vytváření vizuálně poutavých prezentací je v dnešní digitální krajině klíčové. Ať už připravujete snímky pro obchodní schůzky nebo pro vzdělávací účely, přidání přechodových výplní může pozvednout vaše tvary v PowerPointu z obyčejných na mimořádné. Tato komplexní příručka vás provede používáním Aspose.Slides pro .NET k aplikaci přechodové výplně na eliptický tvar v prezentaci v PowerPointu.
@@ -156,11 +151,3 @@ Nyní jste se naučili, jak aplikovat přechodové výplně na tvary v prezentac
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k tvorbě úžasných prezentací ještě dnes s využitím síly Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

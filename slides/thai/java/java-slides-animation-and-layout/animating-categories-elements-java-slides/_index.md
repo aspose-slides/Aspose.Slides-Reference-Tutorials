@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างแอนิเมชั่นให้กับองค์ประกอบหมวดหมู่ใน Java Slides
-
 
 ## การแนะนำการสร้างแอนิเมชันองค์ประกอบหมวดหมู่ใน Java Slides
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 สุดท้าย ให้บันทึกการนำเสนอที่แก้ไขแล้วพร้อมแผนภูมิเคลื่อนไหวไปยังไฟล์ใหม่ แทนที่ `"AnimatingCategoriesElements_out.pptx"` พร้อมชื่อไฟล์เอาท์พุตที่คุณต้องการ
 
-
 ## โค้ดต้นฉบับที่สมบูรณ์สำหรับการสร้างแอนิเมชันองค์ประกอบหมวดหมู่ใน Java Slides
 ```java
 // เส้นทางไปยังไดเร็กทอรีเอกสาร
@@ -125,12 +117,3 @@ finally
 ### ฉันจะเรียนรู้เพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้อย่างไร
 
 สำหรับเอกสารประกอบที่ครอบคลุมและทรัพยากรเพิ่มเติม โปรดไปที่ [เอกสารอ้างอิง API ของ Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/). คุณสามารถดาวน์โหลดไลบรารีได้จาก [ที่นี่](https://releases-aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

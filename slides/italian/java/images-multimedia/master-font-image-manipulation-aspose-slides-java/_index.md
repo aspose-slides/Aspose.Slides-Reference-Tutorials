@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione di font e immagini in PowerPoint con Aspose.Slides per Java
 
 Nell'era digitale odierna, creare presentazioni visivamente accattivanti è fondamentale per una comunicazione efficace. Una sfida comune è la gestione di font non disponibili o l'estrazione efficiente delle immagini dalle diapositive. Questo tutorial vi guiderà nella sostituzione dei font e nell'estrazione delle immagini utilizzando **Aspose.Slides per Java**, garantendo che le tue presentazioni siano professionali e curate.
@@ -185,11 +180,3 @@ Seguendo questa guida, hai imparato come sostituire in modo efficiente i font ed
 - [Scaricamento](https://releases.aspose.com/slides/java/)
 - [Acquistare](https://purchase.aspose.com/buy)
 - [Prova gratuita](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

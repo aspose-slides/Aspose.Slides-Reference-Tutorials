@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar una firma digital a presentaciones de PowerPoint usando Java y Aspose.Slides
 
 En la era digital actual, garantizar la autenticidad e integridad de sus documentos es crucial. Ya sea que presente información confidencial o colabore con otros equipos, agregar una firma digital a sus presentaciones de PowerPoint puede brindar una capa adicional de seguridad. Este tutorial le guiará en el uso de Aspose.Slides para Java para implementar firmas digitales en sus archivos de PowerPoint.
@@ -169,11 +164,3 @@ Ya aprendiste a añadir una firma digital a tus presentaciones de PowerPoint con
 - **Apoyo**:Para cualquier consulta, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11).
 
 ¡Adopte el manejo seguro de documentos con Aspose.Slides y mejore sus presentaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

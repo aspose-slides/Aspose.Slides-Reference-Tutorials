@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションのプロパティにアクセスする
 
 ## 導入
@@ -72,11 +66,3 @@ System.out.println("Name of Application: " + docProps.getNameOfApplication());
 ご質問やサポートについては、 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11)専門家やコミュニティがすぐにサポートを提供します。
 ### Aspose.Slides の一時ライセンスを取得できますか?
 はい、評価やテスト目的で一時ライセンスをご利用いただけます。一時ライセンスは、 [購入ページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

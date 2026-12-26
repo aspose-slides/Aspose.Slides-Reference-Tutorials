@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt định dạng Bullet Fill trong SmartArt bằng Java
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Thật vậy, Aspose.Slides cho phép bạn tùy chỉnh mọi khía cạnh củ
 Có, bạn có thể khám phá các tính năng của Aspose.Slides với bản dùng thử miễn phí. Chỉ cần tải xuống từ [trang web](https://releases.aspose.com/slides/java/) và bắt đầu khám phá.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Slides cho Java ở đâu?
 Đối với bất kỳ thắc mắc hoặc hỗ trợ nào, bạn có thể truy cập diễn đàn Aspose.Slides tại [liên kết này](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

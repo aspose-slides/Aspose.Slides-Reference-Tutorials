@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera text inuti tabellkolumn i PowerPoint med Java
 
 ## Introduktion
@@ -96,11 +90,3 @@ Absolut! Aspose.Slides erbjuder omfattande formateringsalternativ, inklusive tec
 Du kan ladda ner en gratis provversion från [Aspose gratis provperiodsida](https://releases.aspose.com/).
 ### Var kan jag hitta fler exempel och dokumentation?
 Kolla in [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för detaljerade exempel och guider.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

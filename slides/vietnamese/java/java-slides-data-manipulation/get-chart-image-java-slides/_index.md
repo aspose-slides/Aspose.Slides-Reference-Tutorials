@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy hình ảnh biểu đồ trong Java Slides
-
 
 ## Giới thiệu về Get Chart Image trong Java Slides
 
@@ -100,11 +93,3 @@ Có, Aspose.Slides for Java có thể được sử dụng cho mục đích thư
 ### Tôi có thể lưu hình ảnh biểu đồ ở định dạng khác không?
 
 Chắc chắn rồi! Bạn có thể lưu hình ảnh biểu đồ ở nhiều định dạng khác nhau, chẳng hạn như JPEG hoặc GIF, bằng cách chỉ định phần mở rộng tệp thích hợp trong `ImageIO.write` phương pháp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

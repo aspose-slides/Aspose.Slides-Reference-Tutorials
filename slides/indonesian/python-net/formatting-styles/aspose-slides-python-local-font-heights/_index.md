@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengatur Tinggi Font Lokal dalam Presentasi Menggunakan Aspose.Slides untuk Python
 
 Dalam dunia yang mengutamakan presentasi saat ini, penyesuaian slide sangatlah penting. Baik saat Anda melakukan presentasi kepada investor atau presentasi di konferensi, cara Anda melakukan presentasi dapat sama pentingnya dengan apa yang Anda presentasikan. Di situlah letak pentingnya **Aspose.Slides untuk Python** hadir, menyediakan alat untuk membuat presentasi yang memukau secara visual dengan mudah. Tutorial ini memandu Anda mengatur tinggi font lokal dalam bingkai teks menggunakan Aspose.Slides—fitur yang memastikan pesan utama Anda menonjol.
@@ -139,11 +134,3 @@ A5: Gunakan loop untuk mengulang koleksi slide dan menerapkan kode kustomisasi b
 - **Pembelian**:Untuk membeli lisensi, kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/python-net/).
 - **Mendukung**:Untuk pertanyaan atau dukungan, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

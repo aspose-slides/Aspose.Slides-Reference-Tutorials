@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PPTX에서 슬라이드 마스터 보기를 설정하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -155,11 +150,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 이제 프로젝트에서 Aspose.Slides for .NET의 강력한 기능을 활용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

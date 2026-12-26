@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres lejkowy w slajdach Java
-
 
 ## Wprowadzenie do wykresu lejkowego w slajdach Java
 
@@ -152,11 +145,3 @@ Możesz obsługiwać błędy i wyjątki, używając standardowych mechanizmów o
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji Aspose.Slides dla Java?
 
 Więcej przykładów i szczegółową dokumentację dotyczącą korzystania z Aspose.Slides dla języka Java można znaleźć w [dokumentacja](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

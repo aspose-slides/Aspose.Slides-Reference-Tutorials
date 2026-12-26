@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET에서 글꼴 폴더를 검색하는 방법: 전체 가이드
 
 ## 소개
@@ -155,11 +150,3 @@ Aspose.Slides에서 글꼴 관리를 처리할 때 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 이제 Aspose.Slides for .NET을 사용하여 글꼴 디렉터리를 효과적으로 관리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

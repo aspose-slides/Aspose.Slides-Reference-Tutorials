@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdésjelek hozzáadása PowerPointban Java használatával
 
 ## Bevezetés
@@ -97,11 +91,3 @@ Igen, programozottan alkalmazhat egyedi felsorolásjelstílusokat a különböz�
 Igen, az Aspose.Slides támogatja a Java 11-es és újabb verzióit.
 ### Hol találok további példákat és dokumentációt?
 Látogatás [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) átfogó útmutatókért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

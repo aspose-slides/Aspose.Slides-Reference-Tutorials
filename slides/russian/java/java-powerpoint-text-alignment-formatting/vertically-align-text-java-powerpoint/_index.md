@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вертикальное выравнивание текста в Java PowerPoint
 
 ## Введение
@@ -99,11 +93,3 @@ Aspose.Slides поддерживает создание презентаций, 
 Посетите [Документация Aspose.Slides](https://reference.aspose.com/slides/java/) для получения подробных руководств, справочников по API и примеров кода.
 ### Как я могу получить поддержку по Aspose.Slides?
 Для получения технической помощи и поддержки сообщества посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

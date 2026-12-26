@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a personalização de fontes em gráficos do PowerPoint usando o Aspose.Slides para .NET
 
 ## Como definir propriedades de fonte para textos de gráficos usando Aspose.Slides .NET
@@ -189,11 +184,3 @@ R: Não há restrições inerentes ao Aspose.Slides, mas fique de olho no desemp
 - **Teste grátis**: Experimente os recursos com o [Versão de teste gratuita](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Obtenha mais tempo para explorar recursos por meio de [Licenciamento Temporário](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe de discussões ou faça perguntas sobre [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

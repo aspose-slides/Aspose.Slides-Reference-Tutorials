@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter des fichiers multimédias au format HTML à partir d'une présentation
-
 
 Dans ce tutoriel, nous vous expliquerons comment exporter des fichiers multimédias au format HTML à partir d'une présentation avec Aspose.Slides pour .NET. Aspose.Slides est une API puissante qui vous permet de travailler avec des présentations PowerPoint par programmation. À la fin de ce guide, vous serez capable de convertir facilement vos présentations au format HTML. Alors, c'est parti !
 
@@ -92,11 +85,3 @@ A4 : Vous pouvez trouver de l'aide et poser des questions sur les forums Aspose
 A5 : Vous pouvez acheter une licence auprès de [ce lien](https://purchase.aspose.com/buy).
 
 Maintenant que vous avez terminé ce tutoriel, vous savez exporter des fichiers multimédias au format HTML à partir de présentations PowerPoint avec Aspose.Slides pour .NET. Partagez vos présentations multimédias en ligne !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

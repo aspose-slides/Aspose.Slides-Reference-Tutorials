@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML-presentation med inbäddade bilder
-
 
 dagens digitala värld blir behovet av att konvertera PowerPoint-presentationer till HTML allt viktigare. Oavsett om det gäller att dela innehåll online eller skapa webbaserade presentationer kan möjligheten att konvertera dina PowerPoint-filer till HTML vara en värdefull tillgång. Aspose.Slides för .NET är ett kraftfullt bibliotek som låter dig utföra sådana konverteringar sömlöst. I den här steg-för-steg-guiden guidar vi dig genom processen att konvertera en HTML-presentation med inbäddade bilder med hjälp av Aspose.Slides för .NET.
 
@@ -123,11 +116,3 @@ Aspose.Slides för .NET stöder konvertering av presentationer med olika element
 
 ### Vilka andra format kan jag konvertera PowerPoint-presentationer till med Aspose.Slides för .NET?
 Aspose.Slides för .NET stöder konvertering till olika format, inklusive PDF, bilder och mer. Se dokumentationen för en omfattande lista över format som stöds.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

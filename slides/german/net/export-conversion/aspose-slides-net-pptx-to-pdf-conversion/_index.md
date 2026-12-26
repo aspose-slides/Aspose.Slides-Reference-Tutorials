@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konvertieren Sie PPTX mit Aspose.Slides für .NET in PDF: Eine vollständige Anleitung
 
 ## Einführung
@@ -153,11 +148,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET PowerP
 - [Kostenlose Testversion und temporäre Lizenzen](https://releases.aspose.com/slides/net/)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um mit der Konvertierung von Präsentationen mit Aspose.Slides für .NET zu beginnen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

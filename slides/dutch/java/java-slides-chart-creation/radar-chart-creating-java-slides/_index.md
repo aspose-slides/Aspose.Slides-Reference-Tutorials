@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radardiagram maken in Java-dia's
-
 
 ## Inleiding tot het maken van een radardiagram in Java Slides
 
@@ -276,11 +269,3 @@ Zie "Stap 5" om de aslabels en opmaak aan te passen, inclusief lettertypegrootte
 ### Hoe kan ik de grafiek opslaan in een ander bestandsformaat?
 
 U kunt het uitvoerformaat wijzigen door de bestandsextensie in de `outPath` variabele en met behulp van de juiste `SaveFormat`Om bijvoorbeeld als PDF op te slaan, gebruikt u `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

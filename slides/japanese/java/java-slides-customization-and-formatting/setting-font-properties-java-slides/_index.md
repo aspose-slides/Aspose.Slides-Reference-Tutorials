@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでフォントプロパティを設定する
-
 
 ## Javaスライドでのフォントプロパティの設定の概要
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // ここでテキスト要素のフォントプロパティにアクセスしてカスタマイズします
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

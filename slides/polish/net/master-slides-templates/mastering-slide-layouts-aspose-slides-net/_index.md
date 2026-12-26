@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie układów slajdów za pomocą Aspose.Slides .NET: Kompletny przewodnik dla programistów
 
 ## Wstęp
@@ -232,11 +227,3 @@ A2: Typowe problemy obejmują brakujące typy układów w slajdach głównych i 
 
 **P3: Jak radzić sobie z różnymi układami slajdów w różnych sekcjach prezentacji?**
 A3: Użyj Aspose.Slides, aby programowo wybierać i stosować odpowiednie typy układu na podstawie wymagań sekcji, zapewniając spójne formatowanie w całej prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

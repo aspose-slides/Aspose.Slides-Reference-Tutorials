@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s obrázky a videem v prezentaci
-
 
 ## Úvod do manipulace s obrázky a videem v Aspose.Slides
 
@@ -34,7 +27,6 @@ V tomto tutoriálu se ponoříme do složitostí manipulace s obrázky a videem 
 - Animace a přechody: Ponořte se do světa animací a přechodů a podívejte se, jak lze obrázky a videa využít k vytvoření poutavých vizuálních sekvencí.
 
 Po absolvování tohoto tutoriálu budete mít solidní základy v používání Aspose.Slides k manipulaci s obrázky a videi ve vašich prezentacích, což zvýší vizuální atraktivitu a zapojení vašeho obsahu. Ať už jste vývojář, který se snaží vylepšit firemní prezentace, nebo pedagog, který hledá inovativní způsoby, jak sdělit koncepty, tento tutoriál je vaší branou k odemknutí potenciálu multimédií ve slidech.
-
 
 ## Manipulace s obrázky a videem v tutoriálech pro prezentaci
 ### [Vytvoření miniatury s ohraničením pro tvar v Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Naučte se, jak vylepšit snímky prezentace přidáním vložených video sním
 Naučte se, jak extrahovat vložená data souborů z objektů OLE v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Postupujte podle tohoto podrobného návodu se zdrojovým kódem a bezproblémově načtěte a zpracujte vložená data.
 ### [Vyplňování tvarů přechodem v prezentačních snímcích pomocí Aspose.Slides](./filling-shapes-gradient/)
 Naučte se, jak vylepšit snímky prezentace poutavými přechody pomocí Aspose.Slides pro .NET. Postupujte podle tohoto podrobného návodu s kompletním zdrojovým kódem a vyplňte tvary přechody, od lineárních po radiální, a přidejte jim hloubku a rozměr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

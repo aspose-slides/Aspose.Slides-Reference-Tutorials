@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng và cắt âm thanh trong bài thuyết trình .NET bằng Aspose.Slides
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Diễn đàn cộng đồng Aspose là một nguồn tài nguyên tuyệt vời.
 - **Dùng thử miễn phí**: [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hướng dẫn toàn diện này trang bị cho bạn cách tích hợp âm thanh vào các ứng dụng .NET của mình bằng Aspose.Slides. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

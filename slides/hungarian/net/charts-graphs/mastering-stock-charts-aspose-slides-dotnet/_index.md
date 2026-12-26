@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Részvénydiagramok elsajátítása az Aspose.Slides .NET-ben: Átfogó útmutató
 
 ## Bevezetés
@@ -187,11 +182,3 @@ Az Aspose.Slides .NET segítségével elsajátítható a részvénydiagramok ké
 - "Aspose.Slides .NET"
 - "részvénydiagramok létrehozása"
 - "pénzügyi jelentések vizualizációja"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

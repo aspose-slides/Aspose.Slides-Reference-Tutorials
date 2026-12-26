@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中新增和格式化多個段落
 
 透過以程式設計方式新增和格式化文本，可以顯著增強創建動態且具有視覺吸引力的 PowerPoint 簡報的效果。本教學將指導您使用 Aspose.Slides for Python 在投影片中新增具有自訂格式的多個段落，從而簡化簡報建立或應用程式整合。
@@ -177,11 +172,3 @@ A5：使用資源管理技術（例如在不再需要物件時將其丟棄）來
 ## 資源
 - **文件**： [Aspose.Slides文檔](https://docs.aspose.com/slides/python/)
 - **GitHub 範例**：探索 Aspose 的 GitHub 儲存庫上的程式碼範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

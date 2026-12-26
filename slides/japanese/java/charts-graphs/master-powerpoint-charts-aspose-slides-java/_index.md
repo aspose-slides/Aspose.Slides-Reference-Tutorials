@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでPowerPointのチャートをマスターする：動的なプレゼンテーションを強化するAspose.Slides
 
 ## 導入
@@ -187,11 +182,3 @@ A: 複雑なアニメーションや重いグラフィックの使用を最小�
 - **購入とライセンス:** [Aspose.Slides を購入](https://purchase.aspose.com/buy) または [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **無料トライアル:** [今すぐ試す](https://releases.aspose.com/slides/java/)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

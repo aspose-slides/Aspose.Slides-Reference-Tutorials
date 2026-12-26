@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tvorba grafů v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -219,11 +214,3 @@ A: Ano, grafy vytvořené pomocí Aspose.Slides jsou kompatibilní s různými v
 
 **Otázka: Jak si mohu dále přizpůsobit vzhled svého grafu?**
 A: Prostudujte si dokumentaci k Aspose.Slides, kde najdete pokročilé možnosti přizpůsobení, jako jsou barevná schémata a formátování popisků dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

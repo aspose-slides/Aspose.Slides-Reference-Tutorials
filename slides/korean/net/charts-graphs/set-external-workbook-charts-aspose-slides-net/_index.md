@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 외부 통합 문서를 차트 데이터 소스로 설정하는 방법
 ## 소개
 프레젠테이션에서 시각적으로 매력적인 차트를 만드는 것은 데이터 기반 인사이트를 효과적으로 전달하는 데 필수적입니다. 차트 데이터를 프레젠테이션 파일과 별도로 관리하는 것은 번거로울 수 있습니다. Aspose.Slides for .NET을 사용하면 외부 통합 문서를 차트의 데이터 소스로 연결하여 워크플로를 간소화하고 데이터를 체계적으로 정리할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides .NET을 사용하여 "외부 통합 문서에서 차트 데이터 설정" 기능을 구현하는 방법을 안내합니다.
@@ -143,11 +138,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 위해 다음 팁을 고려�
 - [무료 평가판](https://releases.aspose.com/slides/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

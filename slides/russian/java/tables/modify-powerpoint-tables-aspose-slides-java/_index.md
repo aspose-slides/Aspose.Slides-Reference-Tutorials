@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как эффективно изменять таблицы PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -180,11 +175,3 @@ A: Да, вы можете использовать такие методы, к�
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, загрузив ее с сайта [Aspose выпускает](https://releases.aspose.com/slides/java/).
 - **Временная лицензия:** Получите временную лицензию для полного доступа к функциям через [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Посетите [Форум Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

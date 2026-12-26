@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Huni Grafiği
-
 
 ## Java için Aspose.Slides'ta Huni Grafiği Oluşturmaya Giriş
 
@@ -145,11 +138,3 @@ Adım 2'de grafiği slayda eklerken verilen koordinatları ve boyutları değiş
 ### Tabloyu PDF veya resim gibi farklı formatlara aktarabilir miyim?
 
 Evet, Java için Aspose.Slides, Funnel Chart ile sunumu PDF, resim biçimleri ve daha fazlası dahil olmak üzere çeşitli biçimlere aktarmanıza olanak tanır. `SaveFormat` Sunumu kaydederken istenilen çıktı formatını belirtme seçenekleri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So speichern Sie PPTX als Folienmaster mit Aspose.Slides für Python
 
 In der Welt der Präsentationen sind Effizienz und Kontrolle entscheidend. Ob Sie ein Geschäftsangebot oder einen Lehrvortrag vorbereiten – die programmgesteuerte Folienbearbeitung spart Zeit und sorgt für Konsistenz. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Python zum Speichern einer PowerPoint-Präsentation in der Folienmasteransicht. Ideal für Entwickler, die ihre Folienverwaltungsprozesse automatisieren möchten.
@@ -130,11 +125,3 @@ A: Engagieren Sie sich in der Community über [Aspose Forum](https://forum.aspos
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 
 Tauchen Sie mit Aspose.Slides für Python in die Welt des automatisierten Präsentationsmanagements ein und transformieren Sie die Handhabung Ihrer Folien. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

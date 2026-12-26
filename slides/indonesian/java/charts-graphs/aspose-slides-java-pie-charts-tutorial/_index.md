@@ -47,11 +47,6 @@ url: /id/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Diagram Pai dengan Aspose.Slides untuk Java: Tutorial Lengkap
 
 ## Pendahuluan
@@ -278,17 +273,8 @@ A: Tentu—Aspose.Slides untuk Java bersifat platform‑independen dan bekerja p
 **Diuji Dengan:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Diagram Pai dalam Presentasi Java Menggunakan Aspose.Slides: Panduan Komprehensif](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Menguasai Diagram Pai di Java Menggunakan Aspose.Slides: Panduan Komprehensif](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Memutar Teks Diagram di Java dengan Aspose.Slides: Panduan Komprehensif](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

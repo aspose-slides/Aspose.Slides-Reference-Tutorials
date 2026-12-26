@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการมุมมองสไลด์และเค้าโครงใน Aspose.Slides
 
-
 ในโลกของการพัฒนาซอฟต์แวร์ การสร้างและจัดการงานนำเสนอ PowerPoint ด้วยโปรแกรมถือเป็นข้อกำหนดทั่วไป Aspose.Slides สำหรับ .NET มอบชุดเครื่องมืออันทรงพลังที่ช่วยให้ผู้พัฒนาสามารถทำงานกับไฟล์ PowerPoint ได้อย่างราบรื่น ด้านที่สำคัญประการหนึ่งในการทำงานกับงานนำเสนอคือมุมมองสไลด์และการจัดการเค้าโครง ในคู่มือนี้ เราจะเจาะลึกถึงกระบวนการใช้ Aspose.Slides สำหรับ .NET ในการจัดการมุมมองสไลด์และเค้าโครง พร้อมทั้งให้คำแนะนำแบบทีละขั้นตอนและตัวอย่างโค้ด
-
 
 ## บทนำสู่ Aspose.Slides สำหรับ .NET
 
@@ -140,12 +132,3 @@ presentation.Save("modified.pptx", SaveFormat.Pptx);
 ## บทสรุป
 
 Aspose.Slides สำหรับ .NET ช่วยให้กระบวนการทำงานกับการนำเสนอ PowerPoint ด้วยโปรแกรมนั้นง่ายขึ้น ในคู่มือนี้ เราจะอธิบายขั้นตอนพื้นฐานของมุมมองสไลด์และการจัดการเค้าโครง ตั้งแต่การโหลดงานนำเสนอไปจนถึงการปรับแต่งเนื้อหาสไลด์ Aspose.Slides มอบชุดเครื่องมืออันแข็งแกร่งให้กับนักพัฒนาเพื่อสร้างงานนำเสนอที่ไดนามิกและน่าสนใจได้อย่างง่ายดาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Transparansi Bayangan Teks di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -36,7 +31,6 @@ Sebelum memulai coding, pastikan hal berikut:
 - Lingkungan pengembangan yang mendukung C#, seperti Visual Studio.
 - .NET Core atau .NET Framework, tergantung kebutuhan proyek Anda.
   
-
 ### Prasyarat Pengetahuan
 - Pemahaman dasar tentang pemrograman C# dan prinsip berorientasi objek.
 - Pengalaman bekerja dengan file PowerPoint secara terprogram memang bermanfaat namun tidak wajib.
@@ -83,11 +77,3 @@ Muat berkas PowerPoint Anda menggunakan Aspose.Slides untuk .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

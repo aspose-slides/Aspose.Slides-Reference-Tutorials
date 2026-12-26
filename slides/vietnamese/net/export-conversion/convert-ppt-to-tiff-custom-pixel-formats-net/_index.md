@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PPT sang TIFF với Định dạng Pixel Tùy chỉnh Sử dụng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A5: Mặc dù không có giới hạn rõ ràng nào, hiệu suất có thể gi
 - **Tải về**: [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Mua**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

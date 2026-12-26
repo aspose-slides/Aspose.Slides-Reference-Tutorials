@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides .NET 中新增和刪除視訊字幕：綜合指南
 
 在當今的數位時代，在演示過程中吸引觀眾的注意力比以往任何時候都更加重要。在幻燈片中為影片添加字幕可以顯著增強參與度和可訪問性。無論您是開發人員還是簡報設計師，掌握使用 Aspose.Slides for .NET 進行視訊字幕管理至關重要。
@@ -192,11 +187,3 @@ A5：雖然 Aspose.Slides 可以有效處理大文件，但請考慮優化媒體
 - **購買許可證**： [立即購買](https://purchase.aspose.com/buy)
 - **免費試用**： [開始免費試用](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

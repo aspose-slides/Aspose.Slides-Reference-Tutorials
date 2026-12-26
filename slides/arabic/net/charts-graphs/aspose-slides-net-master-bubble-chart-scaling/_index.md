@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان قياس مخطط الفقاعات في Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -163,11 +158,3 @@ chart.ChartData.SeriesGroups[0].BubbleSizeScale = 150;
 - **شراء ترخيص:** [اشتري الآن](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [البدء](https://releases.aspose.com/slides/net/) & [الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

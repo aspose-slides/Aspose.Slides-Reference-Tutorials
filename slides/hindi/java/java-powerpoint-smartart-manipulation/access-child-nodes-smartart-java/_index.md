@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके स्मार्टआर्ट में चाइल्ड नोड्स तक पहुँचें
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Slides for Java एक निःशुल्क परीक्षण प
 दस्तावेज़ उपलब्ध है [यहाँ](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java के साथ विकास करने के लिए सबसे अच्छा IDE कौन सा है?
 IntelliJ IDEA और Eclipse लोकप्रिय IDE हैं जो Java के लिए Aspose.Slides के साथ अच्छी तरह से काम करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

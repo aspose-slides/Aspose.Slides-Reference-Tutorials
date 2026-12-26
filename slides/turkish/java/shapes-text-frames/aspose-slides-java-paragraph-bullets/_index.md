@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java'da Paragraf Madde İşaretlerinde Ustalaşma: Gelişmiş Sunumlar İçin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -179,11 +174,3 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu özellikleri
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

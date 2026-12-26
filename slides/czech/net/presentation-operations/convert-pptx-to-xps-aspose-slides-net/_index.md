@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PPTX do XPS pomocí Aspose.Slides .NET: Podrobný návod
 
 ## Zavedení
@@ -146,11 +141,3 @@ A: Ano, Aspose.Slides nabízí rozsáhlé možnosti pro přizpůsobení výstup�
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Transformujte svůj proces zpracování dokumentů ještě dnes s Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

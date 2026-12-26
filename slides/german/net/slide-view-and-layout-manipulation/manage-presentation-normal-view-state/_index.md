@@ -7,18 +7,10 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten der Präsentation im normalen Anzeigezustand
-
 
 Ob Sie ein dynamisches Verkaufsgespräch, einen informativen Vortrag oder ein spannendes Webinar gestalten – Präsentationen sind ein Grundpfeiler effektiver Kommunikation. Microsoft PowerPoint ist seit langem die bevorzugte Software für die Erstellung beeindruckender Diashows. Für die programmgesteuerte Verwaltung von Präsentationen erweist sich die Bibliothek Aspose.Slides für .NET jedoch als unschätzbares Werkzeug. In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Slides für .NET Präsentationen im normalen Ansichtszustand verwalten und so nahtlos erstellen, anpassen und verbessern können.
 
-   
 ## Einrichten der Entwicklungsumgebung
 
 Bevor Sie sich mit den Feinheiten der Präsentationsverwaltung mit Aspose.Slides für .NET befassen, müssen Sie Ihre Entwicklungsumgebung einrichten. Folgendes müssen Sie tun:
@@ -129,11 +121,3 @@ Sie können auf die umfassende Dokumentation für Aspose.Slides für .NET zugrei
 
 ## Abschluss
 In diesem Leitfaden haben wir untersucht, wie Sie Präsentationen im normalen Ansichtszustand mit Aspose.Slides für .NET verwalten. Dank der leistungsstarken Funktionen können Sie Präsentationen programmgesteuert erstellen, ändern und verbessern und so sicherstellen, dass Ihre Inhalte Ihr Publikum fesseln. Ob Sie professioneller Moderator oder Entwickler von Präsentationsanwendungen sind – Aspose.Slides für .NET ist Ihr Tor zu nahtlosem Präsentationsmanagement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zarovnání tvarů v prezentacích v PowerPointu s Aspose.Slides pro Javu
 Vytváření vizuálně poutavých prezentací je klíčové pro efektivní komunikaci. Častým problémem je přesné zarovnání tvarů, aby snímky vypadaly profesionálně a uspořádaně. Tento tutoriál vás provede používáním Aspose.Slides pro Javu k efektivnímu vytváření a zarovnávání tvarů v prezentacích v PowerPointu.
 
@@ -195,11 +190,3 @@ Zvládnutím zarovnávání tvarů s Aspose.Slides pro Javu můžete vytvářet 
 - „Zarovnání tvarů v PowerPointu“
 - Výukový program Aspose.Slides v Javě
 - "Knihovna prezentací v Javě"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

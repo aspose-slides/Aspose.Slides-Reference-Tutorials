@@ -67,10 +67,6 @@ url: /nl/java/animations-transitions/aspose-slides-java-presentation-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak presentatie programmatisch in Java: automatiseer PowerPoint-overgangen met Aspose.Slides
 
 ## Introductie
@@ -265,11 +261,3 @@ Duik erin, experimenteer met verschillende overgangstypen, en laat je presentati
 - [Dia‑overgangen toevoegen – Aspose.Slides voor Java tutorials](/slides/java/animations-transitions/)
 - [Hoe presentatie‑overgangen te maken in Java met Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [Hoe een geanimeerde PowerPoint te maken met Aspose.Slides in Java - Presentaties laden en animeren zonder moeite](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

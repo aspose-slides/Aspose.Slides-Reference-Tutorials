@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में महारत हासिल करना: पावरपॉइंट प्रेजेंटेशन में स्मार्टआर्ट का उपयोग करना
 
 ## परिचय
@@ -173,11 +168,3 @@ pres.Save(outputDir + "/RemoveSmartArtNodeByPosition_out.pptx", Aspose.Slides.Ex
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 पावरपॉइंट प्रस्तुतियों को संभालने के तरीके को बदलने के लिए आज ही इन शक्तिशाली सुविधाओं को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Slaytlarını Klonlayın
 
 ## Python'da Aspose.Slides ile Bir Slaydı Bir Sunumdan Başka Birine Nasıl Kopyalayabilirsiniz
@@ -157,11 +152,3 @@ Bir sonraki adımı atmaya hazır mısınız? Farklı yapılandırmaları deneyi
 - **Destek**: [Aspose Forum Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu tekniklere hakim olarak sunumları etkili ve hassas bir şekilde yönetme yeteneğinizi geliştireceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

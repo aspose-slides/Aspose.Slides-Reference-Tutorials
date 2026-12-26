@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى تنسيق Markdown
-
 
 في عصرنا الرقمي، أصبحت الحاجة إلى تحويل العروض التقديمية إلى صيغ مختلفة أمرًا بالغ الأهمية. سواء كنت طالبًا، أو خبيرًا في مجال الأعمال، أو منشئ محتوى، فإن القدرة على تحويل عروض PowerPoint التقديمية إلى تنسيق Markdown تُعدّ مهارة قيّمة. Markdown هي لغة ترميز خفيفة الوزن تُستخدم على نطاق واسع لتنسيق المستندات النصية ومحتوى الويب. في هذا البرنامج التعليمي التفصيلي، سنرشدك خلال عملية تحويل العروض التقديمية إلى تنسيق Markdown باستخدام Aspose.Slides لـ .NET.
 
@@ -106,12 +99,3 @@ pres.Save(Path.Combine(outPath, "pres.md"), SaveFormat.Md, mdOptions);
 ### س5: أين يمكنني الوصول إلى ترخيص مؤقت لـ Aspose.Slides لـ .NET؟
 
 يمكنك الحصول على ترخيص مؤقت لـ Aspose.Slides لـ .NET على [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

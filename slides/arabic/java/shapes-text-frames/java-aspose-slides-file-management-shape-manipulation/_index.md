@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة الملفات والتلاعب بالأشكال في Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -212,11 +207,3 @@ finally {
 
 **س3: ماذا يحدث إذا نسيت التخلص من كائن العرض التقديمي في Aspose.Slides؟**
 إن نسيان التخلص من البيانات قد يؤدي إلى تسرب الذاكرة والاستخدام غير الفعال للموارد، مما يؤثر على أداء التطبيق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invertiertes Füllfarbendiagramm in Java-Folien festlegen
-
 
 ## Einführung in das Festlegen des invertierten Füllfarbendiagramms in Java-Folien
 
@@ -161,11 +154,3 @@ Ja, Sie können verschiedene Aspekte des Diagramm-Erscheinungsbilds, einschließ
 ### Kann ich das Diagramm in verschiedenen Formaten speichern?
 
 Ja, Sie können das Diagramm mit Aspose.Slides für Java in verschiedenen Formaten speichern. Im bereitgestellten Codebeispiel haben wir die Präsentation als PPTX-Datei gespeichert. Sie können verschiedene `SaveFormat` Optionen zum Speichern in anderen Formaten wie PDF, PNG oder SVG, je nach Ihren Anforderungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Shape Alignment in PowerPoint with Aspose.Slides for .NET
 
 ## Introduction
@@ -195,11 +190,3 @@ Ready to take your presentation skills to the next level? Implement these soluti
 - **Free Trial**: Start with a free trial available on their [Release Site](https://releases.aspose.com/slides/net/)
 - **Temporary License**: Apply for a temporary license through the [License Page](https://purchase.aspose.com/temporary-license/)
 - **Support**: Join discussions and seek help at the [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

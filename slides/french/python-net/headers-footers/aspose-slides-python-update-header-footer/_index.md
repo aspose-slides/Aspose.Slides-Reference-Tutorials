@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez les mises à jour des en-têtes et des pieds de page dans les présentations avec Aspose.Slides pour Python
 
 ## Introduction
@@ -157,11 +152,3 @@ En suivant ce guide, vous avez appris à automatiser la mise à jour des en-têt
 - **Essai gratuit et licence temporaire :** [Obtenez votre essai gratuit ou votre licence temporaire](https://releases.aspose.com/slides/python-net/)
 
 Explorez ces ressources pour approfondir votre compréhension et votre application d'Aspose.Slides pour Python. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

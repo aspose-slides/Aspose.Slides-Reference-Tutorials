@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreisdiagramm in Java-Folien
-
 
 ## Einführung in das Erstellen eines Kreisdiagramms in Java Slides mit Aspose.Slides
 
@@ -291,11 +284,3 @@ Ja, Aspose.Slides für Java unterstützt verschiedene Diagrammtypen, darunter Ba
 ### Wie finde ich weitere Informationen und Beispiele zur Arbeit mit Aspose.Slides für Java?
 
 Weitere Informationen, ausführliche Dokumentation und zusätzliche Beispiele finden Sie im [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/). Es bietet umfassende Ressourcen, die Ihnen helfen, die Bibliothek effektiv zu nutzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

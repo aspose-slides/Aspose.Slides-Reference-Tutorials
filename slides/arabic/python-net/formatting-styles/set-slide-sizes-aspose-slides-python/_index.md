@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين أحجام الشرائح باستخدام Aspose.Slides لـ Python
 
 هل ترغب في تخصيص أحجام شرائح عروض PowerPoint التقديمية برمجيًا باستخدام بايثون؟ سيرشدك هذا الدليل الشامل إلى كيفية ضبط أحجام الشرائح في ملفات PowerPoint باستخدام Aspose.Slides لبايثون. باتباع هذا البرنامج التعليمي، ستتمكن من تخصيص تخطيطات عروضك التقديمية بدقة لتناسب احتياجاتك.
@@ -141,11 +136,3 @@ license.set_license("path_to_your_license.lic")
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/python-net/)
 
 استكشف هذه الموارد لتعزيز مهارات أتمتة العرض التقديمي لديك باستخدام Aspose.Slides لـ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

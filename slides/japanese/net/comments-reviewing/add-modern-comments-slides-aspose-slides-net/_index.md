@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してスライドにモダンなコメントを追加する方法
 
 ## 導入
@@ -164,11 +159,3 @@ Aspose.Slides for .NET を使用して、PowerPoint スライドに最新のコ�
 - [サポートとフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのテクニックを習得することで、Aspose.Slides for .NET を使った PowerPoint プレゼンテーションの質を大幅に向上させることができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

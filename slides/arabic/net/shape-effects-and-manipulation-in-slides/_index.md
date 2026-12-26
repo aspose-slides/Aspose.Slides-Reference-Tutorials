@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأثيرات الأشكال والتلاعب بها في الشرائح
-
 
 ## مقدمة
 
@@ -71,11 +64,3 @@
 حسّن مهاراتك في العرض التقديمي بتعلم كيفية ربط الأشكال باستخدام الموصلات في شرائح العرض التقديمي مع Aspose.Slides. ارتقِ بسردك القصصي البصري اليوم!
 ### [ربط الأشكال باستخدام موقع الاتصال في شرائح العرض التقديمي باستخدام Aspose.Slides](./connecting-shape-using-connection-site/)
 حسّن مهاراتك في العروض التقديمية بتعلم كيفية ربط الأشكال باستخدام مواقع الربط في شرائح العرض التقديمي باستخدام Aspose.Slides. اتبع دليلنا المفصل وأمثلة الأكواد البرمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

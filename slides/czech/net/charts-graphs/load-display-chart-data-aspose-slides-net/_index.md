@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání a zobrazení dat grafu pomocí Aspose.Slides .NET: Komplexní průvodce
 
 ## Zavedení
@@ -149,11 +144,3 @@ V tomto tutoriálu jste se naučili, jak načítat a zobrazovat datové body gra
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementací těchto kroků a zdrojů jste na dobré cestě k zvládnutí manipulace s grafy v prezentacích PowerPoint pomocí Aspose.Slides pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

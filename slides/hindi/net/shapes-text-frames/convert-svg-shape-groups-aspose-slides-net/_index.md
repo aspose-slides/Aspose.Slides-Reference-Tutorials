@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # अपनी प्रस्तुतियों को रूपांतरित करें: Aspose.Slides .NET का उपयोग करके SVG छवियों को आकार समूहों में बदलें
 
 ## परिचय
@@ -30,7 +25,6 @@
 ### आवश्यक लाइब्रेरी और निर्भरताएँ
 - **.NET के लिए Aspose.Slides**: यह लाइब्रेरी PowerPoint फ़ाइलों को प्रोग्रामेटिक रूप से मैनिपुलेट करने के लिए आवश्यक है। सुनिश्चित करें कि आपके पास 21.7 या बाद का संस्करण है।
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 - एक विकास वातावरण जो C# का समर्थन करता है (उदाहरणार्थ, विज़ुअल स्टूडियो).
 - .NET प्रोग्रामिंग का बुनियादी ज्ञान.
@@ -150,11 +144,3 @@ Aspose.Slides for .NET का उपयोग करके SVG छवियो�
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/slides/net/).
 - **खरीद और निःशुल्क परीक्षण**मिलने जाना [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy) लाइसेंस प्राप्त करने के बारे में अधिक जानकारी के लिए.
 - **सहायता**: चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

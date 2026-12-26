@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memodifikasi Bagan PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -169,11 +164,3 @@ A: Batasannya bergantung pada sumber daya sistem Anda; presentasi yang lebih bes
 - **Uji Coba Gratis:** [Coba Aspose.Slides Gratis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Forum Komunitas Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la personnalisation des polices dans les graphiques PowerPoint avec Aspose.Slides pour .NET
 
 ## Comment définir les propriétés de police des textes de graphiques avec Aspose.Slides .NET
@@ -189,11 +184,3 @@ R : Il n’y a aucune restriction inhérente à Aspose.Slides, mais gardez un œ
 - **Essai gratuit**: Essayez les fonctionnalités avec le [Version d'essai gratuite](https://releases.aspose.com/slides/net/).
 - **Permis temporaire**:Obtenez plus de temps pour explorer les fonctionnalités via [Licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions ou posez des questions sur le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

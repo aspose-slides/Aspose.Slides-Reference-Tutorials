@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk területdiagramot PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -153,11 +148,3 @@ A5: A próbaverzió lehetővé teszi az összes funkció tesztelését, de a kim
 - **Ingyenes próbaverzió:** [Kezdje az ingyenes verzióval](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose.Slides közösségi támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

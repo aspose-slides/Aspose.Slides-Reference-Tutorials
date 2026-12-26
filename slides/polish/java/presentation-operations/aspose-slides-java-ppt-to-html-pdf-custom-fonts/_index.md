@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj PPT do HTML/PDF z niestandardowymi czcionkami za pomocą Aspose.Slides dla Java
 
 Witamy w tym kompleksowym przewodniku na temat wykorzystania Aspose.Slides for Java do konwersji prezentacji PowerPoint do formatów HTML i PDF przy jednoczesnym określeniu domyślnej czcionki regularnej. Niezależnie od tego, czy dążysz do spójnej typografii na różnych platformach, czy chcesz usprawnić przepływ pracy w zarządzaniu dokumentami, ten samouczek pomoże Ci bez wysiłku wykorzystać moc Aspose.Slides.
@@ -146,11 +141,3 @@ Spróbuj wdrożyć te konwersje w swoich projektach lub zapoznaj się z bardziej
 - **Pobierać:** Pobierz bibliotekę z [Wydania Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Zakup i licencje próbne:** Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) po więcej szczegółów.
 - **Wsparcie:** Skontaktuj się z nami za pośrednictwem [Forum wsparcia](https://forum.aspose.com/c/slides/11) Jeśli potrzebujesz pomocy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

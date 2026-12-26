@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra mönsterfyllningar i PowerPoint med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -177,11 +172,3 @@ För att utforska Aspose.Slides möjligheter ytterligare, överväg att experime
 - **Supportforum**: [Aspose Forum - Bilder](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att skapa fantastiska presentationer med Aspose.Slides för .NET idag, och låt din kreativitet flöda på sätt du aldrig trodde var möjliga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

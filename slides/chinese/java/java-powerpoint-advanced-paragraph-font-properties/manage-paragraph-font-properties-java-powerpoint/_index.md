@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中管理段落字体属性
 
 ## 介绍
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 是的，Aspose.Slides for Java 支持文本的渐变填充。
 ### 如果我想撤消更改该怎么办？
 在进行更改之前，重新加载原始演示文稿或保留备份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

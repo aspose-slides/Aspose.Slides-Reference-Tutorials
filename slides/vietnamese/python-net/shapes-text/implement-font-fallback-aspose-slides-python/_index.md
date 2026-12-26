@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai Font Fallback trong bài thuyết trình bằng Aspose.Slides cho Python
 ## Giới thiệu
 Khi tạo bài thuyết trình, việc đảm bảo văn bản của bạn hiển thị đúng trên nhiều ngôn ngữ và bộ ký tự khác nhau là rất quan trọng. Điều này có thể trở nên khó khăn khi một số phông chữ không hỗ trợ các phạm vi Unicode cụ thể. Với **Aspose.Slides cho Python**, bạn có thể quản lý hiệu quả các quy tắc dự phòng phông chữ để duy trì tính toàn vẹn trực quan của các trang chiếu bất kể các ký tự được sử dụng.
@@ -106,11 +101,3 @@ Sẵn sàng thử chưa? Hãy áp dụng các bước này vào dự án tiếp 
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

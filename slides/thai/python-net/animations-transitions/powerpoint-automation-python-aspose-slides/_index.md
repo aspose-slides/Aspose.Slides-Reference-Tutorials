@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างงานนำเสนอ PowerPoint อัตโนมัติด้วย Python: การเพิ่มรูปร่างและแอนิเมชันโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีการสร้างการนำเสนอ PowerPoint อัตโนมัติโดยใช้ Aspose.Slides สำหรับ Python ตอนนี้คุณสามารถเพิ่มรูปร่างด้วยข้อความ ใช้เอฟเฟ็กต์แอนิเมชัน และสร้างองค์ประกอบแบบโต้ตอบด้วยแอนิเมชันเส้นทางที่กำหนดเองได้ หากต้องการศึกษาคุณลักษณะเหล่านี้เพิ่มเติม โปรดพิจารณาทดลองใช้ประเภทรูปร่างและเอฟเฟ็กต์แอนิเมชันที่แตกต่างกัน
 
 **ขั้นตอนต่อไป**:ลองนำเทคนิคเหล่านี้ไปใช้กับโปรเจ็กต์ของคุณเอง และแบ่งปันประสบการณ์ของคุณในความคิดเห็นด้านล่างนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

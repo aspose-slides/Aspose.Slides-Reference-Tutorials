@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu des émojis et des caractères spéciaux dans Aspose.Slides
 
 ## Introduction
@@ -59,11 +53,3 @@ Oui, explorez un essai gratuit [ici](https://releases.aspose.com/) pour découvr
 Rejoignez la communauté Aspose.Slides [forum](https://forum.aspose.com/c/slides/11) pour assistance et discussions.
 ### Puis-je utiliser Aspose.Slides sans licence permanente ?
 Oui, obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/) pour une utilisation à court terme.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 듀오톤 색상 검색 및 표시
 
 ## 소개
@@ -150,11 +145,3 @@ Aspose.Slides for Python을 사용하여 효과적인 듀오톤 색상을 검색
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼이 도움이 되었기를 바랍니다! 솔루션을 직접 구현하여 프레젠테이션을 어떻게 변화시킬 수 있는지 확인해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

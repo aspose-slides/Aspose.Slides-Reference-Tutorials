@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить текстовое поле на слайд программным способом с помощью Java
 
 ## Введение
@@ -75,11 +69,3 @@ pres.save(dataDir + "TextBox_out.pptx", SaveFormat.Pptx);
 Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) из Аспоус.
 ### Поддерживает ли Aspose.Slides конвертацию презентаций в другие форматы?
 Да, он поддерживает различные форматы, включая PDF и изображения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

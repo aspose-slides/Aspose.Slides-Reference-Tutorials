@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nakonfigurovat normální zobrazení prezentace pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -178,11 +173,3 @@ Zvládli jste konfiguraci normálního zobrazení v Aspose.Slides pro prezentace
 - **Nákup**Pro zakoupení licence navštivte [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Začněte se zkušební verzí na adrese [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/java/).
 - **Podpora**Připojte se k [Fóra komunity Aspose](https://forum.aspose.com/c/slides/11) pro podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

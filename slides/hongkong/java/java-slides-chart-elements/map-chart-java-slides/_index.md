@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的地圖圖表
-
 
 ## 使用 Aspose.Slides for Java 在 Java Slides 中製作地圖圖表的簡介
 
@@ -139,11 +132,3 @@ try {
 ### 如何將 Aspose.Slides for Java 整合到我的專案中？
 
 下載庫 [這裡](https://releases.aspose.com/slides/java/) 並將其新增至專案的類別路徑。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

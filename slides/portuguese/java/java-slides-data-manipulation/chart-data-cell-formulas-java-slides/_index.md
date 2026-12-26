@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fórmulas de células de dados de gráfico em slides Java
-
 
 ## Introdução às fórmulas de células de dados de gráfico no Aspose.Slides para Java
 
@@ -130,11 +123,3 @@ Sim, você pode usar vários tipos de fórmulas, incluindo operações matemáti
 ### Como altero o tipo de gráfico?
 
 Você pode alterar o tipo de gráfico usando o `setChartType` método sobre o `IChart` objeto e especificando o desejado `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

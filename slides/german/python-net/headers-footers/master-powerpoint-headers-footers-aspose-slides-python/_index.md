@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Kopf- und Fußzeilenverwaltung in PowerPoint mit Aspose.Slides für Python
 
 Im digitalen Zeitalter ist die Erstellung professioneller Präsentationen unerlässlich. Ob Sie einen Business-Pitch vorbereiten oder einen Lehrvortrag halten, ansprechende Folien mit passenden Kopf- und Fußzeilen sind unerlässlich. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Python zur effizienten Verwaltung von Kopf- und Fußzeilen in PowerPoint-Notizfolien.
@@ -180,11 +175,3 @@ Versuchen Sie, diese Techniken zur Kopf- und Fußzeilenverwaltung in Ihrem näch
 - **Dokumentation:** [Aspose.Slides Python API-Referenz](https://reference.aspose.com/slides/python-net/)
 - **Download-Bibliothek:** [Aspose.Slides Downloads](https://releases.aspose.com/slides/python-net/)
 - **Kauflizenz:** [Aspose.Slides kaufen](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

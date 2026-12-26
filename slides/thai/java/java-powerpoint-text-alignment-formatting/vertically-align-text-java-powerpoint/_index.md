@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดแนวข้อความแนวตั้งใน Java PowerPoint
 
 ## การแนะนำ
@@ -99,11 +93,3 @@ Aspose.Slides รองรับการสร้างงานนำเสน
 เยี่ยมชม [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/) สำหรับคำแนะนำที่ครอบคลุม เอกสารอ้างอิง API และตัวอย่างโค้ด
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides ได้อย่างไร
 สำหรับความช่วยเหลือด้านเทคนิคและการสนับสนุนชุมชน โปรดไปที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

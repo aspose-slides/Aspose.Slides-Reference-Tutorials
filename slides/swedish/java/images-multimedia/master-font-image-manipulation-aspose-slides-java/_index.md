@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra teckensnitts- och bildmanipulation i PowerPoint med Aspose.Slides för Java
 
 I dagens digitala tidsålder är det avgörande för effektiv kommunikation att skapa visuellt tilltalande presentationer. En vanlig utmaning är att hantera otillgängliga teckensnitt eller att effektivt extrahera bilder från bilder. Den här handledningen guidar dig genom teckensnittsersättning och bildextraktion med hjälp av **Aspose.Slides för Java**, vilket säkerställer att dina presentationer är professionella och välutvecklade.
@@ -185,11 +180,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt ersätter tec
 - [Ladda ner](https://releases.aspose.com/slides/java/)
 - [Köpa](https://purchase.aspose.com/buy)
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java : Formatage des cellules de tableau dans PowerPoint
 
 ## Comment définir la hauteur de police, l'alignement du texte et le type vertical des cellules d'un tableau avec Aspose.Slides pour Java
@@ -213,11 +208,3 @@ Prêt à mettre ces techniques en pratique ? Commencez par les appliquer à vot
 
 1. **Comment modifier la taille de la police de tout le texte dans une cellule de tableau ?**
    - Utiliser `PortionFormat.setFontHeight()` pour définir la hauteur de police souhaitée sur toutes les cellules.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

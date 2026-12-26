@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanılarak Belirli PowerPoint Slaytları PDF'ye Nasıl Dönüştürülür
 ## giriiş
 Bir PowerPoint sunumundan yalnızca belirli slaytları PDF formatında paylaşmak mı istiyorsunuz? İster özelleştirilmiş raporlar, ister seçici bilgi paylaşımı veya belge boyutunu verimli bir şekilde yönetmek olsun, seçili slaytları PDF'ye dönüştürmek çok önemlidir. Bu eğitimde, PowerPoint dosyalarıyla programatik olarak çalışmak için tasarlanmış güçlü bir kitaplık olan Java için Aspose.Slides'ı kullanarak bunu nasıl başaracağınızı göstereceğiz.
@@ -132,11 +127,3 @@ Becerilerinizi geliştirmeye devam etmek için Aspose.Slides'ın diğer özellik
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle özellikleri keşfedin [Burada](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans**: Geçici bir lisans almak için: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Toplulukla etkileşim kurun [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

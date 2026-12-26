@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Java 中创建雷达图
 
 ## 介绍
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## 结论
 
 通过本指南，您学习了如何使用 Aspose.Slides 在 Java 中创建和自定义雷达图。这个强大的库支持在您的应用程序中进行广泛的自定义和集成，对于希望增强演示功能的开发人员来说，它是一个绝佳的选择。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

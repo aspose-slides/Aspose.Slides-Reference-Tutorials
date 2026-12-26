@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sıralı Dizin'e Göre Slaydı Erişin
-
 
 ## Sıralı Dizinle Erişim Slaydına Giriş
 
@@ -94,11 +87,3 @@ Aspose.Slides for .NET, sıfırdan sunumlar oluşturma, slaytları düzenleme, �
 ### Aspose.Slides'ı kullanarak PowerPoint otomasyonu hakkında daha fazla bilgi nasıl edinebilirim?
 
 Aspose.Slides kullanarak PowerPoint otomasyonu hakkında daha fazla bilgi edinmek için, web sitelerinde bulunan ayrıntılı belgeleri ve kod örneklerini inceleyebilirsiniz. [belgeleme](https://reference.aspose.com/slides/net/) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

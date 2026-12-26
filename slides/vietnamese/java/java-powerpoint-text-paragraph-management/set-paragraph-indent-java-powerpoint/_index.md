@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập thụt lề đoạn văn trong Java PowerPoint
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Bạn có thể tải xuống từ [đây](https://releases.aspose.com/slides/ja
 Có, bạn có thể nhận được bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ diễn đàn cộng đồng [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

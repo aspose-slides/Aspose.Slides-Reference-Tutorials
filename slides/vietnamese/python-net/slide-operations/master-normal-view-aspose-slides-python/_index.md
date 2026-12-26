@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ trạng thái chế độ xem bình thường trong bài thuyết trình bằng Aspose.Slides cho Python
 ## Giới thiệu
 Quản lý chế độ xem trình bày hiệu quả là rất quan trọng để tăng cường sự tham gia của người dùng và hợp lý hóa quy trình làm việc. Hướng dẫn này sẽ trình bày cách tùy chỉnh cài đặt chế độ xem thông thường bằng Aspose.Slides for Python, giúp điều chỉnh trạng thái thanh ngang và dọc, cấu hình thuộc tính khôi phục trên cùng và quản lý khả năng hiển thị biểu tượng phác thảo dễ dàng hơn.
@@ -119,11 +114,3 @@ Bước tiếp theo, hãy cân nhắc thử nghiệm các tính năng khác củ
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

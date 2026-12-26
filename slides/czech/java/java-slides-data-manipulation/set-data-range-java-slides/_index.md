@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení rozsahu dat v Java Slides
-
 
 ## Úvod do nastavení rozsahu dat v Javě (prezentace)
 
@@ -105,11 +98,3 @@ K určitým snímkům a tvarům v prezentaci můžete přistupovat pomocí rozhr
 ### Kde najdu další dokumentaci a příklady pro Aspose.Slides pro Javu?
 
 Rozsáhlou dokumentaci a příklady pro Aspose.Slides pro Javu naleznete na webových stránkách s dokumentací k Aspose: [Aspose.Slides pro reference Java API](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

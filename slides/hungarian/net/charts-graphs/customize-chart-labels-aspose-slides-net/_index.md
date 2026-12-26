@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diagramcímkék testreszabása az Aspose.Slides .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Készen áll a cselekvésre? Alkalmazza ezt a megoldást a következő projektj�
 - **Támogatás**További segítségért csatlakozz a beszélgetésekhez a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
 
 Lépj be a dinamikus és vizuálisan vonzó prezentációk készítésének útjára még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

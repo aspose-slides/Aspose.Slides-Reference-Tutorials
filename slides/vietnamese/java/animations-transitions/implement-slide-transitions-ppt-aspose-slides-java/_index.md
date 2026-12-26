@@ -54,11 +54,6 @@ url: /vi/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lưu PowerPoint với Hiệu Ứng Chuyển Đổi Sử Dụng Aspose.Slides cho Java
 
 Tạo một bộ slide chuyên nghiệp thường đòi hỏi hơn chỉ nội dung tuyệt vời – bạn còn muốn các chuyển đổi slide mượt mà để giữ khán giả tham gia. **Sử dụng phụ thuộc Aspose Slides Maven**, bạn có thể lưu PowerPoint với hiệu ứng chuyển đổi một cách lập trình, tự động thay đổi slide, và tạo các bài thuyết trình PowerPoint động ở quy mô lớn. Trong hướng dẫn này, bạn sẽ học cách thiết lập thư viện, áp dụng đa dạng hiệu ứng chuyển đổi, và cuối cùng lưu lại bài thuyết trình.
@@ -229,12 +224,3 @@ A7: Chắc chắn – Aspose.Slides xử lý cả tệp `.ppt` cũ và tệp `.p
 - [Tạo Bài Thuyết Trình Theo Chương Trình trong Java - Tự Động Hóa Chuyển Đổi PowerPoint với Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Thành thạo các hình dạng PowerPoint trong Java với Aspose.Slides: Tạo và Kết Nối Hình Dạng cho Bài Thuyết Trình Động](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - Thành thạo Hoạt Ảnh Slide Nâng Cao trong Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

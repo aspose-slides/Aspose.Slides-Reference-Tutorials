@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como modificar as propriedades da apresentação do PowerPoint com Aspose.Slides para .NET
 
 ## Introdução
@@ -167,11 +162,3 @@ R: Certifique-se de caminhos de arquivo válidos e consulte a documentação ou 
 - **Fórum de suporte:** [Fóruns de suporte da Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para automatizar e aprimorar apresentações do PowerPoint com o Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Экспорт PowerPoint в PDF с помощью Aspose.Slides для .NET: полное руководство по обеспечению соответствия
 
 ## Введение
@@ -168,11 +163,3 @@ Aspose.Slides поддерживает различные уровни соот�
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Готовы ли вывести свои навыки обработки документов на новый уровень? Попробуйте внедрить это решение сегодня и посмотрите, как оно может улучшить возможности соответствия вашего проекта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

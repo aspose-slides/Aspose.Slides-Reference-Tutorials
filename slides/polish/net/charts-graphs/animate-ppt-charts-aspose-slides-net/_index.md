@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animuj wykresy PowerPoint za pomocą Aspose.Slides .NET: kompleksowy przewodnik
 
 Ożyw swoje prezentacje PowerPoint, skutecznie animując serie wykresów za pomocą Aspose.Slides dla .NET. Ten samouczek krok po kroku przeprowadzi Cię przez proces ładowania prezentacji, uzyskiwania dostępu do jej slajdów i stosowania dynamicznych animacji do punktów danych wykresu.
@@ -172,11 +167,3 @@ Tak, obsługuje zarówno użytkowanie osobiste, jak i komercyjne. Szczegóły do
 - **Kup licencję**: [Kup licencję](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε ψηφιακή υπογραφή σε παρουσιάσεις PowerPoint χρησιμοποιώντας Java και Aspose.Slides
 
 Στη σημερινή ψηφιακή εποχή, η διασφάλιση της αυθεντικότητας και της ακεραιότητας των εγγράφων σας είναι ζωτικής σημασίας. Είτε παρουσιάζετε ευαίσθητες πληροφορίες είτε συνεργάζεστε μεταξύ ομάδων, η προσθήκη ψηφιακής υπογραφής στις παρουσιάσεις PowerPoint σας μπορεί να προσφέρει αυτό το επιπλέον επίπεδο ασφάλειας. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Slides για Java για την εφαρμογή ψηφιακών υπογραφών στα αρχεία PowerPoint σας.
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/SomePresentationSigned.pptx", SaveFormat.Pptx);
 - **Υποστήριξη**: Για οποιαδήποτε απορία, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11).
 
 Αποκτήστε ασφαλή διαχείριση εγγράφων με το Aspose.Slides και αναβαθμίστε το επίπεδο των παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

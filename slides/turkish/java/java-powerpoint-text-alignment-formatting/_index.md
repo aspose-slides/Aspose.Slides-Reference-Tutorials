@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Metin Hizalama ve Biçimlendirme
 
 ## giriiş
@@ -53,11 +47,3 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki metni nasıl etkili
 Aspose.Slides kullanarak Java PowerPoint sunumlarındaki SmartArt düğümlerinden metin çıkarmayı öğrenin. Geliştiriciler için kolay, adım adım kılavuz.
 ### [Java PowerPoint'te Regex kullanarak Metni Vurgulama](./highlight-text-using-regex-java-powerpoint/)
 Aspose.Slides for Java ile regex desenlerini kullanarak PowerPoint'te metni nasıl vurgulayacağınızı öğrenin. Sunumlarınızı dinamik olarak geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # فتح PowerPoint في Java باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -164,11 +159,3 @@ license.setLicense("path/to/your/license.lic");
 - **يدعم:** [منتدى Aspose - فئة الشرائح](https://forum.aspose.com/c/slides/11)
 
 يقدم هذا الدليل شرحًا شاملاً لاستخدام Aspose.Slides Java لفتح عروض PowerPoint التقديمية والعمل عليها. بفضل هذه المعرفة، ستكون جاهزًا تمامًا لدمج إدارة العروض التقديمية في تطبيقات Java بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

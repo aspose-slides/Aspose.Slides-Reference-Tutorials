@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Aspose.Slides übergeordnete Kommentare zur Folie hinzu
-
 
 Möchten Sie Ihre PowerPoint-Präsentationen mit interaktiven Funktionen erweitern? Aspose.Slides für .NET ermöglicht Ihnen die Einbindung von Kommentaren und Antworten und sorgt so für ein dynamisches und ansprechendes Erlebnis für Ihr Publikum. In dieser Schritt-für-Schritt-Anleitung zeigen wir Ihnen, wie Sie mit Aspose.Slides für .NET übergeordnete Kommentare zu Folien hinzufügen. Entdecken wir diese spannende Funktion.
 
@@ -168,11 +161,3 @@ Aspose.Slides für .NET ist für die Verwendung mit einer Vielzahl von PowerPoin
 
 ### Gibt es Lizenzierungsoptionen für Aspose.Slides für .NET?
 Ja, Sie können Lizenzierungsoptionen, einschließlich temporärer Lizenzen, auf der Aspose-Website erkunden [Hier](https://purchase.aspose.com/buy) oder testen Sie die kostenlose Testversion [Hier](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

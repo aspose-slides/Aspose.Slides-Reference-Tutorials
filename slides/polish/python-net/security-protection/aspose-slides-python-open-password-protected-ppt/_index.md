@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Odblokowywanie chronionych hasłem prezentacji PPT za pomocą Aspose.Slides w Pythonie: przewodnik krok po kroku
 
 ## Wstęp
@@ -145,11 +140,3 @@ Poznaj więcej funkcji pakietu Aspose.Slides, zapoznając się z jego obszerną 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 W tym kompleksowym przewodniku znajdziesz wszystko, czego potrzebujesz, aby efektywnie wykorzystać Aspose.Slides dla języka Python, dzięki czemu obsługa prezentacji chronionych hasłem stanie się łatwiejsza niż kiedykolwiek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从演示文稿创建响应式 HTML
-
 
 对于希望将 PowerPoint 演示文稿转换为 Web 友好格式的开发人员来说，使用 Aspose.Slides for .NET 从演示文稿创建响应式 HTML 是一项宝贵的技能。在本教程中，我们将使用提供的源代码逐步指导您完成整个过程。
 
@@ -88,11 +81,3 @@ presentation.Save(outPath + "ConvertPresentationToResponsiveHTML_out.html", Save
 您可以加入 Aspose 社区论坛寻求支持和讨论 [这里](https://forum。aspose.com/).
 
 现在您已经掌握了将演示文稿转换为响应式 HTML 的知识，可以继续努力，让您的内容更容易被更广泛的受众访问。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

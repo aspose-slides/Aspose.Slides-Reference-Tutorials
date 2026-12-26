@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Динамические пузырьковые диаграммы в .NET с Aspose.Slides: полное руководство
 
 ## Введение
@@ -150,11 +145,3 @@ using (Presentation pres = new Presentation())
 - **Форум поддержки**: [Присоединяйтесь к сообществу](https://forum.aspose.com/c/slides/11)
 
 Погрузитесь в создание динамических диаграмм с помощью Aspose.Slides и откройте новые возможности визуализации данных уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

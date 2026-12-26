@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentací do PDF chráněného heslem
-
 
 V dnešní digitální době je zabezpečení vašich citlivých prezentací prvořadé. Jedním z účinných způsobů, jak zajistit důvěrnost vašich prezentací v PowerPointu, je jejich převod do PDF souborů chráněných heslem. S Aspose.Slides pro .NET toho můžete bez problémů dosáhnout. V tomto komplexním průvodci vás provedeme procesem převodu prezentací do PDF souborů chráněných heslem pomocí rozhraní Aspose.Slides pro .NET API. Na konci tohoto tutoriálu budete mít znalosti a nástroje pro snadné zabezpečení vašich prezentací.
 
@@ -85,11 +78,3 @@ Ano, soubory PDF chráněné heslem nabízejí vyšší úroveň zabezpečení, 
 ### Kde mohu získat přístup k dokumentaci k Aspose.Slides pro .NET API?
 
 Dokumentaci k Aspose.Slides pro .NET naleznete na adrese [zde](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

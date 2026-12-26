@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать презентации PowerPoint с таблицами с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -165,11 +160,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/TestTable_out.pptx");
 - **Поддержка и форумы**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к оптимизации создания презентаций с помощью Aspose.Slides для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till styckepunkter i PowerPoint med Java
 
 ## Introduktion
@@ -97,11 +91,3 @@ Ja, du kan programmatiskt tillämpa unika punktformat på olika bilder.
 Ja, Aspose.Slides stöder Java 11 och senare versioner.
 ### Var kan jag hitta fler exempel och dokumentation?
 Besök [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

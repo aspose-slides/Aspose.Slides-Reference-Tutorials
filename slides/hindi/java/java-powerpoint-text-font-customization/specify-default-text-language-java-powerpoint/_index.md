@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में डिफ़ॉल्ट टेक्स्ट भाषा निर्दिष्ट करें
 
 ## परिचय
@@ -74,11 +68,3 @@ finally {
 हां, Aspose.Slides for Java ऐसे API प्रदान करता है जो लोकप्रिय क्लाउड प्लेटफॉर्म के साथ एकीकरण का समर्थन करते हैं।
 ### क्या मैं खरीदने से पहले Aspose.Slides for Java का मूल्यांकन कर सकता हूँ?
 हां, आप Java के लिए Aspose.Slides का निःशुल्क परीक्षण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de fonctionnalités CAO mesurées dans Aspose.Slides Java pour une gestion efficace des données
 
 ## Introduction
@@ -206,11 +201,3 @@ Les prochaines étapes consisteront à explorer des fonctionnalités plus avanc�
 - **Soutien**: Pour toute question, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce guide, vous serez parfaitement équipé pour exploiter la puissance d'Aspose.Slides Java et ses fonctionnalités de mesure. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

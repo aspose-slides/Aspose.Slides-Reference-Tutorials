@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak Verimli PowerPoint Bölüm Yönetimi
 
 Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki bölümleri zahmetsizce nasıl yöneteceğinizi keşfedin. Bu ayrıntılı kılavuz, bölümleri yüklemeyi, yeniden sıralamayı, kaldırmayı, eklemeyi, yeniden adlandırmayı ve sunumunuzu etkili bir şekilde kaydetmeyi kapsar.
@@ -156,11 +151,3 @@ A5: Bölüm dizinlerinin doğru bir şekilde referanslandığından emin olun. N
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, Python'da Aspose.Slides kullanarak PowerPoint bölümlerini idare etmek için iyi bir donanıma sahip olacaksınız. Bu çözümleri bugün projelerinizde uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

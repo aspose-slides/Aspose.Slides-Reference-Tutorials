@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить обрезанные области изображения в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -160,11 +155,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь изучать эти ресурсы и задавать вопросы на форуме поддержки, если у вас возникнут какие-либо трудности. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre és formázhatunk szegélyezett táblázatokat PowerPointban az Aspose.Slides for Python használatával?
 
 ## Bevezetés
@@ -167,11 +162,3 @@ V5: Igen, beállíthatja az egyes szélességeket a következővel: `border_top.
 - **Vásárlás**: Biztosítson licencet a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat egy [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**Szerezzen be ideiglenes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

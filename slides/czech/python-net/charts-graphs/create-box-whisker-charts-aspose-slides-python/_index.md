@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte krabicové a whiskerové grafy v Pythonu pomocí Aspose.Slides
 
 ## Jak vytvořit krabicový a whisker graf pomocí Aspose.Slides pro Python
@@ -221,11 +216,3 @@ Integrace Aspose.Slides s Pythonem umožňuje bezproblémovou tvorbu bohatých a
 - **Zjednodušte zadávání dat:** Před generováním grafů se ujistěte, že jsou vaše datové sady čisté a dobře strukturované, abyste se vyhnuli chybám během vizualizace.
 - **Optimalizace přizpůsobení grafu:** Využijte možnosti přizpůsobení Aspose.Slides moudře ke zlepšení čitelnosti grafů, aniž byste prezentaci zahltili nadbytečnými prvky.
 - **Automatizace opakujících se úkolů:** Využijte skripty Pythonu k automatizaci opakujících se úkolů, jako je formátování dat a generování grafů, čímž ušetříte čas a snížíte počet chyb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

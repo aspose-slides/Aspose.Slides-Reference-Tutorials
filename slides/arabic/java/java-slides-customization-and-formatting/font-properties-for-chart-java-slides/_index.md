@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص الخط للرسم البياني في شرائح Java
-
 
 ## مقدمة لخصائص الخطوط للمخططات في شرائح Java
 
@@ -110,11 +103,3 @@ finally
 ### كيف يمكنني تخصيص خصائص الخط لعناصر الرسم البياني المحددة؟
 
 لتخصيص خصائص الخط لعناصر مخطط محددة، مثل تسميات المحور أو نص التسمية التوضيحية، يمكنك الوصول إلى هذه العناصر وتعيين خصائص الخط الخاصة بها باستخدام طرق مماثلة كما هو موضح أعلاه.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

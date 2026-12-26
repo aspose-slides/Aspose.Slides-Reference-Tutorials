@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere font incorporati in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -77,11 +71,3 @@ Sì, l'incorporamento dei font può aumentare leggermente la dimensione del file
 Aspose.Slides per Java supporta l'incorporamento di font TrueType, che coprono un'ampia gamma di font comunemente utilizzati nelle presentazioni.
 ### Posso incorporare i font a livello di programmazione utilizzando Aspose.Slides per Java?
 Sì, come dimostrato in questo tutorial, è possibile incorporare i font a livello di programmazione utilizzando l'API Aspose.Slides per Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

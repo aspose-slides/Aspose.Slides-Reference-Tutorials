@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten von Absatzschriftarteneigenschaften in Java PowerPoint
 
 ## Einführung
@@ -121,11 +115,3 @@ Ja, jeder Teil eines Absatzes kann seine eigenen Schrifteigenschaften haben.
 Ja, Aspose.Slides für Java unterstützt Farbverlaufsfüllung für Text.
 ### Was ist, wenn ich die Änderungen rückgängig machen möchte?
 Laden Sie die Originalpräsentation neu oder erstellen Sie eine Sicherungskopie, bevor Sie Änderungen vornehmen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

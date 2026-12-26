@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint स्लाइड्स को EMF प्रारूप में कैसे परिवर्तित करें
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.Slides की और अधिक विशेषताओं का अ�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java के साथ अपनी यात्रा शुरू करें और आज ही अपनी प्रस्तुति प्रबंधन क्षमताओं को उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und skalieren Sie PowerPoint-Bilder mit Aspose.Slides .NET
 
 **Einführung**
@@ -31,7 +26,6 @@ Stellen Sie vor dem Start sicher, dass Sie alles richtig eingerichtet haben:
 ### Erforderliche Bibliotheken und Versionen
 - **Aspose.Slides für .NET**: Die Kernbibliothek zur Bearbeitung von PowerPoint-Dateien. Stellen Sie sicher, dass Version 22.10 oder höher installiert ist.
   
-
 ### Anforderungen für die Umgebungseinrichtung
 - **Entwicklungsumgebung**: Verwenden Sie eine .NET-Entwicklungsumgebung wie Visual Studio (2019 oder höher).
 
@@ -167,11 +161,3 @@ Wir haben die Erstellung und Skalierung von Folienbildern mit Aspose.Slides .NET
 - [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

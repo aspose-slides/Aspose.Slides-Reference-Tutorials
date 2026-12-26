@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opmerkingen en auteurs toevoegen aan PowerPoint-dia's met Aspose.Slides voor .NET
 
 ## Invoering
@@ -87,11 +82,3 @@ Maak een auteursobject met behulp van de `CommentAuthors.AddAuthor` methode. Hie
 // Voeg een auteur toe voor de opmerkingen
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

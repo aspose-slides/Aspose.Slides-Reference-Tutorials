@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí propojování vlastních písem v HTML konverzi s Aspose.Slides v Javě
 
 ## Zavedení
@@ -181,11 +176,3 @@ A5: Ujistěte se, že server hostující písma splňuje bezpečnostní zásady 
 - **Podpora**Zapojte se do diskuse v Aspose's [fórum podpory](https://forum.aspose.com/c/slides/11) pro dotazy nebo pomoc s řešením problémů.
 
 Implementací těchto kroků budete moci bez problémů převádět prezentace s vlastním propojením písem pomocí Aspose.Slides v Javě, což zajistí, že vaše soubory budou vypadat skvěle bez ohledu na to, kde se na ně díváte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

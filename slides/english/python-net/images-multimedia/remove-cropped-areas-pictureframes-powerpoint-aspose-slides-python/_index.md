@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Remove Cropped Areas from PictureFrames in PowerPoint Using Aspose.Slides for Python
 
 Struggling with unwanted cropped sections in PowerPoint images? This tutorial guides you through removing these areas using the Aspose.Slides library for Python. By following this step-by-step process, you'll enhance your ability to manipulate images within PowerPoint slides effectively.
@@ -116,11 +111,3 @@ A5: Use Python’s debugging tools and refer to the Aspose documentation for res
 - [Free Trial License](https://releases.aspose.com/slides/python-net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

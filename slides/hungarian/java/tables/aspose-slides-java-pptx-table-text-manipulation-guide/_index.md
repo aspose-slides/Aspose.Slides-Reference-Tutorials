@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java-hoz: PPTX táblázatok és szövegek kezelésének elsajátítása PowerPoint-bemutatókban
 
 Automatizálja PowerPoint-feladatait könnyedén a ... segítségével **Aspose.Slides Java-hoz** a PPTX fájlokban található táblázatok és szövegek kezeléséhez. Ez az oktatóanyag végigvezet a prezentációk inicializálásán, a diák elérésén, a táblázatok hozzáadásán és testreszabásán, a cellaszöveg kezelésén, a sorok és oszlopok klónozásán, valamint a módosítások hatékony mentésén.
@@ -216,11 +211,3 @@ Most már elsajátítottad az Aspose.Slides Java-ban való használatának alapj
 - "Aspose.Slides Java-hoz"
 - "PPTX tábla manipuláció"
 - "PowerPoint automatizálás Javával"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

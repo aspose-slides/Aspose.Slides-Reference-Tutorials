@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 數學方程式教學（適用於 Aspose.Slides Python）
 
 透過我們全面的 Python Aspose.Slides 方程式教學學習在 PowerPoint 中處理數學內容。這些逐步指南示範如何以程式設計方式建立、編輯和格式化數學方程式、科學符號和複雜公式。每個教學課程都為常見的方程式場景提供了實用的 Python 程式碼範例，幫助您建立能夠使用格式正確的方程式有效傳達數學和科學概念的簡報。
@@ -35,11 +30,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική ενημέρωση πινάκων PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ void SaveFile(string fileName, byte[] content)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτό το σεμινάριο παρέχει έναν ολοκληρωμένο οδηγό για την ενημέρωση πινάκων PowerPoint χρησιμοποιώντας το Aspose.Slides στο .NET, διασφαλίζοντας ότι μπορείτε να διαχειριστείτε αποτελεσματικά το περιεχόμενο της παρουσίασής σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

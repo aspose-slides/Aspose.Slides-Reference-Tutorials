@@ -73,10 +73,6 @@ url: /vi/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hoạt ảnh vào biểu đồ PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -312,10 +308,3 @@ Bạn đã sẵn sàng mang dữ liệu của mình đến cuộc sống? Hãy b
 - [Cách Thêm Biểu Đồ vào PowerPoint Sử dụng Aspose.Slides cho Java: Hướng Dẫn Từng Bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Tạo PowerPoint Động Java – Hướng Dẫn Các Loại Hoạt Ảnh Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Cách Chuyển Đổi PowerPoint sang GIF Sử dụng Aspose.Slides cho Java: Hướng Dẫn Từng Bước](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

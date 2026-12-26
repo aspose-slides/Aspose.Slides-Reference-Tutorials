@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące zarządzania tabelami programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Odkryj, jak skutecznie manipulować tabelami w programie PowerPoint dzięki naszym kompleksowym samouczkom Aspose.Slides Python. Te przewodniki krok po kroku nauczą Cię, jak tworzyć tabele, dodawać i formatować wiersze i kolumny, dostosowywać wygląd komórek, scalać komórki i wypełniać tabele danymi. Każdy samouczek zawiera praktyczne przykłady kodu Pythona dla typowych zadań związanych z manipulowaniem tabelami, pomagając Ci tworzyć wydajniejsze aplikacje, które mogą skutecznie przetwarzać i prezentować dane tabelaryczne w prezentacjach PowerPoint.
@@ -80,11 +75,3 @@ Dowiedz się, jak dynamicznie tworzyć i zarządzać tabelami w prezentacjach Po
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

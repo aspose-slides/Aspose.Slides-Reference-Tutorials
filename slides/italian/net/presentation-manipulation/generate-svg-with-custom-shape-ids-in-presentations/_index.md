@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera SVG con ID forma personalizzati nelle presentazioni
-
 
 Desideri sfruttare la potenza di Aspose.Slides per .NET per generare file SVG con ID forma personalizzati? Sei nel posto giusto! In questo tutorial passo passo, ti guideremo attraverso il processo utilizzando il seguente frammento di codice sorgente. Al termine, sarai pronto a creare file SVG con ID forma personalizzati nelle tue presentazioni.
 
@@ -86,12 +79,3 @@ Ed ecco fatto! Hai generato correttamente file SVG con ID forma personalizzati u
    Per ulteriore documentazione, visitare il [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/).
 
 Ora, esplora le infinite possibilità della generazione di SVG con Aspose.Slides per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides 마스터하기: 동적 프레젠테이션 만들기
 
 ## 소개
@@ -175,11 +170,3 @@ A: 물론입니다. `Presentation.addClone(ISlide)` 다른 프레젠테이션의
 - **선적 서류 비치**: 기능에 대해 더 자세히 알아보세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/)
 - **다운로드**: 최신 버전을 받으세요 [Java용 Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/)
 - **구입**: 구매 옵션을 살펴보세요 [Aspose 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

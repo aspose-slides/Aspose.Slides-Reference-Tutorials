@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट फ़्रेम में कॉलम कैसे जोड़ें
 ## परिचय
 PowerPoint में किसी आकृति के भीतर कॉलम में सामग्री को व्यवस्थित करने से आपकी प्रस्तुतियाँ काफ़ी हद तक बेहतर हो सकती हैं। यह ट्यूटोरियल आपको Aspose.Slides for .NET का उपयोग करके टेक्स्ट फ़्रेम में कॉलम जोड़ने के बारे में मार्गदर्शन करेगा, जिससे सौंदर्य और वर्कफ़्लो दक्षता दोनों में सुधार होगा।
@@ -130,11 +125,3 @@ pres.Save(outPptxFileName, Aspose.Slides.Export.SaveFormat.Pptx);
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/net/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

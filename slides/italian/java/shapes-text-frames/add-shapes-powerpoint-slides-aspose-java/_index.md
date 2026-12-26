@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e aggiungere una forma a una diapositiva utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -30,7 +25,6 @@ Per seguire questo tutorial, avrai bisogno di:
 ### Librerie e dipendenze richieste
 - **Aspose.Slides per Java** versione della libreria 25.4 o successiva.
   
-
 ### Requisiti di configurazione dell'ambiente
 - JDK 16 installato sul tuo computer.
 
@@ -162,11 +156,3 @@ A5: Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/sli
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai gli strumenti e le conoscenze, è il momento di creare le tue presentazioni dinamiche con Aspose.Slides per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

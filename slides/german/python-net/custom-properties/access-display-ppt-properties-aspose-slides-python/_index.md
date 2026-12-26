@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So greifen Sie mit Aspose.Slides in Python auf PowerPoint-Dokumenteigenschaften zu und zeigen sie an
 
 ## Einführung
@@ -163,11 +158,3 @@ Erwägen Sie als nächste Schritte, weitere Funktionen von Aspose.Slides zu erku
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion auf [Asposes Release-Seite](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz [Hier](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Hilfe erhalten Sie auf der [Aspose-Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

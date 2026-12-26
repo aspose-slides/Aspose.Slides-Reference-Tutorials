@@ -44,11 +44,6 @@ url: /id/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Clustered Column Chart di Java dengan Aspose.Slides
 
 ## Cara Membuat Chart di Java: Pendahuluan
@@ -257,12 +252,3 @@ A: Muat kembali presentasi dengan `new Presentation("file.pptx")`, modifikasi da
 - [Cara membuat stacked column chart di Java dengan Aspose.Slides – Panduan Komprehensif](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Cara Membuat Chart di Java dengan Aspose.Slides – Menguasai Pembuatan dan Validasi Chart](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Buat & Format Chart di Java Menggunakan Aspose.Slides: Panduan Komprehensif](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

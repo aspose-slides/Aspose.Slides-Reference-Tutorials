@@ -7,12 +7,6 @@ weight: 17
 url: /net/shape-geometry-and-positioning-in-slides/using-shapeutil-geometry-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Geometry Shapes with ShapeUtil - Aspose.Slides .NET
 
 ## Introduction
@@ -96,11 +90,3 @@ Yes, you can find the free trial [here](https://releases.aspose.com/).
 Visit the community support forum [here](https://forum.aspose.com/c/slides/11).
 ### Can I purchase a temporary license for Aspose.Slides for .NET?
 Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

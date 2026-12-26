@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE objektumok és beágyazási oktatóanyagok az Aspose.Slides .NET-hez
 
 Sajátítsd el az összetett prezentációs komponensek használatát Aspose.Slides oktatóanyagainkkal az OLE objektumokról és a .NET-be ágyazásról. Ezek a részletes útmutatók bemutatják, hogyan szúrhatsz be, kinyerhetsz és manipulálhatsz beágyazott objektumokat, hogyan kezelheted a csatolt fájlokat, és hogyan dolgozhatsz programozottan összetett prezentációkkal. Minden oktatóanyag működő C# kódpéldákat tartalmaz, amelyek bemutatják, hogyan valósíthatsz meg gazdag PowerPoint dokumentumokat, amelyek különböző forrásokból származó beágyazott tartalmat tartalmaznak, és hogyan bővítheted a diákat interaktív elemekkel és külső alkalmazásfunkciókkal.
@@ -53,11 +48,3 @@ Tanuld meg, hogyan kinyerhetsz hamis és valódi hiperhivatkozásokat PowerPoint
 - [Aspose.Slides letöltése netre](https://releases.aspose.com/slides/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

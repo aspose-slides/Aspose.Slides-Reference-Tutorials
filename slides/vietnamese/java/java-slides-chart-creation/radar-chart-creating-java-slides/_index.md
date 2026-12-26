@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ radar trong Java Slides
-
 
 ## Giới thiệu về việc tạo biểu đồ radar trong Java Slides
 
@@ -276,11 +269,3 @@ Tham khảo "Bước 5" để tùy chỉnh nhãn trục và định dạng, bao 
 ### Làm thế nào để lưu biểu đồ sang định dạng tệp khác?
 
 Bạn có thể thay đổi định dạng đầu ra bằng cách sửa đổi phần mở rộng tệp trong `outPath` biến và sử dụng thích hợp `SaveFormat`. Ví dụ, để lưu dưới dạng PDF, hãy sử dụng `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

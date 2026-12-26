@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang Markdown trong Java Slides
-
 
 ## Giới thiệu Chuyển đổi sang Markdown trong Java Slides
 
@@ -144,11 +137,3 @@ Có, Aspose.Slides for Java được thiết kế cho cả chuyển đổi quy m
 ### Tôi có thể tìm thêm tài liệu và nguồn tài nguyên ở đâu?
 
 Bạn có thể tham khảo tài liệu Aspose.Slides cho Java tại [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) để biết thông tin chi tiết và ví dụ bổ sung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

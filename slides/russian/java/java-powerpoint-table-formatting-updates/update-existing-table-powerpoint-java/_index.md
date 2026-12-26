@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление существующей таблицы в PowerPoint с помощью Java
 
 ## Введение
@@ -100,11 +94,3 @@ if (pres != null) pres.dispose();
 Да, Aspose.Slides поддерживает несколько языков программирования, включая .NET, Python и C++.
 ### Как получить временную лицензию для Aspose.Slides?
 Вы можете получить временную лицензию в [Страница покупки Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

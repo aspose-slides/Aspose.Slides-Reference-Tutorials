@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Повышение точности меток данных в диаграммах PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -162,11 +157,3 @@ Aspose предлагает интеграцию для решений обла�
 - **Бесплатная пробная версия:** [Начните с бесплатной пробной версии](https://releases.aspose.com/slides/net/)
 - **Временная лицензия:** [Подать заявку на один](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** Если у вас есть вопросы, посетите [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Làm chủ Aspose.Slides .NET: Truy xuất và quản lý dữ liệu định dạng khung văn bản hiệu quả trong PowerPoint\n\n## Giới thiệu\nBạn có muốn tự động trích xuất và quản lý các thuộc tính khung văn bản trong các slide PowerPoint của mình không? **Aspose.Slides cho .NET** làm cho nhiệm vụ này trở nên đơn giản. Trong hướng dẫn này
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

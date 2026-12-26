@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi từng Slide trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi từng Slide trong Java Slides
 
@@ -178,11 +171,3 @@ Có, bạn có thể sửa đổi mã để lặp qua nhiều tệp trình bày 
 ### Tôi phải xử lý định dạng bổ sung cho hình dạng và văn bản trong trang chiếu như thế nào?
 
 Bạn có thể mở rộng `CustomFormattingController` lớp để xử lý định dạng hình dạng cụ thể bằng cách triển khai `writeShapeStart` Và `writeShapeEnd` phương pháp và áp dụng logic định dạng tùy chỉnh trong đó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

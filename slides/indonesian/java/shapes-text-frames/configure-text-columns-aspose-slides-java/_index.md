@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonfigurasi Kolom Teks di Aspose.Slides untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -217,11 +212,3 @@ Setelah Anda mempelajari cara mengonfigurasi kolom teks menggunakan Aspose.Slide
 - **Uji Coba Gratis:** Mulailah dengan [Uji coba gratis Aspose](https://releases.aspose.com/slides/java/) untuk menguji fitur.
 - **Lisensi Sementara:** Dapatkan kemampuan pengujian yang diperluas melalui [lisensi sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung:** Hubungi komunitas atau dukungan Aspose di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

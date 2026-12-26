@@ -7,14 +7,7 @@ weight: 14
 url: /java/media-controls/update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Presentation Properties Using Another Presentation as a Template in Java Slides
-
 
 ## Introduction to Update Presentation Properties Using Another Presentation as a Template in Java Slides
 
@@ -130,11 +123,3 @@ Yes, you can customize the code to update specific properties based on your requ
 ### Is there any limitation on the type of presentations that can be updated?
 
 No, you can update properties for presentations in various formats, including PPTX, ODP, and PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

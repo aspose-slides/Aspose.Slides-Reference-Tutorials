@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ प्रेजेंटेशन प्रबंधन में महारत हासिल करना: PowerPoint फ़ाइलों से छवियों को सहेजना और निकालना
 
 ## परिचय
@@ -168,11 +163,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - **सहायता**अतिरिक्त सहायता के लिए, संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides के साथ अपनी यात्रा शुरू करें और अपनी प्रस्तुतियों के प्रबंधन में क्रांतिकारी बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

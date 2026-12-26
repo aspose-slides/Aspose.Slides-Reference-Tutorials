@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกข้อความดิบจาก PowerPoint โดยใช้ Aspose.Slides .NET - คู่มือที่ครอบคลุม
 
 ### การแนะนำ
@@ -150,11 +145,3 @@ using Aspose.Slides;
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณผสานการแยกข้อความเข้ากับแอปพลิเคชัน .NET ของคุณได้อย่างราบรื่นโดยใช้ Aspose.Slides ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint に矢印線を追加する
 
 ## 導入
@@ -170,11 +165,3 @@ Aspose.Slides for Pythonを使って、PowerPointスライドに矢印型の線�
 - [無料トライアル](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンス情報](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

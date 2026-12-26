@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come identificare e accedere ai layout SmartArt in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -176,11 +171,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Slides, ti consigliamo di
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per approfondire la tua conoscenza e migliorare l'implementazione di Aspose.Slides per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

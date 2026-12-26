@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 JavaScript 하이퍼링크 없이 PowerPoint 프레젠테이션을 저장하는 방법
 
 ## 소개
@@ -146,11 +141,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions()
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 솔루션을 구현하면 Aspose.Slides for .NET의 강력한 기능을 활용하면서 PowerPoint 프레젠테이션의 보안을 강화할 수 있습니다. 지금 바로 체험해 보시고 Aspose.Slides의 다양한 기능을 자세히 알아보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

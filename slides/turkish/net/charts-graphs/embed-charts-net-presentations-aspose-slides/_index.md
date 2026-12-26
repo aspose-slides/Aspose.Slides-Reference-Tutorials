@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Etkili Veri Görselleştirmesi için Aspose.Slides Kullanarak .NET Sunumlarına Grafikler Nasıl Gömülür
 
 ## giriiş
@@ -99,11 +94,3 @@ Sununuza bir grafik oluşturma ve ekleme adımlarını inceleyelim.
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ czcionki używane w prezentacji za pomocą Java
 
 ## Wstęp
@@ -79,11 +73,3 @@ Tak, możesz określić czcionki na różnych poziomach, w tym na poziomie slajd
 Aspose.Slides nie nakłada ścisłych ograniczeń na liczbę niestandardowych czcionek. Należy jednak wziąć pod uwagę wpływ na wydajność.
 ### Czy mogę dynamicznie ładować czcionki w czasie wykonywania, bez osadzania ich w aplikacji?
 Tak, możesz ładować czcionki z zewnętrznych źródeł lub pamięci, jak pokazano w tym samouczku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

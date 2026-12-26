@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java के साथ पैराग्राफ में एनिमेशन प्रभाव जोड़ें
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Slides एनिमेशन की एक विस्तृत श्�
 हां, Aspose.Slides को PowerPoint के विभिन्न संस्करणों में बनाए गए प्रस्तुतियों के साथ काम करने के लिए डिज़ाइन किया गया है।
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 आप यहां जा सकते हैं [सहयता मंच](https://forum.aspose.com/c/slides/11) Aspose.Slides समुदाय और सहायता टीम से सहायता के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε και να εμφανίσετε σχόλια σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -80,11 +75,3 @@ with slides.Presentation() as presentation:
 # Προσθήκη συντάκτη σχολίου
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

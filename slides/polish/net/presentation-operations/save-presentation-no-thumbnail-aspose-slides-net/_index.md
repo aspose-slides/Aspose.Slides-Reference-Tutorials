@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisać prezentację bez generowania nowej miniatury za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -155,11 +150,3 @@ W celu uzyskania dalszych informacji i wsparcia:
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Eksplorując te zasoby, możesz pogłębić swoje zrozumienie i wykorzystać Aspose.Slides w pełni. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

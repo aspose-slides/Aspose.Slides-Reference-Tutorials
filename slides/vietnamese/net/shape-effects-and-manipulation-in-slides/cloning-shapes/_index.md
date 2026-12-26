@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép hình dạng trong slide thuyết trình với Aspose.Slides
-
 
 ## Giới thiệu
 
@@ -105,11 +98,3 @@ Các hình dạng được sao chép vẫn giữ nguyên các tương tác và s
 ## Phần kết luận
 
 Mở khóa sức mạnh của việc sao chép hình dạng trong slide thuyết trình với Aspose.Slides mở ra một thế giới khả năng sáng tạo cho cả người sáng tạo nội dung và nhà phát triển. Hướng dẫn này đã hướng dẫn bạn qua quy trình, từ cài đặt đến tùy chỉnh nâng cao, cung cấp cho bạn các công cụ bạn cần để làm cho bài thuyết trình của mình nổi bật. Với Aspose.Slides, bạn có thể sắp xếp hợp lý quy trình làm việc của mình và biến tầm nhìn thuyết trình của bạn thành hiện thực một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

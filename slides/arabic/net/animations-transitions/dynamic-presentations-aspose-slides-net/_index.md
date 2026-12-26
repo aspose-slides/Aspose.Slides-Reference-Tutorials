@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان العروض التقديمية الديناميكية باستخدام Aspose.Slides .NET: أتمتة إنشاء الشرائح
 ## مقدمة
 هل تواجه صعوبة في إنشاء شرائح PowerPoint متعددة يدويًا؟ **Aspose.Slides لـ .NET** يقدم حلاً فعالاً لأتمتة هذه المهمة بكفاءة. سيرشدك هذا البرنامج التعليمي خلال إعداد Aspose.Slides في بيئة .NET وإضافة الشرائح ديناميكيًا باستخدام C#. سواء كنت مطورًا خبيرًا أو جديدًا في .NET، فإن هذه المهارات ستعزز إنتاجيتك بشكل كبير.
@@ -165,11 +160,3 @@ pres.Save(dataDir + "\EmptySlide_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx
 - **شراء**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides مجانًا](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

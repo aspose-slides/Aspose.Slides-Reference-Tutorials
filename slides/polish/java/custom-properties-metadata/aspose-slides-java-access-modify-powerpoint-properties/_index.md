@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp i modyfikacja niestandardowych właściwości programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -175,11 +170,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Dokumentacja**: [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Zakup**:Kup licencję na [Zakup Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

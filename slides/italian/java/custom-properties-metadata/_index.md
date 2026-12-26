@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulle proprietà personalizzate e sui metadati di PowerPoint per Aspose.Slides Java
 
 nostri tutorial sulle proprietà personalizzate illustrano come gestire i metadati dei documenti utilizzando Aspose.Slides in Java. Queste guide pratiche mostrano come leggere e scrivere proprietà di documenti integrate, creare campi di metadati personalizzati, implementare sistemi di categorizzazione e sfruttare i metadati per la gestione dei documenti. Ogni tutorial include esempi di codice Java funzionante per scenari comuni di metadati, aiutandoti a creare applicazioni che gestiscono informazioni di presentazione complete per una migliore organizzazione e ricercabilità.
@@ -53,11 +48,3 @@ Scopri come aggiornare e leggere in modo efficiente i metadati delle presentazio
 - [Scarica Aspose.Slides per Java](https://releases.aspose.com/slides/java/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

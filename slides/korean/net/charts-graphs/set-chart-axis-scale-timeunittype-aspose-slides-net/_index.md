@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 TimeUnitType을 사용하여 시간 기반 데이터 시각화를 위한 차트 축 배율을 설정하는 방법
 
 ## 소개
@@ -154,11 +149,3 @@ Aspose.Slides for .NET에서 TimeUnitType을 사용하여 차트 축 눈금을 �
 - **무료 체험:** [임시 면허](https://purchase.aspose.com/temporary-license/) 
 
 이제 Aspose.Slides for .NET에서 TimeUnitType을 사용하여 차트 축 크기를 설정하는 방법을 확실히 이해했으니, 이 지식을 프로젝트에 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

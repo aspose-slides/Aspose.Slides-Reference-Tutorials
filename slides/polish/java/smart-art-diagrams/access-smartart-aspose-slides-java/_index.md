@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak uzyskać dostęp i manipulować kształtami SmartArt w prezentacji przy użyciu Aspose.Slides dla Java
 ## Wstęp
 Czy chcesz manipulować i uzyskiwać dostęp do kształtów SmartArt w prezentacjach PowerPoint programowo, używając Javy? Przy użyciu odpowiednich narzędzi możesz łatwo identyfikować i wchodzić w interakcje z tymi elementami graficznymi, zwiększając zarówno funkcjonalność, jak i atrakcyjność estetyczną slajdów. Ten przewodnik pokaże, jak wykorzystać Aspose.Slides dla Javy, aby skutecznie wykonać to zadanie.
@@ -140,11 +135,3 @@ Kolejne kroki mogą obejmować eksplorację większej liczby funkcji oferowanych
 - **Bezpłatna wersja próbna:** https://releases.aspose.com/slides/java/
 - **Licencja tymczasowa:** https://purchase.aspose.com/temporary-license/
 - **Wsparcie:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

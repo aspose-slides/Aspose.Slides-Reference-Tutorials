@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить диапазон данных диаграммы в Aspose.Slides для .NET
-
 
 Хотите извлечь диапазон данных из диаграммы в презентации PowerPoint с помощью Aspose.Slides для .NET? Вы попали по адресу. В этом пошаговом руководстве мы проведем вас через процесс получения диапазона данных диаграммы из вашей презентации. Aspose.Slides для .NET — это мощная библиотека, которая позволяет вам программно работать с документами PowerPoint, и получение диапазона данных диаграммы — это лишь одна из многих задач, которые она может вам помочь выполнить.
 
@@ -101,11 +94,3 @@ Aspose.Slides for .NET предназначен для работы с разл�
 
 ### Какие варианты поддержки доступны пользователям Aspose.Slides для .NET?
 Вы можете получить поддержку и помощь от сообщества Aspose на их сайте [форум поддержки](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

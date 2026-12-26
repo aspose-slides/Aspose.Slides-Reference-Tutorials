@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻燈片縮圖生成
-
 
 ## 介紹：
 
@@ -45,11 +38,3 @@
 使用 Aspose.Slides for .NET 從包含註解的投影片產生縮圖。逐步學習如何提取筆記、建立縮圖以及增強 PowerPoint 操作。 
 ### [產生自訂尺寸的縮圖](./generate-thumbnail-with-custom-dimensions/)
 了解如何使用 Aspose.Slides for .NET 在投影片中產生自訂大小的縮圖。帶有原始程式碼的分步指南。透過引人入勝的視覺效果增強您的簡報效果。 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar SVG ao PPTX em Java usando Aspose.Slides: guia passo a passo
 
 No cenário digital atual, criar apresentações visualmente atraentes é crucial. Incorporar Scalable Vector Graphics (SVG) em arquivos do PowerPoint pode aprimorar significativamente seus slides. Este tutorial guiará você na adição de imagens SVG a arquivos PPTX usando o Aspose.Slides para Java, uma biblioteca poderosa que simplifica o gerenciamento de apresentações em aplicativos Java.
@@ -180,11 +175,3 @@ Seguindo este guia, você aprendeu a integrar imagens SVG perfeitamente às suas
 - "Adicionar SVG ao PPTX"
 - Integração Java Aspose.Slides
 - "Incorporando SVG no PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

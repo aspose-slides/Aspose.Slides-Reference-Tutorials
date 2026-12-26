@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中從軸取得值和單位比例
-
 
 ## Java 投影片中從軸取得值和單位比例的介紹
 
@@ -130,11 +123,3 @@ Aspose.Slides for Java 定期更新以支援最新的 Java 版本，確保與最
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多資源和文件？
 
 您可以在 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/) 網站。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

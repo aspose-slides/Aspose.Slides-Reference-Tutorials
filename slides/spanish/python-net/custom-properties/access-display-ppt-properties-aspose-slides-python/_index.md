@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo acceder y mostrar las propiedades de un documento de PowerPoint usando Aspose.Slides en Python
 
 ## Introducción
@@ -163,11 +158,3 @@ Como próximos pasos, considere explorar más características de Aspose.Slides 
 - **Prueba gratuita**:Comienza con una prueba gratuita en [Página de lanzamiento de Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**:Obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**:Para obtener ayuda, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

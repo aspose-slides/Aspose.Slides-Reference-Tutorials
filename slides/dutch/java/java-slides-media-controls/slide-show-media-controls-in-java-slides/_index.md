@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diavoorstelling Mediabedieningen in Java Slides
-
 
 ## Inleiding tot diavoorstellingmediabedieningen in Java Slides
 
@@ -116,11 +109,3 @@ Om een video automatisch te laten afspelen wanneer er een dia verschijnt, kunt u
 ### Is er een manier om ondertitels of bijschriften toe te voegen aan video's in Java Slides?
 
 Ja, je kunt ondertitels of bijschriften toevoegen aan video's in Java Slides door tekstkaders of vormen toe te voegen aan de dia met de video. Je kunt de tekst vervolgens synchroniseren met de videoweergave met behulp van timinginstellingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

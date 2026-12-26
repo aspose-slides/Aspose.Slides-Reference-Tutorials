@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Lägga till inbäddade videor i .NET-presentationer
 
 ## Introduktion
@@ -83,11 +77,3 @@ Absolut! Justera parametrarna i `AddVideoFrame(x, y, width, height, video)` efte
 Antalet inbäddade videor begränsas vanligtvis av kapaciteten hos din presentationsprogramvara.
 ### Hur kan jag söka ytterligare hjälp eller dela med mig av mina erfarenheter?
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och diskussioner i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

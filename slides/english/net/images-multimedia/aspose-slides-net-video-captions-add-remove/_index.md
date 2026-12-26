@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Add and Remove Video Captions in Aspose.Slides .NET: A Comprehensive Guide
 
 In today's digital era, capturing your audience’s attention during presentations is more important than ever. Adding captions to videos in slides can significantly enhance engagement and accessibility. Whether you're a developer or presentation designer, mastering video caption management with Aspose.Slides for .NET is essential.
@@ -197,11 +192,3 @@ A5: While Aspose.Slides handles large files efficiently, consider optimizing med
 - **Purchase License**: [Buy Now](https://purchase.aspose.com/buy)
 - **Free Trial**: [Start Free Trial](https://releases.aspose.com/slides/net/)
 - **Temporary License**: [Get Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

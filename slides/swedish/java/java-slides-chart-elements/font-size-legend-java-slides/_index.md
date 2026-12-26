@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teckenstorleksförklaring i Java-presentationer
-
 
 ## Introduktion till teckenstorleksförklaring i Java-presentationer
 
@@ -143,11 +136,3 @@ Här inaktiverar vi automatisk axelskalning och anger minimi- och maximivärden 
 ### Var kan jag hitta mer information och dokumentation för Aspose.Slides?
 
 Du hittar omfattande dokumentation och API-referenser för Aspose.Slides för Java på Asposes dokumentationswebbplats. Besök [här](https://reference.aspose.com/slides/java/) för detaljerad information om hur man använder biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

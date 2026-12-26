@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रारूप गणना लोड करें
-
 
 ## जावा स्लाइड्स में प्रेजेंटेशन फ़ॉर्मेट लोड करने का परिचय
 
@@ -76,12 +69,3 @@ boolean isOldFormat = PresentationFactory.getInstance().getPresentationInfo(data
 ### क्या Aspose.Slides for Java व्यावसायिक परियोजनाओं के लिए उपयुक्त है?
 
 हां, Aspose.Slides for Java व्यावसायिक परियोजनाओं के लिए उपयुक्त है। यह जावा अनुप्रयोगों में पावरपॉइंट प्रस्तुतियों के साथ काम करने के लिए सुविधाओं का एक मजबूत सेट प्रदान करता है और वाणिज्यिक और उद्यम दोनों वातावरणों में व्यापक रूप से उपयोग किया जाता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

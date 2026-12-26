@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογές μετατροπής χωρίς XPS σε διαφάνειες Java
-
 
 ## Εισαγωγή Μετατροπή PowerPoint σε XPS χωρίς επιλογές XPS στο Aspose.Slides για Java
 
@@ -101,11 +94,3 @@ finally
 ### Πώς μπορώ να χειριστώ εξαιρέσεις κατά τη διάρκεια της διαδικασίας μετατροπής;
 
 Μπορείτε να εφαρμόσετε χειρισμό εξαιρέσεων για να χειριστείτε ομαλά τυχόν σφάλματα που ενδέχεται να προκύψουν κατά τη διαδικασία μετατροπής. Όπως φαίνεται στον κώδικα, ένα `try` και `finally` Τα μπλοκ χρησιμοποιούνται για να διασφαλιστεί η σωστή διάθεση των πόρων, ακόμη και αν προκύψει κάποια εξαίρεση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

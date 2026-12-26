@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro komentáře a poznámky v PowerPointu pro Aspose.Slides v Pythonu
 
 Naše tutoriály o komentářích a poznámkách vám ukážou, jak implementovat funkce pro spolupráci v dokumentech PowerPoint pomocí Aspose.Slides pro Python. Tyto podrobné návody pokrývají vytváření a formátování poznámek řečníka, správu komentářů k recenzím, řízení viditelnosti poznámek a komentářů a programovou práci s nástroji pro spolupráci. Každý tutoriál obsahuje praktické příklady kódu v Pythonu, které demonstrují, jak vylepšit vaše prezentace pomocí vysvětlujících poznámek a mechanismů zpětné vazby na podporu týmové spolupráce.
@@ -44,11 +39,3 @@ Naučte se, jak efektivně spravovat hierarchie komentářů v prezentacích Pow
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

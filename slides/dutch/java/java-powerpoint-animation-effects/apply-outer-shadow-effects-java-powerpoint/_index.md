@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buitenschaduweffecten toepassen in Java PowerPoint
 
 ## Invoering
@@ -122,11 +116,3 @@ Ja, u kunt Aspose.Slides voor Java gebruiken met elke Java IDE zoals IntelliJ ID
 U kunt een tijdelijke vergunning krijgen bij de [Aspose-website](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.Slides vinden?
 Meer voorbeelden en gedetailleerde documentatie vindt u op de [Aspose.Slides documentatiepagina](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

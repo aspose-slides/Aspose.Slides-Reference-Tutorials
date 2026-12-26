@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용한 비디오 프레임 삽입 튜토리얼
 
 ## 소개
@@ -83,11 +77,3 @@ Aspose.Slides는 최신 .NET 프레임워크와의 호환성을 유지하기 위
 네, 슬라이드에 추가 비디오 프레임을 추가하여 여러 개의 비디오를 삽입할 수 있습니다.
 ### Aspose.Slides 관련 질의에 대한 지원은 어디에서 찾을 수 있나요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 지원과 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

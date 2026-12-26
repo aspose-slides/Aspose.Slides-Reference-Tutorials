@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在演示文稿幻灯片中添加纯线
 
 ## 介绍
@@ -75,11 +69,3 @@ pres.Save(dataDir + "LineShape1_out.pptx", SaveFormat.Pptx);
 答：参观 [这里](https://purchase.aspose.com/temporary-license/) 申请临时执照。
 ### 问：遇到问题了吗？我在哪里可以获得支持？
 答：寻求帮助 [Aspose.Slides 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

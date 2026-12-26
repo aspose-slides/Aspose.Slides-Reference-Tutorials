@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PPTX のコメント階層をマスターする
 
 ## 導入
@@ -233,11 +228,3 @@ Aspose.Slides for Python をワークフローに統合することで、PowerPo
 - **一時ライセンス:** [臨時免許証を取得する](https://purchase.aspose.com/temporary-license/)
 
 このガイドを読めば、Aspose.Slides for Python を使った PowerPoint でのコメント管理をマスターできます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

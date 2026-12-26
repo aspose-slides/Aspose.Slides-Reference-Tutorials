@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animate Shapes in Presentations Using Aspose.Slides & Python: A Step-by-Step Guide
 
 ## Introduction
@@ -189,11 +184,3 @@ To further explore the capabilities of Aspose.Slides for Python, consider experi
    It offers extensive features for creating and animating slides programmatically.
 5. **Where can I find more resources on Aspose.Slides for Python?**  
    Visit the [Aspose documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

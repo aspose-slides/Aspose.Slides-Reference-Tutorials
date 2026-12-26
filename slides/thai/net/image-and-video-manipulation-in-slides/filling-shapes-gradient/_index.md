@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการไล่ระดับสีอันน่าทึ่งใน PowerPoint ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -81,11 +75,3 @@ A: ใช่ คุณสามารถเข้าถึงการทดล�
 ก. ขอความช่วยเหลือและมีส่วนร่วมกับชุมชน [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
 ### ถาม: ฉันสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ .NET ได้หรือไม่
 A: แน่นอน คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

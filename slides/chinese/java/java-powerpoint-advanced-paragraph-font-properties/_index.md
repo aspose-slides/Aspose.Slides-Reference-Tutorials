@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 高级段落和字体属性
 
 ## 介绍
@@ -43,11 +37,3 @@
 通过本教程，学习如何使用 Aspose.Slides for Java 获取 PowerPoint 中的矩形区域。非常适合 Java 开发人员。
 ### [在 Java PowerPoint 中使用后备字体进行渲染](./render-with-fallback-font-java-powerpoint/)
 了解如何使用 Aspose.Slides 在 Java PowerPoint 演示文稿中使用后备字体渲染文本。按照本分步指南操作，即可无缝实现。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

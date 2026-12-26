@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Memformat Bentuk Persegi Panjang di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -202,11 +197,3 @@ A: Pastikan jalur direktori valid dan dapat ditulis. Gunakan `createDirectoryIfN
 
 **T: Apakah ada batasan saat menggunakan Aspose.Slides untuk Java?**
 A: Pustaka ini kaya fitur, tetapi selalu periksa dokumentasi terbaru untuk mengetahui kendala penggunaan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

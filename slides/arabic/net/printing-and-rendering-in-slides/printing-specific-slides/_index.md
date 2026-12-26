@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة شرائح العرض التقديمي باستخدام Aspose.Slides في .NET
 
 ## مقدمة
@@ -67,11 +61,3 @@ presentation.Print(printerSettings, "Please set your printer name here");
 ج: بالتأكيد! يمكنك تنزيل نسخة تجريبية مجانية. [هنا](https://releases.aspose.com/).
 ### س: كيف يمكنني شراء Aspose.Slides لـ .NET؟
 أ: يمكنك شراء المكتبة [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

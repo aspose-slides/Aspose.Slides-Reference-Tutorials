@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握幻灯片布局：开发人员完整指南
 
 ## 介绍
@@ -232,11 +227,3 @@ A2：常见问题包括母版幻灯片中缺少布局类型以及演示文稿对
 
 **Q3：如何处理演示文稿各个部分的不同幻灯片布局？**
 A3：使用 Aspose.Slides 根据部分要求以编程方式选择和应用适当的布局类型，确保演示文稿的格式一致。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

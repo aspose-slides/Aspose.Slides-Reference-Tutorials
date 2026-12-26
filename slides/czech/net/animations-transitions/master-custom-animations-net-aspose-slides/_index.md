@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vlastních animačních efektů v prezentacích s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ tomto tutoriálu jste se naučili, jak implementovat různé vlastní animační
 - [Stáhnout](https://releases.aspose.com/slides/net/)
 - [Nákup](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'alignement des formes dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -236,11 +231,3 @@ R : C'est une bibliothèque qui vous permet d'automatiser la création, l'éditi
 
 **Q3 : Existe-t-il une version gratuite disponible ?**
 R : Aspose.Slides propose une licence d'essai gratuite pour explorer ses fonctionnalités. Pour une utilisation à long terme, l'achat d'une licence est recommandé.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

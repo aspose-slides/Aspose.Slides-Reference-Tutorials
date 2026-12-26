@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointでフォントフォルダーを取得する
 
 ## 導入
@@ -54,11 +48,3 @@ Javaを使用してPowerPointプレゼンテーションのフォントフォル
 Aspose.Slidesフォーラムをご覧ください [ここ](https://forum.aspose.com/c/slides/11) コミュニティまたは Aspose サポート チームからサポートを受けることができます。
 ### Aspose.Slides for Java はどこで購入できますか?
 Aspose.Slides for Javaはウェブサイトから購入できます。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

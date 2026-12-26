@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan & Memformat Bingkai Gambar di PowerPoint Menggunakan Pustaka Python Aspose.Slides
 
 ## Perkenalan
@@ -196,11 +191,3 @@ Selamat karena telah menguasai seni menambahkan dan memformat bingkai foto di Po
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/python-net/).
 - **Pembelian**: Pertimbangkan untuk membeli lisensi untuk penggunaan yang diperpanjang di [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis & Lisensi Sementara**: Uji coba Aspose.Slides dengan uji coba gratis atau lisensi sementara.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

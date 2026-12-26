@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.Slides를 사용하여 PowerPoint 슬라이드 썸네일을 추출하는 방법
 
 ## 소개
@@ -168,11 +163,3 @@ A4: Aspose.Slides는 주로 PPTX와 같은 슬라이드 형식과 호환됩니�
 
 **Q5: 만약 내가 다음과 같은 상황에 처하면 어떻게 되나요? `MemoryLeakException` 대용량 파일을 처리할 때는?**
 A5: 모든 리소스를 적절하게 처리하고 JVM에 할당된 힙 크기를 늘리는 것을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

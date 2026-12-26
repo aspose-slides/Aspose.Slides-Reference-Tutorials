@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sull'aggiunta di cornici per immagini con Aspose.Slides .NET
 
 ## Introduzione
@@ -72,11 +66,3 @@ Sì, puoi ottenere un [prova gratuita](https://releases.aspose.com/) per valutar
 Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per cercare assistenza dalla comunità e dagli esperti di Aspose.
 ### Dove posso acquistare Aspose.Slides per .NET?
 Puoi acquistare Aspose.Slides per .NET da [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

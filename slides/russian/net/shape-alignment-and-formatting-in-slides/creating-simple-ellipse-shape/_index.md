@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Легкое создание эллиптической формы с помощью Aspose.Slides .NET
 
 ## Введение
@@ -73,11 +67,3 @@ pres.Save(dataDir + "EllipseShp1_out.pptx", SaveFormat.Pptx);
 Следуйте за [временная ссылка на лицензию](https://purchase.aspose.com/temporary-license/) запросить временную лицензию для целей тестирования.
 ### Нужна помощь или у вас есть конкретные вопросы?
 Посетите [Форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11) получить помощь от сообщества и экспертов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

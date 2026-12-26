@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la durée des fondus audio dans PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -178,11 +173,3 @@ A : Aspose.Slides vous permet de définir les propriétés de volume sur `IAudio
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En utilisant Aspose.Slides pour Java, vous pouvez créer des présentations dynamiques et attrayantes avec des transitions audio de qualité professionnelle. Explorez les fonctionnalités de la bibliothèque pour exploiter tout son potentiel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

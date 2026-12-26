@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-zelfstudies over aangepaste eigenschappen en metagegevens voor Aspose.Slides .NET
 
 Onze tutorials over aangepaste eigenschappen laten zien hoe u documentmetadata beheert met Aspose.Slides in .NET. Deze praktische handleidingen laten u zien hoe u ingebouwde documenteigenschappen leest en schrijft, aangepaste metadatavelden maakt, categorisatiesystemen implementeert en metadata gebruikt voor documentbeheer. Elke tutorial bevat werkende C#-codevoorbeelden voor veelvoorkomende metadatascenario's, waarmee u applicaties kunt bouwen die uitgebreide presentatie-informatie beheren voor een betere organisatie en doorzoekbaarheid.
@@ -59,11 +54,3 @@ Leer hoe u PowerPoint-presentatie-eigenschappen zoals auteur en titel programmat
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

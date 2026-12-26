@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint में फ़ॉन्ट प्रबंधन में महारत हासिल करें
 
 सुसंगत और पेशेवर दिखने वाली प्रस्तुतियाँ बनाते समय फ़ॉन्ट्स को प्रभावी ढंग से प्रबंधित करना महत्वपूर्ण है, खासकर यदि आप चाहते हैं कि आपके दस्तावेज़ विभिन्न प्लेटफ़ॉर्म और डिवाइस पर एक समान दिखें। यह ट्यूटोरियल जावा के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुति में फ़ॉन्ट्स को लोड, प्रदर्शित और एम्बेड करने के तरीके पर एक व्यापक मार्गदर्शिका प्रदान करता है।
@@ -180,11 +175,3 @@ public class AddEmbeddedFonts {
    - फ़ाइल का आकार बढ़ सकता है, इसलिए केवल आवश्यक अक्षर और फ़ॉन्ट ही एम्बेड करें।
 5. **क्या एकाधिक प्रस्तुतियों में फ़ॉन्ट प्रबंधन को स्वचालित करना संभव है?**
    - हां, इस कोड को बैच प्रोसेसिंग स्क्रिप्ट या अनुप्रयोगों में एकीकृत करके।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

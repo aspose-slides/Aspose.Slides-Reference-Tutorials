@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buitenschaduw toepassen in PowerPoint met Java
 
 ## Invoering
@@ -129,11 +123,3 @@ Ja, u kunt effecten niet alleen op vormen toepassen, maar ook op afzonderlijke t
 
 ### Waar kan ik meer bronnen en ondersteuning voor Aspose.Slides vinden?
 U kunt verwijzen naar de [documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde API-referenties en verken de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en discussies vanuit de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 和 Python 从 PowerPoint 中提取图表数据
 
 ## 介绍
@@ -184,11 +179,3 @@ data += "得出结论。"
 本指南将帮助您充分利用 Aspose.Slides for Python 的强大功能，高效地管理和提取图表数据。祝您编程愉快！
 
 数据+=“内容已优化。”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

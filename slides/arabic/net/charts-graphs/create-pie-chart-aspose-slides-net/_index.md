@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط دائري وإضافته إلى عرض تقديمي باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 غالبًا ما يتطلب إنشاء عروض تقديمية جذابة أكثر من مجرد نص؛ فالعناصر المرئية، مثل المخططات البيانية، يمكن أن تُعزز بشكل كبير تأثير سرد بياناتك. إذا كنت ترغب في إضافة مخططات دائرية ديناميكية إلى عروض PowerPoint التقديمية برمجيًا، **Aspose.Slides لـ .NET** أداة فعّالة تُسهّل هذه المهمة وتُحسّنها. سيرشدك هذا البرنامج التعليمي إلى كيفية إضافة مخطط دائري إلى شريحة عرض تقديمي وتهيئته باستخدام مصادر بيانات خارجية.
@@ -130,11 +125,3 @@ license.SetLicense("path/to/your/license.lic");
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 ابدأ بدمج Aspose.Slides في مشاريعك اليوم لتحسين عروض PowerPoint وأتمتتها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

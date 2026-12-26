@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uitrekverschuiving naar links toevoegen in PowerPoint met Aspose.Slide
 
 ## Invoering
@@ -93,11 +87,3 @@ A: Aspose.Slides wordt regelmatig bijgewerkt om compatibiliteit met de nieuwste 
 A: Ontdek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide voorbeelden en begeleiding.
 ### V: Kan ik meerdere rek-offsets op één vorm toepassen?
 A: Ja, u kunt meerdere stretch-offsets combineren om complexe en aangepaste visuele effecten te creëren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

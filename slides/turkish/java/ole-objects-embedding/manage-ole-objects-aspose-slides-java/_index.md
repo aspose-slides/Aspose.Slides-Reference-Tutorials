@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanılarak PowerPoint Sunumlarında OLE Nesnelerinin Etkin Yönetimi
 ## giriiş
 PowerPoint sunumlarınızdaki gömülü ikili nesnelerle mi mücadele ediyorsunuz? Nesne Bağlama ve Gömme (OLE) nesnelerini işlemek karmaşık olabilir, ancak bu eğitim süreci basitleştirir. Sunumları yüklemek, gömülü ikili dosyaları silmek ve OLE nesne çerçevelerini etkili bir şekilde saymak için Aspose.Slides for Java'yı kullanma konusunda size rehberlik edeceğiz.
@@ -155,11 +150,3 @@ Aspose.Slides for Java kullanarak gömülü ikili dosyaları yönetme ve OLE nes
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/java/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
 - **Destek**: https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

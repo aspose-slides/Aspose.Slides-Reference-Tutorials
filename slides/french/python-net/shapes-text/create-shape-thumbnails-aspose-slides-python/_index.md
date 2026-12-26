@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des miniatures de formes avec Aspose.Slides pour Python
 
 ## Comment créer une miniature de forme avec Aspose.Slides pour Python
@@ -163,11 +158,3 @@ Prêt à créer vos propres miniatures de formes ? Essayez cette solution et d�
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Slides pour Python et bénéficiez de nouvelles efficacités dans la gestion des présentations PowerPoint !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

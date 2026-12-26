@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE objektumok módosítása PowerPointban Aspose.Slides és Java használatával
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Következő lépésként fontolja meg a különböző típusú beágyazott objek
    - Ellenőrizze, hogy minden adatfolyam megfelelően le van-e zárva, és az adatok helyesen vannak-e írva az OLE objektumba.
 4. **Vannak-e korlátozások a módosítható fájlok méretére vonatkozóan ezzel a módszerrel?**
    - Bár nincsenek szigorú korlátok, győződjön meg arról, hogy a rendszere elegendő memóriával rendelkezik a nagyméretű fájlműveletekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить комментарии к слайду
-
 
 В мире управления презентациями возможность добавлять комментарии к слайдам может стать переломным моментом. Комментарии не только улучшают совместную работу, но и помогают в понимании и пересмотре содержимого слайдов. С Aspose.Slides для .NET, мощной и универсальной библиотекой, вы можете без усилий включать комментарии в слайды презентации. В этом пошаговом руководстве мы проведем вас через процесс добавления комментариев к слайду с помощью Aspose.Slides для .NET. Независимо от того, являетесь ли вы опытным разработчиком или новичком в мире разработки .NET, этот учебник предоставит вам все необходимые знания.
 
@@ -112,11 +105,3 @@ using (Presentation pres = new Presentation())
 ### 5. Могу ли я попробовать Aspose.Slides для .NET перед покупкой?
 
 Да, вы можете изучить Aspose.Slides для .NET, используя бесплатную пробную версию. Посетите [Страница бесплатной пробной версии Aspose.Slides](https://releases.aspose.com/) для начала.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

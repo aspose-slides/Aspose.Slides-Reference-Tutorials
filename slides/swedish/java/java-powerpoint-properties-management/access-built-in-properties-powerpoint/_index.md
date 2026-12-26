@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till inbyggda egenskaper i PowerPoint
 
 ## Introduktion
@@ -109,11 +103,3 @@ Ja, förutom inbyggda egenskaper kan du även hämta och ändra anpassade egensk
 Ja, du kan hitta omfattande dokumentation och få tillgång till supportforum på [Asposes webbplats](https://reference.aspose.com/slides/java/).
 ### Finns det en testversion tillgänglig för Aspose.Slides för Java?
 Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

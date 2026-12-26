@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: ładowanie i eksportowanie prezentacji do HTML
 
 W dzisiejszej erze cyfrowej efektywne zarządzanie plikami prezentacji ma kluczowe znaczenie dla firm i osób, które polegają na dynamicznym udostępnianiu treści. Niezależnie od tego, czy aktualizujesz podręcznik szkoleniowy, czy dystrybuujesz ofertę marketingową, możliwość płynnego ładowania i eksportowania prezentacji może zaoszczędzić czas i zwiększyć produktywność. W tym samouczku przyjrzymy się, jak możesz wykorzystać Aspose.Slides for Java do konwersji istniejących plików prezentacji do HTML — wszechstronnego formatu, który otwiera nowe możliwości dystrybucji treści.
@@ -206,11 +201,3 @@ Eksportowanie zawartości prezentacji, zwłaszcza tekstu, do formatu HTML może 
 ## Rozważania dotyczące wydajności
 
 - **Zarządzanie pamięcią:** Używać `dispose()` starannie zwalniając zasoby i zapobiegając wyciekom pamięci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

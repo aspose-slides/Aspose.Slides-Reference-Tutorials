@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accedi ai nodi figlio in SmartArt utilizzando Java
 
 ## Introduzione
@@ -89,11 +83,3 @@ Aspose.Slides per Java offre una prova gratuita. Per un utilizzo continuativo, �
 La documentazione è disponibile [Qui](https://reference.aspose.com/slides/java/).
 ### Qual è il miglior IDE per sviluppare con Aspose.Slides per Java?
 IntelliJ IDEA ed Eclipse sono IDE molto diffusi che funzionano bene con Aspose.Slides per Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

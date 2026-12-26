@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 글꼴 관리 마스터하기
 
 ## 소개
@@ -183,11 +178,3 @@ A5: 글꼴에 대한 라이선스 계약을 관리하지 않습니다. 사용 �
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides Java 참조](https://reference.aspose.com/slides/java/)
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเปิดใช้งานการย้อนกลับแอนิเมชันใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## เรียนรู้ Aspose.Slides สำหรับ Python: เปิดใช้งานการย้อนกลับแอนิเมชันบนสไลด์ PowerPoint
@@ -112,11 +107,3 @@ effect.timing.rewind = True
 ```python
 # บันทึกงานนำเสนอที่แก้ไข\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java'da Ana Dosya Yönetimi ve Şekil Düzenlemesi
 
 ## giriiş
@@ -212,11 +207,3 @@ Kullanmak `File.exists()` bir dizinin var olup olmadığını kontrol etmek içi
 
 **S3: Aspose.Slides'ta bir Sunum nesnesini elden çıkarmayı unutursam ne olur?**
 Atmayı unutmak bellek sızıntılarına ve verimsiz kaynak kullanımına yol açarak uygulama performansını etkileyebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

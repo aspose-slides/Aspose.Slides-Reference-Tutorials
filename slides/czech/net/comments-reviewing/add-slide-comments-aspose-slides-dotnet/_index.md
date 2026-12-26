@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat komentáře ke snímkům v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -181,11 +176,3 @@ Prozkoumejte další zdroje, které vám pomohou zlepšit vaše znalosti Aspose.
 - **Možnosti nákupu**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**: [Vyzkoušejte zdarma](https://releases.aspose.com/slides/net/), [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**Zapojte se do komunity na [Fórech podpory Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

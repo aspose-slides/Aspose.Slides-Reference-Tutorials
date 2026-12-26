@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Transparansi Tabel di PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara menyesuaikan tingkat transparansi tabel dalam presentasi, yang dapat berguna untuk membuat slide yang menarik secara visual di mana teks atau elemen lain perlu ditampilkan melalui tabel.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-transparency" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal Aspose.Slides untuk .NET:
@@ -47,11 +36,3 @@ Aspose.Slides untuk .NET memungkinkan pengembang untuk memanipulasi presentasi P
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides untuk .NET](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

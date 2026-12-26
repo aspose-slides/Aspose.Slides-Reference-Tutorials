@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Catatan saat Mengonversi Presentasi ke HTML
-
 
 Di era digital saat ini, mengonversi presentasi ke format HTML telah menjadi kebutuhan umum. Dengan demikian, Anda dapat dengan mudah membagikan presentasi Anda di web, sehingga dapat diakses oleh audiens yang lebih luas. Aspose.Slides for .NET adalah alat canggih yang menyederhanakan proses ini. Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses mengonversi presentasi ke HTML menggunakan Aspose.Slides for .NET.
 
@@ -87,12 +80,3 @@ Untuk menggunakan Aspose.Slides for .NET di proyek Anda, Anda perlu memperoleh l
 Jika Anda mengalami masalah atau memiliki pertanyaan, Anda dapat mencari bantuan di [Forum Aspose.Slides](https://forum.aspose.com/).
 
 Dengan mengikuti langkah-langkah ini, Anda dapat dengan mudah mengonversi presentasi PowerPoint Anda ke HTML menggunakan Aspose.Slides for .NET. Nikmati berbagi presentasi Anda secara online dengan audiens yang lebih luas!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

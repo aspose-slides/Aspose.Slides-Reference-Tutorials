@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق المخططات والرسوم المتحركة في Aspose.Slides
-
 
 إنشاء عروض تقديمية جذابة باستخدام مخططات ورسوم متحركة ديناميكية يُعزز تأثير رسالتك بشكل كبير. يُمكّنك Aspose.Slides for .NET من تحقيق ذلك. في هذا البرنامج التعليمي، سنرشدك خلال عملية تحريك وتنسيق المخططات باستخدام Aspose.Slides for .NET. سنُقسّم الخطوات إلى أقسام سهلة الاستخدام لضمان استيعابك الكامل للمفهوم.
 
@@ -179,13 +172,3 @@ presentation.Save("Your Document Directory\\AnimatingSeriesElements_out.pptx", S
 ### 5. أين يمكنني الحصول على الدعم أو طرح الأسئلة حول Aspose.Slides لـ .NET؟
 
 للحصول على الدعم والاستفسارات، قم بزيارة منتدى Aspose.Slides على [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

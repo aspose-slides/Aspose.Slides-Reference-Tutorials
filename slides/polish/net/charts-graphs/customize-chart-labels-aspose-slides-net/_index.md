@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosowywanie etykiet wykresów PowerPoint za pomocą Aspose.Slides .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -170,11 +165,3 @@ Gotowy do działania? Wdróż to rozwiązanie w swoim kolejnym projekcie!
 - **Wsparcie**:Aby uzyskać dodatkową pomoc, dołącz do dyskusji w [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Rozpocznij przygodę z tworzeniem dynamicznych i atrakcyjnych wizualnie prezentacji już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

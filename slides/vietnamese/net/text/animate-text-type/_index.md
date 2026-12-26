@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm động văn bản theo chữ cái trong PowerPoint với Aspose.Slides cho .NET
 
 Aspose.Slides for .NET cung cấp khả năng mạnh mẽ để tạo hoạt ảnh nâng cao trong bản trình bày PowerPoint theo chương trình. Ví dụ này minh họa cách tạo hoạt ảnh văn bản hiển thị từng chữ cái với thời gian tùy chỉnh giữa mỗi lần xuất hiện của từng chữ cái.
@@ -19,11 +13,6 @@ Với cách tiếp cận này, bạn có thể tạo các bài thuyết trình h
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt Aspose.Slides cho .NET thông qua Trình quản lý gói NuGet:
@@ -42,11 +31,3 @@ Với cách tiếp cận này, bạn có thể tạo các bài thuyết trình h
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

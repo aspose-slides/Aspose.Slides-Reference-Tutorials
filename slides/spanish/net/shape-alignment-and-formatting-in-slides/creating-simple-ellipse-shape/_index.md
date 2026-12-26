@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cree una forma elipse fácilmente con Aspose.Slides .NET
 
 ## Introducción
@@ -73,11 +67,3 @@ Visita el [documentación](https://reference.aspose.com/slides/net/) para guías
 Sigue el [enlace de licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal para fines de prueba.
 ### ¿Necesita ayuda o tiene preguntas específicas?
 Visita el [Foro de soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11) para obtener ayuda de la comunidad y de los expertos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

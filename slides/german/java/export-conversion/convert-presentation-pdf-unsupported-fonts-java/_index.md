@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie Java-Präsentationen mit nicht unterstützten Schriftarten mit Aspose.Slides in PDF
 
 ## Einführung
@@ -165,11 +160,3 @@ Bereit zum Ausprobieren? Besuchen Sie die unten stehenden Ressourcen und beginne
 - **Kostenlose Testversion:** [Jetzt kostenlos testen](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

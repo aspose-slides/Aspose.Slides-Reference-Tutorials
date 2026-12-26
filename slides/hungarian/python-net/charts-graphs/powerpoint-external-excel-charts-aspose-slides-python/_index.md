@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint létrehozása külső Excel-diagramokkal az Aspose.Slides for Python használatával
 
 ## Hogyan integrálhatunk Excel-diagramokat PowerPoint-bemutatókba az Aspose.Slides for Python használatával?
@@ -160,11 +155,3 @@ Készen állsz egy lépéssel továbbmenni? Próbáld ki ezeket a technikákat a
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides letöltése Pythonhoz](https://releases.aspose.com/slides/python-net/)
 - [Licenc vásárlása](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับการขัดจังหวะใน Java Slides
 
 # การแนะนำการสนับสนุนการขัดจังหวะใน Java Slides ด้วย Aspose.Slides สำหรับ Java
@@ -141,11 +135,3 @@ tokenSource.interrupt();
 ### ฉันสามารถเข้าถึงทรัพยากรและเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ใด
 
 คุณสามารถค้นหาเอกสารประกอบ บทช่วยสอน และตัวอย่างที่ครอบคลุมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ [เว็บไซต์อาโพส](https://reference.aspose.com/slides/java/)นอกจากนี้ คุณยังสามารถติดต่อทีมสนับสนุน Aspose เพื่อขอความช่วยเหลือสำหรับกรณีการใช้งานเฉพาะของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

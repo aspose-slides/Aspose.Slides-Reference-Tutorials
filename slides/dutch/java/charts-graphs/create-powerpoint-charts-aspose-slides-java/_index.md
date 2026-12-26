@@ -112,10 +112,6 @@ url: /nl/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een gegroepeerde kolomgrafiek te maken in PowerPoint met Aspose.Slides voor Java
 
 Het maken van een gegroepeerde kolomgrafiek in een PowerPoint‑bestand vereiste vroeger omslachtig XML‑geklungel of een volledige Office‑installatie. Met **Aspose.Slides for Java** kun je de grafiek programmatisch genereren, de gegevens aanpassen en de visualisatie in enkele seconden exporteren. Deze tutorial leidt je door het bouwen van een presentatie, het invoegen van een gegroepeerde kolomgrafiek en het lezen van het onderliggende gegevensbereik zodat je het later kunt valideren of loggen. Voor meer achtergrond, bezoek de [Aspose website](https://releases.aspose.com/slides/java/).
@@ -285,17 +281,8 @@ Veel plezier met het maken van grafieken met Aspose.Slides voor Java!
 **Getest met:** Aspose.Slides for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
 
-
-
 ## Gerelateerde tutorials
 
 - [Beheers PowerPoint-manipulatie met Aspose.Slides Java: Uitgebreide gids voor presentatie‑operaties](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Beheers PowerPoint-dia‑automatisering met Aspose.Slides Java: Een uitgebreide gids voor batchverwerking](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Maak Sunburst‑grafieken in Java met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

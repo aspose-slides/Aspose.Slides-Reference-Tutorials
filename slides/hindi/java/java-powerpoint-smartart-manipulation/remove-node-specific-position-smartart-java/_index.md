@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्टआर्ट में विशिष्ट स्थान पर नोड हटाएँ
 
 ## परिचय
@@ -70,11 +64,3 @@ Aspose.Slides for Java एक व्यावसायिक लाइब्र�
 Java के लिए Aspose.Slides खरीदने के लिए, खरीद पृष्ठ पर जाएँ [यहाँ](https://purchase.aspose.com/buy).
 ### मैं Aspose.Slides for Java के लिए विस्तृत दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत दस्तावेज़ तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

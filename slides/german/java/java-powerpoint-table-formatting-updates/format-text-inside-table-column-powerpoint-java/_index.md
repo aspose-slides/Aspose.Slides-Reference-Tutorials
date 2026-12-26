@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren Sie Text in Tabellenspalten in PowerPoint mit Java
 
 ## Einführung
@@ -96,11 +90,3 @@ Absolut! Aspose.Slides bietet umfangreiche Formatierungsoptionen, einschließlic
 Sie können eine kostenlose Testversion herunterladen von der [Kostenlose Testseite von Aspose](https://releases.aspose.com/).
 ### Wo finde ich weitere Beispiele und Dokumentation?
 Schauen Sie sich die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) für ausführliche Beispiele und Anleitungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí animačních cílů s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -70,11 +64,3 @@ Ne, Aspose.Slides umožňuje animovat prakticky neomezený počet tvarů v preze
 Ano, Aspose.Slides nabízí možnosti pro přizpůsobení trvání a načasování každé animace.
 ### Kde najdu další příklady a dokumentaci k Aspose.Slides?
 Prozkoumejte [Dokumentace k Aspose.Slides pro .NET](https://reference.aspose.com/slides/net/) pro podrobné informace a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

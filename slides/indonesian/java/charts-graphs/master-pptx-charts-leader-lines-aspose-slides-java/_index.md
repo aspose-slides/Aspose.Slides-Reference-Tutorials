@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Grafik PPTX & Garis Pemimpin dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -201,11 +196,3 @@ Untuk melangkah lebih jauh, jelajahi [Dokumentasi Aspose.Slides](https://referen
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh:** [Rilis Terbaru](https://releases.aspose.com/slides/java/)
 - **Pembelian:** [Beli Sekarang](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

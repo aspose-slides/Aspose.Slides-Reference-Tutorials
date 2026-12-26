@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استبدال عنوان إطار كائن OLE بصورة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 هل ترغب في تحسين عروض PowerPoint التقديمية من خلال دمج محتوى ديناميكي؟ مع Aspose.Slides لـ Python، يمكنك بسهولة استبدال عنوان إطار كائن OLE بصورة. سيرشدك هذا البرنامج التعليمي إلى هذه الميزة، ويوضح كيف يمكنها تحسين إمكانيات عرضك التقديمي.
@@ -157,11 +152,3 @@ def replace_picture_title_of_ole_object_frame():
 - **نسخة تجريبية مجانية**: [ابدأ التجربة المجانية](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

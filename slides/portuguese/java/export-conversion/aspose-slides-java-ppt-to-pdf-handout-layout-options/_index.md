@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converta PowerPoint para PDF com Layout de Folheto usando Aspose.Slides Java
 
 ## Introdução
@@ -163,11 +158,3 @@ R: As opções de layout permitem configurações como quatro ou nove slides por
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial equipa você com o conhecimento necessário para implementar recursos sofisticados de conversão de apresentações usando o Aspose.Slides para Java. Comece a experimentar e integrar esses recursos aos seus projetos hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

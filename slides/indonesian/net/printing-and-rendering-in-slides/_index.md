@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mencetak dan Merender dalam Slide
-
 
 ## Perkenalan:
 
@@ -49,11 +42,3 @@ Pelajari cara menyempurnakan slide presentasi Anda dengan Aspose.Slides for .NET
 Pelajari cara mencetak slide tertentu dari presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah kami mencakup penginstalan, penyesuaian, dan penanganan pengecualian, yang menyediakan cara mudah untuk mengotomatiskan tugas PowerPoint.
 ### [Dukungan Tanda Tangan Digital di Aspose.Slides](./digital-signature-support/)
 Tingkatkan keamanan presentasi dengan tanda tangan digital menggunakan Aspose.Slides for .NET. Pelajari cara menambahkan dan memverifikasi tanda tangan di PowerPoint langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

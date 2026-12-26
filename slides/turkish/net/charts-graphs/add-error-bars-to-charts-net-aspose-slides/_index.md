@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET Grafiklerine Hata Çubukları Nasıl Eklenir
 
 ## giriiş
@@ -155,11 +150,3 @@ Bu eğitimde, Aspose.Slides kullanarak .NET uygulamalarında grafiklere hata çu
 - **İndirmek:** En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/net/)
 - **Satın Al veya Ücretsiz Dene:** Ücretsiz denemeyle başlayın [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Destek:** Yardıma mı ihtiyacınız var? Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

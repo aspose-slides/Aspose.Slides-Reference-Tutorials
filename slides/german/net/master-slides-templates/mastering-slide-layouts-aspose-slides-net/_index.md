@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienlayouts mit Aspose.Slides .NET meistern: Ein vollständiger Leitfaden für Entwickler
 
 ## Einführung
@@ -232,11 +227,3 @@ A2: Häufige Probleme sind fehlende Layouttypen in Ihren Masterfolien und eine f
 
 **F3: Wie gehe ich mit unterschiedlichen Folienlayouts für verschiedene Abschnitte einer Präsentation um?**
 A3: Verwenden Sie Aspose.Slides, um programmgesteuert geeignete Layouttypen basierend auf den Abschnittsanforderungen auszuwählen und anzuwenden und so eine konsistente Formatierung in Ihrer gesamten Präsentation sicherzustellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

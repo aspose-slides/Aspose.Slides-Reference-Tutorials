@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều khiển phương tiện bằng Aspose.Slides cho Java
-
 
 Trong thời đại kỹ thuật số ngày nay, các bài thuyết trình không chỉ là các slide tĩnh với văn bản và hình ảnh. Chúng đã phát triển thành những trải nghiệm tương tác, năng động, thu hút và quyến rũ khán giả. Nếu bạn là một nhà phát triển Java đang tìm cách thêm một chiều hướng mới cho các bài thuyết trình của mình, bạn đã đến đúng nơi. Trong bài viết này, chúng ta sẽ khám phá cách triển khai các điều khiển phương tiện trong các slide Java bằng cách sử dụng hướng dẫn Aspose.Slides cho Java.
 
@@ -59,11 +52,3 @@ Làm chủ Java Slides xử lý gián đoạn với Aspose.Slides for Java. Hư�
 Tìm hiểu cách cập nhật thuộc tính trình bày trong các slide Java bằng Aspose.Slides for Java. Tùy chỉnh tác giả, tiêu đề và nhiều hơn nữa để có các bài thuyết trình có sức ảnh hưởng.
 ### [Cập nhật Thuộc tính Trình bày Sử dụng Bản trình bày Khác làm Mẫu trong Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Cải thiện bản trình bày PowerPoint với siêu dữ liệu được cập nhật bằng Aspose.Slides for Java. Tìm hiểu cách cập nhật các thuộc tính như tác giả, tiêu đề và từ khóa bằng các mẫu trong Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

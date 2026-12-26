@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat poznámky ze všech snímků
-
 
 Pokud jste vývojář v .NET a pracujete s prezentacemi v PowerPointu, můžete narazit na potřebu odstranit poznámky ze všech snímků ve vaší prezentaci. To se může hodit, když chcete snímky uklidit a odstranit veškeré další informace, které nejsou určeny pro vaše publikum. V tomto podrobném návodu vás provedeme procesem použití Aspose.Slides pro .NET k efektivnímu dosažení tohoto úkolu.
 
@@ -105,11 +98,3 @@ O dočasnou licenci pro účely testování a vývoje můžete požádat od [zde
 ### 5. Podporuje Aspose.Slides pro .NET nejnovější formáty PowerPointu?
 
 Ano, Aspose.Slides pro .NET podporuje širokou škálu formátů PowerPointu, včetně nejnovějších verzí. Podrobnosti naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

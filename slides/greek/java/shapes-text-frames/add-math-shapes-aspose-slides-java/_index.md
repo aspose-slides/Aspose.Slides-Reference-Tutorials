@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτίωση Παρουσιάσεων: Προσθήκη Μαθηματικών Σχήματων σε Διαφάνειες με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **Απόδειξη με έγγραφα:** [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/)
 - **Λήψη:** [Τελευταίες κυκλοφορίες](https://releases.aspose.com/slides/java/)
 - **Αγορά:** [Αγοράστε το Aspose.Slides για Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

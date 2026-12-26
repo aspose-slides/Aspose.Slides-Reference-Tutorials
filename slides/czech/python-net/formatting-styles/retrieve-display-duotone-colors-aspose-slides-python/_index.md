@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načtení a zobrazení duotone barev pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -150,11 +145,3 @@ Naučili jste se, jak načítat a zobrazovat efektivní duální barvy pomocí A
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento tutoriál pomohl! Vyzkoušejte implementovat toto řešení a uvidíte, jak může proměnit vaše prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

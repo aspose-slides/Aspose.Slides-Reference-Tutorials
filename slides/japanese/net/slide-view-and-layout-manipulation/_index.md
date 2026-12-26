@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドビューとレイアウト操作
-
 
 ## 導入
 
@@ -37,11 +30,3 @@ Aspose.Slides for .NET を使用して、通常のビューステートでプレ
 Aspose.Slides for .NET を使用して、ビデオをPowerPointスライドにリンクする方法を学びましょう。このステップバイステップガイドには、リンクされたビデオを使ったインタラクティブで魅力的なプレゼンテーションを作成するためのソースコードとヒントが含まれています。
 ### [プレゼンテーション内の ActiveX コントロールを管理する](./manage-activex-control/)
 Aspose.Slides for .NET を使用して、ActiveX コントロールで PowerPoint プレゼンテーションを強化する方法を学びましょう。ステップバイステップのガイドでは、挿入、操作、カスタマイズ、イベント処理などについて詳しく説明します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

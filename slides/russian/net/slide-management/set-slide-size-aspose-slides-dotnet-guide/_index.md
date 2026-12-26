@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как задать размер слайда с помощью Aspose.Slides для .NET: полное руководство
 
 ## Введение
@@ -175,11 +170,3 @@ auxPresentation.Save("YOUR_DOCUMENT_DIRECTORY/Set_Size&Type_out.pptx", SaveForma
 - **Скачать**: [Последние версии Aspose.Slides для .NET](https://releases.aspose.com/slides/net/)
 - **Покупка и лицензирование**: [Купить или получить временную лицензию](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Начните с бесплатной оценки](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

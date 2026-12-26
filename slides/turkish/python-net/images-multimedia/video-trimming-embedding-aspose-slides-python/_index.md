@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python'u Kullanarak PowerPoint'te Videoları Kırpma ve Yerleştirme: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -158,11 +153,3 @@ Artık Aspose.Slides for Python kullanarak PowerPoint slaytlarına videoları k�
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides ile dalın, olasılıkları keşfedin ve sunumlarınızı geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Şekillere Gradyan Dolgu Nasıl Uygulanır
 Görsel olarak çekici sunumlar oluşturmak, bir fikir sunuyor veya çalışmanızı sergiliyor olun, olmazsa olmazdır. PowerPoint slaytlarınızı geliştirmenin bir yolu, şekillere degrade dolgular uygulamaktır. Bu eğitimde, bir PowerPoint sunumunda elips şekline çarpıcı bir degrade dolgu uygulamak için Aspose.Slides for Java kitaplığını nasıl kullanabileceğinizi inceleyeceğiz.
 
@@ -168,11 +163,3 @@ A5: İletişime geçin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/
 - **Belgeler:** Aspose.Slides özellikleri hakkında daha fazla bilgi edinmek için şuraya tıklayın: [Aspose Belgeleri](https://reference.aspose.com/slides/java/).
 - **İndirmek:** En son sürümü şu adresten edinin: [Sürümler](https://releases.aspose.com/slides/java/).
 - **Lisans Satın Alın:** Ticari kullanım için bir lisans satın alın [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

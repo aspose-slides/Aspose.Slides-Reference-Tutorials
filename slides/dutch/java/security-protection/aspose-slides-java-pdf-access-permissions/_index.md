@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF's beveiligen met Aspose.Slides voor Java: een handleiding voor toegangsrechten
 
 ## Invoering
@@ -164,11 +159,3 @@ Als u verder wilt experimenteren, kunt u overwegen om met verschillende instelli
 - **Gratis proefversie en tijdelijke licentie**: [Probeer Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 
 Begin vandaag nog met het vol vertrouwen beveiligen van uw PDF's met Aspose.Slides voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

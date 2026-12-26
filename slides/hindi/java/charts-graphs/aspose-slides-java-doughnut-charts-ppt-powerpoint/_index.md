@@ -70,11 +70,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-doughnut-charts-ppt-powerpoint/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose का उपयोग करके PowerPoint (Java) में डोनट चार्ट कैसे बनाएं
 
 ## परिचय
@@ -291,11 +286,3 @@ pres.save(dataDir + "/chart.pptx", SaveFormat.Pptx);
 - [PowerPoint में चार्ट कैसे जोड़ें Aspose.Slides for Java का उपयोग करके: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा कैसे संपादित करें: एक व्यापक गाइड](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Aspose.Slides for Java से PowerPoint में चार्ट एनिमेट करें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

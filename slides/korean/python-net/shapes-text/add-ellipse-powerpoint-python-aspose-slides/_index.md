@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 슬라이드에 타원 모양을 추가하는 방법
 
 ## 소개
@@ -136,11 +131,3 @@ Python용 Aspose.Slides를 더 자세히 알아보려면:
 - **지원 포럼**: [커뮤니티에 가입하세요](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides를 워크플로에 통합하여 오늘부터 프레젠테이션을 더욱 풍성하게 만들어 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

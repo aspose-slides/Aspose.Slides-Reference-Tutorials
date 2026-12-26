@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dinamikus PowerPoint radardiagramok létrehozása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -222,11 +217,3 @@ A5: A [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) rendelk
 - **Támogatás**: [Segítség kérése a fórumon](https://forum.aspose.com/c/slides/11)
 
 Fedezze fel az Aspose.Slides .NET-hez készült verzióját, és emelje prezentációit lenyűgöző Radar diagramokkal és még sok mással!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

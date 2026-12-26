@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te Yazı Tipleri Klasörlerini Edinin
 
 ## giriiş
@@ -54,11 +48,3 @@ Evet, değerlendirme amaçlı geçici lisansları şu adresten alabilirsiniz: [B
 Aspose.Slides forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/slides/11) Topluluktan veya Aspose destek ekibinden destek almak için.
 ### Aspose.Slides for Java'yı nereden satın alabilirim?
 Aspose.Slides for Java'yı web sitesinden satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

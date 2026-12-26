@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides'ta Python Kullanarak Makro Köprü Tıklaması Nasıl Uygulanır: Adım Adım Kılavuz
 
 ## giriiş
@@ -162,11 +157,3 @@ C5: Aspose.Slides çok çeşitli PowerPoint formatlarını destekler, ancak eski
 - **Destek:** Sorularınız için topluluk forumuna katılın: [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Bu kılavuzun sunumlarınızı daha etkileşimli ve verimli hale getirmenize yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

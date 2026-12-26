@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # AutoVormen maken en opmaken in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -186,11 +181,3 @@ In deze tutorial hebben we uitgelegd hoe je AutoVormen in PowerPoint-presentatie
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Na het volgen van deze handleiding bent u goed toegerust om AutoVormen in PowerPoint-presentaties te maken en aan te passen met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e formate um retângulo no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -202,11 +197,3 @@ A: Certifique-se de que os caminhos dos diretórios sejam válidos e graváveis.
 
 **P: Há alguma limitação ao usar o Aspose.Slides para Java?**
 R: A biblioteca é rica em recursos, mas sempre revise a documentação mais recente para verificar quaisquer restrições de uso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

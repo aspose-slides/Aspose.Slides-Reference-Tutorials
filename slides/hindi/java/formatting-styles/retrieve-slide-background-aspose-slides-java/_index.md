@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint में स्लाइड पृष्ठभूमि कैसे प्राप्त करें
 
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों से स्लाइड पृष्ठभूमि मान प्राप्त करने पर इस व्यापक गाइड में आपका स्वागत है। चाहे आप रिपोर्ट को स्वचालित कर रहे हों, गतिशील प्रस्तुतियाँ बना रहे हों, या बस PowerPoint फ़ाइलों को प्रोग्रामेटिक रूप से प्रबंधित करने के बारे में उत्सुक हों, यह ट्यूटोरियल आपको आवश्यक स्लाइड जानकारी निकालने में महारत हासिल करने में मदद करेगा।
@@ -162,11 +157,3 @@ Aspose.Slides की विस्तृत जानकारी प्राप
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for Java के साथ पावरपॉइंट प्रस्तुतियों को स्वचालित और उन्नत करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

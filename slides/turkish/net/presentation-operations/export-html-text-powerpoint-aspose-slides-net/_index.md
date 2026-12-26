@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile PowerPoint Slaytlarından HTML Metni Nasıl Dışa Aktarılır
 
 ## giriiş
@@ -168,11 +163,3 @@ A: Orijinal sunumunuzdaki metin biçimlendirmesini ve stilini kontrol edin. Baz�
 - **Destek Forumu**: [Sorular Sorun](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides ile ilgili anlayışınızı ve yeteneklerinizi geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

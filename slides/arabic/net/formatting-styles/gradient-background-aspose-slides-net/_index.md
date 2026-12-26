@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء خلفية متدرجة في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -145,11 +140,3 @@ pres.Save(outputDir + "/ContentBG_Grad_out.pptx");
 - **الشراء والتجربة المجانية:** [شراء أو تجربة Aspose.Slides مجانًا](https://purchase.aspose.com/buy)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى Aspose للشرائح](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

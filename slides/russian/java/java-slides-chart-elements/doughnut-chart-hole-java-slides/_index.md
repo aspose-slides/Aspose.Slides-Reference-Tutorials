@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Дыра в кольцевой диаграмме в слайдах Java
-
 
 ## Введение в кольцевую диаграмму с отверстием в Java Slides
 
@@ -102,11 +95,3 @@ finally
 ### Можно ли добавить заголовок к диаграмме?
 
 Конечно! Вы можете добавить заголовок к диаграмме с помощью `setTitle` метод на `IChart` объекта и предоставления желаемого текста заголовка.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

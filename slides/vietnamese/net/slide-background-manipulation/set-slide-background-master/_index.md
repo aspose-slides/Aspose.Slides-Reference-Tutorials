@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn toàn diện về cách thiết lập Slide Background Master
-
 
 Trong lĩnh vực thiết kế bài thuyết trình, một phông nền hấp dẫn và bắt mắt có thể tạo nên sự khác biệt. Cho dù bạn đang tạo bài thuyết trình cho mục đích kinh doanh, giáo dục hay bất kỳ mục đích nào khác, phông nền đóng vai trò quan trọng trong việc tăng cường tác động trực quan. Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn thao tác và tùy chỉnh bài thuyết trình một cách liền mạch. Trong hướng dẫn từng bước này, chúng ta sẽ đi sâu vào quy trình thiết lập nền slide master bằng Aspose.Slides for .NET. 
 
@@ -145,17 +138,6 @@ Có, bạn có thể đặt hình nền bằng cách sử dụng kiểu tô thí
 
 Aspose.Slides for .NET được thiết kế để hoạt động với nhiều định dạng PowerPoint khác nhau, bao gồm cả các phiên bản mới nhất. Tuy nhiên, điều cần thiết là phải kiểm tra tính tương thích của các tính năng cụ thể với phiên bản PowerPoint mục tiêu của bạn.
 
-
-
-
 **Tiêu đề (tối đa 60 ký tự):** Thiết lập nền Slide chính trong Aspose.Slides cho .NET
 
 Nâng cao thiết kế bài thuyết trình của bạn với Aspose.Slides cho .NET. Tìm hiểu cách thiết lập nền slide chính để có hình ảnh hấp dẫn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diakészítés elsajátítása .NET-ben az Aspose.Slides használatával
 
 ## Bevezetés
@@ -250,11 +245,3 @@ Készen állsz alkalmazni ezeket a technikákat a projektjeidben? Merülj el a t
 
 3. **Van támogatás más programozási nyelvekhez is a C#-on kívül?**  
    Bár elsősorban C#-hoz készült, az Aspose.Slides más támogatott nyelveket, például a VB.NET-et használó projektekbe is integrálható.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

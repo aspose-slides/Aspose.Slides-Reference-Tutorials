@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Presentasi PowerPoint Hanya Dapat Dibaca dengan Aspose.Slides di Python
 
 ## Perkenalan
@@ -147,11 +142,3 @@ Jangan ragu untuk mencoba menerapkan solusi ini dalam proyek Anda hari ini!
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memanfaatkan potensi penuh Aspose.Slides dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

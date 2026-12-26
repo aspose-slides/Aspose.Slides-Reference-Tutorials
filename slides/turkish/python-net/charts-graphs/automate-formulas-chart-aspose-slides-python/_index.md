@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da Grafik Formüllerini Otomatikleştirin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -185,11 +180,3 @@ Daha fazla bilgi edinmek ve sorun gidermek için:
 - **Lisans Satın Al:** [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Geçici Lisanslar](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumları:** [Aspose Topluluk Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

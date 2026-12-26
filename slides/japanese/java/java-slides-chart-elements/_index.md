@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのチャート要素
-
 
 プレゼンテーションスキルを次のレベルに引き上げる準備はできていますか？Aspose.Slides for Javaを使って、Javaスライドでダイナミックなチャートの世界に飛び込みましょう。この包括的なガイドでは、チャート要素をマスターし、プレゼンテーションを真に際立たせるために必要なすべての知識を網羅しています。
 
@@ -66,11 +59,3 @@ Aspose.Slides for Java をステップバイステップのチュートリアル
 Aspose.Slides for Java を使って、PowerPoint プレゼンテーションで魅力的なマップチャートを作成します。Java 開発者向けのステップバイステップガイドとソースコード。
 ### [Javaスライドのサンバーストチャート](./sunburst-chart-java-slides/)
 Aspose.Slides を使って、Java スライドで魅力的なサンバーストチャートを作成します。チャートの作成とデータ操作をステップバイステップで学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

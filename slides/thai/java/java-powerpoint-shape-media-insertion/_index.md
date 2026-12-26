@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกรูปทรงและสื่อใน Java PowerPoint
-
 
 ## การแนะนำ
 
@@ -61,11 +54,3 @@
 เรียนรู้วิธีการผสานรวมเนื้อหาวิดีโอเข้ากับงานนำเสนอ PowerPoint ได้อย่างราบรื่นโดยใช้ Aspose.Slides สำหรับ Java สไลด์ของคุณพร้อมองค์ประกอบมัลติมีเดียเพื่อดึงดูดผู้ชมของคุณ
 ### [เพิ่มเฟรมวิดีโอจากแหล่งเว็บใน PowerPoint](./add-video-frame-web-source-powerpoint/)
 เรียนรู้วิธีปรับปรุงการนำเสนอ PowerPoint ของคุณด้วยการเพิ่มเฟรมวิดีโอจากแหล่งบนเว็บโดยใช้ Aspose.Slides สำหรับ Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

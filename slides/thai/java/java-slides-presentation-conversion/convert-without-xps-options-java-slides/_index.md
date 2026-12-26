@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงโดยไม่ใช้ตัวเลือก XPS ใน Java Slides
-
 
 ## บทนำการแปลง PowerPoint เป็น XPS โดยไม่ต้องใช้ตัวเลือก XPS ใน Aspose.Slides สำหรับ Java
 
@@ -101,11 +94,3 @@ finally
 ### ฉันจะจัดการข้อยกเว้นในระหว่างกระบวนการแปลงได้อย่างไร
 
 คุณสามารถนำการจัดการข้อยกเว้นมาใช้เพื่อจัดการข้อผิดพลาดที่อาจเกิดขึ้นระหว่างกระบวนการแปลงได้อย่างเหมาะสม ดังที่แสดงในโค้ด `try` และ `finally` บล็อกถูกใช้เพื่อให้แน่ใจว่ามีการกำจัดทรัพยากรอย่างเหมาะสมแม้ว่าจะเกิดข้อยกเว้นก็ตาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

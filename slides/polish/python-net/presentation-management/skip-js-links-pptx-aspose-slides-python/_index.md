@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pominąć łącza JavaScript w eksporcie PowerPoint za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -140,11 +135,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim następnym projekci
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides i odkryj pełen potencjał swoich prezentacji PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

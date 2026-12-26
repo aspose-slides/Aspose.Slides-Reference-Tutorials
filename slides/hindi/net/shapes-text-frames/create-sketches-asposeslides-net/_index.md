@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ .NET में स्केच्ड आकृतियाँ बनाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -195,11 +190,3 @@ Aspose.Slides क्या प्रदान करता है, इसके 
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों का लाभ उठाकर, आप अपने कौशल को और बढ़ा सकते हैं और .NET के लिए Aspose.Slides की पूरी क्षमता का पता लगा सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

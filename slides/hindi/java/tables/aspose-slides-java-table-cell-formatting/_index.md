@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: PowerPoint में मास्टर टेबल सेल फ़ॉर्मेटिंग
 
 ## जावा के लिए Aspose.Slides का उपयोग करके टेबल सेल की फ़ॉन्ट ऊंचाई, टेक्स्ट संरेखण और वर्टिकल प्रकार कैसे सेट करें
@@ -213,11 +208,3 @@ Aspose.Slides के साथ काम करते समय:
 
 1. **मैं किसी तालिका सेल में सभी पाठ के लिए फ़ॉन्ट आकार कैसे बदलूं?**
    - उपयोग `PortionFormat.setFontHeight()` सभी कक्षों में वांछित फ़ॉन्ट ऊंचाई सेट करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

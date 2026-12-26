@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الترخيص والتنسيق
-
 
 ## مقدمة
 
@@ -39,11 +32,3 @@
 تعرّف على كيفية تحسين عرض المخططات باستخدام Aspose.Slides لـ .NET. أضف ألوانًا ديناميكية لنقاط البيانات لعروض تقديمية أكثر تأثيرًا.
 ### [إضافة أشرطة خطأ مخصصة إلى الرسم البياني](./add-custom-error/)
 تعرّف على كيفية إضافة أشرطة أخطاء مخصصة إلى الرسوم البيانية باستخدام Aspose.Slides لـ .NET. أنشئ أشرطة أخطاء، ونسقها، وخصّصها لعرض دقيق للبيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

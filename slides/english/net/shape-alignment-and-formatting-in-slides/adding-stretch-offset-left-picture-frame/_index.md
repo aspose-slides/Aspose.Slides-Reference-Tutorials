@@ -7,12 +7,6 @@ weight: 14
 url: /net/shape-alignment-and-formatting-in-slides/adding-stretch-offset-left-picture-frame/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Stretch Offset to Left in PowerPoint with Aspose.Slide
 
 ## Introduction
@@ -93,11 +87,3 @@ A: Aspose.Slides is regularly updated to ensure compatibility with the latest .N
 A: Explore the [Aspose.Slides documentation](https://reference.aspose.com/slides/net/) for comprehensive examples and guidance.
 ### Q: Can I apply multiple stretch offsets to a single shape?
 A: Yes, you can combine multiple stretch offsets to achieve complex and customized visual effects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

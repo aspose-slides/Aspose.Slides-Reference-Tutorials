@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint Slaytlarına Çizgi Şekli Nasıl Eklenir
 
 ### giriiş
@@ -149,11 +144,3 @@ Bir adım daha ileri gitmeye hazır mısınız? Bu teknikleri projelerinizde uyg
 - **Destek Forumu**: https://forum.aspose.com/c/slaytlar/11
 
 Python için Aspose.Slides'ı kullanarak PowerPoint sunumlarınızı etkili bir şekilde otomatikleştirebilir ve geliştirebilirsiniz. Bu teknikleri bugün iş akışınıza dahil etmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

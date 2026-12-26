@@ -73,10 +73,6 @@ url: /pl/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres bąbelkowy w PowerPoint przy użyciu Aspose.Slides dla Javy
 
 ## Wprowadzenie
@@ -249,11 +245,3 @@ A: Oczywiście. Możesz dostosować kolory, czcionki, obramowania i etykiety dan
 - [Jak dodać wykres do PowerPoint przy użyciu Aspose.Slides for Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java tworzenie wykresu PowerPoint przy użyciu Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Utwórz wykres PowerPoint w Javie – zapisywanie prezentacji z wykresami przy użyciu Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

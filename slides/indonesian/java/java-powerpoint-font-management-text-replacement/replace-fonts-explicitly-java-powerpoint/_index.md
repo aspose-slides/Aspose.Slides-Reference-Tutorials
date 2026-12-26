@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengganti Font Secara Eksplisit di Java PowerPoint
 
 ## Perkenalan
@@ -94,11 +88,3 @@ Aspose.Slides untuk Java adalah pustaka komersial, tetapi Anda dapat mengunduh v
 Tidak, setelah Anda mengunduh dan menyertakan pustaka Aspose.Slides dalam proyek Anda, Anda dapat menggunakannya secara offline.
 ### Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Slides?
 Anda bisa mendapatkan dukungan dari [Forum Dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

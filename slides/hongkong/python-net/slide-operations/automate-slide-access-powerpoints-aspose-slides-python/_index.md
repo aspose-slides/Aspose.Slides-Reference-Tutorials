@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 自動存取 PowerPoint 中的投影片
 ## 介紹
 瀏覽複雜的 PowerPoint 簡報可能具有挑戰性，尤其是在處理多張投影片和複雜設計時。本指南示範如何使用以下方法自動存取 PowerPoint 文件中的特定幻燈片訊息 **Aspose.Slides for Python**。透過利用這個強大的庫，您可以有效地管理演示資料。
@@ -123,11 +118,3 @@ Aspose.Slides 還與其他 Python 程式庫無縫集成，增強了其更廣泛�
 - **臨時執照**： [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 立即開始使用 Aspose.Slides for Python 掌握 PowerPoint 簡報中的幻燈片存取的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションをPDF形式に変換する
-
 
 ## Aspose.Slides for .NET の紹介
 
@@ -115,11 +108,3 @@ Aspose.Slides for .NETを使えば、プレゼンテーションをPDF形式に�
 ### 試用版はありますか？
 
 はい、Aspose.Slides for .NETの無料試用版を以下のサイトからダウンロードできます。 [ここ](https://products。aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

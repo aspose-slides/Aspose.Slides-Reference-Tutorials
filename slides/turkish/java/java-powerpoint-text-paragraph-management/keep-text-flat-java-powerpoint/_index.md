@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Metni Düz Tut
 
 ## giriiş
@@ -72,11 +66,3 @@ Ziyaret etmek [Burada](https://releases.aspose.com/) Ücretsiz deneme sürümün
 Evet, bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java için topluluk desteğini nereden alabilirim?
 Aspose.Slides topluluk forumuna katılın [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledningar för PowerPoint-kommentarer och granskningsfunktioner för Aspose.Slides .NET
 
 Våra handledningar för kommentarer och granskning visar hur du implementerar samarbetsfunktioner i PowerPoint-dokument med Aspose.Slides för .NET. Dessa steg-för-steg-guider täcker hur du skapar och hanterar kommentarer, implementerar granskningsarbetsflöden, kontrollerar kommentarers synlighet och arbetar med markupfunktioner programmatiskt. Varje handledning innehåller praktiska C#-kodexempel som visar hur du förbättrar dina presentationer med samarbetsanteckningsfunktioner för att stödja teamets granskningsprocesser.
@@ -41,11 +36,3 @@ Lär dig hur du smidigt kan återge presentationskommentarer som bilder med Aspo
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

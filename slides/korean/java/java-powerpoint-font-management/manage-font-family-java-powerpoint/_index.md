@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 글꼴 패밀리 관리
 
 ## 소개
@@ -74,11 +68,3 @@ Aspose.Slides for Java를 사용하면 Java PowerPoint 프레젠테이션에서 
 네, Aspose.Slides는 코드만으로 PowerPoint 프레젠테이션을 만들고, 수정하고, 조작할 수 있는 API를 제공합니다.
 ### Java용 Aspose.Slides의 평가판이 있나요?
 예, Aspose.Slides for Java의 무료 평가판 버전을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός υπερσυνδέσμων στο Aspose.Slides
-
 
 Οι υπερσύνδεσμοι είναι απαραίτητα στοιχεία στις παρουσιάσεις, καθώς παρέχουν έναν βολικό τρόπο πλοήγησης μεταξύ διαφανειών ή πρόσβασης σε εξωτερικούς πόρους. Το Aspose.Slides για .NET προσφέρει ισχυρές λειτουργίες για την προσθήκη και αφαίρεση υπερσυνδέσμων στις διαφάνειες της παρουσίασής σας. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία χειρισμού υπερσυνδέσμων χρησιμοποιώντας το Aspose.Slides για .NET. Θα καλύψουμε την προσθήκη υπερσυνδέσμων σε μια διαφάνεια και την αφαίρεση υπερσυνδέσμων από μια διαφάνεια. Ας ξεκινήσουμε, λοιπόν!
 
@@ -129,11 +122,3 @@ presentation.Save(dataDir + "RemovedHyperlink_out.pptx", SaveFormat.Pptx);
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Slides;
 Αν χρειάζεστε μια προσωρινή άδεια χρήσης για το Aspose.Slides, μπορείτε να αποκτήσετε μία [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

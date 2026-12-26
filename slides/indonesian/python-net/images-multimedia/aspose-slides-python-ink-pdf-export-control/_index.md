@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kontrol Tinta dalam Ekspor PDF dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Dengan menguasai kontrol tinta dengan Aspose.Slides untuk Python, Anda dapat men
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Bereksperimenlah dengan fitur-fitur ini dan jelajahi lebih jauh kemampuan yang ditawarkan oleh Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

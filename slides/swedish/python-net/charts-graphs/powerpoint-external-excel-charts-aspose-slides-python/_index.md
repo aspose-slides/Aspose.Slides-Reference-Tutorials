@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa PowerPoint med externa Excel-diagram med hjälp av Aspose.Slides för Python
 
 ## Hur man integrerar Excel-diagram i PowerPoint-presentationer med hjälp av Aspose.Slides för Python
@@ -160,11 +155,3 @@ Redo att ta det ett steg längre? Försök att implementera dessa tekniker i dit
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Ladda ner Aspose.Slides för Python](https://releases.aspose.com/slides/python-net/)
 - [Köp en licens](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

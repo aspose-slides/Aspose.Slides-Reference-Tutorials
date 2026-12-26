@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Sunumlarınızı Geliştirin: Aspose.Slides Kullanarak Grafikler ve Özel Çizgiler Ekleyin
 ## Aspose.Slides for Python ile PowerPoint Sunumlarına Grafikler ve Özel Çizgiler Nasıl Eklenir
 Aspose.Slides for Python kullanarak grafikler ve özel çizgiler ekleyerek PowerPoint sunumlarınızı nasıl dönüştürebileceğinizi keşfedeceğimiz bu kapsamlı kılavuza hoş geldiniz. İster veri analisti, ister iş profesyoneli veya eğitimci olun, sunumları grafikler gibi görsel öğelerle geliştirmek etkili iletişim için çok önemlidir. Bu eğitimde, kümelenmiş sütun grafikleri ekleme ve slaytlarınıza ek grafik özellikleriyle özelleştirme adım adım sürecini öğreneceksiniz.
@@ -182,11 +177,3 @@ Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint sunumlarına grafik
 - **İndirmek:** Aspose.Slides ile başlayın [Python Sürümleri](https://releases.aspose.com/slides/python-net/).
 - **Satın almak:** Tüm özelliklere tam erişim için bir lisans satın alın [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Satın almadan sınırlı bir sürüme erişin [Ücretsiz Deneme Sayfası](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

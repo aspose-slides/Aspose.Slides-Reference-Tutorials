@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création SmartArt et les modifications de mise en page avec Aspose.Slides .NET
 
 Créer des présentations visuellement attrayantes est essentiel pour une communication efficace, que vous présentiez une idée commerciale ou un séminaire technique. Un moyen efficace d'améliorer vos diapositives est d'intégrer des graphiques SmartArt, une fonctionnalité de PowerPoint qui permet d'ajouter facilement des diagrammes de qualité professionnelle. Mais comment personnaliser davantage ces graphiques ? Ce tutoriel explique comment créer et modifier des mises en page SmartArt avec Aspose.Slides .NET, une bibliothèque avancée permettant de manipuler les fichiers de présentation par programmation.
@@ -149,11 +144,3 @@ Pourquoi ne pas essayer d'appliquer ces techniques lors de votre prochaine prés
 - « Acheter » : https://purchase.aspose.com/buy
 - **Essai gratuit**: https://releases.aspose.com/slides/net/
 - **Permis temporaire**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić rozmiar strony PDF za pomocą Aspose.Slides w Pythonie: przewodnik dla programistów
 
 ## Wstęp
@@ -170,11 +165,3 @@ Gotowy, aby zacząć eksportować swoje prezentacje jak profesjonalista? Spróbu
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Wdróż to rozwiązanie już dziś i zwiększ możliwości zarządzania prezentacjami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

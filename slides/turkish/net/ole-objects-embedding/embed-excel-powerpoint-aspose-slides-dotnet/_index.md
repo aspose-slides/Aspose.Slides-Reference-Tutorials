@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Excel'i PowerPoint'e Gömün: OLE Nesne Çerçevelerine İlişkin Tam Kılavuz
 
 ## giriiş
@@ -22,7 +17,6 @@ Excel elektronik tabloları gibi karmaşık belgeleri PowerPoint sunumlarına ye
 - Varsayılan simge görüntüsünü özel bir görüntüyle değiştirme teknikleri.
 - Netliği ve sunum kalitesini artırmak için OLE nesne simgelerine başlık ekleme yöntemleri.
   
-
 Koda dalmadan önce, başlamak için neye ihtiyacınız olduğunu ana hatlarıyla belirtelim.
 
 ## Ön koşullar
@@ -211,11 +205,3 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak OLE nesne çerç
    - Gömülü belgeyle etkileşime girebilirsiniz ancak düzenleme yapmak için orijinal dosya biçimini açmanız gerekir.
 5. **Lisans olmadan Aspose.Slides for .NET'i kullanabilir miyim?**
    - Kısıtlamalarla deneyebilirsiniz; lisans satın aldığınızda filigranlar kalkar ve tüm işlevler açılır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

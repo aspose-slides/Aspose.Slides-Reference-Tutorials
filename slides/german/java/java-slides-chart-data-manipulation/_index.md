@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-Foliendiagramm-Datenmanipulation
 
 Sind Sie bereit, Ihre Java-basierten Folienpräsentationen auf das nächste Level zu heben? Mit Aspose.Slides für Java können Sie Diagrammdaten mühelos bearbeiten und visuell beeindruckende und aufschlussreiche Präsentationen erstellen, die Ihr Publikum fesseln. In diesem Artikel erfahren Sie, wie Aspose.Slides Java-Entwicklern hilft, datenbasierte Diagramme zum Leben zu erwecken.
@@ -62,11 +56,3 @@ Erstellen Sie normale Diagramme in Java-Folien mit Aspose.Slides für Java. Schr
 Erfahren Sie mit den Schritt-für-Schritt-Tutorials von Aspose.Slides, wie Sie beeindruckende Organigramme in Java Slides erstellen. Passen Sie Ihre Organisationsstruktur mühelos an und visualisieren Sie sie.
 ### [Kreisdiagramm in Java-Folien](./pie-chart-java-slides/)
 Erfahren Sie, wie Sie mit Aspose.Slides für Java beeindruckende Kreisdiagramme in PowerPoint-Präsentationen erstellen. Schritt-für-Schritt-Anleitung mit Quellcode für Java-Entwickler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

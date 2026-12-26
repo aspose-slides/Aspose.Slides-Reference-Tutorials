@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xác minh định dạng PowerPoint hiệu quả với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Trong hướng dẫn này, bạn đã học cách xác minh định dạng trìn
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể xử lý các định dạng trình bày hiệu quả hơn trong các dự án Java của mình bằng Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

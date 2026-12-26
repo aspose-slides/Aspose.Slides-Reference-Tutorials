@@ -63,11 +63,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить сгруппированную столбчатую диаграмму в Java с Aspose.Slides
 
 В современном мире, ориентированном на данные, визуализация информации с помощью диаграмм необходима для преобразования сырых цифр в понятные выводы. Если вам нужно **add clustered column chart** в презентацию PowerPoint программно, Aspose.Slides for Java предоставляет чистый, полностью управляемый API, который позволяет создавать, настраивать и проверять диаграммы, не открывая PowerPoint. Независимо от того, создаёте ли вы движок отчетности, образовательное приложение или панель в реальном времени, этот учебник проведёт вас через каждый шаг — от настройки библиотеки до сохранения окончательной презентации.
@@ -250,17 +245,8 @@ A: Версия для Java кросс‑платформенная и рабо�
 **Тестировано с:** Aspose.Slides for Java 25.4  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать диаграмму в Java с Aspose.Slides: Полное руководство](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Создание и проверка макетов диаграмм в PowerPoint с использованием Aspose.Slides for Java | Руководство, оптимизированное для SEO](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Как добавить и настроить диаграммы в презентациях с помощью Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj prostą linię do slajdu
 
 ## Wstęp
@@ -70,11 +64,3 @@ Oczywiście! Aspose.Slides oferuje szeroki zakres typów kształtów, w tym pros
 Tak, możesz dodawać tekst, obrazy i inną zawartość do slajdów za pomocą interfejsu API Aspose.Slides.
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Slides?
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

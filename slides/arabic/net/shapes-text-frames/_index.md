@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس PowerPoint لمعالجة الأشكال والنصوص باستخدام Aspose.Slides .NET
 
 تقدم دروسنا التعليمية حول الأشكال ومعالجة النصوص إرشادات مفصلة لإنشاء عناصر العرض التقديمي وتعديلها باستخدام .NET. اتبع هذه الأدلة العملية لتتعلم كيفية إضافة أشكال متنوعة، وإنشاء إطارات نصية وتنسيقها، وتطبيق تأثيرات النص، وتنفيذ محتوى نصي ديناميكي. تتضمن هذه الدروس أمثلة برمجية كاملة بلغة C# لعمليات الأشكال والنصوص الشائعة، مما يساعدك على بناء تطبيقات تتحكم بدقة في محتوى PowerPoint باستخدام عناصر طباعة وتصميم احترافية.
@@ -290,11 +285,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

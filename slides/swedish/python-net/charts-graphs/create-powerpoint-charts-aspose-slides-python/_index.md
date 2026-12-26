@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och manipulerar diagram i PowerPoint med hjälp av Aspose.Slides för Python
 
 Att skapa visuellt tilltalande diagram i en PowerPoint-presentation kan avsevärt förbättra datapresentationen, vilket gör det enklare att förmedla komplex information effektivt. Med det kraftfulla biblioteket **Aspose.Slides för Python**, kan du automatisera skapande och manipulation av diagram direkt i dina Python-skript. Den här handledningen guidar dig genom att skapa ett klustrat stapeldiagram, lägga till seriedatapunkter och anpassa egenskaper som `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjäl
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Med dessa resurser och kunskapen från den här handledningen är du väl rustad för att börja skapa dynamiska presentationer med Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

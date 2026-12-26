@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Manipulasi Bentuk dan Teks PowerPoint untuk Aspose.Slides .NET
 
 Tutorial bentuk dan manipulasi teks kami menyediakan panduan terperinci untuk membuat dan memodifikasi elemen presentasi dengan .NET. Ikuti panduan praktis ini untuk mempelajari cara menambahkan berbagai bentuk, membuat dan memformat bingkai teks, menerapkan efek teks, dan mengimplementasikan konten teks dinamis. Tutorial ini mencakup contoh kode C# lengkap untuk operasi bentuk dan teks umum, membantu Anda membangun aplikasi yang dapat mengontrol konten PowerPoint secara tepat dengan tipografi dan elemen desain profesional.
@@ -290,11 +285,3 @@ Pelajari cara membagi teks ke dalam kolom secara efisien dalam presentasi PowerP
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

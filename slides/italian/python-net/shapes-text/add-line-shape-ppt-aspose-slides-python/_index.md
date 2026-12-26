@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere una forma lineare alle diapositive di PowerPoint utilizzando Aspose.Slides per Python
 
 ### Introduzione
@@ -149,11 +144,3 @@ Pronti a fare un ulteriore passo avanti? Provate a implementare queste tecniche 
 - **Forum di supporto**: https://forum.aspose.com/c/slides/11
 
 Sfruttando Aspose.Slides per Python, puoi automatizzare e migliorare efficacemente le tue presentazioni PowerPoint. Inizia a integrare queste tecniche nel tuo flusso di lavoro oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

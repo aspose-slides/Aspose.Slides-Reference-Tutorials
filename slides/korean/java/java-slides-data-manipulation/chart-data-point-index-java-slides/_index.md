@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 차트 데이터 포인트 인덱스
-
 
 ## Java 슬라이드의 차트 데이터 포인트 인덱스 소개
 
@@ -106,11 +99,3 @@ Aspose.Slides for Java를 사용하면 차트가 포함된 PowerPoint 프레젠�
 ### Java용 Aspose.Slides에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Slides for Java에 대한 포괄적인 예제와 설명서는 Aspose 문서 웹사이트에서 찾을 수 있습니다. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

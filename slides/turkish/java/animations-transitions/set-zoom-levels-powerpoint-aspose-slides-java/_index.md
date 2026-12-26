@@ -66,10 +66,6 @@ url: /tr/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te slayt yakınlaştırmasını ayarlama – Aspose.Slides for Java rehberi
 
 ## Giriş
@@ -255,11 +251,3 @@ Bu kaynakları keşfederek Aspose.Slides for Java ile PowerPoint sunumlarınız�
 - [Aspose.Slides for Java ile Programlı Olarak PowerPoint Slayt Ana Görünümünü Değiştirme](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Aspose.Slides for Java ile PowerPoint Slayt Notları Küçük Resimlerini Oluşturma](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Aspose.Slides for Java ile Notlu PowerPoint Slaytını PDF’ye Dönüştürme](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

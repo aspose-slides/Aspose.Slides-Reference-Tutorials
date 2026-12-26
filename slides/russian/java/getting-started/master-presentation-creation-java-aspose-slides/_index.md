@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер создания презентаций на Java с использованием Aspose.Slides: подробное руководство
 
 **Создавайте, настраивайте и сохраняйте презентации с легкостью с помощью Aspose.Slides для Java**
@@ -247,11 +242,3 @@ Aspose.Slides для Java можно использовать в различн�
 - Оптимизируйте отображение форм и текста для больших презентаций.
 
 Убедитесь, что весь код протестирован в различных средах на совместимость.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

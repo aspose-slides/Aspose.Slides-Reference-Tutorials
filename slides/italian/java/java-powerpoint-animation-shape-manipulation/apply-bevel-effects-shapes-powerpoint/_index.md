@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare effetti smussati alle forme in PowerPoint
 
 ## Introduzione
@@ -100,11 +94,3 @@ Utilizzando Aspose.Slides per Java è possibile aggiungere varie forme, come ret
 Sì, Aspose.Slides per Java consente di applicare vari effetti 3D, tra cui effetti di profondità, di illuminazione e di telecamera.
 ### Dove posso ottenere supporto per Aspose.Slides per Java?
 Puoi ottenere supporto dalla community Aspose e dal team di supporto su [forum di supporto](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

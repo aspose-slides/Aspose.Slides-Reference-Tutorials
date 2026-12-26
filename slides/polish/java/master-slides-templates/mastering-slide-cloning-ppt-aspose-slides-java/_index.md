@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie klonowania slajdów w prezentacjach PowerPoint za pomocą Aspose.Slides dla Java
 
 Czy chcesz usprawnić duplikację slajdów w prezentacjach PowerPoint? Ten przewodnik przedstawia potężne rozwiązanie wykorzystujące Aspose.Slides dla Java, umożliwiające programowe klonowanie slajdów i oszczędzanie czasu. Dowiedz się, jak skutecznie zautomatyzować ten proces.
@@ -128,11 +123,3 @@ tym samouczku nauczyłeś się, jak klonować slajdy w prezentacji PowerPoint za
 - Bezpłatna wersja próbna: [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/slides/java/)
 - Licencja tymczasowa: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - Wsparcie: [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

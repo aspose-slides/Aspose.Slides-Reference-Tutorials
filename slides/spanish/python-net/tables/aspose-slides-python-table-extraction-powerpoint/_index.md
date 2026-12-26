@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraer valores de tabla de PowerPoint con Aspose.Slides Python
 
 ## Introducción
@@ -157,11 +152,3 @@ estas alturas, ya deberías tener un conocimiento sólido de cómo usar Aspose.S
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, podrás gestionar y extraer datos valiosos de tus presentaciones de PowerPoint de forma eficiente con Aspose.Slides Python. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

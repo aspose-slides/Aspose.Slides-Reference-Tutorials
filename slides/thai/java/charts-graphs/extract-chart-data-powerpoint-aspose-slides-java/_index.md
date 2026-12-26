@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงข้อมูลแผนภูมิจากการนำเสนอ PowerPoint โดยใช้ Aspose.Slides Java
 
 **เชี่ยวชาญการดึงข้อมูลแผนภูมิโดยตรงจากการนำเสนอ PowerPoint ด้วย Aspose.Slides Java เพื่อการวิเคราะห์และการรายงานข้อมูลที่ได้รับการปรับปรุง**
@@ -203,11 +198,3 @@ try {
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ก้าวสู่โลกแห่งการดึงข้อมูลด้วย Aspose.Slides Java และเปลี่ยนแปลงวิธีการโต้ตอบกับการนำเสนอ PowerPoint ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

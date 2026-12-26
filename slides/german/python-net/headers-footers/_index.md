@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu PowerPoint-Kopf- und Fußzeilen für Aspose.Slides Python
 
 Unsere Tutorials zu Kopf- und Fußzeilen zeigen Ihnen, wie Sie mit Aspose.Slides in Python konsistentes Branding und Informationen über alle Folien hinweg implementieren. Diese umfassenden Anleitungen zeigen, wie Sie Firmenlogos, Seitenzahlen, Datums-/Uhrzeitinformationen und benutzerdefinierte Metadaten programmgesteuert zu Präsentationen hinzufügen. Jedes Tutorial bietet funktionierende Python-Codebeispiele für gängige Kopf- und Fußzeilenszenarien und unterstützt Sie beim Erstellen von Anwendungen für professionell gestaltete Präsentationen mit konsistenten Informationen über alle Folien hinweg.
@@ -38,11 +33,3 @@ Erfahren Sie, wie Sie Kopf- und Fußzeilen in PowerPoint-Präsentationen mit Asp
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

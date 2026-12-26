@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء المخططات وتحديد موضعها في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -163,11 +158,3 @@ pres.save(
 - **نسخة تجريبية مجانية وترخيص مؤقت**:اختبر الميزات دون قيود من خلال الحصول على نسخة تجريبية مجانية أو ترخيص مؤقت من [تجارب مجانية لـ Aspose](https://releases.aspose.com/slides/python-net/) أو [التراخيص المؤقتة](https://purchase.aspose.com/temporary-license/).
 
 استمتع بالرسم البياني! إذا كانت لديك أسئلة، تفضل بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

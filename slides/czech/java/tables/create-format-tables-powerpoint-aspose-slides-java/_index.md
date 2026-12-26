@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a formátování tabulek v PowerPointu pomocí Aspose.Slides v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -187,11 +182,3 @@ Doporučujeme vám experimentovat s těmito možnostmi a integrovat je do vašic
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že byl tento tutoriál užitečný. Přejeme vám příjemné programování a vylepšování vašich prezentací v PowerPointu s Aspose.Slides pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

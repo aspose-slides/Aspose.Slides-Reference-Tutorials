@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將投影片複製到現有簡報的末尾
-
 
 ## Aspose.Slides for .NET簡介
 
@@ -104,11 +97,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### 我可以使用 Aspose.Slides 修改投影片內容嗎？
 
 絕對地！ Aspose.Slides 不僅允許您複製投影片，還可以透過程式操作其內容，例如文字、圖像、形狀和動畫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

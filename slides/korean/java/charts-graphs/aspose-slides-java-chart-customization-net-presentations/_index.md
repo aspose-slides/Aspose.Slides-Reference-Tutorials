@@ -65,11 +65,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 프레젠테이션에서 Aspose.Slides for Java를 사용한 차트 맞춤 마스터하기
 
 ## 소개
@@ -245,17 +240,8 @@ A: `new Presentation("existing.pptx")`로 파일을 로드하고, 동일한 API 
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [.NET에서 Aspose.Slides를 사용하여 백분율 기반 스택형 컬럼 차트 만드는 방법](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [효과적인 데이터 시각화를 위한 Aspose.Slides .NET으로 차트 시리즈 생성 및 조작 마스터](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Aspose.Slides .NET으로 특정 차트 시리즈 데이터 포인트 지우기](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

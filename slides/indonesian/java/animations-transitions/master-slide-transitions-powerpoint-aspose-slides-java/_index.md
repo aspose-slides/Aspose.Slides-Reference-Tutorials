@@ -77,10 +77,6 @@ url: /id/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PowerPoint dengan transisi menggunakan Aspose.Slides untuk Java
 ## Panduan Langkah‑per‑Langkah
 
@@ -262,11 +258,3 @@ A: Pastikan indeks slide ada (mis., hindari mengakses indeks 2 ketika hanya ad
 - [Cara Menetapkan Transisi pada Slide PowerPoint Menggunakan Aspose.Slides untuk Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Menguasai Animasi Slide Lanjutan di Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [perpustakaan java powerpoint: transisi slide dengan Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

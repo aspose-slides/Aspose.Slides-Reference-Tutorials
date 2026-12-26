@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Bình luận Slide bằng Aspose.Slides
-
 
 Trong thế giới của các bài thuyết trình năng động và tương tác, việc quản lý các bình luận trong slide của bạn có thể là một phần quan trọng của quá trình cộng tác. Aspose.Slides for .NET cung cấp một giải pháp mạnh mẽ và linh hoạt để truy cập và thao tác các bình luận trên slide, nâng cao quy trình làm việc thuyết trình của bạn. Trong hướng dẫn từng bước này, chúng ta sẽ đi sâu vào quá trình truy cập các bình luận trên slide bằng Aspose.Slides for .NET.
 
@@ -120,11 +113,3 @@ Bạn có thể truy cập tài liệu tại [tham khảo.aspose.com/slides/net/
 
 ### Tôi có thể mua giấy phép Aspose.Slides cho .NET không?
 Có, bạn có thể mua giấy phép cho Aspose.Slides cho .NET từ [liên kết này](https://purchase.aspose.com/buy) để khai thác toàn bộ tiềm năng của thư viện trong các dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

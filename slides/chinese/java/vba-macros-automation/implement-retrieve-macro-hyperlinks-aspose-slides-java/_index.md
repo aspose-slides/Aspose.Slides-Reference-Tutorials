@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for Java 中实现和检索宏超链接
 
 在当今的数字演示时代，添加宏超链接等动态元素可以将幻灯片转变为交互式工具。本指南将指导您使用 Aspose.Slides for Java（一个功能强大的库，可丰富您的演示功能）实现和检索宏超链接功能。
@@ -170,11 +165,3 @@ System.out.println("Shape action type is " + actionType);
 - **购买选项**：在此探索购买选项： [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证**：开始免费试用或获取临时许可证： [免费试用](https://releases.aspose.com/slides/java/) | [临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**：加入社区论坛以获得支持： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dữ liệu hiệu quả của Shape Bevel trong PowerPoint
 
 ## Giới thiệu
@@ -66,11 +60,3 @@ Aspose.Slides đảm bảo khả năng tương thích với nhiều phiên bản
 Chắc chắn rồi, bạn có toàn quyền kiểm soát các thuộc tính hiệu ứng vát và có thể tùy chỉnh chúng theo yêu cầu của mình.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được giải đáp mọi thắc mắc, hỗ trợ hoặc tài nguyên bổ sung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

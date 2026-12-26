@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Node dari SmartArt di PowerPoint Menggunakan Python dan Aspose.Slides
 
 Dalam dunia digital yang serba cepat saat ini, membuat presentasi yang efektif sangat penting untuk komunikasi yang jelas. Mengelola presentasi ini dapat menjadi tantangan, terutama jika diperlukan penyesuaian yang tepat seperti menghapus simpul tertentu dari grafik SmartArt. Tutorial ini memandu Anda menggunakan Aspose.Slides untuk Python guna menghapus simpul anak tertentu dari objek SmartArt dalam slide PowerPoint Anda.
@@ -138,11 +133,3 @@ Untuk informasi lebih lanjut:
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan lengkap ini, Anda akan diperlengkapi dengan baik untuk menyederhanakan presentasi PowerPoint Anda menggunakan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

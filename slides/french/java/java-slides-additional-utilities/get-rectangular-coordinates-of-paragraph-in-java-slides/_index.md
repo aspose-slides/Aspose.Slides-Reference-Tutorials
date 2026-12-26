@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les coordonnées rectangulaires d'un paragraphe dans les diapositives Java
-
 
 ## Introduction à la récupération des coordonnées rectangulaires d'un paragraphe dans Aspose.Slides pour Java
 
@@ -120,11 +113,3 @@ Vous pouvez trouver plus d'exemples de code et une documentation détaillée pou
 ### Ai-je besoin d’une licence pour utiliser Aspose.Slides pour Java ?
 
 Oui, vous avez généralement besoin d'une licence valide pour utiliser Aspose.Slides pour Java en environnement de production. Vous pouvez obtenir une licence sur le site web d'Aspose. Cependant, une version d'essai peut être proposée à des fins de test et d'évaluation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

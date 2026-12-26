@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất dữ liệu biểu đồ từ PowerPoint bằng Aspose.Slides và Python
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ data += "Câu hỏi thường gặp đã được cập nhật."
 Hướng dẫn toàn diện này sẽ giúp bạn khai thác sức mạnh của Aspose.Slides for Python để quản lý và trích xuất dữ liệu biểu đồ một cách hiệu quả. Chúc bạn viết mã vui vẻ!
 
 data += "Nội dung đã được tối ưu hóa."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

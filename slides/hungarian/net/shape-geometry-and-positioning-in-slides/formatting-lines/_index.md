@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációs sorok formázása az Aspose.Slides .NET oktatóanyaggal
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) t�
 Ideiglenes jogosítványt igényelhetsz [Aspose.Slides ideiglenes licenc](https://purchase.aspose.com/temporary-license/).
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.Slides .NET-hez készült verzióját?
 A terméket megvásárolhatja a [Aspose.Slides vásárlás](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý biểu đồ thuộc tính trong Java Slides
-
 
 ## Giới thiệu về Quản lý Thuộc tính và Biểu đồ trong Java Slides sử dụng Aspose.Slides
 
@@ -206,11 +199,3 @@ Bạn có thể thêm nhiều điểm dữ liệu hơn vào một chuỗi bằng
 ### Tôi có thể tùy chỉnh những thuộc tính 3D nào khác?
 
 Bạn có thể khám phá các thuộc tính 3D khác của biểu đồ, chẳng hạn như độ sâu, phối cảnh và ánh sáng, bằng cách tham khảo tài liệu Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

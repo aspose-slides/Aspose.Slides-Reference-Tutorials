@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन और Aspose.Slides का उपयोग करके PDF स्लाइड्स को PowerPoint में कैसे आयात करें
 
 ## परिचय
@@ -151,11 +146,3 @@ PDF से PowerPoint में स्लाइड्स आयात करन�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह गाइड मददगार रही होगी। अगर आपके पास और सवाल हैं, तो बेझिझक संसाधनों का पता लगाएँ या उनके सहायता फ़ोरम पर Aspose समुदाय से जुड़ें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

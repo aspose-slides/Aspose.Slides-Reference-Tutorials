@@ -12,11 +12,6 @@ url: /nl/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe maak je kaartdiagrammen in PowerPoint met Aspose.Slides voor Java
 
 ## Introductie
@@ -225,11 +220,3 @@ A: Gebruik `presentation.getProtectionManager().setPassword("yourPassword");` v√
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

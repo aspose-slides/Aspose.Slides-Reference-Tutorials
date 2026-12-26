@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione delle diapositive con Aspose.Slides per Java: aggiunta e modifica di forme
 
 ## Introduzione
@@ -193,11 +188,3 @@ Padroneggiare Aspose.Slides per Java consente di automatizzare in modo efficient
    - Utilizza blocchi try-catch nel tuo codice per gestire le eccezioni in modo efficiente e fornire meccanismi di fallback.
 2. **Posso aggiungere forme personalizzate utilizzando Aspose.Slides per Java?**
    - Sì, puoi creare forme personalizzate definendone le coordinate e le proprietà.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

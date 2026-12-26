@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير بيانات الرسم البياني في المصنف الخارجي في شرائح Java
-
 
 ## مقدمة لتحرير بيانات الرسم البياني في المصنف الخارجي في شرائح Java
 
@@ -111,11 +104,3 @@ if (pres != null) pres.dispose();
 ### كيف يمكنني أتمتة هذه العملية لعروض تقديمية متعددة؟
 
 يمكنك إنشاء حلقة لمعالجة عروض تقديمية متعددة، وتحميل كل منها، وإجراء التغييرات المطلوبة، وحفظ العروض التقديمية المعدلة واحدة تلو الأخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

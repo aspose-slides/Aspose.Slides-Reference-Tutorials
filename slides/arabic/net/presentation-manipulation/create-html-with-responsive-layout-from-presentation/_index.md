@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML بتخطيط مستجيب من العرض التقديمي
 
-
 في عصرنا الرقمي، يُعدّ إنشاء محتوى ويب متجاوب مهارةً أساسيةً لمطوري ومصممي الويب. لحسن الحظ، تُسهّل أدواتٌ مثل Aspose.Slides لـ .NET إنشاء HTML بتخطيطات متجاوبة من العروض التقديمية. في هذا البرنامج التعليمي المُفصّل، سنرشدك خلال عملية تحقيق ذلك باستخدام شفرة المصدر المُقدّمة.
-
 
 ## 1. المقدمة
 في عصر العروض التقديمية الغنية بالوسائط المتعددة، من الضروري تحويلها إلى HTML متجاوب لمشاركتها عبر الإنترنت. Aspose.Slides for .NET أداة فعّالة تُمكّن المطورين من أتمتة هذه العملية، مما يوفر الوقت ويضمن تجربة مستخدم سلسة عبر جميع الأجهزة.
@@ -80,11 +72,3 @@ Aspose.Slides for .NET هو منتج تجاري، ولكن يمكنك استكش
 نعم يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 
 الآن وقد أصبح لديك دليل شامل لإنشاء HTML متجاوب من العروض التقديمية، فأنت على الطريق الصحيح لتحسين إمكانية الوصول إلى محتوى الويب الخاص بك وجاذبيته. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

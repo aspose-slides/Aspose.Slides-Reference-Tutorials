@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wdrażanie licencjonowania licznikowego w Aspose.Slides dla języka Python: kompleksowy przewodnik
 
 ## Wstęp
@@ -182,11 +177,3 @@ Aby uzyskać dalszą pomoc:
 - **Bezpłatna wersja próbna:** Wypróbuj to z [Strona wydań](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa:** Złóż wniosek w [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** Dołącz do dyskusji na temat [Fora wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

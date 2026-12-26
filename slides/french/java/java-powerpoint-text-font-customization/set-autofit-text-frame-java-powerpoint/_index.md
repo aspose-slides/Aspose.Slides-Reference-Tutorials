@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'ajustement automatique du cadre de texte dans Java PowerPoint
 
 ## Introduction
@@ -94,11 +88,3 @@ Oui, vous pouvez obtenir un essai gratuit d'Aspose.Slides pour Java à partir de
 Vous pouvez trouver une documentation détaillée pour Aspose.Slides pour Java [ici](https://reference.aspose.com/slides/java/).
 ### Comment puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir un support communautaire et professionnel pour Aspose.Slides pour Java à partir de [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

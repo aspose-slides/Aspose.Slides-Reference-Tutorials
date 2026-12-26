@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet hangot kinyerni PowerPoint hiperhivatkozásokból az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Nyugodtan kísérletezzen ezzel a megoldással, és alakítsa az igényeihez!
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásra az Aspose.Slides Java-verziójával, és aknázd ki a PowerPoint-prezentációk programozott kezelésében rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

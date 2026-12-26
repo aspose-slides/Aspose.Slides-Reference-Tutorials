@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terugvallettertype instellen in Java PowerPoint
 
 ## Invoering
@@ -61,11 +55,3 @@ Ja, Aspose.Slides voor Java is compatibel met populaire Java IDE's zoals Intelli
 Ja, tijdelijke licenties voor Aspose-producten kunnen worden verkregen via [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik ondersteuning vinden voor Aspose.Slides voor Java?
 Voor ondersteuning met betrekking tot Aspose.Slides voor Java, bezoek de [Aspose-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-slide-cloning-techniques/clone-slide-end-another-presentation-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clone Slide at End of Another Presentation
 
 ## Introduction
@@ -89,11 +83,3 @@ Aspose.Slides for Java is a commercial product, but you can download a free tria
 No, once you've downloaded the library, you don't need an internet connection to use it.
 ### Where can I get support if I encounter issues?
 You can get support from the Aspose community forums [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

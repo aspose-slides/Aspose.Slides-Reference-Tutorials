@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte miniatury snímků v plné velikosti pomocí Aspose.Slides pro Javu: Kompletní průvodce
 
 ## Zavedení
@@ -184,11 +179,3 @@ Jste připraveni implementovat tato řešení? Začněte vytvářet úžasné mi
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Začněte ještě dnes prozkoumávat všechny možnosti Aspose.Slides pro Javu a posuňte své prezentace na novou úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la spaziatura delle linee nelle presentazioni di PowerPoint utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -142,11 +137,3 @@ A5: Monitorare l'utilizzo della memoria, ottimizzare il numero di diapositive ca
 - **Scaricamento**: Ottieni le ultime versioni della libreria da [Rilasci di Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Acquistare**: Scopri di più sulle opzioni di acquisto su [Acquista Aspose.Slides](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**: Prova le funzionalità con una licenza temporanea visitando [Licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides للغة Python: إضافة مخطط بياني واسترجاعه
 
 تلعب العناصر المرئية دورًا أساسيًا في جذب الانتباه وعرض المعلومات بفعالية في العروض التقديمية. باستخدام Aspose.Slides لـ Python، يمكنك برمجيًا إضافة مخططات بيانية متطورة إلى شرائحك واسترجاع أبعاد تخطيطها بسلاسة. يرشدك هذا البرنامج التعليمي إلى كيفية إضافة وإدارة تخطيطات المخططات البيانية باستخدام Aspose.Slides، مما يتيح لك إنشاء عروض تقديمية جذابة بسهولة.
@@ -156,11 +151,3 @@ print(f"Plot area - X: {x}, Y: {y}, Width: {w}, Height: {h}")
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

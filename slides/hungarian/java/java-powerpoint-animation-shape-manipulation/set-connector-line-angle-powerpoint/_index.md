@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összekötő vonal szögének beállítása PowerPointban
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Az Aspose.Slides igyekszik támogatni a legtöbb PowerPoint-funkciót. Azonban b
 Természetesen! Az Aspose.Slides széleskörű lehetőségeket kínál az összekötő vonalak testreszabására, beleértve a stílusokat, a vastagságot és a végpontokat, lehetővé téve vizuálisan vonzó prezentációk készítését.
 ### Hol találok támogatást az Aspose.Slides-szal kapcsolatos kérdésekhez?
 Meglátogathatod a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) segítségért a fejlesztési folyamat során felmerülő kérdésekben vagy problémákban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

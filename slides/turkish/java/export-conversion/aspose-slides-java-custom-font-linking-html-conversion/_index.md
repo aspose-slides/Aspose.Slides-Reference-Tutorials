@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile HTML Dönüşümünde Özel Yazı Tipi Bağlantısını Ustalaştırma
 
 ## giriiş
@@ -181,11 +176,3 @@ C5: Yazı tiplerini barındıran sunucunuzun, özellikle HTTPS üzerinden sunuyo
 - **Destek**: Aspose'da tartışmaya katılın [destek forumu](https://forum.aspose.com/c/slides/11) Sorularınız veya sorun giderme yardımı için.
 
 Bu adımları uygulayarak, Aspose.Slides Java'yı kullanarak sunumlarınızı özel yazı tipi bağlantılarıyla sorunsuz bir şekilde dönüştürebilir ve dosyalarınızın nerede görüntülenirse görüntülensin harika görünmesini sağlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

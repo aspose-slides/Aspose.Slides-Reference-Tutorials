@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przycinanie i dodawanie filmów w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 W dzisiejszej erze cyfrowej tworzenie angażujących prezentacji jest kluczowe dla przyciągnięcia uwagi odbiorców. Jednym ze skutecznych sposobów na to jest dodawanie elementów multimedialnych, takich jak filmy. Jednak integrowanie treści wideo z prezentacją może być trudne, szczególnie w przypadku określonych wymagań, takich jak przycinanie czasu rozpoczęcia i zakończenia. Ten samouczek przeprowadzi Cię przez proces korzystania z Aspose.Slides for Java w celu płynnego dodawania i przycinania filmów w prezentacjach PowerPoint.
@@ -191,11 +186,3 @@ Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Wy
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/slides/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegkeret horgonyának beállítása PowerPointban Java segítségével
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Ideiglenes jogosítványt szerezhetsz [itt](https://purchase.aspose.com/temporar
 Igen, letölthetsz egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides for Java-hoz?
 Meglátogathatod a támogatási fórumot [itt](https://forum.aspose.com/c/slides/11) bármilyen kérdés vagy segítség esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

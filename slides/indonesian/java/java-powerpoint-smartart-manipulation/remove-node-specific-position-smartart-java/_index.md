@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Node pada Posisi Tertentu di SmartArt
 
 ## Perkenalan
@@ -70,11 +64,3 @@ Ya, Anda bisa mendapatkan lisensi sementara dari [Di Sini](https://purchase.aspo
 Untuk membeli Aspose.Slides untuk Java, kunjungi halaman pembelian [Di Sini](https://purchase.aspose.com/buy).
 ### Di mana saya dapat menemukan dokumentasi terperinci untuk Aspose.Slides untuk Java?
 Anda dapat mengakses dokumentasi lengkap [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

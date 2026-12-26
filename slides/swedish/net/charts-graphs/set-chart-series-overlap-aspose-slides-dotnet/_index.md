@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man justerar överlappning av diagramserier i Aspose.Slides för .NET
 
 ## Introduktion
@@ -175,11 +170,3 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt!
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här omfattande guiden bör hjälpa dig att effektivt hantera överlappande diagramserier i dina presentationer med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

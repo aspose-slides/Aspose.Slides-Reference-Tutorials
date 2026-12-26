@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογές προσαρμοσμένης μετατροπής PDF για παρουσιάσεις
-
 
 Στον κόσμο της διαχείρισης και χειρισμού εγγράφων, το Aspose.Slides για .NET ξεχωρίζει ως ένα ισχυρό εργαλείο για την εργασία με παρουσιάσεις. Σας επιτρέπει να μετατρέπετε παρουσιάσεις σε διάφορες μορφές, συμπεριλαμβανομένων PDF, με υψηλό επίπεδο προσαρμογής. Σε αυτό το βήμα προς βήμα σεμινάριο, θα εξερευνήσουμε πώς να χρησιμοποιήσετε το Aspose.Slides για .NET για να εκτελέσετε προσαρμοσμένες μετατροπές PDF. Πάρτε λοιπόν τον εξοπλισμό κωδικοποίησης και ας ξεκινήσουμε!
 
@@ -102,11 +95,3 @@ using (Presentation pres = new Presentation(dataDir + "ConvertToPDF.pptx"))
 Για τυχόν τεχνικές ερωτήσεις ή ερωτήσεις σχετικά με τη χρήση, μπορείτε να επισκεφθείτε το φόρουμ της κοινότητας Aspose για υποστήριξη. [εδώ](https://forum.aspose.com/).
 
 Τώρα που έχετε τις γνώσεις για να εκτελέσετε προσαρμοσμένες μετατροπές PDF, προχωρήστε και ξεκλειδώστε νέες δυνατότητες στη διαχείριση εγγράφων με το Aspose.Slides για .NET! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación y formato de autoformas en PowerPoint con Aspose.Slides para .NET: guía paso a paso
 
 ## Introducción
@@ -186,11 +181,3 @@ En este tutorial, exploramos cómo crear y dar formato a autoformas en presentac
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 
 Siguiendo esta guía, estará bien preparado para crear y personalizar autoformas en presentaciones de PowerPoint con Aspose.Slides para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

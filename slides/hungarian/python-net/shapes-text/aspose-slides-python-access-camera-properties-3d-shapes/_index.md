@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D alakzatok kameratulajdonságainak elérése és megjelenítése az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -143,11 +138,3 @@ Készen állsz kipróbálni? Merülj el az alábbi forrásokban, vagy kísérlet
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezekkel az anyagokkal felkészülhetsz arra, hogy felfedezd és megvalósítsd az Aspose.Slides Pythonban található fejlett funkcióit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

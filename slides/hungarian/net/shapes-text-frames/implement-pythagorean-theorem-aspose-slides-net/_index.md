@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A Pitagorasz-tétel implementálása PowerPointban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -180,11 +175,3 @@ A5: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/1
 - **Licenc vásárlása**Látogatás [Vásárlási oldal](https://purchase.aspose.com/buy) további információkért a licenceléssel kapcsolatban.
 - **Ingyenes próbaverzió**: Kezdje el a felfedezést a következővel: [Az Aspose ingyenes próbaverziója](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes engedélyt [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

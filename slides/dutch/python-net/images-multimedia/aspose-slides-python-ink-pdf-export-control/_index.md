@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Inktcontrole in PDF-exporten beheersen met Aspose.Slides voor Python
 
 ## Invoering
@@ -156,11 +151,3 @@ Door inktbeheer onder de knie te krijgen met Aspose.Slides voor Python, kunt u d
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Experimenteer met deze functies en ontdek de verdere mogelijkheden van Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

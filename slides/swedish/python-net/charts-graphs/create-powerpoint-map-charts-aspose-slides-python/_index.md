@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar PowerPoint-kartdiagram med Aspose.Slides för Python
 
 ## Introduktion
@@ -221,11 +216,3 @@ Försök att implementera dessa tekniker i ditt nästa projekt och frigör den f
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Gratis provversion](https://www.aspose.com/purchase/default.aspx?product=slides&fileformat=pptx&platform=python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

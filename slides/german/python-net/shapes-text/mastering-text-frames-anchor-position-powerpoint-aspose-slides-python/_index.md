@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie die Ankerposition von Textrahmen in PowerPoint mit Aspose.Slides für Python fest
 
 ## Einführung
@@ -148,11 +143,3 @@ Speichern Sie Ihre Präsentation abschließend am gewünschten Ort:
 ```python
 # Definieren Sie das Ausgabeverzeichnis und speichern Sie die Präsentation\presentation.save("IHR_AUSGABEVERZEICHNIS/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

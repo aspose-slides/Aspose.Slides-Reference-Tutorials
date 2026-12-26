@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides .NET: Manipulace s grafikou SmartArt v prezentacích v PowerPointu
 
 ## Zavedení
@@ -173,11 +168,3 @@ Naučili jste se, jak manipulovat s objekty SmartArt v prezentacích PowerPointu
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Začněte implementovat tyto výkonné funkce ještě dnes a proměňte způsob, jakým pracujete s prezentacemi v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

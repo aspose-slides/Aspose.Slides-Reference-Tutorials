@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides pro Javu: Zvládnutí práce s tabulkami a textem PPTX v prezentacích PowerPoint
 
 Automatizujte úkoly v PowerPointu bez námahy pomocí **Aspose.Slides pro Javu** manipulovat s tabulkami a textem v souborech PPTX. Tento tutoriál vás provede inicializací prezentací, přístupem ke snímkům, přidáváním a úpravou tabulek, manipulací s textem v buňkách, klonováním řádků a sloupců a efektivním ukládáním změn.
@@ -216,11 +211,3 @@ Nyní jste zvládli základy používání Aspose.Slides pro Javu k manipulaci s
 - „Aspose.Slides pro Javu“
 - „Manipulace s tabulkami PPTX“
 - "Automatizace PowerPointu s Javou"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

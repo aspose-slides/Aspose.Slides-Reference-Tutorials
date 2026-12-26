@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างแผนภูมิหลักใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -219,11 +214,3 @@ presentation.Save(dataDir + "/ConfigureRotationAndDataPoints_out.pptx", SaveForm
 
 **ถาม: ฉันจะปรับแต่งลักษณะของแผนภูมิของฉันเพิ่มเติมได้อย่างไร**
 ก: สำรวจเอกสาร Aspose.Slides เพื่อดูตัวเลือกการปรับแต่งขั้นสูง เช่น รูปแบบสีและการจัดรูปแบบป้ายข้อมูล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

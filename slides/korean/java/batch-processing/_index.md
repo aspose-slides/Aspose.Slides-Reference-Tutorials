@@ -76,10 +76,6 @@ url: /ko/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 배치 처리를 사용하여 PPTX를 PDF로 변환
 
 대규모로 PowerPoint Java 프레젠테이션을 배치 처리하고 **PPTX를 PDF로 변환**해야 한다면, 올바른 곳에 오셨습니다. 이 허브는 Aspose.Slides for Java를 사용하여 대량 변환을 자동화하고, 슬라이드를 프로그래밍 방식으로 조작하며, 반복 작업을 일정에 따라 실행하는 방법을 보여주는 실습 튜토리얼을 모아놓았습니다. 서버‑사이드 서비스, 데스크톱 유틸리티, 또는 엔터프라이즈 워크플로우를 구축하든, 이 가이드는 빠르고 안정적으로 시작하는 데 필요한 코드를 제공합니다.
@@ -201,12 +197,3 @@ A: 예. API를 통해 슬라이드 노트와 숨겨진 도형에 접근하여 �
 - [Aspose.Slides Java를 사용한 PPTX를 PDF로 변환: 포괄적인 가이드](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용한 특정 PowerPoint 슬라이드를 PDF로 변환하는 방법 | 내보내기 및 변환 가이드](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [Aspose.Slides Java를 사용한 핸드아웃 레이아웃으로 PPT를 PDF로 변환 | 내보내기 및 변환 가이드](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

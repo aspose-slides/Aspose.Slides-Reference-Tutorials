@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció konvertálása GIF animációvá
-
 
 mai digitális korban a vizuális tartalom létfontosságú szerepet játszik a kommunikációban. Előfordulhat, hogy egy prezentációt GIF animációvá kell konvertálni, hogy vonzóbbá és megoszthatóbbá tegyük. Szerencsére az Aspose.Slides for .NET segítségével ez a feladat egyszerűvé válik. Ebben az oktatóanyagban végigvezetünk a prezentáció GIF animációvá konvertálásának folyamatán a következő forráskód segítségével.
 
@@ -88,11 +81,3 @@ Igen, testreszabhatod az átmeneti effektusokat és más paramétereket a kódba
 
 ### 5. kérdés: Hol férhetek hozzá az oktatóanyag forráskódjához?
 A forráskódot és további oktatóanyagokat az Aspose.Slides dokumentációjában találod. [itt](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Kullanılmayan Düzen Ana Sayfasını Kaldırın
-
 
 ## Java Slaytlarında Kullanılmayan Düzen Ana Öğesini Kaldırma Girişi
 
@@ -131,11 +124,3 @@ Hayır, kullanılmayan düzen ana şablonlarını kaldırmak slaytlarınızın b
 ### Bu makalede kullanılan kaynak kodlara nereden ulaşabilirim?
 
 Bu makalede kullanılan kaynak kodunu her adımda sağlanan kod parçacıkları içinde bulabilirsiniz. Sunumlarınızdaki kullanılmayan düzen ana öğelerinin kaldırılmasını uygulamak için kodu Java projenize kopyalayıp yapıştırmanız yeterlidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

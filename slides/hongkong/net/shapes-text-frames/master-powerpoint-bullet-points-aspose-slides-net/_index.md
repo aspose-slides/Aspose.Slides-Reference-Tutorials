@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PowerPoint 專案重點：使用 Aspose.Slides .NET
 
 歡迎閱讀使用 Aspose.Slides for .NET 在 PowerPoint 中建立和自訂項目符號的綜合指南。無論您是自動建立簡報的開發人員還是掌握 PowerPoint 的高級功能，本教學都是為您量身定制的。了解 Aspose.Slides 如何改變您處理投影片中項目符號的方法。
@@ -193,12 +188,3 @@ if (!isExists)
    - 使用 `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` 在哪裡 `yourCharacterCode` 是您想要的符號的 Unicode 程式碼。
 3. **如果我的目錄路徑包含空格或特殊字元怎麼辦？**
    - 將路徑括在引號中，例如， `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

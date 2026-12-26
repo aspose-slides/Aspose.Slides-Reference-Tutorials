@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea una geometria stellare personalizzata in Python usando Aspose.Slides per le presentazioni
 
 ## Introduzione
@@ -203,11 +198,3 @@ Per esplorare ulteriormente le potenzialità di Aspose.Slides, valuta la possibi
 - **Forum di supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Pronti a provare a creare geometrie personalizzate nelle vostre presentazioni? Iniziate oggi stesso con Aspose.Slides per Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

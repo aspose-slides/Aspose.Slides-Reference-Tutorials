@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 在 PowerPoint 中使用預設字體
 
 ## 介紹
@@ -79,11 +73,3 @@ Aspose.Slides for Java 支援多種 PowerPoint 版本，確保跨不同環境的
 是的，您可以透過以下網址免費試用 Aspose.Slides for Java： [releases.aspose.com](https://releases。aspose.com/).
 ### 我可以在哪裡獲得 Aspose.Slides for Java 的臨時授權？
 您可以從 [購買頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

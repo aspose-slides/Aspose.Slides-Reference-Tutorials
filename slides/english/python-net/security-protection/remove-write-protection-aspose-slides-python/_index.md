@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Remove Write Protection from PowerPoint Using Aspose.Slides in Python
 
 ## Introduction
@@ -152,11 +147,3 @@ You now have the skills to handle write protection in PowerPoint files using Asp
 - **Free Trial**: Start with a free trial at [Aspose Free Trial](https://releases.aspose.com/slides/python-net/).
 - **Temporary License**: Obtain a temporary license from [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: Get help on the [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

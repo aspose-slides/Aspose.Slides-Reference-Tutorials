@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser les animations PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -74,11 +68,3 @@ Explorez le [documentation](https://reference.aspose.com/slides/net/) pour des e
 Visite [ici](https://purchase.aspose.com/temporary-license/) pour obtenir des informations sur l'obtention d'un permis temporaire.
 ### Besoin d'aide ou avez-vous d'autres questions ?
 Engagez-vous avec la communauté Aspose.Slides sur le [forum d'assistance](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

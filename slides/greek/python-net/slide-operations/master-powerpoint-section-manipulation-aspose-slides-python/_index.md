@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική διαχείριση ενοτήτων PowerPoint χρησιμοποιώντας Aspose.Slides σε Python
 
 Ανακαλύψτε πώς να διαχειρίζεστε εύκολα ενότητες σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο λεπτομερής οδηγός καλύπτει τη φόρτωση, την αναδιάταξη, την αφαίρεση, την προσθήκη, τη μετονομασία ενοτήτων και την αποτελεσματική αποθήκευση της παρουσίασής σας.
@@ -156,11 +151,3 @@ A5: Βεβαιωθείτε ότι οι δείκτες ενότητας αναφ�
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε άρτια εξοπλισμένοι για να χειρίζεστε ενότητες του PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python. Δοκιμάστε να εφαρμόσετε αυτές τις λύσεις στα έργα σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

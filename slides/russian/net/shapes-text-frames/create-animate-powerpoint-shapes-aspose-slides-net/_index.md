@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и анимация фигур PowerPoint с помощью Aspose.Slides для .NET: подробное руководство
 
 ## Введение
@@ -34,7 +29,6 @@
 ### Требования к настройке среды
 - Среда разработки с установленной .NET (например, Visual Studio).
   
-
 ### Необходимые знания
 - Базовые знания C# и знакомство с объектно-ориентированным программированием.
 - Некоторые знания о работе с презентациями в PowerPoint будут полезны.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Сохраните презентацию по указанному пути в формате PPTX.
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

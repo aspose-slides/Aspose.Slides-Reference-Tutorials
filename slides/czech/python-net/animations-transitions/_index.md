@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro animace a přechody v PowerPointu pro Aspose.Slides v Pythonu
 
 Naučte se vytvářet dynamické prezentace s našimi tutoriály o animacích Aspose.Slides pro vývojáře v Pythonu. Tyto podrobné průvodce vás provedou přidáváním přechodů mezi snímky, implementací animací prvků, konfigurací načasování a efektů a programově vytvářením interaktivních sekvencí. Každý tutoriál obsahuje praktické příklady kódu v Pythonu, které ukazují, jak vytvářet poutavé prezentace s profesionálními animačními efekty, jež vylepšují prezentování obsahu a zapojení publika.
@@ -92,11 +87,3 @@ Naučte se, jak bez problémů přizpůsobit efekty po animaci v PowerPointu pom
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

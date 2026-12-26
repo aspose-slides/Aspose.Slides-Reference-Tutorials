@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση κόμβου από το SmartArt στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ pres.save(dataDir + "RemoveSmartArtNode_out.pptx", SaveFormat.Pptx);
 Φυσικά! Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για Java από [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Για οποιαδήποτε τεχνική βοήθεια ή απορία, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

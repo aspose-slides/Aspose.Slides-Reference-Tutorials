@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So legen Sie den Übergangsmorphtyp auf der Folie mit Aspose.Slides fest
-
 
 In der Welt dynamischer Präsentationen können die richtigen Übergänge den entscheidenden Unterschied machen. Aspose.Slides für .NET ermöglicht Entwicklern die Erstellung beeindruckender PowerPoint-Präsentationen. Eine seiner spannenden Funktionen ist die Möglichkeit, Übergangseffekte festzulegen. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie den Übergangsmorph-Typ auf einer Folie mit Aspose.Slides für .NET festlegen. Dies verleiht Ihren Präsentationen nicht nur einen professionellen Touch, sondern verbessert auch das allgemeine Benutzererlebnis.
 
@@ -109,13 +102,3 @@ Bei technischen oder produktbezogenen Fragen können Sie die [Aspose.Slides für
 ### 5. Welche anderen Übergangseffekte kann ich mit Aspose.Slides für .NET anwenden?
 
 Aspose.Slides für .NET bietet eine Vielzahl von Übergangseffekten, darunter Überblendungen, Pushes, Wipes und mehr. Sie können die Dokumentation auf der [Aspose.Slides für .NET-Dokumentationsseite](https://reference.aspose.com/slides/net/) für Details zu allen verfügbaren Übergangstypen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء عرض تقديمي وتكوينه باستخدام Aspose.Slides Java
 
 إنشاء عروض تقديمية ديناميكية برمجيًا يُسهّل سير العمل، خاصةً عند التعامل مع تصورات البيانات كالمخططات البيانية. في هذا البرنامج التعليمي، ستتعلم كيفية إنشاء عروض تقديمية وتكوينها باستخدام Aspose.Slides لجافا، مما يُتيح أتمتة إنشاء عروض تقديمية جذابة بصريًا وغنية بالمعلومات.
@@ -194,11 +189,3 @@ A1: مطلوب JDK 1.6 أو أعلى.
 - **نسخة تجريبية مجانية**: [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

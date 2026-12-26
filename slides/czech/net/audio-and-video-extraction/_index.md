@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrakce zvuku a videa
-
 
 ## Zavedení:
 
@@ -39,11 +32,3 @@ Naučte se, jak extrahovat zvuk z hypertextových odkazů pomocí Aspose.Slides 
 Naučte se, jak extrahovat zvuk z časových os PowerPointu pomocí Aspose.Slides pro .NET. Podrobný návod s příklady kódu.
 ### [Extrahovat video ze snímku](./extract-video/)
 Zvládněte extrakci videa z PowerPointových slidů pomocí Aspose.Slides pro .NET. Postupujte podle našeho návodu s příklady kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

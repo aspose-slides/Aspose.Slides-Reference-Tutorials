@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como clonar um slide dentro da mesma apresentação usando Aspose.Slides para Java
 
 Clonar slides dentro da mesma apresentação pode economizar tempo e esforço, especialmente ao trabalhar em apresentações grandes ou complexas. Neste tutorial, mostraremos como clonar um slide usando o Aspose.Slides para Java, uma maneira eficiente de gerenciar seus arquivos do PowerPoint programaticamente.
@@ -182,11 +177,3 @@ R: A clonagem geralmente é simples, mas certifique-se de que seu ambiente Java 
 - [Teste grátis](https://releases.aspose.com/slides/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

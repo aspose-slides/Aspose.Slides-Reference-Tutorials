@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中转换笔记幻灯片视图
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中转换笔记幻灯片视图的简介
 
@@ -109,12 +102,3 @@ Aspose.Slides 旨在兼容各种 PowerPoint 格式，包括最新版本。但是
 ### 在哪里可以找到更多 Aspose.Slides for Java 的代码示例和教程？
 
 您可以在 [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)。浏览文档以了解有关这个强大库的功能的更多信息。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

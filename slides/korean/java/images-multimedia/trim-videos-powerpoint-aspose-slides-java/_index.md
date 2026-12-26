@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 비디오 트리밍 및 추가
 
 오늘날의 디지털 시대에 청중의 관심을 사로잡는 매력적인 프레젠테이션을 만드는 것은 매우 중요합니다. 효과적인 방법 중 하나는 비디오와 같은 멀티미디어 요소를 추가하는 것입니다. 하지만 비디오 콘텐츠를 프레젠테이션에 통합하는 것은 어려울 수 있으며, 특히 시작 및 종료 시간 조정과 같은 특정 요구 사항을 처리할 때 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 비디오를 원활하게 추가하고 다듬는 방법을 안내합니다.
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/VideoTrimming-out.pptx", SaveFormat.Pptx);
 - [무료 체험판 액세스](https://releases.aspose.com/slides/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

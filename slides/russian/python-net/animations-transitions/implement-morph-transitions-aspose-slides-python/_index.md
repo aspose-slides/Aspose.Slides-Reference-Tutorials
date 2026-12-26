@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация морфинговых переходов в презентациях PowerPoint с использованием Aspose.Slides для Python
 
 ## Введение
@@ -166,11 +161,3 @@ A5: Регулярно сохраняйте презентации, эффект
 - **Форум поддержки**: [Поддержка слайдов Aspose](https://forum.aspose.com/c/slides/11)
 
 С этими ресурсами вы хорошо подготовлены к изучению всех возможностей Aspose.Slides для Python и выведете свои презентации PowerPoint на новый уровень. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

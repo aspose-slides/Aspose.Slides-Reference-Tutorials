@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi bản trình bày PowerPoint sang PDF với phông chữ không được hỗ trợ bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
    - Có, Aspose.Slides hỗ trợ nhiều định dạng xuất khác nhau như PPTX, XLSX, v.v.
 4. **Nếu bài thuyết trình của tôi chứa hình ảnh hoặc tệp đa phương tiện thì sao?**
    - Aspose.Slides xử lý hiệu quả các phương tiện nhúng trong bài thuyết trình trong quá trình chuyển đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

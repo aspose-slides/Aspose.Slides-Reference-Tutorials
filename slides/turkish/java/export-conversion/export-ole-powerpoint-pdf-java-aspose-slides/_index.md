@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak OLE Nesnelerini PowerPoint'ten PDF'ye Aktarma
 
 Günümüzün dijital çağında, belgeleri etkin bir şekilde yönetmek ve dönüştürmek işletmeler ve profesyoneller için olmazsa olmazdır. Bu eğitim, nasıl yararlanabileceğinizi göstermektedir **Java için Aspose.Slides** Gömülü verileri koruyarak OLE (Nesne Bağlama ve Gömme) nesnelerini PowerPoint (PPTX) dosyalarından PDF'lere aktarmak.
@@ -161,11 +156,3 @@ Sonraki adımlar bu işlevselliği daha büyük bir uygulamaya entegre etmeyi ve
 - **Lisans Satın Al**: Satın alma seçeneklerini keşfedin [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz denemeyle başlayın veya geçici lisans için başvurun [Geçici Lisans Bağlantısı](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu**: Daha fazla soru için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides Kullanarak SmartArt Nasıl Oluşturulur ve Küçük Resimler Nasıl Çıkarılır
 
 İster bir iş raporu, ister bir eğitim slayt gösterisi hazırlıyor olun, görsel olarak çekici sunumlar oluşturmak çok önemlidir. Sunumlarınızı geliştirmenin bir yolu, bilgileri etkili bir şekilde iletmek için SmartArt grafikleri kullanmaktır. Bu eğitim, bir sunumda SmartArt şekli oluşturma ve Java için Aspose.Slides kullanarak alt notundan bir küçük resim çıkarma konusunda size rehberlik edecektir.
@@ -166,11 +161,3 @@ Bu yetenekleri denemenizi ve bunların ihtiyaçlarınızı en iyi şekilde nası
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java'yı deneyin ve sunumlarınızın tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

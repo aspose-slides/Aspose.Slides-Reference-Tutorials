@@ -48,10 +48,6 @@ url: /ja/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用して PowerPoint にクラスター化縦棒グラフを追加する方法
 
 ## はじめに
@@ -248,11 +244,3 @@ A5: ライブラリは **50 種類以上** のチャートをサポートし、�
 - [Java 用 Aspose.Slides でのチャート作成ガイド](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法: ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java で PowerPoint チャートにアニメーションを追加する – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

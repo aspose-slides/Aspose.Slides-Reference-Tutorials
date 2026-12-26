@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat horní a dolní index v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -189,11 +184,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí Aspose.Slides nebo je
 - **Podpora**: Připojte se k komunitnímu fóru a získejte další podporu a diskuze na adrese [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 S touto příručkou jste nyní vybaveni k vytváření dynamických prezentací, které efektivně využívají formátování textu pomocí horního a dolního indexu. Přejeme vám příjemné prezentování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

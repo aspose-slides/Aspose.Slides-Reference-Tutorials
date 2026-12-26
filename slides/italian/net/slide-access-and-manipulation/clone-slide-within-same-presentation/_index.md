@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clona diapositiva all'interno della stessa presentazione
-
 
 ## Introduzione ad Aspose.Slides per .NET
 
@@ -113,11 +106,3 @@ Sì, puoi clonare le diapositive tra diverse presentazioni utilizzando tecniche 
 ### Dove posso trovare maggiori informazioni su Aspose.Slides per .NET?
 
 Per documentazione ed esempi più dettagliati, puoi visitare il [Documentazione di Aspose.Slides per .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

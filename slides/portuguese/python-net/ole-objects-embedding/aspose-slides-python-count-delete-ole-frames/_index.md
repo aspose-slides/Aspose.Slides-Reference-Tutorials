@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Contar e excluir quadros de objetos OLE com Aspose.Slides para Python
 
 No cenário digital moderno, a gestão eficaz de apresentações é crucial. Este tutorial ensinará como usar **Aspose.Slides para Python** para contar e excluir quadros OLE (Object Linking and Embedding) em apresentações do PowerPoint, otimizando a qualidade do conteúdo e o desempenho do arquivo.
@@ -149,11 +144,3 @@ Próximos passos? Experimente integrar esses recursos em um pipeline automatizad
 - [Baixe Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)
 - [Licença de compra](https://purchase.aspose.com/buy)
 - [Teste gratuito e licença temporária](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

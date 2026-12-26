@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng âm thanh vào slide PowerPoint bằng Aspose.Slides .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ Bây giờ bạn đã biết cách thêm khung âm thanh nhúng vào trang chi�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã có thể tận dụng Aspose.Slides cho .NET trong các dự án của mình và tạo các bài thuyết trình PowerPoint hấp dẫn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

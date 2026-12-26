@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat grafy do slidů pomocí Aspose.Slides pro Python: Podrobný návod
 
 ## Zavedení
@@ -214,11 +209,3 @@ Pro další zkoumání a podporu:
 - **Dokumentace**: [Dokumentace Aspose](https://reference.aspose.com/slides/python-net/)
 - **Stáhnout**: [Aspose Releases](https://releases.aspose.com/slides/python-net/)
 - **Nákup**: [Nákup Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

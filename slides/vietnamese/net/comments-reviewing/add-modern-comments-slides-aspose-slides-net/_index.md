@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm bình luận hiện đại vào slide bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Hãy thử áp dụng giải pháp này vào dự án của bạn nhé!
 - [Hỗ trợ và Diễn đàn](https://forum.aspose.com/c/slides/11)
 
 Bằng cách nắm vững các kỹ thuật này, bạn có thể cải thiện đáng kể bài thuyết trình PowerPoint của mình bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

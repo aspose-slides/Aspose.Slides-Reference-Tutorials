@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier la diapositive dans une nouvelle présentation avec la diapositive principale
-
 
 Dans le monde de la conception et de la gestion de présentations, l'efficacité est essentielle. En tant que rédacteur de contenu, je vous guide dans la copie d'une diapositive dans une nouvelle présentation avec un masque de diapositive grâce à Aspose.Slides pour .NET. Que vous soyez un développeur expérimenté ou un novice, ce tutoriel étape par étape vous aidera à maîtriser cette compétence essentielle. C'est parti !
 
@@ -109,7 +102,6 @@ Ce code enregistre la présentation de destination avec la diapositive copiée.
 
 Dans ce guide étape par étape, vous avez appris à copier une diapositive dans une nouvelle présentation avec un masque de diapositive grâce à Aspose.Slides pour .NET. Cette compétence est précieuse pour quiconque travaille avec des présentations, car elle permet de réutiliser efficacement le contenu des diapositives et de conserver une conception cohérente. Vous pouvez désormais créer plus facilement des présentations dynamiques et attrayantes.
 
-
 ## FAQ
 
 ### Qu'est-ce qu'Aspose.Slides pour .NET ?
@@ -126,11 +118,3 @@ Vous pouvez acheter une licence sur le site Web d'Aspose : [Acheter Aspose.Slide
 
 ### Où puis-je obtenir le soutien de la communauté et discuter d'Aspose.Slides pour .NET ?
 Vous pouvez rejoindre la communauté Aspose et demander de l'aide à [Forum d'assistance Aspose.Slides pour .NET](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

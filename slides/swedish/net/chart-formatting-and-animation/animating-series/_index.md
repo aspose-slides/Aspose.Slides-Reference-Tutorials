@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animera diagramserier med Aspose.Slides för .NET
-
 
 Vill du ge dina presentationer lite extra liv med animerade diagram? Aspose.Slides för .NET är här för att ge dina diagram liv. I den här steg-för-steg-guiden visar vi dig hur du animerar serier i ett diagram med Aspose.Slides för .NET. Men innan vi dyker in i handlingen, låt oss gå igenom förutsättningarna.
 
@@ -31,7 +24,6 @@ Se till att du har Aspose.Slides för .NET-biblioteket installerat. Om du inte r
 Förbered en PowerPoint-presentation (PPTX) med ett befintligt diagram som du vill animera.
 
 Nu när vi har uppfyllt förutsättningarna, låt oss dela upp processen i en serie steg för att animera diagramserien.
-
 
 ## Steg 1: Importera nödvändiga namnrymder
 
@@ -117,11 +109,3 @@ Ja, du kan prova biblioteket med en gratis provperiod från [Aspose.Slides för 
 
 ### Var kan jag köpa en licens för Aspose.Slides för .NET?
 Du kan skaffa en licens för Aspose.Slides för .NET från köpsidan. [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать презентацию в PDF в формате раздаточного материала с помощью Aspose.Slides .NET
 
 ## Введение
@@ -166,12 +161,3 @@ A5: Да, вы можете настроить вывод PDF-файла с по
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Это всеобъемлющее руководство должно помочь вам эффективно внедрить Aspose.Slides: Export PPT to PDF Handout в C#. Попробуйте и увидите, какую разницу это может дать!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предварительный просмотр вывода презентаций на печать в Aspose.Slides
 
 ## Введение
@@ -79,11 +73,3 @@ pres.Print(printerSettings);
 Посещать [Временная лицензия](https://purchase.aspose.com/temporary-license/) для получения временной лицензии в целях тестирования.
 ### Нужна поддержка или у вас есть еще вопросы?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) получить помощь и связаться с сообществом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

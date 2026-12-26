@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Kustomisasi Tabel di PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -204,11 +199,3 @@ Siap untuk melangkah lebih jauh? Cobalah fitur-fitur ini di proyek Anda berikutn
 ## Sumber daya
 - [Dokumentasi Resmi Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Halaman Produk Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Metin Çerçevesi Düzenlemesinde Ustalaşma
 ## giriiş
 Hiç PowerPoint sunumunda metin çerçevelerini programatik olarak ayarlama zorluğuyla karşılaştınız mı? İster rapor oluşturmayı otomatikleştirin ister şablonları özelleştirin, sunumları düzenlemek zamandan tasarruf sağlayabilir ve verimliliği artırabilir. Bu eğitim, kullanımınızda size rehberlik edecektir **.NET için Aspose.Slides** Bir PowerPoint dosyasını yüklemek ve metin çerçevesi özelliklerini sorunsuz bir şekilde ayarlamak için.
@@ -120,11 +115,3 @@ Animasyon efektleri veya slayt geçişleri gibi daha gelişmiş işlevleri keşf
 - **Ücretsiz Deneme**: [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

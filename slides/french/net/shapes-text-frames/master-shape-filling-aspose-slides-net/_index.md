@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le remplissage de formes avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -157,11 +152,3 @@ Vous maîtrisez désormais le remplissage de formes avec des couleurs unies grâ
 - **Soutien**: [Forum des diapositives Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce guide, vous serez parfaitement équipé pour améliorer vos présentations avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

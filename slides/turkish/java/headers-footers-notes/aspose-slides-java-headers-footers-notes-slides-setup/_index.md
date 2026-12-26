@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides ile Not Slaytları için Üstbilgiler ve Altbilgiler Nasıl Ayarlanır
 
 Aspose.Slides for Java kullanarak not slaytları için başlık ve altbilgileri ayarlamaya yönelik bu kapsamlı kılavuza hoş geldiniz. Ekibiniz veya müşterileriniz için sunumlar hazırlıyor olun, tüm slaytlarda tutarlı başlık ve altbilgi bilgilerine sahip olmak belgelerinizin profesyonelliğini önemli ölçüde artırabilir.
@@ -177,11 +172,3 @@ A: Yalnızca gerekli slaytları yükleyerek ve uygun bellek yönetimi uygulamala
 - **İndirmek**: [Java Sürümleri için Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Satın almak**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Slides'ı Ücretsiz Deneyin](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

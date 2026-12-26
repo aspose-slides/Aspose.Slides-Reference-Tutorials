@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de cabeçalhos e rodapés no PowerPoint com Aspose.Slides para Python
 
 Na era digital atual, criar apresentações profissionais é crucial. Seja para preparar um pitch de negócios ou ministrar uma palestra educacional, slides bem elaborados com cabeçalhos e rodapés adequados são essenciais. Este tutorial orienta você a usar o Aspose.Slides para Python para gerenciar cabeçalhos e rodapés em slides de notas do PowerPoint com eficiência.
@@ -180,11 +175,3 @@ Experimente implementar essas técnicas de gerenciamento de cabeçalhos e rodap�
 - **Documentação:** [Referência da API Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Biblioteca de downloads:** [Downloads do Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licença de compra:** [Compre Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

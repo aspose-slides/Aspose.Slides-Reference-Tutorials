@@ -68,10 +68,6 @@ url: /tr/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Slides for PowerPoint kullanarak kutu grafiği (box plot) oluşturma
 
 Bu rehberde Aspose.Slides kullanarak Java ile kutu grafiği oluşturacak ve grafiği doğrudan bir PowerPoint slaytına yerleştireceksiniz. Programatik olarak kutu‑ve‑bıyık (box‑and‑whisker) grafikler oluşturmak, ham istatistiksel verileri Java kodunuzdan çıkmadan net görsel içgörülere dönüştürmenizi sağlar. PowerPoint raporlamasını otomatikleştirmeniz gerekiyorsa, Aspose.Slides for Java güvenilir, yüksek performanslı bir API sunar.
@@ -307,11 +303,3 @@ Bu kılavuzu izleyerek Java uygulamalarınızda istatistiksel olarak zengin kutu
 - [Java için Aspose.Slides kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java ile Aspose.Slides kullanarak PowerPoint grafiği oluşturma](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Java için Aspose.Slides ile PowerPoint grafiğine animasyon ekleme – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

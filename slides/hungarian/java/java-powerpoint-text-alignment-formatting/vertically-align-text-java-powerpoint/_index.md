@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg függőleges igazítása Java PowerPointban
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Az Aspose.Slides támogatja a Microsoft PowerPoint összes főbb verziójával k
 Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért, API-referenciákért és kódmintákért.
 ### Hogyan kaphatok támogatást az Aspose.Slides-hoz?
 Technikai segítségért és közösségi támogatásért látogassa meg a következőt: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

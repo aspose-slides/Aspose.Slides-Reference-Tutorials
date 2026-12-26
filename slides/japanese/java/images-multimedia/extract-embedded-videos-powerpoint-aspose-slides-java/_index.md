@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint プレゼンテーションから埋め込みビデオを抽出する
 
 ## 導入
@@ -173,11 +168,3 @@ fop.close();
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドでは、Aspose.Slides for Java を使用して PowerPoint プレゼンテーションに埋め込まれたビデオコンテンツを効率的に管理するための知識を習得できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

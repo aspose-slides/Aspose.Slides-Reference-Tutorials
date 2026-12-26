@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste stervormen maken en opslaan in .NET-presentaties met Aspose.Slides
 
 Door unieke vormen zoals sterren toe te voegen, kun je je presentatieslides van gewoon naar buitengewoon transformeren. Deze tutorial begeleidt je bij het maken en opslaan van aangepaste stervormige geometrieën met Aspose.Slides voor .NET, waardoor je presentaties aantrekkelijker en visueel aantrekkelijker worden.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

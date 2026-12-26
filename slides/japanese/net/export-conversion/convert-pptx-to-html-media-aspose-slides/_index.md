@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PPTX をメディア付き HTML に変換する
 
 ## 導入
@@ -170,11 +165,3 @@ PPTX をメディア付きの HTML に変換すると便利な実際のシナリ
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 変換を楽しんで、Aspose.Slides for .NET の幅広い機能を自由に探索してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

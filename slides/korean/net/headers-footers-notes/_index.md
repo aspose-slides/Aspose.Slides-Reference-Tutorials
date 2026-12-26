@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET용 PowerPoint 머리글, 바닥글 및 메모 자습서
 
 .NET에서 머리글, 바닥글, 노트를 위한 Aspose.Slides의 상세한 튜토리얼을 통해 프레젠테이션 메타데이터를 완벽하게 마스터하세요. 이 실용적인 가이드는 머리글과 바닥글을 구성하고, 슬라이드 번호를 관리하고, 포괄적인 발표자 노트를 프로그래밍 방식으로 구현하여 전문적인 프레젠테이션을 만드는 방법을 보여줍니다. 각 튜토리얼에는 여러 슬라이드에 걸쳐 일관된 보충 콘텐츠를 구현하는 방법을 보여주는 C# 코드 예제가 포함되어 있어 청중과 발표자 모두에게 필요한 모든 상황 정보를 프레젠테이션에 담을 수 있습니다.
@@ -47,11 +42,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint의 모든 슬라이드에서 �
 - [Net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inverter se negativo para séries individuais em slides Java
-
 
 ## Introdução à Inversão de Séries Individuais em Slides Java
 
@@ -139,11 +132,3 @@ Sim, você pode personalizar a aparência dos pontos de dados invertidos. O Aspo
 ### Onde posso acessar a documentação do Aspose.Slides para Java?
 
 Você pode acessar a documentação do Aspose.Slides para Java em [aqui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

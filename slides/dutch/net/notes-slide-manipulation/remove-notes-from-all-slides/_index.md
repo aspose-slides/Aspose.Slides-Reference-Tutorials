@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notities uit alle dia's verwijderen
-
 
 Als .NET-ontwikkelaar die met PowerPoint-presentaties werkt, kan het nodig zijn om notities van alle dia's in je presentatie te verwijderen. Dit kan handig zijn wanneer je je dia's wilt opschonen en alle extra informatie wilt verwijderen die niet voor je publiek bedoeld is. In deze stapsgewijze handleiding leiden we je door het gebruik van Aspose.Slides voor .NET om deze taak efficiënt uit te voeren.
 
@@ -105,11 +98,3 @@ U kunt een tijdelijke licentie voor test- en ontwikkelingsdoeleinden aanvragen b
 ### 5. Ondersteunt Aspose.Slides voor .NET de nieuwste PowerPoint-formaten?
 
 Ja, Aspose.Slides voor .NET ondersteunt een breed scala aan PowerPoint-formaten, inclusief de nieuwste versies. Raadpleeg de documentatie voor meer informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak verbluffende kleurovergangen in PowerPoint met Aspose.Slides
 
 ## Invoering
@@ -81,11 +75,3 @@ A: Ja, u kunt een gratis proefperiode aanvragen [hier](https://releases.aspose.c
 A: Zoek hulp en ga in gesprek met de gemeenschap op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
 ### V: Kan ik een tijdelijke licentie voor Aspose.Slides voor .NET kopen?
 A: Zeker, je kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

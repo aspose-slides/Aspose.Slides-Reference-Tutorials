@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Java का उपयोग करके PowerPoint में OLE ऑब्जेक्ट्स को कैसे संशोधित करें
 
 ## परिचय
@@ -176,11 +171,3 @@ try {
    - सत्यापित करें कि सभी स्ट्रीम ठीक से बंद हैं और डेटा OLE ऑब्जेक्ट में सही ढंग से लिखा गया है।
 4. **क्या इस विधि का उपयोग करके संशोधित की जा सकने वाली फ़ाइलों के आकार पर कोई सीमाएँ हैं?**
    - यद्यपि इसकी कोई सख्त सीमा नहीं है, फिर भी सुनिश्चित करें कि आपके सिस्टम में बड़ी फ़ाइल संचालन के लिए पर्याप्त मेमोरी है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

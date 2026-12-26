@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでの割り込みのサポート
 
 # Aspose.Slides for Java を使用した Java スライドの割り込みサポートの概要
@@ -141,11 +135,3 @@ Java Slidesにおける割り込み処理とは、PowerPointプレゼンテー�
 ### Aspose.Slides for Java の詳細なリソースやドキュメントにはどこでアクセスできますか?
 
 Aspose.Slides for Javaの包括的なドキュメント、チュートリアル、およびサンプルは、 [Aspose ウェブサイト](https://reference.aspose.com/slides/java/)さらに、特定のユースケースに関するサポートが必要な場合は、Aspose サポート チームにお問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

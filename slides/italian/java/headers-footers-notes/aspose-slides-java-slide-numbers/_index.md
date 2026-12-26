@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides per Java: impostare e ottenere i numeri delle diapositive
 
 ## Introduzione
@@ -163,11 +158,3 @@ Pronti a portare le vostre capacità di gestione delle presentazioni a un livell
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai pronto a gestire la numerazione delle diapositive nelle tue applicazioni Java utilizzando Aspose.Slides. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать линейную диаграмму с маркерами в C# с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -165,11 +160,3 @@ pres.Save("DefaultMarkersInChart.pptx");
 - Поэкспериментируйте с различными типами диаграмм, доступными в Aspose.Slides.
 - Настройте внешний вид диаграмм для лучшего визуального эффекта.
 - Изучите дополнительную документацию по Aspose.Slides для получения более расширенных функций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

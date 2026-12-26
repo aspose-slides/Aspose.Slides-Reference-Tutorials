@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất phông chữ từ PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý hiệu quả các kiểu trình bày là rất quan trọng để thành công trong nghề nghiệp. Cho dù bạn đang tự động tạo báo cáo hay đảm bảo tính nhất quán của thiết kế, việc trích xuất phông chữ từ các tệp PowerPoint là điều cần thiết. Hướng dẫn toàn diện này hướng dẫn bạn cách sử dụng Aspose.Slides for Java—một thư viện mạnh mẽ được thiết kế để xử lý các bài thuyết trình PowerPoint.
@@ -184,11 +179,3 @@ A: Vứt bỏ `Presentation` các đối tượng ngay sau khi sử dụng và c
 - **Diễn đàn hỗ trợ:** Nhận trợ giúp từ cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ nâng cao kỹ năng xử lý tệp PowerPoint theo chương trình với Java và Aspose.Slides. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

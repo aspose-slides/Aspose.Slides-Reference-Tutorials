@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET için PowerPoint Yorumları ve İnceleme Özellikleri Eğitimleri
 
 Yorumlarımız ve inceleme eğitimlerimiz, Aspose.Slides for .NET kullanarak PowerPoint belgelerinde işbirlikçi özellikleri nasıl uygulayacağınızı gösterir. Bu adım adım kılavuzlar, yorum oluşturma ve yönetme, inceleme iş akışlarını uygulama, yorum görünürlüğünü kontrol etme ve işaretleme özellikleriyle programatik olarak çalışma konularını kapsar. Her eğitim, ekip inceleme süreçlerini desteklemek için sunumlarınızı işbirlikçi açıklama yetenekleriyle nasıl geliştireceğinizi gösteren pratik C# kod örnekleri içerir.
@@ -41,11 +36,3 @@ Aspose.Slides for .NET kullanarak sunum yorumlarını sorunsuz bir şekilde resi
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

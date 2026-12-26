@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κουκκίδων πολλαπλών επιπέδων στο PowerPoint με το Aspose.Slides
 
 Το Aspose.Slides για .NET παρέχει ένα ισχυρό API για τη δημιουργία και τον χειρισμό παρουσιάσεων PowerPoint μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε μια παρουσίαση με κουκκίδες πολλαπλών επιπέδων, δείχνοντας πώς να προσθέσετε ένα αυτόματο σχήμα με ένα πλαίσιο κειμένου και να μορφοποιήσετε παραγράφους με διαφορετικά στυλ κουκκίδων και επίπεδα εσοχής. Μπορείτε εύκολα να δημιουργήσετε ιεραρχικό περιεχόμενο με προσαρμοσμένα σύμβολα κουκκίδων για κάθε επίπεδο εσοχής, ιδανικό για τη δημιουργία δομημένων και επαγγελματικών παρουσιάσεων χωρίς να απαιτείται η εγκατάσταση του Microsoft PowerPoint.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
@@ -47,11 +36,3 @@
 
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

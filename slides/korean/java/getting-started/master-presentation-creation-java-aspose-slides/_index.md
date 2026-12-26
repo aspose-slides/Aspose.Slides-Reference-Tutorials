@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java로 마스터 프레젠테이션 제작: 포괄적인 가이드
 
 **Aspose.Slides for Java를 사용하여 프레젠테이션을 원활하게 만들고, 사용자 지정하고, 저장하세요**
@@ -247,11 +242,3 @@ Aspose.Slides for Java는 다양한 시나리오에서 활용될 수 있습니�
 - 대규모 프레젠테이션에 맞게 모양과 텍스트 렌더링을 최적화합니다.
 
 모든 코드가 다양한 환경에서 테스트되어 호환성이 있는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

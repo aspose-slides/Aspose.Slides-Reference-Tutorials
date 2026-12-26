@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod poznámek z PowerPointu do PDF pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -175,11 +170,3 @@ Nyní jste se naučili, jak převádět poznámky k snímkům PowerPointu do PDF
 - **Bezplatná zkušební verze**https://releases.aspose.com/slides/java/
 - **Dočasná licence**https://purchase.aspose.com/temporary-license/
 - **Podpora**https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere una forma lineare a una diapositiva di PowerPoint utilizzando Aspose.Slides per Java
 
 Benvenuti alla nostra guida passo passo su come migliorare le vostre presentazioni PowerPoint aggiungendo forme lineari utilizzando la potente libreria Aspose.Slides per Java. Che stiate automatizzando la creazione di presentazioni o personalizzando le diapositive a livello di codice, padroneggiare la manipolazione degli elementi delle diapositive è fondamentale. In questo tutorial, vi mostreremo come aggiungere facilmente una semplice forma lineare alle vostre diapositive di PowerPoint.
@@ -179,11 +174,3 @@ Ora hai imparato come migliorare le presentazioni di PowerPoint aggiungendo form
 - **Prova gratuita**: [Inizia con una prova gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Forum di Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

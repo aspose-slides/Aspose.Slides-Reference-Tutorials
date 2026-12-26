@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ radar PowerPoint động với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -222,11 +217,3 @@ A5: Các [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) 
 - **Ủng hộ**: [Nhận trợ giúp trên diễn đàn](https://forum.aspose.com/c/slides/11)
 
 Khám phá Aspose.Slides dành cho .NET để nâng cao bài thuyết trình của bạn bằng các biểu đồ Radar tuyệt đẹp và hơn thế nữa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides में महारत हासिल करना: .NET प्रस्तुतियों में आकृतियाँ बनाना और एनिमेट करना
 
 इस व्यापक गाइड में आपका स्वागत है जहाँ हम Aspose.Slides for Java की शक्तिशाली विशेषताओं पर चर्चा करते हैं, जो आपकी प्रस्तुतियों में आकृतियाँ बनाने और उन्हें एनिमेट करने पर केंद्रित है। चाहे आप कोई व्यावसायिक प्रस्तुति तैयार कर रहे हों या कोई शैक्षिक स्लाइड शो डिज़ाइन कर रहे हों, इन कार्यक्षमताओं में महारत हासिल करने से आपका आउटपुट काफी हद तक बढ़ सकता है।
@@ -188,11 +183,3 @@ A5: शामिल हों [Aspose फ़ोरम](https://forum.aspose.com/
 - **मुफ्त परीक्षण:** [शुरू करें](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस:** [यहां आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst efficiënt in kolommen splitsen in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -194,11 +189,3 @@ Overweeg om de verdere mogelijkheden van Aspose.Slides te verkennen of deze oplo
 - **Ondersteuningsforum:** [Doe mee aan de discussie](https://forum.aspose.com/c/slides/11)
 
 Experimenteer en ontdek gerust verder met Aspose.Slides voor Java en verbeter uw presentaties op manieren die u nooit voor mogelijk had gehouden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET에서 모양을 원활하게 연결
 
 ## 소개
@@ -85,11 +79,3 @@ input.Save(dataDir + "Connecting shapes using connectors_out.pptx", SaveFormat.P
 선 스타일과 색상 등 커넥터 모양을 사용자 지정하는 방법에 대한 자세한 내용은 Aspose.Slides 문서를 참조하세요.
 ### Aspose.Slides 지원을 위한 커뮤니티 포럼이 있나요?
 네, 도움을 받고 경험을 공유할 수 있습니다. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać prezentację programu PowerPoint jako strumień przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -188,11 +183,3 @@ Aby uzyskać więcej informacji i wsparcie, przejrzyj poniższe zasoby:
 - **Bezpłatna wersja próbna**: [Rozpocznij pracę z Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเรนเดอร์สไลด์พร้อมคำอธิบายและหมายเหตุใน Java โดยใช้ Aspose.Slides
 ## การแนะนำ
 การเรนเดอร์สไลด์พร้อมคำอธิบายและหมายเหตุเป็นสิ่งสำคัญสำหรับการปรับปรุงการนำเสนอ Aspose.Slides สำหรับ Java ช่วยให้คุณแสดงภาพทุกแง่มุมของการนำเสนอได้อย่างชัดเจน รับรองว่าไม่มีข้อมูลหรือคำติชมที่สำคัญใด ๆ ที่ถูกมองข้าม ไม่ว่าจะเป็นการเตรียมรายงานหรือตรวจสอบคำติชมของทีม การรวมคำอธิบายและหมายเหตุโดยตรงลงในสไลด์เรนเดอร์สามารถปรับปรุงกระบวนการของคุณให้มีประสิทธิภาพยิ่งขึ้น
@@ -132,11 +127,3 @@ public class Main {
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดได้จาก [ดาวน์โหลด Aspose.Slides](https://releases-aspose.com/slides/java/).
 - **การซื้อและใบอนุญาตทดลองใช้งาน:** เยี่ยม [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy) หรือเริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/slides/java/).
 - **ฟอรั่มการสนับสนุน:** หากมีคำถาม โปรดดูที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

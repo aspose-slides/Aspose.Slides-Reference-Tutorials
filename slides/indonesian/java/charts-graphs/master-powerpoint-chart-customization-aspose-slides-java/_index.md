@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Kustomisasi Bagan di PowerPoint dengan Aspose.Slides Java
 ## Perkenalan
 Membuat bagan yang menarik secara visual sangat penting untuk presentasi data yang berdampak. Namun, pembuatan secara manual dapat memakan waktu dan rawan kesalahan. Dengan Aspose.Slides untuk Java, otomatisasi kustomisasi bagan secara efisien dalam slide PowerPoint Anda. Panduan ini akan memandu Anda dalam membuat, menyesuaikan, dan menyempurnakan bagan kolom berkelompok menggunakan Aspose.Slides.
@@ -175,11 +170,3 @@ Siap untuk mencobanya? Mulailah menerapkan solusi ini dalam proyek Anda hari ini
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

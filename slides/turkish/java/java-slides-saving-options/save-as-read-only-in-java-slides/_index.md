@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Salt Okunur Olarak Kaydet
-
 
 ## Java Slaytlarında Aspose.Slides for Java Kullanarak Salt Okunur Olarak Kaydetmeye Giriş
 
@@ -135,11 +128,3 @@ Yazma koruması parolasını unutursanız, onu kurtarmanın yerleşik bir yolu y
 ### Salt okunur şifreyi ayarladıktan sonra değiştirebilir miyim?
 
 Evet, salt okunur parolayı ayarladıktan sonra değiştirebilirsiniz. `setReadProtection(String newPassword)` salt okunur koruma parolasını güncellemek için yeni parola ile yöntem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

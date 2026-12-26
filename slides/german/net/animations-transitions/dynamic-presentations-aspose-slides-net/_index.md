@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische Präsentationen meistern mit Aspose.Slides .NET: Folienerstellung automatisieren
 ## Einführung
 Haben Sie Probleme damit, mehrere PowerPoint-Folien manuell zu erstellen? **Aspose.Slides für .NET** bietet eine leistungsstarke Lösung zur effizienten Automatisierung dieser Aufgabe. Dieses Tutorial führt Sie durch die Einrichtung von Aspose.Slides in Ihrer .NET-Umgebung und das dynamische Hinzufügen von Folien mit C#. Egal, ob Sie ein erfahrener Entwickler oder ein .NET-Neuling sind, diese Kenntnisse können Ihre Produktivität deutlich steigern.
@@ -165,11 +160,3 @@ Erwägen Sie als nächsten Schritt die Erkundung erweiterter Funktionen von Aspo
 - **Kaufen**: [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Testen Sie Aspose.Slides kostenlos](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

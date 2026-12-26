@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 的 PowerPoint 文件操作教程
 
 我们的演示文稿操作教程提供了在 .NET 中以编程方式处理 PowerPoint 文件的全面指导。按照这些分步指南，学习如何创建新演示文稿、打开来自不同来源的现有文件、保存为不同格式以及在常用演示文稿类型之间进行转换。这些实用教程包含完整的代码示例，涵盖文件转换、演示文稿属性管理和优化技术，帮助您在 .NET 中构建强大的 PowerPoint 处理应用程序。
@@ -92,11 +87,3 @@
 - [下载 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

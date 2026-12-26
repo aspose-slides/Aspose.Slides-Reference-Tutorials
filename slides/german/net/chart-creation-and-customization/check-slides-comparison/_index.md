@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folien innerhalb der Präsentation vergleichen
-
 
 ## Einführung zum Vergleichen von Folien innerhalb einer Präsentation
 
@@ -151,11 +144,3 @@ Sie können Vergleichsberichte zum einfachen Teilen und Dokumentieren in Formate
 ### Gibt es Best Practices zur Optimierung der Leistung des Präsentationsvergleichs?
 
 Ja, die Implementierung effizienter Algorithmen und die Verwaltung der Speichernutzung sind der Schlüssel zur Optimierung der Leistung des Präsentationsvergleichs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

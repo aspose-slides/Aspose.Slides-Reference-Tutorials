@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat video ze snímku pomocí Aspose.Slides pro .NET
-
 
 Aspose.Slides pro .NET je výkonná knihovna, která vám umožňuje pracovat s prezentacemi v PowerPointu v prostředí .NET. Jednou z užitečných funkcí, které nabízí, je možnost extrahovat videa ze snímků. V tomto podrobném návodu vám ukážeme, jak extrahovat video ze snímku v PowerPointu pomocí Aspose.Slides pro .NET.
 
@@ -118,11 +111,3 @@ O dočasnou licenci můžete požádat od [tento odkaz](https://purchase.aspose.
 
 ### Kde mohu získat podporu pro Aspose.Slides pro .NET?
 Podporu můžete najít na [Fórum Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライド内の図形の配置と書式設定
-
 
 ## 導入
 
@@ -52,11 +45,3 @@ Aspose.Slides for .NET を使って、スケッチ図形を使った魅力的な
 Aspose.Slides for .NET を使用して、PowerPoint の図枠に左にストレッチオフセットを追加する方法を学びます。完全なソースコード例を含むステップバイステップガイドです。
 ### [プレゼンテーションスライドの OLE オブジェクトフレームの画像タイトルの置換](./substituting-picture-title-ole-object-frame/)
 Aspose.Slides for .NET を使用して、プレゼンテーションスライド内の OLE オブジェクトフレームの画像タイトルを置き換える方法を学びます。完全なソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

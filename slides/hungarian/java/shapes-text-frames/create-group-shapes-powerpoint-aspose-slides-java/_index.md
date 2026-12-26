@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Csoportos alakzat létrehozása PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Megtanultad, hogyan hozhatsz létre és konfigurálhatsz csoportos alakzatokat P
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az átfogó útmutató segít abban, hogy hatékonyan használd az Aspose.Slides for Java-t csoportos alakzatok létrehozásához és kezeléséhez PowerPoint-bemutatóidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

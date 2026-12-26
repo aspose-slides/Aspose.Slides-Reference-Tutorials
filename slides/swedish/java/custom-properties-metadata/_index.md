@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för anpassade egenskaper och metadata för Aspose.Slides Java
 
 Våra handledningar om anpassade egenskaper visar hur man hanterar dokumentmetadata med Aspose.Slides i Java. Dessa praktiska guider visar hur du läser och skriver inbyggda dokumentegenskaper, skapar anpassade metadatafält, implementerar kategoriseringssystem och utnyttjar metadata för dokumenthantering. Varje handledning innehåller fungerande Java-kodexempel för vanliga metadatascenarier, vilket hjälper dig att bygga applikationer som hanterar omfattande presentationsinformation för bättre organisation och sökbarhet.
@@ -53,11 +48,3 @@ Lär dig hur du effektivt uppdaterar och läser presentationsmetadata med Aspose
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

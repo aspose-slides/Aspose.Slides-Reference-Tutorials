@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj informacje z wykresu w slajdach Java
-
 
 ## Wprowadzenie do ukrywania informacji z wykresu w slajdach Java
 
@@ -180,11 +173,3 @@ Tak, możesz dynamicznie zmienić typ wykresu, tworząc nowy wykres o żądanym 
 ### Jak mogę programowo zmienić tytuł wykresu i etykiety osi?
 
 Tytuł i etykiety wykresu oraz osi można ustawić, uzyskując dostęp do ich odpowiednich właściwości i ustawiając żądany tekst oraz formatowanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มความคิดเห็นของผู้ปกครองลงในสไลด์โดยใช้ Aspose.Slides
-
 
 คุณกำลังมองหาวิธีเพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วยฟีเจอร์แบบโต้ตอบหรือไม่ Aspose.Slides สำหรับ .NET ช่วยให้คุณสามารถรวมความคิดเห็นและการตอบกลับเข้าด้วยกัน เพื่อสร้างประสบการณ์ที่ไดนามิกและน่าดึงดูดสำหรับผู้ชมของคุณ ในบทช่วยสอนแบบทีละขั้นตอนนี้ เราจะแสดงให้คุณเห็นถึงวิธีการเพิ่มความคิดเห็นของผู้ปกครองลงในสไลด์โดยใช้ Aspose.Slides สำหรับ .NET มาเจาะลึกและสำรวจฟีเจอร์ที่น่าตื่นเต้นนี้กัน
 
@@ -168,11 +161,3 @@ Aspose.Slides สำหรับ .NET ได้รับการออกแบ
 
 ### มีตัวเลือกการออกใบอนุญาตใดๆ สำหรับ Aspose.Slides สำหรับ .NET หรือไม่
 ใช่ คุณสามารถสำรวจตัวเลือกการออกใบอนุญาต รวมถึงใบอนุญาตชั่วคราว บนเว็บไซต์ Aspose [ที่นี่](https://purchase.aspose.com/buy) หรือลองทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

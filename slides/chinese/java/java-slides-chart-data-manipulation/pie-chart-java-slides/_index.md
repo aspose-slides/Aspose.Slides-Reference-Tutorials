@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的饼图
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中创建饼图的简介
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### 如何找到有关使用 Aspose.Slides for Java 的更多信息和示例？
 
 欲了解更多信息、详细文档和其他示例，您可以访问 [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)提供全面的资源，帮助您有效地利用图书馆。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

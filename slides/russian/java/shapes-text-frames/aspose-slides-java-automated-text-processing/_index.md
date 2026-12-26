@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте обработку текста в слайдах с помощью Aspose.Slides Java
 ## Введение
 Вам надоело вручную редактировать или извлекать текст из слайдов? Автоматизация этого процесса может сэкономить время и уменьшить количество ошибок. С **Aspose.Slides для Java**, вы можете без усилий загружать презентации, обрабатывать текстовые части в слайдах и выполнять ряд манипуляций программно. Это руководство проведет вас через использование Aspose.Slides в Java для повышения вашей производительности.
@@ -125,11 +120,3 @@ A: Да, эффективно управляйте памятью и при не
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 Изучите эти ресурсы, чтобы углубить свои знания и расширить навыки работы с Aspose.Slides для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint で画像の塗りつぶしにストレッチ オフセットを追加する
 
 ## 導入
@@ -72,11 +66,3 @@ Aspose.Slides for Java はさまざまなサイズの画像を処理できます
 はい、Aspose.Slides for Java の広範な API を使用して、画像にさまざまな効果や変換を適用できます。
 ### Aspose.Slides for Java に関するその他のリソースやサポートはどこで入手できますか?
 訪問することができます [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/) 詳細なガイドをご覧になり、 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティのサポートのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

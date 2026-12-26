@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение извлечения формата заполнения маркеров в PowerPoint с помощью Aspose.Slides для разработчиков Python
 
 ## Введение
@@ -171,11 +166,3 @@ A4: Конечно. Aspose.Slides позволяет настраивать и �
 
 **В5: Есть ли ограничение на количество слайдов, которые я могу обработать этим методом?**
 A5: Практический предел зависит от системной памяти и производительности, особенно для очень больших презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

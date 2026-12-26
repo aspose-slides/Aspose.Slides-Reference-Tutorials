@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace vlastností prezentace pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -156,11 +151,3 @@ A: I když to zde není probráno, moduly Pythonu pro vláknování nebo multipr
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto komplexního průvodce můžete efektivně spravovat a automatizovat aktualizaci vlastností prezentace pomocí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのグラフデータセルの数式
-
 
 ## Aspose.Slides for Java のグラフ データ セル数式の概要
 
@@ -130,11 +123,3 @@ finally
 ### グラフの種類を変更するにはどうすればよいですか?
 
 チャートの種類を変更するには、 `setChartType` 方法 `IChart` オブジェクトと希望する `ChartType`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

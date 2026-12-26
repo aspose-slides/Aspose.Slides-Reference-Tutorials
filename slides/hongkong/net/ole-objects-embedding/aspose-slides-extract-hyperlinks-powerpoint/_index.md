@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 中的超連結擷取
 
 探索使用 Aspose.Slides for .NET 無縫擷取 PowerPoint 投影片中嵌入的顯示（虛假）URL 和真實超連結的技術。本教學是您掌握超連結提取、增強文件自動化和提高資料準確性的權威指南。
@@ -169,11 +164,3 @@ string realHyperlink = portion.PortionFormat.AsIHyperlinkContainer.HyperlinkClic
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 本教學提供了一種使用 Aspose.Slides for .NET 掌握 PowerPoint 文件中超連結提取的結構化方法，使您能夠有效地處理複雜的文件自動化任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

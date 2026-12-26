@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-shape-formatting-geometry/find-shape-slide-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Find Shape in Slide
 
 ## Introduction
@@ -92,11 +86,3 @@ Yes, Aspose.Slides supports various file formats including .ppt, .pptx, .odp, an
 Yes, you can get a free trial from [Aspose's free trial page](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides?
 You can find support on the [Aspose Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

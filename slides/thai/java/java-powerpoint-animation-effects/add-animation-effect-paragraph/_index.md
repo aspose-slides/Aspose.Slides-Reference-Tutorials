@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเอฟเฟกต์แอนิเมชันในย่อหน้าด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Slides รองรับแอนิเมชันหลากหลา
 ใช่ Aspose.Slides ถูกออกแบบมาเพื่อทำงานกับงานนำเสนอที่สร้างใน PowerPoint เวอร์ชันต่างๆ
 ### ฉันจะได้รับความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11) เพื่อรับความช่วยเหลือจากชุมชนและทีมสนับสนุน Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Grafiklerinde Ana Yazı Tipi Özelleştirmesi
 
 ## Aspose.Slides .NET Kullanarak Grafik Metinleri İçin Yazı Tipi Özellikleri Nasıl Ayarlanır
@@ -189,11 +184,3 @@ C: Aspose.Slides'ın doğasında herhangi bir kısıtlama yoktur, ancak çok bü
 - **Ücretsiz Deneme**: Özellikleri deneyin [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans**: Yetenekleri keşfetmek için daha fazla zaman elde edin [Geçici Lisanslama](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın veya sorular sorun [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

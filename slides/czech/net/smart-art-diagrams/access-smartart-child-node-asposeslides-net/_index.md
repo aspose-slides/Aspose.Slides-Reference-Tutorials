@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup a manipulace s podřízenými uzly SmartArt v Aspose.Slides .NET | Průvodce a tutoriál
 
 ## Jak programově přistupovat ke konkrétnímu podřízenému uzlu SmartArt pomocí Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Zajistěte, aby index byl v mezích, kontrolou velikosti `ChildNodes` sběr 
 - **Fórum podpory:** [Podpora Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu můžete efektivně přistupovat k podřízeným uzlům SmartArt ve svých prezentacích a manipulovat s nimi pomocí Aspose.Slides .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

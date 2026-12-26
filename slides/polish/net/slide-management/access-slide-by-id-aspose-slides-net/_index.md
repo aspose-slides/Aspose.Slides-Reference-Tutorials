@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do slajdu według identyfikatora w programie PowerPoint przy użyciu Aspose.Slides dla .NET: kompleksowy przewodnik implementacji
 
 ## Wstęp
@@ -152,11 +147,3 @@ Rozważ zbadanie innych funkcji Aspose.Slides, aby jeszcze bardziej udoskonalić
 - **Bezpłatna wersja próbna**: [Pobierz tutaj](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

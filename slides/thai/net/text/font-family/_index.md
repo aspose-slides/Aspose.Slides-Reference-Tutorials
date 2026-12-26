@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างกล่องข้อความที่มีรูปแบบใน PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET เป็น API ที่มีประสิทธิภาพที่ช่วยให้ผู้พัฒนาสามารถสร้าง แก้ไข และแปลงงานนำเสนอ Microsoft PowerPoint ได้โดยไม่ต้องติดตั้ง Microsoft Office ตัวอย่างนี้สาธิตวิธีการสร้างงานนำเสนอโดยใช้กล่องข้อความที่จัดรูปแบบแล้ว โดยใช้แบบอักษร ขนาด และสีที่กำหนดเองเพื่อเพิ่มความสวยงามให้กับภาพ
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet:
@@ -49,11 +39,3 @@ Aspose.Slides สำหรับ .NET เป็น API ที่มีประ�
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
 - [ฟอรั่มสนับสนุน Aspose.Slides ฟรี](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

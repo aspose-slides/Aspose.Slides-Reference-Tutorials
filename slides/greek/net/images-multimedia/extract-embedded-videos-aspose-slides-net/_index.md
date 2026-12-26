@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε ενσωματωμένα βίντεο από το PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 ## Εισαγωγή
 Χρειάστηκε ποτέ να εξαγάγετε βίντεο ενσωματωμένα σε μια παρουσίαση PowerPoint; Είτε πρόκειται για επαναχρησιμοποίηση περιεχομένου είτε για αρχειοθέτηση, η εξαγωγή αυτών των αρχείων πολυμέσων μπορεί να εξοικονομήσει χρόνο και να διατηρήσει πολύτιμες πληροφορίες. Σε αυτόν τον ολοκληρωμένο οδηγό, θα εξερευνήσουμε πώς να εξαγάγετε αποτελεσματικά ενσωματωμένα βίντεο από παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET.
@@ -133,11 +128,3 @@ if (shape is VideoFrame vf) {
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java에서 글꼴 대체 기능 마스터하기: 단계별 가이드
 
 프레젠테이션에 올바른 글꼴이 표시되는지, 특히 다양한 문자 집합을 처리하는 데 어려움을 겪고 계신가요? Aspose.Slides for Java를 사용하면 특정 유니코드 범위에 맞춰 사용자 지정 글꼴 대체 규칙을 구현하여 매끄러운 텍스트 렌더링을 보장할 수 있습니다. 이 종합 가이드에서는 Aspose.Slides for Java에서 이러한 강력한 기능을 설정하고 사용하는 방법을 살펴보겠습니다.
@@ -170,11 +165,3 @@ A: 각 FontFallBackRule 인스턴스는 하나의 범위를 처리하지만, 다
 - **다운로드**: 최신 버전을 받으세요 [Java용 Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/).
 - **구매 및 체험**라이센스 또는 평가판을 취득하는 방법을 알아보세요. [구매.aspose.com/buy](https://purchase.aspose.com/buy) 그리고 [임시 라이센스 링크](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

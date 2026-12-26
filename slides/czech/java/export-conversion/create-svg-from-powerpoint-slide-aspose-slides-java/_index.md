@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést slidy PowerPointu do SVG pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -191,11 +186,3 @@ A4: Mezi běžné problémy patří nesprávné specifikace cest nebo nesprávn�
 
 **Q5: Jak zajistím vysoký výkon s Aspose.Slides?**
 A5: Používejte efektivní postupy správy paměti, jako je například likvidace objektů po dokončení a využití bufferovaných streamů pro operace se soubory.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

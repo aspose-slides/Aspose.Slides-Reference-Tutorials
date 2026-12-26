@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man automatiskt ställer in seriefyllningsfärger i diagram med Aspose.Slides för Python
 
 ## Introduktion
@@ -162,11 +157,3 @@ Testa att implementera dessa tekniker för att se hur mycket tid och ansträngni
 - **Gratis provperiod**: [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Ansök om tillfällig åtkomst](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

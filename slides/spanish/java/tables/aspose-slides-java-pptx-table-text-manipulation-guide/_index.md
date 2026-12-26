@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides para Java: Domina la manipulación de tablas y texto PPTX en presentaciones de PowerPoint
 
 Automatice sus tareas de PowerPoint sin esfuerzo usando **Aspose.Slides para Java** Para manipular tablas y texto en archivos PPTX. Este tutorial le guiará en la inicialización de presentaciones, el acceso a diapositivas, la adición y personalización de tablas, la manipulación del texto de celdas, la clonación de filas y columnas, y el guardado eficiente de los cambios.
@@ -216,11 +211,3 @@ Ya dominas los conceptos básicos de Aspose.Slides para Java para manipular tabl
 - "Aspose.Slides para Java"
 - Manipulación de tablas PPTX
 - Automatización de PowerPoint con Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

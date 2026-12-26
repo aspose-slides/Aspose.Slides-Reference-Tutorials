@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 차트 조작 자동화
 
 Aspose.Slides for Python을 활용하여 PowerPoint 프레젠테이션에서 자동 차트 관리의 힘을 활용하세요. 데이터 분석가든 개발자든 이 가이드는 PPTX 파일에서 차트에 효율적으로 액세스하고, 수정하고, 개선하는 방법을 보여줍니다.
@@ -188,11 +183,3 @@ A: 사용하세요 `chart.type` 막대형, 선형, 원형 차트 등 다양한 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides의 강력한 기능을 활용하여 오늘부터 차트 조작 기능에 혁신을 가져오세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

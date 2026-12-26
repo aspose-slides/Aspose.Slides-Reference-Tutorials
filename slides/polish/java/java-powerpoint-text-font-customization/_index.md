@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie tekstu i czcionek w programie Java PowerPoint
 
 ## Wstęp
@@ -110,11 +104,3 @@ Dowiedz się, jak programowo dodać pole tekstowe do slajdów programu PowerPoin
 Dowiedz się, jak zintegrować niestandardowe czcionki z prezentacjami PowerPoint za pomocą Aspose.Slides dla Java. Zwiększ atrakcyjność wizualną bez wysiłku.
 ### [Tworzenie obiektów WordArt w programie PowerPoint za pomocą języka Java](./create-wordart-powerpoint-java/)
 Dowiedz się, jak tworzyć porywające WordArt w prezentacjach PowerPoint przy użyciu Javy z Aspose.Slides. Samouczek krok po kroku dla programistów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

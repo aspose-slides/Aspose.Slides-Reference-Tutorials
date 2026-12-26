@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram tartomány lekérése Java diákban
-
 
 ## Bevezetés a diagramtartomány lekéréséhez Java diákban
 
@@ -106,12 +99,3 @@ Igen, testreszabhatja a diagramok megjelenését, például módosíthatja a sz�
 ### Hol találok további forrásokat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides for Java átfogó dokumentációját és forrásait a következő oldalon találja: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

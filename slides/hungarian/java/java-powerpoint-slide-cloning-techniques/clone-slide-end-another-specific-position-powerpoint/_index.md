@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klónozása egy másik prezentáció végén, adott pozícióban
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Igen, az Aspose.Slides Java-ban támogatja a diák klónozását különböző f
 Nagyméretű prezentációk esetén biztosítsa a hatékony memóriakezelést a prezentációk megfelelő megsemmisítésével és az Aspose nagy fájlok kezelésére szolgáló speciális funkcióinak használatával.
 ### Testreszabhatom a klónozott diákat?
 Teljesen. A klónozás után az Aspose.Slides for Java kiterjedt API-jával manipulálhatod a diákat az igényeidnek megfelelően.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

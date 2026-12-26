@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET을 사용한 사진 프레임 추가 튜토리얼
 
 ## 소개
@@ -72,11 +66,3 @@ Aspose.Slides는 주로 .NET 언어를 지원하지만, 다른 플랫폼과의 �
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티와 Aspose 전문가에게 도움을 요청하세요.
 ### Aspose.Slides for .NET은 어디에서 구매할 수 있나요?
 Aspose.Slides for .NET을 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

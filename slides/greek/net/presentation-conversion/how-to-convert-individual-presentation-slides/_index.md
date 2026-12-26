@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε μεμονωμένες διαφάνειες παρουσίασης
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -149,11 +142,3 @@ public class CustomFormattingController : IHtmlFormattingController
 ### Μπορώ να προσαρμόσω τις διατάξεις διαφανειών χρησιμοποιώντας το Aspose.Slides;
 
 Ναι, μπορείτε να προσαρμόσετε τις διατάξεις των διαφανειών, να προσθέσετε σχήματα, εικόνες και να εφαρμόσετε κινούμενα σχέδια χρησιμοποιώντας το Aspose.Slides για .NET, δίνοντάς σας πλήρη έλεγχο στις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

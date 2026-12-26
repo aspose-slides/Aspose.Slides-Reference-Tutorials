@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Sunumlarınızı Aspose.Slides .NET ile Geliştirin: Şekillere Eğim Efektleri Uygulama
 
 ## giriiş
@@ -185,12 +180,3 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint'te şekillere eğim e
 - **Ücretsiz Deneme:** Ücretsiz denemeyle başlayın [Aspose Denemeleri](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans:** Geçici bir lisans alın [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu:** Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

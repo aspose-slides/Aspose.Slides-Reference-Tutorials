@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαιρέσετε προεπιλεγμένες γραμματοσειρές από τη μετατροπή HTML χρησιμοποιώντας το Aspose.Slides για Java
 ## Εισαγωγή
 Κατά τη μετατροπή παρουσιάσεων σε HTML, η διατήρηση των προσαρμοσμένων γραμματοσειρών σας είναι ζωτικής σημασίας λόγω των προεπιλεγμένων ρυθμίσεων γραμματοσειράς. Αυτός ο οδηγός δείχνει πώς το Aspose.Slides για Java μπορεί να σας βοηθήσει να εξαιρέσετε αυτές τις προεπιλογές και να διασφαλίσετε συνεπή τυπογραφία σε διάφορες πλατφόρμες.
@@ -123,11 +118,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/pres.html", SaveFormat.Html, htmlOptionsEmbed);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

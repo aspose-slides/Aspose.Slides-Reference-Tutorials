@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에 외부 글꼴 로드
 
 ## 소개
@@ -71,11 +65,3 @@ finally
 글꼴 파일이 TrueType(.ttf) 형식이고 크기 제한이 적당하다면 성공적으로 로드할 수 있습니다.
 ### 외부 글꼴을 로드하면 다른 PowerPoint 버전과의 프레젠테이션 호환성에 영향을 미칩니까?
 아니요. 글꼴이 내장되거나 외부에서 로드되는 한 프레젠테이션은 여러 PowerPoint 버전에서 호환됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

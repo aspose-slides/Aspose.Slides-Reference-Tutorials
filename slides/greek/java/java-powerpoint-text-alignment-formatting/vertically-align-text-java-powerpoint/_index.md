@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κάθετη στοίχιση κειμένου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -99,11 +93,3 @@ if (presentation != null) presentation.dispose();
 Επισκεφθείτε το [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/) για ολοκληρωμένους οδηγούς, αναφορές API και δείγματα κώδικα.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Slides;
 Για τεχνική βοήθεια και υποστήριξη της κοινότητας, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

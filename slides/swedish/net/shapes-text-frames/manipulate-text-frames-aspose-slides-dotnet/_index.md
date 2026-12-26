@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra textrammanipulation i PowerPoint med Aspose.Slides för .NET
 ## Introduktion
 Har du någonsin mött utmaningen att justera textramar i en PowerPoint-presentation programmatiskt? Oavsett om du automatiserar rapportgenerering eller anpassar mallar kan manipulering av presentationer spara tid och öka effektiviteten. Den här handledningen guidar dig genom hur du använder **Aspose.Slides för .NET** för att läsa in en PowerPoint-fil och justera textramens egenskaper sömlöst.
@@ -120,11 +115,3 @@ För att ytterligare förbättra dina kunskaper, utforska den officiella dokumen
 - **Gratis provperiod**: [Starta gratis provperiod](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

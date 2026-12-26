@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드 저장 옵션
-
-
 
 동적 프레젠테이션 분야에서 Java는 다재다능한 언어로 부상하여 슬라이드쇼를 더욱 풍성하게 만들어 줄 다양한 도구와 라이브러리를 제공합니다. 슬라이드 관리 및 맞춤 설정에 있어서 Aspose.Slides for Java는 강력한 솔루션으로 돋보입니다. 이 글에서는 Aspose.Slides for Java를 사용하여 Java Slides를 저장하는 흥미로운 방법을 자세히 살펴보겠습니다.
 
@@ -54,11 +46,3 @@ Aspose.Slides for Java를 사용하여 Java Slides에서 미리 정의된 뷰 �
 Aspose.Slides를 사용하여 Java에서 PowerPoint 프레젠테이션을 읽기 전용으로 저장하는 방법을 알아보세요. 단계별 지침과 코드 예제를 통해 콘텐츠를 보호하세요.
 ### [Java Slides에서 속성 저장](./save-properties-in-java-slides/)
 Aspose.Slides for Java로 PowerPoint 프레젠테이션을 최적화하세요. 속성 설정, 암호화 해제, 암호 보호 추가, 저장 방법을 손쉽게 배워보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

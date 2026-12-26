@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ văn bản chỉ số trên và chỉ số dưới trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -219,12 +214,3 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 ## Tài nguyên bổ sung
 - [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Hướng dẫn thiết lập môi trường phát triển Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

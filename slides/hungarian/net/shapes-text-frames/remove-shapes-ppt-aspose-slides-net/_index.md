@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok eltávolítása PowerPoint diákról az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Nyugodtan kísérletezz a megadott kóddal, és nézd meg, hogyan tudod a saját
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval innen: [Aspose letöltések](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**Ideiglenes jogosítvány beszerzése a következőn keresztül: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a beszélgetéshez a következő oldalon: [Aspose Fórumok](https://forum.aspose.com/c/slides/11) további segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

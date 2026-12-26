@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص الفقرات والخطوط المتقدمة في Java PowerPoint
 
 ## مقدمة
@@ -43,11 +37,3 @@
 تعلّم كيفية الحصول على مستطيل الجزء في PowerPoint باستخدام Aspose.Slides لجافا من خلال هذا البرنامج التعليمي المفصل خطوة بخطوة. مثالي لمطوري جافا.
 ### [العرض باستخدام الخط البديل في Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 تعرّف على كيفية عرض النصوص باستخدام الخطوط البديلة في عروض PowerPoint التقديمية بلغة جافا باستخدام Aspose.Slides. اتبع هذا الدليل خطوة بخطوة لتنفيذ سلس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

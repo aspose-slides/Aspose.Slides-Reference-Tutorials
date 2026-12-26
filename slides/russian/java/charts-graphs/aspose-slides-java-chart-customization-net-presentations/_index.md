@@ -65,11 +65,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение настройки диаграмм в .NET‑презентациях с помощью Aspose.Slides for Java
 
 ## Введение
@@ -245,17 +240,8 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/Set_GapWidth.pptx", SaveFormat.Pptx);
 **Тестировано с:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать процентные сложенные столбчатые диаграммы в .NET с помощью Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Создание и манипуляция сериями диаграмм с Aspose.Slides .NET для эффективной визуализации данных](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Очистка конкретных точек данных серии диаграммы с Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

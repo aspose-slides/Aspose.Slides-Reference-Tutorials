@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Kolom Dinamis dalam Teks PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 **Perkenalan**
@@ -165,11 +160,3 @@ Anda telah mempelajari cara menambahkan dan mengonfigurasi kolom secara dinamis 
 - **Uji Coba Gratis:** [Memulai](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

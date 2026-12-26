@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحريك الرسوم المتحركة والتلاعب بالأشكال في PowerPoint باستخدام Java
-
 
 ## مقدمة
 
@@ -98,11 +91,3 @@
 تعلّم كيفية تضمين إطارات الفيديو في PowerPoint باستخدام Aspose.Slides لجافا من خلال هذا البرنامج التعليمي خطوة بخطوة. حسّن عروضك التقديمية بسهولة.
 ### [استخراج بيانات الملف المضمنة من كائن OLE في PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 تعرف على كيفية استخراج بيانات الملف المضمنة من عروض PowerPoint باستخدام Aspose.Slides لـ Java، مما يعزز قدرات إدارة المستندات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

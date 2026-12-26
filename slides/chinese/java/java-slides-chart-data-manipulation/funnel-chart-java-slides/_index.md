@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的漏斗图
-
 
 ## 在 Aspose.Slides for Java 中创建漏斗图的简介
 
@@ -145,11 +138,3 @@ pres.save(dataDir + "Funnel.pptx", SaveFormat.Pptx);
 ### 我可以将图表导出为不同的格式吗，例如 PDF 或图像？
 
 是的，Aspose.Slides for Java 允许您将包含漏斗图的演示文稿导出为各种格式，包括 PDF、图像格式等等。您可以使用 `SaveFormat` 保存演示文稿时指定所需输出格式的选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

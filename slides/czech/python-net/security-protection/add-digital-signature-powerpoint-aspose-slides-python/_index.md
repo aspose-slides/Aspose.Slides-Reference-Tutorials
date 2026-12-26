@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat digitální podpis do prezentací v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -175,11 +170,3 @@ Jste připraveni to vyzkoušet? Pusťte se do toho a začněte zabezpečovat sv�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementace digitálních podpisů s Aspose.Slides pro Python je jednoduchý způsob, jak zvýšit zabezpečení a integritu vašich prezentací v PowerPointu. Prozkoumejte, integrujte a zabezpečte své dokumenty ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดการตาราง PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ค้นพบวิธีการจัดการตารางอย่างมีประสิทธิภาพใน PowerPoint ด้วยบทช่วยสอน Python ของ Aspose.Slides ที่ครอบคลุมของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะสอนคุณถึงวิธีการสร้างตาราง เพิ่มและจัดรูปแบบแถวและคอลัมน์ ปรับแต่งลักษณะเซลล์ รวมเซลล์ และเติมข้อมูลลงในตาราง บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Python ที่เป็นประโยชน์สำหรับงานจัดการตารางทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีประสิทธิภาพมากขึ้นซึ่งสามารถประมวลผลและนำเสนอข้อมูลแบบตารางได้อย่างมีประสิทธิภาพในงานนำเสนอ PowerPoint
@@ -80,11 +75,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

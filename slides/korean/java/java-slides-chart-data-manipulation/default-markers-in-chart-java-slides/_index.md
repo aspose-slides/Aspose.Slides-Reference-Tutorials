@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드 차트의 기본 마커
-
 
 ## Java 슬라이드 차트의 기본 마커 소개
 
@@ -150,11 +143,3 @@ pres.save(dataDir + "DefaultMarkersInChart.pptx", SaveFormat.Pptx);
 ### 데이터 포인트에 라벨을 추가할 수 있나요?
 
 예, 다음을 사용하여 데이터 포인트에 레이블을 추가할 수 있습니다. `IDataPoint.getLabel()` 방법을 배우고 필요에 따라 사용자 정의합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

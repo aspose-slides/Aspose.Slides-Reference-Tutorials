@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormdetectie van dia's onder de knie krijgen: vormen vinden via alternatieve tekst met Aspose.Slides voor .NET
 
 ## Invoering
@@ -164,11 +159,3 @@ A: Overweeg het gebruik van API's of middleware die kunnen communiceren met Aspo
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/net/)
 
 Door deze vaardigheden onder de knie te krijgen, kunt u uw documentbeheermogelijkheden aanzienlijk verbeteren met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint mentése jelszóval
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Igen, az Aspose.Slides lehetővé teszi külön jelszavak beállítását a szer
 Igen, letölthetsz egy ingyenes próbaverziót az Aspose oldaláról [weboldal](https://releases.aspose.com/).
 ### Hogyan kaphatok technikai támogatást az Aspose.Slides-hez?
 Az Aspose.Slides fórumon technikai segítséget kaphatsz a közösségtől és az Aspose támogató személyzetétől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

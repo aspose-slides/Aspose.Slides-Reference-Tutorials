@@ -49,10 +49,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 PPTX 轉換為 PDF 並使用 Java 建立 PowerPoint
 
 在本指南中，您將學習如何 **將 PPTX 轉換為 PDF**，以及如何在 Java 中完整地建立、編輯和匯出 PowerPoint 檔案。Aspose.Slides for Java 提供純 Java API，無需 Microsoft Office，即可產生 PPTX 檔案、加入圖表、插入表格，並匯出為 PDF 或 HTML——全部使用單一程式碼基礎。
@@ -279,10 +275,3 @@ A: 注意記憶體使用；盡可能重複使用投影片物件，處理完畢�
 - [如何使用 Aspose.Slides Java 建立與設定簡報：逐步指南](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
 - [aspose slides maven 相依性：使用 Aspose.Slides for Java 在簡報中加入與設定圖表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [如何使用 Aspose.Slides for Java 建立與自訂 PowerPoint 表格：逐步指南](/slides/java/tables/aspose-slides-java-powerpoint-tables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

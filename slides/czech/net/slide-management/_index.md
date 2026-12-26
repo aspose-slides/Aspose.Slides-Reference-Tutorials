@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro správu slajdů v PowerPointu pro Aspose.Slides .NET
 
 Zvládněte manipulaci se snímky s našimi podrobnými tutoriály o Aspose.Slides v .NET. Tyto podrobné návody ukazují, jak vytvářet nové snímky, kopírovat snímky mezi prezentacemi, spravovat rozvržení snímků a hlavní snímky a programově organizovat prezentace v PowerPointu. Každý tutoriál obsahuje funkční příklady kódu C#, poznámky k implementaci a osvědčené postupy, které vám pomohou vytvářet aplikace, které efektivně spravují prezentace s více snímky pomocí čistého a snadno udržovatelného kódu.
@@ -74,11 +69,3 @@ Naučte se, jak programově odstraňovat snímky z prezentací v PowerPointu pom
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

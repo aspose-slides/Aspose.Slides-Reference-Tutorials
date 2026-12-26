@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir une portion rectangulaire dans PowerPoint avec Java
 
 ## Introduction
@@ -146,11 +140,3 @@ Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](h
 La documentation est disponible [ici](https://reference.aspose.com/slides/java/).
 ### Comment puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir de l'aide sur le forum Aspose [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

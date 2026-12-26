@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة شكل مستطيل مملوء بصورة في PowerPoint باستخدام Aspose.Slides لـ .NET
 يُعد إنشاء عروض تقديمية جذابة بصريًا على PowerPoint أمرًا بالغ الأهمية في عالمنا الرقمي اليوم، حيث يُمكن لجذب انتباه جمهورك أن يُؤثر بشكل كبير على فعالية رسالتك. سواء كنت تُحضّر لاجتماعات عمل أو محاضرات تعليمية، فإن إضافة رسومات، مثل الأشكال المليئة بالصور، إلى الشرائح يُمكن أن يجعلها أكثر جاذبيةً وجاذبية. سيُرشدك هذا البرنامج التعليمي إلى كيفية إضافة شكل مستطيل مليء بالصور باستخدام Aspose.Slides لـ .NET.
 
@@ -136,11 +131,3 @@ using (Presentation pres = new Presentation())
 - [النسخة التجريبية المجانية والتراخيص المؤقتة](https://releases.aspose.com/slides/net/)
 
 لمزيد من الدعم، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

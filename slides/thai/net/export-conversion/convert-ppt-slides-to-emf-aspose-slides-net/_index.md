@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงสไลด์ PowerPoint เป็น EMF ด้วย Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 กำลังมองหาวิธีแปลงสไลด์ PowerPoint ให้เป็นรูปแบบอเนกประสงค์อย่าง Enhanced Metafile (EMF) เพื่อการพิมพ์คุณภาพสูงหรือการฝังในแอปพลิเคชันอย่างราบรื่นใช่หรือไม่ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Slides สำหรับ .NET** เพื่อแปลงสไลด์แรกของการนำเสนอของคุณเป็นไฟล์ EMF
@@ -132,11 +127,3 @@ presentation.Slides[0].WriteAsEmf(fileStream);
 - **ซื้อ**:ซื้อใบอนุญาตพาณิชย์ได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ 30 วันที่ [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**: ขอใบอนุญาตชั่วคราวจาก [การออกใบอนุญาต Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

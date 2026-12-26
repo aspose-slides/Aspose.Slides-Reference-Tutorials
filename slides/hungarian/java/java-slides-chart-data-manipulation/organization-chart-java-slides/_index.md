@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szervezeti ábra Java diákban
-
 
 ## Bevezetés a Java szervezeti diagramok létrehozásába az Aspose.Slides használatával
 
@@ -111,11 +104,3 @@ A szervezeti ábrát tartalmazó prezentációt különféle formátumokba expor
 ### Lehetséges-e többszintű, összetett szervezeti struktúrákat létrehozni?
 
 Igen, az Aspose.Slides lehetővé teszi többszintű összetett szervezeti struktúrák létrehozását alakzatok hozzáadásával és elrendezésével a szervezeti diagramon belül. Hierarchikus kapcsolatokat definiálhat az alakzatok között a kívánt struktúra ábrázolása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

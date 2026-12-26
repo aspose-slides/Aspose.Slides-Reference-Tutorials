@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Viditelnost zápatí hlavní prezentace v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -186,11 +181,3 @@ Doporučujeme vám vyzkoušet si implementaci těchto řešení ve vašich vlast
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k tomu, abyste mohli začít vylepšovat své prezentace v PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

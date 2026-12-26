@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit 3D text v prezentacích PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -209,11 +204,3 @@ Prozkoumejte další funkce v [Dokumentace k Aspose.Slides](https://reference.as
 - „Aspose.Slides pro Javu“
 - "3D text v prezentacích v PowerPointu"
 - "Knihovna PowerPointu v Javě"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

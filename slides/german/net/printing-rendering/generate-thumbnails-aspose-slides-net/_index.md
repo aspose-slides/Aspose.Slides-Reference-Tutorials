@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generieren Sie Miniaturansichten von PowerPoint-Folienformen mit Aspose.Slides .NET
 
 ## Einführung
@@ -148,11 +143,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides und ziehen Sie die Integratio
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Die Implementierung von Aspose.Slides für .NET in Ihr Projekt eröffnet zahlreiche Möglichkeiten. Probieren Sie es aus und verbessern Sie noch heute Ihre Anwendungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

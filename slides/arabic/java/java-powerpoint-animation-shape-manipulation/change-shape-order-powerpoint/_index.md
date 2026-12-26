@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير ترتيب الشكل في PowerPoint
 
 ## مقدمة
@@ -81,11 +75,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات Java
 يمكنك تنزيل نسخة تجريبية مجانية من [صفحة تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/).
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Slides لـ Java؟
 يمكنك العثور على وثائق مفصلة على [صفحة توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

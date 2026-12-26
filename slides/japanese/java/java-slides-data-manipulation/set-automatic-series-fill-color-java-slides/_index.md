@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでシリーズの自動塗りつぶし色を設定する
-
 
 ## Javaスライドでシリーズの塗りつぶし色を自動設定する方法の紹介
 
@@ -134,11 +127,3 @@ finally
 ### さらに詳しいリソースやドキュメントはどこで入手できますか?
 
 Aspose.Slides for Javaの包括的なドキュメントは以下からアクセスできます。 [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

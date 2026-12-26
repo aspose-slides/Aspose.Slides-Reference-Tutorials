@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ स्टाइलिश नोट्स फ़ॉर्मेटिंग जोड़ना
-
 
 प्रस्तुतियों की दुनिया में, यह सिर्फ़ आपके द्वारा दी जाने वाली सामग्री के बारे में नहीं है, बल्कि यह भी है कि आप इसे कैसे प्रस्तुत करते हैं। स्टाइलिश नोट्स फ़ॉर्मेटिंग आपके प्रेजेंटेशन के प्रभाव में महत्वपूर्ण अंतर ला सकती है। Aspose.Slides for .NET के साथ, आप बुलेट पॉइंट और सिंबल के साथ स्टाइलिश नोट्स जोड़कर आसानी से अपने PowerPoint प्रेजेंटेशन को बेहतर बना सकते हैं। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको अपने PowerPoint स्लाइड में स्टाइलिश नोट्स फ़ॉर्मेटिंग जोड़ने की प्रक्रिया से अवगत कराएँगे।
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET एक व्यावसायिक लाइब्र�
 
 ### क्या Aspose.Slides for .NET के लिए कोई सामुदायिक मंच या समर्थन उपलब्ध है?
 हां, आप Aspose.Slides for .NET समुदाय फोरम पर सहायता ले सकते हैं और चर्चाओं में भाग ले सकते हैं [यहाँ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

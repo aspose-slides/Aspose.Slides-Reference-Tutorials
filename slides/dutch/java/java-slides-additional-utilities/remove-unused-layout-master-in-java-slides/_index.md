@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder ongebruikte lay-outmaster in Java-dia's
-
 
 ## Inleiding tot het verwijderen van ongebruikte lay-outmasters in Java-dia's
 
@@ -131,11 +124,3 @@ Nee, het verwijderen van ongebruikte lay-outmodellen heeft geen invloed op de op
 ### Waar kan ik de broncode vinden die in dit artikel wordt gebruikt?
 
 De broncode die in dit artikel wordt gebruikt, vindt u in de codefragmenten die bij elke stap worden meegeleverd. Kopieer en plak de code eenvoudig in uw Java-project om ongebruikte layoutmasters in uw presentaties te verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

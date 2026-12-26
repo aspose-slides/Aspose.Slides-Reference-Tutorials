@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 계량형 라이선스 사용
-
 
 ## 소개
 
@@ -122,11 +115,3 @@ Aspose.Slides 설명서에 액세스할 수 있습니다. [이 링크](https://r
 
 ### Aspose.Slides에 대한 지원 및 토론을 위한 포럼이 있나요?
 예, Aspose.Slides 포럼에서 지원을 받고 토론에 참여할 수 있습니다. [이 링크](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

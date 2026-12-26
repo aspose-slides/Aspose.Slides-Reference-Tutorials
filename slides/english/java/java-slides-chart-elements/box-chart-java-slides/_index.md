@@ -7,14 +7,7 @@ weight: 10
 url: /java/chart-elements/box-chart-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Box Chart in Java Slides
-
 
 ## Introduction to Box Chart in Aspose.Slides for Java
 
@@ -156,11 +149,3 @@ Yes, you can add multiple data series to the Box Chart by creating additional `I
 ### What does the QuartileMethodType.Exclusive mean?
 
 The `QuartileMethodType.Exclusive` setting specifies that the quartile calculations should be done using the exclusive method. You can choose different quartile calculation methods depending on your data and requirements.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

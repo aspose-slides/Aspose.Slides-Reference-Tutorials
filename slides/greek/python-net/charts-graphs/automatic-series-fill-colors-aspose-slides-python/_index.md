@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε αυτόματα χρώματα γεμίσματος σειρών σε γραφήματα με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_automatic_series_fill_color_
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Slides δωρεάν](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Πρόσβαση](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

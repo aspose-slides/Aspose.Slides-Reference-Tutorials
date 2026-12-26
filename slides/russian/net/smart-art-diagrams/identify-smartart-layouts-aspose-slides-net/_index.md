@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как идентифицировать и получить доступ к макетам SmartArt в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -176,11 +171,3 @@ if (smartArt.Layout == SmartArtLayoutType.BasicBlockList)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и улучшить реализацию Aspose.Slides для .NET в ваших проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

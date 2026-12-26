@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint exportálása PDF-be az Aspose.Slides for .NET segítségével: Átfogó megfelelőségi útmutató
 
 ## Bevezetés
@@ -168,11 +163,3 @@ A fejlesztés során ügyeljen arra, hogy az elérési utak abszolútak legyenek
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Készen áll arra, hogy dokumentumfeldolgozási készségeit a következő szintre emelje? Próbálja ki még ma ezt a megoldást, és nézze meg, hogyan javíthatja projektje megfelelőségi képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

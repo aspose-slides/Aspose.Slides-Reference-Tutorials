@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides 마스터하기: 슬라이드 조작 구현
 
 ## 소개
@@ -33,7 +28,6 @@
 ### 필수 라이브러리 및 버전
 - **Java용 Aspose.Slides**: JDK16과 호환되는 버전 25.4 이상이 있는지 확인하세요.
   
-
 ### 환경 설정 요구 사항
 - 컴퓨터에 Java Development Kit(JDK)가 설치되어 있어야 합니다(라이브러리 요구 사항에 맞게 JDK16이 바람직함).
 - IntelliJ IDEA나 Eclipse와 같은 통합 개발 환경(IDE)이 유용할 수 있습니다.
@@ -193,12 +187,3 @@ Aspose.Slides를 사용할 때 성능을 극대화하는 것은 매우 중요합
 - [다운로드](https://releases.aspose.com/slides/java/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

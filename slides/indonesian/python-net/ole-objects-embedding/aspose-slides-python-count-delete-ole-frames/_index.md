@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hitung dan Hapus Bingkai Objek OLE dengan Aspose.Slides untuk Python
 
 Dalam lanskap digital modern, manajemen presentasi yang efektif sangatlah penting. Tutorial ini akan mengajarkan Anda cara menggunakan **Aspose.Slides untuk Python** untuk menghitung dan menghapus bingkai OLE (Object Linking and Embedding) dalam presentasi PowerPoint, mengoptimalkan kualitas konten dan kinerja file.
@@ -149,11 +144,3 @@ Langkah selanjutnya? Cobalah mengintegrasikan fitur-fitur ini ke dalam alur kerj
 - [Unduh Aspose.Slides untuk Python](https://releases.aspose.com/slides/python-net/)
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

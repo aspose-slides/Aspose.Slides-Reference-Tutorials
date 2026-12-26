@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العروض التقديمية باستخدام Java Slides
-
 
 هل أنت مستعد للانطلاق في عالم تحويل شرائح العروض التقديمية بلغة جافا؟ مع قوة Aspose.Slides لجافا بين يديك، أنت على وشك الانطلاق في رحلة تُمكّنك من تحويل عروضك التقديمية بسهولة. في هذا الدليل الشامل، سنشرح لك الخطوات الأساسية ونزودك بمعلومات قيّمة لإتقان فن تحويل شرائح العروض التقديمية بلغة جافا.
 
@@ -95,11 +88,3 @@
 حوّل عروض PowerPoint التقديمية إلى صيغة SWF في Java باستخدام Aspose.Slides. اتبع دليلنا خطوة بخطوة مع الكود المصدري لتحويل سلس.
 ### [تحويل إلى PDF باستخدام تحديث التقدم في Java Slides](./convert-pdf-progress-update-java-slides/)
 حوّل ملفات PowerPoint إلى PDF مع تحديثات التقدم في جافا باستخدام Aspose.Slides لجافا. دليل خطوة بخطوة مع الكود المصدري وتتبع التقدم لضمان تحويل سلس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

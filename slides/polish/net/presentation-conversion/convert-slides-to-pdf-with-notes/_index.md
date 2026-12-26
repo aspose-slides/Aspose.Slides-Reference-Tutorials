@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj slajdy do formatu PDF z notatkami
-
 
 # Napisz przewodnik krok po kroku dotyczący konwersji slajdów do formatu PDF z notatkami przy użyciu Aspose.Slides dla platformy .NET
 
@@ -106,11 +99,3 @@ Wsparcie i dyskusje społecznościowe można znaleźć na stronie [https://forum
 Tak, możesz zakupić licencję tymczasową na [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 Podsumowując, używając Aspose.Slides dla .NET, możesz łatwo przekonwertować slajdy PowerPoint do formatu PDF z nienaruszonymi notatkami. To cenne narzędzie dla profesjonalistów, którzy muszą udostępniać prezentacje współpracownikom i klientom, jednocześnie dbając o to, aby ważny kontekst nie został utracony.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beépített tulajdonságok módosítása a PowerPointban
 
 ## Bevezetés
@@ -73,11 +67,3 @@ Természetesen! Létrehozhatsz szkripteket vagy alkalmazásokat a prezentációk
 Bár az Aspose.Slides kiterjedt funkciókat kínál, egyes speciális funkciók korlátozásokkal rendelkezhetnek a PowerPoint formátumától és verziójától függően.
 ### Elérhető technikai támogatás az Aspose.Slides-hez?
 Igen, kérhet segítséget és részt vehet a beszélgetésekben a következő oldalon: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

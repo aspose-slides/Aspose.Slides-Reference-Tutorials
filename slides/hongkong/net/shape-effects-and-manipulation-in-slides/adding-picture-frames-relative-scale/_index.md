@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 新增圖片框架教學
 
 ## 介紹
@@ -72,11 +66,3 @@ Aspose.Slides 主要支援 .NET 語言，但您可以探索其他 Aspose 產品�
 訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求社區和 Aspose 專家的幫助。
 ### 我可以在哪裡購買 Aspose.Slides for .NET？
 您可以從 [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides لـ Java: دليل شامل لإنشاء العروض التقديمية وإدارة الشرائح
 
 مرحباً بكم في دليلك الشامل حول الاستخدام **Aspose.Slides لـ Java**مكتبة قوية مصممة لتبسيط إنشاء العروض التقديمية ومعالجتها في تطبيقات جافا. إذا واجهتَ صعوبة في إدارة الشرائح برمجيًا أو كنتَ بحاجة إلى حلٍّ فعّال لتحسين ميزات العرض التقديمي، فهذا البرنامج التعليمي مُصمّم خصيصًا لك.
@@ -181,11 +176,3 @@ public class PresentationSetup {
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/slides/java/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

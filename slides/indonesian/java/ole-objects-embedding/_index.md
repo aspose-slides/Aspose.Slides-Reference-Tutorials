@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Objek PowerPoint OLE dan Tutorial Penyematan untuk Aspose.Slides Java
 
 Kuasai komponen presentasi yang rumit dengan tutorial Aspose.Slides kami untuk objek OLE dan penyematan dalam Java. Panduan terperinci ini menunjukkan cara menyisipkan, mengekstrak, dan memanipulasi objek yang disematkan, mengelola berkas yang ditautkan, dan bekerja dengan presentasi gabungan secara terprogram. Setiap tutorial mencakup contoh kode Java yang berfungsi yang menunjukkan cara mengimplementasikan dokumen PowerPoint yang kaya yang berisi konten yang disematkan dari berbagai sumber, menyempurnakan slide Anda dengan elemen interaktif dan fungsionalitas aplikasi eksternal.
@@ -44,11 +39,3 @@ Pelajari cara menyesuaikan presentasi PowerPoint dengan menetapkan CLSID khusus 
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak radzić sobie z nieobsługiwanymi czcionkami podczas zapisywania prezentacji jako plików PDF za pomocą Aspose.Slides .NET
 ## Wstęp
 dzisiejszym cyfrowym krajobrazie prezentacje są kluczowe dla skutecznej komunikacji idei. Jednak podczas eksportowania prezentacji do formatu PDF pojawia się powszechne wyzwanie z powodu nieobsługiwanych stylów czcionek. Problemy te mogą prowadzić do niespójności formatowania, które wpływają na czytelność treści. Ten samouczek pokazuje, jak rozwiązać ten problem za pomocą Aspose.Slides .NET, wykorzystując `PdfOptions.RasterizeUnsupportedFontStyles` właściwość, zapewniając, że wszystkie nieobsługiwane czcionki zostaną zrasteryzowane jako mapy bitowe w wynikowym pliku PDF.
@@ -120,11 +115,3 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoich projektach już dz
 - **Bezpłatna wersja próbna**: [Wypróbuj bezpłatną wersję ewaluacyjną](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení přístupových oprávnění k PDF v Java Slides
-
 
 ## Úvod do nastavení přístupových oprávnění k PDF v Java Slides
 
@@ -112,11 +105,3 @@ Aspose.Slides pro Javu nabízí různé bezpečnostní funkce, včetně šifrov�
 ### Kde najdu další zdroje a dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní dokumentaci k Aspose.Slides pro Javu naleznete na adrese [zde](https://reference.aspose.com/slides/java/)Knihovnu si navíc můžete stáhnout z [zde](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

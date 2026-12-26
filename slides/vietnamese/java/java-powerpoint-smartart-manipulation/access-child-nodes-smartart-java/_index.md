@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập các nút con trong SmartArt bằng Java
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Bạn có thể xin giấy phép tạm thời từ [đây](https://purchase.aspo
 Tài liệu có sẵn [đây](https://reference.aspose.com/slides/java/).
 ### IDE nào là tốt nhất để phát triển Aspose.Slides cho Java?
 IntelliJ IDEA và Eclipse là những IDE phổ biến hoạt động tốt với Aspose.Slides cho Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

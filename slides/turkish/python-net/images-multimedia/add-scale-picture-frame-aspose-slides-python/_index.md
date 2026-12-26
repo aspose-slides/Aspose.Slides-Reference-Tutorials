@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Resim Çerçevesi Nasıl Eklenir ve Ölçeklendirilir
 
 ## giriiş
@@ -166,11 +161,3 @@ Artık, Python için Aspose.Slides kullanarak göreceli ölçeklemeyle resim çe
 - **Ücretsiz Deneme**: Ücretsiz denemeyle şuradan başlayın: [bağlantı](https://releases.aspose.com/slides/python-net/).
 - **Geçici Lisans**: Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu**: Sorularınız ve destek için şuraya bakın: [Aspose forumları](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Aspose.Slides für Java einen Animationseffekt in einen Absatz ein
 
 ## Einführung
@@ -89,11 +83,3 @@ Aspose.Slides unterstützt eine breite Palette von Animationen, darunter Eingang
 Ja, Aspose.Slides ist für die Verwendung mit Präsentationen konzipiert, die in verschiedenen Versionen von PowerPoint erstellt wurden.
 ### Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?
 Besuchen Sie die [Support-Forum](https://forum.aspose.com/c/slides/11) für Unterstützung durch die Aspose.Slides-Community und das Support-Team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

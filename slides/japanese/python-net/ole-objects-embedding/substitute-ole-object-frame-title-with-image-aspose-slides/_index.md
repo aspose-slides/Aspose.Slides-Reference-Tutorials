@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint の OLE オブジェクト フレーム タイトルを画像に置き換える方法
 
 動的なコンテンツを統合してPowerPointプレゼンテーションを強化したいとお考えですか？Aspose.Slides for Pythonを使えば、OLEオブジェクトフレームのタイトルを簡単に画像に置き換えることができます。このチュートリアルでは、この機能の使い方を解説し、プレゼンテーションの精度を高める方法をご紹介します。
@@ -157,11 +152,3 @@ A: 無料トライアルには使用制限がある場合があります。開�
 - **無料トライアル**： [無料トライアルを開始](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

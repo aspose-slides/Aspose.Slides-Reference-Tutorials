@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 슬라이드에 모양을 만들고 추가하는 방법
 
 ## 소개
@@ -30,7 +25,6 @@
 ### 필수 라이브러리 및 종속성
 - **Java용 Aspose.Slides** 라이브러리 버전 25.4 이상.
   
-
 ### 환경 설정 요구 사항
 - 컴퓨터에 JDK 16이 설치되어 있습니다.
 
@@ -162,11 +156,3 @@ A5: 방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/j
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이제 도구와 지식을 갖추었으니 Aspose.Slides for Java를 사용하여 동적인 프레젠테이션을 만들어 보겠습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

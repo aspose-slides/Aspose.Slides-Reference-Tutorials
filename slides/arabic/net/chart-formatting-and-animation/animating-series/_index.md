@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحريك سلسلة الرسوم البيانية باستخدام Aspose.Slides لـ .NET
-
 
 هل ترغب في إضافة لمسة مميزة إلى عروضك التقديمية باستخدام الرسوم البيانية المتحركة؟ Aspose.Slides for .NET هنا لجعل رسومك البيانية تنبض بالحياة. في هذا الدليل المفصل، سنوضح لك كيفية تحريك سلسلة من الرسوم البيانية باستخدام Aspose.Slides for .NET. ولكن قبل الخوض في التفاصيل، دعونا نتناول المتطلبات الأساسية.
 
@@ -31,7 +24,6 @@
 قم بإعداد عرض تقديمي في PowerPoint (PPTX) باستخدام مخطط موجود تريد تحريكه.
 
 الآن بعد أن قمنا بتغطية المتطلبات الأساسية، دعنا نقسم العملية إلى سلسلة من الخطوات لتحريك سلسلة المخططات.
-
 
 ## الخطوة 1: استيراد مساحات الأسماء الضرورية
 
@@ -117,11 +109,3 @@ presentation.Save(dataDir + "AnimatingSeries_out.pptx", SaveFormat.Pptx);
 
 ### أين يمكنني شراء ترخيص لـ Aspose.Slides لـ .NET؟
 يمكنك الحصول على ترخيص لـ Aspose.Slides لـ .NET من صفحة الشراء [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

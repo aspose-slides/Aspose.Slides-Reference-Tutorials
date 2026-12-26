@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึงเอฟเฟกต์แอนิเมชันรูปร่างใน Python ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -155,11 +150,3 @@ Aspose.Slides สำหรับ Python เปิดโอกาสให้ม�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 หากทำตามบทช่วยสอนนี้ คุณก็ควรมีพื้นฐานที่มั่นคงในการทำงานกับแอนิเมชั่นการนำเสนอโดยใช้ Aspose.Slides สำหรับ Python แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

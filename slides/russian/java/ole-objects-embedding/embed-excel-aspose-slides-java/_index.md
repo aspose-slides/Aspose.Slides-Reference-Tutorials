@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Встраивайте файлы Excel в слайды PowerPoint с помощью Aspose.Slides для Java
 
 В современном мире, ориентированном на данные, эффективная интеграция электронных таблиц в презентации имеет решающее значение. Это руководство покажет вам, как встраивать файлы Microsoft Excel в качестве объектов Object Linking and Embedding (OLE) с помощью мощной библиотеки Aspose.Slides for Java.
@@ -191,11 +186,3 @@ oof.setSubstitutePictureTitle("Caption example");
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы протестировать Aspose.Slides
 - **Временная лицензия**: Получите временную лицензию здесь: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к сообществу для получения помощи по адресу [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

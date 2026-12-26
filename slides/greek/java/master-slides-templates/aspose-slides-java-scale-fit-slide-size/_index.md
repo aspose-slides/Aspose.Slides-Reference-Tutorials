@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το μέγεθος και την προσαρμογή κλίμακας διαφανειών στο Aspose.Slides για Java
 ## Εισαγωγή
 Δυσκολεύεστε να προσαρμόσετε το περιεχόμενο της παρουσίασης σε συγκεκριμένες διαστάσεις διαφανειών; Με το Aspose.Slides για Java, μπορείτε εύκολα να ορίσετε μεγέθη διαφανειών και να χρησιμοποιήσετε τη λειτουργία "Προσαρμογή κλίμακας" για να διασφαλίσετε ότι το περιεχόμενό σας ταιριάζει τέλεια. Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να εφαρμόσετε αυτές τις ρυθμίσεις αποτελεσματικά στις παρουσιάσεις σας.
@@ -128,11 +123,3 @@ A5: Ναι, εφόσον έχετε ρυθμίσει σωστά τις παρα�
 - **Επιλογές Αγοράς**: Σκεφτείτε το ενδεχόμενο να αγοράσετε μια άδεια χρήσης για αδιάλειπτη πρόσβαση στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και αδειοδότηση**Ξεκινήστε με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια μέσω [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/java/) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
 - **Κοινότητα υποστήριξης**Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

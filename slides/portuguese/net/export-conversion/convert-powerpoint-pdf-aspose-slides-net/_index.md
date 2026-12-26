@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter PowerPoint para PDF usando Aspose.Slides .NET: um guia completo
 
 ## Introdução
@@ -175,11 +170,3 @@ Pronto para aprimorar seu processo de conversão de documentos? Experimente impl
 - **Teste gratuito:** [Experimente o Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licença temporária:** [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Suporte e Fóruns:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

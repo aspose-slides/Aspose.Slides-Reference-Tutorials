@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 中的自訂編號項目符號
 
 創建引人入勝且組織良好的 PowerPoint 簡報至關重要，尤其是在處理複雜數據或詳細說明時。自訂編號項目符號是一項可以增強投影片清晰度和專業性的強大功能。本教學將指導您使用 Aspose.Slides for Java 實作此功能。
@@ -199,11 +194,3 @@ presentation.save(outputDir + "/CustomNumberedBullets-slides.pptx", SaveFormat.P
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

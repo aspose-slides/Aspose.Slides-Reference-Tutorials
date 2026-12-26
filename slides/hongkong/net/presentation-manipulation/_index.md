@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 演示操作
 
 在 PowerPoint 處理領域，Aspose.Slides for .NET 已成為簡報處理的強大工具。本教學課程集合提供了有關如何利用 Aspose.Slides 的功能以程式設計方式操作和增強簡報的全面指導。從創建、修改和排列幻燈片到管理文字、圖像和多媒體元素，這些教程逐步引導您進入動態簡報生成和自訂的世界。無論您是自動執行簡報任務、產生報表或建立互動式投影片，這些教學都能為開發人員提供有效運用 Aspose.Slides 的知識。
@@ -59,11 +53,3 @@
 了解如何使用 Aspose.Slides for .NET 對簡報執行 SVG 轉換。本綜合指南涵蓋逐步說明、原始程式碼範例和各種 SVG 轉換選項。
 ### [在簡報中格式化 SVG](./formatting-svgs-in-presentations/)
 使用 Aspose.Slides for .NET 透過令人驚嘆的 SVG 優化您的簡報。逐步學習如何格式化 SVG 以獲得具有影響力的視覺效果。今天就提升您的簡報等級！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

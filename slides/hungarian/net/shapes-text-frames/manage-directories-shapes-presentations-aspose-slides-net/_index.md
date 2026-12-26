@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Könyvtárak hatékony kezelése és képalakzatok hozzáadása prezentációkban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Készen áll alkalmazásai fejlesztésére? Próbálja ki ezeket a megoldásokat
 - **Támogatás:** Hozzáférés a közösségi támogatáshoz a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az oktatóanyag gyakorlati készségeket kíván felvértezni a könyvtárak kezeléséhez és a prezentációk javításához az Aspose.Slides for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

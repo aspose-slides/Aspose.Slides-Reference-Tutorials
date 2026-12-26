@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: تمييز النص في PowerPoint باستخدام Regex
 
 مرحبًا بكم في هذا الدليل الشامل حول كيفية التعامل مع عروض PowerPoint التقديمية باستخدام Aspose.Slides Java من خلال تمييز النص باستخدام التعبيرات العادية (regex). سيرشدك هذا البرنامج التعليمي خلال تحميل عرض تقديمي، وتجميع أنماط التعبيرات العادية، وتطبيقها لتمييز النص داخل الشرائح، وحفظ الملف المُحدّث. باتباع هذا الدليل التفصيلي، ستكتسب رؤى قيّمة حول أتمتة تعديلات العرض التقديمي.
@@ -182,11 +177,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا لك. ابدأ بتجربة Aspose.Slides Java واكتشف كيف يُمكنه تحسين سير عملك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

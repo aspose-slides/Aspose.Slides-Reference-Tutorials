@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác Java PowerPoint: Trích xuất dữ liệu hình dạng vát với Aspose.Slides
 
 ## Giới thiệu
@@ -31,7 +26,6 @@ Bây giờ, chúng ta hãy chuyển sang các điều kiện tiên quyết cần
 Để triển khai tính năng này, bạn sẽ cần:
 - **Aspose.Slides cho Java**: Một thư viện mạnh mẽ được thiết kế riêng để quản lý các tệp PowerPoint. Phiên bản được sử dụng trong hướng dẫn này là `25.4` với một `jdk16` bộ phân loại.
   
-
 ### Yêu cầu thiết lập môi trường
 
 Đảm bảo bạn đã thiết lập những thông tin sau trên máy của mình:
@@ -190,11 +184,3 @@ A: Mặc dù mạnh mẽ, một số hiệu ứng phức tạp hoặc hoạt ả
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

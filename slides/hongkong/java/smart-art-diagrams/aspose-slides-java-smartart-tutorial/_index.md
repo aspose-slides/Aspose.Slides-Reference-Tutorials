@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：創建和自訂 SmartArt
 
 利用 Aspose.Slides Java 的強大功能，透過無縫整合 SmartArt 圖形來創建引人注目的簡報。按照這個全面的教程，使用 Aspose.Slides for Java 載入、準備、新增、自訂和儲存帶有 SmartArt 的簡報。
@@ -219,11 +214,3 @@ pres.save(outputDir + "SmartArt.pptx", SaveFormat.Pptx);
 
 **Q：我可以將本指南用於商業專案嗎？**
 答：是的，但如果您計劃使用其庫分發或銷售應用程序，請確保遵守 Aspose 的許可條款。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

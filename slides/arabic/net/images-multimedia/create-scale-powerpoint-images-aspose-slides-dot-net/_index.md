@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء صور PowerPoint وتغيير حجمها باستخدام Aspose.Slides .NET
 
 **مقدمة**
@@ -31,7 +26,6 @@
 ### المكتبات والإصدارات المطلوبة
 - **Aspose.Slides لـ .NET**:المكتبة الأساسية لمعالجة ملفات PowerPoint. تأكد من تثبيت الإصدار 22.10 أو أحدث.
   
-
 ### متطلبات إعداد البيئة
 - **بيئة التطوير**:استخدم بيئة تطوير .NET مثل Visual Studio (2019 أو أحدث).
 
@@ -167,11 +161,3 @@ img.Save(Path.Combine(outputDir, "Thumbnail2_out.jpg"), System.Drawing.Imaging.I
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

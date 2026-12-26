@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट टेक्स्ट और फ़ॉन्ट अनुकूलन
 
 ## परिचय
@@ -110,11 +104,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint स्ल�
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में कस्टम फ़ॉन्ट एकीकृत करना सीखें। आसानी से दृश्य अपील बढ़ाएँ।
 ### [जावा का उपयोग करके पावरपॉइंट में वर्डआर्ट बनाएं](./create-wordart-powerpoint-java/)
 Aspose.Slides के साथ Java का उपयोग करके PowerPoint प्रस्तुतियों में आकर्षक वर्डआर्ट बनाना सीखें। डेवलपर्स के लिए चरण-दर-चरण ट्यूटोरियल।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

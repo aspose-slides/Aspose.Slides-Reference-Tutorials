@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить внешнюю рабочую книгу в Java Slides
-
 
 ## Введение в установку внешней рабочей книги в слайдах Java
 
@@ -127,11 +120,3 @@ Aspose.Slides for Java регулярно обновляется для обес
 ### Можно ли добавить несколько диаграмм, ссылающихся на одну и ту же внешнюю книгу?
 
 Да, вы можете добавить несколько диаграмм в свою презентацию, ссылаясь на одну и ту же внешнюю книгу. Просто повторите шаги, описанные в этом руководстве, для каждой диаграммы, которую вы хотите создать.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export PowerPoint PPTX do vlastního SVG pomocí Aspose.Slides pro Javu: Podrobný návod
 
 V dnešní digitální krajině prezentace často vyžadují formáty, které jdou nad rámec tradičních. Ať už se jedná o vývoj webových stránek nebo vizualizaci dat, vlastní exporty ve formátu SVG mohou výrazně zlepšit vizuální atraktivitu a funkčnost. Tato příručka vám ukáže, jak exportovat snímky PowerPointu jako soubory SVG s přesnou kontrolou nad formátováním pomocí Aspose.Slides pro Javu.
@@ -173,11 +168,3 @@ Vlastní export SVG slouží různým praktickým účelům:
 Při práci se složitými prezentacemi v PowerPointu:
 - **Optimalizace zdrojů**Efektivně spravujte zdroje, abyste zajistili plynulý výkon a předešli problémům s pamětí.
 - **Efektivní postupy kódování**Pište efektivní kód, který minimalizuje dobu zpracování a využití zdrojů během exportu SVG.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

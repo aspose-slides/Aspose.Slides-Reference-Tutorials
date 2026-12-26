@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でプレゼンテーションの巻き戻しアニメーションをマスターする
 
 ## 導入
@@ -88,11 +82,3 @@ Aspose.Slides for .NETは、最新の.NET Frameworkバージョンとの互換�
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) 支援を求め、コミュニティと関わる。
 ### Aspose.Slides for .NET の一時ライセンスを購入できますか?
 はい、一時ライセンスは以下から取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

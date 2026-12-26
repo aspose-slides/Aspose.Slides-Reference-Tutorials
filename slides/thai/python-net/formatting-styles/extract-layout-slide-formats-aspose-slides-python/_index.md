@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides ด้วย Python: แยกรูปแบบสไลด์เค้าโครงจาก PowerPoint
 
 ## การแนะนำ
@@ -148,11 +143,3 @@ def access_layout_slide_formats():
 - **ใบอนุญาตชั่วคราว:** [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 หากทำตามคู่มือนี้ คุณจะมีความพร้อมในการปรับปรุงการนำเสนอ PowerPoint ของคุณผ่านการเข้าถึงโปรแกรมและการจัดการรูปแบบสไลด์เค้าโครง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

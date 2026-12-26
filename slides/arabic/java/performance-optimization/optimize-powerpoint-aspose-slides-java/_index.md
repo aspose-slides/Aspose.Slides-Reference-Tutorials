@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين عروض PowerPoint باستخدام Aspose.Slides Java
 
 ## كيفية تقليل حجم الملف وتحسين الأداء عن طريق إزالة الشرائح الرئيسية والتخطيطية غير المستخدمة باستخدام Aspose.Slides لـ Java
@@ -173,11 +168,3 @@ try {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل الشامل، أنت الآن جاهز لتحسين عروض PowerPoint التقديمية باستخدام Aspose.Slides في Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

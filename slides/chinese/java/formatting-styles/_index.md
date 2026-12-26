@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 的 PowerPoint 格式和样式教程
 
 学习如何使用我们的 Aspose.Slides Java 格式教程创建专业风格的 PowerPoint 演示文稿。这些全面的指南演示了如何应用和管理演示文稿主题、使用配色方案、实现一致的样式以及如何以编程方式控制布局元素。每个教程都包含实用的 Java 代码示例，展示如何创建具有一致格式的视觉吸引力强的幻灯片，从而增强信息呈现效果并保持品牌形象。
@@ -77,11 +72,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatar texto dentro da linha da tabela no PowerPoint com Java
 
 ## Introdução
@@ -93,11 +87,3 @@ Você pode obter suporte da comunidade Aspose visitando seu [fórum de suporte](
 Sim, você pode comprar uma licença da [página de compra](https://purchase.aspose.com/buy).
 ### Quais formatos de arquivo o Aspose.Slides para Java suporta?
 O Aspose.Slides para Java suporta uma variedade de formatos, incluindo PPT, PPTX, ODP e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

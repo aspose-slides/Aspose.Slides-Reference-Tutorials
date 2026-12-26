@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Tata Letak Bagan yang Ditambahkan di Java Slides
-
 
 ## Pengantar Validasi Tata Letak Bagan di Aspose.Slides untuk Java
 
@@ -105,12 +98,3 @@ Ya, Anda dapat menyesuaikan data bagan dengan menambahkan dan mengubah seri data
 ### Bagaimana jika saya ingin mengubah properti bagan lainnya?
 
 Anda dapat mengakses berbagai properti bagan dan menyesuaikannya sesuai dengan kebutuhan Anda. Jelajahi dokumentasi Aspose.Slides untuk informasi lengkap tentang manipulasi bagan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

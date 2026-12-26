@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak eksportować kształty jako SVG za pomocą Aspose.Slides Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -215,11 +210,3 @@ Aby lepiej poznać funkcje Aspose.Slides, przejrzyj jego kompleksową dokumentac
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i wykorzystać pełen potencjał Aspose.Slides dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

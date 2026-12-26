@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok létrehozása és testreszabása .NET prezentációkban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Most már megtanultad, hogyan hozhatsz létre és szabhatsz testre diagramokat .
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy elkezdhesd használni az Aspose.Slides használatát professzionális, dinamikus diagramokkal ellátott prezentációk készítéséhez .NET-ben. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

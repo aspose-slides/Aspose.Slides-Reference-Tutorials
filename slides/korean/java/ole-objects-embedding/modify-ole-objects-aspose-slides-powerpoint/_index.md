@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Java를 사용하여 PowerPoint에서 OLE 개체를 수정하는 방법
 
 ## 소개
@@ -176,11 +171,3 @@ PowerPoint에서 OLE 개체를 수정하는 것이 매우 중요한 다음과 �
    - 모든 스트림이 제대로 닫혔는지, 그리고 데이터가 OLE 개체에 올바르게 기록되었는지 확인하세요.
 4. **이 방법을 사용하여 수정할 수 있는 파일 크기에 제한이 있습니까?**
    - 엄격한 제한은 없지만, 대용량 파일 작업을 위해 시스템에 충분한 메모리가 있는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

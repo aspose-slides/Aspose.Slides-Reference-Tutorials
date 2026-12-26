@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تقسيم النص إلى أعمدة باستخدام Aspose.Slides لـ Python: دليل خطوة بخطوة
 
 أهلاً بكم في هذا الدليل الشامل لأتمتة عملية تقسيم النص إلى عدة أعمدة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Python. صُمم هذا البرنامج التعليمي للمطورين ذوي الخبرة والمبتدئين على حد سواء، حيث يرشدك إلى كيفية الاستفادة من Aspose.Slides لتحويل إطارات النص بكفاءة.
@@ -140,11 +135,3 @@ for column in columns_text:
 - **نسخة تجريبية مجانية:** ابدأ بالتقييم في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة:** اطلب ترخيصك [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** انضم إلى مناقشات المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

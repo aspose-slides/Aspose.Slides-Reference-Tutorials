@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление шрифтами в презентациях .NET с использованием Python и Aspose.Slides
 ## Введение
 Хотите ли вы освоить управление шрифтами в презентациях .NET PowerPoint с помощью Python? Независимо от того, создаете ли вы презентацию с нуля или улучшаете существующую, эффективное управление шрифтами может изменить восприятие вашего контента. Это руководство проведет вас через управление шрифтами в презентациях .NET с помощью Aspose.Slides для Python — мощной библиотеки, упрощающей манипуляцию файлами PowerPoint.
@@ -142,11 +137,3 @@ def get_font_bytes_for_style():
 - **Документация**: [Справочник по Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Скачать**: [Релизы Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Покупка**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

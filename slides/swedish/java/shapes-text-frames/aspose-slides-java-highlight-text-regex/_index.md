@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides Java: Markera text i PowerPoint med hjälp av Regex
 
 Välkommen till den här omfattande guiden om hur du manipulerar PowerPoint-presentationer med Aspose.Slides Java genom att markera text med reguljära uttryck (regex). Den här handledningen guidar dig genom att ladda en presentation, kompilera regex-mönster, tillämpa dem för att markera text i dina bilder och spara den uppdaterade filen. Genom att följa den här steg-för-steg-guiden får du värdefulla insikter i att automatisera presentationsmodifieringar.
@@ -182,11 +177,3 @@ För vidare utforskning, överväg att fördjupa dig i andra funktioner som erbj
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att du tyckte att den här handledningen var hjälpsam. Börja experimentera med Aspose.Slides Java och upptäck hur det kan förändra ditt arbetsflöde!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

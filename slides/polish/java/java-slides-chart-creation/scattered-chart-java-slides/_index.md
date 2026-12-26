@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres rozproszony w slajdach Java
-
 
 ## Wprowadzenie do wykresu rozproszonego w Aspose.Slides dla Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Więcej opcji dostosowywania znajdziesz w dokumentacji Aspose.Slides for Java.
 
 Pamiętaj o wymianie `"Your Document Directory"` z rzeczywistą ścieżką, pod którą chcesz zapisać prezentację.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

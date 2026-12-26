@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet hangot kinyerni PowerPoint diák idővonalaiból az Aspose.Slides Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -167,11 +162,3 @@ A4: Igen, ismételje meg az egyes diákat a következővel: `pres.getSlides()` �
 - **Vásárlás**: Szerezd meg a jogosítványodat közvetlenül a következő címen: [Aspose Áruház](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Kezdj el kísérletezni egy ideiglenes licenccel, amely elérhető a weboldalukon.
 - **Támogatási fórum**Csatlakozz a közösséghez és kapj támogatást a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 中的默认打印机打印演示文稿
 
 ## 介绍
@@ -59,11 +53,3 @@ presentation.Print();
 是的，您可以获得临时驾照 [这里](https://purchase.aspose.com/temporary-license/) 用于测试和评估。
 ### 我如何寻求帮助或与 Aspose.Slides 社区联系？
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 提出问题、分享见解并与其他开发人员建立联系。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

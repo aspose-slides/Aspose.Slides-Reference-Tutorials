@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การตรวจจับกล่องข้อความอัตโนมัติในงานนำเสนอ PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -154,11 +149,3 @@ for (IShape shape : pres.getSlides().get_Item(0).getShapes()) {
 - [ใบอนุญาตทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

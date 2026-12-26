@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ميزات إضافية للرسم البياني
-
 
 ## مقدمة
 
@@ -40,11 +33,3 @@
 تعرّف على كيفية استرداد مصنف من مخطط باستخدام Aspose.Slides لـ .NET. استخرج بيانات المخطط وأنشئ مصنفات Excel برمجيًا.
 ### [مسح نقاط بيانات سلسلة الرسم البياني المحددة](./clear-specific-chart-series-data-points-data/)
 تعرّف على كيفية مسح نقاط بيانات مُحددة في مخطط Aspose.Slides لـ .NET. دليل خطوة بخطوة مع الكود المصدري.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

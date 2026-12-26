@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organigramma in Java Slides
-
 
 ## Introduzione alla creazione di un organigramma in Java Slides utilizzando Aspose.Slides
 
@@ -111,11 +104,3 @@ Sì, puoi aggiungere forme, testo e connettori aggiuntivi all'organigramma per r
 ### È possibile creare strutture organizzative complesse con più livelli?
 
 Sì, Aspose.Slides consente di creare strutture organizzative complesse con più livelli aggiungendo e disponendo forme all'interno dell'organigramma. È possibile definire relazioni gerarchiche tra le forme per rappresentare la struttura desiderata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

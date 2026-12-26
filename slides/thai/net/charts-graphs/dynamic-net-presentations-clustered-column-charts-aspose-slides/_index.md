@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างการนำเสนอแบบไดนามิกด้วยแผนภูมิคอลัมน์แบบคลัสเตอร์ใน .NET โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ pres.Save(outputPath + "/AsposeChart_out.pptx", Aspose.Slides.Export.SaveFormat.
    - ใช้ตัวจัดการแพ็คเกจ NuGet หรือ .NET CLI เพื่อเพิ่มแพ็คเกจลงในโปรเจ็กต์ของคุณ ตามรายละเอียดในส่วนการติดตั้ง
 3. **ฉันสามารถใช้ Aspose.Slides สำหรับการใช้งานเชิงพาณิชย์ได้หรือไม่**
    - ใช่ คุณสามารถซื้อใบอนุญาตสำหรับการใช้งานเชิงพาณิชย์ได้จาก [หน้าการซื้อของ Aspose](https://purchase-aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

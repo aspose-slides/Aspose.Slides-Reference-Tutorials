@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Özel Madde İşareti Numarası Ayarlama
 
 ## giriiş
@@ -90,11 +84,3 @@ Ziyaret etmek [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) Teknik
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
 ### Aspose.Slides'ı nereden satın alabilirim?
 Aspose.Slides'ı şu adresten satın alabilirsiniz: [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

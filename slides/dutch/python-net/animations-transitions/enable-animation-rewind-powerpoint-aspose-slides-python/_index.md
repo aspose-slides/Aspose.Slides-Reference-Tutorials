@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animatie terugdraaien inschakelen in PowerPoint met Aspose.Slides voor Python
 
 ## Aspose.Slides voor Python onder de knie krijgen: animatie terugdraaien inschakelen op PowerPoint-dia's
@@ -112,11 +107,3 @@ Sla uw wijzigingen op in een nieuw bestand.
 ```python
 # Sla de gewijzigde presentatie op\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

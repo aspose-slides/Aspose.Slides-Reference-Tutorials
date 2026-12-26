@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bagan Kolom Kustom dengan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan kemampuan canggih untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara membuat bagan kolom berformat profesional dengan titik data, warna seri, dan label data yang disesuaikan. Dengan Aspose.Slides, Anda dapat mengotomatiskan pembuatan presentasi bisnis yang berisi visualisasi data tanpa mengharuskan Microsoft PowerPoint diinstal pada sistem Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/normal-charts" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal melalui Manajer Paket NuGet:
@@ -49,11 +38,3 @@ Aspose.Slides untuk .NET menyediakan kemampuan canggih untuk membuat dan memanip
 ## Sumber daya
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

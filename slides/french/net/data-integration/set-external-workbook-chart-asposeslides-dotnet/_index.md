@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir un classeur externe pour un graphique dans Aspose.Slides .NET : guide étape par étape
 
 ## Introduction
@@ -183,11 +178,3 @@ Oui, en récupérant et en définissant périodiquement le classeur externe, vos
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ces ressources, vous êtes parfaitement équipé pour exploiter tout le potentiel d'Aspose.Slides dans vos projets .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

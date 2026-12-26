@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekstuitlijning in PowerPoint-tabellen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ Klaar om dit in uw projecten te implementeren? Duik in de onderstaande bronnen e
 - **Ondersteuningsforum**: [Aspose Community Help](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u goed op weg om tekstuitlijning in PowerPoint-tabellen onder de knie te krijgen met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

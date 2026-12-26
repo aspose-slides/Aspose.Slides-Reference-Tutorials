@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kördiagramok létrehozása és testreszabása .NET prezentációkban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -241,11 +236,3 @@ Most már megtanultad, hogyan hozhatsz létre és szabhatsz testre kördiagramok
 Az Aspose.Slides for .NET képességeinek további felfedezéséhez érdemes lehet további funkciókat is kipróbálni, például más diagramtípusokat létrehozni vagy összetettebb tervezési elemeket integrálni a diákba.
 
 Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione e posizionamento di grafici in PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -163,11 +158,3 @@ Pronti a mettere in pratica le vostre competenze? Provate a implementare queste 
 - **Prova gratuita e licenza temporanea**: Prova le funzionalità senza limitazioni ottenendo una prova gratuita o una licenza temporanea da [Prove gratuite di Aspose](https://releases.aspose.com/slides/python-net/) O [Licenze temporanee](https://purchase.aspose.com/temporary-license/).
 
 Buona creazione di grafici! Se avete domande, visitate il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

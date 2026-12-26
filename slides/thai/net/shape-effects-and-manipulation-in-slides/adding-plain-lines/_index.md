@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเส้นธรรมดาลงในสไลด์การนำเสนอโดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ pres.Save(dataDir + "LineShape1_out.pptx", SaveFormat.Pptx);
 ก. การเยี่ยมชม [ที่นี่](https://purchase.aspose.com/temporary-license/) สำหรับใบอนุญาตชั่วคราว
 ### ถาม: ประสบปัญหาหรือไม่? ฉันสามารถขอรับการสนับสนุนได้ที่ไหน?
 ก. ขอความช่วยเหลือเรื่อง [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

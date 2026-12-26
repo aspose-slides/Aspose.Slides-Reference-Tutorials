@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coleção de regras de fallback no Java PowerPoint
 
 ## Introdução
@@ -81,11 +75,3 @@ Sim, você pode obter uma versão de teste gratuita [aqui](https://releases.aspo
 Documentação detalhada está disponível [aqui](https://reference.aspose.com/slides/java/).
 ### Como obtenho suporte para o Aspose.Slides para Java?
 Para obter suporte, visite o fórum Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

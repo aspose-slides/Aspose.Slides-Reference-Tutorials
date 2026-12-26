@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استنساخ الشرائح في العروض التقديمية باستخدام Aspose.Slides .NET: دليل شامل
 
 ## مقدمة
@@ -164,11 +159,3 @@ presentation.Save(Path.Combine(dataDir, "CloneSlideIntoSpecifiedSection.pptx"), 
 - **منتدى الدعم**:التفاعل مع المجتمع أو طلب الدعم في [منتدى Aspose](https://forum.aspose.com/c/slides/11).
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. نتمنى لك برمجة ممتعة، ونتمنى لك استخدام Aspose.Slides في عروضك التقديمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

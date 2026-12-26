@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de mise en forme et de style PowerPoint pour Aspose.Slides Python
 
 Apprenez à créer des présentations PowerPoint professionnelles grâce à nos tutoriels de mise en forme Python Aspose.Slides. Ces guides détaillés expliquent comment appliquer et gérer les thèmes de présentation, utiliser les masques de diapositives, mettre en œuvre une mise en forme cohérente, personnaliser les palettes de couleurs et contrôler les styles de texte et d'objet. Chaque tutoriel inclut des exemples de code Python fonctionnels qui montrent comment créer des présentations visuellement attrayantes avec un style cohérent qui améliore la lisibilité du contenu et l'impact visuel.
@@ -107,11 +102,3 @@ Apprenez à définir un arrière-plan bleu uni sur vos diapositives PowerPoint g
 - [Télécharger Aspose.Slides pour Python-net](https://releases.aspose.com/slides/python-net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

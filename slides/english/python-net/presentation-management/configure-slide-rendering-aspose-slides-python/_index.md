@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Configure Slide Rendering Options in Python with Aspose.Slides
 
 ## Introduction
@@ -171,11 +166,3 @@ Consider exploring other features of Aspose.Slides, such as slide transitions or
 - **Purchase License**: [Buy Aspose Products](https://purchase.aspose.com/buy)
 - **Free Trial**: [Try Aspose Free](https://releases.aspose.com/slides/python-net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

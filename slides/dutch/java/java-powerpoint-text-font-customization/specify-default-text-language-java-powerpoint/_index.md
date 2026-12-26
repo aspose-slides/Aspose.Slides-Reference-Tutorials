@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardteksttaal opgeven in Java PowerPoint
 
 ## Invoering
@@ -74,11 +68,3 @@ U kunt uitgebreide documentatie en aanvullende voorbeelden bekijken op de [Aspos
 Ja, Aspose.Slides voor Java biedt API's die integratie met populaire cloudplatforms ondersteunen.
 ### Kan ik Aspose.Slides voor Java evalueren voordat ik het koop?
 Ja, u kunt een gratis proefversie van Aspose.Slides voor Java verkrijgen via [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

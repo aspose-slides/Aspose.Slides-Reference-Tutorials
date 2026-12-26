@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके PowerPoint आकृतियों को SVG में कैसे निर्यात करें
 
 ## परिचय
@@ -164,11 +159,3 @@ Aspose.Slides के साथ काम करते समय इष्टत�
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/python-net/)
 
 अधिक सहायता के लिए, हमसे जुड़ें [Aspose सामुदायिक मंच](https://forum.aspose.com/c/slides/11) अन्य डेवलपर्स से जुड़ने के लिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

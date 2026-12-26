@@ -5,11 +5,6 @@ weight: 13
 url: "/java/security-protection/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Security and Protection Tutorials for Aspose.Slides Java
 
 Learn to secure PowerPoint documents with our comprehensive Aspose.Slides security tutorials for Java developers. These detailed guides demonstrate how to implement password protection, apply digital signatures, manage document encryption, and control editing permissions programmatically. Each tutorial provides working Java code examples for common security scenarios, helping you build applications that maintain data confidentiality and integrity while supporting appropriate collaboration on presentation content.
@@ -50,11 +45,3 @@ Learn how to check if a password can open a PowerPoint presentation using Aspose
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

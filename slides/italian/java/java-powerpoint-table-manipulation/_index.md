@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione delle tabelle di PowerPoint in Java
 
 ## Introduzione
@@ -68,11 +62,3 @@ Scopri come impostare la prima riga come intestazione nelle tabelle di PowerPoin
 Scopri come formattare il testo nelle tabelle di PowerPoint utilizzando Aspose.Slides per Java. Guida passo passo con esempi di codice per sviluppatori.
 ### [Creare tabelle standard in PowerPoint con Java](./create-standard-tables-powerpoint-java/)
 Scopri come creare tabelle standard in PowerPoint con Java utilizzando Aspose.Slides. Segui la nostra guida dettagliata e passo passo per un'esperienza impeccabile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

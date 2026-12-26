@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके स्लाइड में मूल टिप्पणियाँ जोड़ें
-
 
 क्या आप अपने पावरपॉइंट प्रेजेंटेशन को इंटरैक्टिव सुविधाओं के साथ बेहतर बनाना चाहते हैं? Aspose.Slides for .NET आपको टिप्पणियों और उत्तरों को शामिल करने की अनुमति देता है, जिससे आपके दर्शकों के लिए एक गतिशील और आकर्षक अनुभव बनता है। इस चरण-दर-चरण ट्यूटोरियल में, हम आपको दिखाएंगे कि Aspose.Slides for .NET का उपयोग करके स्लाइड में पैरेंट टिप्पणियाँ कैसे जोड़ें। आइए इस रोमांचक सुविधा को देखें और जानें।
 
@@ -168,11 +161,3 @@ Aspose.Slides for .NET को PowerPoint संस्करणों की ए�
 
 ### क्या .NET के लिए Aspose.Slides के लिए कोई लाइसेंसिंग विकल्प उपलब्ध हैं?
 हां, आप Aspose वेबसाइट पर अस्थायी लाइसेंस सहित लाइसेंसिंग विकल्पों का पता लगा सकते हैं [यहाँ](https://purchase.aspose.com/buy) या निःशुल्क परीक्षण का प्रयास करें [यहाँ](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

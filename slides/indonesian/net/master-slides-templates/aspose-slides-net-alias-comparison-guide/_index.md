@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Perbandingan Alias di Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -140,11 +135,3 @@ Cobalah menerapkan solusi ini dalam presentasi Anda hari ini!
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk .NET hari ini, dan tingkatkan keterampilan animasi Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

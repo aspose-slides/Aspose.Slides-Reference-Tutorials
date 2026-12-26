@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie obiektów złożonych w kształtach geometrycznych
 
 ## Wstęp
@@ -103,11 +97,3 @@ Tak, ale będziesz musiał kupić licencję. Więcej szczegółów znajdziesz na
 Tak, możesz pobrać bezpłatną wersję próbną z [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć więcej dokumentacji i pomocy?
 Sprawdź [dokumentacja](https://reference.aspose.com/slides/java/) I [forum wsparcia](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

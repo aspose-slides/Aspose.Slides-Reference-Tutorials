@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение 3D-эффектов: применение 3D-вращения к фигурам с помощью Aspose.Slides для Java
 
 В сегодняшнем динамичном мире презентаций добавление глубины и объема может сделать ваши слайды выдающимися. Независимо от того, являетесь ли вы опытным разработчиком или новичком в программировании, применение эффектов вращения 3D к фигурам в презентациях PowerPoint с помощью Aspose.Slides для Java может значительно повысить визуальную привлекательность. Это руководство проведет вас через процесс создания захватывающих 3D-эффектов на прямоугольных фигурах.
@@ -159,11 +154,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

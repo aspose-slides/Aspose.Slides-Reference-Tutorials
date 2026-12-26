@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rellenar formas con patrones en Aspose.Slides para Python
 
 Bienvenido a nuestra guía completa sobre cómo mejorar presentaciones rellenando formas con patrones usando **Aspose.Slides para Python**Tanto si eres un desarrollador experimentado como si eres nuevo en la automatización de presentaciones, este tutorial te guiará paso a paso. Descubre cómo crear diapositivas visualmente atractivas sin esfuerzo.
@@ -151,11 +146,3 @@ Te animamos a aplicar estas habilidades en tu próximo proyecto y a ver cuánto 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para profundizar tu comprensión de Aspose.Slides para Python y no dudes en unirte a los foros de la comunidad si necesitas más ayuda. ¡Disfruta creando presentaciones increíbles!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

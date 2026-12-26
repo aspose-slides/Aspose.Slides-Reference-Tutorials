@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में इमोजी को PDF में प्रस्तुत करें
 
 ## परिचय
@@ -154,11 +149,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - **मुफ्त परीक्षण**: [यहाँ से शुरू](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [अभी अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

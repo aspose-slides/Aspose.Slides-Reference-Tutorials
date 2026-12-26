@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een audioframe toevoegen aan een PowerPoint-dia met Aspose.Slides voor .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ Voor verdere verkenning en ondersteuning:
 - **Probeer gratis proefperiode:** [Begin hier](https://releases.aspose.com/slides/net/)
 - **Aanvraag tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

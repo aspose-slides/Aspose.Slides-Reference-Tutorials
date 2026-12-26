@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء الشرائح: إضافة نص وتخصيصه في شرائح .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -159,11 +154,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\pres.pptx", SaveFormat.Pptx);
 - **التوثيق:** استكشف الأدلة التفصيلية في [وثائق Aspose](https://reference.aspose.com/slides/net/).
 - **تحميل:** قم بالوصول إلى أحدث إصدار من [صفحة الإصدارات](https://releases.aspose.com/slides/net/).
 - **الشراء والتجربة:** تعرف على المزيد حول خيارات الترخيص والتجارب المجانية على [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

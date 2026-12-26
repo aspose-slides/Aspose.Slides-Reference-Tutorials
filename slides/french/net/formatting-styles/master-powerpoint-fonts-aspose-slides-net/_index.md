@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les polices PowerPoint : Guide complet pour modifier les paragraphes avec Aspose.Slides .NET
 
 ## Introduction
@@ -171,11 +166,3 @@ R : Assurez-vous que les polices spécifiées sont installées sur votre systè
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce tutoriel vous a été utile. Si vous avez des questions ou besoin d'aide, n'hésitez pas à nous contacter via le forum d'assistance !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

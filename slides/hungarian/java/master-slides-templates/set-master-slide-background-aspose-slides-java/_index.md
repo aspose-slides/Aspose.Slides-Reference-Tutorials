@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A fő dia hátterének beállítása az Aspose.Slides segítségével Java-ban
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Készen állsz arra, hogy magasabb szintre emeld a prezentációs készségeidet
 - **Ingyenes próbaverzió:** Kezdje el egy ingyenes próbaverzióval az Aspose.Slides tesztelését [itt](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély:** Kérjen ideiglenes engedélyt a [Aspose licencelés](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum:** Csatlakozz a közösséghez támogatásért itt: [Aspose támogatás](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf Folien per Index in Java: Eine vollständige Anleitung mit Aspose.Slides
 
 ## So greifen Sie mit Aspose.Slides in Java über den Index auf eine Folie zu
@@ -153,11 +148,3 @@ Erkunden Sie die Möglichkeiten noch weiter, indem Sie mit anderen Funktionen vo
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Slides für Java und nutzen Sie die Leistungsfähigkeit des programmatischen Präsentationsmanagements!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

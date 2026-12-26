@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将演示文稿转换为 GIF 动画
-
 
 在当今的数字时代，视觉内容在沟通中扮演着至关重要的角色。有时，您可能需要将演示文稿转换为 GIF 动画，以使其更具吸引力和可共享性。幸运的是，借助 Aspose.Slides for .NET，这项任务变得非常简单。在本教程中，我们将使用以下源代码引导您完成将演示文稿转换为 GIF 动画的过程。
 
@@ -88,11 +81,3 @@ presentation.Save(outPath, SaveFormat.Gif, new GifOptions
 
 ### Q5：我可以在哪里访问本教程的源代码？
 您可以在文档中找到有关 Aspose.Slides 的源代码和更多教程 [这里](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

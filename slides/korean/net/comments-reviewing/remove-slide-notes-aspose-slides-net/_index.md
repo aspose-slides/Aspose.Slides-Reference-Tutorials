@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 특정 슬라이드에서 노트를 제거하는 방법
 
 ## 소개
@@ -138,11 +133,3 @@ A: Aspose.Slides는 직접 미리보기 기능을 제공하지 않습니다. 임
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 Aspose.Slides for .NET으로 여정을 시작하고 PowerPoint 프레젠테이션 관리 방식을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

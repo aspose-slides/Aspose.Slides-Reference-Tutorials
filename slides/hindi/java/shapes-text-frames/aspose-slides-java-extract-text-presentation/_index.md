@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों से पाठ निकालें: एक व्यापक गाइड
 
 ## परिचय
@@ -197,11 +192,3 @@ A5: यह मोड निर्धारित करता है कि न�
 - **डाउनलोड करना**: [जावा रिलीज़ के लिए Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **खरीद लाइसेंस**: [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण शुरू करें](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

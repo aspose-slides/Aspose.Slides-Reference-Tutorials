@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ واسترجاع الارتباطات التشعبية للماكرو في Aspose.Slides لـ Java
 
 في عصر العروض التقديمية الرقمية الحديث، يُمكن لإضافة عناصر ديناميكية، مثل روابط الماكرو، أن تُحوّل شرائحك إلى أدوات تفاعلية. سيُرشدك هذا الدليل الشامل إلى كيفية تنفيذ واسترجاع وظيفة روابط الماكرو باستخدام Aspose.Slides لـ Java، وهي مكتبة فعّالة تُثري إمكانيات عرضك التقديمي.
@@ -170,11 +165,3 @@ System.out.println("Shape action type is " + actionType);
 - **خيارات الشراء**:استكشف خيارات الشراء هنا: [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ تجربة مجانية أو احصل على ترخيص مؤقت على: [التجارب المجانية](https://releases.aspose.com/slides/java/) | [التراخيص المؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى منتدى المجتمع للحصول على الدعم: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

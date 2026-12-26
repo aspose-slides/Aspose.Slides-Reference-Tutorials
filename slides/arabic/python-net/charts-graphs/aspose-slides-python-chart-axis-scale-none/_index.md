@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين مقياس محور الرسم البياني إلى NONE باستخدام Aspose.Slides Python
 ## مقدمة
 يتطلب إنشاء مخططات جذابة بصريًا ضبطًا دقيقًا لمقاييس محاورها. يوضح هذا البرنامج التعليمي ضبط مقياس الوحدة الرئيسية للمحور الأفقي على `NONE` لإنشاء مخطط باستخدام Aspose.Slides في Python، وهو مثالي لتخصيص تصور البيانات في العروض التقديمية الخاصة بك.
@@ -117,11 +112,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_time_unit_type_enum_out.pptx", slides.ex
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 도형 만들기 및 애니메이션 만들기: 포괄적인 가이드
 
 ## 소개
@@ -34,7 +29,6 @@ Aspose.Slides for .NET을 활용하여 PowerPoint 프레젠테이션을 프로�
 ### 환경 설정 요구 사항
 - .NET이 설치된 개발 환경(예: Visual Studio).
   
-
 ### 지식 전제 조건
 - C#에 대한 기본적인 이해와 객체 지향 프로그래밍에 대한 익숙함이 필요합니다.
 - PowerPoint에서 프레젠테이션 작업에 대한 지식이 있으면 도움이 될 것입니다.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // PPTX 형식으로 지정된 경로에 프레젠테이션을 저장합니다.
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dokumentumtulajdonság-kezelés elsajátítása Aspose.Slides Pythonhoz segítségével
 
 ## Bevezetés
@@ -161,11 +156,3 @@ A5: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) köz�
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 
 Kezdj bele az Aspose.Slides Python-alapú használatának elsajátításába még ma, és forradalmasítsd a PowerPoint-prezentációk kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

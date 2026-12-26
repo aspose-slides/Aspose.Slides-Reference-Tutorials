@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csomópontok hozzáadása adott pozícióban SmartArt-ban Java használatával
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Igen, testreszabhatja a csomópontok megjelenését, beleértve a méretüket, s
 Igen, az Aspose.Slides több programozási nyelvhez biztosít könyvtárakat, beleértve a .NET-et és a Pythont is.
 ### Van elérhető próbaverzió az Aspose.Slides-hoz?
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

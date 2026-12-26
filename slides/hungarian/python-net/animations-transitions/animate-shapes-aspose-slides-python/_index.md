@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok animálása prezentációkban Aspose.Slides és Python használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Az Aspose.Slides Pythonhoz készült képességeinek további felfedezéséhez �
    Kiterjedt funkciókat kínál diák programozott létrehozásához és animálásához.
 5. **Hol találok további forrásokat az Aspose.Slides for Python témában?**  
    Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

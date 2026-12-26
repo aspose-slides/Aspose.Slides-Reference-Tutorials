@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione delle tabelle in PowerPoint con Aspose.Slides per Java
 
 ## Introduzione
@@ -249,11 +244,3 @@ Padroneggiare la manipolazione delle tabelle in PowerPoint può essere utile per
 - **Presentazioni di analisi dei dati**: Visualizza in modo efficiente set di dati complessi.
 
 Automatizzando queste attività risparmi tempo e garantisci coerenza in tutte le tue presentazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

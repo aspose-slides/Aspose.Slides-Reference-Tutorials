@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Geometri Bintang Kustom dalam Python Menggunakan Aspose.Slides untuk Presentasi
 
 ## Perkenalan
@@ -203,11 +198,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelaj
 - **Forum Dukungan:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Siap mencoba membuat geometri khusus dalam presentasi Anda? Mulailah hari ini dengan Aspose.Slides untuk Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

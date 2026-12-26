@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy záhlaví a zápatí v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -212,11 +207,3 @@ A: Ano, použijte `setFooterAndChildFootersVisibility(true)` pro konzistentní n
 - [Dokumentace](https://reference.aspose.com/slides/java/)
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

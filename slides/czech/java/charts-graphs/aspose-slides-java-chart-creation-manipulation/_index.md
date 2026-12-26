@@ -60,11 +60,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak v Javě vytvořit plošový graf v prezentacích pomocí Aspose.Slides
 
 ## Úvod
@@ -313,17 +308,8 @@ In this guide you now know how to **java create area chart** objects, read axis 
 **Testováno s:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit graf v Javě s Aspose.Slides – Ovládnutí tvorby grafů a validace](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Uložení prezentací s grafy pomocí Aspose.Slides pro Java: Kompletní průvodce](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Vytvoření dynamických grafů v Java prezentacích: Propojení s externími sešity pomocí Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-lettertypen onder de knie krijgen: een uitgebreide handleiding voor het wijzigen van alinea's met Aspose.Slides .NET
 
 ## Invoering
@@ -171,11 +166,3 @@ A: Zorg ervoor dat de opgegeven lettertypen op uw systeem zijn geïnstalleerd of
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze tutorial nuttig is geweest. Als je vragen hebt of verdere hulp nodig hebt, neem dan gerust contact met ons op via het supportforum!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

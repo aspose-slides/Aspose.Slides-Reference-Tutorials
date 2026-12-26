@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Javu: Efektivní úprava SmartArt v prezentacích PowerPointu
 
 dnešním uspěchaném světě jsou prezentace nezbytnými nástroji pro efektivní sdělování složitých myšlenek a zapojení publika. Programová úprava těchto prezentací však může být náročná. S Aspose.Slides pro Javu můžete snadno načítat, manipulovat a ukládat prezentace PowerPointu. Tento tutoriál vás provede efektivní úpravou obrázků SmartArt ve vašich prezentacích pomocí Aspose.Slides.
@@ -201,11 +196,3 @@ Jste připraveni implementovat tato řešení ve svých vlastních projektech? V
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

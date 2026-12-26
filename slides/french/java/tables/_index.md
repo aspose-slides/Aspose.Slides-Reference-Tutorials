@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de gestion de tableaux PowerPoint avec Aspose.Slides pour Java
 
 Découvrez comment utiliser efficacement les tableaux dans vos présentations PowerPoint grâce à nos tutoriels Java complets Aspose.Slides. Ces guides pas à pas vous expliquent comment créer des tableaux, mettre en forme les cellules et les bordures, fusionner les cellules, appliquer des styles et remplir les tableaux avec des données par programmation. Chaque tutoriel fournit des exemples pratiques de code Java pour les tâches courantes de manipulation de tableaux, vous aidant ainsi à créer des applications plus performantes pour présenter des données tabulaires de manière claire et professionnelle dans vos présentations.
@@ -74,11 +69,3 @@ Apprenez à mettre à jour vos tableaux PowerPoint par programmation avec Aspose
 - [Télécharger Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

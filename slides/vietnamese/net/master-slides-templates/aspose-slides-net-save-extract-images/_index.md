@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Trình bày với Aspose.Slides cho .NET: Lưu và Trích xuất Hình ảnh từ Tệp PowerPoint
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Sẵn sàng áp dụng kiến thức mới học được vào thực tế chưa
 - **Ủng hộ**: Để được trợ giúp thêm, hãy liên hệ qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình cùng Aspose.Slides ngay hôm nay và cách mạng hóa cách bạn quản lý bài thuyết trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte efektivní data pro kameru v PowerPointu
 
 ## Zavedení
@@ -78,11 +72,3 @@ Podporu můžete získat od [Fórum Aspose.Slides](https://forum.aspose.com/c/sl
 Ano, komerční licence lze zakoupit [zde](https://purchase.aspose.com/buy).
 ### Kde najdu dokumentaci k Aspose.Slides pro Javu?
 Dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

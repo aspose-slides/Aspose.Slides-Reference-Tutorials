@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 프레젠테이션의 텍스트 및 글꼴 서식 마스터하기
 
 오늘날 디지털 시대에는 시각적으로 매력적인 프레젠테이션을 만드는 것이 매우 중요합니다. 비즈니스 회의, 교육 강의, 개인 프로젝트 등 어떤 목적이든 마찬가지입니다. 효과적인 프레젠테이션 디자인은 사각형이나 원과 같은 도형 안에 텍스트를 어떻게 배치하는지에 달려 있습니다. 이 튜토리얼에서는 **.NET용 Aspose.Slides** 사용자 정의 텍스트와 글꼴 스타일로 슬라이드를 더욱 돋보이게 만들어보세요.
@@ -204,11 +199,3 @@ CRM 시스템, 마케팅 자동화 도구 또는 e러닝 플랫폼과의 통합 
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판](https://releases.aspose.com/slides/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

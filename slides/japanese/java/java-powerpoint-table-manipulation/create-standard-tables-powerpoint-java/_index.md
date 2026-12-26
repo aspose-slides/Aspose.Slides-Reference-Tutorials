@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointで標準の表を作成する
 
 ## 導入
@@ -109,11 +103,3 @@ Aspose.Slides for Java は、開発者がプログラムによって PowerPoint 
 ライセンスは以下から購入できます。 [Aspose 購入ページ](https://purchase。aspose.com/buy).
 ### Aspose.Slides for Java はすべての PowerPoint 形式をサポートしていますか?
 はい、Aspose.Slides for Java は、PPT、PPTX、PPS など、すべての主要な PowerPoint 形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

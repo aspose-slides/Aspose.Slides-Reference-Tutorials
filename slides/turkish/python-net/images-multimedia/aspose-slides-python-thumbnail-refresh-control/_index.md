@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python ile Küçük Resim Yenileme Kontrolünde Ustalaşma
 
 ## giriiş
@@ -156,11 +151,3 @@ A: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Di�
 - **Destek**: Daha fazla yardım için forumdaki destek ekibiyle iletişime geçin.
 
 Aspose.Slides'a dalın ve sunum yönetimi iş akışınızı geliştirmek için güçlü yeteneklerini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

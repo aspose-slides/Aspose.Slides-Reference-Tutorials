@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk be a szövegárnyék átlátszóságát PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -36,7 +31,6 @@ Mielőtt elkezdené a kódolást, győződjön meg a következőkről:
 - C#-t támogató fejlesztői környezet, például a Visual Studio.
 - .NET Core vagy .NET Framework, a projekt igényeitől függően.
   
-
 ### Előfeltételek a tudáshoz
 - C# programozás és objektumorientált alapelvek alapjainak ismerete.
 - A PowerPoint fájlokkal való programozott munkatapasztalat előny, de nem kötelező.
@@ -83,11 +77,3 @@ Töltsd be a PowerPoint fájlodat az Aspose.Slides for .NET segítségével.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

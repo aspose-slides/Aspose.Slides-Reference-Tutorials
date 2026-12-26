@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in PDF-sidstorlek för presentationer med Aspose.Slides för Java
 ## Introduktion
 Vill du anpassa sidstorleken på en PDF som exporterats från din presentation med Java? Oavsett om du förbereder bilder för utskrift eller delar dem digitalt är det avgörande att ställa in en lämplig sidstorlek. Den här handledningen guidar dig genom att använda Aspose.Slides för Java för att ställa in sidstorleken när du exporterar en presentation till PDF. Genom att behärska denna färdighet säkerställer du att dina presentationer uppfyller specifika formateringskrav sömlöst.
@@ -107,11 +102,3 @@ A3: Uppdatera regelbundet till den senaste versionen, hantera licenser korrekt o
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/slides/java/)
 Utforska dessa resurser för att utöka dina kunskaper och förmågor med Aspose.Slides för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

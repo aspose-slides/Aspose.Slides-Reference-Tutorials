@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te Mevcut Tabloyu Güncelleyin
 
 ## giriiş
@@ -100,11 +94,3 @@ Evet, Aspose.Slides, şu yöntemleri kullanarak satır ve sütun eklemenize veya
 Evet, Aspose.Slides .NET, Python ve C++ dahil olmak üzere birçok programlama dilini destekler.
 ### Aspose.Slides için geçici lisansı nasıl alabilirim?
 Geçici bir lisansı şuradan alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

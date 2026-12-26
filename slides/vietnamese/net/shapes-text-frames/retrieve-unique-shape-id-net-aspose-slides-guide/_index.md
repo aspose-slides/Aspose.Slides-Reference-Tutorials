@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy ID hình dạng duy nhất trong .NET bằng Aspose.Slides: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Trong hướng dẫn này, bạn đã học cách lấy ID hình dạng duy nh�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách thực hiện hướng dẫn này, giờ đây bạn đã được trang bị để xử lý nhận dạng hình dạng trong các ứng dụng .NET với Aspose.Slides. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

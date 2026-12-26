@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Kustomisasi Bagan di Java Slides dengan Aspose.Slides
 
 Manfaatkan kekuatan visualisasi data dengan menguasai pembuatan dan penyesuaian bagan menggunakan Aspose.Slides untuk Java. Tutorial komprehensif ini memandu Anda membuat, mengonfigurasi, dan menyimpan bagan di slide PowerPoint untuk membuat data Anda menarik dan berwawasan.
@@ -219,11 +214,3 @@ Siap untuk meningkatkan presentasi Anda? Cobalah menerapkan solusi ini hari ini!
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

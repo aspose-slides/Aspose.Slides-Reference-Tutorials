@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc sao chép slide trong bài thuyết trình PowerPoint với Aspose.Slides cho Java
 
 Bạn có muốn sắp xếp hợp lý việc sao chép slide trong bài thuyết trình PowerPoint của mình không? Hướng dẫn này giới thiệu một giải pháp mạnh mẽ sử dụng Aspose.Slides for Java, cho phép bạn sao chép slide theo chương trình và tiết kiệm thời gian. Khám phá cách tự động hóa quy trình này một cách hiệu quả.
@@ -128,11 +123,3 @@ Trong hướng dẫn này, bạn đã học cách sao chép các slide trong b�
 - Dùng thử miễn phí: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - Giấy phép tạm thời: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - Ủng hộ: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

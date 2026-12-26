@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een set-macro-hyperlinkklik implementeert in Aspose.Slides met behulp van Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -162,11 +157,3 @@ A5: Aspose.Slides ondersteunt een breed scala aan PowerPoint-indelingen, maar co
 - **Steun:** Voor vragen kunt u terecht op het communityforum op [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 We hopen dat deze gids je helpt om je presentaties interactiever en efficiënter te maken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di tabelle con testo verticale nelle presentazioni di PowerPoint
 
 Aspose.Slides per .NET offre potenti funzionalità per la creazione e la modifica programmatica di presentazioni PowerPoint. Questo esempio illustra come creare una tabella con formattazione personalizzata, inclusi allineamento verticale e rotazione del testo, un requisito comune per presentazioni aziendali specializzate e visualizzazione di dati.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/vertically-align-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa Aspose.Slides per .NET tramite NuGet Package Manager:
@@ -43,11 +32,3 @@ Aspose.Slides per .NET offre potenti funzionalità per la creazione e la modific
 3. Scarica le risorse di documentazione:
    - [Riferimento API](https://reference.aspose.com/slides/net/)
    - [Guida per gli sviluppatori](https://docs.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

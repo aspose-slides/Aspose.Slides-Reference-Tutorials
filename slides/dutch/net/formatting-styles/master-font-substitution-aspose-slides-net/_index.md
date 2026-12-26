@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lettertypevervanging in presentaties onder de knie krijgen met Aspose.Slides .NET
 
 ## Invoering
@@ -155,11 +150,3 @@ Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor d
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het onder de knie krijgen van Aspose.Slides en verander de manier waarop u presentaties geeft op verschillende platforms!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

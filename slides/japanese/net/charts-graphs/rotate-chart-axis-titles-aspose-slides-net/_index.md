@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint のグラフ軸タイトルを回転する: ステップバイステップ ガイド
 ## 導入
 視覚的に魅力的なプレゼンテーションを作成するには、データのストーリーをより効果的に伝えるためにグラフをカスタマイズすることがよくあります。特にスペースが限られている場合や、特定のデザイン美を追求している場合、グラフの軸タイトルの向きを調整することはよくある課題の一つです。このチュートリアルでは、Aspose.Slides for .NET を使用して、グラフの軸タイトルの回転角度を簡単に設定する方法に焦点を当てます。
@@ -117,11 +112,3 @@ Aspose.Slides for .NET を使用してグラフの軸タイトルの回転角度
 - **無料トライアル**： [Aspose 無料トライアル](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

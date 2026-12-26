@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как определить и управлять объединенными ячейками в таблицах PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -143,11 +138,3 @@ presentation = slides.Presentation()
 - **Покупка:** https://purchase.aspose.com/buy
 - **Бесплатная пробная версия:** https://releases.aspose.com/slides/python-net/
 - **Временная лицензия:** https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

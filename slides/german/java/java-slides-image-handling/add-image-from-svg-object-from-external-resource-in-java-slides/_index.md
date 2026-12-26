@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild aus SVG-Objekt aus externer Ressource in Java-Folien hinzufügen
-
 
 ## Einführung in das Hinzufügen eines Bilds aus einem SVG-Objekt aus einer externen Ressource in Java-Folien
 
@@ -126,11 +119,3 @@ Ja, Aspose.Slides für Java ist mit den neuesten Java-Versionen kompatibel. Stel
 ### Kann ich Animationen auf SVG-Bilder anwenden, die zu Folien hinzugefügt werden?
 
 Ja, Sie können mit Aspose.Slides Animationen auf SVG-Bilder in Ihren Folien anwenden, um dynamische Präsentationen zu erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

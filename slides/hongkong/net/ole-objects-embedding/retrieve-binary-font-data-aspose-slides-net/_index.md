@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 從 PowerPoint 中提取二進位字體數據
 ## 介紹
 您是否需要從 PowerPoint 簡報中直接從擷取字型資料？無論是創建自訂設計還是確保跨文件的一致性，檢索二進位字體資料都是非常有價值的。本教程利用 **Aspose.Slides for .NET** 輕鬆完成這項任務。
@@ -115,11 +110,3 @@ File.WriteAllBytes(outFilePath, bytes);
 - **支援**： [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11)
 
 踏上旅程，利用 Aspose.Slides for .NET 充分發揮簡報的潛力。立即嘗試實施這些技術並在您的應用程式中解鎖新功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carregar e exibir dados de gráficos usando Aspose.Slides .NET: um guia completo
 
 ## Introdução
@@ -149,11 +144,3 @@ Ao longo deste tutorial, você aprendeu como carregar e exibir pontos de dados d
 - **Fórum de Suporte**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Ao implementar essas etapas e recursos, você estará no caminho certo para dominar a manipulação de gráficos em apresentações do PowerPoint usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

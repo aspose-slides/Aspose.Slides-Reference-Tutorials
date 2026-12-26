@@ -70,10 +70,6 @@ url: /hu/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzolj keretet a szöveg köré és hozz létre táblázatokat a PowerPointban az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -318,10 +314,3 @@ A: Az API adatfolyamokat használ és felszabadítja az erőforrásokat a `pres.
 - [Aspose.Slides for Java: PPTX táblázat és szövegkezelés mesteri útmutatója a PowerPoint bemutatókban](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Hogyan hozzunk létre dinamikus szövegkereteket a PowerPointban az Aspose.Slides for Java használatával](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Oszlopok hozzáadása a szövegkerethez az Aspose.Slides for Java segítségével](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

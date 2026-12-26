@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में डोनट चार्ट कैसे बनाएं
 प्रभावी डेटा प्रस्तुति के लिए आकर्षक चार्ट बनाना आवश्यक है। डोनट चार्ट पूरे के भागों को दर्शाने के लिए एकदम सही हैं, जो उन्हें प्रतिशत-आधारित डेटा विज़ुअलाइज़ेशन के लिए आदर्श बनाता है। यह ट्यूटोरियल आपको शक्तिशाली Aspose.Slides for .NET लाइब्रेरी का उपयोग करके PowerPoint में एक गतिशील डोनट चार्ट बनाने के माध्यम से मार्गदर्शन करेगा।
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## निष्कर्ष
 इस गाइड का पालन करके, आपने सीखा है कि .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में एक गतिशील डोनट चार्ट कैसे बनाया जाता है। यह शक्तिशाली लाइब्रेरी व्यापक अनुकूलन की अनुमति देती है, जिससे आप अपने चार्ट को अपनी प्रस्तुति आवश्यकताओं के अनुसार सटीक रूप से तैयार कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation des polices et des images dans PowerPoint avec Aspose.Slides pour Java
 
 À l'ère du numérique, créer des présentations visuellement attrayantes est essentiel pour une communication efficace. Gérer les polices indisponibles ou extraire efficacement les images des diapositives représente un défi courant. Ce tutoriel vous guide dans le remplacement des polices et l'extraction d'images à l'aide de **Aspose.Slides pour Java**, garantissant que vos présentations sont professionnelles et soignées.
@@ -185,11 +180,3 @@ En suivant ce guide, vous avez appris à remplacer efficacement les polices et �
 - [Télécharger](https://releases.aspose.com/slides/java/)
 - [Achat](https://purchase.aspose.com/buy)
 - [Essai gratuit](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

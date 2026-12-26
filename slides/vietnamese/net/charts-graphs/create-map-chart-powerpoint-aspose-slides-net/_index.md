@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ bản đồ tương tác trong PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 - **Ủng hộ**: https://forum.aspose.com/c/slides/11
 
 Hãy bắt đầu hành trình tạo biểu đồ bản đồ năng động và nhiều thông tin với Aspose.Slides cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

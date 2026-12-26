@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 和 Aspose.Slides 自動設定 PowerPoint 表格文字格式
 ## 介紹
 您是否厭倦了手動調整 PowerPoint 簡報中表格內的文字格式？無論是更改字體大小、對齊文字還是設定垂直對齊，手動執行這些任務都很耗時且容易出錯。在本教程中，我們將探討如何使用 Aspose.Slides for Python（一個可以精確簡化這些任務的強大函式庫）自動執行表格特定列中的文字格式化。
@@ -133,11 +128,3 @@ Aspose.Slides 效率很高，優化效能可以增強其實用性：
    - Aspose.Slides 專為 PowerPoint 簡報而設計；考慮使用 Aspose.Cells 執行與 Excel 相關的任務。
 4. **如何使用 Aspose.Slides 高效處理大型表格？**
    - 分塊處理資料並透過及時關閉物件來優化資源使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

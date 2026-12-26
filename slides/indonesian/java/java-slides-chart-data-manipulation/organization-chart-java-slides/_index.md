@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Organisasi dalam Slide Java
-
 
 ## Pengenalan Pembuatan Bagan Organisasi di Java Slides menggunakan Aspose.Slides
 
@@ -111,11 +104,3 @@ Anda dapat mengekspor presentasi yang berisi bagan organisasi ke berbagai format
 ### Apakah mungkin untuk membuat struktur organisasi yang kompleks dengan beberapa tingkatan?
 
 Ya, Aspose.Slides memungkinkan Anda membuat struktur organisasi yang kompleks dengan beberapa tingkatan dengan menambahkan dan mengatur bentuk dalam bagan organisasi. Anda dapat menentukan hubungan hierarkis antara bentuk untuk mewakili struktur yang diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

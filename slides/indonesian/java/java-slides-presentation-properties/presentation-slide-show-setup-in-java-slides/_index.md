@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Slide Show Presentasi di Java Slides
-
 
 ## Pengantar Pengaturan Slideshow Presentasi di Java Slides
 
@@ -154,11 +147,3 @@ Untuk menyimpan presentasi yang dikonfigurasi ke dalam file, gunakan `pres.save(
 ### Bagaimana saya dapat menyesuaikan pengaturan tayangan slide lebih lanjut?
 
 Anda dapat menjelajahi pengaturan tayangan slide tambahan yang disediakan oleh Aspose.Slides untuk Java untuk menyesuaikan pengalaman tayangan slide dengan kebutuhan Anda. Lihat dokumentasi di [Di Sini](https://reference.aspose.com/slides/java/) untuk informasi terperinci tentang pilihan dan konfigurasi yang tersedia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

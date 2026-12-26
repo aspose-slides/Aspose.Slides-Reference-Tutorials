@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie PDF-Zugriffsberechtigungen mit Aspose.Slides für .NET fest
 
 ## Einführung
@@ -157,11 +152,3 @@ In dieser Anleitung erfahren Sie, wie Sie Zugriffsberechtigungen für eine PDF-D
 - [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

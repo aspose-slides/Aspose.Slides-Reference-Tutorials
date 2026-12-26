@@ -7,14 +7,7 @@ weight: 10
 url: /net/slide-background-manipulation/slide-background-modification/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slide Background Modification in Aspose.Slides
-
 
 When it comes to creating visually captivating presentations, the background plays a crucial role. Aspose.Slides for .NET empowers you to customize slide backgrounds with ease. In this tutorial, we'll explore how to modify slide backgrounds using Aspose.Slides for .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NET provides a wide range of features, including slide creati
 ### 5. Can I customize slide backgrounds for multiple slides in a presentation?
 
 Yes, you can modify slide backgrounds for any slide in a presentation using Aspose.Slides for .NET. Simply target the slide you want to customize and follow the same steps outlined in this tutorial.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

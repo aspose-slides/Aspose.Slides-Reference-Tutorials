@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके स्लाइड में टाइल वाली छवियाँ कैसे जोड़ें
 
 ## परिचय
@@ -186,11 +181,3 @@ pres.save(outFilePath, SaveFormat.Pptx);
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11) 
 
 आज ही Java के लिए Aspose.Slides आज़माएं और अपनी प्रस्तुति को बेहतर बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

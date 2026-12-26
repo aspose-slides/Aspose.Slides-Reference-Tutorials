@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modern megjegyzések hozzáadása diákhoz az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Most már megtanultad, hogyan integrálhatsz modern kommentelési funkciókat a 
 - [Támogatás és fórumok](https://forum.aspose.com/c/slides/11)
 
 Ezen technikák elsajátításával jelentősen javíthatod PowerPoint prezentációidat az Aspose.Slides for .NET segítségével. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

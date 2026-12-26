@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di cornici di zoom in PowerPoint con Aspose.Slides
 
 Aspose.Slides per .NET consente agli sviluppatori di creare presentazioni PowerPoint interattive con Zoom Frames, una potente funzionalità che permette agli utenti di navigare tra le diapositive tramite miniature visive. Questo esempio illustra come creare una presentazione con più diapositive, personalizzarne gli sfondi, aggiungere testo e implementare zoom frame con diverse opzioni di formattazione per migliorare la navigazione e l'impatto visivo.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/create-zoom-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa tramite NuGet Package Manager:
@@ -42,11 +31,3 @@ Aspose.Slides per .NET consente agli sviluppatori di creare presentazioni PowerP
 
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة استخراج بيانات مخططات PowerPoint باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -176,11 +171,3 @@ A5: تحقق من بنية العرض التقديمي لديك، وتأكد م�
 - **نسخة تجريبية مجانية**:ابدأ بإصدار تجريبي مجاني لاستكشاف الإمكانيات.
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت لفتح كافة الميزات.
 - **يدعم**:قم بزيارة منتديات مجتمع Aspose للحصول على الدعم والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

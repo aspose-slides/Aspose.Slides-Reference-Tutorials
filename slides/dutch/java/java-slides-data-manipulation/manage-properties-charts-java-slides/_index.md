@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschappengrafieken beheren in Java-dia's
-
 
 ## Inleiding tot het beheren van eigenschappen en grafieken in Java-dia's met Aspose.Slides
 
@@ -206,11 +199,3 @@ Om een andere rotatiehoek voor de X- en Y-as in te stellen, gebruikt u `chart.ge
 ### Welke andere 3D-eigenschappen kan ik aanpassen?
 
 U kunt andere 3D-eigenschappen van de grafiek, zoals diepte, perspectief en belichting, bekijken door de documentatie van Aspose.Slides te raadplegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

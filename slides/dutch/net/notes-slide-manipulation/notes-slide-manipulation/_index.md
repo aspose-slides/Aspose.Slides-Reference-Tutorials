@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notities Diamanipulatie met Aspose.Slides
-
 
 In het digitale tijdperk van vandaag is het maken van boeiende presentaties een essentiële vaardigheid. Aspose.Slides voor .NET is een krachtige tool waarmee u uw presentatieslides eenvoudig kunt bewerken en aanpassen. In deze stapsgewijze handleiding leiden we u door een aantal essentiële taken met Aspose.Slides voor .NET. We bespreken hoe u kop- en voetteksten in notitiedia's beheert, notities bij specifieke dia's verwijdert en notities van alle dia's verwijdert.
 
@@ -173,12 +166,3 @@ Ja, u kunt een tijdelijke licentie voor testdoeleinden verkrijgen bij [deze link
 ### Kan ik andere aspecten van PowerPoint-presentaties bewerken met Aspose.Slides voor .NET?
 
 Ja, Aspose.Slides voor .NET biedt een breed scala aan functies voor het bewerken van PowerPoint-presentaties, waaronder dia's, vormen, tekst en meer. Raadpleeg de documentatie voor meer informatie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

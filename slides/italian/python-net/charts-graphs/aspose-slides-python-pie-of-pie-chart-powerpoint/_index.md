@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a torta in PowerPoint utilizzando Aspose.Slides per Python
 
 Creare grafici visivamente accattivanti come il grafico a torta può migliorare significativamente le tue presentazioni PowerPoint, rendendo più comprensibili anche le informazioni più complesse. Questo tutorial ti guiderà nella creazione di un grafico a torta utilizzando Aspose.Slides per Python.
@@ -152,11 +147,3 @@ A: Sì, esegui un ciclo attraverso i tuoi set di dati e usa il `add_chart` metod
 - **Scaricamento**: Ottieni l'ultima versione da [Comunicati stampa](https://releases.aspose.com/slides/python-net/).
 - **Acquisto e prova gratuita**: Accedi alle opzioni di licenza su [Acquisto Aspose](https://purchase.aspose.com/buy) o prova un [Prova gratuita](https://releases.aspose.com/slides/python-net/).
 - **Supporto**: Partecipa alla discussione su [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

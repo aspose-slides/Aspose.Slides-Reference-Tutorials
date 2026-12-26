@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí formátování textu a písma v prezentacích pomocí Aspose.Slides pro .NET
 
 dnešní digitální době je vytváření vizuálně poutavých prezentací klíčové – ať už se jedná o obchodní schůzky, vzdělávací přednášky nebo osobní projekty. Efektivní design prezentací často závisí na schopnosti formátovat text v rámci tvarů, jako jsou obdélníky nebo kruhy. Tento tutoriál vás provede používáním... **Aspose.Slides pro .NET** vylepšit snímky pomocí vlastních stylů textu a písma.
@@ -204,11 +199,3 @@ Prozkoumejte dále experimentováním s dalšími funkcemi, jako jsou animace ne
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

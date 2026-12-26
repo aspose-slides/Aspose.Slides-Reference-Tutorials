@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางตั้งแต่ต้นใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Aspose นำเสนอ [ทดลองใช้งานฟรี](https://r
 Aspose.Slides เข้ากันได้กับ Java SE 6 ขึ้นไป
 ### ฉันสามารถค้นหาเอกสาร Aspose.Slides ได้ที่ไหน
 เอกสารประกอบมีให้ใช้งาน [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

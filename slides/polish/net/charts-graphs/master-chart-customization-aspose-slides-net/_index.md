@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosowywanie głównego wykresu w Aspose.Slides .NET: ukrywanie i ulepszanie elementów wykresu
 
 ## Wstęp
@@ -177,11 +172,3 @@ Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Sp
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Ten przewodnik zapewnia kompleksowe podejście do dostosowywania wykresów w prezentacjach przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

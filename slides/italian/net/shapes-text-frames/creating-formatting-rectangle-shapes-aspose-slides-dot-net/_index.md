@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e formattare una forma rettangolare in PowerPoint utilizzando Aspose.Slides per .NET
 ## Introduzione
 Creare presentazioni visivamente accattivanti può migliorare significativamente l'impatto del tuo messaggio, che tu stia presentando un pitch aziendale o dati complessi. Un modo per far risaltare le tue diapositive è incorporare forme personalizzate con una formattazione precisa, come rettangoli che catturano l'attenzione con il loro colore e lo stile dei bordi.
@@ -131,11 +126,3 @@ Prova a sperimentare diversi colori e stili di bordo per vedere come possono mig
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Inizia oggi stesso il tuo viaggio verso l'automazione della creazione e della formattazione di PowerPoint con Aspose.Slides per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

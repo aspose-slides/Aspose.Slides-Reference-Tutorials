@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghapus Hyperlink dari Slide dengan Aspose.Slides .NET
-
 
 Dalam dunia presentasi profesional, memastikan slide Anda terlihat rapi dan teratur sangatlah penting. Salah satu elemen umum yang sering mengacaukan slide adalah hyperlink. Baik Anda berurusan dengan hyperlink ke situs web, dokumen, atau slide lain dalam presentasi Anda, Anda mungkin ingin menghapusnya untuk tampilan yang lebih bersih dan lebih fokus. Dengan Aspose.Slides for .NET, Anda dapat dengan mudah mencapai tugas ini. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses menghapus hyperlink dari slide menggunakan Aspose.Slides for .NET.
 
@@ -92,11 +85,3 @@ Ya, Aspose.Slides untuk .NET menawarkan berbagai fitur, termasuk pembuatan slide
 
 ### Apakah dukungan teknis tersedia untuk Aspose.Slides for .NET?
 Ya, Anda dapat mencari dukungan teknis dan terlibat dengan komunitas Aspose di [Forum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

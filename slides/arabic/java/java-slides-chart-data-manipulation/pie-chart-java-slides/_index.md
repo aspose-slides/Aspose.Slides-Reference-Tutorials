@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط دائري في شرائح Java
-
 
 ## مقدمة لإنشاء مخطط دائري في شرائح Java باستخدام Aspose.Slides
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### كيف يمكنني العثور على مزيد من المعلومات والأمثلة للعمل مع Aspose.Slides لـ Java؟
 
 لمزيد من المعلومات والوثائق التفصيلية والأمثلة الإضافية، يمكنك زيارة [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/). إنه يوفر موارد شاملة لمساعدتك على استخدام المكتبة بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить прямоугольную фигуру, заполненную изображением, в PowerPoint с помощью Aspose.Slides для .NET
 Создание визуально привлекательных презентаций PowerPoint имеет важное значение в современном цифровом ландшафте, где привлечение внимания аудитории может существенно повлиять на эффективность вашего сообщения. Независимо от того, готовитесь ли вы к деловым встречам или образовательным лекциям, добавление графики, такой как заполненные изображениями фигуры, на слайды может сделать их более интересными и запоминающимися. Это руководство проведет вас через добавление прямоугольной фигуры, заполненной изображением, с помощью Aspose.Slides для .NET.
 
@@ -136,11 +131,3 @@ using (Presentation pres = new Presentation())
 - [Бесплатная пробная версия и временные лицензии](https://releases.aspose.com/slides/net/)
 
 Для получения дополнительной поддержки посетите [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación y validación de gráficos de columnas agrupadas con Aspose.Slides .NET
 
 En el dinámico mundo de la presentación de datos, los gráficos son herramientas indispensables para transmitir información compleja de forma eficiente. Este tutorial le guía en la creación y validación de un gráfico de columnas agrupadas. **Aspose.Slides para .NET**.
@@ -143,11 +138,3 @@ A5: Explore la documentación de Aspose.Slides para conocer configuraciones adic
 - **Foro de soporte**: [Soporte de diapositivas de Aspose](https://forum.aspose.com/c/slides/11)
 
 Al dominar estas técnicas, podrás crear gráficos visualmente impactantes y funcionales que realzarán tus presentaciones. ¡Feliz programación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

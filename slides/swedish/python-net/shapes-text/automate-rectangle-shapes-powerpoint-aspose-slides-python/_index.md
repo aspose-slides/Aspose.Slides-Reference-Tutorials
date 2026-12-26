@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och formaterar en rektangelform i PowerPoint med hjälp av Aspose.Slides för Python
 ## Introduktion
 Har du någonsin behövt lägga till anpassade former i dina PowerPoint-presentationer snabbt men kämpat med bristen på automatisering? Om du är trött på att formatera rektanglar manuellt bild för bild, så är den här handledningen här för att rädda dagen. Med hjälp av "Aspose.Slides for Python" automatiserar vi tillägg och styling av en rektangelform på bara några få rader kod. I slutet av den här guiden kommer du att behärska:
@@ -90,11 +85,3 @@ Nästa steg är att formatera vår rektangel, inklusive fyllningsfärg och linje
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

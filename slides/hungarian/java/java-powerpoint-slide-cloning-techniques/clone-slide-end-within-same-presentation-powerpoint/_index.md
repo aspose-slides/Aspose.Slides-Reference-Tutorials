@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klónozása a prezentáció végére
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Az Aspose.Slides for Java egy fizetős könyvtár, de letölthet egyet [ingyenes
 Támogatást kaphatsz a [Aspose.Slides támogatási fórum](https://forum.aspose.com/c/slides/11).
 ### Használhatom az Aspose.Slides for Java programot prezentációk PDF-be konvertálásához?
 Igen, az Aspose.Slides Java-hoz támogatja a prezentációk konvertálását különféle formátumokba, beleértve a PDF-et is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

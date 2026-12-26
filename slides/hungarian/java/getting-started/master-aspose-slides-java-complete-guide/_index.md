@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java-hoz: Teljes körű útmutató a prezentációk létrehozásához és a diák kezeléséhez
 
 Üdvözöljük a használatáról szóló átfogó útmutatóban **Aspose.Slides Java-hoz**, egy hatékony könyvtár, amelyet a Java alkalmazásokban történő prezentációk létrehozásának és kezelésének egyszerűsítésére terveztek. Ha valaha is küzdöttél a diák programozott kezelésével, vagy egy robusztus megoldásra volt szükséged a prezentációs funkciók fejlesztéséhez, ez az oktatóanyag kifejezetten neked készült.
@@ -181,11 +176,3 @@ Készen állsz arra, hogy a prezentációkezelésedet a következő szintre emel
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

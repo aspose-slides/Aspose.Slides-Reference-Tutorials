@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie benutzerdefinierte Sterngeometrie in Python mit Aspose.Slides für Präsentationen
 
 ## Einführung
@@ -203,11 +198,3 @@ Um die Möglichkeiten von Aspose.Slides noch weiter zu erkunden, sollten Sie sic
 - **Support-Forum:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Sind Sie bereit, benutzerdefinierte Geometrien in Ihren Präsentationen zu erstellen? Beginnen Sie noch heute mit Aspose.Slides für Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

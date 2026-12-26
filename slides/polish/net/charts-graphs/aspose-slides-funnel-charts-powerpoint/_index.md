@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wykresy lejkowe w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -161,11 +156,3 @@ A5: Mimo że funkcje są rozbudowane, do pełnego dostępu do niektórych z nich
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten samouczek dostarcza Ci narzędzi i wiedzy potrzebnych do rozpoczęcia tworzenia efektownych wykresów lejkowych w programie PowerPoint przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

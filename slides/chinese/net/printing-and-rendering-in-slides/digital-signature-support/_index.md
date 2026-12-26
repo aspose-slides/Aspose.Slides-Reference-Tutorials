@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 将数字签名添加到 PowerPoint
 
 ## 介绍
@@ -70,11 +64,3 @@ Aspose.Slides 提供了以编程方式验证数字签名的方法。
 文档可用 [这里](https://reference。aspose.com/slides/net/).
 ### 需要支持或有其他问题？
 访问 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

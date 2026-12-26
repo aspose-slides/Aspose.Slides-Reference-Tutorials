@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn sử dụng PowerPoint Shapes và Text Manipulation cho Aspose.Slides .NET
 
 Hướng dẫn về thao tác hình dạng và văn bản của chúng tôi cung cấp hướng dẫn chi tiết để tạo và sửa đổi các thành phần trình bày bằng .NET. Thực hiện theo các hướng dẫn thực tế này để tìm hiểu cách thêm nhiều hình dạng khác nhau, tạo và định dạng khung văn bản, áp dụng hiệu ứng văn bản và triển khai nội dung văn bản động. Các hướng dẫn này bao gồm các ví dụ mã C# hoàn chỉnh cho các thao tác hình dạng và văn bản phổ biến, giúp bạn xây dựng các ứng dụng có thể kiểm soát chính xác nội dung PowerPoint bằng kiểu chữ và các thành phần thiết kế chuyên nghiệp.
@@ -290,11 +285,3 @@ Tìm hiểu cách chia văn bản thành các cột hiệu quả trong bản tr�
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

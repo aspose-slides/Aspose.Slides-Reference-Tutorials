@@ -6,11 +6,6 @@ url: /zh-hant/java/charts-graphs/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 圖表與圖形教學（適用於 Aspose.Slides Java）
 
 在本指南中，您將使用 Aspose.Slides **create dynamic chart java** 簡報。無論您需要加入簡單的圓餅圖，或是構建複雜的資料驅動視覺化，這些教學都會一步步帶領您。完成系列後，您將能熟練 **add pie chart java** 範例、客製化樣式，並將圖表連結至即時資料來源——全部透過 Java 程式碼。
@@ -151,11 +146,3 @@ A: Aspose.Slides 支援 PPTX、PDF、XPS、HTML，以及 PNG、JPEG 等影像格
 **最後更新：** 2026-02-09  
 **測試環境：** Aspose.Slides for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

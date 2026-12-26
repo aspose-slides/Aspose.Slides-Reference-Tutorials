@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как применить градиентную заливку к фигурам с помощью Aspose.Slides для .NET
 
 Создание визуально привлекательных презентаций имеет решающее значение в современном цифровом ландшафте. Независимо от того, готовите ли вы слайды для деловых встреч или образовательных целей, добавление градиентной заливки может поднять ваши фигуры PowerPoint с обычных на экстраординарные. Это всеобъемлющее руководство проведет вас через использование Aspose.Slides для .NET для применения градиентной заливки к эллипсу в презентации PowerPoint.
@@ -156,11 +151,3 @@ pres.Save(Path.Combine(dataDir, "GradientEllipse.pptx"), SaveFormat.Pptx);
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к созданию потрясающих презентаций уже сегодня, используя возможности Aspose.Slides для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

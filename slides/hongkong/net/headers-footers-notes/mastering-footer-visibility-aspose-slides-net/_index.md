@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中實現主頁腳可見性
 
 ## 介紹
@@ -186,11 +181,3 @@ headerFooterManager.SetFooterAndChildFootersVisibility(true); // 啟用可見性
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 有了這些資源，您就可以開始使用 Aspose.Slides for .NET 來增強您的 PowerPoint 簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

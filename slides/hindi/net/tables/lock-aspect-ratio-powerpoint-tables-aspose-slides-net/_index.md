@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint तालिकाओं में आस्पेक्ट अनुपात को लॉक करें: एक व्यापक गाइड
 ## परिचय
 आज की गतिशील दुनिया में प्रस्तुतियों में, पेशेवर दिखने वाली स्लाइड्स देने के लिए एक सुसंगत डिज़ाइन बनाए रखना महत्वपूर्ण है। C# का उपयोग करके PowerPoint के साथ काम करते समय डेवलपर्स के सामने आने वाली एक आम चुनौती उनके पहलू अनुपात को बनाए रखते हुए तालिका के आकार को समायोजित करना है। यह मार्गदर्शिका दर्शाती है कि Aspose.Slides .NET का उपयोग करके PowerPoint प्रस्तुति में तालिका आकार के पहलू अनुपात को कैसे लॉक या अनलॉक किया जाए, यह सुनिश्चित करते हुए कि आपकी तालिकाएँ हर बार सही दिखें।
@@ -108,11 +103,3 @@ A5: केवल आवश्यक तत्वों का प्रसंस
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 Aspose.Slides के साथ पेशेवर प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें और इसकी सभी शक्तिशाली सुविधाओं का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

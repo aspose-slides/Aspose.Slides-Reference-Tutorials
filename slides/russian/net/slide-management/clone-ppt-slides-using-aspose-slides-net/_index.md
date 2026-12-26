@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Клонирование слайдов PowerPoint с помощью Aspose.Slides .NET: полное руководство по управлению слайдами
 
 ## Введение
@@ -159,11 +154,3 @@ destPres.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/CloneAnotherPresentationAtSpecif
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Воспользуйтесь этими ресурсами для дальнейшего изучения Aspose.Slides и улучшения своих презентаций уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

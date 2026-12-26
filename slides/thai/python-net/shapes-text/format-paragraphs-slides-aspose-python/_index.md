@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดรูปแบบย่อหน้าในสไลด์โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ if __name__ == "__main__":
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 การใช้ประโยชน์จาก Aspose.Slides สำหรับ Python ช่วยให้คุณสามารถปรับปรุงการนำเสนอของคุณด้วยการจัดรูปแบบข้อความที่เป็นแบบไดนามิกและดึงดูดสายตา ลองใช้ฟีเจอร์เหล่านี้ตั้งแต่วันนี้เพื่อยกระดับการสร้างสไลด์ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

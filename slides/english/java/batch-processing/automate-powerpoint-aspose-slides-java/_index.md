@@ -69,11 +69,6 @@ schemas:
     answer: Use try‑with‑resources and process slides one at a time to keep RAM low.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Remove Image Crop from PowerPoint with Aspose.Slides for Java – A Comprehensive Guide to Batch Processing
 
 ## Introduction
@@ -352,12 +347,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [Adjust Shapes in PowerPoint Using Aspose.Slides for Java: A Comprehensive Guide](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [Batch Process PowerPoint Java - Tutorials for Aspose.Slides](/slides/java/batch-processing/)
 - [Automate Shape Cloning in PowerPoint with Aspose.Slides Java: A Comprehensive Guide](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

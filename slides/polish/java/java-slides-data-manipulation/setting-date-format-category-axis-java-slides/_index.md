@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie formatu daty dla osi kategorii w slajdach Java
-
 
 ## Wprowadzenie do ustawiania formatu daty dla osi kategorii w slajdach Java
 
@@ -147,11 +140,3 @@ Tak, możesz ustawić różne formaty daty dla osi kategorii na różnych wykres
 ### Jak dodać więcej punktów danych do wykresu?
 
 Aby dodać więcej punktów danych do wykresu, użyj `getDataPoints().addDataPointForLineSeries` metodę na szeregu danych i podaj wartości danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

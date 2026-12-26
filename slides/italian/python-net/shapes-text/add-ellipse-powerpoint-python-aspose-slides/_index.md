@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere una forma ellittica a una diapositiva di PowerPoint utilizzando Aspose.Slides in Python
 
 ## Introduzione
@@ -136,11 +131,3 @@ Per approfondire Aspose.Slides per Python:
 - **Forum di supporto**: [Unisciti alla comunità](https://forum.aspose.com/c/slides/11)
 
 Inizia subito a migliorare le tue presentazioni integrando Aspose.Slides nel tuo flusso di lavoro. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

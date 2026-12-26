@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में वीडियो फ्रेम जोड़ें
 
 ## परिचय
@@ -68,11 +62,3 @@ Aspose.Slides विभिन्न वीडियो प्रारूपो�
 हां, आप अपनी पसंद के अनुसार वीडियो फ्रेम का प्ले मोड और वॉल्यूम सेट कर सकते हैं।
 ### मैं Aspose.Slides के लिए अधिक समर्थन और संसाधन कहां पा सकता हूं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सहायता, दस्तावेज़ीकरण और सामुदायिक समर्थन के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan Lengkap untuk Mengatur Latar Belakang Slide Master
-
 
 Dalam bidang desain presentasi, latar belakang yang memikat dan menarik secara visual dapat membuat perbedaan. Baik Anda membuat presentasi untuk bisnis, pendidikan, atau tujuan lainnya, latar belakang memainkan peran penting dalam meningkatkan dampak visual. Aspose.Slides for .NET adalah pustaka canggih yang memungkinkan Anda memanipulasi dan menyesuaikan presentasi dengan mudah. Dalam panduan langkah demi langkah ini, kita akan mempelajari proses pengaturan master latar belakang slide menggunakan Aspose.Slides for .NET. 
 
@@ -145,17 +138,6 @@ Ya, Anda dapat mengatur gambar latar belakang dengan menggunakan jenis isian yan
 
 Aspose.Slides untuk .NET dirancang untuk bekerja dengan berbagai format PowerPoint, termasuk versi terbaru. Namun, penting untuk memeriksa kompatibilitas fitur tertentu untuk versi PowerPoint target Anda.
 
-
-
-
 **Judul (maksimum 60 karakter):** Pengaturan Latar Belakang Slide Utama di Aspose.Slides untuk .NET
 
 Tingkatkan desain presentasi Anda dengan Aspose.Slides for .NET. Pelajari cara mengatur latar belakang slide utama untuk visual yang memikat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

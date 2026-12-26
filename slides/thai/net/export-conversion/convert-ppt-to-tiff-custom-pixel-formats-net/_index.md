@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PPT เป็น TIFF ด้วยรูปแบบพิกเซลแบบกำหนดเองโดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ A5: แม้ว่าจะไม่มีข้อจำกัดที่ช�
 - **ดาวน์โหลด**- [ดาวน์โหลด Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **ซื้อ**- [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

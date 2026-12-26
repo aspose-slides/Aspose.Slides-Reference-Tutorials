@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Lưu Hoạt động
-
 
 ## Giới thiệu
 
@@ -40,11 +33,3 @@ Tìm hiểu cách lưu bản trình bày PowerPoint vào tệp theo chương tr�
 Tìm hiểu cách lưu bản trình bày PowerPoint vào luồng bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước của chúng tôi để tích hợp liền mạch.
 ### [Lưu PowerPoint bằng mật khẩu](./save-powerpoint-with-password/)
 Tìm hiểu cách thêm bảo vệ bằng mật khẩu vào bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Bảo vệ slide của bạn một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

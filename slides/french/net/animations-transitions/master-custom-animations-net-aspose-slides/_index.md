@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les effets d'animation personnalisés dans les présentations avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ Dans ce tutoriel, vous avez appris à implémenter divers effets d'animation per
 - [Télécharger](https://releases.aspose.com/slides/net/)
 - [Achat](https://purchase.aspose.com/buy)
 - [Essai gratuit](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

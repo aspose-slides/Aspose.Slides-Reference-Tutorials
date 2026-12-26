@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट टेबल मैनिपुलेशन
 
 ## परिचय
@@ -68,11 +62,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint ताल�
 जावा के लिए Aspose.Slides का उपयोग करके PowerPoint तालिकाओं के अंदर टेक्स्ट को फ़ॉर्मेट करना सीखें। डेवलपर्स के लिए कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका।
 ### [जावा के साथ पावरपॉइंट में मानक तालिकाएँ बनाएँ](./create-standard-tables-powerpoint-java/)
 Aspose.Slides का उपयोग करके Java के साथ PowerPoint में मानक तालिकाएँ बनाना सीखें। सहज अनुभव के लिए हमारी विस्तृत, चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

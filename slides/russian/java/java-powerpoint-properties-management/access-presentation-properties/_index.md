@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к свойствам презентации
 
 ## Введение
@@ -72,11 +66,3 @@ System.out.println("Name of Application: " + docProps.getNameOfApplication());
 По любым вопросам или для получения помощи вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11), где эксперты и сообщество всегда готовы прийти на помощь.
 ### Могу ли я получить временную лицензию на Aspose.Slides?
 Да, временные лицензии доступны для оценки или тестирования. Вы можете приобрести временную лицензию у [страница покупки](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 차트 복구 통합 문서
-
 
 ## Java 슬라이드의 차트 복구 통합 문서 소개
 
@@ -117,11 +110,3 @@ Aspose.Slides for Java는 웹사이트에서 라이브러리를 다운로드하�
 ### Java용 Aspose.Slides에 대한 추가 문서는 어떻게 볼 수 있나요?
 
 Java용 Aspose.Slides에 대한 자세한 설명서 및 참조 사항은 다음 문서 페이지를 방문하세요. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

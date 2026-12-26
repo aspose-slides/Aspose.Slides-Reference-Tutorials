@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schreibschutz in Java-Folien entfernen
-
 
 ## Einführung zum Entfernen des Schreibschutzes in Java-Folien
 
@@ -116,11 +109,3 @@ Ja, das programmgesteuerte Entfernen des Schreibschutzes sollte mit Vorsicht und
 ### Wo finde ich weitere Informationen zu Aspose.Slides für Java?
 
 Die Dokumentation zu Aspose.Slides für Java finden Sie unter [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

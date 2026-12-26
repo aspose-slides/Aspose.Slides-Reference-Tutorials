@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare il testo del piè di pagina nelle presentazioni utilizzando Aspose.Slides per Java
 
 Nell'attuale contesto competitivo, creare presentazioni professionali è fondamentale. Un piè di pagina personalizzato può arricchire la presentazione, fornendo informazioni di contatto o note di sessione. Se utilizzi Java per automatizzare questo processo con Aspose.Slides, impostare i piè di pagina non è mai stato così facile. Questo tutorial ti guiderà nell'implementazione della funzionalità "Imposta testo piè di pagina" in Aspose.Slides per Java.
@@ -184,11 +179,3 @@ A5: Esplora l'intero [Documentazione di Aspose.Slides](https://reference.aspose.
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai acquisito queste conoscenze, perché non inizi subito a impostare i piè di pagina della tua presentazione? Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

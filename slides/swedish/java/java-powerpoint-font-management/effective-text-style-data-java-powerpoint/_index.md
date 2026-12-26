@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektiva textformatdata i Java PowerPoint
 
 ## Introduktion
@@ -84,11 +78,3 @@ Ja, en giltig licens krävs för kommersiell användning av Aspose.Slides för J
 Ja, Aspose.Slides för Java tillhandahåller omfattande API:er för programmatisk manipulering av textstilar, vilket möjliggör dynamisk innehållsgenerering.
 ### Var kan jag söka hjälp om jag stöter på problem när jag använder Aspose.Slides för Java?
 Du kan besöka [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd från communityt eller kontakta Asposes tekniska team för direkt hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

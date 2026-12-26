@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-font-management-text-replacement/load-external-font-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load External Font in PowerPoint with Java
 
 ## Introduction
@@ -71,11 +65,3 @@ Yes, you can load multiple external fonts by repeating the process for each font
 As long as the font file is in TrueType (.ttf) format and within reasonable size limits, you should be able to load it successfully.
 ### Does loading external fonts affect the compatibility of the presentation with different PowerPoint versions?
 No, the presentation remains compatible across different PowerPoint versions as long as the fonts are embedded or loaded externally.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

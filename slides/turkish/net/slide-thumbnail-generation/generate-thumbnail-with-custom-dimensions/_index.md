@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytlarda Özel Boyutlarla Küçük Resim Oluşturma
-
 
 PowerPoint sunumlarınızın özel küçük resim görüntülerini oluşturmak, etkileşimli bir uygulama oluşturuyor, kullanıcı deneyimini geliştiriyor veya çeşitli platformlar için içeriği optimize ediyor olun, değerli bir varlık olabilir. Bu eğitimde, Aspose.Slides for .NET kitaplığını kullanarak PowerPoint sunumlarından özel küçük resim görüntüleri oluşturma sürecinde size rehberlik edeceğiz. Bu güçlü kitaplık, PowerPoint dosyalarını .NET uygulamalarında programatik olarak düzenlemenize, dönüştürmenize ve geliştirmenize olanak tanır.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET ticari bir kütüphanedir. Fiyatlandırma ve lisanslama b
 
 ### Aspose.Slides for .NET için teknik destek mevcut mu?
 Evet, teknik desteğe ve topluluk forumlarına erişebilirsiniz [Burada](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

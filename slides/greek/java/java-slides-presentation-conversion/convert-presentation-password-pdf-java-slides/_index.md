@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης σε PDF με προστασία κωδικού πρόσβασης σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή παρουσίασης σε PDF με προστασία κωδικού πρόσβασης σε διαφάνειες Java
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Συγχαρητήρια! Μετατρέψατε με επιτυχία μια παρουσίαση σε PDF που προστατεύεται με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Slides για Java.
-
 
 ## Πλήρης πηγαίος κώδικας για μετατροπή παρουσίασης σε PDF με προστασία κωδικού πρόσβασης σε διαφάνειες Java
 
@@ -154,11 +146,3 @@ presentation.save("NewPasswordProtectedPDF.pdf", SaveFormat.Pdf, newPdfOptions);
 ### Είναι το Aspose.Slides για Java κατάλληλο για εμπορική χρήση;
 
 Ναι, το Aspose.Slides για Java είναι κατάλληλο για εμπορική χρήση. Προσφέρει μια σειρά από δυνατότητες για εργασία με παρουσιάσεις PowerPoint σε εφαρμογές Java και χρησιμοποιείται ευρέως στον κλάδο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

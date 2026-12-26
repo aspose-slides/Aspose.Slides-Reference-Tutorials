@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wielopoziomowych punktów wypunktowania w programie PowerPoint za pomocą Aspose.Slides
 
 Aspose.Slides for .NET udostępnia potężne API do tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak utworzyć prezentację z wielopoziomowymi punktami wypunktowania, pokazując, jak dodać automatyczny kształt z ramką tekstową i sformatować akapity z różnymi stylami punktowania i poziomami wcięcia. Możesz łatwo tworzyć hierarchiczną zawartość z dostosowanymi symbolami punktowania dla każdego poziomu wcięcia, co jest idealne do tworzenia uporządkowanych i profesjonalnych prezentacji bez konieczności instalowania programu Microsoft PowerPoint.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
@@ -47,11 +36,3 @@ Aspose.Slides for .NET udostępnia potężne API do tworzenia i manipulowania pr
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट को फ़ाइल में सहेजें
 
 ## परिचय
@@ -72,11 +66,3 @@ Aspose.Slides for Java विभिन्न PowerPoint प्रारूपो
 हां, आप Java के लिए Aspose.Slides द्वारा प्रदान की गई समृद्ध सुविधाओं का उपयोग करके स्लाइड्स में गतिशील रूप से एनिमेशन, संक्रमण और अन्य दृश्य प्रभाव जोड़ सकते हैं।
 ### यदि मुझे Aspose.Slides for Java के साथ कोई समस्या आती है तो मुझे सहायता या समर्थन कहां से मिल सकता है?
 यदि आपके पास कोई प्रश्न है या Aspose.Slides for Java का उपयोग करते समय कोई समस्या आती है, तो आप सामुदायिक मंचों से सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中建立動畫文字效果
 
 Aspose.Slides for .NET 提供了強大的功能，可以透過程式設計在 PowerPoint 簡報中建立動畫文字效果。此範例示範如何建立具有動畫效果的文字框，包括透過按鈕點擊觸發的自訂運動路徑。該程式碼創建了一個包含文字的矩形形狀的演示文稿，應用了 PathFootball 動畫，並添加了可以互動觸發的自訂用戶定義運動路徑。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 使用下列方法之一安裝 Aspose.Slides for .NET：
@@ -53,11 +42,3 @@ Aspose.Slides for .NET 提供了強大的功能，可以透過程式設計在 Po
 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

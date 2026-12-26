@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ترخيص Java Slides وتهيئته
-
 
 في عالم عروض شرائح جافا، يُعدّ الترخيص والتهيئة الخطوتين الأوليين الحاسمتين. يوفر Aspose.Slides لجافا منصةً فعّالة لإنشاء عروض تقديمية وشرائح رائعة. في هذه المقالة، سنرشدك خلال عملية ترخيص Aspose.Slides لجافا وتهيئة البرنامج، مما يضمن حصولك على جميع الأدوات اللازمة لإنشاء عروض تقديمية آسرة.
 
@@ -46,11 +39,3 @@
 ## دروس ترخيص وتهيئة Java Slides
 ### [الترخيص المقنن في شرائح Java](./metered-licensing-java-slides/)
 حسّن استخدام Aspose.Slides لجافا باستخدام الترخيص المقنن. تعرّف على كيفية إعداده ومراقبة استهلاك واجهة برمجة التطبيقات (API).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

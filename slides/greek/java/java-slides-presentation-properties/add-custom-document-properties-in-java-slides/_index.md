@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένων ιδιοτήτων εγγράφου σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Προσθήκη Προσαρμοσμένων Ιδιοτήτων Εγγράφου σε Διαφάνειες Java
 
@@ -145,11 +138,3 @@ for (int i = 0; i < documentProperties.getCustomCount(); i++) {
 ```
 
 Αυτός ο κώδικας θα εμφανίσει τα ονόματα και τις τιμές όλων των προσαρμοσμένων ιδιοτήτων στην παρουσίαση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Temukan Bentuk di Slide
 
 ## Perkenalan
@@ -92,11 +86,3 @@ Ya, Aspose.Slides mendukung berbagai format file termasuk .ppt, .pptx, .odp, dan
 Ya, Anda bisa mendapatkan uji coba gratis dari [Halaman uji coba gratis Aspose](https://releases.aspose.com/).
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides?
 Anda dapat menemukan dukungan di [Forum Aspose Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

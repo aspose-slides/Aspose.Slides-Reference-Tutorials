@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een cirkeldiagram maken in PowerPoint met Aspose.Slides voor Python
 
 Het maken van visueel aantrekkelijke grafieken zoals de cirkeldiagram kan je PowerPoint-presentaties aanzienlijk verbeteren door complexe informatie beter verteerbaar te maken. Deze tutorial begeleidt je bij het maken van een cirkeldiagram met Aspose.Slides voor Python.
@@ -152,11 +147,3 @@ A: Ja, loop door uw datasets en gebruik de `add_chart` methode binnen een enkele
 - **Download**: Download de nieuwste versie van [Uitgaven](https://releases.aspose.com/slides/python-net/).
 - **Aankoop en gratis proefperiode**: Toegang tot licentieopties op [Aspose Aankoop](https://purchase.aspose.com/buy) of probeer een [Gratis proefperiode](https://releases.aspose.com/slides/python-net/).
 - **Steun**: Doe mee aan de discussie op [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

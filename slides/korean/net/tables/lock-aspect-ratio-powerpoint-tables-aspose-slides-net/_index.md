@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 표의 종횡비 고정: 종합 가이드
 ## 소개
 오늘날처럼 역동적인 프레젠테이션 환경에서는 일관된 디자인을 유지하는 것이 전문적인 슬라이드를 제작하는 데 매우 중요합니다. C#을 사용하여 PowerPoint에서 작업할 때 개발자들이 흔히 겪는 어려움 중 하나는 가로 세로 비율을 유지하면서 표 모양을 조정하는 것입니다. 이 가이드에서는 Aspose.Slides .NET을 사용하여 PowerPoint 프레젠테이션에서 표 모양의 가로 세로 비율을 고정하거나 해제하는 방법을 보여드리므로, 표가 항상 완벽하게 보이도록 할 수 있습니다.
@@ -108,11 +103,3 @@ A5: 필요한 요소만 처리하여 최적화하고, 적절한 폐기 패턴을
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 Aspose.Slides를 사용하여 전문적인 프레젠테이션을 만드는 여정을 시작하고 모든 강력한 기능을 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

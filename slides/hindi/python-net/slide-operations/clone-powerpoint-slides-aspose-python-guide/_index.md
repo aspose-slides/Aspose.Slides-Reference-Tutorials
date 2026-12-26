@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट स्लाइड्स को क्लोन कैसे करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides की अधिक सुविधाओं को तलाश�
 - **सहायता**: [समर्थन के लिए Aspose फ़ोरम](https://forum.aspose.com/c/slides/11) 
 
 इस गाइड का पालन करके, आप अपने प्रेजेंटेशन प्रबंधन कार्यों में पायथन के लिए Aspose.Slides की शक्ति का उपयोग करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين تنسيق تاريخ مخصص على محور الفئة في Aspose.Slides Java | دليل تصور البيانات
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ عرض المعلومات بوضوح أمرًا بالغ الأهمية لاتخاذ قرارات مؤثرة. عند إنشاء مخططات بيانية باستخدام Aspose.Slides لجافا، يُمكن لتخصيص تنسيق التاريخ على محور الفئة أن يُحسّن بشكل كبير من فهم العرض وجودته. سيرشدك هذا الدليل إلى كيفية إعداد تنسيق تاريخ مُخصّص في Aspose.Slides لتحسين مظهر شرائحك ووضوح بياناتها.
@@ -187,11 +182,3 @@ public class OADateConversionFeature {
 - **الجدول الزمني للمشروع:** تسليط الضوء على أطر زمنية أو معالم محددة.
 
 من خلال اتباع هذا الدليل، ستتمكن من تحسين عروضك التقديمية بتنسيقات تاريخ دقيقة وجذابة بصريًا باستخدام Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

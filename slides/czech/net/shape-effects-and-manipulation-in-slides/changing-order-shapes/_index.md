@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna tvaru snímků prezentace pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -78,11 +72,3 @@ A: Ano, funkce si můžete prohlédnout pomocí [bezplatná zkušební verze](ht
 A: Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) získat podporu a zapojit se do komunity.
 ### Otázka: Jak mohu získat dočasnou licenci pro Aspose.Slides pro .NET?
 A: Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) pro účely hodnocení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

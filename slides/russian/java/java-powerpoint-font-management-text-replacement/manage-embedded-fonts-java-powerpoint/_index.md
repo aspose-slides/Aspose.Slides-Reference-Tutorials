@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление встроенными шрифтами в Java PowerPoint
 
 ## Введение
@@ -112,11 +106,3 @@ Aspose.Slides для Java совместим с JDK 8 и более поздни
 Управление встроенными шрифтами гарантирует единообразный вид ваших презентаций на разных устройствах и платформах, а также помогает уменьшить размер файла за счет удаления ненужных шрифтов.
 ### Где я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку от [Форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

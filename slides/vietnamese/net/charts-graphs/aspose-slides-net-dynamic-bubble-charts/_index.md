@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Biểu đồ bong bóng động trong .NET với Aspose.Slides: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -150,11 +145,3 @@ Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm ca
 - **Diễn đàn hỗ trợ**: [Tham gia cộng đồng](https://forum.aspose.com/c/slides/11)
 
 Khám phá khả năng tạo biểu đồ động với Aspose.Slides và mở khóa những khả năng mới trong trực quan hóa dữ liệu ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingebedde lettertypecompressie in Java PowerPoint
 
 ## Invoering
@@ -72,11 +66,3 @@ Ja, u kunt een gratis proefversie van Aspose.Slides downloaden van de meegelever
 Zeker! Je kunt ondersteuning krijgen van de Aspose.Slides-community via de speciale [forum](https://forum.aspose.com/c/slides/11) Of overweeg een tijdelijke vergunning aan te schaffen voor voorrangshulp.
 ### Hoe kan ik een gelicentieerde versie van Aspose.Slides voor Java kopen?
 U kunt een gelicentieerde versie van Aspose.Slides voor Java kopen op de website met behulp van de meegeleverde [kooplink](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

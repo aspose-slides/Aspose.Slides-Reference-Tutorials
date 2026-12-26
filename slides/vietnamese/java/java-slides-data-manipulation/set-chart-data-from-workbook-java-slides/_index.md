@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt dữ liệu biểu đồ từ sổ làm việc trong Java Slides
-
 
 ## Giới thiệu về Set Chart Data From Workbook trong Java Slides
 
@@ -150,11 +143,3 @@ Có, bạn có thể cập nhật dữ liệu biểu đồ một cách linh ho�
 ### Tôi có thể tìm thêm ví dụ và tài nguyên để làm việc với Aspose.Slides cho Java ở đâu?
 
 Bạn có thể khám phá thêm các ví dụ và tài nguyên trên [Trang web Aspose](https://www.aspose.com/)Ngoài ra, tài liệu Aspose.Slides for Java còn cung cấp hướng dẫn toàn diện về cách làm việc với thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

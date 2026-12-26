@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj dostęp do kształtu SmartArt w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -92,11 +86,3 @@ Tak, możesz kupić licencję [Tutaj](https://purchase.aspose.com/buy).
 Tak, możesz uzyskać wsparcie od społeczności Aspose [Tutaj](https://forum.aspose.com/c/slides/11).
 ### Jak uzyskać tymczasową licencję na Aspose.Slides dla Java?  
 Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

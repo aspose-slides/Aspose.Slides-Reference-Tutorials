@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera ljud från PowerPoint-hyperlänkar med Aspose.Slides
-
 
 multimediapresentationer spelar ljud en viktig roll för att förbättra den övergripande effekten av dina bilder. Har du någonsin stött på en PowerPoint-presentation med ljudlänkar och undrat hur du extraherar ljudet för andra användningsområden? Med Aspose.Slides för .NET kan du enkelt utföra denna uppgift. I den här steg-för-steg-guiden guidar vi dig genom processen att extrahera ljud från en hyperlänk i en PowerPoint-presentation.
 
@@ -113,12 +106,3 @@ Ja, du kan få en tillfällig licens för Aspose.Slides för .NET för att möta
 
 ### Finns det andra ljudformat som stöds för extrahering, förutom MPG?
 Med Aspose.Slides för .NET kan du extrahera ljud i olika format, inte begränsat till MPG. Du kan konvertera det till ditt önskade format efter extraheringen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramme cartographique dans les diapositives Java
-
 
 ## Introduction aux diagrammes cartographiques en Java (diapositives) avec Aspose.Slides pour Java
 
@@ -139,11 +132,3 @@ Oui, vous pouvez ajouter autant de points de données et de catégories que néc
 ### Comment intégrer Aspose.Slides pour Java dans mon projet ?
 
 Téléchargez la bibliothèque à partir de [ici](https://releases.aspose.com/slides/java/) et ajoutez-le au classpath de votre projet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

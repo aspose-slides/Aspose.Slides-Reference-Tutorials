@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u lichtinstallatiegegevens uit een PowerPoint-dia kunt ophalen met Aspose.Slides voor Java
 
 ## Invoering
@@ -154,11 +149,3 @@ U hebt geleerd hoe u met behulp van Aspose.Slides voor Java effectieve gegevens 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je kennis van Aspose.Slides voor Java te verdiepen. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

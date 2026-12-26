@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Section Zoom - Nâng cao bài thuyết trình của bạn
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Chắc chắn rồi! Bạn có toàn quyền kiểm soát kích thước, vị t
 Có, bạn có thể khám phá các tính năng của Aspose.Slides bằng cách sử dụng [dùng thử miễn phí](https://releases.aspose.com/).
 ### Tôi có thể nhận hỗ trợ cho các câu hỏi liên quan đến Aspose.Slides ở đâu?
 Để được hỗ trợ hoặc thắc mắc, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

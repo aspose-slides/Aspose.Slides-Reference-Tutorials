@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-text-font-customization/set-anchor-text-frame-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Anchor of Text Frame in PowerPoint with Java
 
 ## Introduction
@@ -79,11 +73,3 @@ You can get a temporary license [here](https://purchase.aspose.com/temporary-lic
 Yes, you can download a free trial [here](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides for Java?
 You can visit the support forum [here](https://forum.aspose.com/c/slides/11) for any queries or assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

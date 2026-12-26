@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënte PowerPoint-indelingsverificatie met Aspose.Slides voor Java
 
 ## Invoering
@@ -168,11 +163,3 @@ In deze tutorial heb je geleerd hoe je presentatieformaten efficiënt kunt verif
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met behulp van deze uitgebreide handleiding bent u nu in staat om presentatieformaten efficiënter te verwerken in uw Java-projecten met Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

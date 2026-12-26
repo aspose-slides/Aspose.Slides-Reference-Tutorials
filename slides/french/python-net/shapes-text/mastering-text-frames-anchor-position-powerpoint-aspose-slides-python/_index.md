@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir la position d'ancrage des cadres de texte dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -148,11 +143,3 @@ Enfin, enregistrez votre présentation à l’emplacement souhaité :
 ```python
 # Définissez le répertoire de sortie et enregistrez la présentation\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,11 +71,6 @@ url: /el/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη Excel στο PowerPoint: Δυναμική Παρουσίαση με Διάγραμμα Πίτας Χρησιμοποιώντας το Aspose.Slides για Java
 
 Στο σημερινό περιβάλλον που βασίζεται στα δεδομένα, **προσθήκη Excel στο PowerPoint** γρήγορα και αξιόπιστα ώστε το κοινό σας να βλέπει τους αριθμούς σε οπτική μορφή. Αυτό το tutorial σας οδηγεί στη δημιουργία PowerPoint από Excel, στη δημιουργία διαγράμματος πίτας με Java και στη ρύθμιση του εύρους δεδομένων του διαγράμματος — όλα με το Aspose.Slides για Java. Στο τέλος θα έχετε μια έτοιμη παρουσίαση που αντλεί ζωντανά δεδομένα απευθείας από ένα βιβλίο εργασίας Excel.
@@ -290,15 +285,7 @@ A: Ναι – αφού ανακτήσετε τη σειρά, μπορείτε ν
 **Δοκιμή Με:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 - [Πώς να Ενημερώσετε το Εύρος Δεδομένων Διαγράμματος PowerPoint χρησιμοποιώντας το Aspose.Slides για Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Πώς να προσθέσετε διάγραμμα πίτας PowerPoint με το Aspose.Slides για Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Πώς να Προσθέσετε Διαγράμματα στο PowerPoint Χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός Βήμα‑Βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มคอลัมน์ลงในกรอบข้อความใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 การจัดระเบียบเนื้อหาลงในคอลัมน์ภายในรูปร่างใน PowerPoint จะช่วยเพิ่มประสิทธิภาพการนำเสนอของคุณได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มคอลัมน์ในกรอบข้อความโดยใช้ Aspose.Slides สำหรับ .NET เพื่อปรับปรุงทั้งความสวยงามและประสิทธิภาพของเวิร์กโฟลว์
@@ -130,11 +125,3 @@ pres.Save(outPptxFileName, Aspose.Slides.Export.SaveFormat.Pptx);
 - [การซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/net/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

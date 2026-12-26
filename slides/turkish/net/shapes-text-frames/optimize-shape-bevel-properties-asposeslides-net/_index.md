@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Şekil Eğim Özellikleri Nasıl Alınır ve Optimize Edilir
 
 ## giriiş
@@ -150,11 +145,3 @@ Sunumlarınızı daha da özelleştirmek için Aspose.Slides'ın ek özellikleri
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimin, projelerinizde Aspose.Slides for .NET'i etkili bir şekilde kullanmanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

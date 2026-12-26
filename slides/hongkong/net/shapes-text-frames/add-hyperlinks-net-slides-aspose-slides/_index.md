@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 投影片中新增文字超連結以增強互動性
 
 ## 介紹
@@ -153,11 +148,3 @@ presentation.Save(Path.Combine(YOUR_OUTPUT_DIRECTORY, "presentation-out.pptx"), 
 - **支持：** [加入 Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 本綜合指南可確保您能夠有效地添加超鏈接，使您的簡報更具活力和資源豐富。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-slide-cloning-techniques/clone-slide-within-same-presentation-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clone Slide within Same Presentation
 
 ## Introduction
@@ -75,11 +69,3 @@ Yes, you can access a free trial of Aspose.Slides for Java by visiting the [free
 The documentation for Aspose.Slides for Java is available on the [Aspose website](https://reference.aspose.com/slides/java/).
 ### How can I purchase Aspose.Slides for Java?
 You can purchase Aspose.Slides for Java by visiting the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

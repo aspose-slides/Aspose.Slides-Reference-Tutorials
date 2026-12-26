@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualização de slides e manipulação de layout
-
 
 ## Introdução
 
@@ -37,11 +30,3 @@ Aprenda a gerenciar apresentações no modo de exibição normal usando o Aspose
 Aprenda a vincular vídeos a slides do PowerPoint usando o Aspose.Slides para .NET. Este guia passo a passo inclui código-fonte e dicas para criar apresentações interativas e envolventes com vídeos vinculados.
 ### [Gerenciar controle ActiveX na apresentação](./manage-activex-control/)
 Aprenda a aprimorar apresentações do PowerPoint com controles ActiveX usando o Aspose.Slides para .NET. Nosso guia passo a passo aborda inserção, manipulação, personalização, tratamento de eventos e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

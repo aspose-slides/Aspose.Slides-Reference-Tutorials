@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 在 PowerPoint 中添加箭头线
 
 ## 介绍
@@ -178,11 +173,3 @@ Aspose.Slides Java 提供了多种可能性，可将自动演示功能集成到�
 1. **项目管理：** 自动生成带有方向箭头的时间线和任务依赖关系，以直观地显示进度。
 2. **教育工具：** 创建交互式图表，通过清晰的箭头指示的路径帮助解释复杂的概念。
 3. **商业报告：** 使用可定制的箭头线增强报告中的流程图和流程图，以提高清晰度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

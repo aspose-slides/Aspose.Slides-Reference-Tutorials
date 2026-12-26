@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor Video & Audio dari Presentasi PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -192,11 +187,3 @@ Siap untuk mulai mengekstrak media dari presentasi PowerPoint? Cobalah menerapka
    - API yang kuat dengan dokumentasi yang luas.
 2. **Bisakah saya mengekstrak jenis media lain dari presentasi?**
    - Saat ini, tutorial ini berfokus pada video dan audio. Namun, Aspose.Slides mendukung ekstraksi berbagai jenis media.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

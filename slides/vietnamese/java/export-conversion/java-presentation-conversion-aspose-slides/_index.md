@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ chuyển đổi trình bày Java với Aspose.Slides
 ## Giới thiệu
 Trong môi trường kỹ thuật số phát triển nhanh như hiện nay, việc quản lý các tệp trình bày hiệu quả là rất quan trọng đối với cả doanh nghiệp và cá nhân. Cho dù bạn đang chuyển đổi các bản trình bày sang các định dạng khác nhau hay tối ưu hóa việc sử dụng tài nguyên, các công cụ phù hợp có thể tạo nên sự khác biệt. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng **Aspose.Slides cho Java** để khởi tạo một đối tượng trình bày từ một tệp và lưu nó ở một định dạng khác—hợp lý hóa quy trình làm việc của bạn đồng thời đảm bảo quản lý tài nguyên tối ưu.
@@ -121,11 +116,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về chuyển đổ
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

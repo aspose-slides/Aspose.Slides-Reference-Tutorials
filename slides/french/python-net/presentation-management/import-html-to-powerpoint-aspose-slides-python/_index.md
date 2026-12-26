@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment importer du code HTML dans des diapositives PowerPoint avec Aspose.Slides en Python
 Dans le monde trépidant d'aujourd'hui, présenter efficacement ses données est crucial. Avez-vous déjà été confronté au défi de convertir un contenu web en une présentation soignée ? Ce tutoriel vous guidera dans l'importation de texte HTML dans des diapositives PowerPoint avec Aspose.Slides pour Python, vous permettant ainsi de gagner du temps et de l'énergie tout en préservant l'intégrité de la mise en forme.
 ## Ce que vous apprendrez :
@@ -124,11 +119,3 @@ Prêt à explorer davantage ? Explorez la documentation d'Aspose en profondeur 
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 Grâce à ce guide, vous serez parfaitement équipé pour optimiser vos présentations grâce au contenu HTML. Bonne présentation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

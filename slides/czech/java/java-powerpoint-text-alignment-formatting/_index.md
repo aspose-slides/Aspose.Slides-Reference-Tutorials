@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarovnání a formátování textu v PowerPointu v Javě
 
 ## Zavedení
@@ -53,11 +47,3 @@ Naučte se, jak efektivně nahrazovat text v prezentacích PowerPointu pomocí A
 Naučte se, jak extrahovat text z uzlů SmartArt v prezentacích v PowerPointu v Javě pomocí Aspose.Slides. Snadný podrobný návod pro vývojáře.
 ### [Zvýraznění textu pomocí regulárních výrazů v PowerPointu v Javě](./highlight-text-using-regex-java-powerpoint/)
 Naučte se, jak zvýrazňovat text v PowerPointu pomocí regulárních výrazů s Aspose.Slides pro Javu. Dynamicky vylepšete své prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan klónozhatunk egy diát ugyanazon a prezentáción belül az Aspose.Slides for Java használatával
 
 A diák klónozása ugyanazon a prezentáción belül időt és energiát takaríthat meg, különösen nagy vagy összetett prezentációk szerkesztése esetén. Ebben az oktatóanyagban végigvezetjük Önt egy diák klónozásán az Aspose.Slides for Java használatával, amely egy hatékony módja a PowerPoint-fájlok programozott kezelésének.
@@ -182,11 +177,3 @@ A: A klónozás általában egyszerű, de győződjön meg róla, hogy a Java k�
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

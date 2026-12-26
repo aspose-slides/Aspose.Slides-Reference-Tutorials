@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando Font Fallback no Aspose.Slides Java
 ## Introdução
 Garantir que sua apresentação exiba as fontes corretas, especialmente ao lidar com vários idiomas e scripts, pode ser desafiador. O Aspose.Slides para Java oferece soluções robustas para gerenciar regras de fallback de fontes de forma integrada, ajudando você a manter a integridade visual em diferentes sistemas e dispositivos.
@@ -117,11 +112,3 @@ A5: Para aplicações comerciais, adquira uma licença de [Página de compras da
 - **Download**: Obtenha a versão mais recente em [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Compra e teste**: Saiba mais sobre as opções de licenciamento em [Página de compras da Aspose](https://purchase.aspose.com/buy) e comece com um teste gratuito.
 - **Apoiar**:Para dúvidas, visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

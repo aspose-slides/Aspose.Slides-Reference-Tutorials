@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 合併 PowerPoint 表格中的儲存格
 
 ## 介紹
@@ -183,11 +178,3 @@ A5：使用 `CellFormat` 屬性來設定填滿顏色、邊框和文字對齊方�
 - **免費試用：** [從免費試用開始](https://releases.aspose.com/slides/net/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 社群論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

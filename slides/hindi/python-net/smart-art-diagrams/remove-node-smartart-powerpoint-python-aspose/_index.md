@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन और Aspose.Slides का उपयोग करके PowerPoint में SmartArt से नोड कैसे निकालें
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, स्पष्ट संचार के लिए प्रभावी प्रस्तुतियाँ बनाना आवश्यक है। इन प्रस्तुतियों को बनाए रखना चुनौतीपूर्ण हो सकता है, खासकर जब स्मार्टआर्ट ग्राफ़िक्स से विशिष्ट नोड्स को हटाने जैसे सटीक समायोजन की आवश्यकता होती है। यह ट्यूटोरियल आपको अपने पावरपॉइंट स्लाइड्स के भीतर स्मार्टआर्ट ऑब्जेक्ट से किसी विशेष चाइल्ड नोड को हटाने के लिए पायथन के लिए Aspose.Slides का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -138,11 +133,3 @@ Aspose.Slides for Python का उपयोग करके SmartArt ग्र�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस व्यापक गाइड के साथ, आप पायथन के लिए Aspose.Slides का उपयोग करके अपने पावरपॉइंट प्रेजेंटेशन को सुव्यवस्थित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

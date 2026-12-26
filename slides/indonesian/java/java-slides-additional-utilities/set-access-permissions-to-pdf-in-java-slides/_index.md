@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Izin Akses ke PDF di Java Slides
-
 
 ## Pengantar untuk Mengatur Izin Akses ke PDF di Java Slides
 
@@ -112,11 +105,3 @@ Aspose.Slides untuk Java menyediakan berbagai fitur keamanan, termasuk enkripsi,
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat mengakses dokumentasi lengkap untuk Aspose.Slides untuk Java di [Di Sini](https://reference.aspose.com/slides/java/)Selain itu, Anda dapat mengunduh perpustakaan dari [Di Sini](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

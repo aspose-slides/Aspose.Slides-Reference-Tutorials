@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取基本占位符示例
-
 
 在 .NET 开发领域，创建动态且引人入胜的 PowerPoint 演示文稿是一项常见需求。Aspose.Slides for .NET 是一个功能强大的库，允许开发人员无缝地处理 PowerPoint 文件。在本分步指南中，我们将引导您完成 Aspose.Slides for .NET 的入门过程，并将每个示例分解为多个步骤。在本教程结束时，您将能够充分利用 Aspose.Slides for .NET 的功能来创建令人惊叹的演示文稿。让我们开始吧！
 
@@ -136,11 +129,3 @@ Aspose.Slides for .NET 是一个功能强大的库，用于在 .NET 应用程序
 
 ### 5. 在哪里可以获得有关 Aspose.Slides for .NET 的支持或询问相关问题？
 如需支持和讨论，您可以访问 Aspose.Slides for .NET 论坛 [这里](https://forum.aspose.com/)。这是获得帮助和与 Aspose 社区联系的好地方。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 22
 url: /java/media-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Media Controls Using Aspose.Slides For Java
-
 
 In today's digital age, presentations are not just about static slides with text and images. They have evolved into dynamic, interactive experiences that engage and captivate the audience. If you're a Java developer looking to add a new dimension to your presentations, you're in the right place. In this article, we will explore how to implement media controls in Java slides using Aspose.Slides for Java tutorials.
 
@@ -59,11 +52,3 @@ Master Java Slides interruption handling with Aspose.Slides for Java. This detai
 Learn how to update presentation properties in Java slides using Aspose.Slides for Java. Customize author, title, and more for impactful presentations.
 ### [Update Presentation Properties Using Another Presentation as a Template in Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Enhance PowerPoint presentations with updated metadata using Aspose.Slides for Java. Learn to update properties like author, title, and keywords using templates in Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

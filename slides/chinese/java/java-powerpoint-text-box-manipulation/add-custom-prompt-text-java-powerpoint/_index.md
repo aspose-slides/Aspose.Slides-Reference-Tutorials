@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中添加自定义提示文本
 
 ## 介绍
@@ -79,11 +73,3 @@ Aspose.Slides 支持多种 PowerPoint 版本，确保兼容性和可靠性。
 您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 评估 Aspose.Slides 的全部功能。
 ### Aspose.Slides for Java 是否支持向幻灯片添加自定义动画？
 是的，Aspose.Slides 提供 API 来以编程方式管理幻灯片动画。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i grafici azionari in Aspose.Slides .NET: una guida completa
 
 ## Introduzione
@@ -187,11 +182,3 @@ Padroneggiare i grafici azionari con Aspose.Slides .NET consente di creare prese
 - "Aspose.Slides .NET"
 - "creazione di grafici azionari"
 - "visualizzazione del reporting finanziario"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

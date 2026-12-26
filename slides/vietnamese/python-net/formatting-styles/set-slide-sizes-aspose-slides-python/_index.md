@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập kích thước slide bằng Aspose.Slides cho Python
 
 Bạn có muốn tùy chỉnh kích thước slide theo chương trình cho bài thuyết trình PowerPoint của mình bằng Python không? Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách thiết lập kích thước slide trong các tệp PowerPoint bằng Aspose.Slides for Python. Bằng cách làm theo hướng dẫn này, bạn sẽ có thể tùy chỉnh bố cục bài thuyết trình của mình chính xác theo nhu cầu của mình.
@@ -141,11 +136,3 @@ Hướng dẫn này đề cập đến việc thiết lập kích thước slide
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/python-net/)
 
 Khám phá các tài nguyên này để nâng cao hơn nữa kỹ năng tự động hóa bài thuyết trình của bạn với Aspose.Slides cho Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

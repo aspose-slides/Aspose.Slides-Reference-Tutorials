@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengamankan Presentasi Aspose.Slides dengan Perlindungan Penulisan Menggunakan Java
 
 Selamat datang di panduan lengkap tentang mengamankan presentasi Anda menggunakan pustaka Aspose.Slides yang canggih di Java! Hari ini, kita akan membahas tentang pengaturan direktori, pembuatan objek presentasi, penerapan kata sandi proteksi penulisan, dan penyimpanan presentasi Anda dengan aman. Baik Anda seorang pengembang berpengalaman atau baru memulai, tutorial ini akan membekali Anda dengan keterampilan penting untuk melindungi informasi sensitif dalam presentasi Anda.
@@ -170,11 +165,3 @@ A5: Pastikan direktori tersebut ada dan Anda memiliki izin menulis. Periksa juga
 - **Beli Lisensi**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

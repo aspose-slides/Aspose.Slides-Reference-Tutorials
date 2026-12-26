@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit snímky pomocí Aspose.Slides pro Python: Komplexní průvodce
 
 Vítejte v našem podrobném průvodci **použití Aspose.Slides pro Python** programově odebrat snímky z prezentace pomocí odkazu. Ať už automatizujete správu snímků v PowerPointu nebo je integrujete s jinými systémy, tato funkce je nepostradatelná.
@@ -152,11 +147,3 @@ tomto tutoriálu jste se naučili, jak odstranit snímek z prezentace v PowerPoi
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento průvodce pomohl s odstraňováním slidů pomocí Aspose.Slides pro Python. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

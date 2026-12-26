@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonowanie kształtów w programie PowerPoint
 
 ## Wstęp
@@ -65,11 +59,3 @@ Oczywiście, po sklonowaniu kształtów i dodaniu ich do slajdu możesz modyfiko
 Tak, możesz klonować slajdy, tekst, obrazy i inne elementy w prezentacji PowerPoint za pomocą Aspose.Slides for Java.
 ### Czy jest dostępna wersja próbna Aspose.Slides dla Java?
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides dla Java ze strony [strona internetowa](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

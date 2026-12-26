@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a criação de apresentações com Aspose.Slides Java: adicione formas e gerencie diretórios
 
 Bem-vindo ao seu guia completo sobre como utilizar o Aspose.Slides para Java! Se você tem dificuldades para criar apresentações programaticamente ou gerenciar diretórios com eficiência, este tutorial mostrará como adicionar formas como elipses aos slides, garantindo que os diretórios sejam gerenciados perfeitamente. Ao final deste guia, você dominará o uso do Aspose.Slides para Java para aprimorar seu fluxo de trabalho na criação de apresentações.
@@ -214,11 +209,3 @@ Otimizar o uso do Aspose.Slides Java é fundamental:
 Neste tutorial, você aprendeu a criar diretórios, caso eles não existam, e a adicionar formas de elipse aos slides da sua apresentação usando o Aspose.Slides para Java. Essas habilidades podem aprimorar significativamente a maneira como você automatiza e gerencia apresentações. 
 
 Próximos passos? Tente integrar esses recursos a um projeto maior ou explore recursos mais avançados do Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

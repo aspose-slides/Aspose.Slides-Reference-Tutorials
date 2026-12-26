@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение извлечения аудио и видео с помощью Aspose.Slides для .NET
-
 
 ## Введение
 
@@ -143,12 +136,3 @@ Aspose предлагает различные варианты лицензир
 
 ### Какие еще задачи я могу выполнять с помощью Aspose.Slides для .NET?
 Aspose.Slides for .NET предоставляет широкий спектр функций, включая создание, изменение и преобразование презентаций PowerPoint. Вы можете изучить документацию для получения более подробной информации: [Документация Aspose.Slides для .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

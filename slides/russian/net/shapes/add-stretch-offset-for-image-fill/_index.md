@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление изображений в слайды PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides for .NET предоставляет мощные возможности для программного создания и изменения презентаций PowerPoint. Этот пример демонстрирует, как загрузить внешнее изображение и добавить его в слайд презентации в качестве рамки изображения — обычное требование при создании отчетов, создании шаблонов или динамическом построении презентаций из источников данных.
@@ -19,11 +13,6 @@ Aspose.Slides for .NET предоставляет мощные возможно�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установите Aspose.Slides для .NET одним из следующих способов:
@@ -41,11 +30,3 @@ Aspose.Slides for .NET предоставляет мощные возможно�
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

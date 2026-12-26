@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Zeilenformatierung in PowerPoint mit Aspose.Slides für Python: Eine vollständige Anleitung
 
 ## Einführung
@@ -209,11 +204,3 @@ Nutzen Sie diese Erkenntnisse für Ihr nächstes Präsentationsprojekt und steig
 - **Erwerben Sie eine Lizenz**: Um den vollen Funktionsumfang nutzen zu können, sollten Sie eine Lizenz erwerben über [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Testen Sie mit einer temporären Lizenz, erhältlich unter [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Zugriff auf Community-Hilfe und -Support über die [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

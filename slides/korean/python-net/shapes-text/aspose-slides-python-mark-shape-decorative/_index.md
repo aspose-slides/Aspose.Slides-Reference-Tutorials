@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides에서 모양을 장식으로 표시하는 방법: 종합 가이드
 
 빠르게 변화하는 프레젠테이션 세계에서 모든 세부 사항을 완벽하게 관리하는 것은 매우 중요합니다. 컨퍼런스나 팀 회의를 위한 슬라이드를 준비할 때 시각적으로 매력적인 콘텐츠는 큰 차이를 만들 수 있습니다. 프레젠테이션 디자인에서 종종 간과되지만 강력한 기능 중 하나는 특정 도형을 장식으로 표시하는 것입니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 도형을 매끄럽게 만들고 장식으로 표시하는 방법을 안내합니다. 이를 통해 핵심 기능은 그대로 유지하면서 슬라이드의 미적 감각을 향상할 수 있습니다.
@@ -138,11 +133,3 @@ Python용 Aspose.Slides를 활용하여 도형을 추가하고 장식으로 표�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼은 Python용 Aspose.Slides를 사용하여 모양을 장식으로 표시하는 방법에 대한 포괄적인 이해를 제공하는 것을 목표로 합니다. 한번 사용해 보시고 프레젠테이션 디자인을 얼마나 향상시킬 수 있는지 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

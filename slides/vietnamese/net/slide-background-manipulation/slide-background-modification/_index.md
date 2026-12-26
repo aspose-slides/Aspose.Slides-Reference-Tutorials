@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi nền Slide trong Aspose.Slides
-
 
 Khi nói đến việc tạo các bài thuyết trình hấp dẫn về mặt thị giác, nền đóng vai trò quan trọng. Aspose.Slides for .NET cho phép bạn tùy chỉnh nền slide một cách dễ dàng. Trong hướng dẫn này, chúng ta sẽ khám phá cách sửa đổi nền slide bằng Aspose.Slides for .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NET cung cấp nhiều tính năng, bao gồm tạo slide, ch
 ### 5. Tôi có thể tùy chỉnh hình nền cho nhiều slide trong một bài thuyết trình không?
 
 Có, bạn có thể chỉnh sửa nền slide cho bất kỳ slide nào trong bài thuyết trình bằng Aspose.Slides for .NET. Chỉ cần nhắm mục tiêu vào slide bạn muốn tùy chỉnh và làm theo các bước tương tự được nêu trong hướng dẫn này.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

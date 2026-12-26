@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập quyền truy cập PDF bằng Aspose.Slides trong Python
 
 Trong thời đại kỹ thuật số ngày nay, việc bảo mật tài liệu của bạn quan trọng hơn bao giờ hết. Cho dù bạn là chuyên gia kinh doanh hay người làm việc tự do, việc đảm bảo thông tin nhạy cảm được bảo mật trong khi vẫn cho phép truy cập cần thiết có thể là một thách thức. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách thiết lập quyền truy cập cho tài liệu PDF được tạo từ bản trình bày PowerPoint bằng Aspose.Slides trong Python.
@@ -167,11 +162,3 @@ Bạn đã sẵn sàng áp dụng những kỹ thuật này vào dự án của 
 - **Tải về**: Truy cập bản phát hành mới nhất tại [Aspose phát hành](https://releases.aspose.com/slides/python-net/).
 - **Mua và cấp phép**: Khám phá các tùy chọn mua hoặc yêu cầu giấy phép tạm thời tại [Mua Aspose](https://purchase.aspose.com/buy) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/), tương ứng.
 - **Ủng hộ**: Để được trợ giúp thêm, hãy tham khảo diễn đàn hỗ trợ Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

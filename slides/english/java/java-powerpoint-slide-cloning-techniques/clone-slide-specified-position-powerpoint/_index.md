@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-slide-cloning-techniques/clone-slide-specified-position-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clone Slide at Specified Position in PowerPoint
 
 ## Introduction
@@ -88,11 +82,3 @@ You can obtain a temporary license from the [Aspose website](https://purchase.as
 Aspose.Slides offers robust features, extensive documentation, and excellent support, making it a preferred choice for PowerPoint manipulations.
 ### Where can I find more tutorials on Aspose.Slides?
 Check out the [documentation](https://reference.aspose.com/slides/java/) for comprehensive tutorials and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления верхними и нижними колонтитулами PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -212,11 +207,3 @@ A: Да, используйте `setFooterAndChildFootersVisibility(true)` дл�
 - [Документация](https://reference.aspose.com/slides/java/)
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Лицензия на покупку](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

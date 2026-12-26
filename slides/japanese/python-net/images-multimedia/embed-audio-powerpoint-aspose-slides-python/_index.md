@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint スライドに音声を埋め込む方法
 
 ## 導入
@@ -166,11 +161,3 @@ Aspose.Slides for Python を使えば、PowerPoint にオーディオを埋め�
 - [無料試用版](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

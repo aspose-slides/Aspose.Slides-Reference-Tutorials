@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 애니메이션으로 변환
-
 
 # Aspose.Slides for Java를 사용하여 Java 슬라이드를 애니메이션으로 변환하는 방법 소개
 
@@ -138,12 +131,3 @@ Aspose.Slides for Java는 강력한 애니메이션 기능을 제공하지만, �
 ### Java용 Aspose.Slides에 대한 추가 리소스와 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.Slides에 대한 광범위한 문서와 리소스는 다음에서 찾을 수 있습니다. [Java용 Aspose.Slides API 참조](https://reference.aspose.com/slides/java/) 페이지.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

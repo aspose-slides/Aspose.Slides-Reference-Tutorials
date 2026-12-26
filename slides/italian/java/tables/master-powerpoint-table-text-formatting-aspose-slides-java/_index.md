@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la formattazione del testo delle tabelle di PowerPoint con Aspose.Slides per Java
 ## Introduzione
 Hai mai avuto difficoltà a formattare il testo in una tabella di PowerPoint tramite programmazione? Che si tratti di allineare il testo, regolare la dimensione del carattere o impostare i margini, farlo manualmente può essere noioso e soggetto a errori. Grazie alla potenza di Aspose.Slides per Java, puoi automatizzare queste attività con precisione e semplicità.
@@ -155,11 +150,3 @@ A3: Utilizzare blocchi try-catch per gestire IOException o eccezioni specifiche 
 R4: Sebbene non ci siano limitazioni esplicite, le prestazioni potrebbero peggiorare con presentazioni molto grandi. Ottimizzare elaborando segmenti più piccoli, se necessario.
 **D5: Come posso contribuire a migliorare Aspose.Slides?**
 A5: Unisciti al [Forum Aspose](https://forum.aspose.com/c/slides/11) per discutere di funzionalità o segnalare bug.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

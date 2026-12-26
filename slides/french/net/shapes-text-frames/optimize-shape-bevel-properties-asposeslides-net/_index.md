@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer et optimiser les propriétés de biseau d'une forme avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -150,11 +145,3 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Slides pour personnalise
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce tutoriel vous permettra d'utiliser efficacement Aspose.Slides pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

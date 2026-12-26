@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak animować wykresy w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Witamy w kompleksowym przewodniku dotyczącym dodawania dynamicznych animacji do elementów wykresów w prezentacjach programu PowerPoint. **Aspose.Slides dla Pythona**Niezależnie od tego, czy jesteś analitykiem danych, profesjonalistą biznesowym czy nauczycielem, opanowanie tej techniki może przekształcić Twoje statyczne slajdy w angażujące narzędzia do opowiadania historii.
@@ -192,11 +187,3 @@ A5: Dostępna jest bezpłatna wersja próbna, jednak długoterminowe korzystanie
 - **Forum wsparcia**:Aby uzyskać pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony w narzędzia do tworzenia oszałamiających animowanych prezentacji PowerPoint z Aspose.Slides dla Pythona. Miłego animowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

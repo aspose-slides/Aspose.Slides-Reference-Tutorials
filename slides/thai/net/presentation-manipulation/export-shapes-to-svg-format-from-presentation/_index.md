@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกรูปร่างเป็นรูปแบบ SVG จากการนำเสนอ
-
 
 ในโลกดิจิทัลทุกวันนี้ การนำเสนอมีบทบาทสำคัญในการถ่ายทอดข้อมูลอย่างมีประสิทธิภาพ อย่างไรก็ตาม บางครั้งเราจำเป็นต้องส่งออกรูปทรงเฉพาะจากการนำเสนอของเราไปยังรูปแบบต่างๆ เพื่อวัตถุประสงค์ต่างๆ รูปแบบหนึ่งดังกล่าวคือ SVG (Scalable Vector Graphics) ซึ่งเป็นที่รู้จักในเรื่องความสามารถในการปรับขนาดและการปรับตัว ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการส่งออกรูปทรงไปยังรูปแบบ SVG จากการนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -91,11 +84,3 @@ Scalable Vector Graphics (SVG) คือรูปแบบภาพเวกเ�
 ตอนนี้คุณได้เรียนรู้วิธีการส่งออกรูปทรงเป็นรูปแบบ SVG แล้ว คุณสามารถปรับปรุงการนำเสนอของคุณและทำให้มีความยืดหยุ่นมากขึ้นสำหรับวัตถุประสงค์ต่างๆ ขอให้สนุกกับการเขียนโค้ด!
 
 สำหรับรายละเอียดเพิ่มเติมและคุณลักษณะขั้นสูงโปรดดูที่ [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

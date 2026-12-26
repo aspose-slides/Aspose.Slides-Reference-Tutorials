@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Προσθήκη Αυτόματων Σχήματων και Κειμένου σε Διαφάνειες PowerPoint
 
 ## Εισαγωγή
@@ -198,11 +193,3 @@ pres.save(outputPath, SaveFormat.Pptx);
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

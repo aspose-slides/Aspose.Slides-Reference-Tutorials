@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestión de texto y párrafos de PowerPoint en Java
 
 ## Introducción
@@ -63,11 +57,3 @@ Aprende a añadir viñetas de párrafo en diapositivas de PowerPoint con Aspose.
 Aprenda a establecer sangrías de párrafo en diapositivas de PowerPoint mediante programación con Aspose.Slides para Java. Mejore el formato de sus presentaciones sin esfuerzo.
 ### [Alinear párrafos en PowerPoint usando Java](./align-paragraphs-powerpoint-java/)
 Aprenda a alinear párrafos en presentaciones de PowerPoint con Aspose.Slides para Java. Siga nuestra guía paso a paso para un formato preciso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

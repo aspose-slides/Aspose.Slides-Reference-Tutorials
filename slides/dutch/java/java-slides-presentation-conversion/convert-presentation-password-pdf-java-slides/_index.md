@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar wachtwoordbeveiligde PDF in Java Slides
-
 
 ## Inleiding tot het converteren van presentaties naar wachtwoordbeveiligde PDF's in Java Slides
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Gefeliciteerd! U hebt met succes een presentatie geconverteerd naar een wachtwoordbeveiligde PDF met Aspose.Slides voor Java.
-
 
 ## Volledige broncode voor het converteren van presentaties naar wachtwoordbeveiligde PDF in Java Slides
 
@@ -154,11 +146,3 @@ Ja, u kunt het proces voor het converteren van meerdere presentaties naar wachtw
 ### Is Aspose.Slides voor Java geschikt voor commercieel gebruik?
 
 Ja, Aspose.Slides voor Java is geschikt voor commercieel gebruik. Het biedt een scala aan functies voor het werken met PowerPoint-presentaties in Java-applicaties en wordt veel gebruikt in de industrie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion efficace des objets OLE dans les présentations PowerPoint avec Aspose.Slides pour Java
 ## Introduction
 Vous rencontrez des difficultés avec les objets binaires incorporés dans vos présentations PowerPoint ? Gérer les objets OLE (Object Linking and Embedding) peut être complexe, mais ce tutoriel simplifie le processus. Nous vous guiderons dans l'utilisation d'Aspose.Slides pour Java pour charger des présentations, supprimer des binaires incorporés et compter efficacement les cadres d'objets OLE.
@@ -155,11 +150,3 @@ Vous avez appris à charger des présentations avec des options permettant de g�
 - **Essai gratuit**: https://releases.aspose.com/slides/java/
 - **Permis temporaire**: https://purchase.aspose.com/temporary-license/
 - **Soutien**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

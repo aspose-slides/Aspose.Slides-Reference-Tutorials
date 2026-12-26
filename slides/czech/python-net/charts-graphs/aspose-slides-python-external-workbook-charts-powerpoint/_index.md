@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat Aspose.Slides v Pythonu: Vytvoření grafů externího sešitu v PowerPointu
 
 ## Zavedení
@@ -186,11 +181,3 @@ Jste připraveni vyzkoušet toto řešení sami? Ponořte se do kódu a začnět
 
 5. **Jak získám dočasnou licenci pro přístup k plným funkcím?**
    - Návštěva [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/) požádat o jeden, což poskytne dodatečný čas na vyhodnocení možností produktu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Justera former i PowerPoint med hjälp av Aspose.Slides för Java
 ## Bemästra dina PowerPoint-anpassningsfärdigheter!
 I dagens digitala landskap är det avgörande för både yrkesverksamma och akademiker att skapa slagkraftiga PowerPoint-presentationer. Att anpassa former som rektanglar och pilar kan avsevärt förbättra dina bilders visuella attraktionskraft. Att manuellt justera dessa element kan dock vara mödosamt. Den här guiden lär dig hur du enkelt justerar rektangel- och pilformer i PowerPoint-presentationer med Aspose.Slides för Java, vilket effektiviserar anpassningsprocessen för professionella resultat.
@@ -160,11 +155,3 @@ I den här handledningen har du lärt dig hur du justerar rektanglar och pilar i
 ### Nästa steg
 - Experimentera med andra formtyper och justeringar.
 - Integrera Aspose.Slides-funktioner i större projekt eller system.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

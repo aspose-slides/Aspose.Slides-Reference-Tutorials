@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till hyperlänkar i PowerPoint med hjälp av Aspose.Slides för Python
 
 Att skapa engagerande och interaktiva presentationer är avgörande i dagens digitala landskap, oavsett om du är affärsman eller lärare. Att lägga till hyperlänkar förbättrar interaktiviteten avsevärt. Med Aspose.Slides för Python är det enkelt att integrera hyperlänkar i dina PowerPoint-bilder. Den här handledningen guidar dig genom att lägga till hyperlänkar till text i PowerPoint med hjälp av Aspose.Slides: Python.

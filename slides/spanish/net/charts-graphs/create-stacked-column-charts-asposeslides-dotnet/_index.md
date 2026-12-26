@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un gráfico de columnas apiladas basado en porcentajes con Aspose.Slides para .NET
 
 ## Introducción
@@ -186,11 +181,3 @@ A2: Admite varios gráficos como circulares, de barras, de columnas, de líneas 
 
 **P3: ¿Cómo puedo empezar a utilizar Aspose.Slides para .NET?**
 A3: Instale la biblioteca mediante NuGet o la CLI de .NET como se describe arriba. Siga nuestra documentación para crear su primer gráfico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

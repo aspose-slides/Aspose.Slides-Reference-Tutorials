@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ruotare il rettangolo in una presentazione utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -172,11 +167,3 @@ La versione di valutazione presenta alcune limitazioni, come una filigrana sulle
 - **Prova gratuita**: [Inizia la prova gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose per le diapositive](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 自动创建 PowerPoint 演示文稿
 
 ## 介绍
@@ -191,11 +186,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
    - 一个库，使开发人员能够以编程方式处理 PowerPoint 演示文稿，而无需安装 Microsoft Office。
 2. **如何获得 Aspose.Slides 的许可证？**
    - 访问 [购买 aspose.com](https://purchase.aspose.com/buy) 获取有关购买或申请试用许可证的更多信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k Open Doc v prezentaci Java
-
 
 ## Úvod do Access Open Doc v Javě Slides
 
@@ -94,11 +87,3 @@ Ano, Aspose.Slides pro Javu poskytuje rozsáhlou dokumentaci a příklady kódu,
 ### Jak mohu kontaktovat podporu Aspose, pokud mám dotazy nebo problémy?
 
 Podporu Aspose můžete kontaktovat prostřednictvím jejich kanálů podpory, které jsou uvedeny na jejich webových stránkách. Nabízejí specializovanou podporu, která vám pomůže s jakýmikoli dotazy nebo problémy, se kterými se můžete setkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

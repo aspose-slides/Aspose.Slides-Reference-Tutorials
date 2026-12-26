@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защита документов с помощью Aspose.Slides для Java
 
 В постоянно развивающемся мире цифровых документов обеспечение безопасности и целостности вашего контента имеет первостепенное значение. Документы Java Slides не являются исключением из этого правила, и вот тут на помощь приходит Aspose.Slides для Java. В этом подробном руководстве мы проведем вас через основные руководства по защите документов с помощью Aspose.Slides для Java.
@@ -42,11 +36,3 @@ Aspose.Slides для Java открывает целый мир возможно�
 ## Руководства по защите документов Java Slides
 ### [Удалить защиту от записи в Java Slides](./remove-write-protection-in-java-slides/)
 Узнайте, как снять защиту от записи в презентациях Java Slides с помощью Aspose.Slides для Java. Пошаговое руководство с исходным кодом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

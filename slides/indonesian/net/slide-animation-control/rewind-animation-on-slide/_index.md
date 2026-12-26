@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Animasi Rewind dalam Presentasi dengan Aspose.Slides
 
 ## Perkenalan
@@ -88,11 +82,3 @@ Ya, Anda dapat menjelajahi fitur-fiturnya dengan mendapatkan uji coba gratis dar
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk mencari bantuan dan terlibat dengan masyarakat.
 ### Bisakah saya membeli lisensi sementara untuk Aspose.Slides for .NET?
 Ya, Anda dapat memperoleh lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

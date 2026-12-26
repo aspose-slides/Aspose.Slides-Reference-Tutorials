@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan testreszabhatjuk a felsorolásjeleket a prezentációkban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -208,11 +203,3 @@ V2: Igen, a szimbólumfelsorolásokhoz hasonlóan beállíthat egyéni RGB-ért�
 
 **5. kérdés: Vannak-e korlátozások az Aspose.Slides ingyenes próbaverziójának használatához?**
 5. válasz: Az ingyenes próbaverzió bizonyos funkciókat korlátozhat; a teljes funkcionalitás érdekében érdemes lehet ideiglenes licencet vásárolni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

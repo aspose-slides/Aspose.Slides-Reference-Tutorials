@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κλειδώσετε την αναλογία διαστάσεων πίνακα στο PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/tables_pres_lock_aspect_ratio_out.pptx', slides
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να βελτιώνετε τις παρουσιάσεις σας με το Aspose.Slides για Python σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

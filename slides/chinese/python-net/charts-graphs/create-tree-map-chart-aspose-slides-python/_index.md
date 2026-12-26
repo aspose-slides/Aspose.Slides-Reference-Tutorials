@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 创建和自定义 TreeMap 图表
 
 ## 介绍
@@ -179,11 +174,3 @@ A5：当然！使用循环以编程方式基于动态数据集生成和配置多
 ## 资源
 - **文档：** 访问 [Aspose.Slides文档](https://docs.aspose.com/slides/python/) 了解所有功能的详细信息。
 - **社区论坛：** 加入讨论或提问 [Aspose 社区论坛](https://forum。aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

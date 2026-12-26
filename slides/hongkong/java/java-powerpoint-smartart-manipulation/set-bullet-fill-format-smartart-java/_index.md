@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 SmartArt 中設定項目符號填滿格式
 
 ## 介紹
@@ -79,11 +73,3 @@ presentation.save(dataDir + "out.pptx", SaveFormat.Pptx);
 是的，您可以透過免費試用探索 Aspose.Slides 的功能。只需從 [網站](https://releases.aspose.com/slides/java/) 並開始探索。
 ### 在哪裡可以找到對 Aspose.Slides for Java 的支援？
 如有任何疑問或需要協助，您可以造訪 Aspose.Slides 論壇 [此連結](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

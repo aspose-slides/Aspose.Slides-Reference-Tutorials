@@ -12,11 +12,6 @@ url: /ja/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint のスライドマスタービューをプログラムで変更する方法（Aspose.Slides for Java 使用）
 
 ## はじめに
@@ -205,11 +200,3 @@ A: ビュータイプ定数が目的のモードと一致しているか、保�
 **最終更新日:** 2026-04-12  
 **テスト環境:** Aspose.Slides 25.4 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

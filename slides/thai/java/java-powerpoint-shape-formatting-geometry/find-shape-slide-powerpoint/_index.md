@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหารูปร่างในสไลด์
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 ใช่ คุณสามารถรับการทดลองใช้ฟรีได้จาก [หน้าทดลองใช้งานฟรีของ Aspose](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ไหน
 คุณสามารถหาการสนับสนุนได้ที่ [ฟอรั่ม Aspose Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

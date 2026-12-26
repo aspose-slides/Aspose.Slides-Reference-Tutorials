@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διπλότυπο διαφάνειας στο τέλος της υπάρχουσας παρουσίασης
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -104,11 +97,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### Μπορώ να τροποποιήσω το περιεχόμενο της διαφάνειας χρησιμοποιώντας το Aspose.Slides;
 
 Απολύτως! Το Aspose.Slides σάς επιτρέπει όχι μόνο να αντιγράφετε διαφάνειες αλλά και να χειρίζεστε το περιεχόμενό τους, όπως κείμενο, εικόνες, σχήματα και κινούμενα σχέδια, μέσω προγραμματισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

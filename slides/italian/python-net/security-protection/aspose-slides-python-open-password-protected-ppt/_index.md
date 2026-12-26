@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sbloccare presentazioni PowerPoint protette da password con Aspose.Slides in Python: una guida passo passo
 
 ## Introduzione
@@ -145,11 +140,3 @@ Scopri altre funzionalità di Aspose.Slides consultando la sua ampia documentazi
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Questa guida completa fornisce tutto il necessario per sfruttare al meglio Aspose.Slides per Python, rendendo più semplice che mai la gestione di presentazioni protette da password.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

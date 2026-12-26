@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งออกวิดีโอและเสียงจากการนำเสนอ PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ using (Presentation pres = new Presentation(hugePresentationWithAudiosAndVideosF
    - API ที่แข็งแกร่งพร้อมเอกสารประกอบที่ครอบคลุม
 2. **ฉันสามารถดึงสื่อประเภทอื่นออกจากงานนำเสนอได้หรือไม่**
    - ปัจจุบัน บทช่วยสอนนี้เน้นที่วิดีโอและเสียง อย่างไรก็ตาม Aspose.Slides รองรับการแยกประเภทสื่อต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

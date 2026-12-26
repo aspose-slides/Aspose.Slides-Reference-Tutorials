@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python 개발자를 위한 Aspose.Slides를 이용한 PowerPoint의 글머리 기호 채우기 형식 추출 마스터링
 
 ## 소개
@@ -171,11 +166,3 @@ A4: 물론입니다. Aspose.Slides를 사용하면 필요에 따라 글머리 �
 
 **질문 5: 이 방법으로 처리할 수 있는 슬라이드 수에 제한이 있나요?**
 A5: 실제적인 제한은 시스템 메모리와 성능에 따라 달라지며, 특히 매우 큰 프레젠테이션의 경우 더욱 그렇습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

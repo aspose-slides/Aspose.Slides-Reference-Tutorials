@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용한 타원 모양 서식 지정 튜토리얼
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Slides는 최신 버전을 포함한 다양한 PowerPoint 버전과의 �
 지역 사회에서 도움을 구하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for .NET을 직접 구매할 수 있는 옵션이 있나요?
 네, 라이브러리를 직접 구매하실 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

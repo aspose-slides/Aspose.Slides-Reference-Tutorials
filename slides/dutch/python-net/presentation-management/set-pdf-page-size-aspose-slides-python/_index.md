@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-paginaformaat instellen met Aspose.Slides in Python: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -170,11 +165,3 @@ Klaar om je presentaties professioneel te exporteren? Probeer het eens!
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Implementeer deze oplossing vandaag nog en verbeter uw presentatiebeheermogelijkheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

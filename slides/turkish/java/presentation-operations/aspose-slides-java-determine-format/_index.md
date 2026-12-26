@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak Sunum Dosyası Biçimlerini Belirleme
 
 ## giriiş
@@ -162,11 +157,3 @@ Artık Java için Aspose.Slides kullanarak sunum dosyası biçimlerini belirleme
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklarla Aspose.Slides'ı daha fazla keşfetmek ve Java projelerinizde tüm potansiyelinden yararlanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

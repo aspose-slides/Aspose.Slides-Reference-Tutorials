@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a vyplňovat tvary obrázky v Aspose.Slides pro .NET
 
 ## Zavedení
@@ -174,11 +169,3 @@ A5: Ověřte, zda jsou všechny cesty k souborům platné, zda existují adresá
 - **Bezplatná zkušební verze:** [Začít](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Získejte zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

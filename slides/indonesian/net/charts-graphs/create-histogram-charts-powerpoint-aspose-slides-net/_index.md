@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Grafik Histogram di PowerPoint Menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Membuat representasi visual data sangat penting dalam presentasi, dan histogram merupakan alat yang sangat baik untuk menampilkan distribusi frekuensi. Membuat diagram ini secara manual di PowerPoint dapat memakan waktu. Tutorial ini memanfaatkan **Aspose.Slides untuk .NET**, pustaka canggih yang mengotomatiskan pembuatan diagram histogram dalam presentasi PowerPoint. Dengan mengintegrasikan Aspose.Slides ke dalam alur kerja Anda, Anda akan menghemat waktu dan meningkatkan kualitas presentasi Anda.
@@ -129,11 +124,3 @@ Bergabunglah dengan [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11
 - **Uji Coba Gratis**Mulailah dengan uji coba gratis melalui [halaman rilis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk evaluasi lanjutan melalui ini [link](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**:Berinteraksi dengan pengembang lain di [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε διαφάνειες PowerPoint με αναγνωριστικό χρησιμοποιώντας το Aspose.Slides Java: Ένας ολοκληρωμένος οδηγός
 
 ### Εισαγωγή
@@ -144,11 +139,3 @@ IBaseSlide slide = presentation.getSlideById(id);
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Αγκαλιάστε τη δύναμη του Aspose.Slides για Java και βελτιστοποιήστε τις εργασίες διαχείρισης παρουσιάσεών σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

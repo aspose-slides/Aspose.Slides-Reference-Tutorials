@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní aktualizace tabulek PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -171,11 +166,3 @@ V tomto tutoriálu jste se naučili, jak efektivně aktualizovat tabulky v Power
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Tento tutoriál poskytuje komplexní návod k aktualizaci tabulek v PowerPointu pomocí Aspose.Slides v .NET, který vám zajistí efektivní správu obsahu prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So markieren Sie Formen als dekorativ in Aspose.Slides für Python: Eine umfassende Anleitung
 
 In der schnelllebigen Welt der Präsentationen ist die Kontrolle über jedes Detail entscheidend. Ob Sie Folien für eine Konferenz oder ein Teammeeting vorbereiten, optisch ansprechende Inhalte können den entscheidenden Unterschied machen. Eine oft übersehene, aber wirkungsvolle Funktion im Präsentationsdesign ist die Kennzeichnung bestimmter Formen als dekorativ. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Python, um Formen nahtlos zu erstellen und als dekorativ zu kennzeichnen. So verbessern Sie die Ästhetik Ihrer Folien, ohne deren Kernfunktionalität zu beeinträchtigen.
@@ -138,11 +133,3 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python Formen hinzufügen und 
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Dieses Tutorial vermittelt Ihnen ein umfassendes Verständnis für die dekorative Markierung von Formen mit Aspose.Slides für Python. Probieren Sie es aus und überzeugen Sie sich selbst, wie es Ihre Präsentationsdesigns verbessern kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

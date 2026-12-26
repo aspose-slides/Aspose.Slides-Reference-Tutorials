@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xuất bản trình bày PowerPoint sang PDF với dữ liệu OLE nhúng bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -93,11 +88,3 @@ pdfOptions.EmbedFullFonts = true; // Đảm bảo phông chữ được nhúng v
 // Lưu bản trình bày dưới dạng PDF với dữ liệu OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

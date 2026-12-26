@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Satırları Biçimlendir
 
 ## giriiş
@@ -95,11 +89,3 @@ Evet, Java için Aspose.Slides çok çeşitli şekilleri destekler ve çizgileri
 Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [Burada](https://releases.aspose.com/).
 ### Daha detaylı dokümanları nerede bulabilirim?
 Ayrıntılı dokümantasyon şu adreste mevcuttur: [dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

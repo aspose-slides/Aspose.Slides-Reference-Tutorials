@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中為影像填充添加拉伸偏移
 
 ## 介紹
@@ -72,11 +66,3 @@ Aspose.Slides for Java 可以處理各種尺寸的圖像，但建議優化圖像
 是的，您可以使用 Aspose.Slides for Java 的廣泛 API 對影像套用各種效果和轉換。
 ### 在哪裡可以找到更多有關 Aspose.Slides for Java 的資源和支援？
 您可以訪問 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/) 詳細指南並探索 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求社區支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

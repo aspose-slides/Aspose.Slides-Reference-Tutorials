@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中添加自定义线条
-
 
 ## Java 幻灯片中添加自定义线条的简介
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // 将线条粗细设置为 2 磅
 ### 是否可以在幻灯片中添加多行？
 
 是的，您可以重复本教程中的步骤，在幻灯片中添加多行。每行都可以单独自定义。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

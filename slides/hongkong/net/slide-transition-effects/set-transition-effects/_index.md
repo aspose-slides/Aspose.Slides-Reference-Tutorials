@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Slides for .NET 中設定投影片的轉換效果
-
 
 在動態且引人入勝的演示世界中，視覺轉換發揮關鍵作用。 Aspose.Slides for .NET 提供了一個強大且多功能的平台來創建具有令人驚嘆的過渡效果的簡報。在本逐步指南中，我們將探討如何使用 Aspose.Slides for .NET 在投影片上設定轉場效果，將您的簡報變成引人入勝的傑作。
 
@@ -124,11 +117,3 @@ Aspose.Slides for .NET 與各種版本的 PowerPoint 相容，確保與您的專
 ### 5. Aspose.Slides for .NET 有免費試用版嗎？
 
 是的，您可以透過下載免費試用版來探索 Aspose.Slides for .NET [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

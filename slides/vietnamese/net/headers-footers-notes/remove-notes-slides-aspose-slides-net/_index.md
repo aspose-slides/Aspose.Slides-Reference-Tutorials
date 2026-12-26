@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa ghi chú khỏi tất cả các slide bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 - **Mua**: Để có giấy phép thương mại, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu bằng một thử nghiệm để đánh giá các tính năng tại [Bản phát hành Aspose Slides](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Nhận giấy phép tạm thời miễn phí từ [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání animací k tvarům v PowerPointu
 
 ## Zavedení
@@ -116,11 +110,3 @@ Aspose.Slides podporuje Java SE 6 a vyšší.
 více tvarům můžete přidat různé animace opakováním kroků pro každý tvar a podle potřeby zadáním různých efektů.
 ### Kde najdu další příklady a dokumentaci?
 Podívejte se na [dokumentace](https://reference.aspose.com/slides/java/) a [fórum podpory](https://forum.aspose.com/c/slides/11) pro další příklady a pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

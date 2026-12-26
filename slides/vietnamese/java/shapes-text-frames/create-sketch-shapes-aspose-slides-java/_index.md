@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo kiểu phác thảo trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ Xin chúc mừng! Bạn đã học cách tạo hình dạng phác thảo trong P
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/java/).
 - **Mua**: Mua giấy phép sử dụng cho mục đích thương mại.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

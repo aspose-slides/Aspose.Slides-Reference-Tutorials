@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ của Slide
-
 
 ## Giới thiệu:
 
@@ -45,11 +38,3 @@ Tìm hiểu cách tạo hình ảnh thu nhỏ từ các slide PowerPoint bằng 
 Tạo hình thu nhỏ từ các slide có ghi chú bằng Aspose.Slides cho .NET. Tìm hiểu từng bước cách trích xuất ghi chú, tạo hình thu nhỏ và cải thiện thao tác PowerPoint của bạn. 
 ### [Tạo hình thu nhỏ với kích thước tùy chỉnh](./generate-thumbnail-with-custom-dimensions/)
 Tìm hiểu cách tạo hình thu nhỏ có kích thước tùy chỉnh trong slide bằng Aspose.Slides cho .NET. Hướng dẫn từng bước với mã nguồn. Nâng cao bài thuyết trình của bạn bằng hình ảnh hấp dẫn. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

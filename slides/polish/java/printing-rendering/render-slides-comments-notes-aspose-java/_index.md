@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak renderować slajdy z komentarzami i notatkami w Javie przy użyciu Aspose.Slides
 ## Wstęp
 Renderowanie slajdów z komentarzami i notatkami jest kluczowe dla udoskonalenia prezentacji. Aspose.Slides for Java umożliwia wizualizację wszystkich aspektów prezentacji, zapewniając, że żadna krytyczna informacja zwrotna ani informacja nie zostanie pominięta. Niezależnie od tego, czy przygotowujesz raport, czy przeglądasz informacje zwrotne zespołu, integrowanie komentarzy i notatek bezpośrednio z renderowaniem slajdów może usprawnić Twój proces.
@@ -132,11 +127,3 @@ Aby jeszcze lepiej wykorzystać możliwości pakietu Aspose.Slides, rozważ eksp
 - **Pobierać:** Pobierz najnowszą wersję z [Pobieranie Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Zakup i licencje próbne:** Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub zacznij od bezpłatnego okresu próbnego na [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/).
 - **Forum wsparcia:** W razie pytań sprawdź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

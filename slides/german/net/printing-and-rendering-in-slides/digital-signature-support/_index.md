@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie PowerPoint mit Aspose.Slides digitale Signaturen hinzu
 
 ## Einführung
@@ -70,11 +64,3 @@ Ja, Sie können eine kostenlose Testversion erhalten [Hier](https://releases.asp
 Die Dokumentation ist verfügbar [Hier](https://reference.aspose.com/slides/net/).
 ### Benötigen Sie Unterstützung oder haben Sie weitere Fragen?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

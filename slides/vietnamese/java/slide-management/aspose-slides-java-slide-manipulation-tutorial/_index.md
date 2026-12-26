@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Java: Triển khai thao tác Slide
 
 ## Giới thiệu
@@ -33,7 +28,6 @@ Trước khi tìm hiểu sâu hơn về mã, chúng ta hãy cùng tìm hiểu nh
 ### Thư viện và phiên bản bắt buộc
 - **Aspose.Slides cho Java**: Đảm bảo bạn có phiên bản 25.4 trở lên, tương thích với JDK16.
   
-
 ### Yêu cầu thiết lập môi trường
 - Bạn nên cài đặt Java Development Kit (JDK) trên máy của mình (tốt nhất là JDK16 để phù hợp với yêu cầu của thư viện).
 - Môi trường phát triển tích hợp (IDE) như IntelliJ IDEA hoặc Eclipse có thể mang lại lợi ích.
@@ -193,12 +187,3 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá những điều c�
 - [Tải về](https://releases.aspose.com/slides/java/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

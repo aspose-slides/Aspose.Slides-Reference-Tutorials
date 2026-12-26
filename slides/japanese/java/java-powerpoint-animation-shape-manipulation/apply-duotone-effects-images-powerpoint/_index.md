@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで画像にデュオトーン効果を適用する
 
 ## 導入
@@ -94,11 +88,3 @@ Aspose.Slides for Javaは以下からダウンロードできます。 [ダウ�
 はい、無料トライアルをご利用いただけます。 [Aspose.Slides 無料トライアルページ](https://releases。aspose.com/).
 ### Aspose.Slides for Java のその他の例やドキュメントはどこで入手できますか?
 包括的なドキュメントと例については、 [Aspose.Slides ドキュメントページ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanuj konwersję prezentacji i przetwarzanie w programie PowerPoint
-
 
 Aspose.Slides for .NET oferuje kompleksowe samouczki dotyczące różnych aspektów przetwarzania programu PowerPoint. Jeden z takich samouczków koncentruje się na konwersji prezentacji, prowadząc użytkowników przez bezproblemową transformację prezentacji do różnych formatów. Ten samouczek wyposaża programistów w wiedzę, aby sprawnie i skutecznie obsługiwać konwersję prezentacji, rozszerzając ich możliwości w celu tworzenia wszechstronnych wyników.
 
@@ -27,7 +20,6 @@ Odkryj sekrety skutecznego eksportowania prezentacji za pomocą Aspose.Slides dl
 
 ## Przetwarzanie programu PowerPoint: 
 Podnieś swoje możliwości przetwarzania PowerPoint dzięki samouczkom Aspose.Slides for .NET, które obejmują szereg zaawansowanych technik. Dowiedz się, jak programowo manipulować plikami PowerPoint, automatyzować powtarzalne zadania i zwiększać wydajność przepływów pracy prezentacji. Od ekstrakcji danych po dynamiczne generowanie treści, te samouczki pozwalają zmaksymalizować potencjał przetwarzania PowerPoint.
-
 
 ## Samouczki dotyczące konwersji prezentacji
 ### [Konwertowanie prezentacji do formatu TIFF z notatkami](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@ Dowiedz się, jak eksportować prezentacje do formatu XAML przy użyciu Aspose.S
 Dowiedz się, jak konwertować prezentacje PowerPoint do formatu SWF za pomocą Aspose.Slides dla .NET. Twórz dynamiczną zawartość bez wysiłku!
 ### [Konwertuj prezentację do formatu PDF z aktualizacją postępu](./convert-presentation-to-pdf-with-progress-update/)
 Dowiedz się, jak konwertować prezentacje do formatu PDF z aktualizacjami postępu przy użyciu Aspose.Slides dla .NET. Przewodnik krok po kroku z dołączonym kodem źródłowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

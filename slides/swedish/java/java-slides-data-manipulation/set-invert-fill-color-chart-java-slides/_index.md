@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in inverterat fyllningsfärgsdiagram i Java-bilder
-
 
 ## Introduktion till att ställa in inverterad fyllningsfärgsdiagram i Java-bilder
 
@@ -161,11 +154,3 @@ Ja, du kan anpassa olika aspekter av diagrammets utseende, inklusive axeletikett
 ### Kan jag spara diagrammet i olika format?
 
 Ja, du kan spara diagrammet i olika format med Aspose.Slides för Java. I det medföljande kodexemplet sparade vi presentationen som en PPTX-fil. Du kan använda olika `SaveFormat` alternativ för att spara den i andra format som PDF, PNG eller SVG, beroende på dina behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

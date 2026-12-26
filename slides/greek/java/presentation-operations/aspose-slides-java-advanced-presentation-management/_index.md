@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Προηγμένες Τεχνικές Παρουσίασης και Διαχείρισης Κειμένου
 
 ## Εισαγωγή
@@ -233,11 +228,3 @@ public class PresentationSetup {
    ```
 
 **Παράμετροι και Σκοπός της Μεθόδου:** Ο `SaveFormat` Η απαρίθμηση καθορίζει τη μορφή στην οποία θα αποθηκευτεί η παρουσίαση, όπως PPTX ή PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

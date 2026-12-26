@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penyelarasan Bentuk di PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Tera
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis yang tersedia di [Situs Rilis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**Ajukan permohonan lisensi sementara melalui [Halaman Lisensi](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dalam diskusi dan cari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

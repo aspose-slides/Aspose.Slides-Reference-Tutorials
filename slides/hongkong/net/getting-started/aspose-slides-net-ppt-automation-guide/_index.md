@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 自動化：建立和儲存簡報
 
 ## 介紹
@@ -156,11 +151,3 @@ A5：是的，您可以透過以下方式造訪社群論壇和官方支援管道
 - **支援**：如有任何疑問，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 踏上使用 Aspose.Slides for .NET 掌握 PowerPoint 自動化的旅程，提升您的簡報能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

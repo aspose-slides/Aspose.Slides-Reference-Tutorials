@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить презентацию в формате HTML с пользовательскими шрифтами с помощью Aspose.Slides .NET
 
 ## Введение
@@ -154,11 +149,3 @@ pres.Save(outPath + "/Presentation-out-ArialBlack.html", SaveFormat.Html, htmlOp
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Начните свое путешествие с Aspose.Slides для .NET уже сегодня и уверенно измените свой подход к управлению преобразованиями презентаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

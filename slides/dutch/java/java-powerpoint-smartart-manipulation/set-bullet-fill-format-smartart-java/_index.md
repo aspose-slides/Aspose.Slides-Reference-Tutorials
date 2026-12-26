@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsommingstekenopmaak instellen in SmartArt met behulp van Java
 
 ## Invoering
@@ -79,11 +73,3 @@ Met Aspose.Slides kunt u inderdaad elk aspect van SmartArt-vormen aanpassen, waa
 Ja, u kunt de functies van Aspose.Slides uitproberen met een gratis proefperiode. Download het gewoon via de [website](https://releases.aspose.com/slides/java/) en begin met ontdekken.
 ### Waar kan ik ondersteuning vinden voor Aspose.Slides voor Java?
 Voor vragen of hulp kunt u terecht op het Aspose.Slides forum op [deze link](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

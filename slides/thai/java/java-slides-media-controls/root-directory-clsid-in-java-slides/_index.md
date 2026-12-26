@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ClsId ไดเร็กทอรีรูทใน Java Slides
-
 
 ## บทนำเกี่ยวกับการตั้งค่า ClsId ของไดเรกทอรีรูทใน Aspose.Slides สำหรับ Java
 
@@ -115,11 +108,3 @@ try {
 ### มีข้อจำกัดใด ๆ เกี่ยวกับ CLSID ที่ฉันสามารถใช้ได้หรือไม่
 
 CLSID ที่คุณสามารถใช้ได้นั้นโดยทั่วไปจะกำหนดโดยแอปพลิเคชันที่ติดตั้งบนระบบ คุณควรใช้ CLSID ที่สอดคล้องกับแอปพลิเคชันที่ถูกต้องที่สามารถจัดการไฮเปอร์ลิงก์ได้ โปรดทราบว่าการใช้ CLSID ที่ไม่ถูกต้องอาจส่งผลให้เกิดพฤติกรรมที่ไม่คาดคิด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

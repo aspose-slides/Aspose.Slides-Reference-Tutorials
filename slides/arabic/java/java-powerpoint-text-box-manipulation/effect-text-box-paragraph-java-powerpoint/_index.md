@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فقرة مربع نص التأثير في جافا باوربوينت
 
 ## مقدمة
@@ -68,11 +62,3 @@ try {
 يمكنك الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
 ### هل يدعم Aspose.Slides for Java تنسيقات ملفات PowerPoint غير .pptx؟
 نعم، فهو يدعم تنسيقات PowerPoint المختلفة بما في ذلك .ppt، و.pptx، و.pptm، وما إلى ذلك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенная настройка диаграммы
-
 
 ## Введение
 
@@ -41,11 +34,3 @@
 Узнайте, как создавать линии тренда диаграммы с помощью Aspose.Slides для .NET. Улучшите визуализацию данных с помощью пошаговых инструкций и примеров кода.
 ### [Объекты диаграммы и форматирование](./chart-entities/)
 Научитесь создавать и форматировать динамические диаграммы в PowerPoint с помощью Aspose.Slides для .NET. Пошаговое руководство с исходным кодом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

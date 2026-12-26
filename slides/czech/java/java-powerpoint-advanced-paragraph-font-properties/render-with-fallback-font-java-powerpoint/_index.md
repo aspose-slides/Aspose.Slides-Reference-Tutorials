@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení s náhradním písmem v PowerPointu v Javě
 
 ## Zavedení
@@ -96,11 +90,3 @@ Záložní písma jsou alternativní písma používaná, když zadané písmo n
 Ano, můžete přidat více záložních pravidel pro zpracování různých rozsahů a písem Unicode.
 ### Kde mohu získat podporu pro Aspose.Slides?
 Podporu můžete získat od [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

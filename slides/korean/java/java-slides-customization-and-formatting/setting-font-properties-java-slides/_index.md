@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 글꼴 속성 설정
-
 
 ## Java Slides에서 글꼴 속성 설정 소개
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // 여기에서 텍스트 요소의 글꼴 속성에 액세스하고 사용자 정의하세요.
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

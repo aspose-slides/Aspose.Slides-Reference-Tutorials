@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 簡報的自訂 PDF 轉換選項
-
 
 在文件管理和操作領域，Aspose.Slides for .NET 作為處理簡報的強大工具脫穎而出。它允許您將簡報轉換為各種格式，包括 PDF，並具有高度的自訂功能。在本逐步教學中，我們將探討如何使用 Aspose.Slides for .NET 執行自訂 PDF 轉換。所以，拿起你的程式設計工具，讓我們開始吧！
 
@@ -102,11 +95,3 @@ using (Presentation pres = new Presentation(dataDir + "ConvertToPDF.pptx"))
 對於任何技術或使用相關的問題，您可以訪問 Aspose 社群論壇尋求支持 [這裡](https://forum。aspose.com/).
 
 現在您已經掌握了執行自訂 PDF 轉換的知識，請繼續使用 Aspose.Slides for .NET 開啟文件管理的新可能性！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PowerPoint-presentationsanteckningar till HTML med Aspose.Slides .NET
 ## Introduktion
 Att omvandla dina PowerPoint-presentationer och deras tillhörande anteckningar till ett lätt delbart HTML-format är enkelt med Aspose.Slides .NET. Den här omfattande guiden guidar dig genom hur du renderar presentationsbilder och anteckningar, och förvandlar dina .pptx-filer till HTML-dokument med lätthet.
@@ -117,11 +112,3 @@ Besök deras [dokumentation](https://reference.aspose.com/slides/net/) för omfa
 - **Gratis provperiod**: [Kom igång](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Community Hjälp](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

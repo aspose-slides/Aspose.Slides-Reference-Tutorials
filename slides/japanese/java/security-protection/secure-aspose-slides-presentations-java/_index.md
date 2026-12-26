@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaを使用してAspose.Slidesプレゼンテーションを書き込み保護で保護する方法
 
 Javaの強力なAspose.Slidesライブラリを使ってプレゼンテーションを安全に保護するための包括的なガイドへようこそ！本日は、ディレクトリの設定、プレゼンテーションオブジェクトのインスタンス化、書き込み保護パスワードの適用、そしてプレゼンテーションの安全な保存方法について詳しく説明します。経験豊富な開発者の方でも、初心者の方でも、このチュートリアルを受講すれば、プレゼンテーション内の機密情報を保護するための基本的なスキルを習得できます。
@@ -170,11 +165,3 @@ A5: ディレクトリが存在し、書き込み権限があることを確認�
 - **ライセンスを購入**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [Aspose.Slides 無料トライアル](https://releases.aspose.com/slides/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

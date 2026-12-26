@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koptekst en voettekst in dia's beheren
-
 
 # Dynamische kop- en voetteksten maken in Aspose.Slides voor .NET
 
@@ -139,11 +132,3 @@ A4: Tijdelijke licenties kunnen worden verkregen [hier](https://purchase.aspose.
 
 ### V5: Is er een community of ondersteuningsforum voor Aspose.Slides voor .NET?
 A5: Ja, u kunt het Aspose.Slides voor .NET-ondersteuningsforum bezoeken [hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

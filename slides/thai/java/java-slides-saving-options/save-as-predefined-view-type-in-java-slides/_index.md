@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเป็นประเภทมุมมองที่กำหนดไว้ล่วงหน้าใน Java Slides
-
 
 ## บทนำเกี่ยวกับการบันทึกเป็นประเภทมุมมองที่กำหนดไว้ล่วงหน้าใน Java Slides
 
@@ -117,11 +110,3 @@ Aspose.Slides สำหรับ Java รองรับรูปแบบเอ
 ### ฉันสามารถหาข้อมูลและเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 สำหรับเอกสารประกอบและเอกสารอ้างอิงที่ครอบคลุมเกี่ยวกับ Aspose.Slides สำหรับ Java โปรดไปที่เว็บไซต์เอกสารประกอบ: [เอกสาร Aspose.Slides สำหรับ Java](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

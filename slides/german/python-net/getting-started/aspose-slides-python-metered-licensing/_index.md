@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementierung einer gebührenpflichtigen Lizenzierung in Aspose.Slides für Python: Ein umfassender Leitfaden
 
 ## Einführung
@@ -182,11 +177,3 @@ Für weitere Unterstützung:
 - **Kostenlose Testversion:** Probieren Sie es aus von der [Seite „Veröffentlichungen“](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz:** Bewerben Sie sich bei [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** Beteiligen Sie sich an Diskussionen über [Asposes Support-Foren](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Thanh Lỗi vào Java Slides
-
 
 ## Giới thiệu về cách thêm thanh lỗi vào Java Slides bằng Aspose.Slides
 
@@ -136,11 +129,3 @@ Bạn có thể kiểm soát vị trí và kích thước của biểu đồ b�
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể tham khảo [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) để biết thông tin chi tiết về việc sử dụng thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

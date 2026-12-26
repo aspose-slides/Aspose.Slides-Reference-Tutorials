@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ShapeUtil ile Geometri Şekillerinde Ustalaşma - Aspose.Slides .NET
 
 ## giriiş
@@ -96,11 +90,3 @@ Evet, ücretsiz denemeyi bulabilirsiniz [Burada](https://releases.aspose.com/).
 Topluluk destek forumunu ziyaret edin [Burada](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for .NET için geçici bir lisans satın alabilir miyim?
 Evet, geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

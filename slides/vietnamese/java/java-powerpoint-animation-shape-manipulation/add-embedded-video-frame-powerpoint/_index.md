@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm khung video nhúng vào PowerPoint
 
 ## Giới thiệu
@@ -101,11 +95,3 @@ Aspose.Slides hỗ trợ nhiều định dạng video khác nhau bao gồm MP4, 
 Có, bạn cần có giấy phép hợp lệ để sử dụng Aspose.Slides. Bạn có thể xin giấy phép tạm thời để đánh giá.
 ### Tôi có thể tùy chỉnh kích thước và vị trí của khung hình video không?
 Có, bạn có thể tùy chỉnh kích thước và vị trí bằng cách thiết lập các thông số phù hợp khi thêm khung video.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

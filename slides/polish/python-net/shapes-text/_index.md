@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące kształtów i manipulacji tekstem w programie PowerPoint dla Aspose.Slides Python
 
 Nasze samouczki dotyczące kształtów i tekstu zapewniają szczegółowe wskazówki dotyczące manipulowania elementami wizualnymi w prezentacjach PowerPoint za pomocą Pythona. Skorzystaj z tych praktycznych przewodników, aby dowiedzieć się, jak tworzyć, formatować i pozycjonować różne kształty, dodawać i stylizować tekst w kształtach, pracować z polami tekstowymi i wdrażać zaawansowane formatowanie tekstu. Te samouczki obejmują kompletne przykłady kodu Pythona dla typowych operacji na kształtach i tekście, pomagając w tworzeniu aplikacji, które mogą precyzyjnie kontrolować zawartość prezentacji aż do poszczególnych elementów wizualnych.
@@ -257,11 +252,3 @@ Dowiedz się, jak automatyzować ustawienia językowe dla tekstu w kształtach p
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

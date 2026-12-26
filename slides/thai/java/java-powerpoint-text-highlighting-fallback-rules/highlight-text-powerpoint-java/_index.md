@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เน้นข้อความใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -70,11 +64,3 @@ Aspose.Slides สำหรับ Java เป็น Java API ที่ช่ว�
 Aspose.Slides สำหรับ Java รองรับการบันทึกงานนำเสนอในรูปแบบต่างๆ รวมถึง PPTX, PPT, PDF และอื่นๆ อีกมากมาย
 ### Aspose.Slides สำหรับ Java สามารถใช้งานร่วมกับ Java SE Development Kit ได้หรือไม่
 ใช่ Aspose.Slides สำหรับ Java เข้ากันได้กับ Java SE Development Kit
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

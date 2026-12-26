@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET ile Elips Şeklini Kolayca Oluşturun
 
 ## giriiş
@@ -73,11 +67,3 @@ Ziyaret edin [belgeleme](https://reference.aspose.com/slides/net/) Kapsamlı kı
 Takip et [geçici lisans bağlantısı](https://purchase.aspose.com/temporary-license/) test amaçlı geçici lisans talebinde bulunmak.
 ### Yardıma mı ihtiyacınız var veya özel sorularınız mı var?
 Ziyaret edin [Aspose.Slides destek forumu](https://forum.aspose.com/c/slides/11) Topluluktan ve uzmanlardan yardım almak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointの表から行または列を削除する
 
 ## 導入
@@ -82,11 +76,3 @@ Aspose.Slides は、スライドの作成、テキストの書式設定など、
 はい、Aspose.Slides は、その強力な機能とパフォーマンスにより、PowerPoint タスクの自動化のためにエンタープライズ環境で広く使用されています。
 ### 購入前に Aspose.Slides を試すことはできますか?
 はい、Aspose.Slidesの無料トライアルは以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

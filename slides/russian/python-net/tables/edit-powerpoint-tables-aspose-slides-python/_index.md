@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить строку и столбец из таблицы PowerPoint с помощью Aspose.Slides в Python
 
 ## Введение
@@ -165,11 +160,3 @@ pres = slides.Presentation()
 - **Форум поддержки**: По вопросам посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11).
 
 Начните автоматизировать редактирование презентаций PowerPoint уже сегодня, используя Aspose.Slides для Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

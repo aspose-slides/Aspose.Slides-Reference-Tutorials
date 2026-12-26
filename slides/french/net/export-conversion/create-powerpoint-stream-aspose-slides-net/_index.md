@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer une présentation PowerPoint sous forme de flux avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -188,11 +183,3 @@ Explorez ces ressources pour plus d’informations et de soutien :
 - **Essai gratuit**: [Démarrer avec Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

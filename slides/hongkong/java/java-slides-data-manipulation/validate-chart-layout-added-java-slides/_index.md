@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 驗證 Java 投影片中新增的圖表佈局
-
 
 ## Aspose.Slides for Java 中圖表版面驗證簡介
 
@@ -105,12 +98,3 @@ finally
 ### 如果我想修改其他圖表屬性怎麼辦？
 
 您可以存取各種圖表屬性並根據您的要求進行自訂。探索 Aspose.Slides 文件以取得有關圖表操作的全面資訊。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

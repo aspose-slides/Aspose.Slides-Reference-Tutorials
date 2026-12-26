@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 压缩 PowerPoint 字体以减小文件大小
 
 ## 介绍
@@ -167,11 +162,3 @@ pres.save(outPath, SaveFormat.Pptx);
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 准备好在您自己的演示文稿中实施此解决方案了吗？深入研究 Aspose.Slides for Java，探索自动字体压缩的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

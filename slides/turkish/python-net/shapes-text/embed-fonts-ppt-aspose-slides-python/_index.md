@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Sunumlarına Yazı Tiplerini Gömün
 
 ## giriiş
@@ -146,11 +141,3 @@ C5: Font yerleştirme özelliği Aspose.Slides'a özeldir; ancak benzer ilkeler 
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklardan yararlanarak becerilerinizi geliştirebilir ve Aspose.Slides for Python'ı tüm potansiyeliyle kullanabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

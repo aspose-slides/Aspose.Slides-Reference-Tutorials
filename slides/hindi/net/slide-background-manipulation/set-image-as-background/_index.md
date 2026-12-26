@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके छवि को स्लाइड पृष्ठभूमि के रूप में सेट करना
-
 
 प्रेजेंटेशन डिज़ाइन और ऑटोमेशन की दुनिया में, Aspose.Slides for .NET एक शक्तिशाली और बहुमुखी उपकरण है जो डेवलपर्स को PowerPoint प्रेजेंटेशन को आसानी से मैनिपुलेट करने की अनुमति देता है। चाहे आप कस्टमाइज़्ड रिपोर्ट बना रहे हों, शानदार प्रेजेंटेशन बना रहे हों या स्लाइड जेनरेशन को ऑटोमेट कर रहे हों, Aspose.Slides for .NET एक मूल्यवान संपत्ति है। इस चरण-दर-चरण गाइड में, हम आपको दिखाएंगे कि इस उल्लेखनीय लाइब्रेरी का उपयोग करके स्लाइड बैकग्राउंड के रूप में छवि कैसे सेट करें।
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET मुख्य रूप से Windows वाताव�
 ### 5. क्या Aspose.Slides for .NET परीक्षण संस्करण प्रदान करता है?
 
 हां, आप वेबसाइट से .NET के लिए Aspose.Slides का निःशुल्क परीक्षण प्राप्त कर सकते हैं [इस लिंक](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

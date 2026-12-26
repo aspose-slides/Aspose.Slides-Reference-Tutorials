@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงงานนำเสนอเป็น HTML พร้อมรักษาแบบอักษรดั้งเดิมใน Java Slides
-
 
 ## บทนำสู่การแปลงงานนำเสนอเป็น HTML พร้อมการรักษาแบบอักษรดั้งเดิมในสไลด์ Java
 
@@ -119,11 +112,3 @@ finally
 ### ฉันจะปรับแต่งเอาท์พุต HTML เพิ่มเติมได้อย่างไร
 
 คุณสามารถสำรวจได้ `HtmlOptions` คลาสเพื่อปรับแต่งด้านต่างๆ ของผลลัพธ์ HTML เช่น ขนาดสไลด์ คุณภาพของรูปภาพ และอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

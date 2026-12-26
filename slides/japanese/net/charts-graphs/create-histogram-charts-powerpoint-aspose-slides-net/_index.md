@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でヒストグラム チャートを作成する
 ## 導入
 プレゼンテーションでは、データの視覚的な表現が不可欠です。ヒストグラムは頻度分布を表示するのに最適なツールです。PowerPointでこれらのグラフを手動で作成すると、時間がかかります。このチュートリアルでは、 **Aspose.Slides .NET 版**PowerPointプレゼンテーションでヒストグラムグラフを自動作成する強力なライブラリ、Aspose.Slides。Aspose.Slidesをワークフローに統合することで、時間を節約し、プレゼンテーションの質を向上させることができます。
@@ -129,11 +124,3 @@ Asposeは無料トライアル、評価用の一時ライセンス、商用利�
 - **無料トライアル**無料トライアルから始めましょう [リリースページ](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**この方法で延長評価用の一時ライセンスを取得する [リンク](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**他の開発者と交流する [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

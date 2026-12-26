@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dữ liệu hiệu quả của Light Rig trong PowerPoint
 
 ## Giới thiệu
@@ -74,11 +68,3 @@ Bạn có thể xin giấy phép tạm thời từ [đây](https://purchase.aspo
 Tài liệu có sẵn tại [liên kết này](https://reference.aspose.com/slides/java/).
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Slides?
 Bạn có thể nhận được hỗ trợ từ diễn đàn hỗ trợ Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

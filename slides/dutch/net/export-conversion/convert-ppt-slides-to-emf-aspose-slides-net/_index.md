@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PowerPoint-dia's naar EMF met Aspose.Slides voor .NET
 ## Invoering
 Wilt u PowerPoint-dia's naadloos converteren naar een veelzijdig formaat zoals Enhanced Metafile (EMF) voor afdrukken in hoge kwaliteit of insluiting in applicaties? Deze tutorial begeleidt u bij het gebruik ervan. **Aspose.Slides voor .NET** om de eerste dia van uw presentatie om te zetten in een EMF-bestand.
@@ -132,11 +127,3 @@ Overweeg om de meer geavanceerde functies van Aspose.Slides te verkennen, zoals 
 - **Aankoop**: Koop een commerciële licentie bij [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met een proefperiode van 30 dagen bij [Gratis proefperiode](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan bij [Aspose-licenties](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

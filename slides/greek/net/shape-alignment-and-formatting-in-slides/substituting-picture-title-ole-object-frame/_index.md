@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός ενσωμάτωσης αντικειμένων OLE με Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ oof.SubstitutePictureTitle = "Caption example";
 Βεβαίως. Έχετε πλήρη προγραμματιστικό έλεγχο των αντικειμένων OLE, επιτρέποντάς σας να τροποποιήσετε τις ιδιότητες και την εμφάνισή τους όπως απαιτείται.
 ### Υπάρχουν περιορισμοί στο μέγεθος των ενσωματωμένων αντικειμένων OLE;
 Ενώ υπάρχουν περιορισμοί μεγέθους, είναι γενικά γενναιόδωροι. Συνιστάται να κάνετε δοκιμές με τη συγκεκριμένη περίπτωση χρήσης σας για να διασφαλίσετε τη βέλτιστη απόδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ phân tán trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ phân tán trong Aspose.Slides cho Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Bạn có thể thoải mái khám phá thêm nhiều tùy chọn tùy chỉnh khác trong tài liệu Aspose.Slides for Java.
 
 Nhớ thay thế `"Your Document Directory"` với đường dẫn thực tế mà bạn muốn lưu bản trình bày.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

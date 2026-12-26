@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 將 PowerPoint 轉換為 HTML：有或沒有嵌入圖片
 
 ## 介紹
@@ -190,11 +185,3 @@ A1：是的，Aspose.Slides for Python 支援使用各種選項將 PPTX 檔案�
 
 **問題 2：轉換時如何有效處理大型簡報？**
 A2：轉換前優化影像並儘可能使用批次處理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

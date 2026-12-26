@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie Aspose.Slides Python: Erstellen Sie externe Arbeitsmappendiagramme in PowerPoint
 
 ## Einführung
@@ -186,11 +181,3 @@ Möchten Sie diese Lösung selbst ausprobieren? Tauchen Sie ein in den Code und 
 
 5. **Wie erhalte ich eine temporäre Lizenz für den Zugriff auf alle Funktionen?**
    - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern, was zusätzliche Zeit zur Bewertung der Produktfunktionen bietet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

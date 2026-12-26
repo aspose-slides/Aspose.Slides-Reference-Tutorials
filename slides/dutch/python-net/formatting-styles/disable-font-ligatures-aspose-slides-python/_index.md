@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u lettertypeligaturen in PPTX-exporten kunt uitschakelen met Aspose.Slides voor Python
 
 ## Invoering
@@ -164,11 +159,3 @@ Klaar om uw presentaties naar een hoger niveau te tillen? Implementeer deze oplo
 - [Ontvang een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - [Toegang tot ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

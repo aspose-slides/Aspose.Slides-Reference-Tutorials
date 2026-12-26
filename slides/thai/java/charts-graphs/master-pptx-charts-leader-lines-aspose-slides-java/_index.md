@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างแผนภูมิ PPTX และเส้นผู้นำด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -201,11 +196,3 @@ Aspose.Slides สำหรับ Java ช่วยให้คุณสามา
 - **เอกสารประกอบ:** [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด:** [ข่าวล่าสุด](https://releases.aspose.com/slides/java/)
 - **ซื้อ:** [ซื้อเลย](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

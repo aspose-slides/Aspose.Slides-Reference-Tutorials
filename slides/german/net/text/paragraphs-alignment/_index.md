@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zentrieren von Text in PowerPoint-Folien mit Aspose.Slides für .NET
 
 Dieses Tutorial zeigt, wie Sie Text in PowerPoint-Präsentationsfolien mit Aspose.Slides für .NET programmgesteuert zentrieren. Das Beispiel zeigt, wie Sie eine vorhandene Präsentation laden, auf Textrahmen innerhalb von Formen zugreifen, Textinhalte ändern und Absätze zentrieren. Dies ist nützlich, um einheitlich formatierte Präsentationen zu erstellen oder die Textausrichtung über mehrere Folien hinweg zu automatisieren.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 
 1. Installieren Sie über den NuGet-Paketmanager:
@@ -48,11 +37,3 @@ Dieses Tutorial zeigt, wie Sie Text in PowerPoint-Präsentationsfolien mit Aspos
 
 - [Aspose.Slides für .NET-Dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

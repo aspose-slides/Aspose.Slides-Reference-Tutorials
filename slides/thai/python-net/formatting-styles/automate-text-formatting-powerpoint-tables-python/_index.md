@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดรูปแบบข้อความตาราง PowerPoint แบบอัตโนมัติโดยใช้ Python และ Aspose.Slides
 ## การแนะนำ
 คุณเบื่อกับการปรับรูปแบบข้อความภายในตารางในงานนำเสนอ PowerPoint ด้วยตนเองหรือไม่ ไม่ว่าจะเป็นการเปลี่ยนขนาดฟอนต์ การจัดตำแหน่งข้อความ หรือการตั้งค่าการจัดตำแหน่งแนวตั้ง การทำสิ่งเหล่านี้ด้วยตนเองอาจใช้เวลานานและมีแนวโน้มเกิดข้อผิดพลาดได้ ในบทช่วยสอนนี้ เราจะมาสำรวจวิธีการปรับรูปแบบข้อความภายในคอลัมน์เฉพาะของตารางโดยอัตโนมัติโดยใช้ Aspose.Slides สำหรับ Python ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนของงานเหล่านี้ด้วยความแม่นยำ
@@ -133,11 +128,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
    - Aspose.Slides ได้รับการออกแบบมาสำหรับการนำเสนอ PowerPoint โปรดพิจารณาใช้ Aspose.Cells สำหรับงานที่เกี่ยวข้องกับ Excel
 4. **ฉันจะจัดการตารางขนาดใหญ่อย่างมีประสิทธิภาพด้วย Aspose.Slides ได้อย่างไร**
    - ประมวลผลข้อมูลเป็นกลุ่มและเพิ่มประสิทธิภาพการใช้ทรัพยากรโดยการปิดวัตถุทันที
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

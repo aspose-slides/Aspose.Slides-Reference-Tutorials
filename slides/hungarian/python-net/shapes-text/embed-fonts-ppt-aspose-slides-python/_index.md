@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípusok beágyazása PowerPoint prezentációkba az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -146,11 +141,3 @@ V5: A betűtípus-beágyazási funkció az Aspose.Slides sajátossága; azonban 
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezen források felhasználásával fejlesztheted a készségeidet, és teljes mértékben kihasználhatod az Aspose.Slides for Python lehetőségeit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

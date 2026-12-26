@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός: Υλοποίηση ελέγχων προστασίας εγγραφής παρουσίασης χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -171,12 +166,3 @@ if (presentationInfo.isPasswordProtected()) {
    Μπορείτε να το προσθέσετε ως εξάρτηση Maven ή Gradle ή να κατεβάσετε τα αρχεία JAR απευθείας από τη σελίδα εκδόσεών τους.
 3. **Μπορώ να ελέγξω την προστασία με κωδικό πρόσβασης στις ενέργειες ανοίγματος και αποθήκευσης ξεχωριστά;**  
    Ναι, χρήση `IPresentationInfo` για ανοιχτούς κωδικούς πρόσβασης και `IProtectionManager` για τη διαχείριση της προστασίας εγγραφής που σχετίζεται με την αποθήκευση.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

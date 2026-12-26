@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export tvarů z prezentace do formátu SVG
-
 
 dnešním digitálním světě hrají prezentace klíčovou roli v efektivním sdělování informací. Někdy však potřebujeme exportovat určité tvary z našich prezentací do různých formátů pro různé účely. Jedním z takových formátů je SVG (Scalable Vector Graphics), známý pro svou škálovatelnost a přizpůsobivost. V tomto tutoriálu vás provedeme procesem exportu tvarů do formátu SVG z prezentace pomocí Aspose.Slides pro .NET.
 
@@ -91,11 +84,3 @@ Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/) pro podpo
 Nyní, když jste se naučili, jak exportovat tvary do formátu SVG, můžete vylepšit své prezentace a učinit je všestrannějšími pro různé účely. Hodně štěstí s programováním!
 
 Pro více informací a pokročilé funkce se podívejte na [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

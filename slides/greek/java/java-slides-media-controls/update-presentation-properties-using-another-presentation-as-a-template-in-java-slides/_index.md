@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση ιδιοτήτων παρουσίασης χρησιμοποιώντας μια άλλη παρουσίαση ως πρότυπο σε διαφάνειες Java
-
 
 ## Εισαγωγή στην ενημέρωση ιδιοτήτων παρουσίασης χρησιμοποιώντας μια άλλη παρουσίαση ως πρότυπο σε διαφάνειες Java
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### Υπάρχει κάποιος περιορισμός στον τύπο των παρουσιάσεων που μπορούν να ενημερωθούν;
 
 Όχι, μπορείτε να ενημερώσετε τις ιδιότητες για παρουσιάσεις σε διάφορες μορφές, όπως PPTX, ODP και PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man exporterar PowerPoint-bilder till SVG med hjälp av Python
 ## Introduktion
 Vill du konvertera PowerPoint-bilder till SVG-filer av hög kvalitet programmatiskt? Oavsett om du är en utvecklare som bygger automatiserade rapporteringsverktyg eller behöver skalbar vektorgrafik för presentationer, är Aspose.Slides för Python din ideala lösning. Den här omfattande guiden visar dig hur du exporterar presentationsbilder till SVG med hjälp av Aspose.Slides, ett kraftfullt bibliotek för hantering av PowerPoint-filer i Python.
@@ -130,11 +125,3 @@ Redo att utveckla dina kunskaper ytterligare? Fördjupa dig i ytterligare dokume
 - [Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PPTX a HTML con multimedia usando Aspose.Slides para .NET
 
 ## Introducción
@@ -170,11 +165,3 @@ Ahora domina la conversión de presentaciones de PowerPoint al formato HTML, con
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Feliz conversión y siéntete libre de explorar las amplias capacidades de Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

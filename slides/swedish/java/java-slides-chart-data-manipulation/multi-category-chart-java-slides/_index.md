@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flerkategoridiagram i Java Slides
-
 
 ## Introduktion till flerkategoridiagram i Java Slides med Aspose.Slides
 
@@ -165,11 +158,3 @@ För att ändra diagramtypen, ersätt `ChartType.ClusteredColumn` med önskad di
 ### Hur kan jag lägga till en titel i diagrammet?
 
 Du kan lägga till en titel i diagrammet med hjälp av `ch.getChartTitle().getTextFrame().setText("Chart Title");` metod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

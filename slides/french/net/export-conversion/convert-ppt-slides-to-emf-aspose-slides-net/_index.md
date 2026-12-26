@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des diapositives PowerPoint en EMF avec Aspose.Slides pour .NET
 ## Introduction
 Vous souhaitez convertir facilement des diapositives PowerPoint dans un format polyvalent comme le métafichier amélioré (EMF) pour une impression haute qualité ou une intégration dans des applications ? Ce tutoriel vous guidera dans son utilisation. **Aspose.Slides pour .NET** pour transformer la première diapositive de votre présentation en fichier EMF.
@@ -132,11 +127,3 @@ Explorez les fonctionnalités plus avancées d'Aspose.Slides, comme l'animation 
 - **Achat**: Achetez une licence commerciale chez [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Commencez par un essai de 30 jours sur [Essai gratuit](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**:Demander une licence temporaire à [Licences Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

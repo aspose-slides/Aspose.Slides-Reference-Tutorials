@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إطارات كائنات OLE إلى العرض التقديمي باستخدام Aspose.Slides
 
 ## مقدمة
@@ -92,11 +86,3 @@ pres.Save(dataDir + "OleEmbed_out.pptx", SaveFormat.Pptx);
 ج: بالتأكيد، يمكنك ضبط الحجم والموضع والخصائص الأخرى لإطار كائن OLE وفقًا لتفضيلاتك.
 ### س: أين يمكنني طلب المساعدة إذا واجهت تحديات أثناء التنفيذ؟
 أ: قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على الدعم والتوجيه المجتمعي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere colonne nelle cornici di testo utilizzando Aspose.Slides per Java: una guida passo passo
 
 Nel dinamico mondo delle presentazioni, migliorare l'efficienza e la personalizzazione è fondamentale. Modificare il layout del testo in PowerPoint può migliorare significativamente l'efficacia della presentazione. Questa guida ti guiderà nell'utilizzo. **Aspose.Slides per Java** per aggiungere colonne a una cornice di testo all'interno di una diapositiva di una presentazione, garantendo al contempo una corretta gestione delle risorse mediante l'eliminazione dell'oggetto presentazione.
@@ -176,11 +171,3 @@ Pronti a implementare? Immergetevi, sperimentate e scoprite come un layout di te
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/slides/11)
 
 Grazie a questa guida sarai pronto a migliorare le tue presentazioni PowerPoint utilizzando Aspose.Slides per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

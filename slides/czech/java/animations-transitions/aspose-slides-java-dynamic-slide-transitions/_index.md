@@ -80,10 +80,6 @@ url: /cs/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit přechodové efekty v Javě s Aspose.Slides
 
 ## Úvod
@@ -304,11 +300,3 @@ Nyní víte, jak **přidat Maven závislost Aspose Slides**, **vytvářet přech
 - [java powerpoint knihovna: přechody snímků s Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Pokročilé animace snímků Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Jak nastavit přechody v PowerPoint snímcích pomocí Aspose.Slides pro Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

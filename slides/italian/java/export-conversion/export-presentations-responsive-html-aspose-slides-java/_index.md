@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Esportare presentazioni PowerPoint in HTML reattivo utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -176,11 +171,3 @@ Per migliorare ulteriormente l'implementazione, esplora le opzioni di personaliz
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con questa guida completa, sei pronto per iniziare a esportare le tue presentazioni in formati HTML responsive. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la mise à l'échelle des graphiques à bulles dans Aspose.Slides pour .NET
 
 ## Introduction
@@ -163,11 +158,3 @@ Pour plus de lectures et de ressources :
 - **Acheter une licence :** [Acheter maintenant](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** [Commencer](https://releases.aspose.com/slides/net/) & [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

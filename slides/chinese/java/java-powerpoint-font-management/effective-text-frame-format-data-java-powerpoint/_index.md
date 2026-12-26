@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中的有效文本框架格式数据
 
 ## 介绍
@@ -80,11 +74,3 @@ System.out.println("   Bottom: " + effectiveTextFrameFormat.getMarginBottom());
 是的，您可以使用 Aspose.Slides for Java 将动画应用于 PowerPoint 演示文稿中的文本框和其他元素。
 ### Aspose.Slides for Java 是否提供技术支持？
 是的，Aspose.Slides for Java 的技术支持可以通过 [论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

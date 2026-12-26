@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile .NET Grafiklerinde Otomatik Seri Doldurma Rengini Ustalaştırma
 
 ## giriiş
@@ -108,11 +103,3 @@ Sunuyu yeni grafik yapılandırmasıyla kaydedin:
 ```csharp
 // PPTX formatında kaydet\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

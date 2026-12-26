@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μεγέθυνσης ενότητας στο PowerPoint
-
 
 ## Εισαγωγή
 Σε αυτό το σεμινάριο, θα εμβαθύνουμε στη δημιουργία ζουμ ενοτήτων σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Τα ζουμ ενοτήτων είναι μια ισχυρή λειτουργία που σας επιτρέπει να πλοηγείστε απρόσκοπτα σε διαφορετικές ενότητες της παρουσίασής σας, βελτιώνοντας τόσο την οργάνωση όσο και τη συνολική εμπειρία χρήστη. Διαχωρίζοντας τις σύνθετες παρουσιάσεις σε εύπεπτες ενότητες, μπορείτε να μεταφέρετε αποτελεσματικά το μήνυμά σας και να εμπλέξετε το κοινό σας.
@@ -80,11 +73,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 Ναι, μπορείτε να προσθέσετε ζουμ ενοτήτων σε υπάρχουσες παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Java ακολουθώντας παρόμοια βήματα που περιγράφονται σε αυτό το σεμινάριο.
 ### Πού μπορώ να βρω επιπλέον υποστήριξη ή βοήθεια με το Aspose.Slides για Java;
 Για επιπλέον υποστήριξη ή βοήθεια, μπορείτε να επισκεφθείτε το φόρουμ Aspose.Slides για Java [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

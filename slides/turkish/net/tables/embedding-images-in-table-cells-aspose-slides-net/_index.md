@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Tablo Hücrelerine Görüntüler Nasıl Gömülür
 
 ## giriiş
@@ -192,11 +187,3 @@ C: Aspose.Slides güçlü bir uygulama olsa da, yüksek çözünürlüklü görs
 - **Ücretsiz Deneme**: [Aspose Slides'ın Ücretsiz Deneme Sürümünü Alın](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Herhangi bir soru veya sorun için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

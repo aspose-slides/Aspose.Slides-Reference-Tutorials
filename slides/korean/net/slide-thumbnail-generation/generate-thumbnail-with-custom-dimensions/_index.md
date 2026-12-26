@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 치수로 슬라이드에 썸네일 생성
-
 
 PowerPoint 프레젠테이션의 사용자 지정 썸네일 이미지를 만드는 것은 대화형 애플리케이션 구축, 사용자 경험 향상, 다양한 플랫폼에 맞춰 콘텐츠 최적화 등 어떤 작업이든 매우 유용한 자산이 될 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET 라이브러리를 사용하여 PowerPoint 프레젠테이션에서 사용자 지정 썸네일 이미지를 생성하는 과정을 안내합니다. 이 강력한 라이브러리를 사용하면 .NET 애플리케이션에서 PowerPoint 파일을 프로그래밍 방식으로 조작, 변환 및 향상시킬 수 있습니다.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET은 상용 라이브러리입니다. 가격 및 라이선�
 
 ### Aspose.Slides for .NET에 대한 기술 지원을 받을 수 있나요?
 네, 기술 지원 및 커뮤니티 포럼에 접속할 수 있습니다. [여기](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

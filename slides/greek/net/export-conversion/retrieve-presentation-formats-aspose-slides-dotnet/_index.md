@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε μορφές αρχείων παρουσίασης χρησιμοποιώντας το Aspose.Slides για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -183,11 +178,3 @@ switch (info.LoadFormat)
 - **Υποστήριξη**: [Φόρουμ Aspose - Διαφάνειες](https://forum.aspose.com/c/slides/11) 
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides και ξεκλειδώστε τις δυνατότητες της αυτοματοποιημένης διαχείρισης παρουσιάσεων στο .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

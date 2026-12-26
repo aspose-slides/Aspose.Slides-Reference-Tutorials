@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie efektów przewijania animacji w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 W świecie prezentacji angażowanie odbiorców jest kluczowe. Urzekające animacje mogą przekształcić nudny slajd w immersyjne doświadczenie. Jednak po zakończeniu animacji często znika ona, nie pozostawiając po sobie śladu. Dzięki Aspose.Slides dla .NET możesz ulepszyć swoje animacje, umożliwiając ich przewijanie, dzięki czemu odbiorcy mogą bezproblemowo przeglądać dynamiczną zawartość. Ten samouczek przeprowadzi Cię przez zarządzanie efektem przewijania animacji za pomocą Aspose.Slides dla .NET.
@@ -181,11 +176,3 @@ O5: Tak, Aspose.Slides obsługuje szeroką gamę funkcji programu PowerPoint, w 
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Wypróbuj te rozwiązania w swoim kolejnym projekcie prezentacji, a zobaczysz, jak Twoi odbiorcy angażują się w treść jak nigdy dotąd!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

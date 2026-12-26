@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok forgatása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -166,11 +161,3 @@ A5: Beállítás `shape.rotation` a kívánt fokértékre, ügyelve arra, hogy a
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Merülj el ezekben az anyagokban, hogy elmélyítsd a megértésedet és bővítsd a Pythonhoz készült Aspose.Slides használatát!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

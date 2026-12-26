@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 從 PowerPoint 中刪除超鏈接
 ## 介紹
 瀏覽雜亂的 PowerPoint 簡報可能會令人沮喪，尤其是當需要刪除不必要的超連結時。本教學將指導您使用「Aspose.Slides for Python」有效地從簡報中刪除所有超連結。
@@ -105,11 +100,3 @@ A5： [Aspose 社群論壇](https://forum.aspose.com/c/slides/11) 是向其他�
 - **免費試用**：透過存取試用版 [Aspose 的免費試用鏈接](https://releases.aspose.com/slides/python-net/)
 - **臨時執照**申請 [Aspose 臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 - **支援**：透過 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

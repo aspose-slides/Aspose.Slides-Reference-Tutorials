@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menampilkan Emoji di PowerPoint
 
 ## Perkenalan
@@ -60,11 +54,3 @@ Ya, Anda dapat menyesuaikan ukuran, posisi, dan properti lain dari emoji yang di
 Ya, Aspose.Slides untuk Java kompatibel dengan semua versi PowerPoint, memastikan rendering emoji yang lancar di berbagai platform.
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides untuk Java?
 Ya, Anda dapat mengunduh versi uji coba gratis Aspose.Slides untuk Java dari [situs web](https://releases.aspose.com/) untuk menjelajahi fitur-fiturnya sebelum membeli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bild från SVG-objekt i Java Slides
-
 
 ## Introduktion till att lägga till bild från SVG-objekt i Java Slides
 
@@ -128,11 +121,3 @@ Aspose.Slides för Java kan hantera en mängd olika SVG-bilder. Mycket stora ell
 ### Kan jag anpassa utseendet på SVG-bilden, till exempel färger eller stilar, efter att jag har lagt till den i bilden?
 
 Ja, du kan anpassa utseendet på SVG-bilden med hjälp av Aspose.Slides för Javas omfattande API. Du kan ändra färger, tillämpa stilar och göra andra justeringar efter behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

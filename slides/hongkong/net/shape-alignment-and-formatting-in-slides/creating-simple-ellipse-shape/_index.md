@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 輕鬆建立橢圓形
 
 ## 介紹
@@ -73,11 +67,3 @@ pres.Save(dataDir + "EllipseShp1_out.pptx", SaveFormat.Pptx);
 關注 [臨時許可證連結](https://purchase.aspose.com/temporary-license/) 申請臨時許可證以用於測試目的。
 ### 需要幫助或有具體問題嗎？
 訪問 [Aspose.Slides 支援論壇](https://forum.aspose.com/c/slides/11) 獲得社區和專家的幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

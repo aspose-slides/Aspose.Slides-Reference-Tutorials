@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Serienbriefe in Präsentationen ausführen
 
 ## Einführung
@@ -158,11 +152,3 @@ Für Unterstützung und Hilfe besuchen Sie bitte die [Aspose.Slides-Forum](https
 Sicher! Sie können eine kostenlose Testversion von Aspose.Slides für .NET nutzen von [Hier](https://releases.aspose.com/).
 ## Abschluss
 In diesem Tutorial haben wir die spannenden Möglichkeiten von Aspose.Slides für .NET zur Serienbrieferstellung in Präsentationen erkundet. Mit der Schritt-für-Schritt-Anleitung erstellen Sie mühelos dynamische und personalisierte Präsentationen. Verbessern Sie Ihre .NET-Entwicklungserfahrung mit Aspose.Slides für eine nahtlose Präsentationserstellung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

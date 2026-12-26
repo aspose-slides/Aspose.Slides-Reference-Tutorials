@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Emojikkal dúsított PowerPoint prezentációk konvertálása PDF-be az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -147,11 +142,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben még ma
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat részletesebb információkért és támogatásért. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

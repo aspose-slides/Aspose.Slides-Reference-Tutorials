@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-animatie en vormmanipulatie
-
 
 ## Invoering
 
@@ -98,11 +91,3 @@ Leer hoe je duotooneffecten toepast op afbeeldingen in PowerPoint met Aspose.Sli
 Leer hoe je videoframes in PowerPoint kunt insluiten met Aspose.Slides voor Java met deze stapsgewijze tutorial. Verbeter je presentaties eenvoudig.
 ### [Ingesloten bestandsgegevens uit een OLE-object in PowerPoint extraheren](./extract-embedded-file-data-ole-object-powerpoint/)
 Leer hoe u ingesloten bestandsgegevens uit PowerPoint-presentaties kunt extraheren met Aspose.Slides voor Java, waarmee u de mogelijkheden voor documentbeheer kunt verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

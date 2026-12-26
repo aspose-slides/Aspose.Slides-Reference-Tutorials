@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace barev řad grafů v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -191,11 +186,3 @@ Dále zvažte prozkoumání pokročilejších funkcí Aspose.Slides nebo jeho in
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste nyní vybaveni k vytváření barevných a profesionálních grafů v prezentacích v PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

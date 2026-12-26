@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw format wypełnienia punktora w SmartArt za pomocą Java
 
 ## Wstęp
@@ -79,11 +73,3 @@ Dzięki Aspose.Slides możesz dostosować każdy aspekt kształtów SmartArt, w 
 Tak, możesz zapoznać się z funkcjami Aspose.Slides dzięki bezpłatnej wersji próbnej. Wystarczy pobrać ją ze strony [strona internetowa](https://releases.aspose.com/slides/java/) i zacznij odkrywać.
 ### Gdzie mogę znaleźć pomoc techniczną dotyczącą Aspose.Slides dla Java?
 W razie pytań lub potrzeby pomocy możesz odwiedzić forum Aspose.Slides pod adresem [ten link](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使ってPowerPointのヘッダーとフッターを管理する
 
 ## 導入
@@ -181,11 +176,3 @@ A5: Python スクリプトを使用してプログラムでプレゼンテーシ
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
 
 このガイドに従うことで、Aspose.Slides for Python を使用してプレゼンテーション要素を効率的に管理し、プロフェッショナルなスライドを簡単に作成できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

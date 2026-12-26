@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatbélyegképek létrehozása az Aspose.Slides for Python segítségével
 
 ## Hogyan készítsünk alakzatbélyegképet az Aspose.Slides for Python használatával?
@@ -163,11 +158,3 @@ Készen állsz saját alakzatbélyegképek létrehozására? Próbáld ki ezt a 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje útját még ma az Aspose.Slides Pythonhoz készült verziójával, és fedezze fel a PowerPoint-prezentációk kezelésének új hatékonyságnövelő lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

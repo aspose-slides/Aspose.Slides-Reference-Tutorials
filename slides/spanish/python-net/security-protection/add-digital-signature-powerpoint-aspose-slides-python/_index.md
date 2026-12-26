@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir una firma digital a presentaciones de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -175,11 +170,3 @@ Los próximos pasos podrían incluir explorar más funciones de Aspose.Slides, c
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementar firmas digitales con Aspose.Slides para Python es una forma sencilla de mejorar la seguridad e integridad de sus presentaciones de PowerPoint. ¡Explore, integre y proteja sus documentos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

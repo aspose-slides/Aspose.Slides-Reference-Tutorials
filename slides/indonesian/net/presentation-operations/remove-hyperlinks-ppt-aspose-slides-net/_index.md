@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Hyperlink dari Presentasi PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Siap untuk mencobanya? Terapkan solusinya dalam proyek Anda dan lihat berapa ban
 - **Uji Coba Gratis:** Mulailah dengan uji coba gratis yang tersedia di [Halaman Unduhan](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** Dapatkan lisensi sementara dari [Lisensi Aspose](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** Ajukan pertanyaan dan dapatkan dukungan di [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

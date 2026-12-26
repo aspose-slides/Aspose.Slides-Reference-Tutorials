@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET で特定のチャート系列データポイントをクリアする
-
 
 Aspose.Slides for .NETは、PowerPointプレゼンテーションをプログラムで操作できる強力なライブラリです。このチュートリアルでは、Aspose.Slides for .NETを使用して、PowerPointプレゼンテーション内の特定のグラフ系列データポイントをクリアする手順を説明します。このチュートリアルを完了すると、グラフのデータポイントを簡単に操作できるようになります。
 
@@ -103,11 +96,3 @@ Aspose.Slides は主に .NET 言語向けに設計されていますが、Java �
 
 ### Aspose.Slides for .NET のコミュニティまたは開発者コミュニティはありますか?
 はい、Aspose コミュニティのフォーラムに参加して、ディスカッションや質問を行ったり、経験を共有したりすることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

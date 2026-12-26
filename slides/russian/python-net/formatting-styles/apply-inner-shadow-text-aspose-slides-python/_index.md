@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как применить эффект внутренней тени к тексту в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -143,11 +138,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_apply_inner_shadow_out.pptx")
 - **Бесплатная пробная версия**: Попробуйте бесплатную пробную версию, загрузив ее с сайта [Релизы Aspose](https://releases.aspose.com/slides/python-net/)
 
 Теперь, когда вы вооружены этими знаниями, приступайте к экспериментам с Aspose.Slides для Python, чтобы создавать потрясающие презентации PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

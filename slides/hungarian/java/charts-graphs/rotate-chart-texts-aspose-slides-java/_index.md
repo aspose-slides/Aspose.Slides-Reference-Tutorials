@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramszövegek elforgatása Java-ban az Aspose.Slides segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -172,11 +167,3 @@ A5: Ártalmatlanítás `Presentation` objektumokat megfelelően kezel, és kiseb
 - **Támogatás**: [Aspose fórum diákhoz](https://forum.aspose.com/c/slides/11)
 
 Készen állsz, hogy átalakítsd a prezentációidat? Merülj el az Aspose.Slides világában, és fedezd fel az adatvizualizáció új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

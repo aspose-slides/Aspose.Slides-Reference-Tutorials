@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Slide ke PDF dengan Catatan
-
 
 # Tulis Panduan Tutorial Langkah demi Langkah tentang Mengonversi Slide ke PDF dengan Catatan menggunakan Aspose.Slides untuk .NET
 
@@ -106,11 +99,3 @@ Anda dapat menemukan dukungan dan diskusi komunitas di [https://forum.aspose.com
 Ya, Anda dapat membeli lisensi sementara di [https://purchase.aspose.com/lisensi-sementara/](https://purchase.aspose.com/temporary-license/).
 
 Kesimpulannya, dengan menggunakan Aspose.Slides for .NET, Anda dapat dengan mudah mengonversi slide PowerPoint ke format PDF dengan catatan yang utuh. Ini adalah alat yang berharga bagi para profesional yang perlu berbagi presentasi dengan kolega dan klien sambil memastikan bahwa konteks penting tidak hilang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

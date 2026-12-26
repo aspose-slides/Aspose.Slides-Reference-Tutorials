@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációkészítés mesterfokon Java nyelven: Aspose.Slides oktatóanyag diák hozzáadásához és testreszabásához
 
 professzionális prezentációk készítése kihívást jelenthet, de a megfelelő eszközökkel, mint például az Aspose.Slides Java-hoz, zökkenőmentessé válik. Ez az útmutató bemutatja a diák hozzáadását, a hátterek testreszabását, a szövegdobozok beszúrását, a nagyítási keretek alkalmazását és a munka hatékony mentését.
@@ -235,11 +230,3 @@ Az Aspose.Slides Java-ban sokoldalú, és különféle forgatókönyvekben haszn
 
 ## Következtetés
 Az útmutató követésével hatékonyan használhatod az Aspose.Slides for Java programot a prezentációk készítésének egyszerűsítésére. Akár diákat adsz hozzá, akár az elrendezéseket testreszabod, akár nagyobb rendszerekbe integrálod őket, ezek a technikák növelik a termelékenységet és professzionális eredményeket biztosítanak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

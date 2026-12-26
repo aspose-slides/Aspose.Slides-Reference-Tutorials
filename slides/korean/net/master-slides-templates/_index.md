@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET용 PowerPoint 마스터 슬라이드 및 템플릿 튜토리얼
 
 마스터 슬라이드 및 템플릿 튜토리얼은 .NET에서 Aspose.Slides를 사용하여 일관된 프레젠테이션 디자인을 만드는 방법에 대한 심층적인 가이드를 제공합니다. 이 단계별 가이드는 슬라이드 마스터를 생성 및 수정하고, 사용자 지정 레이아웃을 구현하고, 재사용 가능한 템플릿을 디자인하고, 프레젠테이션 전체에서 서식 일관성을 유지하는 방법을 보여줍니다. 각 튜토리얼에는 템플릿 기반 프레젠테이션 생성을 위한 자세한 C# 코드 예제가 포함되어 있어 일관된 브랜딩과 레이아웃을 갖춘 전문적으로 디자인된 슬라이드를 제작하는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -68,11 +63,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션의 슬라이드 레이
 - [Net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

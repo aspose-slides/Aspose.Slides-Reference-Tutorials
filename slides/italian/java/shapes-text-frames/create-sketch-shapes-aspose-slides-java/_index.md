@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare stili di schizzo in PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -200,11 +195,3 @@ Congratulazioni! Hai imparato a creare forme in stile schizzo in PowerPoint util
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Scaricamento**: Ottieni l'ultima versione da [Rilasci di Aspose](https://releases.aspose.com/slides/java/).
 - **Acquistare**: Acquista una licenza per uso commerciale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

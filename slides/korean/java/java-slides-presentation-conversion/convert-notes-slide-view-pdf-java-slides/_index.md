@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 Notes 슬라이드 뷰를 PDF로 변환
-
 
 ## Java Slides에서 Notes 슬라이드 뷰를 PDF로 변환하는 방법 소개
 
@@ -114,11 +107,3 @@ Aspose.Slides for Java는 다음 웹사이트에서 다운로드할 수 있습�
 ### 더 많은 문서와 예제는 어디에서 찾을 수 있나요?
 
 Aspose.Slides for Java에 대한 포괄적인 설명서와 예제는 다음에서 찾을 수 있습니다. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

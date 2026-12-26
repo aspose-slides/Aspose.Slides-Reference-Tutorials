@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides .NET 中自訂表格單元格文字格式以增強示範效果
 
 在當今快節奏的數位世界中，創建具有視覺吸引力和資訊量的簡報至關重要。無論您是在準備商業推廣還是教育研討會，內容的格式都會極大地影響其有效性。本教學將指導您使用 Aspose.Slides for .NET（一種簡化簡報建立和操作的強大工具）自訂表格單元格文字格式。
@@ -224,11 +219,3 @@ Presentation presentation = new Presentation();
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 採取下一步行動並開始嘗試使用 Aspose.Slides .NET 來創建吸引觀眾的精彩簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση όλων των διαφανειών μέσα σε μια παρουσίαση
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -147,11 +140,3 @@ Install-Package Aspose.Slides
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Slides για .NET;
 
 Για πιο λεπτομερείς πληροφορίες, αναφορές API και παραδείγματα κώδικα, μπορείτε να επισκεφθείτε την ιστοσελίδα [Aspose.Slides για τεκμηρίωση .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

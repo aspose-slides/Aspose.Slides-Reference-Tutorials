@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Biểu đồ PowerPoint tùy chỉnh trong .NET bằng Aspose.Slides
 
 ## Giới thiệu
@@ -226,11 +221,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách cải thiện
 
 5. **Có những tùy chọn cấp phép nào để sử dụng Aspose.Slides trong dự án thương mại?**
    - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời và mua giấy phép đầy đủ để sử dụng cho mục đích thương mại.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

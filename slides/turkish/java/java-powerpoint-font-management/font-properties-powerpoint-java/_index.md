@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Java ile Yazı Tipi Özellikleri
 
 ## giriiş
@@ -89,11 +83,3 @@ Evet, Aspose.Slides for Java sunumlarınızı zenginleştirmek için çeşitli m
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
 ### Aspose.Slides for Java için daha fazla destek ve kaynağı nerede bulabilirim?
 Aspose.Slides forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/slides/11) destek ve dokümantasyon için [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

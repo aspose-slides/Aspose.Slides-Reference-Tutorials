@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีลบสไลด์โดยใช้ Aspose.Slides สำหรับ Python: คู่มือฉบับสมบูรณ์
 
 ยินดีต้อนรับสู่คู่มือโดยละเอียดของเราเกี่ยวกับ **การใช้ Aspose.Slides สำหรับ Python** เพื่อลบสไลด์ออกจากการนำเสนอด้วยโปรแกรมโดยอ้างอิง ไม่ว่าคุณจะกำลังจัดการสไลด์ PowerPoint โดยอัตโนมัติหรือผสานรวมกับระบบอื่น คุณลักษณะนี้มีความจำเป็นอย่างยิ่ง
@@ -152,11 +147,3 @@ def remove_slides_using_reference():
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ในการฝึกฝนการลบสไลด์ด้วย Aspose.Slides สำหรับ Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

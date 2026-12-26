@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie Diagrammlegenden und Achsenwerte mit Aspose.Slides .NET an
 
 Möchten Sie die visuelle Attraktivität Ihrer PowerPoint-Präsentationen durch die Anpassung von Diagrammlegenden und Achsenwerten verbessern? Egal, ob Sie Entwickler sind und dynamische Berichte erstellen oder die Ästhetik Ihrer Präsentationen verbessern möchten – die Beherrschung dieser Funktionen in Aspose.Slides für .NET kann Ihnen viel bringen. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides .NET, um die Schriftgröße der Legende anzupassen und die Minimal- und Maximalwerte der vertikalen Achsen in Ihren Diagrammen zu konfigurieren.
@@ -173,11 +168,3 @@ Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben
 - [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

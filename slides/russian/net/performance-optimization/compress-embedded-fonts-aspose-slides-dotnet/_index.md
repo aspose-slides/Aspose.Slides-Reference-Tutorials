@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Оптимизируйте презентации PowerPoint: сжимайте встроенные шрифты с помощью Aspose.Slides для .NET
 ## Руководство по оптимизации производительности
 **URL**: оптимизация-powerpoint-aspose-слайды-net
@@ -145,11 +140,3 @@ Console.WriteLine("Result file size = {0:N0} bytes", fi.Length);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Попробуйте Aspose.Slides для .NET, чтобы оптимизировать рабочие процессы презентаций. Поделитесь своими историями успеха!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

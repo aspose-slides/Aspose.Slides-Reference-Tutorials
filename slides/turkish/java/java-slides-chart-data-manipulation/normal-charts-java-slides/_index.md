@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Normal Grafikler
-
 
 ## Java Slaytlarında Normal Grafiklere Giriş
 
@@ -248,11 +241,3 @@ Grafik başlığını, özelliklerini değiştirerek daha da özelleştirebilirs
 ### Tabloyu farklı bir dosya biçiminde nasıl kaydedebilirim?
 
 Tabloyu farklı bir dosya biçiminde kaydetmek için, `SaveFormat` parametre içinde `pres.save()` İstenilen formata (örneğin PDF, PNG, JPEG) dönüştürme yöntemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

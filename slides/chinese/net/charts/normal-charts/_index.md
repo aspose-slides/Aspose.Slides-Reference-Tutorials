@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 创建自定义柱形图
 
 Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式创建和操作 PowerPoint 演示文稿。本示例演示了如何创建具有专业格式的柱形图，其中包含自定义数据点、系列颜色和数据标签。使用 Aspose.Slides，您可以自动生成包含数据可视化的商业演示文稿，而无需在系统上安装 Microsoft PowerPoint。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/normal-charts" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 
 1. 通过 NuGet 包管理器安装：
@@ -49,11 +38,3 @@ Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式创建
 ## 资源
 - [Aspose.Slides for .NET 文档](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 参考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera emoji och specialtecken i Aspose.Slides
 
 ## Introduktion
@@ -59,11 +53,3 @@ Ja, utforska en gratis provperiod [här](https://releases.aspose.com/) för att 
 Gå med i Aspose.Slides-communityn [forum](https://forum.aspose.com/c/slides/11) för hjälp och diskussioner.
 ### Kan jag använda Aspose.Slides utan en permanent licens?
 Ja, skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/) för kortvarig användning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A szöveg átlátszóságának beállítása árnyékban Java használatával
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Igen, letölthet egy ingyenes próbaverziót innen: [itt](https://releases.aspos
 Az Aspose.Slides Java-hoz készült dokumentációja itt található: [itt](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok támogatást az Aspose.Slides for Java-hoz?
 Támogatásért és közösségi interakcióért látogassa meg az Aspose.Slides fórumot [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

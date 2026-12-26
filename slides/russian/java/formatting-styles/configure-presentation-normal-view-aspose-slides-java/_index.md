@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить нормальное состояние представления презентации с помощью Aspose.Slides для Java
 
 ## Введение
@@ -178,11 +173,3 @@ pres.save(dataDir, SaveFormat.Pptx);
 - **Покупка**: Для приобретения лицензии посетите [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Начните с пробного периода [Бесплатные пробные версии Aspose](https://releases.aspose.com/slides/java/).
 - **Поддерживать**: Присоединяйтесь к [Форумы сообщества Aspose](https://forum.aspose.com/c/slides/11) за поддержку.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

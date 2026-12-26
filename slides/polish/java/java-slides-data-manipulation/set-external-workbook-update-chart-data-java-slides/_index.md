@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw zewnętrzny skoroszyt z danymi wykresu aktualizacji w slajdach Java
-
 
 ## Wprowadzenie do ustawiania zewnętrznego skoroszytu z danymi wykresu aktualizacji w slajdach Java
 
@@ -107,11 +100,3 @@ Tak, możesz dostosować wygląd wykresu, w tym jego tytuł, etykiety, kolory i 
 ### Gdzie mogę znaleźć więcej dokumentacji i zasobów dla Aspose.Slides dla Java?
 
 Aby uzyskać szczegółową dokumentację i dodatkowe zasoby, odwiedź dokumentację Aspose.Slides for Java pod adresem [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

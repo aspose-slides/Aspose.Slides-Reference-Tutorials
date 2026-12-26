@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 複製帶有母版投影片的投影片
 
 ## 介紹
@@ -162,11 +157,3 @@ dest_pres.save("YOUR_OUTPUT_DIRECTORY/crud_clone_with_master_out.pptx")
 - **免費試用**：開始免費試用，測試以下功能 [Aspose 下載](https://releases。aspose.com/slides/python-net/).
 - **臨時執照**申請臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群論壇進行提問與討論 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

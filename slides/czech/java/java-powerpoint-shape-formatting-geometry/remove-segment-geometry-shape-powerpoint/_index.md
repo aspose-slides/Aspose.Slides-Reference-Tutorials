@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání segmentu z geometrického tvaru v PowerPointu
 
 ## Zavedení
@@ -79,11 +73,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.
 Ano, pro plnou funkčnost potřebujete licenci. Můžete si ji zakoupit. [zde](https://purchase.aspose.com/buy) nebo si pořídit dočasný řidičský průkaz [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu další dokumentaci k Aspose.Slides pro Javu?
 K dispozici je komplexní dokumentace [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

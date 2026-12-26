@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج بيانات الرسم البياني من PowerPoint باستخدام Aspose.Slides وPython
 
 ## مقدمة
@@ -184,11 +179,3 @@ data += "Data range retrieved successfully."
 سيساعدك هذا الدليل الشامل على الاستفادة من قوة Aspose.Slides في بايثون لإدارة بيانات المخططات واستخراجها بكفاءة. برمجة ممتعة!
 
 البيانات += "المحتوى المُحسَّن."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

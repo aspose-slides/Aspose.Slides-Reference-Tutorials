@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## การแนะนำ 
  
 ตารางใน PowerPoint มีความสำคัญต่อการนำเสนอข้อมูลที่มีโครงสร้างในรูปแบบที่ชัดเจนและเป็นระเบียบ ช่วยให้คุณสามารถแสดงข้อมูล เช่น สถิติ การเปรียบเทียบ หรือจุดรายละเอียดในรูปแบบที่ดึงดูดสายตาได้ PowerPoint มีเครื่องมือออกแบบตารางที่หลากหลายซึ่งช่วยให้คุณปรับแต่งสี ขอบ และรูปแบบให้ตรงกับธีมการนำเสนอของคุณ ไม่ว่าคุณจะกำลังสร้างรายงานทางธุรกิจ การนำเสนอทางวิชาการ หรือไทม์ไลน์ของโครงการ การเรียนรู้ตารางสามารถปรับปรุงความชัดเจนและผลกระทบของสไลด์ของคุณได้อย่างมาก  
 
 ตั้งแต่การแทรกกริดธรรมดาไปจนถึงการออกแบบตารางข้อมูลที่ซับซ้อน PowerPoint นำเสนอคุณลักษณะอันทรงพลังเพื่อตอบสนองความต้องการของคุณ คุณสามารถเพิ่มส่วนหัว ปรับระยะห่างระหว่างเซลล์ รวมเซลล์ และใช้การจัดรูปแบบเพื่อให้อ่านได้ง่ายขึ้นได้อย่างง่ายดาย ด้วยการใช้ประโยชน์จากเครื่องมือเหล่านี้ คุณสามารถมั่นใจได้ว่าตารางของคุณจะให้ข้อมูลและดึงดูดสายตา ช่วยให้ผู้ชมเข้าใจข้อมูลเชิงลึกที่สำคัญได้อย่างง่ายดาย
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="การเพิ่มรูปภาพลงในเซลล์ตารางใน PowerPoint ด้วย Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="สร้างและจัดรูปแบบตารางใน PowerPoint ด้วย Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="สร้างตารางมาตรฐานใน PowerPoint ด้วย Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="ตั้งค่าความโปร่งใสของตารางใน PowerPoint ด้วย Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="การสร้างตารางแบบไม่มีขอบในงานนำเสนอ PowerPoint" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="การสร้างตารางด้วยข้อความแนวตั้งในงานนำเสนอ PowerPoint" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## บทช่วยสอนเพิ่มเติม
 
@@ -104,11 +86,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

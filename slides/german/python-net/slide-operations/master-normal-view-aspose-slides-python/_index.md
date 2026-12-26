@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie den normalen Ansichtszustand in Präsentationen mit Aspose.Slides für Python
 ## Einführung
 Die effektive Verwaltung von Präsentationsansichten ist entscheidend für die Steigerung der Benutzerinteraktion und die Optimierung von Arbeitsabläufen. Dieses Tutorial zeigt, wie Sie die normalen Ansichtseinstellungen mit Aspose.Slides für Python anpassen. Dies vereinfacht die Anpassung horizontaler und vertikaler Balkenzustände, die Konfiguration der Wiederherstellungseigenschaften und die Verwaltung der Sichtbarkeit von Gliederungssymbolen.
@@ -119,11 +114,3 @@ Experimentieren Sie als Nächstes mit anderen Aspose.Slides-Funktionen oder inte
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

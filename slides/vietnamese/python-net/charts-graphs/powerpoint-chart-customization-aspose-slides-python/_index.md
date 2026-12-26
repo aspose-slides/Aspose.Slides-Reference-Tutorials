@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tùy chỉnh biểu đồ PowerPoint với Aspose.Slides cho Python: Hướng dẫn từng bước của bạn
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bây giờ bạn đã có nền tảng vững chắc để tạo, tùy chỉnh v
    - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
 2. **Tôi có thể sử dụng thư viện này với các loại biểu đồ khác không?**
    - Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau; tham khảo tài liệu để biết thêm chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Détecter le format PPT95 en Python avec Aspose.Slides : guide étape par étape
 
 ## Introduction
@@ -152,11 +147,3 @@ Prêt à mettre cela en pratique ? Essayez la solution dès aujourd'hui !
 - [Obtenez une licence d'essai gratuite](https://releases.aspose.com/slides/python-net/)
 - [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

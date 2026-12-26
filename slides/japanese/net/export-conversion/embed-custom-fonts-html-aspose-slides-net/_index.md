@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して HTML にカスタムフォントを埋め込む方法
 
 ## 導入
@@ -119,11 +114,3 @@ A5: Aspose.Slides は現在、プレゼンテーション全体にフォント�
 - **無料トライアル**無料トライアルをご利用ください [Aspose リリースページ](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**延長評価のための一時ライセンスを取得するには、 [Aspose ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加して助けを求める [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

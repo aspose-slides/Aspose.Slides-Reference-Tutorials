@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh Slides Ghi chú PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bắt đầu hành trình tạo ra các bài thuyết trình chuyên nghiệp và tùy chỉnh hơn với Aspose.Slides for Python. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

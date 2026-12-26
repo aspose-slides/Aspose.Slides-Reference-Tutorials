@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengkloning Bentuk dalam Slide Presentasi dengan Aspose.Slides
-
 
 ## Perkenalan
 
@@ -105,11 +98,3 @@ Bentuk yang dikloning tetap mempertahankan interaksi dan hyperlink dari bentuk s
 ## Kesimpulan
 
 Membuka kekuatan kloning bentuk dalam slide presentasi dengan Aspose.Slides membuka dunia kemungkinan kreatif bagi para kreator dan pengembang konten. Panduan ini telah memandu Anda melalui prosesnya, dari instalasi hingga kustomisasi tingkat lanjut, menyediakan berbagai alat yang Anda butuhkan untuk membuat presentasi Anda menonjol. Dengan Aspose.Slides, Anda dapat menyederhanakan alur kerja dan mewujudkan visi presentasi Anda dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

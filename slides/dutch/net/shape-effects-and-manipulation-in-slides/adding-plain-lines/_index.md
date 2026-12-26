@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eenvoudige lijnen toevoegen aan presentatieslides met Aspose.Slides
 
 ## Invoering
@@ -75,11 +69,3 @@ A: Bekijk de documentatie [hier](https://reference.aspose.com/slides/net/).
 A: Bezoek [hier](https://purchase.aspose.com/temporary-license/) voor tijdelijke licenties.
 ### V: Problemen? Waar kan ik ondersteuning krijgen?
 A: Zoek hulp op de [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PowerPoint'te Grafikleri Değiştirme
 
 Aspose.Slides for .NET, PowerPoint sunumlarını programatik olarak oluşturmak ve değiştirmek için güçlü API'ler sağlar. Bu örnek, grafik verilerini güncelleyerek, yeni seriler ekleyerek ve grafik türlerini değiştirerek mevcut sunumlardaki grafiklerle nasıl çalışılacağını gösterir - hepsi Microsoft PowerPoint'in yüklenmesini gerektirmeden.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Kurulum Talimatları
 
@@ -45,11 +33,3 @@ Aspose.Slides for .NET, PowerPoint sunumlarını programatik olarak oluşturmak 
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

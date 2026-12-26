@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中获取图表图像
-
 
 ## Java 幻灯片中获取图表图像的介绍
 
@@ -100,11 +93,3 @@ Aspose.Slides for Java 提供了丰富的 PowerPoint 演示文稿处理功能，
 ### 我可以以不同的格式保存图表图像吗？
 
 当然！您可以将图表图像保存为各种格式，例如 JPEG 或 GIF，只需在 `ImageIO.write` 方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

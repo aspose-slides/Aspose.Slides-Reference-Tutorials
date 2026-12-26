@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar ett linjediagram med markörer i C# med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -165,11 +160,3 @@ I den här handledningen har du lärt dig hur du skapar ett linjediagram med mar
 - Experimentera med olika diagramtyper som finns i Aspose.Slides.
 - Anpassa utseendet på diagram för bättre visuell effekt.
 - Utforska ytterligare dokumentation om Aspose.Slides för mer avancerade funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

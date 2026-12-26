@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление мультимедиа с помощью Aspose.Slides для Java
-
 
 В сегодняшнюю цифровую эпоху презентации — это не просто статичные слайды с текстом и изображениями. Они превратились в динамичные интерактивные впечатления, которые вовлекают и захватывают аудиторию. Если вы разработчик Java, желающий добавить новое измерение в свои презентации, вы в правильном месте. В этой статье мы рассмотрим, как реализовать элементы управления мультимедиа в слайдах Java с помощью учебных пособий Aspose.Slides для Java.
 
@@ -59,11 +52,3 @@
 Узнайте, как обновить свойства презентации в слайдах Java с помощью Aspose.Slides для Java. Настройте автора, заголовок и многое другое для эффектных презентаций.
 ### [Обновление свойств презентации с использованием другой презентации в качестве шаблона в Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Улучшите презентации PowerPoint с помощью обновленных метаданных с помощью Aspose.Slides для Java. Узнайте, как обновлять свойства, такие как автор, заголовок и ключевые слова, используя шаблоны в Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man klonar en bild med en huvudbild med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -162,11 +157,3 @@ Nästa steg inkluderar att utforska andra funktioner i Aspose.Slides, såsom bil
 - **Gratis provperiod**Börja med en gratis provperiod för att testa funktioner på [Aspose-nedladdningar](https://releases.aspose.com/slides/python-net/).
 - **Tillfällig licens**Ansök om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i communityforumet för frågor och diskussioner på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون التعبئة التلقائي للسلسلة في شرائح Java
-
 
 ## مقدمة لتعيين لون التعبئة التلقائي للسلسلة في شرائح Java
 
@@ -134,11 +127,3 @@ finally
 ### أين يمكنني العثور على المزيد من الموارد والوثائق؟
 
 يمكنك الوصول إلى الوثائق الشاملة لـ Aspose.Slides for Java على [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

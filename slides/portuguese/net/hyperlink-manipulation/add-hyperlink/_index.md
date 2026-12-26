@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando hiperlinks a slides no .NET usando Aspose.Slides
-
 
 No mundo das apresentações digitais, a interatividade é fundamental. Adicionar hiperlinks aos seus slides pode torná-los mais envolventes e informativos. O Aspose.Slides para .NET é uma biblioteca poderosa que permite criar, modificar e manipular apresentações do PowerPoint programaticamente. Neste tutorial, mostraremos como adicionar hiperlinks aos seus slides usando o Aspose.Slides para .NET. 
 
@@ -114,11 +107,3 @@ O Aspose.Slides oferece uma ampla variedade de recursos interativos, incluindo b
 ### 5. O Aspose.Slides está disponível para outras linguagens de programação?
 
 Sim, o Aspose.Slides está disponível para várias linguagens de programação, incluindo Java e Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

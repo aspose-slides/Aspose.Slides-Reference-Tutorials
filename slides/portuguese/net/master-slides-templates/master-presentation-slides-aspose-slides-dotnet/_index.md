@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine os slides da apresentação com Aspose.Slides para .NET
 
 ## Criando e configurando slides de apresentação com Aspose.Slides para .NET
@@ -185,11 +180,3 @@ O que vem a seguir? Tente expandir essa funcionalidade adicionando layouts de sl
 - **[Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)**
 
 Aproveite o poder do Aspose.Slides para .NET e transforme a maneira como você cria apresentações hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

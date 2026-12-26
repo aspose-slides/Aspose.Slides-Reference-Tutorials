@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hyperlinks uit PowerPoint-presentaties verwijderen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -165,11 +160,3 @@ Klaar om het uit te proberen? Implementeer de oplossing in uw projecten en zie h
 - **Gratis proefperiode:** Begin met een gratis proefperiode die beschikbaar is op de [Downloadpagina](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan bij [Aspose-licenties](https://purchase.aspose.com/temporary-license/)
 - **Steun:** Stel vragen en krijg ondersteuning op [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

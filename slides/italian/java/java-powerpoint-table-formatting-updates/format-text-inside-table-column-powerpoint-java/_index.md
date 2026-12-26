@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattare il testo all'interno della colonna della tabella in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -96,11 +90,3 @@ Assolutamente sì! Aspose.Slides offre ampie opzioni di formattazione, inclusi s
 Puoi scaricare una versione di prova gratuita da [Pagina di prova gratuita di Aspose](https://releases.aspose.com/).
 ### Dove posso trovare altri esempi e documentazione?
 Dai un'occhiata al [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per esempi e guide dettagliate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

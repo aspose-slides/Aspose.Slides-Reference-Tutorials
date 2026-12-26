@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunum Manipülasyonu
 
 PowerPoint işleme alanında, Aspose.Slides for .NET sunum düzenleme için güçlü bir araç olarak ortaya çıkıyor. Bu öğretici koleksiyonu, Aspose.Slides'ın yeteneklerini kullanarak sunumları programatik olarak düzenleme ve geliştirme konusunda kapsamlı rehberlik sağlıyor. Slaytları oluşturmaktan, değiştirmekten ve düzenlemekten metin, resim ve multimedya öğelerini yönetmeye kadar, bu öğreticiler dinamik sunum oluşturma ve özelleştirme dünyasına adım adım bir yolculuk sunuyor. İster sunum görevlerini otomatikleştirin, ister raporlar oluşturun veya etkileşimli slayt gösterileri oluşturun, bu öğreticiler geliştiricilere Aspose.Slides'ı etkili bir şekilde kullanma bilgisini sağlıyor.
@@ -59,11 +53,3 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarını CSS dosyalarıyla HTM
 Aspose.Slides for .NET kullanarak sunumlar için SVG dönüşümünün nasıl gerçekleştirileceğini öğrenin. Bu kapsamlı kılavuz adım adım talimatları, kaynak kodu örneklerini ve çeşitli SVG dönüşüm seçeneklerini kapsar.
 ### [Sunumlarda SVG'leri Biçimlendirme](./formatting-svgs-in-presentations/)
 .NET için Aspose.Slides'ı kullanarak sunumlarınızı çarpıcı SVG'lerle optimize edin. Etkili görseller için SVG'leri nasıl biçimlendireceğinizi adım adım öğrenin. Sunum oyununuzu bugün yükseltin! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

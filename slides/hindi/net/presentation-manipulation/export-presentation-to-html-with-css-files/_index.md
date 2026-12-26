@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS फ़ाइलों के साथ प्रस्तुति को HTML में निर्यात करें
-
 
 आज के डिजिटल युग में, प्रभावी संचार के लिए गतिशील और इंटरैक्टिव प्रस्तुतियाँ बनाना आवश्यक है। Aspose.Slides for .NET डेवलपर्स को CSS फ़ाइलों के साथ HTML में प्रस्तुतियाँ निर्यात करने की शक्ति देता है, जिससे आप अपनी सामग्री को विभिन्न प्लेटफ़ॉर्म पर सहजता से साझा कर सकते हैं। इस चरण-दर-चरण ट्यूटोरियल में, हम आपको इसे प्राप्त करने के लिए Aspose.Slides for .NET का उपयोग करने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे।
 
@@ -81,12 +74,3 @@ using (Presentation pres = new Presentation(dataDir + "pres.pptx"))
 .NET के लिए Aspose.Slides के साथ, आप आसानी से अपने पावरपॉइंट प्रस्तुतियों को CSS फाइलों के साथ HTML में परिवर्तित कर सकते हैं, जिससे आपके दर्शकों के लिए एक सहज देखने का अनुभव सुनिश्चित हो सके।
 
 अब, आगे बढ़ें और .NET के लिए Aspose.Slides के साथ शानदार HTML प्रस्तुतियाँ बनाएँ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

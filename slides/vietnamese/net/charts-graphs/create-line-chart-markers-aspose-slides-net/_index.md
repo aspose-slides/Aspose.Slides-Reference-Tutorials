@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ đường có đánh dấu trong C# bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Trong hướng dẫn này, bạn đã học cách tạo biểu đồ đường c
 - Thử nghiệm với các loại biểu đồ khác nhau có sẵn trong Aspose.Slides.
 - Tùy chỉnh giao diện của biểu đồ để có tác động trực quan tốt hơn.
 - Khám phá thêm tài liệu về Aspose.Slides để biết thêm các chức năng nâng cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 이미지 처리 및 내보내기 마스터하기
 
 오늘날의 디지털 시대에는 매력적인 프레젠테이션을 만드는 것이 그 어느 때보다 중요합니다. 자동 보고서 생성 도구를 만드는 개발자든, 전문 슬라이드쇼를 관리하는 개인이든, PowerPoint 파일 내 이미지를 효율적으로 처리하면 워크플로우를 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 활용하여 프레젠테이션을 로드하고 이미지 내보내기를 쉽고 정확하게 관리하는 방법을 살펴보겠습니다.
@@ -208,11 +203,3 @@ Aspose.Slides 및 이미지 처리를 사용할 때:
 
 4. **Aspose.Slides를 사용하여 PowerPoint에서 이미지 작업을 할 때 흔히 발생하는 문제는 무엇입니까?**
    - 일반적인 문제로는 null 이미지 컬렉션 처리, 리소스 사용 최적화, 다양한 .NET 버전 간 호환성 보장 등이 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

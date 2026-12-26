@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez Aspose.Slides Java pour la manipulation de présentations PowerPoint
 
 Découvrez la puissance d'Aspose.Slides pour Java pour automatiser et manipuler des présentations PowerPoint. Ce tutoriel complet vous guidera à travers les opérations essentielles telles que le chargement de présentations, l'accès aux formes des diapositives et le calcul des directions de formes.
@@ -199,11 +194,3 @@ A5 : Traitez une diapositive à la fois et assurez-vous que les ressources tell
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/)
 
 Lancez-vous dans votre voyage vers la maîtrise d'Aspose.Slides Java pour une manipulation efficace de PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

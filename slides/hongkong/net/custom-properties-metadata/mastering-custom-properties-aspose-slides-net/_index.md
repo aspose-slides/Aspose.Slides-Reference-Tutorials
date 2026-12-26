@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for .NET 中的自訂文件屬性：綜合指南
 
 ## 介紹
@@ -175,11 +170,3 @@ presentation.Dispose();
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過這份全面的指南，您可以很好地掌握 Aspose.Slides for .NET 中的自訂文件屬性。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

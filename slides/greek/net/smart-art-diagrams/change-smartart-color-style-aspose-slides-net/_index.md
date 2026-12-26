@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε το στυλ χρώματος σχήματος SmartArt χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ A3: Χρησιμοποιήστε το `SmartArtColorType` απαρίθμηση �
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να βελτιώνετε τις παρουσιάσεις PowerPoint σας με το Aspose.Slides σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

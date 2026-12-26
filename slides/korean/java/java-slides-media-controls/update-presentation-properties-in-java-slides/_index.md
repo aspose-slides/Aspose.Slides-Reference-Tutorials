@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 프레젠테이션 속성 업데이트
-
 
 ## Java Slides에서 프레젠테이션 속성 업데이트 소개
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java를 사용하면 작성자, 제목, 주제, 키워드, 사
 ### Java용 Aspose.Slides 설명서에 어떻게 접근할 수 있나요?
 
 다음 링크를 방문하면 Java용 Aspose.Slides에 대한 설명서에 액세스할 수 있습니다. [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

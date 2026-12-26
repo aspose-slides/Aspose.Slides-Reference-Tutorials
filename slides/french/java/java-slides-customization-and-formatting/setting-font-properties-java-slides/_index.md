@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition des propriétés de police dans les diapositives Java
-
 
 ## Introduction à la définition des propriétés de police dans les diapositives Java
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Accédez et personnalisez les propriétés de police des éléments de texte ici
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

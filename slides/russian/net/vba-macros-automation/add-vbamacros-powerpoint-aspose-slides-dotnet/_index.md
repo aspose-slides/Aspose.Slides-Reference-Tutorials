@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить макросы VBA в PowerPoint с помощью Aspose.Slides .NET: пошаговое руководство
 
 ## Введение
@@ -170,11 +165,3 @@ presentation.Save(dataDir + "AddVBAMacros_out.pptm", SaveFormat.Pptm);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Это руководство поможет вам эффективно интегрировать макросы VBA в презентации PowerPoint с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

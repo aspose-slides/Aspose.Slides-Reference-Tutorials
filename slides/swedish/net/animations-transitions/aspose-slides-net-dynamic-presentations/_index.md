@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamiska presentationer med Aspose.Slides: Lägga till bilder och zooma i .NET
 
 ## Introduktion
@@ -166,11 +161,3 @@ Utforska ytterligare funktioner i Aspose.Slides genom att dyka in i dess [dokume
 - **Gratis provperiod**Testa funktioner med en gratis provperiod tillgänglig på [Aspose-försök](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**Begär din tillfälliga licens från [Aspose-licensiering](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Engagera dig i samhället eller sök hjälp på [Aspose-forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

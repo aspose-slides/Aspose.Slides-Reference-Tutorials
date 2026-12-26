@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αφαίρεση υπερσυνδέσμων από το PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 ## Εισαγωγή
 Η πλοήγηση σε μια ακατάστατη παρουσίαση PowerPoint μπορεί να είναι απογοητευτική, ειδικά όταν πρέπει να αφαιρεθούν περιττοί υπερσύνδεσμοι. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του "Aspose.Slides for Python" για την αποτελεσματική αφαίρεση όλων των υπερσυνδέσμων από τις παρουσιάσεις σας.
@@ -105,11 +100,3 @@ A5: Το [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/s
 - **Δωρεάν δοκιμή**: Αποκτήστε πρόσβαση στη δοκιμαστική έκδοση μέσω [Σύνδεσμος Δωρεάν Δοκιμής Aspose](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: Κάντε αίτηση στο [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Επικοινωνήστε μέσω του [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

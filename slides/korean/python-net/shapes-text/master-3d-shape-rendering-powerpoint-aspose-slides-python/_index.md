@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 3D 모양 렌더링 마스터하기
 
 ## 소개
@@ -171,11 +166,3 @@ Aspose.Slides를 사용할 때 성능을 향상시키기 위해 다음 팁을 �
 - [무료 평가판 및 라이센스 정보](https://releases.aspose.com/slides/python-net/)
 
 이 가이드가 프레젠테이션에서 3D 도형의 힘을 활용하는 데 도움이 되기를 바랍니다. 즐거운 프레젠테이션 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java ile PowerPoint'te Varsayılan Yazı Tipleri
 
 ## giriiş
@@ -79,11 +73,3 @@ Java için Aspose.Slides desteğini şuradan alabilirsiniz: [Aspose forumları](
 Evet, Java için Aspose.Slides'ı ücretsiz deneme sürümüyle keşfedebilirsiniz. [sürümler.aspose.com](https://releases.aspose.com/).
 ### Aspose.Slides for Java için geçici lisansı nereden alabilirim?
 Aspose.Slides for Java için geçici bir lisansı şuradan edinebilirsiniz: [satın alma sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกคุณสมบัติใน Java Slides
-
 
 ## บทนำเกี่ยวกับการบันทึกคุณสมบัติใน Java Slides
 
@@ -178,11 +171,3 @@ finally {
 ### ฉันจะเรียนรู้เพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java และคุณลักษณะต่างๆ ของมันได้อย่างไร
 
 คุณสามารถสำรวจเอกสาร Aspose.Slides สำหรับ Java ได้ที่ [ที่นี่](https://docs.aspose.com/slides/java/) สำหรับข้อมูลโดยละเอียด บทช่วยสอน และตัวอย่างการใช้งานไลบรารี
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar colunas a quadros de texto no PowerPoint usando Aspose.Slides para .NET
 ## Introdução
 Organizar o conteúdo em colunas dentro de uma forma no PowerPoint pode aprimorar significativamente suas apresentações. Este tutorial guiará você pela adição de colunas a quadros de texto usando o Aspose.Slides para .NET, melhorando tanto a estética quanto a eficiência do fluxo de trabalho.
@@ -130,11 +125,3 @@ Tente implementar essas etapas e experimente diferentes configurações. Não se
 - [Licenças de compra](https://purchase.aspose.com/buy)
 - [Teste gratuito e licença temporária](https://releases.aspose.com/slides/net/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

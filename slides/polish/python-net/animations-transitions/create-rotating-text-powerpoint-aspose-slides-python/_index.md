@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie obracającego się tekstu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -163,11 +158,3 @@ A: Duże kształty mogą mieć wpływ na wydajność, dlatego należy optymalizo
 - **Fora wsparcia:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Skorzystaj z tych zasobów, aby pogłębić swoje zrozumienie i opanowanie Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

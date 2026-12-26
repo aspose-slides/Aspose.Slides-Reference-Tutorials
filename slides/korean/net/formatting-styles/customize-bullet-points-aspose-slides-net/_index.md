@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 슬라이드의 글머리 기호 사용자 지정
 
 ## 소개
@@ -208,11 +203,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 - **선적 서류 비치:** [Aspose.Slides .NET 참조](https://reference.aspose.com/slides/net/)
 - **다운로드:** [Aspose.Slides 릴리스](https://releases.aspose.com/slides/net/)
 - **구입:** [Aspose 구매 페이지](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 將漸層填滿應用於形狀
 
 在當今的數位環境中，創建具有視覺吸引力的簡報至關重要。無論您是為商務會議還是教育目的準備投影片，新增漸層填色都可以使您的 PowerPoint 形狀從普通變得非凡。本綜合指南將引導您使用 Aspose.Slides for .NET 在 PowerPoint 簡報中將漸層填入套用至橢圓形。
@@ -156,11 +151,3 @@ pres.Save(Path.Combine(dataDir, "GradientEllipse.pptx"), SaveFormat.Pptx);
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即利用 Aspose.Slides for .NET 的強大功能，開始創建令人驚嘆的簡報的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

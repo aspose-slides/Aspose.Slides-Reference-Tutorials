@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查 Java 幻灯片中的演示文稿保护
-
 
 ## Java 幻灯片中检查演示文稿保护的简介
 
@@ -121,11 +114,3 @@ if (presentationInfo.isPasswordProtected())
 ### Aspose.Slides for Java 是否与最新的 PowerPoint 文件格式兼容？
 
 是的，Aspose.Slides for Java 支持最新的 PowerPoint 文件格式，包括 .pptx 文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

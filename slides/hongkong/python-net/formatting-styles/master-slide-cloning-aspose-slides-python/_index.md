@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 掌握幻燈片克隆和自訂
 
 歡迎閱讀使用 Aspose.Slides for Python 設定投影片大小和複製投影片的權威指南！如果您在複製簡報投影片時難以保持一致的投影片尺寸，本教學將向您展示如何做到這一點。透過利用 Aspose.Slides，您可以確保複製的投影片在尺寸上與來源投影片完全匹配，從而在任何 PowerPoint 自動化任務中提供無縫體驗。
@@ -185,11 +180,3 @@ A5：許多圖書館協同工作效果很好。例如，在將資料插入投影
 - **免費試用：** [開始免費試用](https://releases.aspose.com/slides/python-net/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση μεγάλων παρουσιάσεων PowerPoint: Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -160,11 +155,3 @@ A1: Ναι, με τις κατάλληλες ρυθμίσεις επιλογών
 
 **Ε2: Χρειάζομαι άδεια χρήσης επί πληρωμή για να χρησιμοποιήσω αυτές τις λειτουργίες;**
 A2: Μια δωρεάν δοκιμαστική περίοδος επιτρέπει πλήρη λειτουργικότητα. Για εκτεταμένη χρήση, σκεφτείτε να αγοράσετε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

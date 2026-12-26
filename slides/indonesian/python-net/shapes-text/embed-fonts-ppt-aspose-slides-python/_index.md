@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan Font dalam Presentasi PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -146,11 +141,3 @@ A5: Fitur penyematan font khusus untuk Aspose.Slides; namun, prinsip serupa dapa
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat meningkatkan keterampilan dan memanfaatkan Aspose.Slides untuk Python secara maksimal. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

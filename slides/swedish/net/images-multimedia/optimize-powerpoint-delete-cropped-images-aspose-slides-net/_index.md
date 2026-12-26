@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort beskurna bildområden i PowerPoint med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -160,11 +155,3 @@ Du har nu lärt dig hur du effektivt tar bort beskurna bildområden från PowerP
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utforska gärna dessa resurser och ställ frågor i supportforumet om du stöter på några utmaningar. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

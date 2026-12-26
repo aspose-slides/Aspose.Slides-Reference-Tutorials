@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Videoları Kırpma ve Ekleme
 
 Günümüzün dijital çağında, izleyicilerinizin dikkatini çekmek için ilgi çekici sunumlar oluşturmak çok önemlidir. Bunu yapmanın etkili bir yolu, videolar gibi multimedya öğeleri eklemektir. Ancak, video içeriğini bir sunuma entegre etmek, özellikle başlangıç ve bitiş saatlerini kırpma gibi belirli gereksinimlerle uğraşırken zor olabilir. Bu eğitim, PowerPoint sunumlarınıza sorunsuz bir şekilde video eklemek ve kırpmak için Aspose.Slides for Java'yı kullanma sürecinde size rehberlik edecektir.
@@ -191,11 +186,3 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu uygulama
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

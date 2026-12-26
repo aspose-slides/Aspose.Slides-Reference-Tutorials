@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-zelfstudies voor gegevensintegratie voor Aspose.Slides Java
 
 Onze tutorials over data-integratie laten zien hoe u datagestuurde presentaties maakt met Aspose.Slides in Java. Deze gedetailleerde handleidingen laten zien hoe u verbinding kunt maken met verschillende gegevensbronnen, dynamische grafiekgeneratie kunt implementeren, datagebonden tabellen kunt maken en presentatiecontent automatisch kunt vullen. Elke tutorial bevat praktische Java-codevoorbeelden voor veelvoorkomende data-integratiescenario's, waarmee u applicaties kunt bouwen die bedrijfsgegevens met minimale handmatige inspanning kunnen omzetten in aantrekkelijke visuele presentaties.
@@ -32,11 +27,3 @@ Leer hoe je Aspose.Slides voor Java gebruikt om dynamische presentaties te maken
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

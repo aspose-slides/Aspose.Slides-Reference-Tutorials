@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 中动画的目标形状
 
 ## 介绍
@@ -70,11 +64,3 @@ try {
 您可以从 [这里](https://purchase。aspose.com/temporary-license/).
 ### 我可以在哪里购买 Aspose.Slides for Java？
 您可以从网站购买 Aspose.Slides for Java [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

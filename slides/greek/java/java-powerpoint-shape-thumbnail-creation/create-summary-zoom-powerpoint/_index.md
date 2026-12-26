@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ζουμ σύνοψης στο PowerPoint
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ if (pres != null) pres.dispose();
 Μπορείτε να λάβετε προσωρινή άδεια από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να βρείτε περισσότερα παραδείγματα και να αναζητήσετε υποστήριξη στο [Φόρουμ υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

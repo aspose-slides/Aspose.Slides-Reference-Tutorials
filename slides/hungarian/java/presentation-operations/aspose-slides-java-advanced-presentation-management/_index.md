@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Haladó prezentációs és szövegkezelési technikák
 
 ## Bevezetés
@@ -233,11 +228,3 @@ A prezentáció mentése biztosítja, hogy minden módosítás megmaradjon kés�
    ```
 
 **Paraméterek és módszer célja:** A `SaveFormat` Az enumerálás meghatározza a prezentáció mentési formátumát, például PPTX vagy PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonować slajd w tej samej prezentacji za pomocą Aspose.Slides dla Java
 
 Klonowanie slajdów w ramach tej samej prezentacji może zaoszczędzić Ci czasu i wysiłku, zwłaszcza podczas pracy nad dużymi lub złożonymi prezentacjami. W tym samouczku przeprowadzimy Cię przez klonowanie slajdu przy użyciu Aspose.Slides for Java, wydajnego sposobu na programowe zarządzanie plikami PowerPoint.
@@ -182,11 +177,3 @@ A: Klonowanie jest generalnie proste, ale należy się upewnić, że środowisko
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání chybových úseček do snímků v Javě
-
 
 ## Úvod do přidávání chybových úseček do prezentací v Javě pomocí Aspose.Slides
 
@@ -136,11 +129,3 @@ Polohu a rozměry grafu můžete ovládat úpravou parametrů v `addChart` metod
 ### Kde najdu více informací o Aspose.Slides pro Javu?
 
 Můžete se odvolat na [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/) pro podrobné informace o používání knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

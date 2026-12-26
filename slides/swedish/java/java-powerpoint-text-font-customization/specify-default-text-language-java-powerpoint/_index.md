@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange standardtextspråk i Java PowerPoint
 
 ## Introduktion
@@ -74,11 +68,3 @@ Du kan utforska omfattande dokumentation och ytterligare exempel på [Dokumentat
 Ja, Aspose.Slides för Java tillhandahåller API:er som stöder integration med populära molnplattformar.
 ### Kan jag utvärdera Aspose.Slides för Java innan jag köper?
 Ja, du kan få en gratis provversion av Aspose.Slides för Java från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

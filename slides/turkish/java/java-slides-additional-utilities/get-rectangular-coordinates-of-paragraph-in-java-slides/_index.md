@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Paragrafın Dikdörtgen Koordinatlarını Alın
-
 
 ## Java için Aspose.Slides'ta Bir Paragrafın Dikdörtgen Koordinatlarını Alma Girişi
 
@@ -120,11 +113,3 @@ Java için Aspose.Slides için daha fazla kod örneği ve ayrıntılı belgeler 
 ### Aspose.Slides for Java'yı kullanmak için lisansa ihtiyacım var mı?
 
 Evet, üretim ortamında Aspose.Slides for Java'yı kullanmak için genellikle geçerli bir lisansa ihtiyacınız vardır. Aspose web sitesinden bir lisans edinebilirsiniz. Ancak, test ve değerlendirme amaçları için bir deneme sürümü sunabilirler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

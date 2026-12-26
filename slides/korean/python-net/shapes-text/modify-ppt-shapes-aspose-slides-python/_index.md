@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 도형 수정: 포괄적인 가이드
 
 ## 소개
@@ -141,11 +136,3 @@ Aspose.Slides for Python을 사용하여 모양 조정을 마스터하면 PowerP
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides와 Python을 사용하여 PowerPoint 프레젠테이션을 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

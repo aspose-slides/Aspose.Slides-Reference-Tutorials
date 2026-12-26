@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してスライドショー モードでメディア コントロールを有効にする方法: 完全ガイド
 
 ## 導入
@@ -161,11 +156,3 @@ Aspose.Slides を使用するにはライセンスが必要です。以下のオ
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドがお役に立てば幸いです。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドでSVGオブジェクトから画像を追加する
-
 
 ## JavaスライドでSVGオブジェクトから画像を追加する方法の紹介
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java は幅広い SVG 画像を処理できます。ただし�
 ### SVG 画像をスライドに追加した後、色やスタイルなどの外観をカスタマイズできますか?
 
 はい、Aspose.Slides for Java の豊富な API を使用して SVG 画像の外観をカスタマイズできます。必要に応じて色を変更したり、スタイルを適用したり、その他の調整を行うことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

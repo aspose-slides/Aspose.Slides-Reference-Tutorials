@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 슬라이드에 차트를 만드는 방법
 ## 소개
 투자자에게 아이디어를 발표하든, 컨퍼런스에서 인사이트를 공유하든, 시각적으로 매력적인 프레젠테이션을 만드는 것은 효과적인 소통에 필수적입니다. 차트를 통한 데이터 시각화는 프레젠테이션의 효과를 크게 높일 수 있는 경우가 많습니다. 하지만 이러한 요소들을 수동으로 추가하고 관리하는 데는 시간이 많이 걸릴 수 있습니다. Aspose.Slides for Python을 사용하면 이러한 프로세스를 효율적으로 자동화할 수 있습니다.
@@ -120,11 +115,3 @@ Aspose.Slides가 여러분에게 어떤 도움을 줄 수 있는지 더 자세�
 - **무료 체험**: [무료 체험판을 시작하세요](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 액세스 권한 얻기](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [커뮤니티 지원에 참여하세요](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

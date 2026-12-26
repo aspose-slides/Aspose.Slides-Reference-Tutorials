@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Grafiklerdeki Satırları ve Sütunları Değiştirme
 
 ## giriiş
@@ -183,11 +178,3 @@ A5: Yardım almak için: [Aspose Destek Forumu](https://forum.aspose.com/c/slide
 - **Satın Alma ve Deneme Lisansları:** Bilgiler şurada mevcuttur: [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Ücretsiz Denemeler](https://releases.aspose.com/slides/net/).
 
 Bu kapsamlı kılavuz, Aspose.Slides for .NET kullanarak grafiklerdeki satırları ve sütunları etkili bir şekilde değiştirmenize ve veri sunum yeteneklerinizi geliştirmenize yardımcı olacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

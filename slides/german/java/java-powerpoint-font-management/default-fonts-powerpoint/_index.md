@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standardschriftarten in PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -79,11 +73,3 @@ Sie erhalten Unterstützung für Aspose.Slides für Java über die [Aspose-Foren
 Ja, Sie können Aspose.Slides für Java mit einer kostenlosen Testversion erkunden, die unter verfügbar ist [releases.aspose.com](https://releases.aspose.com/).
 ### Wo kann ich eine temporäre Lizenz für Aspose.Slides für Java erhalten?
 Sie können eine temporäre Lizenz für Aspose.Slides für Java von der [Kaufseite](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

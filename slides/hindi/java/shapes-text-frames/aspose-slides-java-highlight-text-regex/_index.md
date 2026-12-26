@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: Regex का उपयोग करके PowerPoint में टेक्स्ट हाइलाइट करें
 
 नियमित अभिव्यक्तियों (रेगेक्स) के साथ टेक्स्ट को हाइलाइट करके Aspose.Slides Java का उपयोग करके PowerPoint प्रस्तुतियों में हेरफेर करने के तरीके पर इस व्यापक गाइड में आपका स्वागत है। यह ट्यूटोरियल आपको एक प्रस्तुति लोड करने, रेगेक्स पैटर्न संकलित करने, उन्हें अपनी स्लाइड्स के भीतर हाइलाइट टेक्स्ट पर लागू करने और अपडेट की गई फ़ाइल को सहेजने के बारे में मार्गदर्शन करेगा। इस चरण-दर-चरण गाइड का पालन करके, आप प्रस्तुति संशोधनों को स्वचालित करने में मूल्यवान अंतर्दृष्टि प्राप्त करेंगे।
@@ -182,11 +177,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि आपको यह ट्यूटोरियल मददगार लगा होगा। Aspose.Slides Java के साथ प्रयोग करना शुरू करें और जानें कि यह आपके वर्कफ़्लो को कैसे बदल सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

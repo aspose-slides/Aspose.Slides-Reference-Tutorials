@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie wykresów i animacja w Aspose.Slides
-
 
 Tworzenie atrakcyjnych prezentacji z dynamicznymi wykresami i animacjami może znacznie zwiększyć siłę oddziaływania Twojej wiadomości. Aspose.Slides dla .NET umożliwia Ci osiągnięcie właśnie tego. W tym samouczku przeprowadzimy Cię przez proces animowania i formatowania wykresów za pomocą Aspose.Slides dla .NET. Podzielimy kroki na łatwe do opanowania sekcje, aby upewnić się, że dokładnie zrozumiesz koncepcję.
 
@@ -179,13 +172,3 @@ Tak, możesz zakupić licencję tymczasową na [https://purchase.aspose.com/temp
 ### 5. Gdzie mogę uzyskać pomoc lub zadać pytania dotyczące Aspose.Slides dla .NET?
 
 Aby uzyskać pomoc lub zadać pytania, odwiedź forum Aspose.Slides pod adresem [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

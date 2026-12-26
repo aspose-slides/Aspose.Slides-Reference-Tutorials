@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí grafů PowerPointu v Javě: Aspose.Slides pro vylepšení dynamických prezentací
 
 ## Zavedení
@@ -187,11 +182,3 @@ Pro další vzdělávání a podporu:
 - **Nákup a licencování:** [Koupit Aspose.Slides](https://purchase.aspose.com/buy) nebo [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Bezplatná zkušební verze:** [Vyzkoušejte to hned](https://releases.aspose.com/slides/java/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

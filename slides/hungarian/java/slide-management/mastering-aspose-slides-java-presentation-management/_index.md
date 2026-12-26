@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: PowerPoint prezentációk kezelése és optimalizálása
 
 ## Bevezetés
@@ -213,11 +208,3 @@ Fedezzen fel további fejlett funkciókat a következővel: [Aspose.Slides dokum
 
 1. **K: Hogyan kezeljem a kivételeket az Aspose.Slides használatakor?**
    - A: A kivételek kezelésére és az erőforrások megfelelő megsemmisítésének biztosítására try-catch-finally blokkokat használjon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

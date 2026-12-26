@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 保存演示文稿而不生成新缩略图
 
 ## 介绍
@@ -155,11 +150,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions() {
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 通过探索这些资源，您可以加深理解并充分利用 Aspose.Slides 的潜力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

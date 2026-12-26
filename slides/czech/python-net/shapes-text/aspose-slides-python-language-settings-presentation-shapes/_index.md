@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení jazyka v obrazcích PowerPointu pomocí Aspose.Slides v Pythonu
 ## Zavedení
 Už vás nebaví ručně upravovat jazyková nastavení textu v obrazcích PowerPointu? Ať už pracujete na mezinárodních prezentacích nebo potřebujete konzistentní kontrolu pravopisu v různých jazycích, automatizace tohoto procesu vám může ušetřit čas a zvýšit přesnost. Tato komplexní příručka vám ukáže, jak nastavit jazyk prezentace a tvarovat text pomocí Aspose.Slides Python, výkonné knihovny, která zjednodušuje programovou správu souborů PowerPointu.
@@ -137,11 +132,3 @@ A5: Navštivte [Dokumentace Aspose](https://reference.aspose.com/slides/python-n
 - **Nákup a bezplatná zkušební verze:** Zvažte předplatné pro plný přístup nebo začněte s bezplatnou zkušební verzí od [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Dočasná licence:** Získejte dočasnou licenci prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Zapojte se do diskusí a vyhledejte pomoc [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e formattare forme lineari in Aspose.Slides .NET: una guida passo passo
 
 Nel mondo digitale odierno, creare presentazioni visivamente accattivanti è fondamentale. Che tu sia un professionista, un docente o un designer, generare diapositive dinamiche con formattazione personalizzata può migliorare significativamente il tuo messaggio. Con Aspose.Slides per .NET, aggiungere e personalizzare forme lineari nelle tue presentazioni diventa semplicissimo. Questa guida ti guiderà passo dopo passo per consentirti di acquisire esperienza pratica con questa potente libreria.
@@ -189,11 +184,3 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanz
 
 3. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
    - Utilizzare strutture dati efficienti, elaborazione batch ed eliminare gli oggetti dopo l'uso per ottimizzare le prestazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

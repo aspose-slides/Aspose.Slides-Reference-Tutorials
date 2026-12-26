@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # هندسة الشكل وتحديد المواقع في الشرائح باستخدام Aspose.Slides
-
 
 ## مقدمة
 
@@ -59,11 +52,3 @@
 تعلّم كيفية تحسين شرائح العرض التقديمي ببيانات فعّالة للخطوط المشطوفة باستخدام Aspose.Slides. دليل شامل مع تعليمات خطوة بخطوة ونموذج من التعليمات البرمجية.
 ### [إخفاء الأشكال في شرائح العرض التقديمي باستخدام Aspose.Slides](./hiding-shapes/)
 تعرّف على كيفية إخفاء الأشكال في شرائح العرض التقديمي باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع الكود المصدري، والأسئلة الشائعة، وأفضل الممارسات للعروض التقديمية الديناميكية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

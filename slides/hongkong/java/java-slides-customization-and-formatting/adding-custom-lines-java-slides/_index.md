@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中新增自訂線條
-
 
 ## Java 投影片中新增自訂線條的簡介
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // 將線條粗細設定為 2 磅
 ### 是否可以在幻燈片中添加多行？
 
 是的，您可以透過重複本教學中提到的步驟為投影片新增多行。每條線路都可以獨立自訂。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

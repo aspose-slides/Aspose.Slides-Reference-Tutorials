@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xác định định dạng tệp trình bày bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Bây giờ bạn đã có kiến thức để xác định định dạng tệp 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để khám phá Aspose.Slides sâu hơn và tận dụng hết tiềm năng của nó trong các dự án Java của bạn. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

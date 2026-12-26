@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda formatuppräkning i Java Slides
-
 
 ## Introduktion till att ladda presentationsformat i Java-presentationer
 
@@ -76,12 +69,3 @@ Du kan få support för Aspose.Slides för Java genom att besöka Asposes suppor
 ### Är Aspose.Slides för Java lämpligt för kommersiella projekt?
 
 Ja, Aspose.Slides för Java är lämpligt för kommersiella projekt. Det erbjuder en robust uppsättning funktioner för att arbeta med PowerPoint-presentationer i Java-applikationer och används ofta i både kommersiella och företagsmiljöer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

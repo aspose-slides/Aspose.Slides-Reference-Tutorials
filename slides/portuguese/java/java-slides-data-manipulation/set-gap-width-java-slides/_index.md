@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir largura de lacuna em slides Java
-
 
 ## Introdução à configuração de largura de lacuna no Aspose.Slides para Java
 
@@ -166,11 +159,3 @@ Sim, o Aspose.Slides para Java oferece amplos recursos para personalização de 
 ### Onde posso encontrar mais recursos e documentação?
 
 Você pode encontrar documentação abrangente e recursos adicionais no Aspose.Slides para Java no [Site Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

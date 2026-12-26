@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lay-outdia's toevoegen aan presentatie
-
 
 In het digitale tijdperk van vandaag is het geven van een impactvolle presentatie een essentiële vaardigheid. Een goed gestructureerde en visueel aantrekkelijke presentatie kan uw boodschap effectief overbrengen. Aspose.Slides voor .NET is een krachtige tool waarmee u in een mum van tijd verbluffende presentaties kunt maken. In deze stapsgewijze handleiding laten we zien hoe u Aspose.Slides voor .NET kunt gebruiken om dia's met een lay-out aan uw presentatie toe te voegen. We delen het proces op in eenvoudig te volgen stappen, zodat u de concepten grondig begrijpt. Laten we beginnen!
 
@@ -112,11 +105,3 @@ U kunt een tijdelijke vergunning verkrijgen door naar [deze link](https://purcha
 
 ### Waar kan ik ondersteuning of hulp krijgen met Aspose.Slides voor .NET?
 Als u vragen hebt of hulp nodig hebt, kunt u het Aspose.Slides voor .NET-forum bezoeken op [Aspose Community Forum](https://forum.aspose.com/)De community is actief en behulpzaam bij het beantwoorden van vragen van gebruikers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

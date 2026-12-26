@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer un segment d'une forme géométrique dans PowerPoint
 
 ## Introduction
@@ -79,11 +73,3 @@ Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](h
 Oui, vous avez besoin d'une licence pour profiter de toutes les fonctionnalités. Vous pouvez en acheter une. [ici](https://purchase.aspose.com/buy) ou obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je trouver plus de documentation sur Aspose.Slides pour Java ?
 Une documentation complète est disponible [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

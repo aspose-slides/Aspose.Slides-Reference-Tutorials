@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات الأعمدة المجمعة والتحقق من صحتها باستخدام Aspose.Slides .NET
 
 في عالم عرض البيانات المتغير باستمرار، تُعدّ المخططات البيانية أدوات أساسية لعرض المعلومات المعقدة بكفاءة. يرشدك هذا البرنامج التعليمي خلال عملية إنشاء مخطط بياني عمودي مجمع والتحقق من صحته باستخدام **Aspose.Slides لـ .NET**.
@@ -143,11 +138,3 @@ A5: استكشف وثائق Aspose.Slides للتعرف على التكوينات
 - **منتدى الدعم**: [دعم شرائح Aspose](https://forum.aspose.com/c/slides/11)
 
 بإتقان هذه التقنيات، يمكنك إنشاء مخططات بيانية جذابة بصريًا وعملية تُحسّن عروضك التقديمية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

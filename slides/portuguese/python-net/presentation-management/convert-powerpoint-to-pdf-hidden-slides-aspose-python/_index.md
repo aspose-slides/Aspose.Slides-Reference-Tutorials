@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converta apresentações do PowerPoint para PDF, incluindo slides ocultos, usando Aspose.Slides para Python
 
 ## Introdução
@@ -128,11 +123,3 @@ Para explorar mais a fundo, considere experimentar outros recursos oferecidos pe
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Ao utilizar o Aspose.Slides para Python, você estará preparado para lidar com tarefas complexas de processamento de apresentações com facilidade. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

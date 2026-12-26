@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：实现幻灯片操作
 
 ## 介绍
@@ -33,7 +28,6 @@
 ### 所需的库和版本
 - **Aspose.Slides for Java**：确保您拥有 25.4 或更高版本，与 JDK16 兼容。
   
-
 ### 环境设置要求
 - 您的机器上应该安装 Java 开发工具包 (JDK)（最好是 JDK16 以满足库的要求）。
 - IntelliJ IDEA 或 Eclipse 等集成开发环境 (IDE) 可能会有所帮助。
@@ -193,12 +187,3 @@ Aspose.Slides 可用于多种实际场景：
 - [下载](https://releases.aspose.com/slides/java/)
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

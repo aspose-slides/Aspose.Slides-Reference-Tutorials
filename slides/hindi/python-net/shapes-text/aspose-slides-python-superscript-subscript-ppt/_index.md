@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में सुपरस्क्रिप्ट और सबस्क्रिप्ट कैसे जोड़ें
 
 ## परिचय
@@ -189,11 +184,3 @@ Aspose.Slides का उपयोग विभिन्न वास्तवि
 - **सहायता**: अतिरिक्त सहायता और चर्चा के लिए सामुदायिक मंच से जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
 
 इस गाइड के साथ, अब आप गतिशील प्रस्तुतियाँ बनाने के लिए सुसज्जित हैं जो सुपरस्क्रिप्ट और सबस्क्रिप्ट टेक्स्ट फ़ॉर्मेटिंग का प्रभावी ढंग से लाभ उठाती हैं। प्रस्तुतिकरण का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

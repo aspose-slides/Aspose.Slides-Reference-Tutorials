@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till upphöjd och nedsänkt text i Java PowerPoint
 
 ## Introduktion
@@ -97,11 +91,3 @@ Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-li
 Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.com/).
 ### Var kan jag få support för Aspose.Slides för Java?
 För stöd och diskussioner, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

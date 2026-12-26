@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中格式化表格行內的文本
 
 ## 介紹
@@ -93,11 +87,3 @@ Aspose.Slides 適用於多個平台，包括.NET 和 C++。但是，對於 Java�
 是的，您可以從 [購買頁面](https://purchase。aspose.com/buy).
 ### Aspose.Slides for Java 支援哪些檔案格式？
 Aspose.Slides for Java 支援多種格式，包括 PPT、PPTX、ODP 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

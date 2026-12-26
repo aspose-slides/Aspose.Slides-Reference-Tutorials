@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint 그리드 최적화: 단계별 가이드
 ## 소개
 PowerPoint 슬라이드의 기본 간격 제약에서 벗어나고 싶으신가요? 최적의 그리드 속성을 사용하면 프레젠테이션을 크게 향상시켜 더욱 강렬하고 전문적인 느낌을 줄 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Python을 사용하여 슬라이드 그리드 속성을 최적화하는 방법을 안내합니다.
@@ -120,11 +115,3 @@ Aspose.Slides는 Pandas와 같은 데이터 분석 도구와 통합하여 동적
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 Aspose.Slides Python을 사용하여 PowerPoint 프레젠테이션에 대한 숙련도를 높이기 위해 이러한 리소스를 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

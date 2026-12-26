@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính đoạn văn kết thúc trong Java PowerPoint
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Có, Aspose.Slides hỗ trợ xuất bản trình bày sang nhiều định dạ
 Có, bạn có thể thêm hoạt ảnh và hiệu ứng chuyển tiếp vào slide thông qua API Aspose.Slides.
 ### Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề hoặc có thắc mắc?
 Bạn có thể ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để hỗ trợ và thảo luận cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

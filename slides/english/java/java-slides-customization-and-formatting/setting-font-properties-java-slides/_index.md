@@ -7,14 +7,7 @@ weight: 15
 url: /java/customization-and-formatting/setting-font-properties-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Font Properties in Java Slides
-
 
 ## Introduction to Setting Font Properties in Java Slides
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Access and customize text elements' font properties here
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

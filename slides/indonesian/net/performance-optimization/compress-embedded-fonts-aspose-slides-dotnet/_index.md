@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengoptimalkan Presentasi PowerPoint: Kompres Font Tertanam Menggunakan Aspose.Slides untuk .NET
 ## Panduan Optimasi Kinerja
 **Alamat URL-nya**: mengoptimalkan-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Siap untuk mengoptimalkan lebih lanjut? Bereksperimenlah dengan berbagai present
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Cobalah Aspose.Slides for .NET untuk menyederhanakan alur kerja presentasi Anda. Bagikan kisah sukses Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

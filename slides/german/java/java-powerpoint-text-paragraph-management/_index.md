@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Text- und Absatzverwaltung
 
 ## Einführung
@@ -63,11 +57,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java Absatzaufzählungszeichen in P
 Erfahren Sie, wie Sie mit Aspose.Slides für Java programmgesteuert Absatzeinzüge in PowerPoint-Folien festlegen. Optimieren Sie mühelos die Formatierung Ihrer Präsentation.
 ### [Absätze in PowerPoint mit Java ausrichten](./align-paragraphs-powerpoint-java/)
 Erfahren Sie, wie Sie Absätze in PowerPoint-Präsentationen mit Aspose.Slides für Java ausrichten. Folgen Sie unserer Schritt-für-Schritt-Anleitung für präzise Formatierung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi Render di PowerPoint
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Ya, Anda dapat mengontrol bagaimana animasi ditangani selama proses rendering, t
 Tentu saja! Aspose.Slides memungkinkan Anda untuk mengatur latar belakang khusus untuk slide sebelum merendernya.
 ### Apakah ada cara untuk merender slide langsung ke dokumen PDF?
 Ya, Aspose.Slides menyediakan fungsionalitas untuk langsung mengonversi presentasi PowerPoint ke berkas PDF dengan fidelitas tinggi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

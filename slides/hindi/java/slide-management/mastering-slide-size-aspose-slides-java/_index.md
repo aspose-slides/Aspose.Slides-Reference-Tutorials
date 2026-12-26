@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके स्लाइड आकार का मिलान और क्लोन कैसे करें
 
 ## परिचय
@@ -183,11 +178,3 @@ A5: हाँ, Aspose.Slides PDF, ODP, और अन्य सहित कई �
 - **मुफ्त परीक्षण**: [Aspose.Slides आज़माएँ](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी पहुँच प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

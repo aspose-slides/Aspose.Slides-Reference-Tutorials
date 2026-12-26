@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Resimle Doldurulmuş Dikdörtgen Şekli Nasıl Eklenir
 Görsel olarak çekici PowerPoint sunumları oluşturmak, izleyicilerinizin dikkatini çekmenin mesajınızın etkinliğini önemli ölçüde etkileyebileceği günümüzün dijital ortamında olmazsa olmazdır. İster iş toplantılarına ister eğitim derslerine hazırlanıyor olun, slaytlara resimle dolu şekiller gibi grafikler eklemek onları daha ilgi çekici ve akılda kalıcı hale getirebilir. Bu eğitim, Aspose.Slides for .NET kullanarak resimle dolu bir dikdörtgen şekli ekleme konusunda size rehberlik edecektir.
 
@@ -136,11 +131,3 @@ Evet, ayarlayarak `TileOffsetX`, `TileOffsetY`ve diğer döşeme özellikleri `I
 - [Ücretsiz Deneme ve Geçici Lisanslar](https://releases.aspose.com/slides/net/)
 
 Daha fazla destek için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

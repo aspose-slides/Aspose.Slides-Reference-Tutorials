@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar Pythagoras sats i PowerPoint med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -180,11 +175,3 @@ A5: Besök [Asposes supportforum](https://forum.aspose.com/c/slides/11) för hj�
 - **Köp en licens**Besök [Köpsida](https://purchase.aspose.com/buy) för mer information om licensiering.
 - **Gratis provperiod**Börja utforska med [Asposes gratis provperiod](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**: Erhåll en tillfällig licens från [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

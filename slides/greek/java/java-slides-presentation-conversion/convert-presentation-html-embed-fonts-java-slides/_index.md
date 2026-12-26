@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης σε HTML με ενσωμάτωση όλων των γραμματοσειρών σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή παρουσίασης σε HTML με ενσωμάτωση όλων των γραμματοσειρών σε διαφάνειες Java
 
@@ -116,11 +109,3 @@ finally
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.Slides για Java στη διεύθυνση [Aspose.Slides για αναφορές API Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

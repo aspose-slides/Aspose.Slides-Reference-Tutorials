@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ Slide trong Aspose.Slides
-
 
 Nếu bạn đang muốn tạo hình thu nhỏ slide trong các ứng dụng .NET của mình bằng Aspose.Slides, bạn đã đến đúng nơi rồi. Tạo hình thu nhỏ slide có thể là một tính năng hữu ích trong nhiều tình huống khác nhau, chẳng hạn như xây dựng trình xem PowerPoint tùy chỉnh hoặc tạo bản xem trước hình ảnh của các bài thuyết trình. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn từng bước trong quy trình. Chúng tôi sẽ đề cập đến các điều kiện tiên quyết, nhập không gian tên và chia nhỏ từng ví dụ thành nhiều bước, giúp bạn dễ dàng triển khai việc tạo hình thu nhỏ slide một cách liền mạch.
 
@@ -119,11 +112,3 @@ A: Có, bạn có thể điều chỉnh kích thước bằng cách sửa đổi
 A: Có, Aspose.Slides là giải pháp mạnh mẽ cho cả ứng dụng cá nhân và thương mại. Bạn có thể tìm thấy thông tin chi tiết về cấp phép trên trang web Aspose.
 
 Để được hỗ trợ thêm hoặc có thắc mắc, vui lòng truy cập [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

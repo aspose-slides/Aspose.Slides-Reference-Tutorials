@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj cień zewnętrzny w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -129,11 +123,3 @@ Tak, efekty można stosować nie tylko do kształtów, ale także do poszczegól
 
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Slides?
 Możesz zapoznać się z [dokumentacja](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe informacje na temat interfejsu API i zapoznać się z [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia społeczności i dyskusji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

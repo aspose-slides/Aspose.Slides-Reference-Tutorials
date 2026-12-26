@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 저장 작업
-
 
 ## 소개
 
@@ -40,11 +33,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 프로�
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 스트림에 저장하는 방법을 알아보세요. 원활한 통합을 위한 단계별 가이드를 따라해 보세요.
 ### [비밀번호로 PowerPoint 저장](./save-powerpoint-with-password/)
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 암호 보호를 추가하는 방법을 알아보세요. 슬라이드를 간편하게 보호하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

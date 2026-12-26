@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Σχήματος και Μικρογραφίας στο PowerPoint της Java
 
 ## Εισαγωγή
@@ -60,11 +54,3 @@
  Μάθετε πώς να δημιουργήσετε ένα Summary Zoom στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java με αυτό το ολοκληρωμένο βήμα προς βήμα σεμινάριο.
 ### [Δημιουργία πλαισίου ζουμ στο PowerPoint](./create-zoom-frame-powerpoint/)
 Μάθετε πώς να δημιουργείτε ελκυστικά πλαίσια ζουμ στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Ακολουθήστε τον οδηγό μας για να προσθέσετε διαδραστικά στοιχεία στις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

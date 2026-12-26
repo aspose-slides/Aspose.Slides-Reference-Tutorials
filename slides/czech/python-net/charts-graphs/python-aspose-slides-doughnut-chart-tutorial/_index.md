@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit prstencové grafy v Pythonu pomocí Aspose.Slides: Podrobný návod
 
 oblasti vizualizace dat může efektivní prezentace informací významně ovlivnit porozumění a rozhodování. Ať už vytváříte obchodní prezentaci nebo analyzujete složité datové sady, grafy jsou nezbytnými nástroji. Mezi různými typy grafů poskytují prstencové grafy atraktivní způsob, jak reprezentovat proporcionální data s intuitivním středovým otvorem. Tato podrobná příručka vás provede vytvořením prstencového grafu v Pythonu pomocí Aspose.Slides – výkonné knihovny pro manipulaci s prezentacemi.
@@ -179,11 +174,3 @@ Dodržováním tohoto návodu jste se naučili, jak vytvářet dynamické prsten
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/python-net/)
 - [Fórum komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

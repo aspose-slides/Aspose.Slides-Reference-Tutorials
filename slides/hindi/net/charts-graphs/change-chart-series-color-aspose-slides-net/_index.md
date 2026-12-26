@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में चार्ट श्रृंखला का रंग कैसे बदलें
 
 ## परिचय
@@ -165,11 +160,3 @@ pres.Save(dataDir + "/output.pptx");
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides में महारत हासिल करके, आप अपनी विशिष्ट आवश्यकताओं के अनुरूप गतिशील और आकर्षक प्रस्तुतिकरण बनाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

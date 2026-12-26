@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Segmen ke Bentuk Geometri di PowerPoint
 
 ## Perkenalan
@@ -86,11 +80,3 @@ Aspose.Slides untuk Java adalah pustaka berbayar, tetapi Anda dapat mengunduhnya
 Anda dapat menambahkan berbagai bentuk termasuk persegi panjang, elips, garis, dan bentuk geometri khusus.
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Anda bisa mendapatkan dukungan dari [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas dan pengembang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

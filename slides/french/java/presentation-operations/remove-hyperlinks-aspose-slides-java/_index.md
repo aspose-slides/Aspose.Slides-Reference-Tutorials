@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les hyperliens d'une présentation PowerPoint avec Aspose.Slides Java
 
 ## Introduction
@@ -169,11 +164,3 @@ A5 : Oui, vous pouvez parcourir les répertoires et appliquer la même logique 
 - **Forum d'assistance :** Rejoignez les discussions et obtenez de l'aide sur [Forums Aspose](https://forum.aspose.com/c/slides/11).
 
 L'implémentation d'Aspose.Slides pour gérer vos fichiers PowerPoint peut considérablement améliorer vos capacités de traitement de documents. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

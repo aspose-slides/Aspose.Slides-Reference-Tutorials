@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tô màu biểu đồ với Aspose.Slides cho .NET
-
 
 Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình thêm màu vào các điểm dữ liệu trong biểu đồ bằng Aspose.Slides cho .NET. Aspose.Slides là một thư viện mạnh mẽ để làm việc với các bài thuyết trình PowerPoint trong các ứng dụng .NET. Thêm màu vào các điểm dữ liệu trong biểu đồ có thể giúp bài thuyết trình của bạn hấp dẫn hơn về mặt thị giác và dễ hiểu hơn.
 
@@ -39,7 +32,6 @@ Trước khi bạn có thể làm việc với Aspose.Slides cho .NET, bạn c�
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 Trong ví dụ này, chúng ta sẽ thêm màu cho các điểm dữ liệu trong biểu đồ bằng cách sử dụng loại biểu đồ Sunburst.
 
@@ -123,11 +115,3 @@ Thêm màu vào các điểm dữ liệu trong biểu đồ là một cách mạ
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Slides dành cho .NET?
    Để được hỗ trợ và thảo luận, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

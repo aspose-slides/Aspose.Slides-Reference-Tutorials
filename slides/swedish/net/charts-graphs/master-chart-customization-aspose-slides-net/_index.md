@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassning av huvuddiagram i Aspose.Slides .NET: Dölja och förbättra diagramelement
 
 ## Introduktion
@@ -177,11 +172,3 @@ Redo att ta dina presentationsfärdigheter till nästa nivå? Testa att implemen
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här guiden ger dig en omfattande metod för att anpassa diagram i dina presentationer med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

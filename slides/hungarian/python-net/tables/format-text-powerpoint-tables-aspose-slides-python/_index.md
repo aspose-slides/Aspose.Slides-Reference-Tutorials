@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg szövegformázást egy PowerPoint táblázat sorában az Aspose.Slides Python használatával
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Ez az oktatóanyag lépésről lépésre bemutatta a PowerPoint táblázatsorokb
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Emeld a következő szintre ezeket az anyagokat, és kezdj el lenyűgöző prezentációkat készíteni könnyedén!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

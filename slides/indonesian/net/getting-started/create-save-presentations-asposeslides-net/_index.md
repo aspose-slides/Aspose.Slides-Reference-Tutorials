@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Presentasi Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -148,11 +143,3 @@ A: Periksa dokumentasi dan forum komunitas untuk solusi, atau lihat [Aspose duku
 - **Beli Lisensi:** Beli lisensi untuk penggunaan produksi melalui [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Coba Uji Coba Gratis:** Mulailah dengan uji coba gratis untuk mengevaluasi fitur di [Uji Coba Aspose](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara:** Minta lisensi sementara dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

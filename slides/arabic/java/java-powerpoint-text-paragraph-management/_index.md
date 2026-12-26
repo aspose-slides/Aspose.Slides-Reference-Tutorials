@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة النصوص والفقرات في Java PowerPoint
 
 ## مقدمة
@@ -63,11 +57,3 @@
 تعلّم كيفية ضبط المسافات البادئة للفقرات في شرائح PowerPoint برمجيًا باستخدام Aspose.Slides لجافا. حسّن تنسيق عرضك التقديمي بسهولة.
 ### [محاذاة الفقرات في PowerPoint باستخدام Java](./align-paragraphs-powerpoint-java/)
 تعلّم كيفية محاذاة الفقرات في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. اتبع دليلنا خطوة بخطوة للتنسيق الدقيق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

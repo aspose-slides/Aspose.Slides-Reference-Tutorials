@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm cột vào hộp văn bản trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm cột v
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thử triển khai giải pháp này để xem nó có thể biến đổi bài thuyết trình PowerPoint của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

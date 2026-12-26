@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके पैराग्राफ में लाइनों की गणना कैसे करें
 
 ## परिचय
@@ -161,11 +156,3 @@ Console.WriteLine("Lines Count after changing shape width = {0}", newLineCount);
 - [निःशुल्क परीक्षण जानकारी](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

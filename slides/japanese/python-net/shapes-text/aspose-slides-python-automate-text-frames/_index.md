@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pythonでスライドのテキストフレームを自動化：自動調整とカスタマイズのためのAspose.Slidesの習得
 
 ## 導入
@@ -172,11 +167,3 @@ Aspose.Slides for Python を使って、プレゼンテーション内のテキ�
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルを受ける](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

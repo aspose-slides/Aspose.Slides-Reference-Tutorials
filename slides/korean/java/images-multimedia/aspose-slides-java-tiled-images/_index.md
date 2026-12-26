@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 슬라이드에 타일 이미지를 추가하는 방법
 
 ## 소개
@@ -186,11 +181,3 @@ A: Maven이나 Gradle 종속성 관리자를 사용하여 포함할 수도 있�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11) 
 
 지금 당장 Aspose.Slides for Java를 사용해 보고 프레젠테이션 수준을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

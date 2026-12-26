@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí 3D rotace v prezentacích s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -68,11 +62,3 @@ Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podp
 Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu podrobnou dokumentaci k Aspose.Slides pro .NET?
 Dokumentace je k dispozici [zde](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

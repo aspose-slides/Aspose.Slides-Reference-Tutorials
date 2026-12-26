@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kiểm soát chữ ghép phông chữ khi xuất bản trình bày sang HTML bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ A: Bạn có thể sử dụng Aspose.Slides trong mã nguồn phụ trợ để
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để quản lý các chữ ghép phông chữ trong bản xuất bản trình bày của mình bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

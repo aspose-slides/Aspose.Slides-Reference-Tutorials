@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Slides Java لعرض تقديمي لبرنامج PowerPoint
 
 اكتشف قوة Aspose.Slides لجافا في أتمتة عروض PowerPoint التقديمية ومعالجتها. سيرشدك هذا البرنامج التعليمي الشامل خلال العمليات الأساسية، مثل تحميل العروض التقديمية، والوصول إلى أشكال الشرائح، وحساب اتجاهات الأشكال.
@@ -199,11 +194,3 @@ A1: إنها مكتبة لإدارة عروض PowerPoint في تطبيقات Jav
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/)
 
 ابدأ رحلتك لإتقان Aspose.Slides Java للتعامل بكفاءة مع PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

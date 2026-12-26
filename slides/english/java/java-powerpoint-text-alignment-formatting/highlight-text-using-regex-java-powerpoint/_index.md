@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-text-alignment-formatting/highlight-text-using-regex-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Highlight Text using Regex in Java PowerPoint
 
 ## Introduction
@@ -70,11 +64,3 @@ You can explore detailed examples and comprehensive documentation [here](https:/
 Absolutely, it offers extensive text manipulation features beyond highlighting, including font styling, alignment, and more.
 ### Can I try Aspose.Slides for Java before purchasing?
 Yes, you can start with a [free trial](https://releases.aspose.com/) to evaluate its capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

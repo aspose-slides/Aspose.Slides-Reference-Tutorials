@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencování a inicializace Java Slides
-
 
 Ve světě Java Slides jsou licencování a inicializace klíčovými prvními kroky. Aspose.Slides pro Javu poskytuje výkonnou platformu pro vytváření úžasných prezentací a slideshow. V tomto článku vás provedeme procesem licencování a inicializace Aspose.Slides pro Javu a zajistíme vám všechny nástroje, které potřebujete k vytváření poutavých prezentací.
 
@@ -46,11 +39,3 @@ Závěrem lze říci, že licencování a inicializace Aspose.Slides pro Javu js
 ## Výukové programy pro licencování a inicializaci Java Slides
 ### [Měřené licencování v Javě Slides](./metered-licensing-java-slides/)
 Optimalizujte svůj Aspose.Slides pro použití v Javě pomocí měřeného licencování. Naučte se, jak jej nastavit a sledovat spotřebu API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

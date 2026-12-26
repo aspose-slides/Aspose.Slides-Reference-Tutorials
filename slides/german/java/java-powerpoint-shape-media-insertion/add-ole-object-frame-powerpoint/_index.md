@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-Objektrahmen in PowerPoint hinzufügen
 
 ## Einführung
@@ -88,11 +82,3 @@ Absolut! Aspose.Slides bietet umfangreiche Optionen zum Anpassen des Aussehens u
 Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
 ### Wo finde ich Unterstützung für Aspose.Slides für Java?
 Sie können im Aspose.Slides-Forum Unterstützung und Hilfe suchen. [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

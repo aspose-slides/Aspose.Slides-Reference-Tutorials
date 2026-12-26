@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Validieren von gruppierten Säulendiagrammen mit Aspose.Slides .NET
 
 In der dynamischen Welt der Datenpräsentation sind Diagramme unverzichtbare Werkzeuge, um komplexe Informationen effizient zu vermitteln. Dieses Tutorial führt Sie durch die Erstellung und Validierung eines gruppierten Säulendiagramms mit **Aspose.Slides für .NET**.
@@ -143,11 +138,3 @@ A5: Sehen Sie sich die Aspose.Slides-Dokumentation an, um mehr über zusätzlich
 - **Support-Forum**: [Aspose Slides-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie diese Techniken beherrschen, können Sie optisch ansprechende und funktionale Diagramme erstellen, die Ihre Präsentationen aufwerten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

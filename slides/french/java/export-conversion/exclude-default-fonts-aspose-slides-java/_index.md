@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment exclure les polices par défaut de la conversion HTML avec Aspose.Slides pour Java
 ## Introduction
 Lors de la conversion de présentations au format HTML, il est essentiel de conserver vos polices personnalisées en raison des paramètres par défaut. Ce guide explique comment Aspose.Slides pour Java peut vous aider à exclure ces paramètres par défaut et à garantir une typographie cohérente sur différentes plateformes.
@@ -123,11 +118,3 @@ Expérimentez différentes exclusions de polices et observez leur impact sur le 
 - [Essai gratuit](https://releases.aspose.com/slides/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

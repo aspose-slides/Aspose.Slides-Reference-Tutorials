@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides .NET: добавление диаграмм и формул в презентации PowerPoint
 
 ## Введение
@@ -194,11 +189,3 @@ presentation.Save(outpptxFile, SaveFormat.Pptx);
   Да, Aspose предоставляет аналогичные библиотеки для Java, C++, Python и других языков.
 - **Где я могу найти больше ресурсов по использованию Aspose.Slides?**
   Посетите [Документация Aspose](https://docs.aspose.com/slides/net/) или присоединяйтесь к форумам их сообщества для получения поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

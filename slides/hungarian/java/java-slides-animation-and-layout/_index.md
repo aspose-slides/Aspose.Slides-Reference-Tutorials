@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diák animáció és elrendezés
-
 
 Szeretnéd életet lehelni a prezentációidba, és lebilincselő diákat készíteni Java segítségével? Az Aspose.Slides for Java a tökéletes megoldás. Ebben az átfogó útmutatóban bemutatjuk, hogyan sajátíthatod el a Java diák animációját és elrendezését, hogy prezentációid kitűnjenek a többi közül.
 
@@ -50,11 +43,3 @@ Optimalizáld Java prezentációidat az Aspose.Slides for Java segítségével. 
 Optimalizáld prezentációidat sorozatanimációkkal az Aspose.Slides Java verziójában. Kövesd lépésről lépésre szóló útmutatónkat forráskódpéldákkal, hogy lebilincselő PowerPoint animációkat hozhass létre.
 ### [Sorozatelemek animálása Java diákban](./animating-series-elements-java-slides/)
 Tanuld meg, hogyan animálhatsz sorozatelemeket PowerPoint diákon az Aspose.Slides for Java használatával. Kövesd ezt az átfogó, lépésről lépésre szóló útmutatót forráskóddal, hogy még jobbá tedd a prezentációidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

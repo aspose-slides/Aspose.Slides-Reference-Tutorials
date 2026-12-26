@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء صور مصغرة للأشكال في PowerPoint باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,11 +165,3 @@ img.save(dataDir + "/Shape_thumbnail_out.png", ImageFormat.Png);
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [النسخة التجريبية المجانية والتراخيص المؤقتة](https://releases.aspose.com/slides/java/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

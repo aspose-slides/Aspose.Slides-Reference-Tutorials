@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia's klonen in presentaties met Aspose.Slides .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -164,11 +159,3 @@ A: Optimaliseer het geheugengebruik door bronnen te beheren en efficiënte datas
 - **Ondersteuningsforum**: Neem deel aan de gemeenschap of zoek ondersteuning bij [Aspose's forum](https://forum.aspose.com/c/slides/11).
 
 We hopen dat deze tutorial nuttig is geweest. Veel plezier met coderen en gebruik Aspose.Slides voor je presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

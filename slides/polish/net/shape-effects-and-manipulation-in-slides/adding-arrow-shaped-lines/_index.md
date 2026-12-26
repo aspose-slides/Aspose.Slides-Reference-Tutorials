@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie linii w kształcie strzałek do slajdów prezentacji za pomocą Aspose.Slides
 
 ## Wstęp
@@ -87,11 +81,3 @@ Przeglądaj dokumentację [Tutaj](https://reference.aspose.com/slides/net/) aby 
 Tak, możesz wypróbować Aspose.Slides za darmo. Pobierz [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Slides?
 Odwiedź społeczność [forum](https://forum.aspose.com/c/slides/11) W razie pytań lub potrzeby pomocy proszę o kontakt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

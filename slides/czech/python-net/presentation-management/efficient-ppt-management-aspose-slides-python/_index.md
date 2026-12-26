@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí velkých prezentací v PowerPointu: Aspose.Slides pro Python
 
 ## Zavedení
@@ -160,11 +155,3 @@ A1: Ano, s nakonfigurovanými možnostmi správy objektů BLOB dokáže Aspose.
 
 **Q2: Potřebuji k používání těchto funkcí placenou licenci?**
 A2: Bezplatná zkušební verze umožňuje plnou funkčnost. Pro delší používání zvažte zakoupení
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

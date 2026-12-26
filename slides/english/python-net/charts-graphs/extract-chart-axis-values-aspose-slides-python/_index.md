@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Chart Axis Values Using Aspose.Slides for Python: A Step-by-Step Guide
 
 ## Introduction
@@ -167,11 +162,3 @@ By following this guide, you've learned how to extract and display axis values f
 - **Free Trial:** [Try Aspose for Free](https://releases.aspose.com/slides/python-net/)
 - **Temporary License:** [Apply Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

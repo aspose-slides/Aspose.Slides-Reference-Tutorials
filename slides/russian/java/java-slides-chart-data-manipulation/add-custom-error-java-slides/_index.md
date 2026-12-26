@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить пользовательскую ошибку в слайды Java
-
 
 ## Введение в добавление пользовательских планок погрешностей в слайды Java с помощью Aspose.Slides
 
@@ -158,11 +151,3 @@ finally
 ### Можно ли скрыть планки погрешностей для определенных точек данных?
 
 Да, вы можете контролировать видимость планок погрешностей для отдельных точек данных, установив `setVisible` собственность `IErrorBarsFormat` объект.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

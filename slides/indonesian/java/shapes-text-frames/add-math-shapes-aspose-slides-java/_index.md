@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meningkatkan Presentasi: Menambahkan Bentuk Matematika ke Slide dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Ya, Aspose.Slides mendukung berbagai format termasuk berkas PDF dan gambar.
 - **Dokumentasi:** [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
 - **Unduh:** [Rilis Terbaru](https://releases.aspose.com/slides/java/)
 - **Pembelian:** [Beli Aspose.Slides untuk Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

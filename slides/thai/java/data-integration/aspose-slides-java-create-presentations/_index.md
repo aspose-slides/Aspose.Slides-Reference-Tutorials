@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides สำหรับ Java: สร้างการนำเสนอแบบไดนามิก
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ A: แน่นอน ใช้ `Presentation.addClone(ISlide)` วิธีก�
 - **เอกสารประกอบ**:เจาะลึกฟีเจอร์ต่างๆ ได้ที่ [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [Aspose.Slides สำหรับการเปิดตัว Java](https://releases.aspose.com/slides/java/)
 - **ซื้อ**:สำรวจตัวเลือกการซื้อได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

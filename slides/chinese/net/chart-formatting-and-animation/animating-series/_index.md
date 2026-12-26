@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 制作动画图表系列
-
 
 您是否想用动画图表为您的演示文稿增添活力？Aspose.Slides for .NET 可以让您的图表栩栩如生。在本分步指南中，我们将向您展示如何使用 Aspose.Slides for .NET 为图表中的序列添加动画效果。但在深入操作之前，我们先来了解一下先决条件。
 
@@ -31,7 +24,6 @@
 准备一个包含您想要制作动画的现有图表的 PowerPoint 演示文稿 (PPTX)。
 
 现在我们已经满足了先决条件，让我们将过程分解为一系列步骤来为图表系列制作动画。
-
 
 ## 步骤 1：导入必要的命名空间
 
@@ -117,11 +109,3 @@ Aspose.Slides for .NET 支持各种 PowerPoint 版本，包括 PowerPoint 2007 �
 
 ### 我可以在哪里购买 Aspose.Slides for .NET 的许可证？
 您可以从购买页面获取 Aspose.Slides for .NET 的许可证 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

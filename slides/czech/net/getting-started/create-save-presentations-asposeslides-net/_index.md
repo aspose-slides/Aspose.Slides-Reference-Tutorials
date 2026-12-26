@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a uložit prezentaci pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -148,11 +143,3 @@ A: Řešení naleznete v dokumentaci a na komunitních fórech nebo se podívejt
 - **Zakoupení licence:** Zakoupit licenci pro produkční použití prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Vyzkoušejte bezplatnou zkušební verzi:** Začněte s bezplatnou zkušební verzí a otestujte si funkce na [Aspose Trials](https://releases.aspose.com/slides/net/).
 - **Dočasná licence:** Požádejte o dočasnou licenci od [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

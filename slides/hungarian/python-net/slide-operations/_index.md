@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diakezelési oktatóanyagok Aspose.Slides Pythonhoz
 
 Sajátítsd el a diák kezelésének mesteri szintjét részletes Aspose.Slides Python oktatóanyagainkkal. Ezek a lépésről lépésre szóló útmutatók bemutatják, hogyan hozhatsz létre új diákat, másolhatod a meglévő diákat, rendezheted át a diákat, kezelheted a diák elrendezését és rendszerezheted PowerPoint-bemutatóidat programozott módon. Minden oktatóanyag működő Python kódpéldákat, megvalósítási megjegyzéseket és bevált gyakorlatokat tartalmaz, amelyek segítenek olyan alkalmazások létrehozásában, amelyek hatékonyan kezelik a prezentációk tartalmát tiszta, karbantartható kóddal.
@@ -65,11 +60,3 @@ Automatizálja a diák klónozását PowerPoint-bemutatóiban az Aspose.Slides P
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

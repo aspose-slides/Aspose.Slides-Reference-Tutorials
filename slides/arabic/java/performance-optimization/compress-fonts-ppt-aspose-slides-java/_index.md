@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ضغط خطوط PowerPoint باستخدام Aspose.Slides Java للحصول على أحجام ملفات أصغر
 
 ## مقدمة
@@ -167,11 +162,3 @@ pres.save(outPath, SaveFormat.Pptx);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 هل أنت مستعد لتطبيق هذا الحل في عروضك التقديمية؟ انغمس في Aspose.Slides لجافا واستكشف الإمكانات الكاملة لضغط الخطوط تلقائيًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

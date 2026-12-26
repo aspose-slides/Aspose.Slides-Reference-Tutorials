@@ -70,11 +70,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-chart-creation-exportation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất biểu đồ sang Excel và tạo biểu đồ với Aspose.Slides
 
 **Nắm vững các kỹ thuật trực quan hoá dữ liệu với Aspose.Slides cho Java**
@@ -303,17 +298,8 @@ public class Feature4 {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo biểu đồ trong Java với Aspose.Slides – Thêm & Xác thực Biểu đồ](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Khôi phục dữ liệu Workbook từ Biểu đồ PowerPoint bằng Aspose.Slides Java](/slides/java/charts-graphs/recover-workbook-data-powerpoint-charts-aspose-slides-java/)
 - [Cách cập nhật phạm vi dữ liệu biểu đồ PowerPoint bằng Aspose.Slides cho Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

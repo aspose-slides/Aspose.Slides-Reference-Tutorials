@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định hình lại Slide trình bày với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ A: Có, bạn có thể khám phá các tính năng với [dùng thử miễn ph
 A: Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để nhận được sự hỗ trợ và tham gia vào cộng đồng.
 ### H: Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Slides dành cho .NET?
 A: Bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) cho mục đích đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

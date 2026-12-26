@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides في بايثون: كيفية تعديل خاصية "الحفاظ على النص مسطحًا" لأشكال ونصوص PowerPoint
 
 ## مقدمة
@@ -179,11 +174,3 @@ pres.dispose()
 - **منتدى الدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 يقدم هذا البرنامج التعليمي دليلاً شاملاً لتطبيق Aspose.Slides في بايثون لإدارة خصائص النص في PowerPoint. برمجة ممتعة، ونتمنى أن تكون عروضك التقديمية أكثر تأثيرًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

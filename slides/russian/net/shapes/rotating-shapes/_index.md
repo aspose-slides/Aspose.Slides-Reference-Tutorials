@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и вращение прямоугольных фигур в PowerPoint
 
 Aspose.Slides для .NET — это мощный API, позволяющий разработчикам создавать, изменять и конвертировать презентации PowerPoint без необходимости установки Microsoft PowerPoint. В этом примере показано, как создать презентацию с повернутой прямоугольной формой, демонстрируя возможности библиотеки по манипулированию формой.
@@ -19,11 +13,6 @@ Aspose.Slides для .NET — это мощный API, позволяющий р
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/rotating-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -45,11 +34,3 @@ Aspose.Slides для .NET — это мощный API, позволяющий р
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

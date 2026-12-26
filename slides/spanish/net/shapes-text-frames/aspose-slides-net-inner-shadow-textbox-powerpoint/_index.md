@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar un cuadro de texto con sombra interior usando Aspose.Slides para .NET
 
 ## Introducción
@@ -174,11 +169,3 @@ Aprendió a agregar un cuadro de texto con un efecto de sombra interior usando A
 - **Foro de soporte**: [Soporte de diapositivas de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, estarás en el camino correcto para crear presentaciones impresionantes con efectos visuales mejorados usando Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

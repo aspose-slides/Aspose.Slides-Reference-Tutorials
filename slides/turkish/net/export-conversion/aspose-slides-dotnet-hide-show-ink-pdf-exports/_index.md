@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Ustalaşma: PDF Dışa Aktarmalarında Mürekkep Açıklamalarını Gizleme veya Gösterme
 
 ## giriiş
@@ -188,11 +183,3 @@ Bu çözümleri projelerinize uygulamaya hazır mısınız? Deneyin ve belge yö
 - **Satın almak**: https://purchase.aspose.com/buy
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/net/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

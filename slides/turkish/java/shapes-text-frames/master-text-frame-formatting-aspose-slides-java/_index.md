@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java kullanarak PowerPoint'te Etkili Metin Çerçevesi Biçimlendirmesinde Ustalaşma
 
 ## giriiş
@@ -179,11 +174,3 @@ Sonraki adımlar arasında daha karmaşık slayt manipülasyonlarını keşfetme
 - **Ücretsiz Deneme**: [Aspose.Slides'ı deneyin](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

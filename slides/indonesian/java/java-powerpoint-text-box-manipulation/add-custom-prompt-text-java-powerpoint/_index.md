@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Teks Prompt Kustom di Java PowerPoint
 
 ## Perkenalan
@@ -79,11 +73,3 @@ Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/sli
 Anda bisa mendapatkannya [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk mengevaluasi fitur lengkap Aspose.Slides.
 ### Apakah Aspose.Slides untuk Java mendukung penambahan animasi khusus ke slide?
 Ya, Aspose.Slides menyediakan API untuk mengelola animasi slide secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

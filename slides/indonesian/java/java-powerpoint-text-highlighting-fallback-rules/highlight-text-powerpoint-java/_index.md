@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyorot Teks di PowerPoint dengan Java
 
 ## Perkenalan
@@ -70,11 +64,3 @@ Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/te
 Aspose.Slides untuk Java mendukung penyimpanan presentasi dalam berbagai format termasuk PPTX, PPT, PDF, dan banyak lagi.
 ### Apakah Aspose.Slides untuk Java kompatibel dengan Java SE Development Kit?
 Ya, Aspose.Slides untuk Java kompatibel dengan Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

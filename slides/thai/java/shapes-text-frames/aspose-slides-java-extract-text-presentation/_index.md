@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงข้อความจากงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -197,11 +192,3 @@ A5: โหมดนี้จะกำหนดว่าข้อความท�
 - **ดาวน์โหลด**- [Aspose.Slides สำหรับการเปิดตัว Java](https://releases.aspose.com/slides/java/)
 - **ซื้อใบอนุญาต**- [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

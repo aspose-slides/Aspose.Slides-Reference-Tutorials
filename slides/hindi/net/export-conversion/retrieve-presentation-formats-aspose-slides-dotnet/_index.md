@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके प्रस्तुति फ़ाइल स्वरूपों को कैसे प्राप्त करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -183,11 +178,3 @@ switch (info.LoadFormat)
 - **सहायता**: [Aspose फ़ोरम - स्लाइड्स](https://forum.aspose.com/c/slides/11) 
 
 Aspose.Slides के साथ अपनी यात्रा शुरू करें और .NET में स्वचालित प्रस्तुति प्रबंधन की क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

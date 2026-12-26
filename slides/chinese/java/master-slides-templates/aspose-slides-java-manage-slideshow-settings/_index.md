@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：高效管理幻灯片设置和模板
 
 ## 介绍
@@ -193,11 +188,3 @@ Aspose.Slides for Java 可以集成到各种实际场景中：
 
 ## 结论
 在本教程中，您学习了如何使用 Aspose.Slides for Java 有效地管理幻灯片设置。从配置时间和画笔颜色到克隆幻灯片和设置特定的显示范围，这些技术可以帮助开发人员提升演示质量和自动化程度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

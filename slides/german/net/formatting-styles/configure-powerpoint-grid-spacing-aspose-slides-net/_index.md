@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie die Konfiguration des PowerPoint-Rasterabstands mit Aspose.Slides .NET
 
 ## Einführung
@@ -166,11 +161,3 @@ Weitere Informationen und Tools:
 - **Support-Forum:** Greifen Sie auf Community-Hilfe und -Lösungen zu.
 
 Dieses Tutorial soll Ihnen die Konfiguration von PowerPoint-Präsentationen so einfach wie möglich machen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

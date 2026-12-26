@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accès aux propriétés de modification dans les diapositives Java
-
 
 ## Introduction à la modification des propriétés d'accès dans les diapositives Java
 
@@ -125,11 +118,3 @@ Vous pouvez gérer les erreurs grâce aux mécanismes de gestion des exceptions 
 ### Où puis-je trouver plus de documentation et d'exemples ?
 
 Vous pouvez trouver une documentation complète et des exemples de code pour Aspose.Slides pour Java sur [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

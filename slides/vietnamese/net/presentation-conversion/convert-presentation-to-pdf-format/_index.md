@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang định dạng PDF
-
 
 ## Giới thiệu về Aspose.Slides cho .NET
 
@@ -115,11 +108,3 @@ Có, Aspose.Slides hỗ trợ nhiều hiệu ứng động và chuyển tiếp c
 ### Có phiên bản dùng thử không?
 
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Slides cho .NET từ [đây](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

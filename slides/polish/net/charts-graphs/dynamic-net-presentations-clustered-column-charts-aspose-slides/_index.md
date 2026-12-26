@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie dynamicznych prezentacji z wykresami kolumnowymi klastrowanymi w .NET przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -192,11 +187,3 @@ Aby nadal rozwijać swoje umiejętności:
    - Dodaj pakiet do projektu za pomocą Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, zgodnie ze szczegółowym opisem w sekcji dotyczącej instalacji.
 3. **Czy mogę używać Aspose.Slides w zastosowaniach komercyjnych?**
    - Tak, możesz zakupić licencję do użytku komercyjnego [Strona zakupów Aspose](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

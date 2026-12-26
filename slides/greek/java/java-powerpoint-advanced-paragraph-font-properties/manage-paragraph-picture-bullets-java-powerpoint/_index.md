@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση κουκκίδων εικόνων παραγράφων σε Java PowerPoint
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ presentation.save(dataDir + "ParagraphPictureBulletsPPT_out.ppt", SaveFormat.Ppt
 Ναι, μπορείτε να προσθέσετε πολλές παραγράφους με διαφορετικά στυλ κουκκίδων σε ένα μόνο Αυτόματο Σχήμα δημιουργώντας και ρυθμίζοντας κάθε παράγραφο ξεχωριστά.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και υποστήριξη;
 Μπορείτε να βρείτε περισσότερα παραδείγματα στο [απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/) και λάβετε υποστήριξη από την κοινότητα Aspose στο [φόρουμ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان دقة تسميات البيانات في مخططات PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -162,11 +157,3 @@ global using (Presentation pres = new Presentation())
 - **نسخة تجريبية مجانية:** [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة:** [تقدم بطلب للحصول على واحدة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** للاستفسارات، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

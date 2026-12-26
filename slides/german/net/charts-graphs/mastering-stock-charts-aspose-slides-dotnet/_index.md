@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aktiencharts in Aspose.Slides .NET meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -187,11 +182,3 @@ Mit Aspose.Slides .NET erstellen Sie dynamische und aussagekräftige Finanzpräs
 - "Aspose.Slides .NET"
 - "Erstellung von Aktiencharts"
 - „Visualisierung der Finanzberichterstattung“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में महारत हासिल करना: डायरेक्टरी और हाइपरलिंक कार्यक्षमता के साथ प्रस्तुतियाँ बनाना
 
 ## परिचय
@@ -175,11 +170,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 **1. मैं .NET के लिए Aspose.Slides कैसे स्थापित करूं?**
    - आप इसे .NET CLI, पैकेज मैनेजर कंसोल या NuGet पैकेज मैनेजर UI के माध्यम से स्थापित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

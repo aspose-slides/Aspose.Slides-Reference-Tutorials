@@ -37,11 +37,6 @@ url: /tr/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Bir Sunuma Pasta Grafiği Ekleme
 
 ## Giriş
@@ -240,12 +235,3 @@ A: Yes, the `aspose-slides` Maven artifact contains the full charting engine.
 - [Java'da Aspose.Slides ile Pasta Grafik Renklerini Özelleştirme – Tam Kılavuz](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Java'da Aspose.Slides ile Pasta İçinde Pasta Grafiği Oluşturma: Kapsamlı Kılavuz](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Aspose.Slides for Java ile PowerPoint Grafiklerini Canlandırma – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

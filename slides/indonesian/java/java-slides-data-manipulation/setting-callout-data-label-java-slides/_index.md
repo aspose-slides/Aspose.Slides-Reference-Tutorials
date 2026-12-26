@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Callout Untuk Label Data di Java Slides
-
 
 ## Pengantar Pengaturan Callout untuk Label Data di Aspose.Slides untuk Java
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 Berikut ini adalah beberapa opsi penyesuaian umum untuk label data dan keterangan di Aspose.Slides untuk Java. Anda dapat menyesuaikan tampilan lebih lanjut dengan kebutuhan spesifik Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

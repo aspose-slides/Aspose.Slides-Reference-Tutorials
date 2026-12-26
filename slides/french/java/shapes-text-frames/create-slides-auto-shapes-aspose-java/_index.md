@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des diapositives PowerPoint avec des formes automatiques à l'aide d'Aspose.Slides pour Java
 ## Introduction
 Créer des présentations dynamiques par programmation permet de gagner du temps et d'améliorer la cohérence entre les projets. Qu'il s'agisse d'automatiser des rapports ou de générer des diapositives à la volée, maîtriser la création de diapositives en Java est indispensable. Ce guide vous explique comment créer des répertoires, générer des présentations PowerPoint, ajouter des formes automatiques, mettre en forme du texte avec des puces et enregistrer votre travail avec Aspose.Slides pour Java.
@@ -147,11 +142,3 @@ Pour plus d'informations et d'assistance :
 - **Essai gratuit et licence temporaire :** [Téléchargements d'Aspose](https://releases.aspose.com/slides/java/) & [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Posez des questions sur le forum Aspose](https://forum.aspose.com/c/slides/11)
 Expérimentez ces techniques et découvrez comment les intégrer à vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

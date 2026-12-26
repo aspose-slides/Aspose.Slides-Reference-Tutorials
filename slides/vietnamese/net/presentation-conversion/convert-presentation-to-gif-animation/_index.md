@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình thành hình ảnh động GIF
-
 
 Trong thời đại kỹ thuật số ngày nay, nội dung trực quan đóng vai trò quan trọng trong giao tiếp. Đôi khi, bạn có thể cần chuyển đổi bài thuyết trình thành hoạt ảnh GIF để làm cho nó hấp dẫn và dễ chia sẻ hơn. May mắn thay, với sự trợ giúp của Aspose.Slides cho .NET, nhiệm vụ này trở nên đơn giản. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình chuyển đổi bài thuyết trình thành hoạt ảnh GIF bằng mã nguồn sau.
 
@@ -88,11 +81,3 @@ Có, bạn có thể tùy chỉnh hiệu ứng chuyển tiếp và các thông s
 
 ### Câu hỏi 5: Tôi có thể truy cập mã nguồn của hướng dẫn này ở đâu?
 Bạn có thể tìm thấy mã nguồn và nhiều hướng dẫn hơn về Aspose.Slides trong tài liệu [đây](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

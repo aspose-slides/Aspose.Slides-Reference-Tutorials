@@ -66,11 +66,6 @@ url: /el/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Προσθέσετε Διάγραμμα στο PowerPoint Χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός Βήμα‑Βήμα
 
 ## Εισαγωγή
@@ -253,17 +248,8 @@ A: Περιορίστε τον αριθμό σημείων δεδομένων α
 **Δοκιμασμένο Με:** Aspose.Slides for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Περιστρέψετε Τίτλους Άξονα Διαγράμματος στο PowerPoint Χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός Βήμα‑Βήμα](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
 - [Κινούμενα Διαγράμματα PowerPoint Χρησιμοποιώντας το Aspose.Slides για Java – Οδηγός Βήμα‑Βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Πώς να Προσαρμόσετε Χρώματα Διαγράμματος Πίτας σε Java με το Aspose.Slides – Πλήρης Οδηγός](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

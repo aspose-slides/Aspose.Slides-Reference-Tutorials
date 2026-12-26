@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать кольцевые диаграммы в Python с помощью Aspose.Slides: пошаговое руководство
 
 В сфере визуализации данных эффективное представление информации может существенно повлиять на понимание и принятие решений. Независимо от того, создаете ли вы бизнес-презентацию или анализируете сложные наборы данных, диаграммы являются важнейшими инструментами. Среди различных типов диаграмм кольцевые диаграммы предоставляют привлекательный способ представления пропорциональных данных с интуитивно понятным отверстием в центре. Это пошаговое руководство проведет вас через создание кольцевой диаграммы в Python с использованием Aspose.Slides — мощной библиотеки для управления презентациями.
@@ -179,11 +174,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_add_doughnut_callout_out.pptx", slides.ex
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/python-net/)
 - [Форум сообщества Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

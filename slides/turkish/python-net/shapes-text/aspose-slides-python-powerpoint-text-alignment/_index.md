@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python'u Kullanarak PowerPoint'te Metin Hizalamada Ustalaşma
 
 ## giriiş
@@ -229,11 +224,3 @@ Sonraki adımlar arasında Aspose.Slides'ın diğer özelliklerini keşfetmek ve
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Python'da Aspose.Slides ile PowerPoint metin hizalamasında ustalaşma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

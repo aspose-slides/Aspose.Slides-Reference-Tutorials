@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Domine a formatação de células de tabela no PowerPoint
 
 ## Como definir a altura da fonte, o alinhamento do texto e o tipo vertical das células da tabela usando Aspose.Slides para Java
@@ -213,11 +208,3 @@ Pronto para colocar essas técnicas em prática? Comece aplicando-as no seu pró
 
 1. **Como altero o tamanho da fonte de todo o texto em uma célula de tabela?**
    - Usar `PortionFormat.setFontHeight()` para definir a altura de fonte desejada em todas as células.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

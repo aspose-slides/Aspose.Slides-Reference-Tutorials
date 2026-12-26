@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So greifen Sie mit Aspose.Slides für .NET auf PowerPoint-Folienkommentare zu und verwalten diese
 
 ## Einführung
@@ -161,11 +156,3 @@ Um die Funktionen weiter zu erforschen, können Sie diese Funktionalität in gr�
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion unter [Seite „Veröffentlichungen“](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz an von [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und suchen Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

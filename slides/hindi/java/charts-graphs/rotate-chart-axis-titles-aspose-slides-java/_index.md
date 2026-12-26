@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट अक्ष शीर्षकों को कैसे घुमाएँ: एक चरण-दर-चरण मार्गदर्शिका
 ## परिचय
 क्या आप अपने PowerPoint प्रस्तुतियों में चार्ट अक्ष शीर्षकों के अभिविन्यास से जूझ रहे हैं? चार्ट अक्ष शीर्षकों को घुमाने से आपकी प्रस्तुति की पठनीयता और सौंदर्य अपील में उल्लेखनीय वृद्धि हो सकती है। इस ट्यूटोरियल में, हम Aspose.Slides for Java का उपयोग करके चार्ट अक्ष शीर्षकों के लिए रोटेशन कोण सेट करने का तरीका जानेंगे, जिससे आपको अपने PowerPoint चार्ट पर सटीक नियंत्रण मिलेगा।
@@ -117,11 +112,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 हमें उम्मीद है कि यह गाइड आपको Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट अक्ष शीर्षकों को घुमाने की कला में महारत हासिल करने में मदद करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

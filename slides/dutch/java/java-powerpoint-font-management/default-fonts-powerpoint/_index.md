@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardlettertypen in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -79,11 +73,3 @@ kunt ondersteuning voor Aspose.Slides voor Java krijgen via de [Aspose-forums](h
 Ja, u kunt Aspose.Slides voor Java uitproberen via een gratis proefversie die beschikbaar is op [releases.aspose.com](https://releases.aspose.com/).
 ### Waar kan ik een tijdelijke licentie voor Aspose.Slides voor Java verkrijgen?
 U kunt een tijdelijke licentie voor Aspose.Slides voor Java verkrijgen via de [aankooppagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

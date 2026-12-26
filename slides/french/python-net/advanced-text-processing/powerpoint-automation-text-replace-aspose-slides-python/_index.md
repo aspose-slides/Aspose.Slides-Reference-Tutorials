@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser le remplacement de texte dans PowerPoint : Rechercher et remplacer avec Aspose.Slides pour Python
 
 ## Introduction
@@ -170,11 +165,3 @@ Explorez d'autres fonctionnalités d'Aspose.Slides, telles que l'ajout d'éléme
 - **Essai gratuit :** [Essais gratuits d'Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licence temporaire :** [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

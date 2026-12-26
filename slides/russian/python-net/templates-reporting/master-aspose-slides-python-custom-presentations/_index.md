@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Python: создание и настройка слайдов презентации
 
 ## Введение
@@ -183,11 +178,3 @@ A: Конечно. Aspose.Slides можно легко интегрироват�
 - **Скачать**: [Выпуски слайдов Aspose](https://releases.aspose.com/slides/python-net/)
 - **Покупка**: [Купить лицензию Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Начните бесплатную пробную версию](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

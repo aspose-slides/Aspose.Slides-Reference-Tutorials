@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 요약 확대/축소 만들기
 
 ## 소개
@@ -115,11 +109,3 @@ Java용 Aspose.Slides는 개발자가 Java를 사용하여 프로그래밍 방�
 임시면허를 취득할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/).
 ### Java용 Aspose.Slides에 대한 더 많은 예제와 지원은 어디에서 찾을 수 있나요?
 더 많은 예를 찾아보고 지원을 요청할 수 있습니다. [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

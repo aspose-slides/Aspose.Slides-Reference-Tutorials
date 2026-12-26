@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Presentation Creation and Decoration with Aspose.Slides Java
 
 Creating dynamic presentations can be a daunting task, especially when aiming to automate this process within your Java applications. Fortunately, **Aspose.Slides for Java** offers an efficient solution, allowing you to programmatically create and manipulate PowerPoint files. This comprehensive guide will walk you through using Aspose.Slides Java to craft presentations with ease, focusing on creating slides and adding decorative elements.
@@ -186,11 +181,3 @@ To further explore its capabilities, consider diving into more advanced features
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 With this guide, you're well-equipped to leverage Aspose.Slides Java for your presentation automation needs. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

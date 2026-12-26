@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace PowerPointu s Aspose.Slides v Javě
 
 ## Zavedení
@@ -232,11 +227,3 @@ Vyzkoušejte tyto techniky aplikovat v reálném projektu nebo prozkoumejte pokr
 
 **Otázka 5:** Je možné automatizovat přechody mezi snímky pomocí Aspose.Slides v Javě?
 - **A:** Ano, přechody mezi snímky můžete programově nastavit a automatizovat pomocí funkcí Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

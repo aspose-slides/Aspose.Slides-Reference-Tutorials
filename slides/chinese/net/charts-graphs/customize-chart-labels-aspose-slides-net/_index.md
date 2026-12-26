@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 自定义 PowerPoint 图表标签：综合指南
 
 ## 介绍
@@ -170,11 +165,3 @@ Aspose.Slides .NET 提供了广泛的可能性。以下是一些实际用例：
 - **支持**：如需更多帮助，请加入 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
 
 立即踏上创建动态且具有视觉吸引力的演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

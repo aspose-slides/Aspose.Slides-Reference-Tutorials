@@ -69,11 +69,6 @@ url: /tr/java/charts-graphs/create-sunburst-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Kullanarak Aspose.Slides ile Güneş Patlaması Grafikleri Nasıl Oluşturulur
 
 ## Giriş
@@ -161,12 +156,3 @@ Artık Aspose.Slides kullanarak Java'da **güneş patlaması** grafiklerini nas�
 - [Aspose.Slides for Java Kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Dinamik Sunumlar İçin Aspose.Slides Java Kullanarak PowerPoint Grafik Özelleştirmesinde Ustalık](/slides/java/charts-graphs/master-powerpoint-chart-customization-aspose-slides-java/)
 - [Aspose.Slides for Java ile PowerPoint Grafik Kategorilerini Animasyonlu Hale Getirme | Adım Adım Kılavuz](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

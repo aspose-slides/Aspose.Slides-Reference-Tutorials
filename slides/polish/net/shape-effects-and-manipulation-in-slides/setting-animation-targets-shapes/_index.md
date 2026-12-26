@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie celów animacji za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -70,11 +64,3 @@ Nie, Aspose.Slides pozwala na animowanie praktycznie nieograniczonej liczby kszt
 Tak, Aspose.Slides oferuje opcje umożliwiające dostosowanie czasu trwania i harmonogramu każdej animacji.
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.Slides?
 Odkryj [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/) aby uzyskać szczegółowe informacje i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

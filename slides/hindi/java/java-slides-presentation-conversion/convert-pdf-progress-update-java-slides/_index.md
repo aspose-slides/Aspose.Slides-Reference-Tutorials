@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रगति अद्यतन के साथ पीडीएफ में कनवर्ट करें
-
 
 ## जावा के लिए Aspose.Slides का उपयोग करके जावा में प्रगति अपडेट के साथ PowerPoint को PDF में परिवर्तित करने का परिचय
 
@@ -126,12 +119,3 @@ class ExportProgressHandler implements IProgressCallback
 ### मैं पीडीएफ रूपांतरण विकल्पों को कैसे अनुकूलित कर सकता हूं?
 
 आप पीडीएफ रूपांतरण विकल्पों को संशोधित करके अनुकूलित कर सकते हैं `PdfOptions` कॉल करने से पहले ऑब्जेक्ट `presentation.save` विधि। इसमें पृष्ठ का आकार, गुणवत्ता और अन्य जैसे गुण सेट करना शामिल है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

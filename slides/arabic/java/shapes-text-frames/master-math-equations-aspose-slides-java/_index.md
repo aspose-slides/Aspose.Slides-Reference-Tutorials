@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معادلات الرياضيات في العروض التقديمية: دليلك الكامل لاستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -204,11 +199,3 @@ try {
 5. **كيف يمكنني تحسين الأداء عند العمل مع العروض التقديمية الكبيرة؟**
    
    إدارة الموارد بشكل فعال والتخلص من العناصر غير المستخدمة على الفور.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

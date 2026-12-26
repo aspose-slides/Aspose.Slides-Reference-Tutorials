@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera bildkommentarer i Aspose.Slides
 
 ## Introduktion
@@ -94,11 +88,3 @@ A: Utforska dokumentationen [här](https://reference.aspose.com/slides/net/).
 A: Du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 ### F: Var kan jag söka hjälp och support för Aspose.Slides?
 A: Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för samhällsstöd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

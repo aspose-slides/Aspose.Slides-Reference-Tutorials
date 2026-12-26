@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ प्रस्तुति के भीतर स्लाइड की स्थिति समायोजित करें
-
 
 क्या आप अपनी प्रस्तुति स्लाइड्स को फिर से व्यवस्थित करना चाहते हैं और सोच रहे हैं कि Aspose.Slides for .NET के साथ उनकी स्थिति को कैसे समायोजित किया जाए? यह चरण-दर-चरण मार्गदर्शिका आपको प्रक्रिया के माध्यम से ले जाएगी, यह सुनिश्चित करते हुए कि आप प्रत्येक चरण को स्पष्ट रूप से समझते हैं। ट्यूटोरियल में जाने से पहले, आइए उन पूर्वापेक्षाओं और आयात नामस्थानों पर चलते हैं जिनकी आपको शुरुआत करने के लिए आवश्यकता है।
 
@@ -119,11 +112,3 @@ Aspose.Slides for .NET एक लाइब्रेरी है जो डे�
 ### 5. क्या मैं खरीदने से पहले Aspose.Slides for .NET को आज़मा सकता हूँ?
 
 हां, आप .NET के लिए Aspose.Slides का निःशुल्क परीक्षण संस्करण यहां देख सकते हैं [.NET के लिए Aspose.Slides निःशुल्क परीक्षण](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

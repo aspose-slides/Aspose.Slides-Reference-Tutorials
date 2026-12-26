@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ändrar du text i en SmartArt-nod med hjälp av Aspose.Slides för Java
 
 Upptäck hur du enkelt kan ändra texten inom en specifik nod i en SmartArt-grafik i en PowerPoint-presentation med hjälp av **Aspose.Slides för Java**.
@@ -173,11 +168,3 @@ Redo att börja automatisera dina presentationsredigeringar? Implementera den h�
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utnyttja kraften i Aspose.Slides för Java för att ta dina PowerPoint-automatiseringsfärdigheter till nya höjder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie pełnowymiarowych miniatur slajdów za pomocą Aspose.Slides dla Java: kompletny przewodnik
 
 ## Wstęp
@@ -184,11 +179,3 @@ Gotowy do wdrożenia tych rozwiązań? Zacznij tworzyć oszałamiające miniatur
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Zacznij już dziś odkrywać pełen potencjał pakietu Aspose.Slides for Java i przenieś obsługę prezentacji na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

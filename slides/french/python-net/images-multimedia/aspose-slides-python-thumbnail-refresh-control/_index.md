@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le rafraîchissement des vignettes avec Aspose.Slides Python
 
 ## Introduction
@@ -156,11 +151,3 @@ A : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 - **Soutien**: Pour obtenir de l'aide, contactez l'équipe d'assistance sur leur forum.
 
 Plongez dans Aspose.Slides et découvrez ses puissantes fonctionnalités pour améliorer votre flux de travail de gestion de présentation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

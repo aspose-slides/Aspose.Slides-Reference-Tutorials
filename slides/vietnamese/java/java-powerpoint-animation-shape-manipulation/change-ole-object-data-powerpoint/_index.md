@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi dữ liệu đối tượng OLE trong PowerPoint
 
 ## Giới thiệu
@@ -108,11 +102,3 @@ Có, nếu đối tượng OLE là bảng tính Excel, bạn sẽ cần Aspose.C
 Vâng, bạn có thể nhận được một [dùng thử miễn phí](https://releases.aspose.com/) để kiểm tra các tính năng của Aspose.Slides.
 ### Tôi có thể tìm tài liệu về Aspose.Slides ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết về [Trang tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

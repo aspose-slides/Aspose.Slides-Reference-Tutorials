@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصدير نص HTML من شرائح PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -168,11 +163,3 @@ using (StreamWriter sw = new StreamWriter(dataDir + "/output_out.html", false, E
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعزيز فهمك وقدراتك مع Aspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

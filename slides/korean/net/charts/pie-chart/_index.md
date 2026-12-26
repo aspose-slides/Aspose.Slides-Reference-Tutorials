@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint에서 원형 차트 만들기
 
 Aspose.Slides for .NET은 개발자가 PowerPoint 프레젠테이션을 원활하게 제작, 편집 및 조작할 수 있도록 지원하는 강력한 라이브러리입니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 PowerPoint에서 사용자 지정 원형 차트를 만드는 방법을 알아봅니다. 이 가이드는 프레젠테이션 초기화부터 데이터 요소 추가, 레이블 서식 지정, 최종 프레젠테이션 저장까지 모든 과정을 다룹니다. 이 단계별 가이드를 따라 하면 시각적으로 매력적인 PowerPoint 차트를 빠르게 만들 수 있습니다. 자세한 내용은 다음을 참조하세요.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 Aspose.Slides for .NET을 시작하려면 다음 단계를 따르세요.
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET을 시작하려면 다음 단계를 따르세요.
 ## 자원
 [Aspose.Slides 문서](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API 참조](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn Thuộc tính Tùy chỉnh PowerPoint cho Aspose.Slides Python
 
 Hướng dẫn về thuộc tính tùy chỉnh của chúng tôi cung cấp hướng dẫn toàn diện để quản lý siêu dữ liệu trình bày bằng Aspose.Slides trong Python. Các hướng dẫn thực tế này trình bày cách thêm, chỉnh sửa và truy xuất các thuộc tính tài liệu chuẩn và tùy chỉnh, triển khai hệ thống theo dõi tài liệu và tích hợp siêu dữ liệu với các hệ thống bên ngoài. Mỗi hướng dẫn bao gồm các ví dụ mã Python hoàn chỉnh cho các tình huống quản lý siêu dữ liệu phổ biến, giúp bạn xây dựng các ứng dụng mạnh mẽ duy trì thông tin quan trọng về các tệp PowerPoint của bạn trong suốt vòng đời của chúng.
@@ -50,11 +45,3 @@ Tìm hiểu cách quản lý và tùy chỉnh thuộc tính tài liệu PowerPoi
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

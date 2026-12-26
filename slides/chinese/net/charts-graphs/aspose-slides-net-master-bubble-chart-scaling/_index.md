@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for .NET 中的气泡图缩放
 
 ## 介绍
@@ -163,11 +158,3 @@ chart.ChartData.SeriesGroups[0].BubbleSizeScale = 150;
 - **购买许可证：** [立即购买](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证：** [开始](https://releases.aspose.com/slides/net/) & [临时许可](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

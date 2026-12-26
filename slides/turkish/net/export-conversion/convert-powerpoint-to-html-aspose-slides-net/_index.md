@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Gömülü Yazı Tipleriyle PowerPoint'i HTML'ye Dönüştürmede Ustalaşın
 
 ## giriiş
@@ -168,11 +163,3 @@ Bu bilgiyi eyleme geçirmeye hazır mısınız? Bu çözümleri bugün uygulamay
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunum paylaşım deneyiminizi Aspose.Slides .NET ile dönüştürün ve tüm platformlarda tutarlı, yüksek kaliteli içerikler sunun. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

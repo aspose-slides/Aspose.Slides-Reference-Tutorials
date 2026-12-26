@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 SVG 이미지를 모양으로 변환하는 방법
 
 ## 소개
@@ -188,11 +183,3 @@ A5: 슬라이드를 선택적으로 처리하고 Python의 가비지 수집을 �
 - **무료 체험**: 무료 체험판을 통해 시작하세요 [무료 체험 페이지](https://releases.aspose.com/slides/python-net/).
 - **임시 면허**: 추가 시간을 신청하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 토론에 참여하고 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

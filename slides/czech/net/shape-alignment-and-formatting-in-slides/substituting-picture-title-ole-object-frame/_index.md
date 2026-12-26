@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Průvodce vkládáním objektů OLE s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -91,11 +85,3 @@ nejnovější verzi se Aspose.Slides zaměřuje na vkládání a zobrazování o
 Jistě. Máte plnou programovou kontrolu nad objekty OLE, což vám umožňuje upravovat jejich vlastnosti a vzhled podle potřeby.
 ### Existují nějaká omezení velikosti vložených objektů OLE?
 I když existují omezení velikosti, jsou obecně velkorysá. Doporučuje se otestovat s vaším konkrétním případem použití, abyste zajistili optimální výkon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء الجداول وتخصيصها في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -204,11 +199,3 @@ presentation.Save("MergeCells_out.pptx", SaveFormat.Pptx);
 ## موارد
 - [الوثائق الرسمية لـ Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [صفحة منتج Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

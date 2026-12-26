@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint でテキストを効率的に列に分割する
 
 ## 導入
@@ -194,11 +189,3 @@ Aspose.Slides のさらなる機能の探求や、このソリューションを
 - **サポートフォーラム:** [ディスカッションに参加する](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java を自由に実験して探索し、これまで考えられなかった方法でプレゼンテーションを強化してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

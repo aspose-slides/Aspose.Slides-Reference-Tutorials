@@ -7,14 +7,7 @@ weight: 26
 url: /net/presentation-conversion/convert-presentation-to-pdf-with-hidden-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Presentation to PDF with Hidden Slides
-
 
 ## Introduction to Aspose.Slides for .NET
 
@@ -103,11 +96,3 @@ You can download the Aspose.Slides for .NET library from [here](https://releases
 ### Is there any documentation for Aspose.Slides for .NET?
 
 Yes, you can find the documentation and usage examples for Aspose.Slides for .NET at [here](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

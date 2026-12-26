@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 建立組織架構圖：綜合指南
 如果手動建立組織結構圖可能會很麻煩，尤其是對於大型團隊或複雜結構而言。和 **Aspose.Slides for .NET**，您可以有效率、準確地自動執行此流程。本指南將指導您使用 Aspose.Slides for .NET 建立基本組織架構圖。
 
@@ -135,11 +130,3 @@ presentation.Save(outputDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Ppt
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 準備好嘗試了嗎？首先設定您的環境並將 Aspose.Slides 整合到您的下一個專案中，以實現無縫組織結構圖建立。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

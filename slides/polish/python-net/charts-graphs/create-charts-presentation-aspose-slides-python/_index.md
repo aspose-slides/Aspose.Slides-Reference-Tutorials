@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i formatowanie wykresów w prezentacjach PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -211,11 +206,3 @@ Dodawanie i formatowanie wykresów w prezentacjach za pomocą Aspose.Slides ma w
 3. **Prezentacje projektu:** Wykorzystuj wykresy do skutecznego zilustrowania postępów i wyników projektu.
 
 Stosując się do tego przewodnika, możesz wykorzystać Aspose.Slides dla języka Python do tworzenia przyciągających uwagę prezentacji, które się wyróżniają.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

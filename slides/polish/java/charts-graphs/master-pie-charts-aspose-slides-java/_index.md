@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wykresów kołowych w Javie z Aspose.Slides
 
 ## Wstęp
@@ -181,11 +176,3 @@ Opanowałeś już tworzenie i dostosowywanie wykresów kołowych za pomocą Aspo
 - **Zakup**:Uzyskaj licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**: Rozpocznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję w celu dłuższego użytkowania.
 - **Wsparcie**:Pomocy szukaj na forach Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

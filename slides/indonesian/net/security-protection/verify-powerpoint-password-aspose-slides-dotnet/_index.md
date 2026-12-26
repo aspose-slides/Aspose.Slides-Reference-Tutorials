@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memverifikasi Kata Sandi Presentasi PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -164,11 +159,3 @@ A: Kunjungi kantor resmi [Dokumentasi Aspose](https://reference.aspose.com/slide
 - **Forum Dukungan**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Cobalah menerapkan langkah-langkah ini untuk membuka potensi Aspose.Slides untuk .NET dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

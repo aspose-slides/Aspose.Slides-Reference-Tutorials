@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PowerPoint เป็น TIFF ด้วย Notes โดยใช้ Aspose.Slides ใน Java
 
 ## การแนะนำ
@@ -112,11 +107,3 @@ try {
     // บันทึกการนำเสนอในรูปแบบ TIFF พร้อมตัวเลือกที่กำหนดเอง
     pres.save(dir + "TestNotes_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

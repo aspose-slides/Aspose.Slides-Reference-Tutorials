@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงสไลด์ตาม ID ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือการใช้งานที่ครอบคลุม
 
 ## การแนะนำ
@@ -152,11 +147,3 @@ IBaseSlide slide = presentation.GetSlideById(id);
 - **ทดลองใช้งานฟรี**- [ดาวน์โหลดที่นี่](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

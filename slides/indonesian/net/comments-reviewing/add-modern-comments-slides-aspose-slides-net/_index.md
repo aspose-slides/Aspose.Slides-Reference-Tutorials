@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Komentar Modern ke Slide Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Jangan ragu untuk mencoba menerapkan solusi ini dalam proyek Anda!
 - [Dukungan dan Forum](https://forum.aspose.com/c/slides/11)
 
 Dengan menguasai teknik-teknik ini, Anda dapat meningkatkan presentasi PowerPoint Anda secara signifikan dengan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

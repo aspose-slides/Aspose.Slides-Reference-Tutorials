@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie efektów prezentacji 3D za pomocą Aspose.Slides .NET
 ## Wstęp
 Czy chcesz ulepszyć swoje prezentacje za pomocą urzekających efektów trójwymiarowych? Dzięki Aspose.Slides dla .NET programiści mogą łatwo stosować skomplikowane obroty 3D do kształtów w plikach PowerPoint. Ten kompleksowy przewodnik pomoże Ci tworzyć dynamiczne i atrakcyjne wizualnie prezentacje przy użyciu możliwości 3D Aspose.Slides.
@@ -153,11 +148,3 @@ Teraz jesteś przygotowany do stosowania urzekających efektów obrotu 3D za pom
 - **Bezpłatna wersja próbna**:Zacznij od okresu próbnego [Miejsce wydania Aspose](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license).
 - **Forum wsparcia**:Dołącz do dyskusji lub zadaj pytania na Aspose [forum wsparcia](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

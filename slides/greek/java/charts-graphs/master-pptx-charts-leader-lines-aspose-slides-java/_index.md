@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση γραφημάτων PPTX και γραμμών οδηγών με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -201,11 +196,3 @@ public void savePresentation(Presentation pres, String outputPath) {
 - **Απόδειξη με έγγραφα:** [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Λήψη:** [Τελευταίες κυκλοφορίες](https://releases.aspose.com/slides/java/)
 - **Αγορά:** [Αγοράστε τώρα](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides ile Grafik Oluşturmayı Otomatikleştirin: Eksiksiz Bir Kılavuz
 
 ## Python için Aspose.Slides Kullanarak Bir Grafik Düzeni Nasıl Oluşturulur ve Doğrulanır
@@ -157,11 +152,3 @@ Bu eğitimde, Python için Aspose.Slides kullanarak bir grafik düzeninin nasıl
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bugün Aspose.Slides for Python'ı keşfetmeye başlayın ve sunum becerilerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

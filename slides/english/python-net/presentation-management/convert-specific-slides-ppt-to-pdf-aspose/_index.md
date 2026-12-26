@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert Specific PowerPoint Slides to PDF Using Aspose.Slides for Python: A Step-by-Step Guide
 
 ## Introduction

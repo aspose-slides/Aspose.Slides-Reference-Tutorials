@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segment uit geometrische vorm verwijderen in PowerPoint
 
 ## Invoering
@@ -79,11 +73,3 @@ Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.
 Ja, je hebt een licentie nodig voor volledige functionaliteit. Je kunt er een kopen. [hier](https://purchase.aspose.com/buy) of een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik meer documentatie vinden over Aspose.Slides voor Java?
 Er is uitgebreide documentatie beschikbaar [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

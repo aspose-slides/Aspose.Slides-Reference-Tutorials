@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm và Hiển thị Bình luận trên Slide PowerPoint Sử dụng Aspose.Slides cho Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -80,11 +75,3 @@ Xác định ai là người thêm bình luận và bình luận đó sẽ xuấ
 # Thêm bình luận tác giả
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

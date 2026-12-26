@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ cho SmartArt Child Note trong Aspose.Slides
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ A: Có, bạn có thể xin giấy phép tạm thời từ [đây](https://purch
 A: Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để tương tác với cộng đồng, đặt câu hỏi và tìm giải pháp.
 ### H: Tôi có thể mua Aspose.Slides cho .NET không?
 A: Chắc chắn rồi! Khám phá các tùy chọn mua hàng [đây](https://purchase.aspose.com/buy) để khai thác toàn bộ tiềm năng của Aspose.Slides trong các dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

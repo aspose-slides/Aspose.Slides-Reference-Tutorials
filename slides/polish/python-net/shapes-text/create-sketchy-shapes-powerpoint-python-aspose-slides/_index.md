@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć szkicowe kształty w programie PowerPoint za pomocą języka Python i Aspose.Slides
 
 ## Wstęp
@@ -156,11 +151,3 @@ Następnie rozważ wykorzystanie innych funkcji, takich jak animacje i elementy 
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i umiejętności dotyczące Aspose.Slides dla języka Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

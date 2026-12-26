@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Clone PowerPoint Slides and Master Layouts Using Aspose.Slides for Java
 
 ## Introduction
@@ -37,7 +32,6 @@ Before you begin, ensure that your development environment is set up correctly:
 ### Required Libraries and Versions
 - **Aspose.Slides for Java** version 25.4 or later.
   
-
 ### Environment Setup Requirements
 - Ensure you have either Maven or Gradle configured, or be prepared to download the JAR directly.
 
@@ -185,12 +179,3 @@ Ready to try implementing this solution? Start by setting up Aspose.Slides in yo
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Explore these resources to deepen your understanding and expand the capabilities of your Java applications using Aspose.Slides. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

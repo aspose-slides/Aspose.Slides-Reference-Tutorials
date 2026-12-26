@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างการนำเสนอ PowerPoint ด้วยตารางโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/TestTable_out.pptx");
 - **การสนับสนุนและฟอรั่ม**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อปรับปรุงการสร้างงานนำเสนอด้วย Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

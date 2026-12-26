@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radardiagramm erstellen in Java-Folien
-
 
 ## Einführung in das Erstellen eines Radardiagramms in Java-Folien
 
@@ -276,11 +269,3 @@ Informationen zum Anpassen der Achsenbeschriftungen und -formatierung, einschlie
 ### Wie speichere ich das Diagramm in einem anderen Dateiformat?
 
 Sie können das Ausgabeformat ändern, indem Sie die Dateierweiterung im `outPath` Variable und unter Verwendung der entsprechenden `SaveFormat`. Um beispielsweise als PDF zu speichern, verwenden Sie `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

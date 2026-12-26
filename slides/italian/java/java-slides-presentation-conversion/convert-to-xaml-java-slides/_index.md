@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti in XAML in Java Slides
-
 
 ## Introduzione Converti in XAML in Java Slides
 
@@ -169,11 +162,3 @@ Per esportare le diapositive nascoste durante la conversione, impostare `setExpo
 ### Aspose.Slides supporta altri formati di output?
 
 Sì, Aspose.Slides supporta un'ampia gamma di formati di output, inclusi PDF, HTML, immagini e altri. Puoi esplorare queste opzioni nella documentazione dell'API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

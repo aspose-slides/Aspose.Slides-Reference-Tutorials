@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint SmartArt サムネイルの作成を自動化する
 
 ## 導入
@@ -162,11 +157,3 @@ PowerPoint の自動化スキルを次のレベルに引き上げる準備はで
 - **サポートフォーラム**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ PowerPoint プレゼンテーションの自動化を開始し、Aspose.Slides for .NET の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

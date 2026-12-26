@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Metadata Presentasi Tanpa Kata Sandi Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -104,11 +99,3 @@ Fitur ini memungkinkan Anda mengambil metadata dari presentasi tanpa memerlukan 
    // Membuka file presentasi dengan opsi muat yang ditentukan
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

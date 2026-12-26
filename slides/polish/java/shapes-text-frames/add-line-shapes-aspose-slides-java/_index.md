@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać kształt linii do slajdu programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 Witamy w naszym przewodniku krok po kroku dotyczącym ulepszania prezentacji PowerPoint poprzez dodawanie kształtów linii za pomocą potężnej biblioteki Aspose.Slides for Java. Niezależnie od tego, czy automatyzujesz tworzenie prezentacji, czy programowo dostosowujesz slajdy, opanowanie manipulacji elementami slajdu jest kluczowe. W tym samouczku pokażemy Ci, jak z łatwością dodać prosty kształt linii do slajdów PowerPoint.
@@ -179,11 +174,3 @@ Teraz wiesz, jak ulepszyć prezentacje PowerPoint, dodając kształty linii za p
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Fora Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

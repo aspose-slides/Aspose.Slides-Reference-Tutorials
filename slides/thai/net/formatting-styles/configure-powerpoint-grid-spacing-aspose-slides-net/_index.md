@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # กำหนดค่าระยะห่างของตารางใน PowerPoint โดยอัตโนมัติโดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **ฟอรั่มการสนับสนุน:** เข้าถึงความช่วยเหลือและโซลูชันของชุมชน
 
 บทช่วยสอนนี้มุ่งหวังที่จะทำให้ประสบการณ์การกำหนดค่าการนำเสนอ PowerPoint ของคุณราบรื่นที่สุด ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

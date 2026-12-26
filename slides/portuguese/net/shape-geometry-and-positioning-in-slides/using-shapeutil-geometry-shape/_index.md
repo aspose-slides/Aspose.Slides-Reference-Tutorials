@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando Formas Geometrias com o ShapeUtil - Aspose.Slides .NET
 
 ## Introdução
@@ -96,11 +90,3 @@ Sim, você pode encontrar o teste gratuito [aqui](https://releases.aspose.com/).
 Visite o fórum de suporte da comunidade [aqui](https://forum.aspose.com/c/slides/11).
 ### Posso comprar uma licença temporária para o Aspose.Slides para .NET?
 Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

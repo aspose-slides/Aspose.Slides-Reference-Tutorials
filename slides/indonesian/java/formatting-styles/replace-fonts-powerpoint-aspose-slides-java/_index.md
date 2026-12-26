@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengganti Font dalam Presentasi PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda!
 - **Mendukung**: https://forum.aspose.com/c/slides/11
 
 Jangan ragu untuk menghubungi forum Aspose untuk pertanyaan atau bantuan apa pun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

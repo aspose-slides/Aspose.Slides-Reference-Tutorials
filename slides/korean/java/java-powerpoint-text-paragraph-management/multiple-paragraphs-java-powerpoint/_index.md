@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 여러 단락
 
 ## 소개
@@ -121,11 +115,3 @@ Aspose.Slides는 다양한 PowerPoint 형식을 지원하여 여러 버전 간�
 네, 무료 체험판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### 필요한 경우 기술 지원을 어떻게 받을 수 있나요?
 Aspose.Slides 커뮤니티에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

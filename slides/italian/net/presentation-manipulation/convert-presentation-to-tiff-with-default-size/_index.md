@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti la presentazione in TIFF con dimensione predefinita
-
 
 ## Introduzione
 
@@ -94,11 +87,3 @@ Assolutamente sì! Aspose.Slides per .NET offre un'ampia gamma di opzioni per pe
 ### Dove posso trovare maggiori informazioni su Aspose.Slides per .NET?
 
 Per una documentazione completa ed esempi, visitare il [Documentazione di Aspose.Slides per .NET](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

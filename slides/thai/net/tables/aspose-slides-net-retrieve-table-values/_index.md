@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงค่าตารางที่มีประสิทธิผลโดยใช้ Aspose.Slides .NET: คู่มือที่ครอบคลุมสำหรับนักพัฒนา
 
 ค้นพบสิ่งสำคัญเกี่ยวกับการใช้ Aspose.Slides .NET ในการเรียกค้นและจัดการค่าตารางในงานนำเสนอ PowerPoint เพื่อเพิ่มทักษะการจัดการงานนำเสนอของคุณ
@@ -182,11 +177,3 @@ A5: การจัดการหน่วยความจำและกา�
 - **เอกสารประกอบ:** [อ้างอิง Aspose.Slides สำหรับ .NET](https://reference.aspose.com/slides/net/)
 - **ดาวน์โหลด:** [เปิดตัว Aspose.Slides สำหรับ .NET](https://releases.aspose.com/slides/net/)
 - **ซื้อ:** [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

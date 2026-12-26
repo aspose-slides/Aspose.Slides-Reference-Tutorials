@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować prezentacje PowerPoint do plików PDF z nieobsługiwanymi czcionkami za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -170,11 +165,3 @@ Następne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji As
    - Tak, Aspose.Slides obsługuje różne formaty eksportu, takie jak PPTX, XLSX i inne.
 4. **Co zrobić, jeśli moja prezentacja zawiera obrazy lub pliki multimedialne?**
    - Aspose.Slides sprawnie obsługuje osadzone media w prezentacjach podczas konwersji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení režimu rozvržení v Java Slides
-
 
 ## Úvod do nastavení režimu rozvržení v Javě Slides
 
@@ -103,11 +96,3 @@ Ano, polohu a velikost grafu na snímku můžete přizpůsobit pomocí `setX`, `
 ### Kde najdu více informací o Aspose.Slides pro Javu?
 
 Více informací o Aspose.Slides pro Javu naleznete v [dokumentace](https://reference.aspose.com/slides/java/)Obsahuje podrobné reference API a příklady, které vám pomohou efektivně pracovat se snímky a grafy v Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PowerPoint ke Streaming
 
 ## Perkenalan
@@ -73,11 +67,3 @@ Tentu saja! Dengan Aspose.Slides untuk Java, Anda dapat memanipulasi tata letak 
 Ya, Anda dapat mengunduh versi uji coba gratis dari [situs web](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Slides untuk Java?
 Untuk bantuan teknis dan dukungan komunitas, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

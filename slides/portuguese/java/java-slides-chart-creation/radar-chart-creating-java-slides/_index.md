@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criação de gráficos de radar em slides Java
-
 
 ## Introdução à criação de um gráfico de radar em slides Java
 
@@ -276,11 +269,3 @@ Consulte a "Etapa 5" para personalizar os rótulos e a formatação dos eixos, i
 ### Como faço para salvar o gráfico em um formato de arquivo diferente?
 
 Você pode alterar o formato de saída modificando a extensão do arquivo no `outPath` variável e usando o apropriado `SaveFormat`. Por exemplo, para salvar como PDF, use `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

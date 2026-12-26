@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Круговая диаграмма в слайдах Java
-
 
 ## Введение в создание круговой диаграммы в Java Slides с использованием Aspose.Slides
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### Где я могу найти дополнительную информацию и примеры по работе с Aspose.Slides для Java?
 
 Для получения дополнительной информации, подробной документации и дополнительных примеров вы можете посетить [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/). Он предоставляет комплексные ресурсы, которые помогут вам эффективно использовать библиотеку.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

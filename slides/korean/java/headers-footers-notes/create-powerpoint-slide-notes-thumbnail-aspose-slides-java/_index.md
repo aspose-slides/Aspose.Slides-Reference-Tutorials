@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드 노트 축소판 만들기
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 시각적으로 매력적이고 유익한 프레젠테이션을 만드는 것은 매우 중요합니다. 프레젠테이션 슬라이드를 개선하는 데 있어 종종 간과되지만 중요한 측면 중 하나는 슬라이드 노트를 썸네일로 효과적으로 활용하는 것입니다. 이 튜토리얼에서는 Aspose.Slides for Java를 활용하여 PowerPoint 슬라이드와 연결된 노트에서 썸네일 이미지를 만드는 방법을 살펴봅니다.
@@ -158,11 +153,3 @@ A: 네, 슬라이드 컬렉션을 반복하고 동일한 썸네일 생성 논리
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for Java를 사용하여 프레젠테이션을 더욱 멋지게 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

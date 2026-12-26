@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint में फ़ॉन्ट और छवि हेरफेर में महारत हासिल करें
 
 आज के डिजिटल युग में, प्रभावी संचार के लिए आकर्षक प्रस्तुतिकरण बनाना महत्वपूर्ण है। एक आम चुनौती अनुपलब्ध फ़ॉन्ट को संभालना या स्लाइड से छवियों को कुशलतापूर्वक निकालना है। यह ट्यूटोरियल आपको फ़ॉन्ट प्रतिस्थापन और छवि निष्कर्षण का उपयोग करके मार्गदर्शन करता है **जावा के लिए Aspose.Slides**, यह सुनिश्चित करें कि आपकी प्रस्तुतियाँ पेशेवर और परिष्कृत हों।
@@ -185,11 +180,3 @@ class PresentationSetup {
 - [डाउनलोड करना](https://releases.aspose.com/slides/java/)
 - [खरीदना](https://purchase.aspose.com/buy)
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

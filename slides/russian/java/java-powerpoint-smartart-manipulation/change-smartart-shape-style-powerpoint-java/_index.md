@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение стиля фигуры SmartArt в PowerPoint с помощью Java
 
 ## Введение
@@ -77,11 +71,3 @@ presentation.save(dataDir + "ChangeSmartArtStyle_out.pptx", SaveFormat.Pptx);
 Да, вы можете приобрести временную лицензию на Aspose.Slides для Java у [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти подробную документацию по Aspose.Slides для Java?
 Подробную документацию по Aspose.Slides для Java вы можете найти [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

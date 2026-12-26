@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาและแทนที่ข้อความใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 ใช่ Aspose.Slides รองรับรูปแบบไฟล์ PowerPoint ต่างๆ รวมถึง PPT, PPTX และอื่นๆ
 ### ฉันสามารถทดลองใช้ Aspose.Slides สำหรับ Java ก่อนซื้อได้หรือไม่
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

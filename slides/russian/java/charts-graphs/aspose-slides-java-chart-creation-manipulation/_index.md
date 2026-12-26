@@ -60,11 +60,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать областную диаграмму в презентациях с помощью Aspose.Slides на java
 
 ## Введение
@@ -314,17 +309,8 @@ A: Да. Вы можете задать локаль диаграммы или �
 **Тестировано с:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать диаграмму в Java с Aspose.Slides – мастерство создания и проверки](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Сохранение презентаций с диаграммами, используя Aspose.Slides for Java: Полное руководство](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Создание динамических диаграмм в Java‑презентациях: привязка к внешним рабочим книгам с Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

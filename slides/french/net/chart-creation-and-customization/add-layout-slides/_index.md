@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des diapositives de mise en page à la présentation
-
 
 À l'ère du numérique, créer une présentation percutante est une compétence essentielle. Une présentation bien structurée et visuellement attrayante peut transmettre efficacement votre message. Aspose.Slides pour .NET est un outil puissant qui vous permet de créer des présentations percutantes en un rien de temps. Dans ce guide étape par étape, nous vous expliquerons comment utiliser Aspose.Slides pour .NET pour ajouter des diapositives de mise en page à votre présentation. Nous décomposerons le processus en étapes faciles à suivre, vous permettant ainsi de bien maîtriser les concepts. C'est parti !
 
@@ -112,11 +105,3 @@ Vous pouvez obtenir un permis temporaire en visitant [ce lien](https://purchase.
 
 ### Où puis-je obtenir de l'aide ou demander de l'aide avec Aspose.Slides pour .NET ?
 Si vous avez des questions ou avez besoin d'aide, vous pouvez visiter le forum Aspose.Slides pour .NET à l'adresse [Forum communautaire Aspose](https://forum.aspose.com/)La communauté est active et utile pour répondre aux requêtes des utilisateurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

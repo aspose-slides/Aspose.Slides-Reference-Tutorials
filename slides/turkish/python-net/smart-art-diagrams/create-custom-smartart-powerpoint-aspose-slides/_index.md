@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te SmartArt Nasıl Oluşturulur ve Özelleştirilir
 
 ## giriiş
@@ -110,11 +105,3 @@ Son olarak sununuzu belirtilen dizine kaydedin:
 ```python
 # Sunuyu SmartArt\presentation.save("ÇIKTI_DİZİNİNİZ/akıllı_sanat_kuruluş_şeması_düzeni_çıkışı.pptx\ ile kaydedin
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

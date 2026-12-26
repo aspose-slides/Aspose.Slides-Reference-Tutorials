@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 将平铺图像添加到幻灯片
 
 ## 介绍
@@ -186,11 +181,3 @@ pres.save(outFilePath, SaveFormat.Pptx);
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11) 
 
 立即试用 Aspose.Slides for Java 并提升您的演示水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

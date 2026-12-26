@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial over het toevoegen van videoframes met Aspose.Slides voor .NET
 
 ## Invoering
@@ -75,11 +69,3 @@ Absoluut! Je hebt volledige controle over de afspeelopties, zoals de afspeelmodu
 Ja, u kunt de mogelijkheden van Aspose.Slides voor .NET verkennen door de proefversie te downloaden [hier](https://releases.aspose.com/).
 ### V5: Waar kan ik ondersteuning vinden voor Aspose.Slides voor .NET?
 Voor vragen of hulp kunt u terecht op de [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

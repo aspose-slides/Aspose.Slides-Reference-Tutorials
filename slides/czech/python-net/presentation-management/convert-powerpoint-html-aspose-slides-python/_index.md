@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPointu do HTML pomocí Aspose.Slides pro Python: S vloženými obrázky nebo bez nich
 
 ## Zavedení
@@ -190,11 +185,3 @@ A1: Ano, Aspose.Slides pro Python podporuje převod souborů PPTX do HTML s růz
 
 **Q2: Jak efektivně zvládám velké prezentace při převodu?**
 A2: Optimalizujte obrázky před konverzí a pokud možno používejte dávkové zpracování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

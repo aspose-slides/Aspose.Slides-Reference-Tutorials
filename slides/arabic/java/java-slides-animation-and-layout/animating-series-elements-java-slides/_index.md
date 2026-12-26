@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحريك عناصر السلسلة في شرائح Java
-
 
 ## مقدمة إلى تحريك عناصر السلسلة في شرائح Java
 
@@ -134,11 +127,3 @@ finally
 ### هل هناك خيارات رسوم متحركة أكثر تقدمًا متوفرة في Aspose.Slides لـ Java؟
 
 نعم، يوفر Aspose.Slides لجافا مجموعة واسعة من خيارات الرسوم المتحركة المتقدمة، بما في ذلك مسارات الحركة والتوقيت والرسوم المتحركة التفاعلية. يمكنك استكشاف الوثائق والأمثلة التي يوفرها Aspose.Slides لتطبيق الرسوم المتحركة المتقدمة في عروضك التقديمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

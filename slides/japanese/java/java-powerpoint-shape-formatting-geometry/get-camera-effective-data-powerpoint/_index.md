@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでカメラの有効データを取得する
 
 ## 導入
@@ -78,11 +72,3 @@ Aspose.Slides は .NET を含む複数のプログラミング言語で利用で
 はい、商用ライセンスを購入できます [ここ](https://purchase。aspose.com/buy).
 ### Aspose.Slides for Java のドキュメントはどこにありますか?
 ドキュメントは入手可能です [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

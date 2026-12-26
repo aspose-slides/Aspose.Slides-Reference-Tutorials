@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Harita Grafiği
-
 
 ## Java Slaytlarında Harita Grafiğine Giriş Aspose.Slides for Java kullanarak
 
@@ -139,11 +132,3 @@ Evet, ihtiyaç duyduğunuz kadar veri noktası ve kategori ekleyebilirsiniz. Bas
 ### Aspose.Slides for Java'yı projeme nasıl entegre edebilirim?
 
 Kütüphaneyi şu adresten indirin: [Burada](https://releases.aspose.com/slides/java/) ve bunu projenizin sınıf yoluna ekleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

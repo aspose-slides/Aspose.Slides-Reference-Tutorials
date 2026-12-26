@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Geometri Şeklinden Segmenti Kaldır
 
 ## giriiş
@@ -79,11 +73,3 @@ Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](http
 Evet, tam işlevsellik için bir lisansa ihtiyacınız var. Bir tane satın alabilirsiniz [Burada](https://purchase.aspose.com/buy) veya geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java hakkında daha fazla dokümanı nerede bulabilirim?
 Kapsamlı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

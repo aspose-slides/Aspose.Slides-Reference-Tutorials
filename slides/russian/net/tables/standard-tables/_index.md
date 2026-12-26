@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание стандартизированных таблиц в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides для .NET — это мощный API, который позволяет разработчикам создавать, читать, писать, изменять и преобразовывать презентации PowerPoint программным способом без необходимости использования Microsoft PowerPoint. В этом примере показано, как создать стандартизированную таблицу с настраиваемыми границами в презентации PowerPoint.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/standard-tables" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -45,11 +34,3 @@ Aspose.Slides для .NET — это мощный API, который позво
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Sammanfattning av mastering Zoomar in i .NET
 
 ## Introduktion
@@ -87,11 +81,3 @@ Absolut! Du kan inkludera hyperlänkar i dina bilder, och de kommer att fungera 
 Från och med den senaste versionen finns det inga strikta begränsningar för antalet avsnitt du kan lägga till i en presentation.
 ### Finns det en testversion tillgänglig för Aspose.Slides?
 Ja, du kan utforska funktionerna i Aspose.Slides genom att ladda ner [gratis provversion](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

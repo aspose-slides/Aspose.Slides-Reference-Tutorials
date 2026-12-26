@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل عرض شرائح الملاحظات إلى ملف PDF في Java Slides
-
 
 ## مقدمة لتحويل عرض شرائح الملاحظات إلى PDF في Java Slides
 
@@ -114,11 +107,3 @@ options.setNotesPosition(NotesPositions.RightFull);
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة؟
 
 يمكنك العثور على وثائق وأمثلة شاملة لـ Aspose.Slides لـ Java على [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PDF till PowerPoint med Aspose.Slides Java
 
 ## Introduktion
@@ -157,11 +152,3 @@ Redo att komma igång? Fördjupa dina kunskaper med hjälp av resurserna nedan!
 - **Gratis provperiod:** Ladda ner en testversion från [Aspose Gratis Provperiod](https://releases.aspose.com/slides/java/).
 - **Tillfällig licens:** Skaffa en tillfällig licens via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** För frågor, besök [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

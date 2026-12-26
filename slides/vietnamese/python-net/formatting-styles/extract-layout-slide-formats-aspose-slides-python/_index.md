@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Python: Trích xuất định dạng trang trình bày từ PowerPoint
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ Khám phá thêm bằng cách tích hợp Aspose.Slides với các hệ thống 
 - **Giấy phép tạm thời:** [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để cải thiện bài thuyết trình PowerPoint của mình thông qua khả năng truy cập theo chương trình và thao tác định dạng trang chiếu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint で文字ごとにテキストをアニメーション化する
 
 ## 導入
@@ -156,11 +151,3 @@ Aspose.Slides for .NET を使ってテキストを文字ごとにアニメーシ
 - **無料トライアル**無料トライアルで機能をテスト [Aspose 無料トライアル](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**こちらからお申し込みください: [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**助けが必要ですか？ [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

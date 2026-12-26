@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 和 Python 在演示文稿中制作动画形状：分步指南
 
 ## 介绍
@@ -184,11 +179,3 @@ def save_presentation():
    它提供了以编程方式创建和制作幻灯片动画的广泛功能。
 5. **在哪里可以找到有关 Aspose.Slides for Python 的更多资源？**  
    访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

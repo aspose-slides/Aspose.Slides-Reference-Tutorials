@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint írásvédett állapot beállítása ajánlott az Aspose.Slides Java használatával: Könnyen védheti prezentációit
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő prezentác
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή εικόνων ενσωμάτωσης HTML σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή HTML με ενσωμάτωση εικόνων σε διαφάνειες Java
 
@@ -133,12 +126,3 @@ try {
 ### Πώς μπορώ να χειριστώ σφάλματα κατά τη μετατροπή;
 
 Μπορείτε να τυλίξετε τον κώδικα μετατροπής σε ένα μπλοκ try-catch για να χειριστείτε εξαιρέσεις που ενδέχεται να προκύψουν κατά τη διαδικασία μετατροπής.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /sv/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Behärska skapande av bilder och animation med Aspose.Slides för Java
 
 ## Introduktion
@@ -212,12 +207,3 @@ A: En fullt funktionell provversion finns tillgänglig; en köpt licens tar bort
 - [Skapa animerad PowerPoint Java – Animera PowerPoint-diagram med Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Skapa dynamisk PowerPoint Java – Guide till Aspose.Slides animationstyper](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Behärska PowerPoint-skapande med Aspose.Slides för Java: En steg‑för‑steg‑guide](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

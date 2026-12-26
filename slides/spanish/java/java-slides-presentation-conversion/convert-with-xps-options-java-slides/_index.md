@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir con opciones XPS en diapositivas de Java
-
 
 ## Introducción a la conversión con opciones XPS en diapositivas de Java
 
@@ -122,12 +115,3 @@ Sí, Aspose.Slides para Java es una biblioteca comercial y necesita una licencia
 ### ¿Cómo manejo las excepciones al utilizar Aspose.Slides para Java?
 
 Para gestionar excepciones, puede usar bloques try-catch en su código al trabajar con Aspose.Slides. Consulte la documentación para obtener instrucciones específicas sobre el manejo de excepciones.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

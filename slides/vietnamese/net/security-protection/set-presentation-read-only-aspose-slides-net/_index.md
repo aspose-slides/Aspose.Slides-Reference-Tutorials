@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đặt chế độ chỉ đọc cho bài thuyết trình bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -142,11 +137,3 @@ Sẵn sàng tìm hiểu thêm? Hãy thử triển khai các thiết lập bảo 
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách hiểu các bước và tài nguyên này, bạn sẽ được trang bị đầy đủ để quản lý bảo mật bài thuyết trình hiệu quả với Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Harfe Göre Metni Canlandırın
 
 ## giriiş
@@ -156,11 +151,3 @@ Aspose.Slides for .NET kullanarak metni harf harf canlandırmak sunumlarınızı
 - **Ücretsiz Deneme**: Ücretsiz denemeyle özellikleri test edin [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans**: Başvurunuzu buradan yapabilirsiniz: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Yardıma mı ihtiyacınız var? Bize ulaşın [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

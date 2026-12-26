@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administre directorios de forma eficiente y agregue formas de imagen en presentaciones con Aspose.Slides para .NET
 
 ## Introducción
@@ -174,11 +169,3 @@ Al integrar las técnicas de esta guía, podrá gestionar directorios de forma e
 - **Apoyo:** Acceda al soporte de la comunidad en [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial te proporcionará habilidades prácticas para gestionar directorios y mejorar presentaciones con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

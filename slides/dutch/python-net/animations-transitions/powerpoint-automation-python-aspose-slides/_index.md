@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-presentaties automatiseren met Python: vormen en animaties toevoegen met Aspose.Slides voor Python
 
 ## Invoering
@@ -229,11 +224,3 @@ Hier zijn enkele praktijkvoorbeelden:
 In deze tutorial heb je geleerd hoe je PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python. Je kunt nu vormen met tekst toevoegen, animatie-effecten implementeren en interactieve elementen maken met aangepaste padanimaties. Om deze functies verder te verkennen, kun je experimenteren met verschillende vormtypen en animatie-effecten.
 
 **Volgende stappen**: Probeer deze technieken toe te passen op uw eigen projecten en deel uw ervaringen in de reacties hieronder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

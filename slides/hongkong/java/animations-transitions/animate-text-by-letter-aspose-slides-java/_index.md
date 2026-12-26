@@ -53,10 +53,6 @@ url: /zh-hant/java/animations-transitions/animate-text-by-letter-aspose-slides-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Slides 逐字母動畫文字
 
 在當今快速變化的商業環境中，製作吸睛的簡報至關重要，而 **如何動畫文字** 的有效運用能讓您的投影片脫穎而出。在本教學中，您將學會逐字母動畫文字，使每個字元依次出現，為簡報增添精緻、專業的感受。
@@ -269,10 +265,3 @@ A: 如程式碼範例所示，呼叫 `presentation.save("output.pptx", SaveForma
 - [Aspose Slides Maven 相依性 – 使用 Java 動畫 PowerPoint](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
 - [使用 Aspose.Slides for Java 儲存帶動畫的 PowerPoint](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [aspose slides maven - 精通 Java 進階投影片動畫](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

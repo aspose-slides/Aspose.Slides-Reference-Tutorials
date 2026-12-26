@@ -112,10 +112,6 @@ url: /sv/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar stapeldiagram med grupperade kolumner i PowerPoint med Aspose.Slides för Java
 
 Att skapa ett stapeldiagram med grupperade kolumner i en PowerPoint‑fil krävde tidigare tidskrävande XML‑manipulation eller en fullständig Office‑installation. Med **Aspose.Slides for Java** kan du generera diagrammet programatiskt, justera dess data och exportera visualiseringen på sekunder. Denna handledning guidar dig genom att bygga en presentation, infoga ett stapeldiagram med grupperade kolumner och läsa det underliggande dataområdet så att du kan validera eller logga det senare. För mer bakgrund, besök [Aspose website](https://releases.aspose.com/slides/java/).
@@ -290,10 +286,3 @@ Lycka till med diagrammen med Aspose.Slides för Java!
 - [Master PowerPoint Manipulation with Aspose.Slides Java: Comprehensive Guide for Presentation Operations](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Master PowerPoint Slide Automation with Aspose.Slides Java: A Comprehensive Guide for Batch Processing](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Create Sunburst Charts in Java Using Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

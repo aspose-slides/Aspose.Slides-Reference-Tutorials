@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 为 PowerPoint 演示文稿添加数字签名
 
 ## 介绍
@@ -175,11 +170,3 @@ class SecurePPTWithSignature(SecurePPTWithSignature):
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 使用 Aspose.Slides for Python 实现数字签名是增强 PowerPoint 演示文稿安全性和完整性的简单方法。立即探索、集成并保护您的文档！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

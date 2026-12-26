@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik Rendering PowerPoint Java
-
 
 ## Perkenalan
 
@@ -46,11 +39,3 @@ Pelajari cara membuat rendering 3D yang menakjubkan di PowerPoint menggunakan As
 Pelajari cara menampilkan emoji dalam presentasi PowerPoint dengan mudah menggunakan Aspose.Slides untuk Java. Tingkatkan interaksi dengan visual yang ekspresif.
 ### [Opsi Render di PowerPoint](./render-options-powerpoint/)
 Pelajari cara memanipulasi opsi rendering dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Sesuaikan slide Anda untuk mendapatkan dampak visual yang optimal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

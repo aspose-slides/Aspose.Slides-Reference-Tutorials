@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกตำแหน่งข้อความจาก PowerPoint โดยใช้ Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ for paragraph in text_frame.paragraphs:
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยบทช่วยสอนนี้ คุณจะพร้อมสำหรับการจัดการตำแหน่งข้อความในสไลด์ PowerPoint ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

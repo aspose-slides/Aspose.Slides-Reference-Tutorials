@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Grafik Oluşturma ve Formül Hesaplamada Ustalaşma
 
 Bir PowerPoint sunumunda dinamik grafikler oluşturmak ve formül hesaplamaları yapmak, slaytlarınızın görsel çekiciliğini ve veri odaklı içgörülerini önemli ölçüde artırabilir. **Python için Aspose.Slides**, bu görevleri verimli bir şekilde otomatikleştirebilir ve bu da onu profesyonel sunumları programatik olarak oluşturmak isteyen geliştiriciler için paha biçilmez bir araç haline getirir. Bu eğitim, Python için Aspose.Slides kullanarak kümelenmiş sütun grafikleri oluşturma ve grafik veri çalışma kitaplarında formülleri hesaplama konusunda size rehberlik edecektir.
@@ -209,11 +204,3 @@ Bu kılavuzu izleyerek, dinamik PowerPoint grafikleri oluşturmak ve karmaşık 
 - **Birincil anahtar kelime**: Python için Aspose.Slides
 - **İkincil anahtar kelime 1**: PowerPoint grafik oluşturma
 - **İkincil anahtar kelime 2**: PowerPoint'te formül hesaplamaları
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering av Java PowerPoint-manipulation: Extrahera formfasningsdata med Aspose.Slides
 
 ## Introduktion
@@ -31,7 +26,6 @@ Nu ska vi gå vidare till de nödvändiga förutsättningarna innan vi går in p
 För att implementera den här funktionen behöver du:
 - **Aspose.Slides för Java**Ett kraftfullt bibliotek utformat specifikt för att hantera PowerPoint-filer. Versionen som används i den här handledningen är `25.4` med en `jdk16` klassificerare.
   
-
 ### Krav för miljöinstallation
 
 Se till att du har följande inställningar på din maskin:
@@ -190,11 +184,3 @@ A: Även om de är kraftfulla, kanske vissa komplexa effekter eller anpassade an
 - **Gratis provperiod**: [Starta gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

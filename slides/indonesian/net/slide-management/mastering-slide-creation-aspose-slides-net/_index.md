@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Slide: Menambahkan dan Menyesuaikan Teks di Slide .NET dengan Aspose.Slides
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan berbagai elemen slide, seperti g
 - **Dokumentasi:** Jelajahi panduan terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 - **Unduh:** Akses versi terbaru dari [Halaman Rilis](https://releases.aspose.com/slides/net/).
 - **Pembelian & Uji Coba:** Pelajari lebih lanjut tentang opsi lisensi dan uji coba gratis di [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

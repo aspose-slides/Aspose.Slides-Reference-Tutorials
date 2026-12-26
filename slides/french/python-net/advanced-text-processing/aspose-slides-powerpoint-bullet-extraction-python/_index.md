@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'extraction du format de remplissage des puces dans PowerPoint avec Aspose.Slides pour les développeurs Python
 
 ## Introduction
@@ -171,11 +166,3 @@ A4 : Absolument. Aspose.Slides permet de définir et de mettre à jour les styl
 
 **Q5 : Y a-t-il une limite au nombre de diapositives que je peux traiter avec cette méthode ?**
 A5 : La limite pratique dépend de la mémoire et des performances du système, en particulier pour les présentations très volumineuses.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

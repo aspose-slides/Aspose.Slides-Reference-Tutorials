@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Hyperlink
-
 
 ## Perkenalan:
 
@@ -35,11 +28,3 @@ Pelajari cara menambahkan hyperlink ke slide di PowerPoint menggunakan Aspose.Sl
 Pelajari cara mengelola hyperlink secara efektif dalam presentasi menggunakan Aspose.Slides for .NET. Otomatiskan tugas, buat menu interaktif, dan tingkatkan keterlibatan pengguna.
 ### [Pembuatan Hyperlink yang Dapat Diubah](./mutable-hyperlink/)
 Pelajari cara membuat hyperlink yang dapat diubah menggunakan Aspose.Slides untuk .NET. Panduan langkah demi langkah dengan kode sumber untuk presentasi yang dinamis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

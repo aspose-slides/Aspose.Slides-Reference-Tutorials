@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengganti Judul Bingkai Objek OLE dengan Gambar di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Apakah Anda ingin menyempurnakan presentasi PowerPoint Anda dengan mengintegrasikan konten dinamis? Dengan Aspose.Slides untuk Python, Anda dapat dengan mudah mengganti judul bingkai objek OLE dengan gambar. Tutorial ini akan memandu Anda melalui fitur ini, memperlihatkan bagaimana fitur ini dapat mengubah kemampuan presentasi Anda.
@@ -157,11 +152,3 @@ J: Uji coba gratis mungkin memiliki batasan penggunaan. Pertimbangkan untuk memp
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

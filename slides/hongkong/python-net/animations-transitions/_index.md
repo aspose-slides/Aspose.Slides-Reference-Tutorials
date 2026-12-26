@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 動畫和過渡 Aspose.Slides Python 教程
 
 學習使用我們為 Python 開發人員提供的 Aspose.Slides 動畫教學來建立動態簡報。這些詳細的指南將引導您添加幻燈片過渡、實現元素動畫、配置時間和效果以及以程式設計方式建立互動式序列。每個教學都包含實用的 Python 程式碼範例，示範如何建立具有專業動畫效果的引人入勝的簡報，以增強內容傳遞和觀眾參與度。
@@ -92,11 +87,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

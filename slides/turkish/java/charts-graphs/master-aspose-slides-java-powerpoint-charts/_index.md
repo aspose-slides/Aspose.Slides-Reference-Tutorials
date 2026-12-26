@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: PowerPoint Sunumları Oluşturun ve Geliştirin
 
 ## giriiş
@@ -177,11 +172,3 @@ Bu eğitim boyunca, Aspose.Slides kullanarak Java ile PowerPoint sunumları olu�
 - Tekrarlayan raporlar veya panolar için slayt oluşturmanın otomasyonunu keşfedin.
 
 Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

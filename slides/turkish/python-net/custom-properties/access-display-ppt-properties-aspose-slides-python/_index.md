@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PowerPoint Belge Özelliklerine Nasıl Erişilir ve Görüntülenir
 
 ## giriiş
@@ -163,11 +158,3 @@ Bir sonraki adım olarak Aspose.Slides'ın daha fazla özelliğini keşfetmeyi v
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose'un yayın sayfası](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Yardım için şu adresi ziyaret edin: [Aspose destek forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

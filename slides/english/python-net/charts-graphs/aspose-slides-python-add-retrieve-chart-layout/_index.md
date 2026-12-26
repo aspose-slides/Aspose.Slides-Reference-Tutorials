@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides for Python: Add and Retrieve Chart Layout
 
 Visuals play a crucial role in capturing attention and effectively conveying information in presentations. With Aspose.Slides for Python, you can programmatically add sophisticated charts to your slides and retrieve their layout dimensions seamlessly. This tutorial guides you through adding and managing chart layouts using Aspose.Slides, enabling you to create engaging presentations effortlessly.
@@ -161,11 +156,3 @@ Ready to try implementing this solution in your projects? Dive into the resource
 - [Free Trial](https://releases.aspose.com/slides/python-net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

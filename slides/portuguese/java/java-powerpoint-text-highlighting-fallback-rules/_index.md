@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Destaque de texto do PowerPoint em Java e regras de fallback
-
 
 ## Introdução
 
@@ -34,11 +27,3 @@ Seguindo estes tutoriais, você estará bem equipado para aprimorar suas apresen
 Aprenda a destacar texto no PowerPoint usando o Aspose.Slides para Java. Automatize e aprimore apresentações sem esforço com nosso guia detalhado.
 ### [Coleção de regras de fallback no Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Aprenda a gerenciar regras de fallback de fontes em apresentações do PowerPoint usando o Aspose.Slides para Java. Melhore a compatibilidade entre dispositivos sem esforço.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

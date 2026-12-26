@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนผังองค์กรในสไลด์ Java
-
 
 ## บทนำสู่การสร้างแผนผังองค์กรใน Java Slides โดยใช้ Aspose.Slides
 
@@ -111,11 +104,3 @@ finally
 ### เป็นไปได้หรือไม่ที่จะสร้างโครงสร้างองค์กรที่ซับซ้อนที่มีหลายระดับ?
 
 ใช่ Aspose.Slides ช่วยให้คุณสร้างโครงสร้างองค์กรที่ซับซ้อนได้หลายระดับโดยการเพิ่มและจัดเรียงรูปร่างภายในแผนผังองค์กร คุณสามารถกำหนดความสัมพันธ์แบบลำดับชั้นระหว่างรูปร่างต่างๆ เพื่อแสดงโครงสร้างที่ต้องการได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tinta alakú alakzatok kezelése PowerPoint-bemutatókban az Aspose.Slides for Python használatával
 
 ## Bevezetés

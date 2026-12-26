@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحفاظ على النص مسطحًا في Java PowerPoint
 
 ## مقدمة
@@ -72,11 +66,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات Java
 نعم يمكنك شراء الترخيص [هنا](https://purchase.aspose.com/buy).
 ### أين يمكنني الحصول على دعم المجتمع لـ Aspose.Slides لـ Java؟
 انضم إلى منتدى مجتمع Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

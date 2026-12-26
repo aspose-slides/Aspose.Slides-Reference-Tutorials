@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować określone slajdy programu PowerPoint do formatu PDF za pomocą Aspose.Slides dla języka Java
 ## Wstęp
 Czy chcesz udostępniać tylko określone slajdy z prezentacji PowerPoint w formacie PDF? Niezależnie od tego, czy chodzi o dostosowane raporty, selektywne udostępnianie informacji czy wydajne zarządzanie rozmiarem dokumentu, konwersja wybranych slajdów do pliku PDF jest kluczowa. W tym samouczku pokażemy, jak to zrobić, używając Aspose.Slides for Java — potężnej biblioteki zaprojektowanej do programowej pracy z plikami PowerPoint.
@@ -132,11 +127,3 @@ Aby nadal rozwijać swoje umiejętności, poznaj inne funkcje pakietu Aspose.Sli
 - **Bezpłatna wersja próbna**:Odkryj funkcje dzięki dostępnej bezpłatnej wersji próbnej [Tutaj](https://releases.aspose.com/slides/java/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję za pośrednictwem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Współpracuj ze społecznością na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

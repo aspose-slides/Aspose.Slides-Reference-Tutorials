@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpora immagini BLOB in PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -179,11 +174,3 @@ Prova a implementare questa soluzione nel tuo prossimo progetto per sperimentarn
 - **Documentazione**: [Documentazione di Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Scaricamento**: [Aspose.Slides per le versioni .NET](https://releases.aspose.com/slides/net/)
 - **Acquistare**: [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

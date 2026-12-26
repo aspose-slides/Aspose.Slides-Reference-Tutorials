@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegdoboz hozzáadása a diához programozottan Java-val
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/sli
 Szerezhetsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) az Aspose-tól.
 ### Az Aspose.Slides támogatja a prezentációk más formátumokba konvertálását?
 Igen, támogatja a különféle formátumokat, beleértve a PDF-et és a képeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

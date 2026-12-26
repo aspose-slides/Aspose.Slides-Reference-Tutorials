@@ -66,11 +66,6 @@ url: /hi/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java में Aspose.Slides के साथ PowerPoint को एनीमेट कैसे करें – प्रस्तुतियों को आसानी से लोड और एनीमेट करें
 
 ## परिचय
@@ -323,17 +318,8 @@ A: इच्छित `IEffect` प्राप्त करें और `effec
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [aspose slides maven - Master Advanced Slide Animations in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Master Aspose.Slides Java for Dynamic PowerPoint Presentations: A Comprehensive Guide](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

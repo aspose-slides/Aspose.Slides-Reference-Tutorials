@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengklonan dan Kustomisasi Slide dengan Aspose.Slides Python
 
 Selamat datang di panduan definitif tentang pengaturan ukuran slide dan kloning slide menggunakan Aspose.Slides untuk Python! Jika Anda pernah kesulitan mempertahankan dimensi slide yang konsisten saat menduplikasi slide presentasi, tutorial ini akan menunjukkan caranya. Dengan memanfaatkan Aspose.Slides, Anda dapat memastikan bahwa slide kloning Anda benar-benar sesuai dengan sumbernya dalam hal ukuran, memberikan pengalaman yang lancar dalam setiap tugas otomatisasi PowerPoint.
@@ -185,11 +180,3 @@ A5: Banyak pustaka yang bekerja dengan baik secara bersamaan. Misalnya, gunakan 
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

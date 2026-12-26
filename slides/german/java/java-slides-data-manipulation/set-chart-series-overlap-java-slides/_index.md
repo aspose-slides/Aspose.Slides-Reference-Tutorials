@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der Überlappung von Diagrammreihen in Java-Folien
-
 
 ## Einführung in die Festlegung von Diagrammreihenüberlappungen in Java-Folien
 
@@ -118,11 +111,3 @@ Absolut! Aspose.Slides für Java bietet APIs zum Erstellen von Präsentationen v
 ### Wo finde ich weitere Ressourcen und Beispiele für Aspose.Slides für Java?
 
 Umfassende Dokumentation und Beispiele finden Sie auf der Referenzseite zu Aspose.Slides für Java: [Aspose.Slides für Java API-Referenz](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

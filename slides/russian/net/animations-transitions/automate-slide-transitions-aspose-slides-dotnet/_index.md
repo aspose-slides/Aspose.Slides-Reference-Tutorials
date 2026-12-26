@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте переходы слайдов PowerPoint с помощью Aspose.Slides для .NET
 
 ### Введение
@@ -196,11 +191,3 @@ using (Presentation presentation = new Presentation(dataDir + "/AccessSlides.ppt
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Slides бесплатно](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Присоединяйтесь к форуму Aspose для получения поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

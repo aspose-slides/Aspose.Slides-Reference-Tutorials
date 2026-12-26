@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 모양 만들기: 사용자 정의 프레젠테이션 디자인을 위한 완벽한 가이드
 
 ## 소개
@@ -194,11 +189,3 @@ public class SavePresentationFeature {
 1. **교육 콘텐츠**: 다이어그램과 흐름도를 이용해 학습 자료를 강화합니다.
 2. **사업 보고서**: 독특한 그래프와 데이터 시각화를 활용해 매력적인 슬라이드를 만들어 보세요.
 3. **창의적인 스토리텔링**: 사용자 정의 모양을 사용하여 스토리나 개념을 동적으로 표현합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

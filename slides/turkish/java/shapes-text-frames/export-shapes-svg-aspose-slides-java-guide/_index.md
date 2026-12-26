@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Şekilleri SVG Olarak Nasıl Dışa Aktarırsınız: Adım Adım Kılavuz
 
 ## giriiş
@@ -215,11 +210,3 @@ Aspose.Slides'ın özelliklerini daha fazla keşfetmek için kapsamlı belgeleri
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Anlayışınızı derinleştirmek ve Aspose.Slides for Java'nın tüm potansiyelinden yararlanmak için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

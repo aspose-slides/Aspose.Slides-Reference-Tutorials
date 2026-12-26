@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 將 PowerPoint 轉換為符合特定規格的 PDF
 
 在當今的數位環境中，將 PowerPoint 簡報 (PPTX) 轉換為普遍可存取的 PDF 格式至關重要。無論您是否確保跨平台的合規性或相容性，本指南都將向您展示如何使用 Aspose.Slides for Java 將 PPTX 檔案轉換為相容的 PDF。
@@ -171,11 +166,3 @@ if (presentation != null) presentation.dispose();
 - **免費試用**：https://releases.aspose.com/slides/java/
 - **臨時執照**：https://purchase.aspose.com/temporary-license/
 - **支援**：https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

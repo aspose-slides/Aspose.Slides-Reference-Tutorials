@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer grafiekformules in Python met Aspose.Slides: een uitgebreide handleiding
 
 ## Invoering
@@ -185,11 +180,3 @@ Voor meer informatie en probleemoplossing:
 - **Licentie kopen:** [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforums:** [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

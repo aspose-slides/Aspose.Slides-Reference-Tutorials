@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te SmartArt Özel Alt Düğümlerinde Ustalaşma
 
 Günümüzün hızlı tempolu iş ve eğitim ortamlarında, görsel olarak ilgi çekici ve iyi yapılandırılmış grafikler oluşturmak etkili iletişim için olmazsa olmazdır. İster kurumsal bir profesyonel ister bir eğitimci olun, PowerPoint gibi araçlarda ustalaşmak sunum becerilerinizi önemli ölçüde artırabilir. SmartArt grafikleri içindeki alt düğümleri düzenlemek zorlu ve zaman alıcı olabilir. Bu eğitim, bu süreci basitleştirmek ve SmartArt'ın sorunsuz bir şekilde özelleştirilmesini sağlamak için Python için Aspose.Slides'ı kullanmanızda size rehberlik edecektir.
@@ -173,11 +168,3 @@ Bunu bir adım öteye taşımaya hazır mısınız? Bu teknikleri bir sonraki su
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, Aspose.Slides for Python kullanarak PowerPoint'te SmartArt düzenleme konusunda ustalaşma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

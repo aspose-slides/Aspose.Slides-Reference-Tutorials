@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση των ιεραρχιών σχολίων σε PPTX με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -233,11 +228,3 @@ pres.save("output/comments_remove_comment_out.pptx", slides.export.SaveFormat.PP
 - **Προσωρινή Άδεια:** [Αποκτήστε την προσωρινή σας άδεια](https://purchase.aspose.com/temporary-license/)
 
 Με αυτόν τον οδηγό, είστε σε καλό δρόμο για να τελειοποιήσετε τη διαχείριση σχολίων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

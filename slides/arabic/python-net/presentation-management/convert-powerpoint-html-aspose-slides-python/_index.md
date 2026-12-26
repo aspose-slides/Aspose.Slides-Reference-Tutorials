@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PowerPoint إلى HTML باستخدام Aspose.Slides لـ Python: مع أو بدون صور مضمنة
 
 ## مقدمة
@@ -190,11 +185,3 @@ with slides.Presentation("path_to_your_ppt.pptx") as pres:
 
 **س2: كيف أتعامل مع العروض التقديمية الكبيرة بكفاءة عند التحويل؟**
 أ2: قم بتحسين الصور قبل التحويل واستخدم المعالجة الدفعية عندما يكون ذلك ممكنًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod do HTML5 v Java Slides
-
 
 ## Úvod do převodu prezentací PowerPoint do HTML5 v Javě pomocí Aspose.Slides
 
@@ -113,11 +106,3 @@ Ano, můžete převést i jiné formáty PowerPointu do HTML5 pomocí Aspose.Sli
 ### Je Aspose.Slides kompatibilní s nejnovějšími verzemi Javy?
 
 Aspose.Slides je pravidelně aktualizován, aby podporoval nejnovější verze Javy, proto se ujistěte, že používáte kompatibilní verzi knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahování pozic textu z PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -162,11 +157,3 @@ Jste připraveni ponořit se hlouběji? Zkuste implementovat toto řešení s uk
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S tímto tutoriálem budete vybaveni k efektivní práci s pozicemi textu v PowerPointových slidech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

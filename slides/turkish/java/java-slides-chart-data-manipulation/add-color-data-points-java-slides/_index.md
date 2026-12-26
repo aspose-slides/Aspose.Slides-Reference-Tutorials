@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Veri Noktalarına Renk Ekleme
-
 
 ## Java Slaytlarında Veri Noktalarına Renk Eklemeye Giriş
 
@@ -125,11 +118,3 @@ Evet, yazı tipleri, etiketler, başlıklar ve daha fazlası dahil olmak üzere 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Java için Aspose.Slides'ı kullanma hakkında daha fazla örnek ve ayrıntılı belgeler bulabilirsiniz [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Web sitesi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

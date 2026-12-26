@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní správa objektů OLE v prezentacích PowerPointu pomocí Aspose.Slides pro Javu
 ## Zavedení
 Máte potíže s vloženými binárními objekty ve vašich prezentacích v PowerPointu? Práce s objekty OLE (Object Linking and Embedding) může být složitá, ale tento tutoriál proces zjednodušuje. Provedeme vás využitím Aspose.Slides pro Javu k efektivnímu načítání prezentací, mazání vložených binárních souborů a počítání rámců objektů OLE.
@@ -155,11 +150,3 @@ Naučili jste se, jak načítat prezentace s možnostmi správy vložených bin�
 - **Bezplatná zkušební verze**https://releases.aspose.com/slides/java/
 - **Dočasná licence**https://purchase.aspose.com/temporary-license/
 - **Podpora**https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

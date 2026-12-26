@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพขนาดย่อในสไลด์ด้วยมิติที่กำหนดเอง
-
 
 การสร้างภาพขนาดย่อที่กำหนดเองสำหรับงานนำเสนอ PowerPoint ของคุณนั้นถือเป็นทรัพยากรที่มีค่า ไม่ว่าคุณจะกำลังสร้างแอปพลิเคชันแบบโต้ตอบ ปรับปรุงประสบการณ์ของผู้ใช้ หรือปรับแต่งเนื้อหาให้เหมาะกับแพลตฟอร์มต่างๆ ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการสร้างภาพขนาดย่อที่กำหนดเองจากงานนำเสนอ PowerPoint โดยใช้ไลบรารี Aspose.Slides สำหรับ .NET ไลบรารีอันทรงพลังนี้ช่วยให้คุณสามารถจัดการ แปลง และปรับปรุงไฟล์ PowerPoint ในแอปพลิเคชัน .NET ได้ด้วยโปรแกรม
 
@@ -123,11 +116,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีเชิ
 
 ### มีการสนับสนุนด้านเทคนิคสำหรับ Aspose.Slides สำหรับ .NET หรือไม่
 ใช่ คุณสามารถเข้าถึงการสนับสนุนด้านเทคนิคและฟอรัมชุมชนได้ [ที่นี่](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

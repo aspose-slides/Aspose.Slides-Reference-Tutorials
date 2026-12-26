@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un nodo de asistente a SmartArt en PowerPoint con Java
 
 ## Introducción
@@ -78,11 +72,3 @@ Aspose.Slides admite versiones de PowerPoint desde 97-2003 hasta la última vers
 Sí, puedes personalizar la apariencia utilizando varias propiedades y métodos proporcionados por Aspose.Slides.
 ### ¿Existe algún límite en la cantidad de nodos en un SmartArt?
 SmartArt en PowerPoint admite una gran cantidad de nodos, pero se recomienda mantener un tamaño razonable para una mejor legibilidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

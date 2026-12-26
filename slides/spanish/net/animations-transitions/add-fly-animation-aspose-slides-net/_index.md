@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir un efecto de animación de "vuelo" a párrafos usando Aspose.Slides .NET
 ## Introducción
 Crear presentaciones atractivas es crucial, ya sea que estés presentando una idea o dando un discurso inaugural. Una forma de cautivar a tu audiencia es usar animaciones dinámicas, como el efecto "Volar" en PowerPoint. Este tutorial te guía para agregar esta animación a párrafos específicos de tus diapositivas usando Aspose.Slides para .NET.
@@ -126,11 +121,3 @@ Para explorar más a fondo las funciones de Aspose.Slides, considere estos recur
 - **Foro de soporte**: [Hacer las cuestiones](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para profundizar tu comprensión y maximizar el potencial de Aspose.Slides en tus proyectos. ¡Que disfrutes de la animación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

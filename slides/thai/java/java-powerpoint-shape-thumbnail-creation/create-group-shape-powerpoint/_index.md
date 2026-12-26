@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปร่างกลุ่มใน PowerPoint
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ Aspose.Slides สำหรับ Java สร้างการนำเสนอ
 Aspose.Slides สำหรับ Java ไม่ได้กำหนดข้อจำกัดที่เข้มงวดเกี่ยวกับจำนวนรูปร่างที่สามารถเพิ่มลงในรูปร่างกลุ่มได้
 ### ฉันสามารถใช้แอนิเมชันกับการจัดกลุ่มรูปร่างโดยใช้ Aspose.Slides สำหรับ Java ได้หรือไม่
 ใช่ Aspose.Slides สำหรับ Java ให้การสนับสนุนที่ครอบคลุมสำหรับการนำแอนิเมชันไปใช้กับรูปร่างกลุ่ม ช่วยให้สามารถนำเสนอแบบไดนามิกได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

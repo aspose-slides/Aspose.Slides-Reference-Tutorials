@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มคอลัมน์ในกรอบข้อความโดยใช้ Aspose.Slides สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ในโลกของการนำเสนอที่เปลี่ยนแปลงตลอดเวลา การเพิ่มประสิทธิภาพและปรับแต่งเป็นสิ่งสำคัญ การปรับเค้าโครงข้อความใน PowerPoint สามารถปรับปรุงประสิทธิผลของการนำเสนอของคุณได้อย่างมาก คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Slides สำหรับ Java** เพื่อเพิ่มคอลัมน์ลงในกรอบข้อความภายในสไลด์การนำเสนอ พร้อมทั้งรับรองการจัดการทรัพยากรอย่างเหมาะสมโดยการกำจัดวัตถุการนำเสนอ
@@ -176,11 +171,3 @@ finally {
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมที่จะปรับปรุงการนำเสนอ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ Java แล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie Tabellenüberschriften in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -159,11 +154,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Präsentationsautoma
 - **Kostenlose Testversion**: [Testen Sie Aspose kostenlos](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

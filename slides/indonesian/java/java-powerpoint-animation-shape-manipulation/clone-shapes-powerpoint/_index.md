@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengkloning Bentuk di PowerPoint
 
 ## Perkenalan
@@ -65,11 +59,3 @@ Tentu saja, setelah bentuk dikloning dan ditambahkan ke slide, Anda dapat memodi
 Ya, Anda dapat mengkloning slide, teks, gambar, dan elemen lain dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java.
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides untuk Java?
 Ya, Anda dapat mengunduh versi uji coba gratis Aspose.Slides untuk Java dari [situs web](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

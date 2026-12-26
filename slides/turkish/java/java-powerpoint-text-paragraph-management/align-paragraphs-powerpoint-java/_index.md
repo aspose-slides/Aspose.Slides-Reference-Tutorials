@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te Paragrafları Hizala
 
 ## giriiş
@@ -80,11 +74,3 @@ Kapsamlı dokümanları ve kod örneklerini şu adreste keşfedin: [Java Belgele
 Aspose.Slides, farklı sürümler arasında uyumluluğu garanti altına alarak çok çeşitli PowerPoint formatlarını destekler.
 ### Satın almadan önce Aspose.Slides'ı deneyebilir miyim?
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha dados efetivos de chanfro de forma no PowerPoint
 
 ## Introdução
@@ -66,11 +60,3 @@ Aspose.Slides garante compatibilidade com várias versões do PowerPoint, permit
 Com certeza, você tem controle total sobre as propriedades do efeito chanfrado e pode personalizá-las de acordo com suas necessidades.
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Slides?
 Você pode visitar o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para quaisquer dúvidas, suporte ou recursos adicionais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

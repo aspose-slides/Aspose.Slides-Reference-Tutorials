@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra presentationsskapande och streaming med Aspose.Slides Java
 
 ## Introduktion
@@ -167,11 +162,3 @@ A: Absolut. Du kan strömma presentationen direkt till ett nätverk eller en mol
 ## Resurser
 För vidare utforskning och stöd:
 - **Dokumentation:** [Aspose.Slides för Java-referens](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

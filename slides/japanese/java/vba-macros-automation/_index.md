@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 向け PowerPoint VBA マクロと自動化チュートリアル
 
 Aspose.SlidesのVBAとJavaマクロ処理に関するチュートリアルで、プレゼンテーション自動化をマスターしましょう。これらの包括的なガイドでは、既存のマクロの操作、プレゼンテーション自動化の実装、スクリプトシーケンスの作成、そしてPowerPointの動作をプログラムで制御する方法を解説します。各チュートリアルには、一般的な自動化シナリオに対応した詳細なJavaコードサンプルが含まれており、既存のPowerPoint自動化を活用しながら、PowerPointのネイティブな制限を超えて機能を拡張できるアプリケーションの構築に役立ちます。
@@ -50,11 +45,3 @@ Aspose.Slides Javaを使って、SmartArtグラフィックの読み込みと編
 - [Aspose.Slides for Javaをダウンロード](https://releases.aspose.com/slides/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

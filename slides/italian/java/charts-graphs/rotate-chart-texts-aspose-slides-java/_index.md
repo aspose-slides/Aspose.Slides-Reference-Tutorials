@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ruotare i testi dei grafici in Java con Aspose.Slides: una guida completa
 
 ## Introduzione
@@ -172,11 +167,3 @@ A5: Smaltire `Presentation` correttamente gli oggetti ed elaborano i dati in blo
 - **Supporto**: [Forum Aspose per le diapositive](https://forum.aspose.com/c/slides/11)
 
 Pronti a iniziare a trasformare le vostre presentazioni? Immergetevi in Aspose.Slides e scoprite nuove possibilità nella visualizzazione dei dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

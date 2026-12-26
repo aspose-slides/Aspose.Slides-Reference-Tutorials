@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint に相対スケールの高さの画像フレームを追加する
 
 ## 導入
@@ -76,11 +70,3 @@ Aspose.Slides for Java はさまざまなバージョンの PowerPoint と互換
 はい、Aspose.Slides for Java は、PNG、GIF、BMP など、さまざまな画像形式をサポートしています。
 ### Aspose.Slides ユーザー向けのコミュニティ フォーラムまたはサポート チャネルはありますか?
 はい、ライブラリに関する質問、ディスカッション、サポートについては、Aspose.Slides フォーラムをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

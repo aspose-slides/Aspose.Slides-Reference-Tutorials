@@ -49,11 +49,6 @@ url: /hu/java/charts-graphs/create-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adjunk hozzá fánkdiagramot Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -343,11 +338,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_presentation.pptx", SaveFormat.Pptx);
 - [Hogyan adjunk hozzá diagramot a PowerPointhoz az Aspose.Slides for Java használatával: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hogyan testreszabjuk a kördiagram színeit Java-ban az Aspose.Slides‑el – Teljes útmutató](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [PowerPoint diagram kategóriák animálása az Aspose.Slides for Java‑val | Lépésről‑lépésre útmutató](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

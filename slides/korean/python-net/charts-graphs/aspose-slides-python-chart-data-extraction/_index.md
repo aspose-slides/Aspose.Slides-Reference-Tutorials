@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 차트 데이터 추출 자동화
 
 ## 소개
@@ -176,11 +171,3 @@ A5: 프레젠테이션 구조를 확인하고 모든 종속성이 올바르게 �
 - **무료 체험**: 무료 체험판을 통해 기능을 살펴보세요.
 - **임시 면허**: 모든 기능을 사용할 수 있는 임시 라이선스를 취득하세요.
 - **지원하다**: 지원과 토론을 위해 Aspose 커뮤니티 포럼을 방문하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

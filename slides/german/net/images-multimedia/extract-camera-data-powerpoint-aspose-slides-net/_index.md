@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektives Abrufen von Kameradaten in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -159,11 +154,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Techniken in Ihrem nächsten P
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Slides für .NET und verändern Sie die Art und Weise, wie Sie PowerPoint-Präsentationen handhaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

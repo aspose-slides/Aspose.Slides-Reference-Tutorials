@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s obrázky SmartArt v PowerPointu v Javě
-
 
 ## Zavedení
 
@@ -79,11 +72,3 @@ Zvládněte organizaci typů rozvržení grafů ve SmartArt pomocí Javy s Aspos
 Naučte se, jak efektivně a programově odstraňovat uzly ze SmartArt v prezentacích PowerPointu pomocí Aspose.Slides pro Javu.
 ### [Odebrání uzlu na určité pozici v okně SmartArt](./remove-node-specific-position-smartart-java/)
 Naučte se, jak odstranit uzel na určité pozici v rámci SmartArt pomocí Aspose.Slides pro Javu. Vylepšete si přizpůsobení prezentace bez námahy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

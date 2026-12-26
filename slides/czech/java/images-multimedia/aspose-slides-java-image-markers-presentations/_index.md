@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření poutavých prezentací pomocí obrazových značek v Aspose.Slides v Javě
 
 ## Zavedení
@@ -221,11 +216,3 @@ Dodržováním těchto kroků můžete pomocí Aspose.Slides pro Javu vytvářet
 - "Tvorba poutavých prezentací"
 - „Značky obrázků v grafech“
 - „Aspose.Slides pro Javu“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

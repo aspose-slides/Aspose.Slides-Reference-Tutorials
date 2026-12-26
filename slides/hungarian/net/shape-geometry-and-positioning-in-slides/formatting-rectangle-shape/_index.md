@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációk tökéletesítése – Téglalap alakú alakzatok formázása az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Támogatásért és beszélgetésekért látogassa meg a [Aspose.Slides fórum](
 Igen, hozzáférhetsz az ingyenes próbaverzióhoz [itt](https://releases.aspose.com/).
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.Slides .NET-hez készült verzióját?
 Megvásárolhatod az Aspose.Slides .NET-hez készült verzióját. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE 对象和 Aspose.Slides Python 嵌入内容教程
 
 我们的 OLE 对象教程演示了如何使用 Aspose.Slides for Python 在 PowerPoint 演示文稿中处理嵌入内容。这些全面的指南涵盖了如何将 Excel 电子表格、Word 文档和其他文件类型作为嵌入对象插入、管理链接文件以及如何以编程方式控制对象行为。每个教程都包含常见嵌入场景的实用 Python 代码示例，帮助您构建丰富的演示文稿，无缝集成来自多个来源的内容。
@@ -47,11 +42,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके प्रस्तुतियों में स्कैटर चार्ट जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -190,11 +185,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "\AsposeChart_out.pptx", SaveFormat.Pptx);
 
 ## निष्कर्ष
 अब आपने Aspose.Slides for .NET का उपयोग करके अपने प्रेजेंटेशन में स्कैटर चार्ट सफलतापूर्वक जोड़ लिए हैं। अपने डेटा विज़ुअलाइज़ेशन कौशल को बढ़ाने के लिए लाइब्रेरी में उपलब्ध अतिरिक्त सुविधाओं और अनुकूलनों की खोज जारी रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thao tác bảng chính trong tệp PowerPoint PPTX bằng Aspose.Slides cho Java
 Mở khóa tiềm năng của bài thuyết trình của bạn bằng cách thành thạo thao tác bảng trong tệp PowerPoint (PPTX) bằng Aspose.Slides for Java. Hướng dẫn chi tiết này sẽ hướng dẫn bạn cách tạo, truy cập và sửa đổi bảng trong tài liệu PPTX.
 
@@ -175,11 +170,3 @@ Bây giờ bạn đã học cách tận dụng Aspose.Slides for Java để qu�
 - **Ủng hộ:** https://forum.aspose.com/c/slides/11
 
 Hãy bắt đầu hành trình với Aspose.Slides for Java ngay hôm nay và thay đổi cách bạn xử lý các tệp trình bày trong các dự án của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

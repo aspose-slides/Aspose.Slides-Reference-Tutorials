@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Serien in Java-Folien animieren
-
 
 ## Einführung in die Animation von Serien in Aspose.Slides für Java
 
@@ -133,11 +126,3 @@ Sie können die Schleife in Schritt 3 erweitern, um Animationen für alle Reihen
 ### Wie kann ich die Dauer und Verzögerung der Animation anpassen?
 
 Sie können die Dauer und Verzögerung der Animation anpassen, indem Sie Eigenschaften für die Animationseffekte festlegen. Weitere Informationen zu den verfügbaren Anpassungsoptionen finden Sie in der Dokumentation zu Aspose.Slides für Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

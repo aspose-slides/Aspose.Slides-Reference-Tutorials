@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة الخطوط المضمنة في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -77,11 +71,3 @@ presentation.save(dataDir + "AddEmbeddedFont_out.pptx", SaveFormat.Pptx);
 يدعم Aspose.Slides for Java تضمين خطوط TrueType، والتي تغطي مجموعة واسعة من الخطوط المستخدمة بشكل شائع في العروض التقديمية.
 ### هل يمكنني تضمين الخطوط برمجيًا باستخدام Aspose.Slides لـ Java؟
 نعم، كما هو موضح في هذا البرنامج التعليمي، يمكنك تضمين الخطوط برمجيًا باستخدام واجهة برمجة التطبيقات Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

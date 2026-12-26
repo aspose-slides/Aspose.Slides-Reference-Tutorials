@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление текста с эффектами тени в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides for .NET предоставляет мощные возможности для программного создания и управления презентациями PowerPoint. Этот пример демонстрирует, как создать текстовое поле с настраиваемыми внешними эффектами тени, придавая элементам презентации большую визуальную глубину и профессиональный стиль. Регулируя такие параметры, как радиус размытия, направление, расстояние и цвет, вы можете добиться сложных эффектов тени, которые улучшат визуальную привлекательность ваших слайдов.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/shadow-effects" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установите Aspose.Slides для .NET одним из следующих способов:
@@ -46,11 +35,3 @@ Aspose.Slides for .NET предоставляет мощные возможно�
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация элементов серии в диаграмме
-
 
 Хотите улучшить свои презентации PowerPoint с помощью привлекательных диаграмм и анимаций? Aspose.Slides for .NET поможет вам добиться именно этого. В этом пошаговом руководстве мы покажем вам, как анимировать элементы серий в диаграмме с помощью Aspose.Slides for .NET. Эта мощная библиотека позволяет вам программно создавать, изменять и настраивать презентации PowerPoint, предоставляя вам полный контроль над слайдами и их содержимым.
 
@@ -111,12 +104,3 @@ Aspose.Slides for .NET — это коммерческая библиотека,
 ### 5. Как я могу получить поддержку сообщества или помощь с Aspose.Slides для .NET?
 
 Если у вас есть вопросы или вам нужна помощь, вы можете посетить [Форум Aspose.Slides для .NET](https://forum.aspose.com/) для поддержки сообщества.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

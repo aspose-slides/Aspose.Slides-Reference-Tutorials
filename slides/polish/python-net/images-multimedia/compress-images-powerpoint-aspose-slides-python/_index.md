@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kompresować obrazy w programie PowerPoint za pomocą Aspose.Slides Python
 ## Optymalizacja prezentacji PowerPoint dzięki wydajnej kompresji obrazów
 ### Wstęp
@@ -123,11 +118,3 @@ Poznaj więcej funkcji Aspose.Slides, aby jeszcze bardziej ulepszyć pliki preze
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując te zasoby, możesz pogłębić swoje zrozumienie i skutecznie używać Aspose.Slides for Python do zarządzania prezentacjami PowerPoint. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

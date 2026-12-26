@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizza i punti elenco nelle diapositive con Aspose.Slides .NET
 
 ## Introduzione
@@ -208,11 +203,3 @@ Pronti a provarlo? Implementate questa soluzione nel vostro prossimo progetto e 
 - **Documentazione:** [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Scaricamento:** [Rilasci di Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Acquistare:** [Pagina di acquisto Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

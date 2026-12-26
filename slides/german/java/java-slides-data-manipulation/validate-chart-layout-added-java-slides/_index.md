@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validieren des in Java Slides hinzugefügten Diagrammlayouts
-
 
 ## Einführung in die Validierung des Diagrammlayouts in Aspose.Slides für Java
 
@@ -105,12 +98,3 @@ Ja, Sie können die Diagrammdaten anpassen, indem Sie Datenreihen, Kategorien un
 ### Was ist, wenn ich andere Diagrammeigenschaften ändern möchte?
 
 Sie können auf verschiedene Diagrammeigenschaften zugreifen und diese Ihren Anforderungen entsprechend anpassen. In der Aspose.Slides-Dokumentation finden Sie umfassende Informationen zur Diagrammbearbeitung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

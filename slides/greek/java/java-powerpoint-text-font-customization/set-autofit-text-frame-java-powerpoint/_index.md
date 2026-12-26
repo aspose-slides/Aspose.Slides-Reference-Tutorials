@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός αυτόματης προσαρμογής πλαισίου κειμένου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ presentation.save(dataDir + "formatText_out.pptx", SaveFormat.Pptx);
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση για το Aspose.Slides για Java [εδώ](https://reference.aspose.com/slides/java/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα και επαγγελματίες για το Aspose.Slides για Java από [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

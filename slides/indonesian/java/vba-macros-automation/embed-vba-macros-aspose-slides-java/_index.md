@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan Makro VBA di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Dalam lingkungan bisnis yang serba cepat saat ini, mengotomatiskan tugas-tugas yang berulang dapat meningkatkan produktivitas dan menghemat waktu secara signifikan. Salah satu cara efektif untuk mencapainya adalah dengan menyematkan makro Visual Basic for Applications (VBA) ke dalam slide PowerPoint Anda menggunakan Aspose.Slides for Java. Tutorial ini akan memandu Anda melalui proses pembuatan objek presentasi, menambahkan proyek VBA, mengonfigurasinya dengan referensi yang diperlukan, dan menyimpan presentasi akhir Anda yang mendukung makro dalam format PPTM.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

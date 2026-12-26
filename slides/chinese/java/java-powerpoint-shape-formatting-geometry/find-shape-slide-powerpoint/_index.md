@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在幻灯片中查找形状
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Slides for Java 是一个功能强大的库，允许开发人员以编程
 是的，你可以从 [Aspose 的免费试用页面](https://releases。aspose.com/).
 ### 我可以在哪里获得 Aspose.Slides 的支持？
 您可以在 [Aspose Slides 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

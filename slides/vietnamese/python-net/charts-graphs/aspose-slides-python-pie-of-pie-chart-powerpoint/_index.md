@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides cho Python
 
 Tạo biểu đồ hấp dẫn trực quan như biểu đồ Pie of Pie có thể cải thiện đáng kể bài thuyết trình PowerPoint của bạn bằng cách làm cho thông tin phức tạp dễ hiểu hơn. Hướng dẫn này hướng dẫn bạn cách tạo biểu đồ Pie of Pie bằng Aspose.Slides for Python.
@@ -152,11 +147,3 @@ A: Có, hãy lặp qua các tập dữ liệu của bạn và sử dụng `add_c
 - **Tải về**: Nhận phiên bản mới nhất từ [Phát hành](https://releases.aspose.com/slides/python-net/).
 - **Mua và dùng thử miễn phí**: Truy cập tùy chọn giấy phép tại [Mua Aspose](https://purchase.aspose.com/buy) hoặc thử một [Dùng thử miễn phí](https://releases.aspose.com/slides/python-net/).
 - **Ủng hộ**:Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

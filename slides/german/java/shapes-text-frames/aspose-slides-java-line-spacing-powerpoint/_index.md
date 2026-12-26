@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen des Zeilenabstands in PowerPoint-Präsentationen mit Aspose.Slides Java
 
 ## Einführung
@@ -142,11 +137,3 @@ A5: Überwachen Sie die Speichernutzung, optimieren Sie die Anzahl der gleichzei
 - **Herunterladen**: Holen Sie sich die neuesten Bibliotheksversionen von [Aspose.Slides-Veröffentlichungen](https://releases.aspose.com/slides/java/).
 - **Kaufen**: Erfahren Sie mehr über Kaufoptionen unter [Aspose.Slides kaufen](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie Funktionen mit einer temporären Lizenz, indem Sie [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

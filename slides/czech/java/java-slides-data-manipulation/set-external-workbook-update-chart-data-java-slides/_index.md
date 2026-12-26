@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení externího sešitu s aktualizací dat grafu v Java Slides
-
 
 ## Úvod do nastavení externího sešitu s aktualizací dat grafu v Javě Slides
 
@@ -107,11 +100,3 @@ Ano, vzhled grafu, včetně jeho názvu, popisků, barev a dalších prvků, si 
 ### Kde najdu další dokumentaci a zdroje pro Aspose.Slides pro Javu?
 
 Podrobnou dokumentaci a další zdroje naleznete v dokumentaci k Aspose.Slides pro Javu na adrese [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

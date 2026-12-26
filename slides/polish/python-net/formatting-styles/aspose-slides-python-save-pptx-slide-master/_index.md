@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisać plik PPTX jako slajd wzorcowy za pomocą Aspose.Slides dla języka Python
 
 W świecie prezentacji wydajność i kontrola są najważniejsze. Niezależnie od tego, czy przygotowujesz ofertę biznesową, czy wykład edukacyjny, możliwość programowego manipulowania slajdami może zaoszczędzić czas i zapewnić spójność. Ten samouczek przeprowadzi Cię przez proces używania Aspose.Slides dla Pythona w celu zapisania prezentacji PowerPoint w widoku wzorca slajdów. Idealne dla programistów, którzy chcą zautomatyzować procesy zarządzania slajdami.
@@ -130,11 +125,3 @@ A: Współpracuj ze społecznością poprzez [Forum Aspose](https://forum.aspose
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Zanurz się w świecie zautomatyzowanego zarządzania prezentacjami dzięki Aspose.Slides dla Pythona i zmień sposób obsługi slajdów. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

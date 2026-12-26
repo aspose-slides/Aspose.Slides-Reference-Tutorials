@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir l'échelle de l'axe du graphique sur AUCUNE avec Aspose.Slides Python
 ## Introduction
 Créer des graphiques visuellement attrayants nécessite souvent d'affiner l'échelle des axes. Ce tutoriel montre comment définir l'échelle des unités principales de l'axe horizontal. `NONE` pour un graphique utilisant Aspose.Slides en Python, parfait pour personnaliser la visualisation des données dans vos présentations.
@@ -117,11 +112,3 @@ Implémentez cette solution dans un projet pour améliorer la présentation des 
 - [Essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

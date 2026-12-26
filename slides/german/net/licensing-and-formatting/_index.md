@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenzierung und Formatierung
-
 
 ## Einführung
 
@@ -39,11 +32,3 @@ Erfahren Sie, wie Sie Metered Licensing mit Aspose.Slides für .NET effizient nu
 Erfahren Sie, wie Sie Diagrammvisualisierungen mit Aspose.Slides für .NET verbessern. Fügen Sie Datenpunkten dynamische Farben hinzu, um Ihre Präsentationen wirkungsvoller zu gestalten.
 ### [Hinzufügen benutzerdefinierter Fehlerbalken zum Diagramm](./add-custom-error/)
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET benutzerdefinierte Fehlerbalken zu Diagrammen hinzufügen. Erstellen, gestalten und passen Sie Fehlerbalken für eine präzise Datenvisualisierung an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

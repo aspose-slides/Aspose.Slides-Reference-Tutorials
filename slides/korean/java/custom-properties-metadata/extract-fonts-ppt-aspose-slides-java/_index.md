@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 글꼴 추출: 단계별 가이드
 
 오늘날의 디지털 시대에는 프레젠테이션 스타일을 효과적으로 관리하는 것이 전문적인 성공에 필수적입니다. 보고서 생성을 자동화하든 디자인의 일관성을 유지하든, PowerPoint 파일에서 글꼴을 추출하는 것은 필수적입니다. 이 종합 가이드는 PowerPoint 프레젠테이션을 처리하도록 설계된 강력한 라이브러리인 Aspose.Slides for Java를 사용하는 방법을 안내합니다.
@@ -184,11 +179,3 @@ A: 폐기하다 `Presentation` 객체를 사용 직후에 폐기하고 더 작�
 - **지원 포럼:** 커뮤니티에서 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Java와 Aspose.Slides를 사용하여 PowerPoint 파일을 프로그래밍 방식으로 처리하는 기술이 향상될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

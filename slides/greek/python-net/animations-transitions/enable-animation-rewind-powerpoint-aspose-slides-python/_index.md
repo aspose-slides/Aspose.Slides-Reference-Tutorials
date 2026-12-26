@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενεργοποιήσετε την επαναφορά κίνησης στο PowerPoint με το Aspose.Slides για Python
 
 ## Εξοικείωση με το Aspose.Slides για Python: Ενεργοποίηση της επαναφοράς κίνησης σε διαφάνειες PowerPoint
@@ -112,11 +107,3 @@ effect.timing.rewind = True
 ```python
 # Αποθήκευση της τροποποιημένης παρουσίασης\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

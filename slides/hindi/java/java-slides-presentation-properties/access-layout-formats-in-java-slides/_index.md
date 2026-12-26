@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में लेआउट प्रारूप तक पहुंचें
-
 
 ## जावा स्लाइड्स में एक्सेस लेआउट प्रारूपों का परिचय
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // लेआउट स्ल
 ```
 
 फिर आप इसका उपयोग कर सकते हैं `IFillFormat` और `ILineFormat` आकृति के भरण और रेखा प्रारूपों को संशोधित करने के लिए पिछले उत्तरों में दिखाए गए तरीकों का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

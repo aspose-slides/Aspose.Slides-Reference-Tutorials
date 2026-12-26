@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่าพื้นหลังที่มีประสิทธิภาพของสไลด์
-
 
 ในโลกแห่งการนำเสนอที่มีชีวิตชีวาและน่าดึงดูด Aspose.Slides สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่ช่วยให้นักพัฒนาและผู้เชี่ยวชาญสามารถจัดการและควบคุมส่วนต่างๆ ของไฟล์ PowerPoint ได้ ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการในการรับค่าพื้นหลังที่มีประสิทธิภาพของสไลด์โดยใช้ Aspose.Slides สำหรับ .NET ทักษะนี้มีประโยชน์อย่างยิ่งเมื่อคุณต้องทำงานกับการออกแบบพื้นหลังและรูปแบบสีของงานนำเสนอของคุณเพื่อสร้างสไลด์ที่สวยงามตระการตา 
 
@@ -119,12 +112,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีอัน
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 
 คุณสามารถรับการสนับสนุนและถามคำถามได้ใน [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

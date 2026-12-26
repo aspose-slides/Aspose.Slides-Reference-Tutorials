@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java投影片圖表創建
-
 
 您準備好在 Java 投影片中釋放動態圖表的強大功能了嗎？使用 Aspose.Slides for Java，您可以毫不費力地創建引人入勝的圖表。本綜合指南將帶您完成從安裝到圖表完善的基本步驟。
 
@@ -43,11 +36,3 @@
 了解如何使用 Aspose.Slides for Java 自訂 Java Slides 中的圖表。探索第二個情節選項並增強您的簡報。
 ### [Java 投影片中的樹狀圖](./tree-map-chart-java-slides/)
 使用 Aspose.Slides for Java 在 Java Slides 中建立樹狀圖。帶有原始程式碼的分步指南，用於可視化分層資料。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

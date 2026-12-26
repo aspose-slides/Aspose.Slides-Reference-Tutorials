@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Zvýraznění textu v PowerPointu pomocí regulárních výrazů
 
 Vítejte v tomto komplexním průvodci, jak manipulovat s prezentacemi v PowerPointu pomocí Aspose.Slides v Javě zvýrazňováním textu pomocí regulárních výrazů (regex). Tento tutoriál vás provede načtením prezentace, kompilací vzorů regulárních výrazů, jejich použitím ke zvýraznění textu ve slidech a uložením aktualizovaného souboru. Dodržováním tohoto podrobného průvodce získáte cenné poznatky o automatizaci úprav prezentací.
@@ -182,11 +177,3 @@ Pro další zkoumání zvažte ponoření se do dalších funkcí, které Aspose
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento tutoriál pomohl. Začněte experimentovat s Aspose.Slides v Javě a objevte, jak může transformovat váš pracovní postup!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

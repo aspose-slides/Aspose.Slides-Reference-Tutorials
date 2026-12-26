@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat makra VBA do PowerPointu pomocí Aspose.Slides .NET: Podrobný návod
 
 ## Zavedení
@@ -170,11 +165,3 @@ Dodržováním tohoto návodu jste se naučili, jak přidat VBAMakra do prezenta
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Tato příručka vás vybaví pro efektivní integraci maker VBA do prezentací v PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

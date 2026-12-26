@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie linii w kształcie strzałek do określonych slajdów za pomocą Aspose.Slides
 
 ## Wstęp
@@ -84,11 +78,3 @@ A: Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu u
 A: Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### P: Gdzie mogę kupić Aspose.Slides dla platformy .NET?
 A: Możesz kupić Aspose.Slides [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

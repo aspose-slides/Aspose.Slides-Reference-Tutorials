@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เติมรูปร่างด้วยรูปแบบใน PowerPoint
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ Aspose.Slides สำหรับ Java เป็น API อันทรงพล�
 ใช่ Aspose.Slides สำหรับ Java ช่วยให้คุณเปิด แก้ไข และบันทึกการนำเสนอ PowerPoint ที่มีอยู่ได้
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่มสนับสนุน Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

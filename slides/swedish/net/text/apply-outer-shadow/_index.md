@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa text med inre skuggeffekter i PowerPoint
 
 Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt skapa och modifiera PowerPoint-presentationer. Det här exemplet visar hur man skapar text med inre skuggeffekter för att uppnå professionell WordArt-liknande stil i dina bilder. Inre skuggeffekter ger djup och dimension till din text, vilket gör att den sticker ut och förbättrar dina presentationers visuella attraktionskraft.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-outer-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides via NuGet-pakethanteraren:
@@ -44,11 +33,3 @@ Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt s
 3. Se API-dokumentationen:
    - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
    - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

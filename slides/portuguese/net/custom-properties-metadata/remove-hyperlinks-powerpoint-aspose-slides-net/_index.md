@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover hiperlinks de apresentações do PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -175,11 +170,3 @@ R: Com certeza! O Aspose.Slides oferece APIs robustas que permitem integração 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Sinta-se à vontade para explorar estes recursos para obter mais informações e suporte enquanto continua sua jornada com o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de objetos OLE e incorporação do PowerPoint para Aspose.Slides Java
 
 Domine componentes complexos de apresentação com nossos tutoriais Aspose.Slides para objetos OLE e incorporação em Java. Estes guias detalhados demonstram como inserir, extrair e manipular objetos incorporados, gerenciar arquivos vinculados e trabalhar com apresentações compostas programaticamente. Cada tutorial inclui exemplos práticos de código Java que mostram como implementar documentos avançados do PowerPoint com conteúdo incorporado de várias fontes, aprimorando seus slides com elementos interativos e funcionalidades de aplicativos externos.
@@ -44,11 +39,3 @@ Aprenda a personalizar apresentações do PowerPoint definindo um CLSID personal
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

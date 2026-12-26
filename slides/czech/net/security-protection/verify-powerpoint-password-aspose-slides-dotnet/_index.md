@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ověřit hesla k prezentacím v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -164,11 +159,3 @@ A: Navštivte úředníka [Dokumentace Aspose](https://reference.aspose.com/slid
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Zkuste implementovat tyto kroky a odemknout tak potenciál Aspose.Slides pro .NET ve svých projektech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

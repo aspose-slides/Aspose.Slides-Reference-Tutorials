@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # व्यक्तिगत प्रस्तुति स्लाइड्स को कैसे परिवर्तित करें
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -149,11 +142,3 @@ Aspose.Slides for .NET के साथ व्यक्तिगत प्रे
 ### क्या मैं Aspose.Slides का उपयोग करके स्लाइड लेआउट को अनुकूलित कर सकता हूँ?
 
 हां, आप .NET के लिए Aspose.Slides का उपयोग करके स्लाइड लेआउट को अनुकूलित कर सकते हैं, आकृतियां, छवियां जोड़ सकते हैं और एनिमेशन लागू कर सकते हैं, जिससे आपको अपनी प्रस्तुतियों पर पूर्ण नियंत्रण मिलता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

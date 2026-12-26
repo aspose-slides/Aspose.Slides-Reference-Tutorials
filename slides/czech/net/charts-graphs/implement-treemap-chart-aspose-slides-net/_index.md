@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat graf TreeMap ve vaší prezentaci pomocí Aspose.Slides .NET
 ## Zavedení
 Vytváření vizuálně poutavých prezentací je klíčové pro upoutání pozornosti publika a efektivní zprostředkování složitých dat. Jedním z účinných nástrojů pro tento účel je graf TreeMap, který vám pomůže prezentovat hierarchická data ve snadno stravitelném formátu. V tomto tutoriálu vás provedeme přidáním grafu TreeMap do vaší prezentace v PowerPointu pomocí Aspose.Slides .NET, všestranné knihovny určené pro zjednodušení programově prezentované práce.
@@ -166,11 +161,3 @@ Pro další čtení a zdroje si prohlédněte:
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu byste měli být na dobré cestě k zvládnutí grafů TreeMap v prezentacích pomocí Aspose.Slides .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

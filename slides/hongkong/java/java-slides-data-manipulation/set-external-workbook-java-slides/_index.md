@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中設定外部工作簿
-
 
 ## Java 投影片中設定外部工作簿的介紹
 
@@ -127,11 +120,3 @@ Aspose.Slides for Java 定期更新以確保與最新的 Java 版本相容。請
 ### 我可以新增引用同一外部工作簿的多個圖表嗎？
 
 是的，您可以為簡報新增多個圖表，所有圖表都引用同一個外部工作簿。只需對要建立的每個圖表重複本教程中概述的步驟即可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

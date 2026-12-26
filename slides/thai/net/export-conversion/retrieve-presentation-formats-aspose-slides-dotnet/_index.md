@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงรูปแบบไฟล์งานนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ switch (info.LoadFormat)
 - **สนับสนุน**- [ฟอรั่ม Aspose - สไลด์](https://forum.aspose.com/c/slides/11) 
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides และปลดล็อกศักยภาพของการจัดการการนำเสนออัตโนมัติใน .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

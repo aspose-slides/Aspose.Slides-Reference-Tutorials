@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自定义图像格式将演示文稿转换为 TIFF
-
 
 ## 使用 Aspose.Slides for .NET 将演示文稿转换为自定义图像格式的 TIFF
 
@@ -100,11 +93,3 @@ Aspose.Slides for .NET 是一个强大的库，方便在 .NET 应用程序中创
 ### Aspose.Slides for .NET 除了支持 TIFF 之外还支持其他输出格式吗？
 
 是的，除了 TIFF 之外，Aspose.Slides for .NET 还支持多种演示文稿输出格式，包括 PDF、JPEG、PNG、GIF 等。您可以灵活地根据具体用例选择最合适的格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

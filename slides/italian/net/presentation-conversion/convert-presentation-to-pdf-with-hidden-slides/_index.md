@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti la presentazione in PDF con diapositive nascoste
-
 
 ## Introduzione ad Aspose.Slides per .NET
 
@@ -103,11 +96,3 @@ Certamente, Aspose.Slides per .NET è progettato per gestire presentazioni di va
 ### Esiste documentazione per Aspose.Slides per .NET?
 
 Sì, puoi trovare la documentazione e gli esempi di utilizzo per Aspose.Slides per .NET su [Qui](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

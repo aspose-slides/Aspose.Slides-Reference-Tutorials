@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Standaardlettertypen uitsluiten van HTML-conversie met Aspose.Slides voor Java
 ## Invoering
 Bij het converteren van presentaties naar HTML is het behouden van je aangepaste lettertypen cruciaal vanwege de standaardlettertype-instellingen. Deze handleiding laat zien hoe Aspose.Slides voor Java je kan helpen deze standaardinstellingen te negeren en consistente typografie op verschillende platforms te garanderen.
@@ -123,11 +118,3 @@ Experimenteer met verschillende lettertype-uitsluitingen en zie hoe ze de uitein
 - [Gratis proefperiode](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

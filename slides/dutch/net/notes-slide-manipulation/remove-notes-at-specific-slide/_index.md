@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe u notities bij een specifieke dia verwijdert met Aspose.Slides .NET
-
 
 In deze stapsgewijze handleiding leiden we je door het proces van het verwijderen van notities bij een specifieke dia in een PowerPoint-presentatie met Aspose.Slides voor .NET. Aspose.Slides is een krachtige bibliotheek waarmee je programmatisch met PowerPoint-bestanden kunt werken. Of je nu een ontwikkelaar bent of taken in PowerPoint-presentaties wilt automatiseren, deze tutorial helpt je dit eenvoudig te bereiken.
 
@@ -90,11 +83,3 @@ Hoewel enige programmeerkennis nuttig is, biedt Aspose.Slides documentatie en vo
 
 ### Is er een proefversie van Aspose.Slides voor .NET beschikbaar?
 Ja, u kunt Aspose.Slides verkennen door een gratis proefversie te downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

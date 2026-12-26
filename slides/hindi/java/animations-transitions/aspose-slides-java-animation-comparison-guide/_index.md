@@ -67,10 +67,6 @@ url: /hi/java/animations-transitions/aspose-slides-java-animation-comparison-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डायनेमिक पावरपॉइंट जावा बनाएं – Aspose.Slides एनीमेशन प्रकार गाइड
 
 ## परिचय
@@ -280,11 +276,3 @@ A: `EffectType` इंस्टेंस को पुनः उपयोग क
 - [Fly एनीमेशन जोड़ें Powerpoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Powerpoint एनीमेशन मास्टर Aspose Slides Java](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [Powerpoint एनीमेशन पुनः प्राप्त करें Aspose Slides Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

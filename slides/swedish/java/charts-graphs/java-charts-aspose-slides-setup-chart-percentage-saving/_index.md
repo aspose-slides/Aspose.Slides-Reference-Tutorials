@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och anpassa diagram i Java-presentationer med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Minneshantering**Kassera `Presentation` objekten omedelbart för att frigöra resurser.
 - **Optimera diagraminläsning**Ladda endast in viktiga diagramelement i minnet om möjligt.
 - **Batchbearbetning**När du bearbetar flera presentationer, överväg att hantera dem i omgångar för att hantera resursförbrukningen effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

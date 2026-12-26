@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında PDF'ye Erişim İzinlerini Ayarlama
-
 
 ## Java Slaytlarında PDF'ye Erişim İzinlerini Ayarlamaya Giriş
 
@@ -112,11 +105,3 @@ Aspose.Slides for Java, PDF belgelerinizin güvenliğini artırmak için şifrel
 ### Aspose.Slides for Java için daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Java için Aspose.Slides'a ilişkin kapsamlı belgelere şu adresten erişebilirsiniz: [Burada](https://reference.aspose.com/slides/java/)Ayrıca, kütüphaneyi şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

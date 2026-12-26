@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar barras de error en diapositivas de Java
-
 
 ## Introducción a la adición de barras de error en diapositivas de Java mediante Aspose.Slides
 
@@ -136,11 +129,3 @@ Puede controlar la posición y las dimensiones del gráfico ajustando los parám
 ### ¿Dónde puedo encontrar más información sobre Aspose.Slides para Java?
 
 Puedes consultar el [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/) para obtener información detallada sobre el uso de la biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

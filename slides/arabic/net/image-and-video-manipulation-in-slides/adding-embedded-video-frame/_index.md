@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - إضافة مقاطع فيديو مُضمنة في عروض .NET التقديمية
 
 ## مقدمة
@@ -83,11 +77,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 عادةً ما يكون عدد مقاطع الفيديو المضمنة محدودًا بسعة برنامج العرض التقديمي لديك.
 ### كيف يمكنني طلب المزيد من المساعدة أو مشاركة تجربتي؟
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) لدعم المجتمع والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

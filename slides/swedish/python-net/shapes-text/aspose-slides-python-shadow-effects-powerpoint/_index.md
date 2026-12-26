@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägga till skuggeffekter till former i PowerPoint med hjälp av Aspose.Slides Python
 ## Introduktion
 Förbättra dina PowerPoint-presentationer genom att lägga till visuellt tilltalande skuggeffekter på former med hjälp av Python och det kraftfulla Aspose.Slides-biblioteket. Den här handledningen guidar dig genom att applicera dynamiska skuggor programmatiskt, vilket förbättrar både estetik och engagemang.
@@ -109,11 +104,3 @@ Spara din presentation till en fil i den angivna utdatakatalogen:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

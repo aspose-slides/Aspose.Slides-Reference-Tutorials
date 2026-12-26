@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisk färgläggning av diagramserier i Java-presentationer
-
 
 ## Introduktion till automatisk färgläggning av diagramserier i Aspose.Slides för Java
 
@@ -198,11 +191,3 @@ Ja, du kan formatera diagrammet, serierna och etiketterna ytterligare efter beho
 ### Var kan jag hitta mer information om att arbeta med Aspose.Slides för Java?
 
 För mer information och detaljerad dokumentation om Aspose.Slides för Java kan du besöka referensdokumentationen. [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení pozadí hlavního snímku pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -170,11 +165,3 @@ Jste připraveni vylepšit svou prezentaci? Začněte s implementací těchto kr
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte si Aspose.Slides [zde](https://releases.aspose.com/slides/java/).
 - **Dočasná licence:** Požádejte o dočasnou licenci od [Licencování Aspose](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory:** Připojte se ke komunitě a podpořte ji na adrese [Podpora Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

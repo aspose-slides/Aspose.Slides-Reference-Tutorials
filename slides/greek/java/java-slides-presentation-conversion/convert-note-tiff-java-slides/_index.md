@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή με Σημείωση σε TIFF σε Διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή με σημείωση σε TIFF σε διαφάνειες Java
 
@@ -119,11 +112,3 @@ finally
 ### Υπάρχουν ζητήματα αδειοδότησης για τη χρήση του Aspose.Slides για Java στο έργο μου;
 
 Ναι, το Aspose.Slides για Java απαιτεί έγκυρη άδεια χρήσης για εμπορική χρήση. Μπορείτε να βρείτε λεπτομέρειες σχετικά με την άδεια χρήσης στον ιστότοπο της Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 효과적인 텍스트 프레임 형식 데이터
 
 ## 소개
@@ -80,11 +74,3 @@ System.out.println("   Bottom: " + effectiveTextFrameFormat.getMarginBottom());
 네, Aspose.Slides for Java를 사용하면 PowerPoint 프레젠테이션 내의 텍스트 프레임과 기타 요소에 애니메이션을 적용할 수 있습니다.
 ### Aspose.Slides for Java에 대한 기술 지원을 받을 수 있나요?
 예, Aspose.Slides for Java에 대한 기술 지원은 다음을 통해 제공됩니다. [법정](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

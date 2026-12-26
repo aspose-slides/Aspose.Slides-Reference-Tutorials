@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie kontroli atramentu w eksporcie PDF za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -156,11 +151,3 @@ Opanowując kontrolę nad tuszem za pomocą Aspose.Slides dla Pythona, możesz z
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Eksperymentuj z tymi funkcjami i odkryj dalsze możliwości oferowane przez Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड्स में प्रभावी बेवल डेटा पुनर्प्राप्ति के जादू का अनावरण
 
 ## परिचय
@@ -77,11 +71,3 @@ Console.WriteLine("Height: " + threeDEffectiveData.BevelTop.Height);
 हां, आप .NET के लिए Aspose.Slides खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy) वाणिज्यिक परियोजनाओं के लिए इसकी प्रीमियम सुविधाओं को अनलॉक करने के लिए।
 ### यदि कार्यान्वयन के दौरान मुझे कोई समस्या आती है तो क्या होगा?
 Aspose.Slides for .NET समुदाय से सहायता प्राप्त करें [सहयता मंच](https://forum.aspose.com/c/slides/11) त्वरित एवं उपयोगी समाधान के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

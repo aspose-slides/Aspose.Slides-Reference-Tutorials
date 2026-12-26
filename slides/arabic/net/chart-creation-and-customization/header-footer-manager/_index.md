@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الرأس والتذييل في الشرائح
-
 
 # إنشاء رؤوس وتذييلات ديناميكية في Aspose.Slides لـ .NET
 
@@ -139,11 +132,3 @@ presentation.Save(dataDir + "Presentation.ppt", SaveFormat.Ppt);
 
 ### س5: هل يوجد مجتمع أو منتدى دعم لـ Aspose.Slides لـ .NET؟
 ج5: نعم، يمكنك زيارة منتدى دعم Aspose.Slides لـ .NET [هنا](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

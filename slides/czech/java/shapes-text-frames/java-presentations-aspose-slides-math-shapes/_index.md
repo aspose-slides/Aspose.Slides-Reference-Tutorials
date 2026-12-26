@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat matematické tvary do prezentací v Javě pomocí Aspose.Slides pro Javu
 
 **Vylepšete své prezentace v Javě přidáním matematických výrazů pomocí Aspose.Slides pro Javu**
@@ -197,11 +192,3 @@ Jste připraveni vytvářet úžasné slajdy s matematickými tématy? Začněte
 - [Zakoupit licence](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/java/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

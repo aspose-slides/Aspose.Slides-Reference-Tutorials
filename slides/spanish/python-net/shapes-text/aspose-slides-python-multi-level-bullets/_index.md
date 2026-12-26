@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear viñetas de varios niveles en presentaciones con Aspose.Slides para Python
 
 ## Introducción
@@ -194,11 +189,3 @@ Has aprendido a crear viñetas de varios niveles en una presentación con Aspose
 ## Recursos
 
 - **Documentación**:Explore guías detalladas y referencias API en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

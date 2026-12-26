@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使って PowerPoint に ZIP ファイルを埋め込む
 
 今日のデータドリブンな世界では、ファイルをプレゼンテーションにシームレスに統合することで、ワークフローを効率化し、コラボレーションを強化できます。この包括的なガイドでは、JavaアプリケーションでPowerPointファイルを処理するための幅広い機能を提供する強力なライブラリであるAspose.Slides for Javaを使用して、ZIPファイルをOLEオブジェクトとしてPowerPointスライドに埋め込むプロセスを詳しく説明します。
@@ -205,12 +200,3 @@ OLE (オブジェクトのリンクと埋め込み) オブジェクトを使用�
 - [無料トライアル](https://releases.aspose.com/slides/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license)
 - [機能の詳細を見る](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

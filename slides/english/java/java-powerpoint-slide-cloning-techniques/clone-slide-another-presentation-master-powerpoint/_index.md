@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-slide-cloning-techniques/clone-slide-another-presentation-master-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clone Slide to Another Presentation with Master
 
 ## Introduction
@@ -91,11 +85,3 @@ Aspose.Slides for Java offers a free trial version. For full functionality, you 
 You can obtain a temporary license from the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
 ### Where can I find more examples and documentation?  
 Visit the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/) for more examples and detailed information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

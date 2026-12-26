@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس إدارة شرائح PowerPoint لـ Aspose.Slides Python
 
 أتقن التعامل مع الشرائح باستخدام دروسنا التعليمية المفصلة لـ Aspose.Slides Python. توضح هذه الأدلة خطوة بخطوة كيفية إنشاء شرائح جديدة، وتكرار الشرائح الحالية، وإعادة ترتيب الشرائح، وإدارة تخطيطات الشرائح، وتنظيم عروض PowerPoint التقديمية برمجيًا. يتضمن كل درس أمثلة عملية لأكواد Python، وملاحظات تطبيقية، وأفضل الممارسات لمساعدتك في بناء تطبيقات تُدير محتوى العروض التقديمية بكفاءة باستخدام أكواد واضحة وقابلة للصيانة.
@@ -65,11 +60,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

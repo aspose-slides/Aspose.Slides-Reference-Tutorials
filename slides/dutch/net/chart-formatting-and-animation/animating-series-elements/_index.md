@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animeren van serie-elementen in een grafiek
-
 
 Wilt u uw PowerPoint-presentaties verbeteren met opvallende grafieken en animaties? Aspose.Slides voor .NET kan u daarbij helpen. In deze stapsgewijze tutorial laten we u zien hoe u reekselementen in een grafiek kunt animeren met Aspose.Slides voor .NET. Met deze krachtige bibliotheek kunt u PowerPoint-presentaties programmatisch maken, bewerken en aanpassen, zodat u volledige controle hebt over uw dia's en de inhoud ervan.
 
@@ -111,12 +104,3 @@ Ja, Aspose.Slides voor .NET kan worden gebruikt met verschillende .NET-talen, wa
 ### 5. Hoe kan ik communityondersteuning of hulp krijgen met Aspose.Slides voor .NET?
 
 Als u vragen heeft of hulp nodig heeft, kunt u terecht op de [Aspose.Slides voor .NET-forum](https://forum.aspose.com/) voor steun van de gemeenschap.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

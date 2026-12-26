@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าภาษาการนำเสนอและข้อความรูปร่างใน Java
 
 ## การแนะนำ
@@ -77,11 +71,3 @@ pres.dispose();
 เอกสารรายละเอียดมีให้ [ที่นี่](https://reference-aspose.com/slides/java/).
 ### มีตัวเลือกการสนับสนุนอะไรบ้างสำหรับ Aspose.Slides สำหรับ Java?
 คุณสามารถเยี่ยมชมฟอรั่ม Aspose.Slides ได้ [ที่นี่](https://forum.aspose.com/c/slides/11) เพื่อการสนับสนุนชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

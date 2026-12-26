@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonuj slajd, aby zakończyć w tej samej prezentacji
 
 ## Wstęp
@@ -72,11 +66,3 @@ Aspose.Slides dla Java to płatna biblioteka, ale można ją pobrać [bezpłatny
 Możesz uzyskać wsparcie od [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Czy mogę użyć Aspose.Slides for Java do konwersji prezentacji do formatu PDF?
 Tak, Aspose.Slides for Java obsługuje konwersję prezentacji do różnych formatów, w tym PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

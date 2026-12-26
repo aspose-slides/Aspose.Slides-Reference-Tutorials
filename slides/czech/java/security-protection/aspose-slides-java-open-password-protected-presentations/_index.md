@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak otevřít prezentace chráněné heslem v Javě pomocí Aspose.Slides
 
 ## Zavedení
@@ -159,11 +154,3 @@ Jste připraveni ponořit se hlouběji? Implementujte toto řešení ve svých p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento tutoriál pomohl. Další tipy a triky k používání Aspose.Slides najdete na našem blogu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

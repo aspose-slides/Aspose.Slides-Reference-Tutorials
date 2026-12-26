@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint プレゼンテーションを強化する: Aspose.Slides for Python を使用してオーディオのフェードイン/フェードアウトを追加する
 
 ## 導入
@@ -208,11 +203,3 @@ A5: 埋め込み前に強化されたオーディオ操作を行うには、PyDu
 - **ダウンロード：** [Aspose.Slides を入手](https://releases.aspose.com/slides/python-net/)
 - **購入：** [ライセンスを購入する](https://purchase.aspose.com/buy)
 - **無料トライアル:** [ここから始めましょう](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การโคลนและปรับแต่งสไลด์ด้วย Aspose.Slides Python
 
 ยินดีต้อนรับสู่คู่มือฉบับสมบูรณ์เกี่ยวกับการกำหนดขนาดสไลด์และการโคลนสไลด์โดยใช้ Aspose.Slides สำหรับ Python! หากคุณเคยประสบปัญหาในการรักษาขนาดสไลด์ให้สม่ำเสมอเมื่อทำการคัดลอกสไลด์สำหรับการนำเสนอ บทช่วยสอนนี้จะแสดงวิธีการให้คุณทราบ ด้วยการใช้ประโยชน์จาก Aspose.Slides คุณสามารถมั่นใจได้ว่าสไลด์ที่โคลนมาจะตรงกับแหล่งที่มาในแง่ของขนาดอย่างสมบูรณ์แบบ มอบประสบการณ์ที่ราบรื่นในงานอัตโนมัติของ PowerPoint ทุกประเภท
@@ -185,11 +180,3 @@ A5: ไลบรารีจำนวนมากทำงานร่วมก�
 - **ทดลองใช้งานฟรี:** [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

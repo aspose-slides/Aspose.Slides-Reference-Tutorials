@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und speichern Sie eine PowerPoint-Präsentation als Stream mit Aspose.Slides für .NET
 
 ## Einführung
@@ -188,11 +183,3 @@ Weitere Informationen und Unterstützung finden Sie in diesen Ressourcen:
 - **Kostenlose Testversion**: [Erste Schritte mit Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

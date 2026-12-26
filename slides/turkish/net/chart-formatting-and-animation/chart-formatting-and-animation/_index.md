@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Grafik Biçimlendirme ve Animasyon
-
 
 Dinamik grafikler ve animasyonlarla ilgi çekici sunumlar oluşturmak, mesajınızın etkisini büyük ölçüde artırabilir. Aspose.Slides for .NET tam da bunu başarmanıza olanak tanır. Bu eğitimde, Aspose.Slides for .NET kullanarak grafikleri canlandırma ve biçimlendirme sürecinde size rehberlik edeceğiz. Kavramı iyice kavramanızı sağlamak için adımları yönetilebilir bölümlere ayıracağız.
 
@@ -179,13 +172,3 @@ Evet, geçici bir lisans satın alabilirsiniz [https://purchase.aspose.com/geçi
 ### 5. Aspose.Slides for .NET hakkında nereden destek alabilirim veya soru sorabilirim?
 
 Destek ve sorularınız için Aspose.Slides forumunu ziyaret edin [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

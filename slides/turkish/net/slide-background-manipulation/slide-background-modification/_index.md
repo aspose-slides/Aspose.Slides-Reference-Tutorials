@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Slayt Arkaplan Değişikliği
-
 
 Görsel olarak ilgi çekici sunumlar oluşturmaya gelince, arka plan önemli bir rol oynar. Aspose.Slides for .NET, slayt arka planlarını kolaylıkla özelleştirmenizi sağlar. Bu eğitimde, Aspose.Slides for .NET kullanarak slayt arka planlarını nasıl değiştireceğinizi keşfedeceğiz. 
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NET, slayt oluşturma, düzenleme ve çeşitli biçimlere dö
 ### 5. Bir sunumdaki birden fazla slayt için slayt arka planlarını özelleştirebilir miyim?
 
 Evet, Aspose.Slides for .NET kullanarak bir sunumdaki herhangi bir slaydın slayt arka planlarını değiştirebilirsiniz. Sadece özelleştirmek istediğiniz slaydı hedefleyin ve bu eğitimde özetlenen aynı adımları izleyin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

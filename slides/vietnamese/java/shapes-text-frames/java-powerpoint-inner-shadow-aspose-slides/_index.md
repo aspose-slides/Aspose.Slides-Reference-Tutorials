@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Java PowerPoint: Áp dụng Inner Shadow cho Văn bản với Aspose.Slides
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ A: Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/ja
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Tải về**: Nhận phiên bản mới nhất từ [Phát hành](https://releases.aspose.com/slides/java/).
 - **Mua**: Nhận giấy phép trực tiếp thông qua [Trang mua hàng Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

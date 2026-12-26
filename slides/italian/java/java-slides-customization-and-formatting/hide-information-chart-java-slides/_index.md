@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi informazioni dal grafico in Java Slides
-
 
 ## Introduzione a come nascondere le informazioni dal grafico in Java Slides
 
@@ -180,11 +173,3 @@ Sì, puoi modificare dinamicamente il tipo di grafico creando un nuovo grafico d
 ### Come posso modificare a livello di programmazione il titolo e le etichette degli assi del grafico?
 
 È possibile impostare il titolo e le etichette del grafico e degli assi accedendo alle rispettive proprietà e impostando il testo e la formattazione desiderati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

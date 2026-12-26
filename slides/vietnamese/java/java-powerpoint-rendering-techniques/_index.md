@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật kết xuất Java PowerPoint
-
 
 ## Giới thiệu
 
@@ -46,11 +39,3 @@ Tìm hiểu cách tạo bản kết xuất 3D tuyệt đẹp trong PowerPoint b�
 Tìm hiểu cách hiển thị biểu tượng cảm xúc trong bài thuyết trình PowerPoint một cách dễ dàng bằng Aspose.Slides for Java. Tăng cường sự tương tác bằng hình ảnh biểu cảm.
 ### [Tùy chọn kết xuất trong PowerPoint](./render-options-powerpoint/)
 Tìm hiểu cách thao tác các tùy chọn kết xuất trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Tùy chỉnh các slide của bạn để có tác động trực quan tối ưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

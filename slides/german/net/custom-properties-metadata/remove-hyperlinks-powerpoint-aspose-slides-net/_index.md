@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie Hyperlinks aus PowerPoint-Präsentationen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -175,11 +170,3 @@ A: Absolut! Aspose.Slides bietet robuste APIs, die eine nahtlose Integration mit
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Erkunden Sie diese Ressourcen für weitere Informationen und Unterstützung, während Sie Ihre Reise mit Aspose.Slides für .NET fortsetzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

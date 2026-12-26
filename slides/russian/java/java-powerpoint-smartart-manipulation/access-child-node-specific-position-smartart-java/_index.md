@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к дочернему узлу в определенной позиции в SmartArt
 
 ## Введение
@@ -106,11 +100,3 @@ Aspose.Slides поддерживает различные макеты SmartArt,
 Вы можете получить поддержку от [Форум сообщества Aspose](https://forum.aspose.com/c/slides/11) или обратитесь к обширному [документация](https://reference.aspose.com/slides/java/).
 ### Могу ли я купить полную лицензию на Aspose.Slides для Java?
 Да, вы можете приобрести полную лицензию у [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

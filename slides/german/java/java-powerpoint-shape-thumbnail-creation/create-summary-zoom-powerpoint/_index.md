@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines Zusammenfassungszooms in PowerPoint
 
 ## Einführung
@@ -115,11 +109,3 @@ Ja, Sie können eine kostenlose Testversion von Aspose.Slides für Java herunter
 Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/).
 ### Wo finde ich weitere Beispiele und Support für Aspose.Slides für Java?
 Weitere Beispiele und Unterstützung finden Sie auf der [Aspose.Slides-Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

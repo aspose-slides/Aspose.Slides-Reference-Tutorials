@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides ใน Java: การสร้างงานนำเสนอ PowerPoint แบบไดนามิก
 
 ## การแนะนำ
@@ -217,11 +212,3 @@ Aspose.Slides สำหรับ Java สามารถใช้ได้ใน
 
 **ถาม: ฉันจะจัดการการนำเสนอขนาดใหญ่ได้อย่างมีประสิทธิภาพได้อย่างไร**
 ตอบ ใช้เทคนิคการจัดการหน่วยความจำและเพิ่มประสิทธิภาพเนื้อหาสไลด์เพื่อประสิทธิภาพการทำงาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,11 +65,6 @@ url: /nl/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meesterschap in Grafiekaanpassing in .NET‑presentaties met Aspose.Slides voor Java
 
 ## Inleiding
@@ -245,17 +240,8 @@ Je hebt nu een volledige, end‑to‑end gids over hoe je **series aan een grafi
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde Tutorials
 
 - [Hoe Percentage‑Gebaseerde Gestapelde Kolomgrafieken te Maken in .NET met Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Meesterlijke Creatie en Manipulatie van Grafiekseries met Aspose.Slides .NET voor Effectieve Datavisualisatie](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Specifieke Gegevenspunten van Grafiekseries Wissen met Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

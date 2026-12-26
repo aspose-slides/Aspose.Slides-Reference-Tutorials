@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trimma och lägg till videor i PowerPoint med Aspose.Slides för Java
 
 I dagens digitala tidsålder är det avgörande att skapa engagerande presentationer för att fånga publikens uppmärksamhet. Ett effektivt sätt att göra detta är att lägga till multimediaelement som videor. Att integrera videoinnehåll i en presentation kan dock vara utmanande, särskilt när man har specifika krav som att trimma start- och sluttider. Den här handledningen guidar dig genom processen att använda Aspose.Slides för Java för att sömlöst lägga till och trimma videor i dina PowerPoint-presentationer.
@@ -191,11 +186,3 @@ Redo att ta dina presentationsfärdigheter till nästa nivå? Testa den här imp
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

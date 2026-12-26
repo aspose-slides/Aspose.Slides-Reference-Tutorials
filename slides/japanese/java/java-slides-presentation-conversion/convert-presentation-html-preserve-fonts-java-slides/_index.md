@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで元のフォントを保持したままプレゼンテーションをHTMLに変換する
-
 
 ## Javaスライドで元のフォントを保持しながらプレゼンテーションをHTMLに変換する方法の紹介
 
@@ -119,11 +112,3 @@ Aspose.Slides for JavaはAsposeのウェブサイトからダウンロードで�
 ### HTML 出力をさらにカスタマイズするにはどうすればよいですか?
 
 探索することができます `HtmlOptions` スライドのサイズ、画像の品質など、HTML 出力のさまざまな側面をカスタマイズするためのクラスです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

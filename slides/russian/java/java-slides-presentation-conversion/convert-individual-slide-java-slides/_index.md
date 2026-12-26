@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать отдельные слайды в слайды Java
-
 
 ## Введение в преобразование отдельных слайдов в Java Slides
 
@@ -178,11 +171,3 @@ public static class CustomFormattingController implements IHtmlFormattingControl
 ### Как обрабатывать дополнительное форматирование фигур и текста на слайдах?
 
 Вы можете продлить `CustomFormattingController` класс для обработки форматирования, специфичного для формы, путем реализации `writeShapeStart` и `writeShapeEnd` методы и применение в них пользовательской логики форматирования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

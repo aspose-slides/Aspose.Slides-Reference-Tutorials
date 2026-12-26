@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize a criação de apresentações em PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -191,11 +186,3 @@ Os próximos passos incluem experimentar diferentes modelos e conjuntos de dados
    - Uma biblioteca que permite aos desenvolvedores trabalhar com apresentações do PowerPoint programaticamente sem precisar instalar o Microsoft Office.
 2. **Como obtenho uma licença para o Aspose.Slides?**
    - Visita [comprar aspose.com](https://purchase.aspose.com/buy) para obter mais informações sobre como comprar ou solicitar uma licença de teste.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

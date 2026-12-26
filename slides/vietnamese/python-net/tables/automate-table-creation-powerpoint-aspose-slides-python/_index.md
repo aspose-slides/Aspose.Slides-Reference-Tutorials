@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo bảng trong PowerPoint với Aspose.Slides cho Python
 
 Tạo bảng có cấu trúc trong PowerPoint có thể tăng cường độ rõ ràng và tác động của việc trình bày dữ liệu. Với "Aspose.Slides for Python", bạn có thể tự động hóa quy trình này theo chương trình bằng Python. Hướng dẫn này sẽ giúp bạn thiết lập Aspose.Slides, tạo bảng từ đầu và tùy chỉnh bảng bằng các tùy chọn định dạng cụ thể.
@@ -170,11 +165,3 @@ A4: Đảm bảo tất cả các đường dẫn tệp đều chính xác và b�
 
 **Câu hỏi 5: Aspose.Slides có thể hoạt động đồng thời với các thư viện Python khác không?**
 A5: Có, nó có thể được tích hợp với các thư viện khác miễn là các phụ thuộc được quản lý đúng cách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

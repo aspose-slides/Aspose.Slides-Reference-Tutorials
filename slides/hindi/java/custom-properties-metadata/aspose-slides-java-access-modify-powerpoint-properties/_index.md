@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint कस्टम गुणों तक पहुँचें और उन्हें संशोधित करें
 
 ## परिचय
@@ -175,11 +170,3 @@ Aspose.Slides के साथ काम करते समय, इन प्�
 - **प्रलेखन**: [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [Aspose.Slides रिलीज़](https://releases.aspose.com/slides/java/)
 - **खरीदना**: लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

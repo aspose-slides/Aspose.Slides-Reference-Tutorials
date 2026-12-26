@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Animasyona Dönüştürme
-
 
 # Java Slaytlarını Aspose.Slides for Java ile Animasyona Dönüştürmeye Giriş
 
@@ -138,12 +131,3 @@ Evet, dışa aktarılan çerçevelerin dosya biçimini özelleştirebilirsiniz. 
 ### Aspose.Slides for Java için daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Java için Aspose.Slides'a ilişkin kapsamlı belgeleri ve kaynakları şu adreste bulabilirsiniz: [Java API Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/) sayfa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

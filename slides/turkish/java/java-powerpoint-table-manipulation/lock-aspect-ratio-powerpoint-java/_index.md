@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te En Boy Oranını Kilitleme
 
 ## giriiş
@@ -69,11 +63,3 @@ Evet, Aspose.Slides for Java, kurumsal uygulamalardaki karmaşık senaryoları e
 Aspose.Slides topluluğundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for Java'yı satın almadan önce nasıl deneyebilirim?
 Ücretsiz deneme sürümünü edinebilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

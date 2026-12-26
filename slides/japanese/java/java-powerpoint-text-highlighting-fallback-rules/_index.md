@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint テキストの強調表示とフォールバックルール
-
 
 ## 導入
 
@@ -34,11 +27,3 @@ PowerPointのスライドで特定のテキストを目立たせたいと思っ�
 Aspose.Slides for Javaを使ってPowerPointでテキストを強調表示する方法を学びましょう。詳細なガイドで、プレゼンテーションを簡単に自動化し、強化しましょう。
 ### [Java PowerPoint のフォールバックルールコレクション](./fallback-rules-collection-java-powerpoint/)
 Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションのフォントフォールバックルールを管理する方法を学びます。デバイス間の互換性を簡単に強化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

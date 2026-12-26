@@ -67,10 +67,6 @@ url: /vi/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hoạt ảnh văn bản kiểu máy đánh chữ và đặt mức thu phóng trong Java
 
 Nếu bạn cần thêm các hiệu ứng văn bản kiểu máy đánh chữ bắt mắt một cách lập trình **và** kiểm soát mức thu phóng của tệp PowerPoint, bạn đã đến đúng hướng dẫn. Trong hướng dẫn này, chúng tôi sẽ trình bày cách Aspose.Slides for Java cho phép bạn tạo hoạt ảnh văn bản ký tự‑theo‑ký tự, điều chỉnh mức thu phóng ở cấp slide, và nối các hành động này lại với nhau bằng các chuyển đổi slide mượt mà — tất cả mà không cần mở PowerPoint thủ công.
@@ -258,11 +254,3 @@ A: Bạn có thể render slide đã hoạt ảnh thành một loạt hình ản
 - [Cách tạo hoạt ảnh văn bản theo ký tự trong Java bằng Aspose.Slides – Hướng dẫn toàn diện](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Đặt mức thu phóng PowerPoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Các hoạt ảnh slide nâng cao Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

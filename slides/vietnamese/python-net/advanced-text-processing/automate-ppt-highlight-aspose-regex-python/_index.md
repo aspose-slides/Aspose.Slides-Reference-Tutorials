@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tô sáng văn bản trong PowerPoint bằng Aspose.Slides và Regex với Python
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Hãy khám phá thêm các tính năng khác do Aspose.Slides cung cấp để n
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tự động hóa các bài thuyết trình PowerPoint và tận dụng tối đa thời gian của bạn với Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

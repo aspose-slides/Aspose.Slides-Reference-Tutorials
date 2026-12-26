@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cấu hình chế độ Zip64 cho các bài thuyết trình PowerPoint lớn với Aspose.Slides Java
 
 Quản lý các bài thuyết trình PowerPoint lớn có thể là một thách thức do giới hạn kích thước tệp. Hướng dẫn này hướng dẫn bạn cách cấu hình chế độ Zip64 trong các tệp PowerPoint của mình bằng Aspose.Slides for Java, đảm bảo xử lý liền mạch ngay cả các bài thuyết trình lớn nhất.
@@ -140,11 +135,3 @@ A: Sử dụng khối try-catch hiệu quả. Ghi lại lỗi để gỡ lỗi v
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy thử nghiệm với Aspose.Slides và khai thác toàn bộ tiềm năng của bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

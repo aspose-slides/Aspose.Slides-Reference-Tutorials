@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में पाई चार्ट कैसे बनाएं
 
 ## परिचय
@@ -164,11 +159,3 @@ Aspose.Slides का उपयोग करते समय, प्रदर्�
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपको Aspose.Slides के साथ अपनी प्रस्तुतियों को बेहतर बनाने में मदद करेगा। इन सुविधाओं को लागू करने का प्रयास करें और संभावनाओं का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

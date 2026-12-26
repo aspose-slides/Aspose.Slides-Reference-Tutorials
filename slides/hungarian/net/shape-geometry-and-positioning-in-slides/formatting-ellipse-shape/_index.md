@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ellipszis formázási oktatóanyag az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Látogatás [ez a link](https://purchase.aspose.com/temporary-license/) ideiglen
 Kérjen segítséget a közösségtől a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
 ### Van közvetlen vásárlási lehetőség az Aspose.Slides for .NET-hez?
 Igen, közvetlenül megvásárolhatja a könyvtárat [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

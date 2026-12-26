@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java スライドにプレースホルダーを追加する: 開発者向け総合ガイド
 
 ## 導入
@@ -187,11 +182,3 @@ A5: 未使用のオブジェクトを破棄し、メモリを効率的に管理�
 ## リソース
 - **ドキュメント**： [Aspose.Slides Java ドキュメント](https://reference.aspose.com/slides/java/)
 - **ダウンロード**： [Aspose.Slides for Java を入手する](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

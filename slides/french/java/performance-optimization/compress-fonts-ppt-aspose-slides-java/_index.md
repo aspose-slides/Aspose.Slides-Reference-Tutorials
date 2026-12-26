@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Compresser les polices PowerPoint avec Aspose.Slides Java pour des fichiers plus petits
 
 ## Introduction
@@ -167,11 +162,3 @@ En suivant ce guide, vous avez appris à compresser les polices intégrées dans
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Prêt à implémenter cette solution dans vos présentations ? Découvrez Aspose.Slides pour Java et explorez tout le potentiel de la compression automatisée des polices !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

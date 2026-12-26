@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe de schaal van een grafiekas op GEEN in te stellen met Aspose.Slides in Python
 ## Invoering
 Het maken van visueel aantrekkelijke grafieken vereist vaak het nauwkeurig afstemmen van de asschalen. Deze tutorial laat zien hoe je de horizontale asschaal van de hoofdeenheid instelt op `NONE` voor een grafiek met Aspose.Slides in Python, perfect voor het aanpassen van de datavisualisatie in uw presentaties.
@@ -117,11 +112,3 @@ Implementeer deze oplossing in een project om de datapresentatie te verbeteren!
 - [Gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat text zápatí v prezentacích pomocí Aspose.Slides pro Javu
 
 dnešním konkurenčním obchodním prostředí je tvorba profesionálních prezentací klíčová. Značková patička může vaši prezentaci vylepšit tím, že poskytne kontaktní informace nebo poznámky k přednášce. Pokud k automatizaci tohoto procesu pomocí Aspose.Slides používáte Javu, nastavení patiček nebylo nikdy snazší. Tento tutoriál vás provede implementací funkce „Nastavit text patičky“ v Aspose.Slides pro Javu.
@@ -184,11 +179,3 @@ A5: Prozkoumejte komplexní [Dokumentace k Aspose.Slides](https://reference.aspo
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Nyní, když máte tyto znalosti, proč nezačít s nastavováním zápatí prezentací ještě dnes? Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

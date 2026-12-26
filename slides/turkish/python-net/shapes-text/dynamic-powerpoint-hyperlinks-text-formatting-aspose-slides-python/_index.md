@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Köprüler Nasıl Eklenir ve Metin Nasıl Biçimlendirilir
 
 ## giriiş
@@ -216,11 +211,3 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri 
    - Evet, Aspose.Slides'ı kullanarak PowerPoint'teki çeşitli metin öğelerine köprüler uygulayabilirsiniz.
 3. **Python için Aspose.Slides kurulumunda karşılaşılan yaygın sorunlar nelerdir?**
    - Doğru Python sürümüne sahip olduğunuzdan ve tüm bağımlılıkların düzgün şekilde yüklendiğinden emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

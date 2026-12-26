@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить форматы дат на осях категорий в диаграммах с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -254,11 +249,3 @@ A3: Да, вы можете интегрировать его с такими с
 - «Настройка форматов дат в диаграммах»
 - «Aspose.Slides для .NET»
 - «Учебник по настройке диаграмм»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

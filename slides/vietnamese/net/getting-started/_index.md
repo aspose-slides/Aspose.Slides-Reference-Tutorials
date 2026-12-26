@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn bắt đầu sử dụng Aspose.Slides dành cho các nhà phát triển .NET
 
 Bắt đầu hành trình của bạn với các hướng dẫn Aspose.Slides thiết yếu này hướng dẫn bạn cài đặt, cấu hình cấp phép và tạo các bài thuyết trình PowerPoint đầu tiên của bạn trong .NET. Các hướng dẫn thân thiện với người mới bắt đầu của chúng tôi trình bày cách thiết lập môi trường phát triển của bạn, khởi tạo thư viện Aspose.Slides và thực hiện các hoạt động trình bày cơ bản. Làm theo các hướng dẫn này để nhanh chóng nắm vững những điều cơ bản và chuẩn bị cho các tác vụ tự động hóa trình bày nâng cao hơn trong các ứng dụng .NET của bạn.
@@ -41,11 +36,3 @@ Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint với A
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでのパスワード確認例
-
 
 ## Javaスライドでのパスワードチェック例の紹介
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Aspose.Slides for Java の詳細なドキュメントはどこで入手できますか?
 
 Aspose.Slides for Javaの包括的なドキュメントは、AsposeのWebサイトでご覧いただけます。 [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

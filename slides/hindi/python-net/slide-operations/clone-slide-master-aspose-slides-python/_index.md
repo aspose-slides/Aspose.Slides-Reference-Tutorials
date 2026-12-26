@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके मास्टर स्लाइड के साथ स्लाइड को क्लोन कैसे करें
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.Slides के साथ काम करते समय, इन प्�
 - **मुफ्त परीक्षण**: सुविधाओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें [Aspose डाउनलोड](https://releases.aspose.com/slides/python-net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: प्रश्नों और चर्चाओं के लिए सामुदायिक मंच से जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将演示文稿导出为 HTML 时如何控制字体连字
 
 ## 介绍
@@ -177,11 +172,3 @@ pres.Save(outPathDisabled, SaveFormat.Html, options);
 - **支持论坛**： [Aspose.Slides 支持社区](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您将能够使用 Aspose.Slides for .NET 在演示文稿导出时管理字体连字。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

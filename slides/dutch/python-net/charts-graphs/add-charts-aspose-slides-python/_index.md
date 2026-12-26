@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammen toevoegen aan dia's met Aspose.Slides voor Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -214,11 +209,3 @@ Voor verdere verkenning en ondersteuning:
 - **Documentatie**: [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Aspose-releases](https://releases.aspose.com/slides/python-net/)
 - **Aankoop**: [Aspose Aankoop](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

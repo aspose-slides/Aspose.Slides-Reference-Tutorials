@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET をマスターする: PowerPoint プレゼンテーションにグラフや数式を追加する
 
 ## 導入
@@ -194,11 +189,3 @@ Aspose.Slides for .NET を活用して、PowerPoint プレゼンテーション�
   はい、Aspose は Java、C++、Python などに同様のライブラリを提供しています。
 - **Aspose.Slides の使用に関する詳細なリソースはどこで入手できますか?**
   訪問 [Aspose ドキュメント](https://docs.aspose.com/slides/net/) または、サポートを受けるためにコミュニティ フォーラムに参加してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: إنشاء عروض تقديمية ديناميكية في PowerPoint
 
 ## مقدمة
@@ -217,11 +212,3 @@ public class FormatTextExample {
 
 **س: كيف أتعامل مع العروض التقديمية الكبيرة بكفاءة؟**
 أ: استخدام تقنيات إدارة الذاكرة وتحسين محتوى الشريحة لتحسين الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,11 +12,6 @@ url: /id/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Diagram Peta di PowerPoint dengan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -225,11 +220,3 @@ A: Gunakan `presentation.getProtectionManager().setPassword("yourPassword");` se
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /zh-hant/java/animations-transitions/master-aspose-slides-java-slide-creati
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides for Java 建立投影片與動畫
 
 ## 簡介
@@ -212,12 +207,3 @@ A: 提供功能完整的試用版；購買授權後可移除評估限制並解�
 - [建立動畫 PowerPoint Java – 使用 Aspose.Slides 動畫化 PowerPoint 圖表](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [建立動態 Powerpoint Java – Aspose.Slides 動畫類型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [精通使用 Aspose.Slides for Java 建立 PowerPoint：一步一步指南](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

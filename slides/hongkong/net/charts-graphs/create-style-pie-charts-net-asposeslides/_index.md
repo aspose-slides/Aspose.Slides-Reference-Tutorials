@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 簡報中建立和自訂圓餅圖
 
 ## 介紹
@@ -241,11 +236,3 @@ public static void AddCustomLabelsToPieChart(IChart chart)
 為了進一步探索 Aspose.Slides for .NET 的功能，請考慮深入了解其他功能，例如建立其他圖表類型或將更複雜的設計元素整合到投影片中。
 
 編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro správu slidů v PowerPointu pro Aspose.Slides v Javě
 
 Zvládněte manipulaci se snímky s našimi podrobnými tutoriály o Aspose.Slides v Javě. Tyto podrobné návody ukazují, jak vytvářet nové snímky, kopírovat snímky mezi prezentacemi, spravovat rozvržení snímků a hlavní snímky a programově organizovat prezentace v PowerPointu. Každý tutoriál obsahuje funkční příklady kódu v Javě, poznámky k implementaci a osvědčené postupy, které vám pomohou vytvářet aplikace, které efektivně spravují prezentace s více snímky pomocí čistého a snadno udržovatelného kódu.
@@ -86,11 +81,3 @@ Naučte se automatizovat a vylepšit proces tvorby prezentací pomocí Aspose.Sl
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

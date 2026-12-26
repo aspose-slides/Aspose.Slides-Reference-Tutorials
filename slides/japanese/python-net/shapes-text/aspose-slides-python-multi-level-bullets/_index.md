@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してプレゼンテーションで多段階の箇条書きを作成する方法
 
 ## 導入
@@ -194,11 +189,3 @@ Aspose.Slides for Python を使用して、プレゼンテーションで複数�
 ## リソース
 
 - **ドキュメント**詳細なガイドとAPIリファレンスについては、 [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

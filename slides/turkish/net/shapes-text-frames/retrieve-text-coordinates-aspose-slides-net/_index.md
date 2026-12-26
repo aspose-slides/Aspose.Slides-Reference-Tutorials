@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Metin Bölümü Koordinatlarını Nasıl Alırsınız: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -170,11 +165,3 @@ C5: Aspose.Slides güçlü bir uygulama olmasına rağmen, çok büyük dosyalar
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu çözümleri projelerinize uygulamaya başlayın ve Aspose.Slides for .NET'in tüm potansiyelini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

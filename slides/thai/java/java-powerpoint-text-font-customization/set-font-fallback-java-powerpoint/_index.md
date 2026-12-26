@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าฟอนต์สำรองใน Java PowerPoint
 
 ## การแนะนำ
@@ -61,11 +55,3 @@ slide.getFontsManager().setFontFallBackRules(new IFontFallBackRule[]{firstRule, 
 ใช่ ใบอนุญาตชั่วคราวสำหรับผลิตภัณฑ์ Aspose สามารถขอได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 สำหรับการสนับสนุนที่เกี่ยวข้องกับ Aspose.Slides สำหรับ Java โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 생성 및 수식 계산 마스터하기
 
 PowerPoint 프레젠테이션에서 동적 차트를 만들고 수식 계산을 수행하면 슬라이드의 시각적 매력과 데이터 기반 통찰력을 크게 향상시킬 수 있습니다. **Python용 Aspose.Slides**이러한 작업을 효율적으로 자동화할 수 있으므로, 전문적인 프레젠테이션을 프로그래밍 방식으로 제작하려는 개발자에게 매우 유용한 도구입니다. 이 튜토리얼에서는 Aspose.Slides for Python을 사용하여 클러스터형 세로 막대형 차트를 만들고 차트 데이터 통합 문서에서 수식을 계산하는 방법을 안내합니다.
@@ -209,11 +204,3 @@ def calculate_formulas():
 - **주요 키워드**: Python용 Aspose.Slides
 - **보조 키워드 1**: 파워포인트 차트 만들기
 - **보조 키워드 2**: PowerPoint에서 수식 계산
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

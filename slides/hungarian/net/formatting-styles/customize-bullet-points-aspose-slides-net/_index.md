@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Felsorolásjelek testreszabása a diákban az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -208,11 +203,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)
 - **Letöltés:** [Aspose.Slides kiadások](https://releases.aspose.com/slides/net/)
 - **Vásárlás:** [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

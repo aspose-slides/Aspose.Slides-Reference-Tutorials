@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การควบคุมการรีเฟรชภาพขนาดย่อด้วย Aspose.Slides โดยใช้ Python
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ A: ปัญหาทั่วไป ได้แก่ เส้นทางไ
 - **สนับสนุน**:สำหรับความช่วยเหลือเพิ่มเติม โปรดติดต่อทีมงานสนับสนุนในฟอรัมของพวกเขา
 
 เจาะลึก Aspose.Slides และค้นพบความสามารถอันทรงพลังเพื่อเพิ่มประสิทธิภาพเวิร์กโฟลว์การจัดการการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

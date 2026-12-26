@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إطارات النص في PowerPoint باستخدام Aspose.Slides .NET
 
 ## إنشاء إطارات نصية وتكوينها في PowerPoint باستخدام Aspose.Slides .NET
@@ -150,11 +145,3 @@ presentation.Save(dataDir + "AnchorText_out.pptx");
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية PowerPoint مصقولة وآلية باستخدام Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

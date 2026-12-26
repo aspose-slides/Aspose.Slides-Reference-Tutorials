@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i dostosowywanie wykresów w Aspose.Slides
-
 
 ## Wstęp
 
@@ -118,11 +111,3 @@ Odwiedź forum wsparcia Aspose [Tutaj](https://forum.aspose.com/) jeśli masz ja
 
 ### Czy mogę kupić tymczasową licencję na Aspose.Slides dla platformy .NET?
 Tak, możesz uzyskać tymczasową licencję na stronie internetowej Aspose [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

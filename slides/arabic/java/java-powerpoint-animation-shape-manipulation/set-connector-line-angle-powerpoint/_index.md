@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين زاوية خط الموصل في PowerPoint
 
 ## مقدمة
@@ -88,11 +82,3 @@ public static double getDirection(float w, float h, boolean flipH, boolean flipV
 بالتأكيد! يوفر Aspose.Slides خيارات شاملة لتخصيص خطوط التوصيل، بما في ذلك الأنماط والسمك ونقاط النهاية، مما يتيح لك إنشاء عروض تقديمية جذابة بصريًا.
 ### أين يمكنني العثور على الدعم للاستعلامات المتعلقة بـ Aspose.Slides؟
 يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على المساعدة بشأن أي استفسارات أو مشكلات تواجهها أثناء عملية التطوير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

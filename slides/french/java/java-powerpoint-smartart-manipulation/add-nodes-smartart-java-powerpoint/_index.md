@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des nœuds à SmartArt dans Java PowerPoint
 
 ## Introduction
@@ -79,11 +73,3 @@ Absolument, vous pouvez parcourir les diapositives et ajouter des nœuds SmartAr
 Oui, Aspose.Slides pour Java offre une suite complète de fonctionnalités pour la manipulation de PowerPoint, notamment la création de diapositives, l'animation et la gestion des formes.
 ### Où puis-je demander de l'aide ou du support pour Aspose.Slides pour Java ?
 Vous pouvez visiter le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour obtenir le soutien de la communauté ou explorez la documentation pour des conseils détaillés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

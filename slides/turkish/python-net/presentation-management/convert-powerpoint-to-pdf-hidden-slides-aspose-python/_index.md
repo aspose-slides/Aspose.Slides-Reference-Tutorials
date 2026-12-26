@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak Gizli Slaytlar Dahil PowerPoint Sunumlarını PDF'ye Dönüştürün
 
 ## giriiş
@@ -128,11 +123,3 @@ Daha fazla araştırma için Aspose.Slides tarafından sunulan diğer özellikle
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides'ı kullanarak karmaşık sunum işleme görevlerini kolaylıkla halletmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

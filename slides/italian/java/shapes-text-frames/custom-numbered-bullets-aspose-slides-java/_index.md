@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia i punti elenco numerati personalizzati in PowerPoint utilizzando Aspose.Slides per Java
 
 Creare presentazioni PowerPoint coinvolgenti e ben organizzate è essenziale, soprattutto quando si gestiscono dati complessi o istruzioni dettagliate. Una potente funzionalità che può migliorare la chiarezza e la professionalità delle diapositive sono gli elenchi puntati numerati personalizzati. Questo tutorial vi guiderà nell'implementazione di questa funzionalità utilizzando Aspose.Slides per Java.
@@ -199,11 +194,3 @@ R: Problemi comuni includono formattazione errata dei paragrafi o errori di acce
 - **Prova gratuita**: [Prova gratuita di Aspose](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

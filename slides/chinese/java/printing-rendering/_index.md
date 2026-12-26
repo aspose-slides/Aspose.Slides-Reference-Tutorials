@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 的 PowerPoint 打印和渲染教程
 
 我们的打印和渲染教程提供了全面的指导，指导您如何使用 Java 中的 Aspose.Slides 将 PowerPoint 内容转换为各种输出格式。这些实用指南演示了如何将幻灯片渲染为图像、生成高质量的打印输出、创建缩略图以及控制渲染分辨率和质量设置。每个教程都包含常见渲染场景的完整 Java 代码示例，帮助您构建强大的应用程序，以便在不同的输出介质上忠实地再现演示文稿的视觉效果。
@@ -35,11 +30,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

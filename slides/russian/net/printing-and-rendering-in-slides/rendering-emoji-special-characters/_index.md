@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение эмодзи и специальных символов в Aspose.Slides
 
 ## Введение
@@ -59,11 +53,3 @@ Aspose.Slides поддерживает широкий спектр эмодзи,
 Присоединяйтесь к сообществу Aspose.Slides [форум](https://forum.aspose.com/c/slides/11) за помощь и обсуждения.
 ### Могу ли я использовать Aspose.Slides без постоянной лицензии?
 Да, получите временную лицензию [здесь](https://purchase.aspose.com/temporary-license/) для краткосрочного использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

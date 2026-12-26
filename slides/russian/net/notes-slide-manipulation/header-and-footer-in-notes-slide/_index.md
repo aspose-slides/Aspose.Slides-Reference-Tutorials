@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление верхним и нижним колонтитулами в заметках с помощью Aspose.Slides .NET
-
 
 В сегодняшнюю цифровую эпоху создание увлекательных и информативных презентаций является жизненно важным навыком. В рамках этого процесса вам часто может потребоваться включать верхние и нижние колонтитулы в слайды заметок, чтобы предоставить дополнительный контекст и информацию. Aspose.Slides для .NET — это мощный инструмент, который позволяет вам легко управлять настройками верхних и нижних колонтитулов в слайдах заметок. В этом пошаговом руководстве мы рассмотрим, как добиться этого с помощью Aspose.Slides для .NET.
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### Доступна ли техническая поддержка для пользователей Aspose.Slides для .NET?
 Да, вы можете получить поддержку и помощь от сообщества Aspose и экспертов по [Форум поддержки Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

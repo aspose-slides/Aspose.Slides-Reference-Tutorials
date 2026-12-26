@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh mức độ thu phóng dễ dàng với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -68,11 +62,3 @@ Truy cập tài liệu [đây](https://reference.aspose.com/slides/net/) để b
 Nếu có bất kỳ thắc mắc hoặc vấn đề nào, hãy truy cập diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11) để tìm kiếm cộng đồng và sự hỗ trợ.
 ### 5. Làm thế nào để mua Aspose.Slides cho .NET?
 Để mua Aspose.Slides cho .NET, hãy nhấp vào [đây](https://purchase.aspose.com/buy) để khám phá các lựa chọn cấp phép.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

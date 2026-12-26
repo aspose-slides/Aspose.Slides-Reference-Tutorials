@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры сохранения слайдов Java
-
-
 
 В мире динамических презентаций Java проявил себя как универсальный язык, предлагающий множество инструментов и библиотек для улучшения ваших слайд-шоу. Когда дело доходит до управления и настройки слайдов, Aspose.Slides для Java выделяется как мощное решение. В этой статье мы углубимся в захватывающую сферу сохранения параметров Java Slides с помощью Aspose.Slides для Java.
 
@@ -54,11 +46,3 @@ Aspose.Slides для Java поддерживает ряд других форм�
 Узнайте, как сохранять презентации PowerPoint как доступные только для чтения в Java с помощью Aspose.Slides. Защитите свой контент с помощью пошаговых инструкций и примеров кода.
 ### [Сохранение свойств в слайдах Java](./save-properties-in-java-slides/)
 Оптимизируйте презентации PowerPoint с помощью Aspose.Slides для Java. Узнайте, как устанавливать свойства, отключать шифрование, добавлять защиту паролем и сохранять без усилий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

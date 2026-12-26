@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE 物件和 Aspose.Slides Java 嵌入教學課程
 
 使用我們的 Aspose.Slides 教程掌握有關 OLE 物件和 Java 嵌入的複雜演示元件。這些詳細的指南示範如何插入、提取和操作嵌入物件、管理連結檔案以及以程式設計方式處理複合簡報。每個教學課程都包含可用的 Java 程式碼範例，展示如何實作包含來自各種來源的嵌入內容的豐富 PowerPoint 文檔，並使用互動元素和外部應用程式功能增強投影片。
@@ -44,11 +39,3 @@
 - [下載 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

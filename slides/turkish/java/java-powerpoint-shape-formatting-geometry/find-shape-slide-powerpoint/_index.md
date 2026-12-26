@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytta Şekil Bul
 
 ## giriiş
@@ -92,11 +86,3 @@ Evet, Aspose.Slides .ppt, .pptx, .odp ve daha fazlası dahil olmak üzere çeşi
 Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/).
 ### Aspose.Slides için desteği nereden alabilirim?
 Destek için buraya tıklayabilirsiniz. [Aspose Slaytlar forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

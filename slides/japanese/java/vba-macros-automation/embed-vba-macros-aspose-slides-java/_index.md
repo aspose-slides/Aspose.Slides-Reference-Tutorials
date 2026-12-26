@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint に VBA マクロを埋め込む
 
 今日のめまぐるしく変化するビジネス環境において、反復的なタスクを自動化することで、生産性を大幅に向上させ、時間を節約できます。これを実現する効果的な方法の一つは、Aspose.Slides for Javaを使用して、PowerPointスライドにVisual Basic for Applications（VBA）マクロを埋め込むことです。このチュートリアルでは、プレゼンテーションオブジェクトの作成、VBAプロジェクトの追加、必要な参照の設定、そしてマクロを有効にした最終的なプレゼンテーションをPPTM形式で保存する手順を解説します。
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

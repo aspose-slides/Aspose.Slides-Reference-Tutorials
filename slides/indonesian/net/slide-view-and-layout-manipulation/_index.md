@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tampilan Slide dan Manipulasi Tata Letak
-
 
 ## Perkenalan
 
@@ -37,11 +30,3 @@ Pelajari cara mengelola presentasi dalam tampilan normal menggunakan Aspose.Slid
 Pelajari cara menautkan video ke slide PowerPoint menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah ini mencakup kode sumber dan kiat untuk membuat presentasi yang interaktif dan menarik dengan video yang ditautkan.
 ### [Mengelola Kontrol ActiveX dalam Presentasi](./manage-activex-control/)
 Pelajari cara menyempurnakan presentasi PowerPoint dengan kontrol ActiveX menggunakan Aspose.Slides untuk .NET. Panduan langkah demi langkah kami mencakup penyisipan, manipulasi, penyesuaian, penanganan peristiwa, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 원형 차트 시리즈 색상을 변경하는 방법: 단계별 가이드
 
 ## 소개
@@ -185,11 +180,3 @@ Aspose.Slides for Python을 사용하여 원형 차트에서 특정 데이터 �
 - **무료 체험:** [Aspose Slides 무료 체험판](https://releases.aspose.com/slides/python-net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

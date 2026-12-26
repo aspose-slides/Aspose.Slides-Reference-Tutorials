@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 파일 형식 정보 가져오기
-
 
 ## Java Slides에서 파일 형식 정보 가져오기 소개
 
@@ -121,11 +114,3 @@ Aspose.Slides for Java는 상용 라이브러리이지만 무료 체험판을 �
 ### Aspose 지원팀에 도움을 요청하려면 어떻게 해야 하나요?
 
 Aspose 웹사이트를 통해 고객 지원팀에 문의하실 수 있습니다. Aspose는 제품 사용 중 발생하는 모든 문의 사항이나 문제에 대한 지원을 위해 전담 지원 채널을 운영하고 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

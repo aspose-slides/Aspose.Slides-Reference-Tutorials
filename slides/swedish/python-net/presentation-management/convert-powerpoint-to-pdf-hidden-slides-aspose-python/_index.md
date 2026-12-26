@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PowerPoint-presentationer till PDF inklusive dolda bilder med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -128,11 +123,3 @@ För vidare utforskning, överväg att experimentera med andra funktioner som er
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att använda Aspose.Slides för Python är du rustad att hantera komplexa presentationsuppgifter med lätthet. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java プレゼンテーションの合字を管理する
 
 Javaプレゼンテーションでリガチャを管理する包括的なガイドへようこそ **Aspose.スライド**経験豊富な開発者の方にも、初心者の方にも、このチュートリアルでは、リガチャ設定を使ったプレゼンテーションの初期化とカスタマイズについて解説します。これらの機能を活用して、プレゼンテーションの出力品質を向上させる方法を学びましょう。
@@ -178,12 +173,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
 
 プレゼンテーションにおける合字の管理方法をマスターしたら、そのスキルを試してみませんか？ Aspose.Slides の機能をもっと活用して、プレゼンテーションのレベルアップを目指しましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

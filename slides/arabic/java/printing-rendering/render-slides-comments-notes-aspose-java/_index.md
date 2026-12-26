@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية عرض الشرائح مع التعليقات والملاحظات في Java باستخدام Aspose.Slides
 ## مقدمة
 يُعدّ عرض الشرائح مع التعليقات والملاحظات أمرًا بالغ الأهمية لتحسين العروض التقديمية. يتيح لك Aspose.Slides for Java تصوّر جميع جوانب العرض التقديمي، مما يضمن عدم إغفال أي ملاحظات أو معلومات مهمة. سواء كنت تُعدّ تقريرًا أو تُراجع ملاحظات الفريق، فإن دمج التعليقات والملاحظات مباشرةً في عروض الشرائح يُسهّل عمليتك.
@@ -132,11 +127,3 @@ public class Main {
 - **تحميل:** احصل على أحدث إصدار من [تنزيلات Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **شراء وتجربة التراخيص:** يزور [صفحة شراء Aspose](https://purchase.aspose.com/buy) أو ابدأ بفترة تجريبية مجانية في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/java/).
 - **منتدى الدعم:** للاستفسارات، راجع [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

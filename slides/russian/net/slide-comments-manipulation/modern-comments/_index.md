@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Современное управление комментариями с использованием Aspose.Slides
-
 
 Aspose.Slides for .NET — это мощная библиотека, которая позволяет разработчикам работать с презентациями PowerPoint программно. Одной из предлагаемых ею функций является современное управление комментариями, которое позволяет вам легко добавлять, изменять и взаимодействовать с комментариями в ваших презентациях. В этом пошаговом руководстве мы проведем вас через процесс управления современными комментариями с помощью Aspose.Slides for .NET.
 
@@ -117,11 +110,3 @@ Aspose.Slides для .NET предоставляет надежное решен
 ### 5. Могу ли я попробовать Aspose.Slides для .NET перед покупкой?
 
 Конечно! Вы можете получить доступ к бесплатной пробной версии Aspose.Slides для .NET из [ссылка на бесплатную пробную версию](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

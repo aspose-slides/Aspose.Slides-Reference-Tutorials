@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące animacji i przejść w programie PowerPoint dla Aspose.Slides Python
 
 Naucz się tworzyć dynamiczne prezentacje dzięki naszym samouczkom animacji Aspose.Slides dla programistów Pythona. Te szczegółowe przewodniki przeprowadzą Cię przez dodawanie przejść slajdów, implementację animacji elementów, konfigurowanie czasu i efektów oraz programowe tworzenie interaktywnych sekwencji. Każdy samouczek zawiera praktyczne przykłady kodu Pythona, które pokazują, jak tworzyć angażujące prezentacje z profesjonalnymi efektami animacji, które zwiększają dostarczanie treści i zaangażowanie odbiorców.
@@ -92,11 +87,3 @@ Dowiedz się, jak bezproblemowo dostosowywać efekty animacji w programie PowerP
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

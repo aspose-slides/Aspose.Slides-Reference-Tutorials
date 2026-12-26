@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limpar pontos de dados de séries de gráficos específicos com Aspose.Slides .NET
-
 
 O Aspose.Slides para .NET é uma biblioteca poderosa que permite trabalhar com apresentações do PowerPoint programaticamente. Neste tutorial, guiaremos você pelo processo de limpeza de pontos de dados específicos de uma série de gráficos em uma apresentação do PowerPoint usando o Aspose.Slides para .NET. Ao final deste tutorial, você poderá manipular pontos de dados de gráficos com facilidade.
 
@@ -103,11 +96,3 @@ Sim, você pode personalizar a aparência dos gráficos modificando suas proprie
 
 ### Existe uma comunidade ou comunidade de desenvolvedores para o Aspose.Slides para .NET?
 Sim, você pode participar do fórum da comunidade Aspose para discussões, perguntas e compartilhamento de experiências.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

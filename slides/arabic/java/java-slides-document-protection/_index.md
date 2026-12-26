@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية المستندات باستخدام Aspose.Slides لـ Java
 
 في عالم المستندات الرقمية المتطور باستمرار، يُعدّ ضمان أمان وسلامة محتواك أمرًا بالغ الأهمية. مستندات Java Slides ليست استثناءً من هذه القاعدة، وهنا يأتي دور Aspose.Slides for Java. في هذا الدليل الشامل، سنشرح لك الدروس التعليمية الأساسية لحماية المستندات باستخدام Aspose.Slides for Java.
@@ -42,11 +36,3 @@
 ## دروس حماية المستندات باستخدام Java Slides
 ### [إزالة الحماية ضد الكتابة في شرائح Java](./remove-write-protection-in-java-slides/)
 تعرّف على كيفية إزالة الحماية ضد الكتابة في عروض Java Slides التقديمية باستخدام Aspose.Slides لـ Java. دليل خطوة بخطوة مع الكود المصدري.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

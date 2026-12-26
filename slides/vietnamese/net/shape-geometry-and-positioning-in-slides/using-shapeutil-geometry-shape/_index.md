@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các hình dạng hình học với ShapeUtil - Aspose.Slides .NET
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Có, bạn có thể tìm thấy bản dùng thử miễn phí [đây](https://r
 Truy cập diễn đàn hỗ trợ cộng đồng [đây](https://forum.aspose.com/c/slides/11).
 ### Tôi có thể mua giấy phép tạm thời cho Aspose.Slides dành cho .NET không?
 Có, bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

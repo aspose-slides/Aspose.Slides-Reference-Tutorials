@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Počítání a mazání rámců objektů OLE pomocí Aspose.Slides pro Python
 
 V moderním digitálním prostředí je efektivní správa prezentací klíčová. Tento tutoriál vás naučí, jak ji používat **Aspose.Slides pro Python** počítání a mazání rámců OLE (propojování a vkládání objektů) v prezentacích PowerPointu, čímž optimalizuje kvalitu obsahu i výkon souborů.
@@ -149,11 +144,3 @@ Další kroky? Zkuste tyto funkce integrovat do většího automatizovaného pro
 - [Stáhnout Aspose.Slides pro Python](https://releases.aspose.com/slides/python-net/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

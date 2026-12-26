@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efeitos de forma e manipulação em slides
-
 
 ## Introdução
 
@@ -71,11 +64,3 @@ Aprenda a aprimorar seus slides de apresentação ajustando os ângulos das linh
 Aprimore suas habilidades em apresentações aprendendo a conectar formas usando conectores em slides de apresentação com o Aspose.Slides. Eleve sua narrativa visual hoje mesmo!
 ### [Conectando Formas usando o Site de Conexão em Slides de Apresentação com Aspose.Slides](./connecting-shape-using-connection-site/)
 Aprimore suas habilidades de apresentação aprendendo a conectar formas usando locais de conexão em slides de apresentação com o Aspose.Slides. Siga nosso guia detalhado e exemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och formatera en rektangelform i PowerPoint med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -202,11 +197,3 @@ A: Se till att katalogsökvägarna är giltiga och skrivbara. Använd `createDir
 
 **F: Finns det några begränsningar när man använder Aspose.Slides för Java?**
 A: Biblioteket är funktionsrikt, men granska alltid den senaste dokumentationen för eventuella användningsbegränsningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

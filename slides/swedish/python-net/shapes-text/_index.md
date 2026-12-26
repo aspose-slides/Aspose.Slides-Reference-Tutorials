@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledningar om former och textmanipulation för Aspose.Slides Python
 
 Våra handledningar om former och text ger detaljerad vägledning för att manipulera visuella element i PowerPoint-presentationer med Python. Följ dessa praktiska guider för att lära dig hur du skapar, formaterar och placerar olika former, lägger till och formaterar text i former, arbetar med textrutor och implementerar avancerad textformatering. Dessa handledningar innehåller kompletta Python-kodexempel för vanliga form- och textoperationer, vilket hjälper dig att bygga applikationer som exakt kan styra presentationsinnehåll ner till enskilda visuella element.
@@ -257,11 +252,3 @@ Lär dig hur du automatiserar språkinställningar för text i PowerPoint-former
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

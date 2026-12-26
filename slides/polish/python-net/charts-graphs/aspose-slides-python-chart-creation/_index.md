@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wykresy w slajdach programu PowerPoint za pomocą Aspose.Slides dla języka Python
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie prezentacji jest kluczowe dla skutecznej komunikacji, niezależnie od tego, czy przedstawiasz pomysł inwestorom, czy dzielisz się spostrzeżeniami na konferencji. Często wizualizacja danych za pomocą wykresów może znacznie zwiększyć wpływ prezentacji. Jednak ręczne dodawanie i zarządzanie tymi elementami może być czasochłonne. Dzięki Aspose.Slides for Python możesz skutecznie zautomatyzować ten proces.
@@ -120,11 +115,3 @@ Aby dowiedzieć się więcej o możliwościach Aspose.Slides, zapoznaj się z je
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Uzyskaj dostęp tymczasowy](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Dołącz do wsparcia społeczności](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

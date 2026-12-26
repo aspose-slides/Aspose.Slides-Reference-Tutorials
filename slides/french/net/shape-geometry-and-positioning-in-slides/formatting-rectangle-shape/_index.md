@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Améliorez vos présentations : formatez des formes rectangulaires avec Aspose.Slides
 
 ## Introduction
@@ -84,11 +78,3 @@ Pour obtenir de l'aide et des discussions, visitez le [Forum Aspose.Slides](http
 Oui, vous pouvez accéder à l'essai gratuit [ici](https://releases.aspose.com/).
 ### Q5 : Où puis-je acheter Aspose.Slides pour .NET ?
 Vous pouvez acheter Aspose.Slides pour .NET [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

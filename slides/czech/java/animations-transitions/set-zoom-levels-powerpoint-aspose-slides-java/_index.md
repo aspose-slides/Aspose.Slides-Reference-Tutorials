@@ -64,10 +64,6 @@ url: /cs/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení přiblížení snímku v PowerPointu pomocí Aspose.Slides pro Java – průvodce
 
 ## Úvod
@@ -250,10 +246,3 @@ Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a vylepšili své Pow
 - [Jak změnit zobrazení hlavního snímku v PowerPointu programově pomocí Aspose.Slides pro Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Vytvořit miniatury poznámek snímků PowerPoint pomocí Aspose.Slides pro Java](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Jak převést snímek PowerPointu do PDF s poznámkami pomocí Aspose.Slides pro Java](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

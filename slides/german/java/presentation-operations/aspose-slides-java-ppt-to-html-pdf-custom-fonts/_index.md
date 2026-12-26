@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PPT mit benutzerdefinierten Schriftarten in HTML/PDF mit Aspose.Slides für Java
 
 Willkommen zu diesem umfassenden Leitfaden zur Nutzung von Aspose.Slides für Java, um PowerPoint-Präsentationen in HTML- und PDF-Formate zu konvertieren und dabei eine Standardschriftart festzulegen. Egal, ob Sie eine einheitliche Typografie über alle Plattformen hinweg anstreben oder Ihren Dokumentenmanagement-Workflow optimieren möchten – dieses Tutorial hilft Ihnen, die Leistungsfähigkeit von Aspose.Slides mühelos zu nutzen.
@@ -146,11 +141,3 @@ Versuchen Sie, diese Konvertierungen in Ihren Projekten zu implementieren, oder 
 - **Herunterladen:** Holen Sie sich die Bibliothek von [Aspose.Slides-Veröffentlichungen](https://releases.aspose.com/slides/java/).
 - **Kauf- und Testlizenzen:** Besuchen [Aspose-Kaufseite](https://purchase.aspose.com/buy) für weitere Details.
 - **Unterstützung:** Erreichen Sie uns über die [Support-Forum](https://forum.aspose.com/c/slides/11) wenn Sie Hilfe benötigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

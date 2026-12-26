@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用した Java プレゼンテーションでのマスター テーブル操作
 ## Aspose.Slides for Java を使用してプレゼンテーションで表を作成および操作する方法
 今日の急速に変化するデジタル世界では、ダイナミックなプレゼンテーションの作成がこれまで以上に重要になっています。Aspose.Slides for Javaを使えば、わずか数行のコードでPowerPointスライド内に表をシームレスに作成・操作できます。このチュートリアルでは、Aspose.Slides for Javaの設定方法と、プレゼンテーションを強化するための様々な機能を実装する手順を解説します。
@@ -214,11 +209,3 @@ try {
 
 ### 結論
 Aspose.Slides for Javaの設定方法、PowerPointスライド内での表の作成と操作方法、セルのテキストのカスタマイズ方法、テキストの縦方向の配置方法、そしてプレゼンテーションの保存方法を習得しました。これらのスキルを習得すれば、動的なデータリッチな表を簡単に作成して、プレゼンテーションをより魅力的にすることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

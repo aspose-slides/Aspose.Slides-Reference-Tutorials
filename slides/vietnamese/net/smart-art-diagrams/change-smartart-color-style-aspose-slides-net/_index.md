@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi kiểu màu hình dạng SmartArt bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ A3: Sử dụng `SmartArtColorType` liệt kê các chủ đề được xác đ
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu cải thiện bài thuyết trình PowerPoint của bạn với Aspose.Slides ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

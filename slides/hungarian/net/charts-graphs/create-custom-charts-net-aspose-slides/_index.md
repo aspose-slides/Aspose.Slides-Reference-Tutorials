@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni diagramok létrehozása .NET-ben az Aspose.Slides használatával
 ## Diagramok létrehozása és testreszabása .NET-ben az Aspose.Slides használatával
 ### Bevezetés
@@ -160,11 +155,3 @@ Készen állsz kipróbálni? Kezdj el hatásos diagramokat készíteni még ma!
 ### Erőforrás
 - [Aspose Diák dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

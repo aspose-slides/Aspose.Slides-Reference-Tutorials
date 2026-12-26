@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint fejlécek és láblécek oktatóanyagai Aspose.Slides Pythonhoz
 
 Fejléc- és lábléc-oktatóanyagaink bemutatják, hogyan valósíthat meg egységes arculatot és információkat a diákon az Aspose.Slides Pythonban történő használatával. Ezek az átfogó útmutatók bemutatják, hogyan adhat hozzá céges logókat, oldalszámokat, dátum/idő információkat és egyéni metaadatokat a prezentációkhoz programozott módon. Minden oktatóanyag működő Python kódpéldákat tartalmaz a gyakori fejléc- és lábléc-forgatókönyvekhez, segítve olyan alkalmazások létrehozását, amelyek professzionálisan márkázott prezentációkat készítenek, és az összes dián egységes információk jelennek meg.
@@ -38,11 +33,3 @@ Ismerd meg, hogyan kezelheted hatékonyan a fejléceket és lábléceket PowerPo
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

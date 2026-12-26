@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل شرائح العرض التقديمي الفردية
-
 
 ## مقدمة لـ Aspose.Slides لـ .NET
 
@@ -149,11 +142,3 @@ public class CustomFormattingController : IHtmlFormattingController
 ### هل يمكنني تخصيص تخطيطات الشرائح باستخدام Aspose.Slides؟
 
 نعم، يمكنك تخصيص تخطيطات الشرائح وإضافة الأشكال والصور وتطبيق الرسوم المتحركة باستخدام Aspose.Slides لـ .NET، مما يتيح لك التحكم الكامل في العروض التقديمية الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

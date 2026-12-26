@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak Bir PowerPoint Tablosundan Bir Satır ve Sütun Nasıl Kaldırılır
 
 ## giriiş
@@ -165,11 +160,3 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'teki tablolardan belirli s
 - **Destek Forumu**: Sorularınız için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
 
 Aspose.Slides for Python'ı kullanarak PowerPoint sunum düzenlemelerinizi otomatikleştirme yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

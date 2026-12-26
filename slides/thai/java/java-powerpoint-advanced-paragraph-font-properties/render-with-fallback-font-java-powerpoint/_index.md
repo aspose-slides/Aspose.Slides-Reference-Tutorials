@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์ด้วยฟอนต์ Fallback ใน Java PowerPoint
 
 ## การแนะนำ
@@ -96,11 +90,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีที่
 ใช่ คุณสามารถเพิ่มกฎการสำรองข้อมูลหลายรายการเพื่อจัดการช่วง Unicode และแบบอักษรที่แตกต่างกันได้
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่มสนับสนุน Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

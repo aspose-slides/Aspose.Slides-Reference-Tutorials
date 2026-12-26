@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Slayt Metin Çerçevelerini Otomatikleştirin: Aspose.Slides'ı Otomatik Sığdırma ve Özelleştirme İçin Ustalaşma
 
 ## giriiş
@@ -172,11 +167,3 @@ Python için Aspose.Slides'ın sunumlarda metin çerçevesi ayarlamalarını nas
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme Alın](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

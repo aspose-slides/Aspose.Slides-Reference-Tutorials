@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barvení grafů pomocí Aspose.Slides pro .NET
-
 
 tomto podrobném návodu vás provedeme procesem přidání barvy k datovým bodům v grafu pomocí knihovny Aspose.Slides pro .NET. Aspose.Slides je výkonná knihovna pro práci s prezentacemi v PowerPointu v aplikacích .NET. Přidání barvy k datovým bodům v grafu může vaše prezentace učinit vizuálně přitažlivějšími a srozumitelnějšími.
 
@@ -39,7 +32,6 @@ Než budete moci pracovat s Aspose.Slides pro .NET, musíte importovat potřebn�
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 tomto příkladu přidáme barvu k datovým bodům v grafu pomocí typu grafu Sunburst.
 
@@ -123,11 +115,3 @@ Přidání barev k datovým bodům v grafu je účinný způsob, jak učinit va�
 
 ### Jak získám podporu pro Aspose.Slides pro .NET?
    Pro podporu a diskuzi navštivte [Fórum Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

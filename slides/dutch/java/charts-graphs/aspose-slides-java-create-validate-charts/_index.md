@@ -63,11 +63,6 @@ url: /nl/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe een gegroepeerde kolomgrafiek toe te voegen in Java met Aspose.Slides
 
 In de huidige data‑gedreven wereld is het visualiseren van informatie via grafieken essentieel om ruwe cijfers om te zetten in duidelijke inzichten. Als je **een gegroepeerde kolomgrafiek** programmatically wilt toevoegen aan een PowerPoint‑presentatie, biedt Aspose.Slides for Java een schone, volledig beheerde API waarmee je grafieken kunt maken, configureren en valideren zonder PowerPoint te openen. Of je nu een rapportage‑engine, een educatieve app of een realtime dashboard bouwt, deze tutorial leidt je door elke stap — van het instellen van de bibliotheek tot het opslaan van de uiteindelijke presentatie.
@@ -252,17 +247,8 @@ A: De Java‑versie is cross‑platform en draait op Windows, Linux en macOS.
 **Getest met:** Aspose.Slides for Java 25.4  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een grafiek te maken in Java met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Grafieklay-outs maken en valideren in PowerPoint met Aspose.Slides for Java | SEO‑geoptimaliseerde gids](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Hoe grafieken toe te voegen en configureren in presentaties met Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

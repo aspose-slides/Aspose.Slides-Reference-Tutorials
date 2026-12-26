@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar el rango de datos de un gráfico en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -192,11 +187,3 @@ Configurar rangos de datos de gráficos en PowerPoint con Aspose.Slides para Pyt
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de Aspose.Slides y mejore sus presentaciones de PowerPoint con la integración dinámica de datos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

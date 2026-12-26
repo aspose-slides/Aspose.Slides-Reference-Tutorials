@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการ OLE Object อย่างมีประสิทธิภาพในการนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการจัดการกับวัตถุไบนารีที่ฝังอยู่ภายในงานนำเสนอ PowerPoint ของคุณหรือไม่ การจัดการวัตถุ Object Linking and Embedding (OLE) อาจมีความซับซ้อน แต่บทช่วยสอนนี้จะทำให้กระบวนการนี้ง่ายขึ้น เราจะแนะนำคุณเกี่ยวกับการใช้ประโยชน์จาก Aspose.Slides สำหรับ Java เพื่อโหลดงานนำเสนอ ลบไบนารีที่ฝังไว้ และนับเฟรมวัตถุ OLE อย่างมีประสิทธิภาพ
@@ -155,11 +150,3 @@ public static int GetOleObjectFrameCount(ISlideCollection slides) {
 - **ทดลองใช้งานฟรี**: https://releases.aspose.com/slides/java/
 - **ใบอนุญาตชั่วคราว**: https://purchase.aspose.com/ใบอนุญาตชั่วคราว/
 - **สนับสนุน**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

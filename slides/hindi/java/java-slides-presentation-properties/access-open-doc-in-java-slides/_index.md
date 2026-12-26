@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में ओपन डॉक तक पहुंचें
-
 
 ## जावा स्लाइड्स में ओपन डॉक तक पहुंच का परिचय
 
@@ -94,11 +87,3 @@ pres.save(dataDir + "AccessOpenDoc_out.pptx", SaveFormat.Pptx);
 ### यदि मेरे पास कोई प्रश्न या समस्या हो तो मैं Aspose समर्थन से कैसे संपर्क कर सकता हूं?
 
 आप उनके सहायता चैनलों के माध्यम से Aspose सहायता तक पहुँच सकते हैं, जो उनकी वेबसाइट पर सूचीबद्ध हैं। वे आपके सामने आने वाली किसी भी पूछताछ या समस्या में सहायता के लिए समर्पित सहायता प्रदान करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

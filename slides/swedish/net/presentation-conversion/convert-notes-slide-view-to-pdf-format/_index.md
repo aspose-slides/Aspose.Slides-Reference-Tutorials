@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera anteckningsbildvyn till PDF-format
-
 
 I den här omfattande guiden guidar vi dig genom processen att konvertera Notes Slide View till PDF-format med hjälp av Aspose.Slides för .NET. Du hittar detaljerade instruktioner och kodavsnitt för att enkelt utföra denna uppgift.
 
@@ -86,11 +79,3 @@ Absolut! Aspose.Slides för .NET erbjuder olika alternativ för att anpassa PDF-
 Du kan utforska ytterligare handledningar och exempel på [Aspose.Slides för .NET API-dokumentation](https://reference.aspose.com/slides/net/).
 
 Nu när du har konverterat anteckningsbildvyn till PDF-format kan du utforska fler funktioner och möjligheter i Aspose.Slides för .NET för att förbättra dina PowerPoint-automatiseringsuppgifter. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

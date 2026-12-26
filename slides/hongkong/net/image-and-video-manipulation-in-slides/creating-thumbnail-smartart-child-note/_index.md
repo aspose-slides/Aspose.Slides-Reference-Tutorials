@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中為 SmartArt 子註解建立縮圖
 
 ## 介紹
@@ -70,11 +64,3 @@ bmp.Save(dataDir + "SmartArt_ChildNote_Thumbnail_out.jpeg", ImageFormat.Jpeg);
 答：訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 與社區互動、提出問題並尋找解決方案。
 ### Q：我可以購買 Aspose.Slides for .NET 嗎？
 答：當然！探索購買選項 [這裡](https://purchase.aspose.com/buy) 在您的專案中充分發揮 Aspose.Slides 的潛力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

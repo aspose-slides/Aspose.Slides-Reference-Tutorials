@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 슬라이드 크기를 일치시키고 복제하는 방법
 
 ## 소개
@@ -183,11 +178,3 @@ A5: 네, Aspose.Slides는 PDF, ODP 등 다양한 형식을 지원합니다. 구�
 - **무료 체험**: [Aspose.Slides를 사용해 보세요](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [임시 액세스 권한 얻기](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

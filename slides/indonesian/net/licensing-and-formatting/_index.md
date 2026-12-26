@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisensi dan Pemformatan
-
 
 ## Perkenalan
 
@@ -39,11 +32,3 @@ Pelajari cara menggunakan Lisensi Terukur secara efisien dengan Aspose.Slides un
 Pelajari cara menyempurnakan visual bagan dengan Aspose.Slides for .NET. Tambahkan warna dinamis ke titik data untuk presentasi yang lebih berkesan.
 ### [Tambahkan Batang Kesalahan Kustom ke Bagan](./add-custom-error/)
 Pelajari cara menambahkan bilah kesalahan khusus ke bagan menggunakan Aspose.Slides for .NET. Buat, beri gaya, dan sesuaikan bilah kesalahan untuk visualisasi data yang akurat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

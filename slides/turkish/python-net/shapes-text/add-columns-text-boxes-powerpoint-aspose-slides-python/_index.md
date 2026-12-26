@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint'teki Metin Kutularına Sütunlar Nasıl Eklenir
 
 ## giriiş
@@ -166,11 +161,3 @@ Daha detaylı araştırma için Aspose.Slides'ın sunduğu diğer özellikleri d
 - Destek: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu çözümü deneyerek PowerPoint sunumlarınızı nasıl dönüştürebileceğini görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

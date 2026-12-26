@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen von hochgestelltem und tiefgestelltem Text in PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -219,12 +214,3 @@ Bereit, Ihre Präsentationen auf das nächste Level zu heben? Setzen Sie diese T
 ## Weitere Ressourcen
 - [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/java/)
 - [Einrichtungshandbuch für die Java-Entwicklungsumgebung](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

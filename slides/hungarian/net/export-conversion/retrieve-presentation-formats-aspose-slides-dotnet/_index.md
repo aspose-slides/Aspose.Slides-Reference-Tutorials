@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációs fájlformátumok lekérése az Aspose.Slides for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Most már megtanultad, hogyan használhatod az Aspose.Slides for .NET programot 
 - **Támogatás**: [Aspose Fórum - Diák](https://forum.aspose.com/c/slides/11) 
 
 Indulj el az Aspose.Slides segítségével, és aknázd ki az automatizált prezentációkezelésben rejlő lehetőségeket a .NET-ben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

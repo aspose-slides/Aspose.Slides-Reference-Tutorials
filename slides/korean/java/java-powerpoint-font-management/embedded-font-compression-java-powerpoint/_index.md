@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에 내장된 글꼴 압축
 
 ## 소개
@@ -72,11 +66,3 @@ Java 기반 PowerPoint 프레젠테이션에 내장된 글꼴 압축 기능을 �
 물론입니다! Aspose.Slides 커뮤니티의 전담 지원을 통해 도움을 받으실 수 있습니다. [법정](https://forum.aspose.com/c/slides/11) 또는 우선 지원을 위해 임시 면허를 취득하는 것을 고려하세요.
 ### Java용 Aspose.Slides의 라이선스 버전을 어떻게 구매할 수 있나요?
 제공된 웹사이트를 사용하여 Java용 Aspose.Slides의 라이센스 버전을 구매할 수 있습니다. [구매 링크](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

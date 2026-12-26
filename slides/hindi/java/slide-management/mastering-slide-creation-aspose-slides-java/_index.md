@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ स्लाइड निर्माण में महारत हासिल करें
 
 **जावा के लिए Aspose.Slides का उपयोग करके प्रस्तुति निर्माण को स्वचालित करें**
@@ -231,11 +226,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - "Aspose.Slides for Java"
 - "स्लाइड निर्माण स्वचालित करें"
 - "जावा में प्रस्तुति प्रबंधन"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

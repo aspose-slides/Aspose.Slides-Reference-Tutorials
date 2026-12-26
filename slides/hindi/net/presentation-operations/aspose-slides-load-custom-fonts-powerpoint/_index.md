@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके कस्टम फ़ॉन्ट सेटिंग्स के साथ पावरपॉइंट प्रेजेंटेशन कैसे लोड करें
 
 ## परिचय
@@ -172,11 +167,3 @@ using (IPresentation presentation = new Presentation("MyPresentation.pptx", load
 - **मुफ्त परीक्षण**: [30-दिन का निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

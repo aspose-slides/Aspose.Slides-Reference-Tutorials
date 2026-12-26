@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustawianie koloru tła slajdu za pomocą Aspose.Slides Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -156,11 +151,3 @@ A5: Tak, powtórz slajdy, używając `pres.getSlides().get_Item(index)` i zastos
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Opanowując te techniki, jesteś na dobrej drodze do wykorzystania Aspose.Slides Java do wydajnej automatyzacji i dostosowywania prezentacji. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

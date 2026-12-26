@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 縮放框架建立動態簡報
 
 ## 介紹
@@ -97,11 +91,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
 ### Q：在哪裡可以購買 Aspose.Slides for .NET 的完整版本？
 您可以購買完整版 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

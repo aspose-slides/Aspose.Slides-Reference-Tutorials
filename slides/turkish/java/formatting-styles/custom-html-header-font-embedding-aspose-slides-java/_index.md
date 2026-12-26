@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java'da Özel HTML Başlığı ve Yazı Tipi Gömme
 
 ## giriiş
@@ -184,11 +179,3 @@ Aspose.Slides'ın özelliklerini daha ayrıntılı incelemek için kapsamlı dok
    - Evet, Aspose .NET, C++, PHP, Python, Android, Node.js ve daha fazlası için kütüphaneler sağlar.
 4. **Dönüştürme işleminden sonra yazı tiplerim düzgün görüntülenmezse ne yapmalıyım?**
    - Yazı tipi dosyalarının erişilebilir olduğundan ve doğru şekilde referanslandığından emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

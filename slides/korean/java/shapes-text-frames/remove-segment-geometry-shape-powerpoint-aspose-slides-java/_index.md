@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 기하 도형에서 세그먼트를 제거하는 방법
 ## 소개
 시각적으로 매력적인 프레젠테이션을 만드는 것은 아이디어를 발표하든 강의를 하든 필수적입니다. 하지만 슬라이드의 도형을 정밀하게 조정해야 할 때는 어떻게 해야 할까요? 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 도형에서 특정 세그먼트를 제거하는 방법을 안내합니다. 프레젠테이션 디자이너와 소프트웨어 개발자 모두에게 이상적인 이 기능은 도형 조작을 세밀하게 제어할 수 있도록 지원합니다.
@@ -124,11 +119,3 @@ A: 물론입니다. 프로젝트의 모든 기능을 사용하려면 임시 라�
 - **무료 체험**: [Aspose.Slides 무료 다운로드](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

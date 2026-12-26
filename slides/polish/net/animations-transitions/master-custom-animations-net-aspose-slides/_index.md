@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie niestandardowych efektów animacji w prezentacjach z Aspose.Slides dla .NET
 
 ## Wstęp
@@ -172,11 +167,3 @@ tym samouczku nauczysz się, jak implementować różne niestandardowe efekty an
 - [Pobierać](https://releases.aspose.com/slides/net/)
 - [Zakup](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zobrazení snímků a poznámek: Nastavení a přizpůsobení úrovní přiblížení v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -178,11 +173,3 @@ Nyní jste se naučili, jak přizpůsobit úrovně přiblížení v prezentacíc
 - **Bezplatná zkušební verze**Otestujte funkce pomocí [bezplatná zkušební verze](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**Získejte dočasnou licenci k hodnocení od [Stránka s dočasnou licencí Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Pro pomoc navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

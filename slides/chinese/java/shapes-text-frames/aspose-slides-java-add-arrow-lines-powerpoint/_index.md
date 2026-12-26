@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：在 PowerPoint 幻灯片中添加箭头形线条
 
 ## 介绍
@@ -175,12 +170,3 @@ A5：从下载最新版本 [Aspose.Slides for Java 发布](https://releases.aspo
 - **下载：** [最新发布](https://releases.aspose.com/slides/java/)
 - **购买：** [购买 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免费试用：** [Aspose 免费试用](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

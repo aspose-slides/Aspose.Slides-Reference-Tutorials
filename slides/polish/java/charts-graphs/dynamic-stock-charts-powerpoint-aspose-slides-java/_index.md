@@ -51,10 +51,6 @@ url: /pl/java/charts-graphs/dynamic-stock-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Slides: tworzenie dynamicznych wykresów giełdowych w PowerPoint przy użyciu Javy
 
 ## Wprowadzenie
@@ -415,12 +411,3 @@ A: Najnowsza wersja jest zawsze dostępna pod `com.aspose:aspose-slides:25.4` (l
 - [aspose slides zależność Maven: Dodaj i skonfiguruj wykresy w prezentacjach przy użyciu Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Utwórz wykres PowerPoint w Javie – Zapisz prezentacje z wykresami przy użyciu Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Utwórz i sformatuj wykresy PowerPoint przy użyciu Aspose Slides Java](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

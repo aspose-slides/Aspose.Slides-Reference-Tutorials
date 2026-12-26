@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporto per l'interruzione in Java Slides
 
 # Introduzione al supporto per le interruzioni nelle diapositive Java con Aspose.Slides per Java
@@ -141,11 +135,3 @@ La gestione delle interruzioni è particolarmente utile in situazioni in cui è 
 ### Dove posso trovare maggiori risorse e documentazione su Aspose.Slides per Java?
 
 Puoi trovare documentazione completa, tutorial ed esempi per Aspose.Slides per Java su [Sito web di Aspose](https://reference.aspose.com/slides/java/)Puoi anche contattare il team di supporto di Aspose per ricevere assistenza per il tuo caso d'uso specifico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

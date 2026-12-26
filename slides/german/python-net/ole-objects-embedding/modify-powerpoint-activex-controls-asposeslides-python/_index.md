@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides für Python meistern: PowerPoint ActiveX-Steuerelemente ändern
 
 In der heutigen dynamischen digitalen Welt ist die Anpassung von Microsoft PowerPoint-Präsentationen für die Erstellung ansprechender Inhalte unerlässlich. Ob Sie interaktive Schulungsmodule entwickeln oder Geschäftspräsentationen mit Benutzereingabefunktionen erweitern – die Anpassung von PowerPoint ActiveX-Steuerelementen kann die Funktionalität Ihrer Präsentation deutlich steigern. Dieses Tutorial erläutert die Verwendung von Aspose.Slides für Python zum Ändern von TextBox-Text und Schaltflächenbeschriftungen, zum Ersetzen von Bildern, zum Neupositionieren oder Entfernen von ActiveX-Steuerelementen aus Folien.
@@ -191,11 +186,3 @@ Mit dieser Anleitung können Sie PowerPoint-ActiveX-Steuerelemente mit Aspose.Sl
 - „Aspose.Slides für Python“
 - „TextBox-Text in PowerPoint ändern“
 - "Bilder in ActiveX-Steuerelementen ersetzen"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

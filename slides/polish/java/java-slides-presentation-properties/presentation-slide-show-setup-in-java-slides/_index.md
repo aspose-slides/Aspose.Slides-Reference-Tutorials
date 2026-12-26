@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja pokazu slajdów prezentacji w Java Slides
-
 
 ## Wprowadzenie do konfiguracji pokazu slajdów prezentacji w Java Slides
 
@@ -154,11 +147,3 @@ Aby zapisać skonfigurowaną prezentację do pliku, użyj `pres.save()` i okreś
 ### W jaki sposób mogę dodatkowo dostosować ustawienia pokazu slajdów?
 
 Możesz eksplorować dodatkowe ustawienia pokazu slajdów udostępniane przez Aspose.Slides dla Java, aby dostosować pokaz slajdów do swoich potrzeb. Zapoznaj się z dokumentacją na stronie [Tutaj](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe informacje na temat dostępnych opcji i konfiguracji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

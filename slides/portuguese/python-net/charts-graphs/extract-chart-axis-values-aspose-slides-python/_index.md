@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair valores do eixo do gráfico usando Aspose.Slides para Python: um guia passo a passo
 
 ## Introdução
@@ -162,11 +157,3 @@ Seguindo este guia, você aprendeu como extrair e exibir valores de eixo de grá
 - **Teste gratuito:** [Experimente o Aspose gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licença temporária:** [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

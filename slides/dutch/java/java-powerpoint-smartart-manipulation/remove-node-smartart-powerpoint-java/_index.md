@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knooppunt uit SmartArt in PowerPoint verwijderen met behulp van Java
 
 ## Invoering
@@ -72,11 +66,3 @@ Zeker! Aspose.Slides voor Java biedt functies en robuustheid op ondernemingsnive
 Natuurlijk! U kunt een gratis proefversie van Aspose.Slides voor Java downloaden van [hier](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 Voor technische assistentie of vragen kunt u terecht op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

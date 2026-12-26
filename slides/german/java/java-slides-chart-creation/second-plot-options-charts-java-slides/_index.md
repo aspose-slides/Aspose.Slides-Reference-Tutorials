@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zweite Plotoptionen für Diagramme in Java-Folien
-
 
 ## Einführung in die zweiten Plotoptionen für Diagramme in Java-Folien
 
@@ -101,11 +94,3 @@ Der `PieSplitBy` Eigenschaft steuert, wie das Kreisdiagramm aufgeteilt wird. Sie
 ### Wie lege ich die Position der Teilung in einem Kreisdiagramm fest?
 
 Sie können die Position der Teilung in einem Kreisdiagramm mit dem `setPieSplitPosition` Methode. Passen Sie den Wert an, um die gewünschte Position anzugeben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET을 사용하여 차트에서 통합 문서를 복구하는 방법
-
 
 .NET에서 PowerPoint 프레젠테이션 작업을 하려는 경우, Aspose.Slides for .NET은 목표 달성에 도움이 되는 강력한 라이브러리입니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 차트에서 통합 문서를 복구하는 과정을 안내합니다. 이 강력한 기능은 프레젠테이션 내 차트에서 데이터를 추출해야 할 때 유용합니다. 이 과정을 따라 하기 쉬운 단계로 나누어 작업 방법을 명확하게 이해하도록 도와드리겠습니다.
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET 라이선스를 구매하려면 Aspose 웹사이트를 �
 ### 5. SEO 최적화를 위한 최대 제목 길이는 얼마입니까?
 
 SEO 최적화를 위해 제목을 60자 이내로 유지하는 것이 검색 엔진 결과에 제대로 표시되는지 확인하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

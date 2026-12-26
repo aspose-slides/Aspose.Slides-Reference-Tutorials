@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตัดและฝังวิดีโอใน PowerPoint โดยใช้ Aspose.Slides Python: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ with slides.Presentation() as pres:
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เจาะลึก สำรวจความเป็นไปได้ และปรับปรุงการนำเสนอของคุณด้วย Aspose.Slides สำหรับ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

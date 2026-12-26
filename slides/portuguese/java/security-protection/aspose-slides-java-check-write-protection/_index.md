@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia Completo: Implementando Verificações de Proteção contra Gravação em Apresentações Usando Aspose.Slides Java
 
 ## Introdução
@@ -171,12 +166,3 @@ Agora você aprendeu como verificar a proteção contra gravação de apresenta�
    Você pode adicioná-lo como uma dependência do Maven ou Gradle, ou baixar os arquivos JAR diretamente da página de lançamentos.
 3. **Posso verificar a proteção por senha em ações de abertura e salvamento separadamente?**  
    Sim, use `IPresentationInfo` para senhas abertas e `IProtectionManager` para gerenciar a proteção contra gravação relacionada ao salvamento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

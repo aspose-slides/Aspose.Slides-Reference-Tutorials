@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och anpassar cirkeldiagram i .NET-presentationer med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -241,11 +236,3 @@ Du har nu lärt dig hur du skapar och anpassar cirkeldiagram i .NET-presentation
 För att ytterligare utforska funktionerna i Aspose.Slides för .NET, överväg att utforska ytterligare funktioner som att skapa andra diagramtyper eller integrera mer komplexa designelement i dina bilder.
 
 Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

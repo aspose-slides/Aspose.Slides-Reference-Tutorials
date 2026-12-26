@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie in Java PowerPoint einen Assistentenknoten zu SmartArt hinzu
 
 ## Einführung
@@ -78,11 +72,3 @@ Aspose.Slides unterstützt PowerPoint-Versionen von 97-2003 bis zur neuesten Ver
 Ja, Sie können das Erscheinungsbild mithilfe verschiedener Eigenschaften und Methoden von Aspose.Slides anpassen.
 ### Gibt es eine Begrenzung für die Anzahl der Knoten in einem SmartArt?
 SmartArt in PowerPoint unterstützt eine große Anzahl von Knoten, es wird jedoch empfohlen, diese für eine bessere Lesbarkeit überschaubar zu halten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

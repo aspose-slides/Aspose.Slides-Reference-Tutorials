@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i sformatować kształt prostokąta w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie prezentacji może znacznie zwiększyć wpływ Twojej wiadomości, niezależnie od tego, czy przedstawiasz ofertę biznesową, czy złożone dane. Jednym ze sposobów, aby wyróżnić slajdy, jest włączenie niestandardowych kształtów z precyzyjnym formatowaniem — takich jak prostokąty, które przyciągają wzrok kolorem i stylem obramowania.
@@ -131,11 +126,3 @@ Spróbuj poeksperymentować z różnymi kolorami i stylami obramowań, aby zobac
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z automatyzacją tworzenia i formatowania prezentacji PowerPoint dzięki Aspose.Slides for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

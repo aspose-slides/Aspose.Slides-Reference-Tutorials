@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Sunumda Kullanılan Yazı Tiplerini Belirleyin
 
 ## giriiş
@@ -79,11 +73,3 @@ Evet, slayt, şekil veya metin çerçevesi düzeyi dahil olmak üzere çeşitli 
 Aspose.Slides, özel yazı tiplerinin sayısına katı sınırlamalar getirmez; ancak performans etkilerini göz önünde bulundurun.
 ### Uygulamama yerleştirmeden, çalışma zamanında fontları dinamik olarak yükleyebilir miyim?
 Evet, bu eğitimde gösterildiği gibi yazı tiplerini harici kaynaklardan veya bellekten yükleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

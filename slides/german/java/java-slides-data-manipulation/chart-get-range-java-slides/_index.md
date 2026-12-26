@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammbereich in Java-Folien abrufen
-
 
 ## Einführung in Chart Get Range in Java-Folien
 
@@ -106,12 +99,3 @@ Ja, Sie können das Erscheinungsbild von Diagrammen mithilfe der Aspose.Slides f
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.Slides für Java?
 
 Umfassende Dokumentation und Ressourcen zu Aspose.Slides für Java finden Sie auf der Site: [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

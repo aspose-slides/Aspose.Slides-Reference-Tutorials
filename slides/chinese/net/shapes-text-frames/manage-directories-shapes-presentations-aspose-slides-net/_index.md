@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 高效管理目录并在演示文稿中添加图像形状
 
 ## 介绍
@@ -174,11 +169,3 @@ using (Presentation pres = new Presentation()) {
 - **支持：** 访问社区支持 [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 本教程旨在帮助您掌握使用 Aspose.Slides for .NET 管理目录和增强演示文稿的实用技能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till färg till datapunkter i Java-bilder
-
 
 ## Introduktion till att lägga till färg till datapunkter i Java-bilder
 
@@ -125,11 +118,3 @@ Ja, du kan anpassa olika aspekter av diagrammet, inklusive teckensnitt, etikette
 ### Var kan jag hitta fler exempel och dokumentation?
 
 Du hittar fler exempel och detaljerad dokumentation om hur du använder Aspose.Slides för Java på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) webbplats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

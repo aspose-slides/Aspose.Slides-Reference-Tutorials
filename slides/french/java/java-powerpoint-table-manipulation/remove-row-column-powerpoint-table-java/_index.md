@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une ligne ou une colonne dans un tableau PowerPoint à l'aide de Java
 
 ## Introduction
@@ -82,11 +76,3 @@ Une documentation détaillée et des exemples sont disponibles sur le site [Docu
 Oui, Aspose.Slides est largement utilisé dans les environnements d’entreprise pour automatiser les tâches PowerPoint en raison de ses fonctionnalités et performances robustes.
 ### Puis-je essayer Aspose.Slides avant d'acheter ?
 Oui, vous pouvez télécharger une version d'essai gratuite d'Aspose.Slides à partir de [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

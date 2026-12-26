@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập số trang chiếu cho bài thuyết trình bằng Aspose.Slides
 
 ## Giới thiệu
@@ -71,11 +65,3 @@ Tham khảo [Trang cấp phép Aspose.Slides](https://purchase.aspose.com/buy) �
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ dựa trên cộng đồng hoặc khám phá các tùy chọn hỗ trợ cao cấp.
 ### Tôi có thể dùng thử Aspose.Slides trước khi mua không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

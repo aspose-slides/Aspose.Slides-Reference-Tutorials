@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và thay đổi kích thước hình ảnh PowerPoint bằng Aspose.Slides .NET
 
 **Giới thiệu**
@@ -31,7 +26,6 @@ Trước khi bắt đầu, hãy đảm bảo bạn đã thiết lập mọi th�
 ### Thư viện và phiên bản bắt buộc
 - **Aspose.Slides cho .NET**: Thư viện cốt lõi để thao tác các tệp PowerPoint. Đảm bảo phiên bản 22.10 trở lên được cài đặt.
   
-
 ### Yêu cầu thiết lập môi trường
 - **Môi trường phát triển**: Sử dụng môi trường phát triển .NET như Visual Studio (phiên bản 2019 trở lên).
 
@@ -167,11 +161,3 @@ Chúng tôi đã hướng dẫn tạo và thay đổi kích thước hình ảnh
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

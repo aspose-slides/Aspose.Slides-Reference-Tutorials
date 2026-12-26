@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Gabung Gaya di PowerPoint
 
 ## Perkenalan
@@ -120,11 +114,3 @@ Ya, Anda bisa mendapatkan uji coba gratis dari [Di Sini](https://releases.aspose
 Gaya sambungan garis mengacu pada bentuk sudut tempat dua garis bertemu. Gaya yang umum meliputi Miter, Bevel, dan Round.
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Slides untuk Java?
 Anda dapat menemukan dokumentasi terperinci [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

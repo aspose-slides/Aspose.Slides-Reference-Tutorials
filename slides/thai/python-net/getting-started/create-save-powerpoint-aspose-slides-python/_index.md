@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและบันทึก PowerPoint ด้วย Aspose.Slides ใน Python
 
 ## เรียนรู้การใช้ Aspose.Slides สำหรับ Python: สร้างและบันทึกการนำเสนอ PowerPoint ลงในสตรีมโดยตรง
@@ -162,11 +157,3 @@ demo_ppt_stream = save_to_stream(demo_presentation)
 - **ดาวน์โหลด**- [รับ Aspose.Slides สำหรับ Python](https://releases.aspose.com/slides/python-net/)
 - **สั่งซื้อและทดลองใช้ฟรี**- [รับใบอนุญาตของคุณ](https://purchase.aspose.com/buy) และเริ่มต้นด้วย [ทดลองใช้งานฟรี](https://releases-aspose.com/slides/python-net/).
 - **สนับสนุน**:สำหรับความช่วยเหลือเพิ่มเติมเข้าร่วม [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

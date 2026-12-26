@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ đường có đánh dấu trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -211,11 +206,3 @@ Bạn đã sẵn sàng triển khai các giải pháp này chưa? Hãy thử t�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng Aspose.Slides for Python, bạn có thể dễ dàng tạo các bài thuyết trình hấp dẫn và nhiều thông tin. Chúc bạn lập biểu đồ vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

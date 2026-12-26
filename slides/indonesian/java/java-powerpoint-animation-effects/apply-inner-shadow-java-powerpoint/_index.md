@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Bayangan Dalam pada Presentasi PowerPoint Java
 
 ## Perkenalan
@@ -102,11 +96,3 @@ Anda dapat menambahkan berbagai bentuk menggunakan `addAutoShape` metode dan men
 Ya, Anda dapat menyesuaikan berbagai parameter efek bayangan, seperti radius kabur, arah, jarak, dan warna, sesuai kebutuhan Anda.
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Anda dapat merujuk ke [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk informasi dan contoh terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

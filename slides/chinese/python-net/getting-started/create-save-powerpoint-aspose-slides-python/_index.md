@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 创建并保存 PowerPoint
 
 ## 掌握 Aspose.Slides for Python：直接创建 PowerPoint 演示文稿并将其保存到流中
@@ -162,11 +157,3 @@ demo_ppt_stream = save_to_stream(demo_presentation)
 - **下载**： [获取 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)
 - **购买和免费试用**： [获取您的许可证](https://purchase.aspose.com/buy) 并开始于 [免费试用](https://releases。aspose.com/slides/python-net/).
 - **支持**：如需进一步帮助，请加入 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

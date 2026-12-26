@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и размещение диаграмм в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -163,11 +158,3 @@ pres.save(
 - **Бесплатная пробная версия и временная лицензия**: Тестируйте функции без ограничений, получив бесплатную пробную версию или временную лицензию от [Бесплатные пробные версии Aspose](https://releases.aspose.com/slides/python-net/) или [Временные лицензии](https://purchase.aspose.com/temporary-license/).
 
 Приятного чартинга! Если у вас есть вопросы, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

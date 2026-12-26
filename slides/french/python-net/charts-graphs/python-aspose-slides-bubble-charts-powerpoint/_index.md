@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez et personnalisez des graphiques à bulles dans PowerPoint à l'aide de Python et d'Aspose.Slides
 
 ## Introduction

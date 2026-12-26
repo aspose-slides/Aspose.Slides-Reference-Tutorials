@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение сравнений псевдонимов в Aspose.Slides .NET: подробное руководство
 
 ## Введение
@@ -140,11 +135,3 @@ Console.WriteLine(type == EffectType.FloatUp);   // Ожидается: прав
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 
 Начните свое путешествие с Aspose.Slides для .NET уже сегодня и поднимите свои навыки анимации на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

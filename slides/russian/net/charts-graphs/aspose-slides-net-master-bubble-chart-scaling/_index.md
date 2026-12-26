@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение масштабирования пузырьковых диаграмм в Aspose.Slides для .NET
 
 ## Введение
@@ -163,11 +158,3 @@ chart.ChartData.SeriesGroups[0].BubbleSizeScale = 150;
 - **Приобрести лицензию:** [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Начать](https://releases.aspose.com/slides/net/) & [Временное лицензирование](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

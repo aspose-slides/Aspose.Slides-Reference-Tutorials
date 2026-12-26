@@ -71,11 +71,6 @@ url: /id/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara mengubah warna font legenda di Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -258,12 +253,3 @@ A: Sebuah diagram dapat memiliki hingga 256 entri legenda, terbatas hanya oleh j
 - [Meningkatkan Diagram PowerPoint: Kustomisasi Font & Sumbu dengan Aspose.Slides untuk Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides untuk Java: Panduan Kerangka Teks Dinamis & Kustomisasi Font](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Animasi Diagram PowerPoint Menggunakan Aspose.Slides untuk Java – Panduan Langkah demi Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

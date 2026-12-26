@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอฟเฟกต์กล่องข้อความย่อหน้าใน Java PowerPoint
 
 ## การแนะนำ
@@ -68,11 +62,3 @@ Aspose.Slides สำหรับ Java รองรับ Java 6 ขึ้นไ�
 คุณสามารถรับใบอนุญาตชั่วคราวได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### Aspose.Slides สำหรับ Java รองรับรูปแบบไฟล์ PowerPoint อื่นนอกเหนือจาก .pptx หรือไม่
 ใช่ รองรับรูปแบบ PowerPoint ต่างๆ รวมถึง .ppt, .pptx, .pptm เป็นต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

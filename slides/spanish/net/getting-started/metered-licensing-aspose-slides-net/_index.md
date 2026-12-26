@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación de licencias medidas en Aspose.Slides para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -169,11 +164,3 @@ Explore funciones más avanzadas de Aspose.Slides o integre esta solución en si
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía completa, ya está preparado para implementar licencias medidas en Aspose.Slides para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat výchozí textový jazyk v prezentacích v Javě pomocí Aspose.Slides
 
 ## Zavedení
@@ -186,12 +181,3 @@ V tomto tutoriálu jste se naučili, jak pomocí Aspose.Slides pro Javu nastavit
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Neváhejte se na nás obrátit s jakýmikoli dotazy nebo se podělte o své zkušenosti s používáním Aspose.Slides v komentářích níže. Přejeme vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

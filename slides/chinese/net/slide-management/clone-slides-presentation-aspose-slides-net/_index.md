@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 克隆演示文稿中的幻灯片：综合指南
 
 ## 介绍
@@ -164,11 +159,3 @@ presentation.Save(Path.Combine(dataDir, "CloneSlideIntoSpecifiedSection.pptx"), 
 - **支持论坛**：参与社区活动或寻求支持 [Aspose 的论坛](https://forum。aspose.com/c/slides/11).
 
 希望本教程对您有所帮助。祝您编程愉快，并享受使用 Aspose.Slides 进行演示的乐趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περιστροφή κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java: Ένας πλήρης οδηγός
 ## Εισαγωγή
 Θέλετε να προσθέσετε μια δημιουργική πινελιά στις παρουσιάσεις σας στο PowerPoint; Η περιστροφή κειμένου μπορεί να κάνει τις διαφάνειές σας πιο ελκυστικές και οπτικά ελκυστικές, ειδικά όταν χρειάζεται να χωρέσετε περισσότερες πληροφορίες σε περιορισμένο χώρο ή να επισημάνετε συγκεκριμένες ενότητες. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στην περιστροφή κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java.
@@ -171,11 +166,3 @@ A5: Οι εφαρμογές μπορούν να εκτελούνται σε οπ
 - **Δωρεάν δοκιμή:** [Δοκιμάστε τώρα](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

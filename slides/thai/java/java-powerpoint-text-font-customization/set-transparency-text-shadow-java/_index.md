@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความโปร่งใสของข้อความใน Shadow โดยใช้ Java
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ Aspose.Slides สำหรับ Java เป็น Java API ที่แข็�
 เอกสารประกอบสำหรับ Aspose.Slides สำหรับ Java สามารถพบได้ [ที่นี่](https://reference-aspose.com/slides/java/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้อย่างไร
 หากต้องการการสนับสนุนและการมีปฏิสัมพันธ์กับชุมชน โปรดไปที่ฟอรัม Aspose.Slides [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

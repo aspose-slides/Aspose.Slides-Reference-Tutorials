@@ -110,10 +110,6 @@ url: /zh-hant/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PowerPoint 中使用 Aspose.Slides for Java 建立叢集柱狀圖
 
 在 PowerPoint 檔案中建立叢集柱狀圖過去需要繁瑣的 XML 操作或完整的 Office 安裝。使用 **Aspose.Slides for Java**，您可以以程式方式產生圖表、調整其資料，並在數秒內匯出視覺效果。本教學將帶您一步步建立簡報、插入叢集柱狀圖，並讀取其底層資料範圍，以便稍後驗證或記錄。欲了解更多資訊，請造訪 [Aspose 網站](https://releases.aspose.com/slides/java/)。
@@ -288,10 +284,3 @@ A: 前往 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 取得社�
 - [精通 Aspose.Slides Java 的 PowerPoint 操作：簡報功能完整指南](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [精通 Aspose.Slides Java 的 PowerPoint 投影片自動化：批次處理完整指南](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [使用 Aspose.Slides 在 Java 中建立環形圖：完整指南](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

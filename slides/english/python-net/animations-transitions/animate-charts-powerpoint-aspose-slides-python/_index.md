@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Animate Charts in PowerPoint Using Aspose.Slides for Python
 
 Welcome to the comprehensive guide on adding dynamic animations to chart elements in PowerPoint presentations with **Aspose.Slides for Python**. Whether you're a data analyst, business professional, or educator, mastering this technique can transform your static slides into engaging storytelling tools.
@@ -197,11 +192,3 @@ A5: A free trial is available, but long-term usage may require purchasing a lice
 - **Support Forum**: For assistance, visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
 
 By following this comprehensive guide, you're now equipped to create stunning animated PowerPoint presentations with Aspose.Slides for Python. Happy animating!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

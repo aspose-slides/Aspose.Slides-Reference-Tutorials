@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemformatan Tabel dan Teks di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -240,11 +235,3 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai tata letak tabel, gay
 
 2. **Bisakah saya memformat teks dalam bentuk?**
    - Ya, Anda dapat menambahkan dan menata teks dalam berbagai bentuk untuk menekankan poin penting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

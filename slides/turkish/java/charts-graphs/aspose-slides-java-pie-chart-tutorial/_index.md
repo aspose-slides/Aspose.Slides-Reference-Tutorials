@@ -70,11 +70,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel'i PowerPoint'e Ekle: Aspose.Slides for Java Kullanarak Dinamik Sunum ve Pasta Grafiği
 
 Günümüzün veri odaklı ortamında, **Excel'i PowerPoint'e ekle** işlemini hızlı ve güvenilir bir şekilde yaparak izleyicilerinizin sayıları görsel bir formatta görmesini sağlayın. Bu öğreticide, Excel'den PowerPoint oluşturmayı, Java ile bir pasta grafiği yaratmayı ve grafiğin veri aralığını yapılandırmayı—tümü Aspose.Slides for Java ile—adım adım gösteriyoruz. Sonunda, Excel çalışma kitabından doğrudan canlı veri çeken hazır bir sunuma sahip olacaksınız.
@@ -302,17 +297,8 @@ C: Evet – seriyi aldıktan sonra `series.getDataPoints().get_Item(i).getFormat
 **Tested With:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Slides for Java Kullanarak PowerPoint Grafik Veri Aralığını Güncelleme](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Aspose.Slides for Java ile PowerPoint'e Pasta Grafiği Ekleme](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Aspose.Slides for Java Kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

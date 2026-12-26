@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание таблиц PowerPoint с помощью Aspose.Slides и Python
 
 Создание таблиц в презентациях PowerPoint программным способом может сэкономить вам время и обеспечить согласованность между документами. Независимо от того, создаете ли вы отчеты, создаете учебные материалы или разрабатываете автоматизированные инструменты для презентаций, использование Aspose.Slides для Python упрощает этот процесс, позволяя бесшовно интегрировать создание таблиц в вашу кодовую базу. Это пошаговое руководство проведет вас через шаги по созданию таблицы PowerPoint на первом слайде с помощью Aspose.Slides и Python.
@@ -111,11 +106,3 @@ for row in table.rows:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

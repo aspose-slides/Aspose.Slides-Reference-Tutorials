@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по внедрению объектов OLE с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -91,11 +85,3 @@ oof.SubstitutePictureTitle = "Caption example";
 Конечно. У вас есть полный программный контроль над объектами OLE, что позволяет вам изменять их свойства и внешний вид по мере необходимости.
 ### Существуют ли ограничения на размер встроенных OLE-объектов?
 Хотя есть ограничения по размеру, они, как правило, щедры. Рекомендуется протестировать с вашим конкретным вариантом использования, чтобы обеспечить оптимальную производительность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

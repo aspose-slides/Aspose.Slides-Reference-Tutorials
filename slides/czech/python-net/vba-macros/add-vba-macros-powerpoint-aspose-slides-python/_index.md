@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat makra VBA do PowerPointu pomocí Aspose.Slides a Pythonu
 
 ## Zavedení
@@ -200,11 +195,3 @@ Jste připraveni jít dál? Zkuste tyto techniky implementovat ve svém dalším
 - **Nákup**Prozkoumejte možnosti licencování na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce zdarma na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/python-net/).
 - **Dočasná licence**: Požádejte o dočasnou licenci na webových stránkách Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

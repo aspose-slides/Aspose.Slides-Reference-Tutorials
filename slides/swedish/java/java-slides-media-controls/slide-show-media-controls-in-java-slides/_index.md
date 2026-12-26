@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mediekontroller för bildspel i Java Slides
-
 
 ## Introduktion till mediekontroller för bildspel i Java Slides
 
@@ -116,11 +109,3 @@ För att en video ska spelas upp automatiskt när en bild visas kan du ställa i
 ### Finns det ett sätt att lägga till undertexter till videor i Java Slides?
 
 Ja, du kan lägga till undertexter eller bildtexter till videor i Java Slides genom att lägga till textramar eller former till bilden som innehåller videon. Du kan sedan synkronisera texten med videouppspelningen med hjälp av tidsinställningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

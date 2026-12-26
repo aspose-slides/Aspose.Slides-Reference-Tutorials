@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj całą prezentację do HTML w slajdach Java
-
 
 ## Wprowadzenie do konwersji całej prezentacji do HTML w slajdach Java
 
@@ -125,11 +118,3 @@ Tak, Aspose.Slides for Java obsługuje różne formaty wyjściowe, w tym PDF, PP
 ### Czy mogę konwertować określone slajdy zamiast całej prezentacji?
 
 Tak, możesz konwertować określone slajdy, wybierając je w kodzie przed zapisaniem prezentacji. Daje Ci to kontrolę nad tym, które slajdy zostaną przekonwertowane do HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

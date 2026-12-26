@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarovnání hlavních tvarů v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -236,11 +231,3 @@ A: Ano, tvary můžete zarovnat svisle nebo vodorovně, a to buď jednotlivě, n
 
 **Q3: Je k dispozici bezplatná verze?**
 A: Aspose.Slides nabízí bezplatnou zkušební licenci pro vyzkoušení svých funkcí. Pro dlouhodobé používání se doporučuje zakoupení licence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

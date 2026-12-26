@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar Aspose.Slides Python: Skapa externa arbetsboksdiagram i PowerPoint
 
 ## Introduktion
@@ -186,11 +181,3 @@ Redo att testa den här lösningen själv? Fördjupa dig i koden och börja skap
 
 5. **Hur får jag en tillfällig licens för åtkomst till alla funktioner?**
    - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en, vilket ger ytterligare tid att utvärdera produktens kapacitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

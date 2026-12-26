@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में नियम-आधारित फ़ॉन्ट प्रतिस्थापन कैसे लागू करें
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 अपने नए कौशल को कार्यरूप में ढालने के लिए तैयार हैं? आज ही Python के लिए Aspose.Slides की पूरी क्षमता का पता लगाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

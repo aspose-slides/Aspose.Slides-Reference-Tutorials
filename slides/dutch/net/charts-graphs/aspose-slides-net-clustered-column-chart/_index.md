@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Geclusterde kolomdiagrammen maken en valideren met Aspose.Slides .NET
 
 In de dynamische wereld van datapresentatie zijn grafieken onmisbare hulpmiddelen om complexe informatie efficiënt over te brengen. Deze tutorial begeleidt u bij het maken en valideren van een geclusterde kolomgrafiek met behulp van **Aspose.Slides voor .NET**.
@@ -143,11 +138,3 @@ A5: Raadpleeg de Aspose.Slides-documentatie voor meer informatie over aanvullend
 - **Ondersteuningsforum**: [Aspose Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Door deze technieken onder de knie te krijgen, kunt u visueel verbluffende en functionele grafieken maken die uw presentaties verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

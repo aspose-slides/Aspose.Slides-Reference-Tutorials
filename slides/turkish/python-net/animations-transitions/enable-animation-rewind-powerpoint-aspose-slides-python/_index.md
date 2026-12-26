@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Animasyon Geri Sarma Nasıl Etkinleştirilir
 
 ## Python için Aspose.Slides'ı Ustalaştırma: PowerPoint Slaytlarında Animasyon Geri Sarmayı Etkinleştirme
@@ -112,11 +107,3 @@ Değişikliklerinizi yeni bir dosyaya kaydedin.
 ```python
 # Değiştirilen sunumu kaydet\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

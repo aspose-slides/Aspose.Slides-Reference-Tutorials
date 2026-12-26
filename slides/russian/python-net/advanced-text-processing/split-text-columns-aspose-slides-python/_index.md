@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Разделение текста на столбцы с помощью Aspose.Slides для Python: пошаговое руководство
 
 Добро пожаловать в это всеобъемлющее руководство по автоматизации процесса разделения текста на несколько столбцов в презентациях PowerPoint с использованием Aspose.Slides для Python. Это руководство предназначено как для опытных разработчиков, так и для новичков, оно проведет вас через использование Aspose.Slides для эффективного преобразования текстовых фреймов.
@@ -140,11 +135,3 @@ for column in columns_text:
 - **Бесплатная пробная версия:** Начните с оценки [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия:** Запросите лицензию [здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** Присоединяйтесь к обсуждениям сообщества на [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

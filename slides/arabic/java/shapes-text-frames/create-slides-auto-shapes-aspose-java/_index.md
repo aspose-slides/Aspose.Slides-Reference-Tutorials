@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء شرائح PowerPoint مع الأشكال التلقائية باستخدام Aspose.Slides لـ Java
 ## مقدمة
 إنشاء عروض تقديمية ديناميكية برمجيًا يوفر الوقت ويعزز الاتساق بين المشاريع. سواءً كنت تُؤتمت التقارير أو تُنشئ عروض شرائح فورية، فإن إتقان إنشاء الشرائح في جافا أمرٌ بالغ الأهمية. يرشدك هذا الدليل خلال إنشاء الأدلة، وإنشاء عروض تقديمية في PowerPoint، وإضافة الأشكال التلقائية، وتنسيق النص باستخدام النقاط، وحفظ عملك باستخدام Aspose.Slides لجافا.
@@ -147,11 +142,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [تنزيلات Aspose](https://releases.aspose.com/slides/java/) & [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [اطرح الأسئلة على منتدى Aspose](https://forum.aspose.com/c/slides/11)
 جرّب هذه التقنيات واكتشف كيف يُمكنها أن تُناسب مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

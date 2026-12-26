@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Tworzenie i ulepszanie prezentacji PowerPoint
 
 ## Wstęp
@@ -177,11 +172,3 @@ tym samouczku nauczyłeś się, jak tworzyć prezentacje PowerPoint w Javie, uż
 - Poznaj automatyzację tworzenia slajdów na potrzeby cyklicznych raportów lub pulpitów nawigacyjnych.
 
 Jesteś gotowy, aby przenieść swoje prezentacje na wyższy poziom?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

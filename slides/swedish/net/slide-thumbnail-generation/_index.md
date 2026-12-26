@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generering av miniatyrbilder
-
 
 ## Introduktion:
 
@@ -45,11 +38,3 @@ Lär dig hur du genererar miniatyrbilder från PowerPoint-bilder med Aspose.Slid
 Generera miniatyrbilder från bilder som innehåller anteckningar med hjälp av Aspose.Slides för .NET. Lär dig steg för steg hur du extraherar anteckningar, skapar miniatyrbilder och förbättrar din PowerPoint-hantering. 
 ### [Generera miniatyrbild med anpassade dimensioner](./generate-thumbnail-with-custom-dimensions/)
 Lär dig hur du genererar miniatyrbilder i anpassade storlekar i bilder med Aspose.Slides för .NET. Steg-för-steg-guide med källkod. Förbättra dina presentationer med engagerande bilder. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

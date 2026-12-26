@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان ربط الخطوط المخصصة في تحويل HTML باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -181,11 +176,3 @@ A5: تأكد من أن الخادم الذي يستضيف الخطوط يتوا�
 - **يدعم**:انضم إلى المناقشة في Aspose's [منتدى الدعم](https://forum.aspose.com/c/slides/11) للاستفسارات أو المساعدة في استكشاف الأخطاء وإصلاحها.
 
 من خلال تنفيذ هذه الخطوات، ستتمكن من تحويل العروض التقديمية بسلاسة باستخدام ربط الخطوط المخصصة باستخدام Aspose.Slides Java، مما يضمن ظهور ملفاتك بشكل رائع بغض النظر عن مكان عرضها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى صورة متحركة بتنسيق GIF
-
 
 في عصرنا الرقمي، يلعب المحتوى المرئي دورًا حيويًا في التواصل. قد تحتاج أحيانًا إلى تحويل عرض تقديمي إلى صورة متحركة GIF لجعله أكثر جاذبية وقابلية للمشاركة. لحسن الحظ، بمساعدة Aspose.Slides لـ .NET، تُصبح هذه المهمة سهلة. في هذا البرنامج التعليمي، سنشرح لك عملية تحويل عرض تقديمي إلى صورة متحركة GIF باستخدام الكود المصدري التالي.
 
@@ -88,11 +81,3 @@ presentation.Save(outPath, SaveFormat.Gif, new GifOptions
 
 ### س5: أين يمكنني الوصول إلى الكود المصدر لهذا البرنامج التعليمي؟
 يمكنك العثور على الكود المصدر والمزيد من الدروس التعليمية حول Aspose.Slides في الوثائق [هنا](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

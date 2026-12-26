@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでデータラベルの吹き出しを設定する
-
 
 ## Aspose.Slides for Java でデータラベルの吹き出しを設定する方法の紹介
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 これらは、Aspose.Slides for Java におけるデータラベルと吹き出しの一般的なカスタマイズオプションです。さらに、特定のニーズに合わせて外観をカスタマイズすることもできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

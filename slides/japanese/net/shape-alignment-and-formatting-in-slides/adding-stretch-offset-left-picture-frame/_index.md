@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slide を使用して PowerPoint で左にストレッチ オフセットを追加する
 
 ## 導入
@@ -93,11 +87,3 @@ A: Aspose.Slides は、最新の .NET Framework バージョンとの互換性�
 A: 探索する [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/net/) 包括的な例とガイダンスについては、こちらをご覧ください。
 ### Q: 1 つの図形に複数のストレッチ オフセットを適用できますか?
 A: はい、複数のストレッチ オフセットを組み合わせて、複雑でカスタマイズされた視覚効果を実現できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

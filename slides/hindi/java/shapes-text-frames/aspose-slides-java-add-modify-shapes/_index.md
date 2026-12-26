@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ स्लाइड मैनिपुलेशन में महारत हासिल करना: आकृतियाँ जोड़ना और संशोधित करना
 
 ## परिचय
@@ -193,11 +188,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
    - अपवादों को सुचारू रूप से प्रबंधित करने और फ़ॉलबैक तंत्र प्रदान करने के लिए अपने कोड के चारों ओर try-catch ब्लॉक का उपयोग करें।
 2. **क्या मैं Java के लिए Aspose.Slides का उपयोग करके कस्टम आकार जोड़ सकता हूँ?**
    - हां, आप उनके निर्देशांक और गुण परिभाषित करके कस्टम आकार बना सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

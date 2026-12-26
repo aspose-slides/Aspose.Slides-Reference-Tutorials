@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 將數學段落匯出為 MathML：綜合指南
 
 ## 介紹
@@ -40,7 +35,6 @@
 - 相容的 IDE 或文字編輯器（例如 VSCode、PyCharm）。
 - Python 程式設計的基礎知識。
   
-
 ## 為 Python 設定 Aspose.Slides
 
 若要開始使用 Aspose.Slides for Python，請依照以下簡單步驟操作。
@@ -138,11 +132,3 @@ math_paragraph.add(
 # 將輸出寫入 MathML 文件
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

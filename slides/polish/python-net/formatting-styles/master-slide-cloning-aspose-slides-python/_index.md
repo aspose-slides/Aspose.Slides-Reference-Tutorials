@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie klonowania i dostosowywania slajdów za pomocą Aspose.Slides Python
 
 Witamy w ostatecznym przewodniku po ustawianiu rozmiaru slajdu i klonowaniu slajdów za pomocą Aspose.Slides dla Pythona! Jeśli kiedykolwiek miałeś problem z zachowaniem spójnych wymiarów slajdów podczas duplikowania slajdów prezentacji, ten samouczek pokaże Ci jak to zrobić. Wykorzystując Aspose.Slides, możesz mieć pewność, że sklonowane slajdy idealnie pasują do źródła pod względem rozmiaru, zapewniając płynne działanie w każdym zadaniu automatyzacji programu PowerPoint.
@@ -185,11 +180,3 @@ A5: Wiele bibliotek dobrze współpracuje w tandemie. Na przykład użyj pandas 
 - **Bezpłatna wersja próbna:** [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

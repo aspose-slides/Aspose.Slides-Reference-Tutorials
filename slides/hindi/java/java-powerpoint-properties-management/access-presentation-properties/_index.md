@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुति गुण तक पहुँचें
 
 ## परिचय
@@ -72,11 +66,3 @@ System.out.println("Name of Application: " + docProps.getNameOfApplication());
 किसी भी प्रश्न या सहायता के लिए, आप यहां जा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11), जहां विशेषज्ञ और समुदाय मदद के लिए तत्पर रहते हैं।
 ### क्या मैं Aspose.Slides के लिए अस्थायी लाइसेंस प्राप्त कर सकता हूँ?
 हां, मूल्यांकन या परीक्षण के उद्देश्य से अस्थायी लाइसेंस उपलब्ध हैं। आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

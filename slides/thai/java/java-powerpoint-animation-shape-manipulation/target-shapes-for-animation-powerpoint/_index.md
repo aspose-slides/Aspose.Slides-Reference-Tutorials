@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปร่างเป้าหมายสำหรับแอนิเมชั่นใน PowerPoint
 
 ## การแนะนำ
@@ -70,11 +64,3 @@ try {
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถซื้อ Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถซื้อ Aspose.Slides สำหรับ Java ได้จากเว็บไซต์ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Modifikasi SmartArt PowerPoint dengan Aspose.Slides .NET: Tutorial Lengkap
 
 ## Perkenalan
@@ -194,11 +189,3 @@ Siap untuk meningkatkan keterampilan otomatisasi PowerPoint Anda ke tingkat beri
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda akan siap untuk meningkatkan kemampuan manajemen presentasi Anda dengan Aspose.Slides .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

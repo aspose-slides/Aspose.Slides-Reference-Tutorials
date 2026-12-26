@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Remplir des formes avec des motifs dans Aspose.Slides pour Python
 
 Bienvenue dans notre guide complet sur l'amélioration des présentations en remplissant des formes avec des motifs à l'aide de **Aspose.Slides pour Python**Que vous soyez un développeur expérimenté ou un novice en automatisation de présentations, ce tutoriel vous guidera pas à pas. Découvrez comment créer facilement des diapositives visuellement attrayantes.
@@ -151,11 +146,3 @@ Nous vous encourageons à appliquer ces compétences à votre prochain projet et
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Explorez ces ressources pour approfondir votre compréhension d'Aspose.Slides pour Python, et n'hésitez pas à rejoindre les forums communautaires si vous avez besoin d'aide. Créez de superbes présentations !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

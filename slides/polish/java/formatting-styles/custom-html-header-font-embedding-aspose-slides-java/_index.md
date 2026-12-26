@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Niestandardowy nagłówek HTML i osadzanie czcionek w Java z Aspose.Slides
 
 ## Wstęp
@@ -184,11 +179,3 @@ Aby dowiedzieć się więcej o funkcjach Aspose.Slides, zapoznaj się z jego obs
    - Tak, Aspose udostępnia biblioteki dla .NET, C++, PHP, Python, Android, Node.js i innych.
 4. **Co zrobić, jeśli po konwersji moje czcionki nie są wyświetlane prawidłowo?**
    - Upewnij się, że pliki czcionek są dostępne i odpowiednio oznaczone.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

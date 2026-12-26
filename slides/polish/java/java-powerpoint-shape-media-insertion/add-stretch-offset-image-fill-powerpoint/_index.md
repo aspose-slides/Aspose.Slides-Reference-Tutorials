@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj rozciągnięcie offsetowe dla wypełnienia obrazem w programie PowerPoint
 
 ## Wstęp
@@ -72,11 +66,3 @@ Aspose.Slides for Java radzi sobie z obrazami o różnych rozmiarach, ale zaleca
 Tak, możesz stosować szeroką gamę efektów i przekształceń do obrazów, korzystając z rozbudowanego interfejsu API Aspose.Slides for Java.
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Slides dla Java?
 Możesz odwiedzić [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe przewodniki i zapoznać się z [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) o wsparcie społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

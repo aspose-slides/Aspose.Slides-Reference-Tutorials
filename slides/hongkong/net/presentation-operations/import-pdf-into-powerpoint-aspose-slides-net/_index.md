@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 將 PDF 匯入 PowerPoint
 
 歡迎閱讀本綜合指南，了解如何使用 Aspose.Slides for .NET 將 PDF 文件無縫匯入 PowerPoint 簡報。無論您的目標是從現有文件建立動態簡報還是簡化工作流程，本教學課程都將成為您的首選資源。

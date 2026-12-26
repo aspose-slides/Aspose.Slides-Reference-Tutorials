@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่ม OLE Object Frame ลงในงานนำเสนอด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ pres.Save(dataDir + "OleEmbed_out.pptx", SaveFormat.Pptx);
 A: แน่นอน คุณสามารถปรับขนาด ตำแหน่ง และคุณสมบัติอื่นๆ ของ OLE Object Frame ตามความต้องการของคุณได้
 ### ถาม: ฉันสามารถขอความช่วยเหลือได้อย่างไร หากพบความท้าทายระหว่างการใช้งาน?
 ก. เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและคำแนะนำจากชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

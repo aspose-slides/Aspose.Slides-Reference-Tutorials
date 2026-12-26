@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पावरपॉइंट प्रेजेंटेशन मैनिपुलेशन के लिए मास्टर Aspose.Slides जावा
 
 PowerPoint प्रस्तुतियों को स्वचालित और हेरफेर करने में Aspose.Slides for Java की शक्ति की खोज करें। यह व्यापक ट्यूटोरियल आपको आवश्यक संचालन जैसे कि प्रस्तुतियाँ लोड करना, स्लाइड आकृतियों तक पहुँचना और आकृति दिशाओं की गणना करना सिखाएगा।
@@ -199,11 +194,3 @@ A5: एक समय में एक स्लाइड को संसाध�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/)
 
 कुशल पावरपॉइंट हेरफेर के लिए Aspose.Slides Java में महारत हासिल करने के लिए अपनी यात्रा शुरू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

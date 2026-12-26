@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea grafici a scatola e baffi in Python usando Aspose.Slides
 
 ## Come creare un grafico a scatola e baffi utilizzando Aspose.Slides per Python
@@ -221,11 +216,3 @@ L'integrazione di Aspose.Slides con Python consente la creazione senza problemi 
 - **Immissione dati semplificata:** Prima di generare grafici, assicurati che i tuoi set di dati siano puliti e ben strutturati, per evitare errori durante la visualizzazione.
 - **Ottimizza la personalizzazione del grafico:** Utilizza con saggezza le opzioni di personalizzazione di Aspose.Slides per migliorare la leggibilità dei grafici senza sovraccaricare la presentazione con elementi eccessivi.
 - **Automatizzare le attività ripetitive:** Sfrutta gli script Python per automatizzare attività ripetitive come la formattazione dei dati e la generazione di grafici, risparmiando tempo e riducendo gli errori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

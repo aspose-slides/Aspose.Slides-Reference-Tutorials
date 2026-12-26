@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφιών σχημάτων PowerPoint - Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -65,11 +59,3 @@ bitmap.Save(dataDir + "Shape_thumbnail_out.png", ImageFormat.Png);
 Α: Το Aspose.Slides παρέχει ευελιξία για τη δημιουργία μικρογραφιών για διάφορα σχήματα, συμπεριλαμβανομένων πλαισίων κειμένου, εικόνων και άλλων.
 ### Ε: Μπορώ να προσαρμόσω το μέγεθος και την ανάλυση των μικρογραφιών που δημιουργούνται;
 Α: Ναι, μπορείτε να προσαρμόσετε τις παραμέτρους κατά την κλήση του `GetThumbnail` μέθοδος για τον έλεγχο του μεγέθους και της ανάλυσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

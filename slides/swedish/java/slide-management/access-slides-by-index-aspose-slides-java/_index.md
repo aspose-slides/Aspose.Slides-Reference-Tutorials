@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till bilder via index i Java: En komplett guide med Aspose.Slides
 
 ## Hur man öppnar en bild via index i Java med hjälp av Aspose.Slides
@@ -153,11 +148,3 @@ Utforska vidare genom att experimentera med andra Aspose.Slides-funktioner som k
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för Java idag och utnyttja kraften i programmatisk presentationshantering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

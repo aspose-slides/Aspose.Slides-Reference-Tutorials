@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでライトリグの有効データを取得する
 
 ## 導入
@@ -74,11 +68,3 @@ Aspose.Slides for Java は、Java を使用して PowerPoint ファイルを作�
 ドキュメントは以下から入手可能です。 [このリンク](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides のサポートを受けるにはどうすればよいですか?
 Aspose.Slidesサポートフォーラムからサポートを受けることができます。 [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

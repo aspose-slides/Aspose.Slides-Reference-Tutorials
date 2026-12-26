@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des propriétés de Java PowerPoint
-
 
 ## Introduction
 
@@ -46,11 +39,3 @@ Exploitez la puissance d'Aspose.Slides pour Java. Maîtrisez la gestion de vos p
 Apprenez à modifier les propriétés intégrées de vos présentations PowerPoint avec Aspose.Slides pour Java. Améliorez vos présentations grâce à la programmation.
 ### [Mettre à jour les propriétés de la présentation avec un nouveau modèle](./update-presentation-properties-new-template/)
 Apprenez à mettre à jour les propriétés de présentation avec Aspose.Slides pour Java. Améliorez vos projets Java grâce à une modification transparente des métadonnées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

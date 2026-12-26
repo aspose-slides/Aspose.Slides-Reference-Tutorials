@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET Kullanılarak Slayttan Video Nasıl Çıkarılır
-
 
 Aspose.Slides for .NET, .NET ortamında PowerPoint sunumlarıyla çalışmanıza olanak tanıyan güçlü bir kütüphanedir. Sağladığı kullanışlı özelliklerden biri de slaytlardan video çıkarma yeteneğidir. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak bir PowerPoint slaydından video çıkarmayı göstereceğiz.
 
@@ -118,11 +111,3 @@ Geçici lisans talebinde bulunabilirsiniz [bu bağlantı](https://purchase.aspos
 
 ### Aspose.Slides for .NET için desteği nereden alabilirim?
 Destek için buraya tıklayabilirsiniz. [Aspose.Slides forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

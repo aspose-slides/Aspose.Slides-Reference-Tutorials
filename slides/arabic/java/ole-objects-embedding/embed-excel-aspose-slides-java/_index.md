@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين ملفات Excel في شرائح PowerPoint باستخدام Aspose.Slides لـ Java
 
 في عالمنا اليوم الذي يركز على البيانات، يُعد دمج جداول البيانات في العروض التقديمية بفعالية أمرًا بالغ الأهمية. سيوضح لك هذا الدليل كيفية تضمين ملفات Microsoft Excel ككائنات ربط وتضمين كائنات (OLE) باستخدام مكتبة Aspose.Slides القوية لـ Java.
@@ -191,11 +186,3 @@ oof.setSubstitutePictureTitle("Caption example");
 - **نسخة تجريبية مجانية**:ابدأ بإصدار تجريبي مجاني لاختبار Aspose.Slides
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت هنا: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المجتمع للحصول على المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

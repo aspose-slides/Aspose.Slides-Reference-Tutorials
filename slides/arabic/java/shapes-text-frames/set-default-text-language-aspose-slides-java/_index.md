@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ لغة النص الافتراضية في عروض Java التقديمية باستخدام Aspose.Slides
 
 ## مقدمة
@@ -186,12 +181,3 @@ public class Main {
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 لا تترددوا في التواصل معنا إذا كانت لديكم أي أسئلة أو مشاركة تجاربكم مع Aspose.Slides في التعليقات أدناه. نتمنى لكم برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

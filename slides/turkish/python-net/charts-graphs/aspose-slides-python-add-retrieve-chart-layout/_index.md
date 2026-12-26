@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides'ı Ustalaştırma: Grafik Düzenini Ekleme ve Alma
 
 Görseller, sunumlarda dikkati çekmede ve bilgileri etkili bir şekilde iletmede önemli bir rol oynar. Python için Aspose.Slides ile slaytlarınıza programatik olarak karmaşık grafikler ekleyebilir ve düzen boyutlarını sorunsuz bir şekilde alabilirsiniz. Bu eğitim, Aspose.Slides kullanarak grafik düzenleri ekleme ve yönetme konusunda size rehberlik ederek, ilgi çekici sunumları zahmetsizce oluşturmanızı sağlar.
@@ -156,11 +151,3 @@ Bu çözümü projelerinizde uygulamaya hazır mısınız? Aşağıdaki kaynakla
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

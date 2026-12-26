@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление смещения растяжения для заливки изображения в презентациях PowerPoint
 
 ## Введение
@@ -79,11 +73,3 @@ pres.Save(dataDir + "AddStretchOffsetForImageFill_out.pptx", SaveFormat.Pptx);
 Обратитесь к [документация](https://reference.aspose.com/slides/net/) для получения подробной информации.
 ### Могу ли я приобрести Aspose.Slides для .NET?
 Да, вы можете купить продукт [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

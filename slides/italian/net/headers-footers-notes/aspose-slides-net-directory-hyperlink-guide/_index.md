@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides .NET: creare presentazioni con funzionalità di directory e collegamento ipertestuale
 
 ## Introduzione
@@ -175,11 +170,3 @@ Vi invitiamo ad approfondire la documentazione di Aspose.Slides e ad applicare q
 ## Sezione FAQ
 **1. Come faccio a installare Aspose.Slides per .NET?**
    - È possibile installarlo tramite .NET CLI, Package Manager Console o NuGet Package Manager UI.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

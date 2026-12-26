@@ -7,12 +7,6 @@ weight: 30
 url: /net/shape-effects-and-manipulation-in-slides/connecting-shape-using-connection-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shape Connection Mastery with Aspose.Slides for .NET
 
 ## Introduction
@@ -86,11 +80,3 @@ You can use try-catch blocks to handle exceptions. Refer to the [documentation](
 Yes, you can download a free trial version [here](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides?
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

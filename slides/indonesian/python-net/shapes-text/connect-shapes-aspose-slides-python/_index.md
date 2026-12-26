@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hubungkan Bentuk dengan Konektor di Python Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -161,11 +156,3 @@ Kunjungi dokumentasi Aspose.Slides untuk panduan lengkap dan kasus penggunaan ta
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan pengetahuan ini, Anda siap untuk mulai membuat presentasi canggih menggunakan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

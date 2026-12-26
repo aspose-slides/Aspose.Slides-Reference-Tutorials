@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak SmartArt Gizli Özelliğini Kontrol Etme
 
 ## giriiş
@@ -84,11 +78,3 @@ Kesinlikle! Aspose.Slides for Java, slayt ve şekil ekleme, kaldırma veya düze
 Evet, Aspose.Slides for Java, PPT, PPTX, POT, POTX, PPS ve daha fazlası dahil olmak üzere çok çeşitli PowerPoint dosya biçimlerini destekler.
 ### Aspose.Slides for Java konusunda yardım alabileceğim bir topluluk veya forum var mı?
 Evet, soru sormak, fikir paylaşmak ve topluluktan destek almak için Aspose.Slides forumunu (https://forum.aspose.com/c/slides/11) ziyaret edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

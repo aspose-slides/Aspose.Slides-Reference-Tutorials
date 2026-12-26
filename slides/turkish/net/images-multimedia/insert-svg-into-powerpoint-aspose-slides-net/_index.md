@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Sunumlarına SVG Nasıl Eklenir
 
 ## giriiş
@@ -145,11 +140,3 @@ Aspose.Slides'ın kapsamlı belgelerini inceleyerek ve slayt geçişleri veya an
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Projelerinizde Aspose.Slides for .NET'in gücünden tam olarak yararlanmak için bu kaynakları deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

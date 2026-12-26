@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에서 모양을 제거하는 방법
 
 ## 소개
@@ -190,11 +185,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에서 도형을 �
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 다운로드](https://releases.aspose.com/slides/net/)
 - **임시 면허**: 임시면허를 취득하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 추가 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

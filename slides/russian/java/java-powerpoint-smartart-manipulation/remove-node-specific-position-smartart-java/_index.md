@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить узел в определенной позиции в SmartArt
 
 ## Введение
@@ -70,11 +64,3 @@ Aspose.Slides для Java — это коммерческая библиотек
 Чтобы приобрести Aspose.Slides для Java, посетите страницу покупки [здесь](https://purchase.aspose.com/buy).
 ### Где я могу найти подробную документацию по Aspose.Slides для Java?
 Вы можете получить доступ к полной документации [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

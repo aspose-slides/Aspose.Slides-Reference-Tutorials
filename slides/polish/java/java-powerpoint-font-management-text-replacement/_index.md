@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie czcionkami i zamiana tekstu w programie Java PowerPoint
 
 ## Wstęp
@@ -43,11 +37,3 @@ Bezproblemowo zarządzaj osadzonymi czcionkami w prezentacjach Java PowerPoint d
 Bezproblemowa zamiana czcionek w prezentacjach PowerPoint przy użyciu Java z Aspose.Slides. Postępuj zgodnie z naszym szczegółowym przewodnikiem, aby uzyskać płynny proces przejścia czcionek.
 ### [Zamień tekst w programie PowerPoint za pomocą języka Java](./replace-text-powerpoint-java/)
 Dowiedz się, jak zastąpić tekst w prezentacjach PowerPoint za pomocą Aspose.Slides for Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zautomatyzować aktualizacje prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

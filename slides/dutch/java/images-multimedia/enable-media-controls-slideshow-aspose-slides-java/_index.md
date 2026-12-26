@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mediabediening inschakelen in de diavoorstellingsmodus met Aspose.Slides voor Java: een complete handleiding
 
 ## Invoering
@@ -161,11 +156,3 @@ Overweeg als volgende stap de extra functies van Aspose.Slides te verkennen om u
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze gids nuttig is geweest. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 미리 정의된 뷰 유형으로 저장
-
 
 ## Java Slides에서 미리 정의된 뷰 유형으로 저장 소개
 
@@ -117,11 +110,3 @@ Aspose.Slides for Java는 PPTX, PDF, TIFF, HTML 등 다양한 출력 형식을 �
 ### Aspose.Slides for Java에 대한 자세한 정보와 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Slides for Java와 관련된 포괄적인 문서와 참고 자료를 보려면 다음 문서 웹사이트를 방문하세요. [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

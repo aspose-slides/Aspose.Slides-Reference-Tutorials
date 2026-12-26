@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controles multimedia con Aspose.Slides para Java
-
 
 En la era digital actual, las presentaciones no se limitan a diapositivas estáticas con texto e imágenes. Han evolucionado hacia experiencias dinámicas e interactivas que cautivan al público. Si eres desarrollador Java y buscas añadir una nueva dimensión a tus presentaciones, estás en el lugar indicado. En este artículo, exploraremos cómo implementar controles multimedia en diapositivas Java mediante tutoriales de Aspose.Slides para Java.
 
@@ -59,11 +52,3 @@ Domine la gestión de interrupciones en Java Slides con Aspose.Slides para Java.
 Aprenda a actualizar las propiedades de presentación en diapositivas de Java con Aspose.Slides para Java. Personalice el autor, el título y más para crear presentaciones impactantes.
 ### [Actualizar las propiedades de una presentación usando otra presentación como plantilla en Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Mejore sus presentaciones de PowerPoint con metadatos actualizados con Aspose.Slides para Java. Aprenda a actualizar propiedades como autor, título y palabras clave con plantillas en Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

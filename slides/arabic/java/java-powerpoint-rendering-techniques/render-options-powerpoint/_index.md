@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات العرض في PowerPoint
 
 ## مقدمة
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 بالتأكيد! يتيح لك Aspose.Slides تعيين خلفيات مخصصة للشرائح قبل عرضها.
 ### هل هناك طريقة لعرض الشرائح مباشرة على مستند PDF؟
 نعم، يوفر Aspose.Slides وظيفة لتحويل عروض PowerPoint مباشرة إلى ملفات PDF بدقة عالية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

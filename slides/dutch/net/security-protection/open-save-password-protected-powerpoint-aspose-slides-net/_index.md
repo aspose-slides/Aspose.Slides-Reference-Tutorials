@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u wachtwoordbeveiligde PowerPoint-presentaties opent en opslaat met Aspose.Slides .NET
 
 ## Invoering
@@ -167,11 +162,3 @@ De volgende stappen zijn het verkennen van aanvullende functies van Aspose.Slide
 - **Download**: Toegang tot releases via [Aspose-releases](https://releases.aspose.com/slides/net/).
 - **Aankoop**: Overweeg de aanschaf van een volledige licentie als u uitgebreide functies en ondersteuning nodig hebt.
 - **Gratis proefperiode**: Start met een gratis proefperiode om de mogelijkheden van Aspose.Slides te ontdekken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

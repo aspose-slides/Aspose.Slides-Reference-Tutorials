@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildstorlek och PDF-exportalternativ i Aspose.Slides .NET
 
 ## Introduktion
@@ -163,11 +158,3 @@ Du har nu bemästrat hur du ställer in storlekar på presentationsbilder och ko
 - **Gratis provperiod:** [Kom igång](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-gemenskapen](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 내보내기에서 JavaScript 링크를 건너뛰는 방법
 
 ## 소개
@@ -140,11 +135,3 @@ Aspose.Slides for Python을 사용하여 PowerPoint 내보내기에서 JavaScrip
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides와 함께 여정을 시작하고 PowerPoint 프레젠테이션의 잠재력을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

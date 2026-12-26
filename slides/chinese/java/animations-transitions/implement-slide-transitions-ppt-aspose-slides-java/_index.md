@@ -54,11 +54,6 @@ url: /zh/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 保存带转场的 PowerPoint
 
 创建一个精致的演示文稿往往不仅仅是内容出色——您还希望拥有流畅的幻灯片切换，以保持观众的参与度。**Using the Aspose Slides Maven dependency**，您可以以编程方式保存带转场的 PowerPoint，自动化幻灯片切换，并大规模生成动态的 PowerPoint 演示文稿。在本教程中，您将学习如何设置库，应用各种转场效果，最后持久化演示文稿。
@@ -231,12 +226,3 @@ A7: 当然——Aspose.Slides 能处理传统的 `.ppt` 和现代的 `.pptx` 文
 - [在 Java 中以编程方式创建演示文稿 - 使用 Aspose.Slides 自动化 PowerPoint 转场](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [精通 Java 中的 PowerPoint 形状与 Aspose.Slides：创建并连接形状以实现动态演示文稿](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - 精通 Java 中的高级幻灯片动画](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

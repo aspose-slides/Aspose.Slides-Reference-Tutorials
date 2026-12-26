@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laadformaat-enumeratie in Java-dia's
-
 
 ## Inleiding tot het laden van presentatie-indelingen in Java-dia's
 
@@ -76,12 +69,3 @@ kunt ondersteuning voor Aspose.Slides voor Java krijgen door de Aspose-ondersteu
 ### Is Aspose.Slides voor Java geschikt voor commerciële projecten?
 
 Ja, Aspose.Slides voor Java is geschikt voor commerciële projecten. Het biedt een robuuste set functies voor het werken met PowerPoint-presentaties in Java-applicaties en wordt veel gebruikt in zowel commerciële als zakelijke omgevingen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

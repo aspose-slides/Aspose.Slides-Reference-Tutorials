@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledningar för sidhuvuden och sidfot för Aspose.Slides Python
 
 Våra handledningar för sidhuvud och sidfot visar hur du implementerar konsekvent varumärkesbyggande och information på alla bilder med hjälp av Aspose.Slides i Python. Dessa omfattande guider visar hur du programmatiskt lägger till företagslogotyper, sidnummer, datum-/tidsinformation och anpassade metadata i presentationer. Varje handledning ger fungerande Python-kodexempel för vanliga scenarier för sidhuvud och sidfot, vilket hjälper dig att bygga applikationer som producerar professionellt varumärkesbyggda presentationer med konsekvent information som visas på alla bilder.
@@ -38,11 +33,3 @@ Lär dig hur du effektivt hanterar sidhuvuden och sidfot i PowerPoint-presentati
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

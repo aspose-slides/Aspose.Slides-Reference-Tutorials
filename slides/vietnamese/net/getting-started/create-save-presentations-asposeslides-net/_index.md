@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu bài thuyết trình bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ A: Kiểm tra tài liệu và diễn đàn cộng đồng để tìm giải phá
 - **Mua giấy phép:** Mua giấy phép sử dụng sản xuất thông qua [Mua Aspose](https://purchase.aspose.com/buy).
 - **Hãy dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để đánh giá các tính năng tại [Thử nghiệm Aspose](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời:** Yêu cầu cấp giấy phép tạm thời từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

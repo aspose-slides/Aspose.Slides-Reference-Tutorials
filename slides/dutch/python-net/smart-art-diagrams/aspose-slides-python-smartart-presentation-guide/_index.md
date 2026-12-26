@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Leer SmartArt in PowerPoint met Aspose.Slides voor Python
 ## Invoering
 PowerPoint is een essentieel hulpmiddel in zakelijke communicatie waarmee ideeën visueel kunnen worden gepresenteerd. Het maken van boeiende dia's kan echter tijdrovend zijn. **Aspose.Slides voor Python** vereenvoudigt dit proces door het automatiseren en verbeteren van het maken van dia's met SmartArt-vormen.
@@ -181,11 +176,3 @@ A5: Gebruik try-except-blokken om uitzonderingen op te vangen en te beheren tijd
 - **Gratis proefperiode**: [Ontvang een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

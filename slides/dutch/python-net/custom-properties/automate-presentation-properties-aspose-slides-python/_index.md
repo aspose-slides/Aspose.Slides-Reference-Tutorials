@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer presentatie-eigenschappen met Aspose.Slides in Python
 
 ## Invoering
@@ -156,11 +151,3 @@ A: Hoewel dit hier niet wordt behandeld, kunnen de threading- of multiprocessing
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Door deze uitgebreide handleiding te volgen, kunt u het bijwerken van presentatie-eigenschappen effectief beheren en automatiseren met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

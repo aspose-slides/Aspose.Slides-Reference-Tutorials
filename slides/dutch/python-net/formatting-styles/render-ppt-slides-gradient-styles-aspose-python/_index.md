@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-dia's renderen met verloopstijlen met Aspose.Slides in Python
 
 Het maken van visueel aantrekkelijke presentaties is cruciaal, of u nu een professional of een docent bent. Een effectieve manier om uw dia's te verbeteren, is door verloopstijlen te gebruiken – een functie die diepte en dimensie aan uw beelden kan toevoegen. Deze stapsgewijze handleiding laat u zien hoe u PowerPoint-dia's kunt renderen met verloopstijlen met Aspose.Slides voor Python.
@@ -153,11 +148,3 @@ In deze tutorial heb je geleerd hoe je PowerPoint-dia's kunt renderen met verloo
 - **Steun**: Bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en discussies in de community.
 
 Begin vandaag nog met het implementeren van deze technieken in uw projecten en geef uw presentaties net dat beetje extra!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

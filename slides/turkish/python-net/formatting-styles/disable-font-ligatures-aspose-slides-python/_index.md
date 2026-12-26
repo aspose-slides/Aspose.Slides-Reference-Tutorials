@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PPTX Dışa Aktarımlarında Font Bağları Nasıl Devre Dışı Bırakılır
 
 ## giriiş
@@ -164,11 +159,3 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümü b
 - [Ücretsiz Deneme Alın](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - [Erişim Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

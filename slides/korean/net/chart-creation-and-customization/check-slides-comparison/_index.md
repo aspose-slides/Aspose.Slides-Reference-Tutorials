@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션 내 슬라이드 비교
-
 
 ## 프레젠테이션 내 슬라이드 비교 소개
 
@@ -151,11 +144,3 @@ PDF, DOCX, HTML 등의 형식으로 비교 보고서를 내보내어 쉽게 공�
 ### 프레젠테이션 비교의 성능을 최적화하기 위한 모범 사례가 있습니까?
 
 그렇습니다. 효율적인 알고리즘을 구현하고 메모리 사용량을 관리하는 것은 프레젠테이션 비교의 성능을 최적화하는 데 중요합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

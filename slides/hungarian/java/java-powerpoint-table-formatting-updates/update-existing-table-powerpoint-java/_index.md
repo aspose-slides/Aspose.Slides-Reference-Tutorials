@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meglévő táblázat frissítése PowerPointban Java használatával
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Igen, az Aspose.Slides lehetővé teszi sorok és oszlopok hozzáadását vagy e
 Igen, az Aspose.Slides számos programozási nyelvet támogat, beleértve a .NET-et, a Pythont és a C++-t.
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?
 Ideiglenes jogosítványt igényelhet a [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

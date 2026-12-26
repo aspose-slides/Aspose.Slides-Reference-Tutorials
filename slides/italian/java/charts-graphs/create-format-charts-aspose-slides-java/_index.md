@@ -69,10 +69,6 @@ url: /it/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere linee della griglia a un grafico con Aspose.Slides per Java
 
 ## Introduzione
@@ -311,11 +307,3 @@ Presentation pres = new Presentation();
 - [dipendenza maven di aspose slides: aggiungi e configura i grafici nelle presentazioni usando Aspose.Slides per Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Come aggiungere un grafico a PowerPoint usando Aspose.Slides per Java: una guida passo‑passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Crea e personalizza linee di tendenza nei grafici Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

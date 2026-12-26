@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositivas sobre licencias medidas en Java
-
 
 ## Introducción a las licencias medidas en Aspose.Slides para Java
 
@@ -115,12 +108,3 @@ Si excede su límite medido, es posible que necesite actualizar su licencia o co
 ### ¿Necesito una conexión a Internet para obtener una licencia medida?
 
 Sí, se requiere una conexión a Internet para configurar y validar la licencia medida.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

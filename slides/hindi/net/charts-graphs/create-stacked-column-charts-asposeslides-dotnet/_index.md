@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके प्रतिशत-आधारित स्टैक्ड कॉलम चार्ट कैसे बनाएं
 
 ## परिचय
@@ -186,11 +181,3 @@ A2: यह विभिन्न चार्ट जैसे पाई, बा�
 
 **प्रश्न 3: मैं .NET के लिए Aspose.Slides का उपयोग कैसे शुरू करूं?**
 A3: ऊपर बताए अनुसार NuGet या .NET CLI का उपयोग करके लाइब्रेरी स्थापित करें। अपना पहला चार्ट बनाने के लिए हमारे दस्तावेज़ों का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

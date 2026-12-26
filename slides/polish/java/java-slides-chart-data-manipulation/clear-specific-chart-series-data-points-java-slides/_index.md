@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyczyść określone serie danych wykresów Punkty danych w slajdach Java
-
 
 ## Wprowadzenie do przejrzystych, określonych serii wykresów, punktów danych w slajdach Java
 
@@ -129,11 +122,3 @@ Aby dodać nowe punkty danych do serii wykresów, możesz użyć `addDataPoint` 
 ### Gdzie mogę znaleźć więcej informacji o Aspose.Slides dla Java?
 
 Pełną dokumentację i przykłady można znaleźć w [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

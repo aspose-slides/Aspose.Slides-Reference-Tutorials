@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스케일링 인자 썸네일 만들기
 
 ## 소개
@@ -74,11 +68,3 @@ Java용 Aspose.Slides에 대한 지원은 다음에서 찾을 수 있습니다. 
 Java용 Aspose.Slides를 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
 ### Java용 Aspose.Slides를 사용하려면 임시 라이선스가 필요합니까?
 네, 임시면허를 취득할 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

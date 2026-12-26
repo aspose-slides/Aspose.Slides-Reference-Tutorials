@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 생성 및 사용자 정의
-
 
 ## 소개:
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션의 슬라이드를 비
 Aspose.Slides for .NET을 사용하여 기본 플레이스홀더를 사용하여 동적인 PowerPoint 프레젠테이션을 만드는 방법을 알아보세요.
 ### [슬라이드에서 머리글과 바닥글 관리](./header-footer-manager/)
 Aspose.Slides for .NET을 사용하여 슬라이드의 머리글과 바닥글을 관리하는 방법을 알아보세요. 프레젠테이션을 쉽고 정확하게 사용자 지정하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

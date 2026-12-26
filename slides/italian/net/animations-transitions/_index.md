@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulle animazioni e le transizioni di PowerPoint per Aspose.Slides .NET
 
 I nostri tutorial di animazione illustrano come creare presentazioni dinamiche utilizzando Aspose.Slides per .NET. Queste guide dettagliate trattano l'implementazione di transizioni tra diapositive, l'applicazione di effetti di ingresso e uscita, la creazione di sequenze di animazione personalizzate e il controllo di tempi e trigger a livello di codice. Ogni tutorial include esempi di codice C# funzionante per scenari di animazione comuni, aiutandovi a creare applicazioni che producono presentazioni PowerPoint coinvolgenti e interattive con effetti di movimento professionali.
@@ -71,11 +66,3 @@ Scopri come applicare a livello di programmazione transizioni dinamiche tra le d
 - [Scarica Aspose.Slides per Net](https://releases.aspose.com/slides/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

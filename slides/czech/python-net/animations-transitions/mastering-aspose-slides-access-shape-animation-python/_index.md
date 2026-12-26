@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k efektům animace tvarů v Pythonu pomocí Aspose.Slides
 
 ## Zavedení
@@ -155,11 +150,3 @@ Pro více informací a další prozkoumání:
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Díky tomuto tutoriálu byste nyní měli mít solidní základ pro práci s animacemi prezentací pomocí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

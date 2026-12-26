@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте эффект анимации в абзац с помощью Aspose.Slides для Java
 
 ## Введение
@@ -89,11 +83,3 @@ Aspose.Slides поддерживает широкий спектр анимац�
 Да, Aspose.Slides предназначен для работы с презентациями, созданными в различных версиях PowerPoint.
 ### Где я могу получить помощь, если у меня возникнут проблемы?
 Вы можете посетить [форум поддержки](https://forum.aspose.com/c/slides/11) за помощь со стороны сообщества Aspose.Slides и команды поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

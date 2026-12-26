@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint スライドに線図形を追加する方法
 
 ### 導入
@@ -149,11 +144,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、豊富なドキュ
 - **サポートフォーラム**https://forum.aspose.com/c/slides/11
 
 Aspose.Slides for Pythonを活用することで、PowerPointプレゼンテーションを効果的に自動化し、強化することができます。これらのテクニックを今すぐワークフローに取り入れてみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

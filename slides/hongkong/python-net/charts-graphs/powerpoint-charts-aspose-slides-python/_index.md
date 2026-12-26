@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 自動建立 PowerPoint 圖表 - 逐步指南
 
 在 PowerPoint 中自動建立圖表可以顯著增強簡報的視覺衝擊力，同時節省手動資料視覺化任務的時間。本綜合指南重點介紹如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中建立和自訂圖表，非常適合希望簡化工作流程的開發人員。
@@ -185,11 +180,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - [下載 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用版](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

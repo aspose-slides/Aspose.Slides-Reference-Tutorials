@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-afbeeldingen maken en schalen met Aspose.Slides .NET
 
 **Invoering**
@@ -31,7 +26,6 @@ Voordat u begint, moet u ervoor zorgen dat alles correct is ingesteld:
 ### Vereiste bibliotheken en versies
 - **Aspose.Slides voor .NET**: De kernbibliotheek voor het bewerken van PowerPoint-bestanden. Zorg ervoor dat versie 22.10 of hoger is geïnstalleerd.
   
-
 ### Vereisten voor omgevingsinstellingen
 - **Ontwikkelomgeving**: Gebruik een .NET-ontwikkelomgeving zoals Visual Studio (2019 of later).
 
@@ -167,11 +161,3 @@ We hebben het maken en schalen van dia-afbeeldingen met Aspose.Slides .NET behan
 - [Gratis proefversie](https://releases.aspose.com/slides/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

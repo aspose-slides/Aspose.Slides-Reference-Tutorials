@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Yazı Tipi Yönetimi ve Metin Değiştirme
 
 ## giriiş
@@ -43,11 +37,3 @@ Aspose.Slides ile Java PowerPoint sunumlarındaki gömülü yazı tiplerini zahm
 Java ile Aspose.Slides kullanarak PowerPoint sunumlarındaki yazı tiplerini zahmetsizce değiştirin. Sorunsuz bir yazı tipi geçiş süreci için ayrıntılı kılavuzumuzu izleyin.
 ### [Java kullanarak PowerPoint'te Metni Değiştirme](./replace-text-powerpoint-java/)
 Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki metni nasıl değiştireceğinizi öğrenin. Sunum güncellemelerinizi otomatikleştirmek için bu adım adım kılavuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

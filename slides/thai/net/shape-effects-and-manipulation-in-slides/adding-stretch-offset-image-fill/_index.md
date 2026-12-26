@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มออฟเซ็ตการยืดสำหรับการเติมรูปภาพในงานนำเสนอ PowerPoint
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ pres.Save(dataDir + "AddStretchOffsetForImageFill_out.pptx", SaveFormat.Pptx);
 อ้างถึง [เอกสารประกอบ](https://reference.aspose.com/slides/net/) เพื่อดูข้อมูลโดยละเอียด
 ### ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้หรือไม่?
 ใช่ครับ คุณสามารถซื้อผลิตภัณฑ์ได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

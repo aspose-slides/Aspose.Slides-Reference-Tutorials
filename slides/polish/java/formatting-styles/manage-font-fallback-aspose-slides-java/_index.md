@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie zapasowym fontem w Javie przy użyciu Aspose.Slides: kompletny przewodnik
 
 ## Wstęp
@@ -186,11 +181,3 @@ A: Skup się na efektywnym zarządzaniu pamięcią, pozbywając się niewykorzys
 
 **P: Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**
 A: Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać dostęp do kompleksowych przewodników, przykładów kodu i samouczków.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

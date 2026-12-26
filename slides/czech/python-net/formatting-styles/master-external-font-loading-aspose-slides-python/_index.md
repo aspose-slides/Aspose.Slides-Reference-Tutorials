@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání externích písem v prezentacích v Pythonu pomocí Aspose.Slides
 
 Úpravy písem mohou výrazně zlepšit vizuální dopad vašich prezentací. Tato komplexní příručka vás naučí, jak načítat externí písma pomocí Aspose.Slides pro Python, a zajistit tak, aby vaše snímky byly profesionální i jedinečné.
@@ -141,11 +136,3 @@ Jako další kroky zvažte prozkoumání dalších pokročilých funkcí Aspose.
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu budete moci vylepšit své prezentace pomocí vlastních fontů a využít tak plný potenciál Aspose.Slides pro Python. Vyzkoušejte to a uvidíte, jak to promění vaše projekty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

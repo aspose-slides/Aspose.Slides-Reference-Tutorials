@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός δικαιωμάτων πρόσβασης σε PDF σε διαφάνειες Java
-
 
 ## Εισαγωγή στον ορισμό δικαιωμάτων πρόσβασης σε PDF σε διαφάνειες Java
 
@@ -112,11 +105,3 @@ finally
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση για το Aspose.Slides για Java στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/)Επιπλέον, μπορείτε να κατεβάσετε τη βιβλιοθήκη από [εδώ](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

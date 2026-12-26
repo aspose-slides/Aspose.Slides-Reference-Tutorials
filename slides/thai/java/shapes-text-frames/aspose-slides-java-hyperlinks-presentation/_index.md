@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Slides สำหรับ Java: การเพิ่มไฮเปอร์ลิงก์ในงานนำเสนอ
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการใช้ประโยชน์จากความสามารถของ Aspose.Slides สำหรับ Java เพื่อสร้างและจัดรูปแบบไฮเปอร์ลิงก์ภายในงานนำเสนอ PowerPoint ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้น บทช่วยสอนนี้จะช่วยให้คุณมีทุกสิ่งที่จำเป็นในการปรับปรุงสไลด์ของคุณด้วยโปรแกรม
@@ -210,11 +205,3 @@ A: ปัญหาทั่วไป ได้แก่ การจัดรู
 
 **ถาม: ฉันสามารถหาตัวอย่างเพิ่มเติมเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java ได้ที่ไหน**
 ก. เยี่ยมชมเว็บไซต์อย่างเป็นทางการ [เอกสารประกอบ Aspose](https://reference.aspose.com/slides/java/) สำหรับคำแนะนำและตัวอย่างโค้ดที่ครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

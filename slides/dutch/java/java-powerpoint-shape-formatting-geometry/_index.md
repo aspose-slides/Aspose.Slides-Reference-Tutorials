@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-vormopmaak en -geometrie
 
 ## Invoering
@@ -82,11 +76,3 @@ Leer hoe u met Aspose.Slides voor Java effectieve gegevens over lichtinstallatie
 Leer hoe je effectieve gegevens over vormafschuiningen in PowerPoint kunt ophalen met Aspose.Slides voor Java. Verbeter je presentaties met verbluffende visuele effecten.
 ### [Vormen verbergen in PowerPoint](./hide-shapes-powerpoint/)
 Leer hoe je vormen in PowerPoint kunt verbergen met Aspose.Slides voor Java met onze gedetailleerde stapsgewijze handleiding. Perfect voor Java-ontwikkelaars van alle niveaus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

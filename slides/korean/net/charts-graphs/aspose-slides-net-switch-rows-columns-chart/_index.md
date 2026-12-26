@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 차트의 행과 열 전환
 
 ## 소개
@@ -183,11 +178,3 @@ A5: 다음을 통해 도움을 요청할 수 있습니다. [Aspose 지원 포럼
 - **구매 및 체험판 라이센스:** 사용 가능한 정보 [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [무료 체험판](https://releases.aspose.com/slides/net/).
 
 이 포괄적인 가이드는 Aspose.Slides for .NET을 사용하여 차트에서 행과 열을 효과적으로 전환하고 데이터 표현 기능을 향상시키는 데 도움이 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

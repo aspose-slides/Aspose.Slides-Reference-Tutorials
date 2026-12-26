@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie SmartArt und extrahieren Miniaturansichten mit Aspose.Slides in Java
 
 Visuell ansprechende Präsentationen sind entscheidend, egal ob Sie einen Geschäftsbericht oder eine informative Präsentation erstellen. Eine Möglichkeit, Ihre Präsentationen zu verbessern, ist die Verwendung von SmartArt-Grafiken zur effektiven Informationsvermittlung. Dieses Tutorial führt Sie durch die Erstellung einer SmartArt-Form in einer Präsentation und das Extrahieren einer Miniaturansicht aus der zugehörigen untergeordneten Notiz mit Aspose.Slides für Java.
@@ -166,11 +161,3 @@ Wir ermutigen Sie, mit diesen Funktionen zu experimentieren und herauszufinden, 
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Experimentieren Sie mit Aspose.Slides für Java und schöpfen Sie das volle Potenzial Ihrer Präsentationen aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

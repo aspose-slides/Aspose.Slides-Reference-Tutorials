@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen maken en vullen met afbeeldingen in Aspose.Slides voor .NET
 
 ## Invoering
@@ -174,11 +169,3 @@ A5: Controleer of alle bestandspaden geldig zijn, of de mappen bestaan en of u s
 - **Gratis proefperiode:** [Aan de slag](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie:** [Hier verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

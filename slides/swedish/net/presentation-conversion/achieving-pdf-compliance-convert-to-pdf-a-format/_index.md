@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PowerPoint till PDF/A med Aspose.Slides för .NET
-
 
 # Hur man uppnår PDF-kompatibilitet med Aspose.Slides för .NET
 
@@ -107,11 +100,3 @@ Ja, du kan utforska licensalternativ, inklusive tillfälliga licenser, genom att
 
 ### Var kan jag hitta support för Aspose.Slides för .NET om jag stöter på problem?
 Om du har frågor eller stöter på problem kan du söka hjälp och stöd på [Aspose.Slides-forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

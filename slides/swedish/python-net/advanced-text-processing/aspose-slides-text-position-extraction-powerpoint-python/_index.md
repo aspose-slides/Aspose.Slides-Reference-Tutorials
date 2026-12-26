@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera textpositioner från PowerPoint med hjälp av Aspose.Slides i Python
 
 ## Introduktion
@@ -162,11 +157,3 @@ Redo att dyka djupare? Testa att implementera den här lösningen med en exempel
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här handledningen är du rustad för att hantera textpositioner i PowerPoint-bilder effektivt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

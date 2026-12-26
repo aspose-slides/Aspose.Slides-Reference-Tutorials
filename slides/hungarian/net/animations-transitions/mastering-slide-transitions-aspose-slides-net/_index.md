@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaátmenetek elsajátítása PowerPointban az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -158,11 +153,3 @@ Kísérletezz különböző átmenettípusokkal, és fedezd fel az Aspose.Slides
 - **Ingyenes próbaverzió**: Teszteld az Aspose.Slides funkcióit egy [ingyenes próba](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**: Szerezzen be ideiglenes engedélyt meghosszabbított tesztelésre a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Kérjen segítséget a közösségtől a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

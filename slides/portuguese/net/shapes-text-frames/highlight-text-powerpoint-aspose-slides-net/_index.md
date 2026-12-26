@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como destacar texto no PowerPoint usando Aspose.Slides para .NET: um guia passo a passo
 
 ## Introdução
@@ -139,11 +134,3 @@ A: Percorra as formas de cada slide e aplique as `HighlightText` método conform
 - **Teste grátis**: Experimente os recursos baixando de [o site de lançamentos](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Garanta uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe de discussões sobre [Fóruns Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε Markdown σε Java Slides
-
 
 ## Εισαγωγή Μετατροπή σε Markdown σε διαφάνειες Java
 
@@ -144,11 +137,3 @@ try {
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και πόρους;
 
 Μπορείτε να ανατρέξετε στο Aspose.Slides για την τεκμηρίωση Java στη διεύθυνση [Aspose.Slides για αναφορές API Java](https://reference.aspose.com/slides/java/) για λεπτομερείς πληροφορίες και επιπλέον παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

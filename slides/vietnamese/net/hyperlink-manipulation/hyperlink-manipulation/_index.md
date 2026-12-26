@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác siêu liên kết trong Aspose.Slides
-
 
 Siêu liên kết là thành phần thiết yếu trong các bài thuyết trình, vì chúng cung cấp một cách thuận tiện để điều hướng giữa các slide hoặc truy cập các tài nguyên bên ngoài. Aspose.Slides for .NET cung cấp các tính năng mạnh mẽ để thêm và xóa siêu liên kết trong các slide thuyết trình của bạn. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn qua quy trình thao tác siêu liên kết bằng Aspose.Slides for .NET. Chúng tôi sẽ đề cập đến việc thêm siêu liên kết vào slide và xóa siêu liên kết khỏi slide. Vậy, hãy cùng tìm hiểu nhé!
 
@@ -129,11 +122,3 @@ Hoàn toàn. Aspose.Slides hỗ trợ nhiều định dạng PowerPoint, bao g�
 
 ### Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Slides?
 Nếu bạn cần giấy phép tạm thời cho Aspose.Slides, bạn có thể nhận được một giấy phép [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

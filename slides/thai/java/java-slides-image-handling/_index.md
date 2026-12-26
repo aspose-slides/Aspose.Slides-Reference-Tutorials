@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการรูปภาพ Java Slides โดยใช้ Aspose.Slides สำหรับ Java
-
 
 คุณพร้อมที่จะปรับปรุงสไลด์ Java ของคุณด้วยรูปภาพที่สวยงามหรือยัง ในบทความนี้ เราจะเจาะลึกถึงโลกของการจัดการรูปภาพโดยใช้บทช่วยสอน Aspose.Slides สำหรับ Java ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้นเส้นทางอาชีพ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณทีละขั้นตอน
 
@@ -50,11 +43,3 @@
 เรียนรู้วิธีการเพิ่มรูปภาพ SVG แบบเวกเตอร์จากแหล่งข้อมูลภายนอกลงในสไลด์ Java โดยใช้ Aspose.Slides สร้างงานนำเสนอที่สวยงามด้วยภาพคุณภาพสูง
 ### [แปลงวัตถุภาพ SVG ให้เป็นกลุ่มรูปร่างใน Java Slides](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 เรียนรู้วิธีการแปลงภาพ SVG เป็นกลุ่มรูปร่างใน Java Slides โดยใช้ Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

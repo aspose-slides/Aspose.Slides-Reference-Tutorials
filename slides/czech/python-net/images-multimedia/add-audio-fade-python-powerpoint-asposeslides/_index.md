@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vylepšení prezentací v PowerPointu: Přidání zeslabování/zeslabování zvuku pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -208,11 +203,3 @@ A5: Používejte Aspose.Slides spolu s knihovnami jako PyDub nebo moviepy pro vy
 - **Stáhnout:** [Získejte Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Nákup:** [Koupit licenci](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Začněte zde](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

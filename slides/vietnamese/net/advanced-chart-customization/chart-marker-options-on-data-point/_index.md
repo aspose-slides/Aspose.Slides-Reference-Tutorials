@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng tùy chọn đánh dấu biểu đồ trên điểm dữ liệu trong Aspose.Slides .NET
-
 
 Khi làm việc với các bài thuyết trình và trực quan hóa dữ liệu, Aspose.Slides for .NET cung cấp nhiều tính năng mạnh mẽ để tạo, tùy chỉnh và thao tác biểu đồ. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng các tùy chọn đánh dấu biểu đồ trên các điểm dữ liệu để nâng cao bài thuyết trình biểu đồ của bạn. Hướng dẫn từng bước này sẽ hướng dẫn bạn thực hiện quy trình, bắt đầu từ các điều kiện tiên quyết và nhập không gian tên, cho đến việc chia nhỏ từng ví dụ thành nhiều bước.
 
@@ -156,11 +149,3 @@ Bạn có thể khám phá thêm các hướng dẫn và tài nguyên trong [Tà
 
 ### Có phiên bản dùng thử của Aspose.Slides cho .NET không?
 Có, bạn có thể dùng thử Aspose.Slides cho .NET bằng cách tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

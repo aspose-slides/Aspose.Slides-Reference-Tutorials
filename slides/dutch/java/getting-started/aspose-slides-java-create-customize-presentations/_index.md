@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentatiecreatie en -aanpassing onder de knie krijgen met Aspose.Slides Java
 
 ## Invoering
@@ -203,11 +198,3 @@ Om optimale prestaties te garanderen, dient u rekening te houden met het volgend
 - Houd het geheugengebruik in de gaten tijdens het bewerken van de presentatie.
 
 Door deze optimalisaties toe te passen, kunt u zowel de snelheid als de efficiëntie van uw Java-gebaseerde presentatietoepassingen verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

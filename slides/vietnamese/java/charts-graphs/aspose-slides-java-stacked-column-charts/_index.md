@@ -50,11 +50,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven Dependency: Biểu đồ Cột chồng trong Java
 
 ## Giới thiệu
@@ -353,17 +348,8 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách **tạo một
 **Kiểm tra với:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo biểu đồ cột nhóm trong Java với Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Cách Đặt Định Dạng Số cho Các Điểm Dữ Liệu Biểu Đồ Sử Dụng Aspose.Slides cho Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Cách Thêm và Cấu Hình Biểu Đồ trong Bản Trình Bày Sử Dụng Aspose.Slides cho Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

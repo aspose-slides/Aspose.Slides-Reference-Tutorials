@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Dominando Aspose.Slides .NET: Recuperar y administrar datos efectivos de formato de marco de texto en PowerPoint\n\n## Introducción\n¿Está buscando automatizar la extracción y administración de las propiedades del marco de texto dentro de sus diapositivas de PowerPoint? **Aspose.Slides para .NET** facilita esta tarea. En este tutorial
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

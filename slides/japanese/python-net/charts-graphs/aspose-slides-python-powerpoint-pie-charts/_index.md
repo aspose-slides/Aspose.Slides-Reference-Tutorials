@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint の円グラフを作成する
 
 **カテゴリ：** チャートとグラフ
@@ -211,11 +206,3 @@ import aspose.pydrawing as drawing
 - 「Python 用 Aspose.Slides」
 - 「PowerPoint 円グラフ」
 - 「Python PowerPoint チャート」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

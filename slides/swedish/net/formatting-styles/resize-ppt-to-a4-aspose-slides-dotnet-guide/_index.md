@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ändra storlek på PowerPoint till A4 med Aspose.Slides för .NET: Steg-för-steg-guide
 
 ## Introduktion
@@ -183,11 +178,3 @@ den här guiden har du lärt dig hur du ändrar storlek på en PowerPoint-presen
 
 5. **Hur integrerar jag detta med andra system?**
    - Använd .NETs interoperabilitetsfunktioner eller REST API:er för att ansluta till externa tjänster.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

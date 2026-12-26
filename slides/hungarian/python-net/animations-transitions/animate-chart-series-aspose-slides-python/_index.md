@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramsorozatok animálása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Fedezze fel az Aspose.Slides további funkcióit, hogy tovább testreszabhassa p
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el prezentációinak fejlesztését még ma az Aspose.Slides Pythonhoz készült verziójával, és keltse életre adatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

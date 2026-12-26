@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonowanie kształtów w slajdach prezentacji za pomocą Aspose.Slides
-
 
 ## Wstęp
 
@@ -105,11 +98,3 @@ Sklonowane kształty zachowują swoje interakcje i hiperłącza z kształtu źr�
 ## Wniosek
 
 Odblokowanie możliwości klonowania kształtów w slajdach prezentacji za pomocą Aspose.Slides otwiera świat kreatywnych możliwości zarówno dla twórców treści, jak i deweloperów. Ten przewodnik przeprowadzi Cię przez proces, od instalacji po zaawansowaną personalizację, zapewniając narzędzia, których potrzebujesz, aby Twoje prezentacje wyróżniały się. Dzięki Aspose.Slides możesz usprawnić swój przepływ pracy i bez wysiłku urzeczywistnić swoje wizje prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vymazat specifická data datových bodů řady grafů v Javě Slides
-
 
 ## Úvod do mazání datových bodů specifických sérií grafů v Javě (prezentace)
 
@@ -129,11 +122,3 @@ Chcete-li do grafové série přidat nové datové body, můžete použít `addD
 ### Kde najdu více informací o Aspose.Slides pro Javu?
 
 Podrobnou dokumentaci a příklady naleznete v [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

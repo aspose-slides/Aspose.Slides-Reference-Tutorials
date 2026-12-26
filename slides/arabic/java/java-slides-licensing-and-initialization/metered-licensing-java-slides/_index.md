@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الترخيص المقنن في شرائح Java
-
 
 ## مقدمة إلى الترخيص المقنن في Aspose.Slides لـ Java
 
@@ -115,12 +108,3 @@ catch (Exception ex)
 ### هل أحتاج إلى اتصال بالإنترنت للحصول على ترخيص مقنن؟
 
 نعم، يلزم الاتصال بالإنترنت لتعيين وتأكيد ترخيص القياس.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

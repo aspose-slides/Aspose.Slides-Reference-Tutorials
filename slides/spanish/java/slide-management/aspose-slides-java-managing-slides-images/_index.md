@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Java: Una guía completa para gestionar diapositivas e imágenes eficazmente
 
 ## Introducción
@@ -187,11 +182,3 @@ Ahora cuenta con una base sólida para gestionar diapositivas e imágenes con As
    - Sí, puede abrir, editar y guardar archivos PPTX existentes usando Aspose.Slides.
 3. **¿Cómo manejo archivos de imágenes grandes?**
    - Optimice sus imágenes redimensionándolas para mejorar el rendimiento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

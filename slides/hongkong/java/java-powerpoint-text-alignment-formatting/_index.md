@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 文字對齊和格式化
 
 ## 介紹
@@ -53,11 +47,3 @@
 了解如何使用 Aspose.Slides 從 Java PowerPoint 簡報中的 SmartArt 節點中擷取文字。為開發人員提供簡單、循序漸進的指南。
 ### [在 Java PowerPoint 中使用正規表示式來反白顯示文本](./highlight-text-using-regex-java-powerpoint/)
 了解如何使用 Aspose.Slides for Java 的正規表示式模式在 PowerPoint 中反白顯示文字。動態地增強您的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

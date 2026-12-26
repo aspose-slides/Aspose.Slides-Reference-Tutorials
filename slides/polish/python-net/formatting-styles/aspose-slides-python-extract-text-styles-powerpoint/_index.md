@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnianie stylów tekstu z programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -159,11 +154,3 @@ Więcej szczegółowych informacji i dodatkowe zasoby:
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i maksymalnie wykorzystać potencjał Aspose.Slides dla języka Python w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

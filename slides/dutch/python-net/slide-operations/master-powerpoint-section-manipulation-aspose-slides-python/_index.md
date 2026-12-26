@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt PowerPoint-sectiebeheer met Aspose.Slides in Python
 
 Ontdek hoe je moeiteloos secties in PowerPoint-presentaties kunt beheren met Aspose.Slides voor Python. Deze gedetailleerde handleiding behandelt het laden, herschikken, verwijderen, toevoegen, hernoemen van secties en het effectief opslaan van je presentatie.
@@ -156,11 +151,3 @@ A5: Zorg ervoor dat de sectie-indices correct worden vermeld. Debug door tussens
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze handleiding bent u goed toegerust om PowerPoint-secties te verwerken met Aspose.Slides in Python. Probeer deze oplossingen vandaag nog in uw projecten te implementeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

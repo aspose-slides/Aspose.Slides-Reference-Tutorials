@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo bản trình bày PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ Các bước tiếp theo bao gồm thử nghiệm với các mẫu và tập d�
    - Một thư viện cho phép các nhà phát triển làm việc với các bài thuyết trình PowerPoint theo chương trình mà không cần cài đặt Microsoft Office.
 2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
    - Thăm nom [mua aspose.com](https://purchase.aspose.com/buy) để biết thêm thông tin về việc mua hoặc yêu cầu giấy phép dùng thử.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kreisdiagramme in Java mit Aspose.Slides meistern
 
 ## Einführung
@@ -181,11 +176,3 @@ Sie beherrschen nun die Erstellung und Anpassung von Kreisdiagrammen mit Aspose.
 - **Kaufen**: Erwerben Sie eine Lizenz über [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz für eine erweiterte Nutzung an.
 - **Unterstützung**: Suchen Sie Hilfe in den Aspose-Foren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

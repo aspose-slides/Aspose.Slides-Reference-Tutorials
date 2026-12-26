@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určení fontů použitých v prezentaci s Javou
 
 ## Zavedení
@@ -79,11 +73,3 @@ Ano, písma můžete zadat na různých úrovních, včetně úrovně snímku, t
 Aspose.Slides nestanovuje striktní omezení počtu vlastních písem; je však třeba zvážit dopady na výkon.
 ### Mohu dynamicky načítat fonty za běhu, aniž bych je musel vkládat do aplikace?
 Ano, fonty můžete načíst z externích zdrojů nebo paměti, jak je ukázáno v tomto tutoriálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master-Textausrichtung in PowerPoint-Tabellen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -178,11 +173,3 @@ Sind Sie bereit, dies in Ihren Projekten umzusetzen? Tauchen Sie ein in die folg
 - **Support-Forum**: [Aspose Community Hilfe](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie auf dem besten Weg, die Textausrichtung in PowerPoint-Tabellen mit Aspose.Slides für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

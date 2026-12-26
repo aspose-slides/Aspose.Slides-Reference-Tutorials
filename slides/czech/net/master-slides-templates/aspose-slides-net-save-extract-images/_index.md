@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy prezentací s Aspose.Slides pro .NET: Ukládání a extrahování obrázků ze souborů PowerPointu
 
 ## Zavedení
@@ -168,11 +163,3 @@ Jste připraveni uvést své nově nabyté znalosti do praxe? Začněte experime
 - **Podpora**Pro další pomoc se obraťte na [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na svou cestu s Aspose.Slides ještě dnes a zrevolucionizujte způsob, jakým spravujete prezentace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

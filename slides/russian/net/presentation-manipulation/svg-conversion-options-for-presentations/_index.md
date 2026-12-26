@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры преобразования SVG для презентаций
-
 
 В цифровую эпоху визуальные эффекты играют решающую роль в эффективной передаче информации. При работе с презентациями в .NET возможность конвертировать элементы презентации в масштабируемую векторную графику (SVG) является ценной функцией. Aspose.Slides для .NET предлагает мощное решение для конвертации SVG, обеспечивая гибкость и контроль над процессом рендеринга. В этом пошаговом руководстве мы рассмотрим, как использовать Aspose.Slides для .NET для конвертации фигур презентации в SVG, включая основные фрагменты кода.
 
@@ -89,12 +82,3 @@ using (FileStream stream = new FileStream(outPath + "YourFileName.svg", FileMode
 Дополнительные ресурсы, документацию и поддержку можно найти на сайте [Справочник API Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 Теперь, когда у вас есть четкое понимание преобразования SVG с помощью Aspose.Slides для .NET, вы можете улучшить свои презентации с помощью высококачественной масштабируемой графики. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

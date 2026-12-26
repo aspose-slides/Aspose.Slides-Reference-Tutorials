@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-helyettesítés elsajátítása Aspose.Slides Java-ban: lépésről lépésre útmutató
 
 Nehezen tudod biztosítani, hogy a prezentációid a megfelelő betűtípusokat jelenítsd meg, különösen, ha sokféle karakterkészlettel dolgozol? Az Aspose.Slides for Java segítségével egyéni betűtípus-tartalék szabályokat valósíthatsz meg, amelyek az adott Unicode tartományokhoz igazodnak, biztosítva a zökkenőmentes szövegmegjelenítést. Ebben az átfogó útmutatóban bemutatjuk, hogyan állíthatod be és használhatod ezeket a hatékony funkciókat az Aspose.Slides for Java programban.
@@ -170,11 +165,3 @@ V: Igen, szkripteléssel vagy programozottan is alkalmazhatsz szabályokat az As
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/).
 - **Vásárlás és próba**Tudja meg, hogyan szerezhet be licencet vagy próbaverziót a következő címen: [purchase.aspose.com/buy](https://purchase.aspose.com/buy) és [ideiglenes licenc link](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösségi beszélgetésekhez a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

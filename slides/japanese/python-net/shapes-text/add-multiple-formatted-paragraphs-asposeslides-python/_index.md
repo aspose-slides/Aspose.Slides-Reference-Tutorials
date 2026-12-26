@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint に複数の段落を追加して書式設定する方法
 
 プログラムでテキストを追加・書式設定することで、ダイナミックで視覚的に魅力的なPowerPointプレゼンテーションの作成を大幅に効率化できます。このチュートリアルでは、Aspose.Slides for Pythonを使用して、スライドに複数の段落とカスタム書式を追加し、プレゼンテーションの作成やアプリケーションとの統合を効率化する方法を説明します。
@@ -177,11 +172,3 @@ A5: パフォーマンスを最適化するために、不要になったオブ�
 ## リソース
 - **ドキュメント**： [Aspose.Slides ドキュメント](https://docs.aspose.com/slides/python/)
 - **GitHubの例**Aspose の GitHub リポジトリでコード例を調べます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

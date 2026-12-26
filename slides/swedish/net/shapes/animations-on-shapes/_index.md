@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa animerade texteffekter i PowerPoint med Aspose.Slides
 
 Aspose.Slides för .NET erbjuder kraftfulla funktioner för att skapa animerade texteffekter i PowerPoint-presentationer programmatiskt. Det här exemplet visar hur man skapar en textruta med animeringseffekter, inklusive en anpassad rörelsebana som utlöses av ett knappklick. Koden skapar en presentation med en rektangelform som innehåller text, tillämpar en PathFootball-animation och lägger till en anpassad användardefinierad rörelsebana som kan utlösas interaktivt.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides för .NET med någon av följande metoder:
@@ -53,11 +42,3 @@ Aspose.Slides för .NET erbjuder kraftfulla funktioner för att skapa animerade 
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

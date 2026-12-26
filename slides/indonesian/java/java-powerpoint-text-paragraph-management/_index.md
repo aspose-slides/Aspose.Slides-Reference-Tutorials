@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Teks dan Paragraf PowerPoint Java
 
 ## Perkenalan
@@ -63,11 +57,3 @@ Pelajari cara menambahkan poin paragraf di slide PowerPoint menggunakan Aspose.S
 Pelajari cara mengatur indentasi paragraf dalam slide PowerPoint secara terprogram menggunakan Aspose.Slides untuk Java. Sempurnakan format presentasi Anda dengan mudah.
 ### [Menyelaraskan Paragraf di PowerPoint menggunakan Java](./align-paragraphs-powerpoint-java/)
 Pelajari cara menyelaraskan paragraf dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah kami untuk pemformatan yang tepat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

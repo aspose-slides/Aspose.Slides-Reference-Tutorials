@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beräkna vinklar för kopplingslinjer i PowerPoint med hjälp av Aspose.Slides för Python
 ## Introduktion
 Har du någonsin mött utmaningen att bestämma exakta vinklar på kopplingslinjer i en PowerPoint-presentation? Oavsett om du automatiserar bilddesign eller skapar dynamiska presentationer kan det vara skrämmande att beräkna dessa vinklar korrekt utan rätt verktyg. **Aspose.Slides för Python**—ett robust bibliotek som förenklar processen med lätthet.
@@ -155,11 +150,3 @@ Genom att följa den här handledningen har du lärt dig hur du effektivt beräk
    - Den här handledningen fokuserar på linjer och kopplingar; andra former kan kräva andra tillvägagångssätt.
 4. **Hur integrerar jag detta med andra system?**
    - Använd Python-bibliotek som `requests` eller `smtplib` att dela beräknade data med externa applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

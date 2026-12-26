@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Bingkai Teks di PowerPoint dengan Aspose.Slides .NET
 
 ## Membuat dan Mengonfigurasi Bingkai Teks di PowerPoint Menggunakan Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Ikuti praktik terbaik seperti membuang objek yang tidak digunakan dan mengopt
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk membuat presentasi PowerPoint yang canggih dan otomatis dengan Aspose.Slides untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammerstellung in PowerPoint mit Aspose.Slides für Python meistern
 
 ## Einführung
@@ -32,7 +27,6 @@ Bevor wir beginnen, stellen Sie sicher, dass Sie über Folgendes verfügen:
 ### Erforderliche Bibliotheken
 - **Aspose.Slides für Python**: Sie benötigen Version 22.10 oder höher, um diesem Tutorial folgen zu können.
   
-
 ### Anforderungen für die Umgebungseinrichtung
 - Eine Python-Entwicklungsumgebung (Version 3.7+ empfohlen).
 - Grundlegende Kenntnisse der Python-Programmierung.
@@ -112,11 +106,3 @@ Nachdem Sie Änderungen an Ihrem Diagramm vorgenommen haben, speichern Sie Ihre 
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

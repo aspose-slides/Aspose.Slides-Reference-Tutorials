@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen File dan Manipulasi Bentuk di Java dengan Aspose.Slides
 
 ## Perkenalan
@@ -212,11 +207,3 @@ Menggunakan `File.exists()` untuk memeriksa apakah suatu direktori ada, maka gun
 
 **Q3: Apa yang terjadi jika saya lupa membuang objek Presentasi di Aspose.Slides?**
 Lupa membuang dapat mengakibatkan kebocoran memori dan penggunaan sumber daya yang tidak efisien, sehingga memengaruhi kinerja aplikasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

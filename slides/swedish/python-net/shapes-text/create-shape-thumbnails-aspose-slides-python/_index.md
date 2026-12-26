@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa miniatyrbilder av former med Aspose.Slides för Python
 
 ## Hur man skapar en miniatyrbild av en form med Aspose.Slides för Python
@@ -163,11 +158,3 @@ Redo att skapa dina egna miniatyrbilder av former? Testa att implementera den h�
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för Python idag och lås upp nya effektivitetsmöjligheter i hanteringen av PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

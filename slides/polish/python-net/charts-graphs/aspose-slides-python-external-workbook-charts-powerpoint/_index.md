@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć Aspose.Slides Python: Tworzenie zewnętrznych wykresów skoroszytów w programie PowerPoint
 
 ## Wstęp
@@ -186,11 +181,3 @@ Gotowy, aby samemu wypróbować to rozwiązanie? Zanurz się w kodzie i zacznij 
 
 5. **Jak uzyskać tymczasową licencję zapewniającą dostęp do pełnego zakresu funkcji?**
    - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) o jego wydanie, co zapewni dodatkowy czas na ocenę możliwości produktu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

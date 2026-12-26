@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie zusammengesetzte Formen in .NET mit Aspose.Slides
 ## Einführung
 Die Gestaltung komplexer Präsentationen erfordert oft die Kombination mehrerer geometrischer Formen zu einem stimmigen Design. Mit Aspose.Slides für .NET wird die Erstellung zusammengesetzter, individueller Formen zum Kinderspiel. Diese funktionsreiche Bibliothek ermöglicht das nahtlose Zusammenführen verschiedener Geometriepfade – ideal für die Gestaltung ansprechender Folien für geschäftliche oder akademische Präsentationen.
@@ -131,11 +126,3 @@ Weitere Informationen finden Sie unter:
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/slides/11)
 
 Viel Spaß beim Programmieren und mögen Ihre Präsentationen so dynamisch und spannend sein wie Ihre Ideen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

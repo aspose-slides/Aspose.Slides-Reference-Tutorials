@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mätad licensiering i Java Slides
-
 
 ## Introduktion till mätad licensiering i Aspose.Slides för Java
 
@@ -115,12 +108,3 @@ Om du överskrider din uppmätta gräns kan du behöva uppgradera din licens ell
 ### Behöver jag en internetanslutning för mätad licens?
 
 Ja, en internetanslutning krävs för att ställa in och validera licenser med mätning.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

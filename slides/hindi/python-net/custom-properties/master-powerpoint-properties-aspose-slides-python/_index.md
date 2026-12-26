@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ पावरपॉइंट गुणधर्मों में महारत हासिल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -186,11 +181,3 @@ PowerPoint गुणों के प्रबंधन के लिए कु�
    - उपयोग `pip install aspose.slides` इसे अपने प्रोजेक्ट में जोड़ने के लिए.
 3. **क्या मैं लाइसेंस खरीदे बिना Aspose.Slides का उपयोग कर सकता हूँ?**
    - हां, आप निःशुल्क परीक्षण के साथ शुरुआत कर सकते हैं या पूर्ण पहुंच के लिए अस्थायी लाइसेंस प्राप्त कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

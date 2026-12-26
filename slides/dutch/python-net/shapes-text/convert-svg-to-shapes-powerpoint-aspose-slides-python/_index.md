@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG-afbeeldingen naar vormen converteren in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -188,11 +183,3 @@ A5: Beperk het geheugengebruik door dia's selectief te verwerken en de garbage c
 - **Gratis proefperiode**: Begin met een gratis proefperiode via [Gratis proefpagina](https://releases.aspose.com/slides/python-net/).
 - **Tijdelijke licentie**: Vraag meer tijd aan via de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan discussies en krijg hulp op [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

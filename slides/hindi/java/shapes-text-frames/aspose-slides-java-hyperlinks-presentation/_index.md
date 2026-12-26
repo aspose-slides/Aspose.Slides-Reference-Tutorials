@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides में महारत हासिल करना: प्रस्तुतियों में हाइपरलिंक जोड़ना
 
 PowerPoint प्रस्तुतियों में हाइपरलिंक बनाने और उन्हें प्रारूपित करने के लिए Aspose.Slides for Java की शक्ति का लाभ उठाने के बारे में आपके व्यापक गाइड में आपका स्वागत है। चाहे आप एक अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों, यह ट्यूटोरियल आपको अपनी स्लाइड्स को प्रोग्रामेटिक रूप से बेहतर बनाने के लिए आवश्यक सभी चीज़ों से लैस करेगा।
@@ -210,11 +205,3 @@ Aspose.Slides for Java का उपयोग विभिन्न परिद
 
 **प्रश्न: मैं Java के लिए Aspose.Slides के उपयोग के अधिक उदाहरण कहां पा सकता हूं?**
 उत्तर: आधिकारिक वेबसाइट पर जाएँ [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) व्यापक गाइड और कोड नमूनों के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

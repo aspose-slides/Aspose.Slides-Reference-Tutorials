@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafiekgegevens laden en weergeven met Aspose.Slides .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -149,11 +144,3 @@ In deze tutorial heb je geleerd hoe je grafiekgegevenspunten kunt laden en weerg
 - **Ondersteuningsforum**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze stappen en bronnen te implementeren, bent u goed op weg om het werken met grafieken in PowerPoint-presentaties met Aspose.Slides voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

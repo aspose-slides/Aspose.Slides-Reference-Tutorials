@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PowerPoint 保存为文件
 
 ## 介绍
@@ -72,11 +66,3 @@ Aspose.Slides for Java 支持各种 PowerPoint 格式，包括 PPT、PPTX、PPS 
 是的，您可以使用 Aspose.Slides for Java 提供的丰富功能动态地向幻灯片添加动画、过渡和其他视觉效果。
 ### 如果我遇到 Aspose.Slides for Java 的任何问题，我可以在哪里获得帮助或支持？
 如果您在使用 Aspose.Slides for Java 时有任何问题或遇到问题，您可以向社区论坛寻求帮助 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

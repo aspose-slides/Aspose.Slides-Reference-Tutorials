@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Shape Cloning trong PowerPoint sử dụng Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Xin chúc mừng! Bạn đã học cách sao chép hình dạng giữa các slid
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã được trang bị kiến thức này, hãy bắt đầu sao chép các hình dạng trong bài thuyết trình PowerPoint của mình như một chuyên gia!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

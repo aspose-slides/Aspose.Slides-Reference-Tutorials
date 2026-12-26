@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट रूपांतरण में महारत हासिल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -205,11 +200,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह मार्गदर्शिका आपको Aspose.Slides for Python के साथ प्रस्तुति रूपांतरण और निर्यात में निपुणता प्राप्त करने में मदद करेगी।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

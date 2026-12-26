@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके किसी विशिष्ट स्लाइड से नोट्स कैसे निकालें
 
 ## परिचय
@@ -138,11 +133,3 @@ Aspose.Slides को और अधिक एक्सप्लोर करन�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही .NET के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और पावरपॉइंट प्रस्तुतियों को प्रबंधित करने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

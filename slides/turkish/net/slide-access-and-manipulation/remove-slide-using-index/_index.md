@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sıralı İndeks ile Slaydı Sil
-
 
 ## Sıralı İndeksle Slaydı Silme Girişi
 
@@ -94,11 +87,3 @@ Kesinlikle, slayt içeriği, notlar veya belirli özellikler gibi koşullara ba�
 ### Aspose.Slides for .NET hakkında daha fazla bilgiyi nasıl edinebilirim?
 
 Aspose.Slides for .NET için ayrıntılı belgeleri ve API referansını şu adreste inceleyebilirsiniz: [dokümantasyon sayfası](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

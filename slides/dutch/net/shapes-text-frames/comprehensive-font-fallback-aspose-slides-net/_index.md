@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van lettertype-fallback in Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -175,11 +170,3 @@ Voor verdere verkenning:
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze handleiding je helpt om effectief om te gaan met lettertype-fallbacks in je .NET-applicaties met Aspose.Slides. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

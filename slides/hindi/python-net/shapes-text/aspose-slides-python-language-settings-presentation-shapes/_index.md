@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python का उपयोग करके PowerPoint आकृतियों में भाषा सेट करें
 ## परिचय
 क्या आप PowerPoint आकृतियों में टेक्स्ट के लिए मैन्युअल रूप से भाषा सेटिंग समायोजित करने से थक गए हैं? चाहे आप अंतर्राष्ट्रीय प्रस्तुतियों पर काम कर रहे हों या विभिन्न भाषाओं में लगातार वर्तनी जाँच की आवश्यकता हो, इस प्रक्रिया को स्वचालित करने से समय की बचत हो सकती है और सटीकता बढ़ सकती है। यह व्यापक मार्गदर्शिका आपको बताएगी कि Aspose.Slides Python का उपयोग करके प्रस्तुति भाषा और आकार टेक्स्ट कैसे सेट करें, एक शक्तिशाली लाइब्रेरी जो PowerPoint फ़ाइलों को प्रोग्रामेटिक रूप से प्रबंधित करना सरल बनाती है।
@@ -137,11 +132,3 @@ A5: पर जाएँ [Aspose दस्तावेज़ीकरण](https:/
 - **खरीदें और निःशुल्क परीक्षण करें:** पूर्ण पहुँच के लिए सदस्यता पर विचार करें या निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **अस्थायी लाइसेंस:** के माध्यम से एक अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

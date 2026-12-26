@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で魅力的なスケッチ図形を作成する
 
 ## 導入
@@ -82,11 +76,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 Aspose.Slides for .NETを購入するには、 [購入ページ](https://purchase。aspose.com/buy).
 ### 5. 一時ライセンスを提供していますか?
 はい、一時ライセンスは利用可能です [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

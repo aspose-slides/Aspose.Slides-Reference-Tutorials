@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка цветов диаграммы Sunburst в .NET с помощью Aspose.Slides
 
 ## Введение
@@ -183,11 +178,3 @@ A: Да, Aspose.Slides является кроссплатформенным и 
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя Aspose.Slides для .NET, вы можете раскрыть новые возможности в представлении и визуализации данных. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

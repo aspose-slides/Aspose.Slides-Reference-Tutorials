@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klonen op opgegeven positie in PowerPoint
 
 ## Invoering
@@ -88,11 +82,3 @@ U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-website](https://purc
 Aspose.Slides biedt robuuste functies, uitgebreide documentatie en uitstekende ondersteuning. Hierdoor is het een uitstekende keuze voor PowerPoint-manipulaties.
 ### Waar kan ik meer tutorials over Aspose.Slides vinden?
 Bekijk de [documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide tutorials en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में SVG छवियों को आकृतियों में कैसे परिवर्तित करें
 
 ## परिचय
@@ -188,11 +183,3 @@ A5: स्लाइडों को चुनिंदा रूप से स�
 - **मुफ्त परीक्षण**: के माध्यम से एक नि: शुल्क परीक्षण के साथ शुरू करें [निःशुल्क परीक्षण पृष्ठ](https://releases.aspose.com/slides/python-net/).
 - **अस्थायी लाइसेंस**: के माध्यम से अधिक समय के लिए आवेदन करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों और सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geclusterde kolomdiagrammen maken met Aspose.Slides voor .NET
 
 Aspose.Slides voor .NET biedt krachtige mogelijkheden voor het programmatisch maken en bewerken van PowerPoint-presentaties. Dit voorbeeld laat zien hoe u een geclusterde kolomgrafiek maakt met aangepaste categorieën en gegevensreeksen.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/multi-category-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie
 
@@ -40,11 +28,3 @@ Of voeg de volgende referentie toe aan uw projectbestand:
 
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

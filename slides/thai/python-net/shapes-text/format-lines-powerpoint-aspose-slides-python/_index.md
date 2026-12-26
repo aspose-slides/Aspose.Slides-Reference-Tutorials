@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดรูปแบบบรรทัดใน PowerPoint ด้วย Aspose.Slides สำหรับ Python: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -209,11 +204,3 @@ class PresentationDemo:
 - **ซื้อใบอนุญาต**:หากต้องการคุณสมบัติครบถ้วน โปรดพิจารณาซื้อใบอนุญาตผ่าน [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:ประเมินด้วยใบอนุญาตชั่วคราวได้ที่ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าถึงความช่วยเหลือและการสนับสนุนจากชุมชนผ่านทาง [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

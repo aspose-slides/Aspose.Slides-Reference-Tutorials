@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knooppunten toevoegen aan SmartArt in Java PowerPoint
 
 ## Invoering
@@ -79,11 +73,3 @@ Jazeker, u kunt door dia's itereren en indien nodig SmartArt-knooppunten toevoeg
 Ja, Aspose.Slides voor Java biedt een uitgebreide reeks functies voor het bewerken van PowerPoint, waaronder het maken van dia's, animatie en vormbeheer.
 ### Waar kan ik hulp of ondersteuning krijgen voor Aspose.Slides voor Java?
 kunt de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor community-ondersteuning of raadpleeg de documentatie voor gedetailleerde begeleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

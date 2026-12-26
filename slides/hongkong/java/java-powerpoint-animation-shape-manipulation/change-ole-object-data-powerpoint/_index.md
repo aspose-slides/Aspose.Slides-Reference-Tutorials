@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中更改 OLE 物件數據
 
 ## 介紹
@@ -108,11 +102,3 @@ OLE（物件連結和嵌入）物件允許將其他應用程式（如 Excel 電�
 是的，你可以得到 [免費試用](https://releases.aspose.com/) 測試 Aspose.Slides 的功能。
 ### 在哪裡可以找到 Aspose.Slides 的文檔？
 您可以找到有關 [Aspose.Slides 文件頁面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

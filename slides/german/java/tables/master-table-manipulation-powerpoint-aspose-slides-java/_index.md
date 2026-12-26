@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabellenmanipulation in PowerPoint mit Aspose.Slides für Java meistern
 
 ## Einführung
@@ -249,11 +244,3 @@ Die Beherrschung der Tabellenbearbeitung in PowerPoint kann für folgende Zwecke
 - **Präsentationen zur Datenanalyse**: Komplexe Datensätze effizient anzeigen.
 
 Durch die Automatisierung dieser Aufgaben sparen Sie Zeit und gewährleisten die Konsistenz Ihrer Präsentationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

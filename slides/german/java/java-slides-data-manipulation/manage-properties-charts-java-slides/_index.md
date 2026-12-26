@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten von Eigenschaftsdiagrammen in Java-Folien
-
 
 ## Einführung in die Verwaltung von Eigenschaften und Diagrammen in Java-Folien mit Aspose.Slides
 
@@ -206,11 +199,3 @@ Um einen anderen Drehwinkel für die X- und Y-Achse einzustellen, verwenden Sie 
 ### Welche anderen 3D-Eigenschaften kann ich anpassen?
 
 Sie können andere 3D-Eigenschaften des Diagramms, wie Tiefe, Perspektive und Beleuchtung, erkunden, indem Sie die Aspose.Slides-Dokumentation zu Rate ziehen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 從 PowerPoint 中的文字中擷取矩形座標
 
 ## 介紹
@@ -179,11 +174,3 @@ def get_paragraph_coordinates(shape):
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/slides/python-net/).
 - **購買和免費試用**：透過以下方式取得更多資源 [Aspose 購買](https://purchase.aspose.com/buy) 或開始免費試用 [Aspose 下載](https://releases。aspose.com/slides/python-net/).
 - **支援**：加入社區以獲得支持 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

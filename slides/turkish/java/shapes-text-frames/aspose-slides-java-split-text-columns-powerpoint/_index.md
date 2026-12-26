@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Metni Sütunlara Verimli Şekilde Bölme
 
 ## giriiş
@@ -194,11 +189,3 @@ Aspose.Slides'ın diğer özelliklerini keşfetmeyi veya bu çözümü daha büy
 - **Destek Forumu:** [Tartışmaya Katılın](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java ile denemeler yapmaktan ve daha fazlasını keşfetmekten çekinmeyin; sunumlarınızı hiç mümkün olduğunu düşünmediğiniz şekillerde geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

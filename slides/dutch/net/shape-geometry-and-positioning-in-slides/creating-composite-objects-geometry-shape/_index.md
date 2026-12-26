@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samengestelde geometrische vormen beheersen in presentaties
 
 ## Invoering
@@ -92,11 +86,3 @@ Ja, u kunt Aspose.Slides voor .NET proberen met de [gratis proefperiode](https:/
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor steun en hulp van de gemeenschap.
 ### V: Kan ik een tijdelijke licentie kopen?
 Ja, u kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

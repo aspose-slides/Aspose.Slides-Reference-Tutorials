@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona bild i samma presentation
 
 ## Introduktion
@@ -75,11 +69,3 @@ Ja, du kan få tillgång till en gratis provperiod av Aspose.Slides för Java ge
 Dokumentationen för Aspose.Slides för Java finns tillgänglig på [Asposes webbplats](https://reference.aspose.com/slides/java/).
 ### Hur kan jag köpa Aspose.Slides för Java?
 Du kan köpa Aspose.Slides för Java genom att besöka [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

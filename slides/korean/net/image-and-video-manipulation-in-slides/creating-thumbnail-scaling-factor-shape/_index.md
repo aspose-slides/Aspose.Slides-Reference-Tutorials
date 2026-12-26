@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 모양에 대한 크기 조정 요소를 사용하여 썸네일 만들기
 
 ## 소개
@@ -63,11 +57,3 @@ Aspose.Slides에 대한 임시 라이센스를 얻으려면 다음을 방문하�
 질문이나 도움이 필요하시면 Aspose.Slides 지원 포럼을 방문해 주세요. [여기](https://forum.aspose.com/c/slides/11).
 ### 질문 5: Aspose.Slides for .NET을 구매할 수 있나요?
 물론입니다! Aspose.Slides for .NET을 구매하시려면 구매 페이지를 방문하세요. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

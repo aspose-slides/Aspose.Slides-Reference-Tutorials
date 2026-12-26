@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi una linea a forma di freccia alla diapositiva
 
 ## Introduzione
@@ -82,11 +76,3 @@ Aspose.Slides supporta vari formati PowerPoint, garantendo la compatibilità tra
 Sì, puoi aggiungere del testo alla riga creando un TextFrame e impostandone le proprietà di conseguenza.
 ### Dove posso trovare ulteriori risorse e supporto per Aspose.Slides?
 Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per supporto ed esplorare il [documentazione](https://reference.aspose.com/slides/java/) per informazioni dettagliate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

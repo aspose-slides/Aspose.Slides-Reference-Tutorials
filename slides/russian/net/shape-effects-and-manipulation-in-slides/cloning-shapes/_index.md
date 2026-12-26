@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонирование фигур в слайдах презентации с помощью Aspose.Slides
-
 
 ## Введение
 
@@ -105,11 +98,3 @@ presentation.Save("output.pptx", SaveFormat.Pptx);
 ## Заключение
 
 Раскрытие возможностей клонирования фигур в слайдах презентаций с помощью Aspose.Slides открывает мир творческих возможностей для создателей контента и разработчиков. Это руководство провело вас через весь процесс, от установки до расширенной настройки, предоставив вам инструменты, необходимые для того, чтобы сделать ваши презентации выдающимися. С помощью Aspose.Slides вы можете оптимизировать свой рабочий процесс и без усилий воплотить в жизнь свои видения презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

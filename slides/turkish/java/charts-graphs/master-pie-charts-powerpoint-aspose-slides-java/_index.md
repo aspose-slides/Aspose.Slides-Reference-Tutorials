@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PowerPoint'te Pasta Grafikleri Oluşturun ve Özelleştirin
 
 ## giriiş
@@ -189,11 +184,3 @@ C3: Büyük veri kümelerini verimli bir şekilde yönetmek için veri işlemeyi
 
 **S4: Pasta grafiklerini başka formatlara aktarmak mümkün müdür?**
 C4: Evet, Aspose.Slides daha geniş uyumluluk için grafiklerin çeşitli görüntü ve belge formatlarına aktarılmasını destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

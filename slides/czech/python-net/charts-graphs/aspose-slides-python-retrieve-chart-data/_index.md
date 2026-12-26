@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahování dat grafu z PowerPointu pomocí Aspose.Slides a Pythonu
 
 ## Zavedení
@@ -184,11 +179,3 @@ data += "Aktualizovány časté dotazy."
 Tato komplexní příručka by vám měla pomoci využít sílu Aspose.Slides pro Python k efektivní správě a extrakci dat z grafů. Přejeme vám příjemné programování!
 
 data += "Optimalizováno pro obsah."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

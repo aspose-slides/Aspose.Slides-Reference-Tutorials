@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET을 사용하여 Notes의 머리글 및 바닥글 관리
-
 
 오늘날의 디지털 시대에는 매력적이고 유익한 프레젠테이션을 만드는 것이 매우 중요합니다. 이러한 과정에서 추가적인 맥락과 정보를 제공하기 위해 노트 슬라이드에 머리글과 바닥글을 포함해야 하는 경우가 많습니다. Aspose.Slides for .NET은 노트 슬라이드의 머리글과 바닥글 설정을 손쉽게 관리할 수 있는 강력한 도구입니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 이를 구현하는 방법을 살펴보겠습니다.
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### Aspose.Slides for .NET 사용자에게 기술 지원을 제공할 수 있나요?
 예, Aspose 커뮤니티와 전문가로부터 지원과 도움을 받을 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

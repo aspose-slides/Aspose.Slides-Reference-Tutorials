@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь эффективные значения таблицы с помощью Aspose.Slides .NET: полное руководство для разработчиков
 
 Узнайте основы использования Aspose.Slides .NET для извлечения и обработки табличных значений в презентациях PowerPoint, что позволит вам улучшить свои навыки управления презентациями.
@@ -182,11 +177,3 @@ A5: Эффективное управление памятью и использ
 - **Документация:** [Справочник Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
 - **Скачать:** [Выпускает Aspose.Slides для .NET](https://releases.aspose.com/slides/net/)
 - **Покупка:** [Купить Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

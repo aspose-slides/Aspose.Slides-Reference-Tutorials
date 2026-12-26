@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć przycięte obszary z ramek obrazu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Masz problemy z niechcianymi przyciętymi sekcjami w obrazach programu PowerPoint? Ten samouczek przeprowadzi Cię przez usuwanie tych obszarów za pomocą biblioteki Aspose.Slides dla języka Python. Postępując zgodnie z tym procesem krok po kroku, zwiększysz swoje możliwości skutecznego manipulowania obrazami w slajdach programu PowerPoint.
@@ -111,11 +106,3 @@ A5: Użyj narzędzi do debugowania Pythona i zapoznaj się z dokumentacją Aspos
 - [Bezpłatna licencja próbna](https://releases.aspose.com/slides/python-net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

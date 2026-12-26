@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k SmartArt v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -92,11 +86,3 @@ Můžete požádat o [dočasná licence](https://purchase.aspose.com/temporary-l
 Aspose.Slides podporuje všechny typy rozvržení SmartArt dostupné v PowerPointu, včetně organizačních diagramů, seznamů, cyklů a dalších.
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 Pro podporu navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11), kde můžete klást otázky a získat pomoc od komunity a vývojářů Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

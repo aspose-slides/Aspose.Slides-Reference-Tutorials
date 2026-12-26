@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 숨겨진 슬라이드를 포함한 프레젠테이션을 PDF로 변환
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -103,11 +96,3 @@ PDF 변환에 숨겨진 슬라이드를 포함하려면 다음을 설정할 수 
 ### .NET용 Aspose.Slides에 대한 설명서가 있나요?
 
 예, Aspose.Slides for .NET에 대한 설명서와 사용 예제를 다음에서 찾을 수 있습니다. [여기](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

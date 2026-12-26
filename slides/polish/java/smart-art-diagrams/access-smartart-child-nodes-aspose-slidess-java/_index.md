@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do węzłów podrzędnych SmartArt za pomocą Aspose.Slides dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -176,11 +171,3 @@ A5: Tak, obsługuje szeroką gamę formatów programu PowerPoint z różnych wer
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla Java Reference](https://reference.aspose.com/slides/java/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

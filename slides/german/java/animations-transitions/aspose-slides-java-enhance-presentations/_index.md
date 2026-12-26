@@ -70,10 +70,6 @@ url: /de/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Rahmen um Text zeichnet und Tabellen in PowerPoint mit Aspose.Slides für Java erstellt
 
 ## Einleitung
@@ -309,17 +305,8 @@ A: Die API streamt Daten und gibt Ressourcen frei, wenn `pres.dispose()` aufgeru
 **Getestet mit:** Aspose.Slides for Java 25.4 (jdk16)  
 **Autor:** Aspose  
 
-
-
 ## Verwandte Tutorials
 
 - [Aspose.Slides für Java: Master PPTX‑Tabellen‑ & Textmanipulation in PowerPoint‑Präsentationen](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Wie man dynamische Textfelder in PowerPoint mit Aspose.Slides für Java erstellt](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Spalten im Textfeld mit Aspose.Slides für Java hinzufügen](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

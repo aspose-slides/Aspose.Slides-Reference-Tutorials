@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczny kolor serii wykresów w slajdach Java
-
 
 ## Wprowadzenie do automatycznego kolorowania serii wykresów w Aspose.Slides dla Java
 
@@ -198,11 +191,3 @@ Tak, możesz dalej formatować wykres, serie i etykiety według potrzeb. Aspose.
 ### Gdzie mogę znaleźć więcej informacji na temat pracy z Aspose.Slides dla Java?
 
 Aby uzyskać więcej informacji i szczegółową dokumentację Aspose.Slides dla języka Java, zapoznaj się z dokumentacją referencyjną [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

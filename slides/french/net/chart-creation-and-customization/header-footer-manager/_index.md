@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer l'en-tête et le pied de page dans les diapositives
-
 
 # Création d'en-têtes et de pieds de page dynamiques dans Aspose.Slides pour .NET
 
@@ -139,11 +132,3 @@ A4 : Des licences temporaires peuvent être obtenues [ici](https://purchase.aspo
 
 ### Q5 : Existe-t-il une communauté ou un forum d’assistance pour Aspose.Slides pour .NET ?
 A5 : Oui, vous pouvez visiter le forum d'assistance Aspose.Slides pour .NET [ici](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

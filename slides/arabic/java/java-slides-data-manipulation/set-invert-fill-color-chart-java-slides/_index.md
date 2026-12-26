@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مخطط لون التعبئة المعكوس في شرائح Java
-
 
 ## مقدمة لتعيين مخطط لون التعبئة المعكوس في شرائح Java
 
@@ -161,11 +154,3 @@ if (pres != null) pres.dispose();
 ### هل يمكنني حفظ الرسم البياني بتنسيقات مختلفة؟
 
 نعم، يمكنك حفظ المخطط بتنسيقات مختلفة باستخدام Aspose.Slides لجافا. في مثال الكود المرفق، حفظنا العرض التقديمي كملف PPTX. يمكنك استخدام تنسيقات مختلفة. `SaveFormat` خيارات لحفظه بتنسيقات أخرى مثل PDF أو PNG أو SVG، اعتمادًا على متطلباتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire des fichiers intégrés à partir d'objets PowerPoint OLE à l'aide d'Aspose.Slides Java
 
 ## Introduction
@@ -177,11 +172,3 @@ R : Bien qu'un essai gratuit soit disponible, une utilisation à long terme né
 - **Soutien et communauté**:Rejoignez les discussions ou demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/slides/11). 
 
 Lancez-vous dès aujourd'hui dans votre voyage pour exploiter tout le potentiel des présentations avec Aspose.Slides pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

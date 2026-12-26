@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 자동화
 
 .NET 기반의 강력한 Aspose.Slides 라이브러리를 활용하여 효율적인 PowerPoint 슬라이드 관리를 익혀보세요. 이 튜토리얼에서는 기존 프레젠테이션을 열어 슬라이드 개수를 확인하고 새 프레젠테이션을 처음부터 만드는 등의 작업을 자동화하는 방법을 안내합니다.
@@ -168,11 +163,3 @@ PowerPoint 파일을 열고 전체 슬라이드 수를 확인하세요. 이 기�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 사용하여 PowerPoint 자동화를 마스터하는 여정을 시작하고 오늘부터 생산성을 향상시키세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

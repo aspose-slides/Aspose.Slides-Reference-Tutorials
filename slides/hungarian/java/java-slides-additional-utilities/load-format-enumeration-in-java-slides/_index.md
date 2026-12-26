@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátumfelsorolás betöltése Java diákban
-
 
 ## Bevezetés a prezentációs formátum betöltésébe Java diákban
 
@@ -76,12 +69,3 @@ Az Aspose.Slides for Java támogatásához az Aspose támogatási fórumain vagy
 ### Alkalmas az Aspose.Slides Java-hoz kereskedelmi projektekhez?
 
 Igen, az Aspose.Slides Java-alapú változata alkalmas kereskedelmi projektekhez. Robusztus funkciókészletet biztosít a PowerPoint-bemutatók Java-alkalmazásokban történő kezeléséhez, és széles körben használják mind kereskedelmi, mind vállalati környezetben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

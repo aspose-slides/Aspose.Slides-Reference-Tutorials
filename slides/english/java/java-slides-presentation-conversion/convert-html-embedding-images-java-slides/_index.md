@@ -7,14 +7,7 @@ weight: 11
 url: /java/presentation-conversion/convert-html-embedding-images-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML Embedding Images in Java Slides
-
 
 ## Introduction to Convert HTML Embedding Images in Java Slides
 
@@ -133,12 +126,3 @@ Yes, you can customize the HTML template by modifying the HTML and CSS files gen
 ### How do I handle errors during conversion?
 
 You can wrap the conversion code in a try-catch block to handle exceptions that may occur during the conversion process.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

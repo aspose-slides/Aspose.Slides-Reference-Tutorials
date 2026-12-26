@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ प्रेजेंटेशन निर्माण और स्ट्रीमिंग में महारत हासिल करें
 
 ## परिचय
@@ -167,11 +162,3 @@ if (presentation != null) presentation.dispose();
 ## संसाधन
 आगे की खोज और सहायता के लिए:
 - **दस्तावेज़ीकरण:** [Aspose.Slides for Java संदर्भ](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

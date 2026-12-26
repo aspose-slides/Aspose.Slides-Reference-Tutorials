@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fette Schriftarten in PowerPoint-Diagrammen mit Aspose.Slides Java meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -129,11 +124,3 @@ Speichern Sie abschließend Ihre Präsentation mit den vorgenommenen Änderungen
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

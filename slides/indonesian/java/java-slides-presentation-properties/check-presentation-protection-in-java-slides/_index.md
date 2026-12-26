@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa Proteksi Presentasi di Java Slides
-
 
 ## Pengantar untuk Memeriksa Perlindungan Presentasi di Java Slides
 
@@ -121,11 +114,3 @@ Jika Anda lupa kata sandi perlindungan untuk presentasi, tidak ada cara bawaan u
 ### Apakah Aspose.Slides untuk Java kompatibel dengan format file PowerPoint terbaru?
 
 Ya, Aspose.Slides untuk Java mendukung format file PowerPoint terbaru, termasuk file .pptx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Jangkar Bingkai Teks di PowerPoint dengan Java
 
 ## Perkenalan
@@ -79,11 +73,3 @@ Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/te
 Ya, Anda dapat mengunduh uji coba gratis [Di Sini](https://releases.aspose.com/).
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Anda dapat mengunjungi forum dukungan [Di Sini](https://forum.aspose.com/c/slides/11) untuk pertanyaan atau bantuan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

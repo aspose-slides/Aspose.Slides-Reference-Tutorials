@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างสไลด์ด้วย Aspose.Slides สำหรับ Java
 
 **สร้างงานนำเสนออัตโนมัติโดยใช้ Aspose.Slides สำหรับ Java**
@@ -231,11 +226,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - "Aspose.Slides สำหรับ Java"
 - “การสร้างสไลด์แบบอัตโนมัติ”
 - “การจัดการการนำเสนอใน Java”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

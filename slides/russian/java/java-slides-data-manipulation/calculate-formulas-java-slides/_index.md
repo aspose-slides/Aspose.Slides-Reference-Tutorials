@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вычислить формулы в слайдах Java
-
 
 ## Введение в вычисление формул в слайдах Java с использованием Aspose.Slides
 
@@ -122,12 +115,3 @@ try {
 ### Как рассчитать формулы в рабочей книге?
 
 Вы можете вычислять формулы в рабочей книге, используя `calculateFormulas` метод `IChartDataWorkbook` в Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

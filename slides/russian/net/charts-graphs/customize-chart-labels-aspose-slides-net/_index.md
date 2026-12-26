@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка подписей диаграмм PowerPoint с помощью Aspose.Slides .NET: подробное руководство
 
 ## Введение
@@ -170,11 +165,3 @@ Aspose.Slides .NET предлагает широкий спектр возмож
 - **Поддерживать**Для получения дополнительной помощи присоединяйтесь к обсуждениям в [Форум Aspose](https://forum.aspose.com/c/slides/11).
 
 Начните свой путь создания динамичных и визуально привлекательных презентаций уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

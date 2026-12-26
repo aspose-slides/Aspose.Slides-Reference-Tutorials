@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geração de miniaturas de slides no Aspose.Slides
-
 
 Se você deseja gerar miniaturas de slides em seus aplicativos .NET usando o Aspose.Slides, está no lugar certo. Criar miniaturas de slides pode ser um recurso valioso em diversos cenários, como criar visualizadores personalizados do PowerPoint ou gerar pré-visualizações de imagens de apresentações. Neste guia completo, guiaremos você pelo processo passo a passo. Abordaremos os pré-requisitos, a importação de namespaces e dividiremos cada exemplo em várias etapas, facilitando a implementação da geração de miniaturas de slides sem complicações.
 
@@ -119,11 +112,3 @@ R: Sim, você pode ajustar as dimensões modificando os parâmetros no `GetThumb
 R: Sim, o Aspose.Slides é uma solução robusta para aplicações pessoais e comerciais. Você pode encontrar detalhes sobre o licenciamento no site do Aspose.
 
 Para obter mais assistência ou perguntas, sinta-se à vontade para visitar o [Fórum de Suporte Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

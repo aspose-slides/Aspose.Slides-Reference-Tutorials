@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงและจัดการรูปร่าง SmartArt ใน PowerPoint ด้วย Aspose.Slides .NET
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การสร้างงานนำเสนอที่มีชีวิตชีวาและดึงดูดสายตาถือเป็นสิ่งสำคัญ หากคุณกำลังจัดการกับไฟล์ PowerPoint ที่ซับซ้อนซึ่งรวมถึงไดอะแกรม SmartArt ที่ซับซ้อน การทราบวิธีเข้าถึงและจัดการรูปร่างเหล่านี้อย่างมีประสิทธิภาพจะช่วยประหยัดเวลาและเพิ่มผลกระทบของงานนำเสนอของคุณได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ .NET เพื่อระบุและทำงานกับรูปร่าง SmartArt ในงานนำเสนอของคุณได้อย่างราบรื่น
@@ -167,11 +162,3 @@ if (shape is ISmartArt smart)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

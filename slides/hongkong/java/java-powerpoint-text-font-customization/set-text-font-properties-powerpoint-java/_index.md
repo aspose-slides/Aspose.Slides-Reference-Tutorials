@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中設定文字字型屬性
 
 ## 介紹
@@ -93,11 +87,3 @@ if (presentation != null) {
 是的，Aspose.Slides 允許將簡報匯出為各種格式，包括 PDF。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多協助和支援？
 訪問 [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11) 尋求社區支持和指導。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

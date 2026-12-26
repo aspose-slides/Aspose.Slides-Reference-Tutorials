@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση στο SmartArt Shape στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ finally {
 Ναι, μπορείτε να λάβετε υποστήριξη από την κοινότητα Aspose [εδώ](https://forum.aspose.com/c/slides/11).
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Slides για Java;  
 Μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

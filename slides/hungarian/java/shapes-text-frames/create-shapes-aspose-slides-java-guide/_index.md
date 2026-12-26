@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok létrehozása az Aspose.Slides segítségével Java-ban: Teljes körű útmutató az egyedi prezentációk tervezéséhez
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Az egyéni alakzatok a prezentációkban többféle célt szolgálhatnak:
 1. **Oktatási tartalom**: A tananyagok gazdagítása diagramokkal és folyamatábrákkal.
 2. **Üzleti jelentések**Készítsen lebilincselő diákat egyedi grafikonokkal és adatvizualizációkkal.
 3. **Kreatív történetmesélés**: Egyéni alakzatok használatával dinamikusan illusztrálhatja a történeteket vagy koncepciókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

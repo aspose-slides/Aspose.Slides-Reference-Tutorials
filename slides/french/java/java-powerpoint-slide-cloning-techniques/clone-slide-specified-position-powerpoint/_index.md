@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cloner une diapositive à la position spécifiée dans PowerPoint
 
 ## Introduction
@@ -88,11 +82,3 @@ Vous pouvez obtenir une licence temporaire auprès du [Site Web d'Aspose](https:
 Aspose.Slides offre des fonctionnalités robustes, une documentation complète et un excellent support, ce qui en fait un choix privilégié pour les manipulations PowerPoint.
 ### Où puis-je trouver plus de tutoriels sur Aspose.Slides ?
 Découvrez le [documentation](https://reference.aspose.com/slides/java/) pour des tutoriels et des exemples complets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

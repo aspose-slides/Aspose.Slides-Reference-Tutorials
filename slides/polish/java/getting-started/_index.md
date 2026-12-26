@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Samouczki wprowadzające dla programistów Java
 
 Rozpocznij swoją podróż od tych podstawowych samouczków Aspose.Slides, które przeprowadzą Cię przez instalację, konfigurację licencjonowania i tworzenie pierwszych prezentacji PowerPoint w Javie. Nasze przyjazne dla początkujących przewodniki pokazują, jak skonfigurować środowisko programistyczne, zainicjować bibliotekę Aspose.Slides i wykonać podstawowe operacje prezentacji. Skorzystaj z tych samouczków, aby szybko opanować podstawy i przygotować się do bardziej zaawansowanych zadań automatyzacji prezentacji w aplikacjach Java.
@@ -71,11 +66,3 @@ Dowiedz się, jak zautomatyzować otwieranie i manipulowanie prezentacjami Power
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

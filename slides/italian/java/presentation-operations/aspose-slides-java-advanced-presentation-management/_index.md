@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Java: tecniche avanzate di presentazione e gestione del testo
 
 ## Introduzione
@@ -233,11 +228,3 @@ Salvando la presentazione si garantisce che tutte le modifiche vengano mantenute
    ```
 
 **Parametri e scopo del metodo:** IL `SaveFormat` L'enumerazione specifica il formato in cui salvare la presentazione, ad esempio PPTX o PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

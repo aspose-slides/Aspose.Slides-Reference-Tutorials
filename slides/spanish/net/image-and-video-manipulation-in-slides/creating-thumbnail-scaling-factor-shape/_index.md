@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de una miniatura con factor de escala para la forma en Aspose.Slides
 
 ## Introducción
@@ -63,11 +57,3 @@ Puede adquirir una licencia temporal para Aspose.Slides visitando [este enlace](
 Para cualquier consulta o asistencia, no dude en visitar el foro de soporte de Aspose.Slides. [aquí](https://forum.aspose.com/c/slides/11).
 ### P5: ¿Puedo comprar Aspose.Slides para .NET?
 ¡Por supuesto! Para comprar Aspose.Slides para .NET, visite la página de compra. [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

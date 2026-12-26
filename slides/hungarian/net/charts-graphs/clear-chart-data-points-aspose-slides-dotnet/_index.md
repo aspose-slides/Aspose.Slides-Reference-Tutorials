@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramsorozat-adatpontok törlése PowerPointban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld m
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval az alapvető funkciók megismeréséhez.
 - **Ideiglenes engedély**: Ideiglenesen oldja fel a teljes képességeket ezen keresztül [link](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez, és kapj segítséget a témában [támogató fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

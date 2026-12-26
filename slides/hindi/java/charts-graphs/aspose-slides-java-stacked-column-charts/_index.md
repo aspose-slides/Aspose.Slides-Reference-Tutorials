@@ -51,11 +51,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven निर्भरता: जावा में स्टैक्ड कॉलम चार्ट
 
 ## परिचय
@@ -354,17 +349,8 @@ A: हाँ। लाइब्रेरी शुद्ध Java है और �
 **Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [जावा में Aspose.Slides के साथ क्लस्टर्ड कॉलम चार्ट कैसे बनाएं](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Aspose.Slides for Java का उपयोग करके चार्ट डेटा पॉइंट्स में नंबर फ़ॉर्मेट कैसे सेट करें](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में चार्ट कैसे जोड़ें और कॉन्फ़िगर करें](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

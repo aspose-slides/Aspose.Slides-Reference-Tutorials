@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 中建立 PPTX 表格：綜合指南
 
 ## 介紹
@@ -198,11 +193,3 @@ def save_presentation(presentation):
 ## 結論
 
 現在您已經了解如何使用 Aspose.Slides for Python 建立和自訂 PPTX 表。這個強大的程式庫可以對您的簡報設計進行廣泛的控制，使您能夠有效地自動執行複雜的任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

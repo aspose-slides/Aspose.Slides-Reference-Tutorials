@@ -67,11 +67,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java kullanarak .NET'te grafikler oluşturun
 
 ## Giriş
@@ -362,17 +357,8 @@ C: Hayır, Aspose.Slides for Java .NET sarmalayıcısı tip dönüşümünü oto
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Slides ile Etkili Veri Görselleştirme için .NET Sunumlarına Grafik Gömme](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Aspose.Slides for .NET Kullanarak Grafik Veri Kaynağı Türünü Alma - Grafikler & Çizimler](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Aspose.Slides .NET ile Grafik Serisi Oluşturma ve Manipülasyonu - Etkili Veri Görselleştirme](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

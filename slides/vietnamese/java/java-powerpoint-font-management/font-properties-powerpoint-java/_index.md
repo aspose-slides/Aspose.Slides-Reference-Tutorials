@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính phông chữ trong PowerPoint với Java
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Có, Aspose.Slides for Java cung cấp nhiều tùy chọn hiệu ứng văn b�
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm thêm hỗ trợ và tài nguyên cho Aspose.Slides for Java ở đâu?
 Bạn có thể ghé thăm diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11) để được hỗ trợ và tài liệu [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

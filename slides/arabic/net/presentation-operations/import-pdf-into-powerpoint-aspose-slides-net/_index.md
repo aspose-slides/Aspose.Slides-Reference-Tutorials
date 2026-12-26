@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استيراد ملف PDF إلى PowerPoint باستخدام Aspose.Slides لـ .NET
 
 مرحبًا بكم في هذا الدليل الشامل لاستيراد مستندات PDF إلى عروض PowerPoint التقديمية بسلاسة باستخدام Aspose.Slides لـ .NET. سواء كنت ترغب في إنشاء عروض تقديمية ديناميكية من مستندات موجودة أو تبسيط سير عملك، فهذا البرنامج التعليمي مصمم ليكون مرجعك الأمثل.

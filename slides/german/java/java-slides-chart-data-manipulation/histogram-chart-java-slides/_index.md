@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Histogrammdiagramm in Java-Folien
-
 
 ## Einführung in das Histogrammdiagramm in Java-Folien mit Aspose.Slides
 
@@ -120,11 +113,3 @@ Ein Histogramm dient zur Visualisierung der Datenverteilung über ein kontinuier
 ### Kann ich das Erscheinungsbild des Histogrammdiagramms anpassen?
 
 Ja, Sie können das Erscheinungsbild des Diagramms, einschließlich seiner Farben, Beschriftungen und Achsen, mithilfe der Aspose.Slides-API anpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

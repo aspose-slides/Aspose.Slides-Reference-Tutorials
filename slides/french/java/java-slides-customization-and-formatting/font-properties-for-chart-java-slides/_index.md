@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriétés de police pour les graphiques dans les diapositives Java
-
 
 ## Introduction aux propriétés de police pour les graphiques dans les diapositives Java
 
@@ -110,11 +103,3 @@ Oui, vous pouvez modifier le style de police. Utilisez `chart.getTextFormat().ge
 ### Comment personnaliser les propriétés de police pour des éléments de graphique spécifiques ?
 
 Pour personnaliser les propriétés de police d'éléments de graphique spécifiques, tels que les étiquettes d'axe ou le texte de légende, vous pouvez accéder à ces éléments et définir leurs propriétés de police à l'aide de méthodes similaires à celles indiquées ci-dessus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

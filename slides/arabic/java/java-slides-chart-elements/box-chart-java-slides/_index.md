@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط مربع في شرائح Java
-
 
 ## مقدمة إلى مخطط الصندوق في Aspose.Slides لـ Java
 
@@ -156,11 +149,3 @@ finally
 ### ماذا يعني QuartileMethodType.Exclusive؟
 
 ال `QuartileMethodType.Exclusive` يُحدد الإعداد إجراء حسابات الربع باستخدام الطريقة الحصرية. يمكنك اختيار طرق مختلفة لحساب الربع حسب بياناتك ومتطلباتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में तीर के आकार की लाइन जोड़ें
 
 ## परिचय
@@ -84,11 +78,3 @@ Aspose.Slides for Java, PowerPoint के विभिन्न संस्क�
 दस्तावेज़ीकरण: [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/)
 डाउनलोड करना: [Aspose.Slides for Java डाउनलोड](https://releases.aspose.com/slides/java/)
 सहायता: [Aspose.Slides for Java समर्थन फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

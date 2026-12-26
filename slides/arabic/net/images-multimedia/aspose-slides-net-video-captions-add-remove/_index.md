@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة وإزالة ترجمات الفيديو في Aspose.Slides .NET: دليل شامل
 
 في عصرنا الرقمي، أصبح جذب انتباه جمهورك خلال العروض التقديمية أكثر أهمية من أي وقت مضى. إضافة التعليقات التوضيحية إلى مقاطع الفيديو في الشرائح تُحسّن التفاعل وسهولة الوصول بشكل كبير. سواء كنت مطورًا أو مصمم عروض تقديمية، فإن إتقان إدارة تعليقات الفيديو باستخدام Aspose.Slides لـ .NET أمرٌ أساسي.
@@ -192,11 +187,3 @@ A5: على الرغم من أن Aspose.Slides يتعامل مع الملفات �
 - **شراء الترخيص**: [اشتري الآن](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [ابدأ التجربة المجانية](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

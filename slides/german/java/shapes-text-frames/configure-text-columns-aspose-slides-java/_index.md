@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konfigurieren Sie Textspalten in Aspose.Slides für Java: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -217,11 +212,3 @@ Nachdem Sie gelernt haben, wie Sie Textspalten mit Aspose.Slides für Java konfi
 - **Kostenlose Testversion:** Beginnen Sie mit [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/java/) um Funktionen zu testen.
 - **Temporäre Lizenz:** Erhalten Sie erweiterte Testfunktionen über [temporäre Lizenzen](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Verbinden Sie sich mit der Community oder dem Aspose-Support unter [Aspose-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

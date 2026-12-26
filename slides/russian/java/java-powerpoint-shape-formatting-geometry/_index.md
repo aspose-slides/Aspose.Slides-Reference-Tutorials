@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование фигур и геометрия в Java PowerPoint
 
 ## Введение
@@ -82,11 +76,3 @@
 Узнайте, как извлечь эффективные данные о скосах формы в PowerPoint с помощью Aspose.Slides для Java. Улучшите свои презентации с помощью потрясающих визуальных эффектов.
 ### [Скрыть фигуры в PowerPoint](./hide-shapes-powerpoint/)
 Узнайте, как скрыть фигуры в PowerPoint с помощью Aspose.Slides для Java с помощью нашего подробного пошагового руководства. Идеально подходит для разработчиков Java всех уровней.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

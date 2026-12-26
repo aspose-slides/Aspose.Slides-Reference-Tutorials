@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulatie van hoofdtabellen in PowerPoint PPTX-bestanden met Aspose.Slides voor Java
 Haal het maximale uit uw presentaties door tabelmanipulatie in PowerPoint (PPTX)-bestanden onder de knie te krijgen met Aspose.Slides voor Java. Deze gedetailleerde handleiding begeleidt u bij het maken, openen en wijzigen van tabellen in een PPTX-document.
 
@@ -175,11 +170,3 @@ Je hebt nu geleerd hoe je Aspose.Slides voor Java kunt gebruiken om tabellen in 
 - **Steun:** https://forum.aspose.com/c/slides/11
 
 Begin vandaag nog met Aspose.Slides voor Java en transformeer de manier waarop u presentatiebestanden in uw projecten verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

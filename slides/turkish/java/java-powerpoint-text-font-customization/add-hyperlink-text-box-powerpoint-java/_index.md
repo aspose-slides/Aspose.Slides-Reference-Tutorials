@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'teki Metin Kutusuna Köprü Ekleme
 
 ## giriiş
@@ -84,11 +78,3 @@ Aspose topluluğundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/s
 Evet, geçici lisanslar satın alınabilir [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides diğer Java kütüphaneleriyle uyumlu mudur?
 Aspose.Slides kapsamlı PowerPoint düzenlemeleri için çeşitli Java kütüphaneleriyle iyi bir şekilde entegre olur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

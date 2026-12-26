@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vykreslení emotikonů v PowerPointu do PDF pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -154,11 +149,3 @@ Jste připraveni to vyzkoušet? Ponořte se do implementace a zjistěte, jak mů
 - **Bezplatná zkušební verze**: [Začněte zde](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Požádat nyní](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

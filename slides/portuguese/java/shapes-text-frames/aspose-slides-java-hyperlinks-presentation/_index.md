@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides para Java: Adicionando hiperlinks em apresentações
 
 Bem-vindo ao seu guia completo sobre como aproveitar o poder do Aspose.Slides para Java para criar e formatar hiperlinks em apresentações do PowerPoint. Seja você um desenvolvedor experiente ou iniciante, este tutorial fornecerá tudo o que você precisa para aprimorar seus slides programaticamente.
@@ -210,11 +205,3 @@ R: Problemas comuns incluem formatação incorreta de URL e configurações de c
 
 **P: Onde posso encontrar mais exemplos de uso do Aspose.Slides para Java?**
 A: Visite o site oficial [Documentação Aspose](https://reference.aspose.com/slides/java/) para guias abrangentes e exemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Java Slides 中的圖表繪圖區域取得寬度和高度
-
 
 ## 介紹
 
@@ -117,12 +110,3 @@ finally
 ### 如何了解更多關於 Aspose.Slides for Java 的資訊？
 
 您可以在 Aspose.Slides for Java 文件頁面上找到大量文件和範例 [這裡](https://reference。aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

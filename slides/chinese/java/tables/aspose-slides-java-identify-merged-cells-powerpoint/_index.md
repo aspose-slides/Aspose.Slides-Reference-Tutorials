@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 识别 PowerPoint 表格中的合并单元格
 
 ## 介绍
@@ -196,11 +191,3 @@ if (pres != null) pres.dispose();
 - **免费试用**：开始免费试用，评估功能 [Aspose 免费试用](https://releases。aspose.com/slides/java/).
 - **临时执照**：申请临时许可证以进行扩展评估 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入社区讨论或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

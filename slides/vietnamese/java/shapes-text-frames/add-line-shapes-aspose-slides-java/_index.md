@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hình dạng đường thẳng vào trang chiếu PowerPoint bằng Aspose.Slides cho Java
 
 Chào mừng bạn đến với hướng dẫn từng bước của chúng tôi về cách cải thiện bài thuyết trình PowerPoint của bạn bằng cách thêm hình dạng đường kẻ bằng thư viện Aspose.Slides for Java mạnh mẽ. Cho dù bạn đang tự động tạo bài thuyết trình hay tùy chỉnh slide theo chương trình, việc thành thạo thao tác thành phần slide là rất quan trọng. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thêm hình dạng đường kẻ đơn giản vào slide PowerPoint của bạn một cách dễ dàng.
@@ -179,11 +174,3 @@ Bây giờ bạn đã biết cách cải thiện bài thuyết trình PowerPoint
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

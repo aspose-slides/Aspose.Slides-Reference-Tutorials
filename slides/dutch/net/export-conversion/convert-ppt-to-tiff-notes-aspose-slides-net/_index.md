@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PowerPoint PPT naar TIFF met notities met Aspose.Slides voor .NET
 
 ## Invoering
@@ -141,11 +136,3 @@ A: Ja, u kunt de positie van de notities en andere lay-outopties aanpassen met `
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u goed op weg naar het efficiënt beheren en distribueren van presentaties met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

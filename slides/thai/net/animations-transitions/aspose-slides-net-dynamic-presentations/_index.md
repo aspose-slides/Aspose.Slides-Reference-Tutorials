@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำเสนอแบบไดนามิกด้วย Aspose.Slides: การเพิ่มสไลด์และการซูมใน .NET
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี**:ทดสอบฟังก์ชันการใช้งานพร้อมทดลองใช้งานฟรีได้ที่ [การทดลอง Aspose](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวของคุณได้จาก [การออกใบอนุญาต Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:มีส่วนร่วมกับชุมชนหรือขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

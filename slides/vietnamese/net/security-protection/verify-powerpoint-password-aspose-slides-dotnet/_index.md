@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác minh mật khẩu bản trình bày PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ A: Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/sl
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thử thực hiện các bước sau để khai thác tiềm năng của Aspose.Slides cho .NET trong các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

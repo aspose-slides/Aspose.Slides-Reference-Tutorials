@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit trychtýřové grafy v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -161,11 +156,3 @@ A5: I když jsou robustní, některé funkce mohou pro plný přístup vyžadova
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Tento tutoriál vám poskytne nástroje a znalosti potřebné k zahájení vytváření působivých trychtýřových grafů v PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

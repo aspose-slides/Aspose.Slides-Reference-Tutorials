@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides untuk Python: Menambahkan dan Mengambil Tata Letak Bagan
 
 Visual memainkan peran penting dalam menarik perhatian dan menyampaikan informasi secara efektif dalam presentasi. Dengan Aspose.Slides untuk Python, Anda dapat menambahkan bagan canggih ke slide secara terprogram dan mengambil dimensi tata letaknya dengan mudah. Tutorial ini memandu Anda dalam menambahkan dan mengelola tata letak bagan menggunakan Aspose.Slides, sehingga Anda dapat membuat presentasi yang menarik dengan mudah.
@@ -156,11 +151,3 @@ Siap mencoba menerapkan solusi ini dalam proyek Anda? Pelajari sumber daya di ba
 - [Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

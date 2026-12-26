@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενσωματώσετε εικόνες σε κελιά πίνακα PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -192,11 +187,3 @@ tbl[0, 0].CellFormat.FillFormat.PictureFillFormat.Picture.Image = imgx1;
 - **Δωρεάν δοκιμή**: [Αποκτήστε μια δωρεάν δοκιμή των Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Για οποιεσδήποτε ερωτήσεις ή προβλήματα, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

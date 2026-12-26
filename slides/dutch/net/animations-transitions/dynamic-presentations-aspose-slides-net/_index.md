@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische presentaties onder de knie krijgen met Aspose.Slides .NET: diacreatie automatiseren
 ## Invoering
 Hebt u moeite met het handmatig maken van meerdere PowerPoint-dia's? **Aspose.Slides voor .NET** biedt een krachtige oplossing om deze taak efficiënt te automatiseren. Deze tutorial begeleidt je bij het instellen van Aspose.Slides in je .NET-omgeving en het dynamisch toevoegen van dia's met C#. Of je nu een ervaren ontwikkelaar bent of nieuw bent met .NET, deze vaardigheden kunnen je productiviteit aanzienlijk verhogen.
@@ -165,11 +160,3 @@ Als volgende stap kunt u overwegen om de meer geavanceerde functies van Aspose.S
 - **Aankoop**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Probeer Aspose.Slides gratis](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

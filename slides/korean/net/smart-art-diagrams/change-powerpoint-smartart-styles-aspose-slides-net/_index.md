@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint SmartArt 스타일을 변경하는 방법
 
 ## 소개
@@ -180,11 +175,3 @@ A: 네, 다양한 형식의 변환 및 내보내기가 지원됩니다.
 - **지원 포럼:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 Aspose.Slides for .NET으로 프레젠테이션을 더욱 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

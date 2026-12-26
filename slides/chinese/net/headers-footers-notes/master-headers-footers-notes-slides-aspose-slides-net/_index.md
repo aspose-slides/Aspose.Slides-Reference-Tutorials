@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 Notes 幻灯片中设置页眉和页脚
 ## 介绍
 您是否需要在演示文稿的所有幻灯片中设置一致的页眉、页脚、幻灯片编号或日期和时间？使用 Aspose.Slides for .NET，这项任务变得轻而易举。本教程将指导您使用 C# 配置主注释幻灯片的页眉和页脚。无论是准备商业报告还是教育材料，掌握这些功能都能节省大量时间。
@@ -140,11 +135,3 @@ presentation.Save(dataDir + "testresult.pptx");
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了这些资源，您将能够更深入地了解 Aspose.Slides for .NET，并在您的项目中充分发挥其潜力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

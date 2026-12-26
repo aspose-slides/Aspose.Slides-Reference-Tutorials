@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhập HTML vào Slide PowerPoint bằng Aspose.Slides trong Python
 Trong thế giới phát triển nhanh như ngày nay, việc trình bày dữ liệu hiệu quả là rất quan trọng. Bạn đã bao giờ đối mặt với thách thức chuyển đổi nội dung trên web thành bản trình bày được trau chuốt chưa? Hướng dẫn này sẽ hướng dẫn bạn cách nhập văn bản HTML vào slide PowerPoint bằng Aspose.Slides for Python, tiết kiệm thời gian và công sức trong khi vẫn duy trì tính toàn vẹn của định dạng.
 ## Những gì bạn sẽ học được:
@@ -124,11 +119,3 @@ Sẵn sàng khám phá thêm? Hãy cân nhắc tìm hiểu sâu hơn về tài l
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để nâng cao bài thuyết trình của mình bằng nội dung HTML. Chúc bạn thuyết trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

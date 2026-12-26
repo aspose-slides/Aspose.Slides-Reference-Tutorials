@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengisi Bentuk dengan Warna Solid di PowerPoint
 
 ## Perkenalan
@@ -93,11 +87,3 @@ Ya, Aspose.Slides untuk Java memungkinkan Anda membuka, mengedit, dan menyimpan 
 Ya, Anda dapat mengunduh uji coba gratis dari [Situs web Aspose](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dokumentasi dan dukungan lebih lanjut?
 Dokumentasi terperinci tersedia di [Situs web Aspose](https://reference.aspose.com/slides/java/), dan Anda dapat mencari dukungan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

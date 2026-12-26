@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Seluruh Presentasi ke HTML dengan File Media di Java Slides
-
 
 ## Pengantar Konversi Seluruh Presentasi ke HTML dengan File Media di Java Slides
 
@@ -133,11 +126,3 @@ Ya, Aspose.Slides untuk Java adalah solusi yang tangguh dan layak secara komersi
 ### Bagaimana saya dapat mengakses presentasi HTML yang dikonversi?
 
 Setelah Anda menyelesaikan konversi, Anda dapat mengakses presentasi HTML dengan menemukan file yang ditentukan di `htmlDocumentFileName` variabel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

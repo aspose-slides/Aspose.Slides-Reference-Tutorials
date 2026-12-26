@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-smartart-manipulation/remove-node-specific-position-smartart-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Node at Specific Position in SmartArt
 
 ## Introduction
@@ -70,11 +64,3 @@ Yes, you can obtain a temporary license from [here](https://purchase.aspose.com/
 To purchase Aspose.Slides for Java, visit the purchase page [here](https://purchase.aspose.com/buy).
 ### Where can I find detailed documentation for Aspose.Slides for Java?
 You can access the comprehensive documentation [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

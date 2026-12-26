@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste opsommingstekens maken in PowerPoint-presentaties
 
 Aspose.Slides voor .NET biedt robuuste mogelijkheden voor het programmatisch maken en bewerken van PowerPoint-presentaties. Dit voorbeeld richt zich specifiek op de implementatie van aangepaste opsommingstekens in tekstkaders en laat zien hoe u het type, de kleur, de inspringing en de grootte van opsommingstekens kunt bepalen. De code creëert een presentatie met een rechthoekige vorm met twee alinea's: één met een symboolopsommingsteken en één met een genummerde opsommingstekenstijl.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 
 1. Installeer Aspose.Slides voor .NET met behulp van NuGet Package Manager:
@@ -44,11 +33,3 @@ Aspose.Slides voor .NET biedt robuuste mogelijkheden voor het programmatisch mak
 
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

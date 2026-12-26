@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất giá trị bảng từ PowerPoint bằng Aspose.Slides Python
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể quản lý và trích xuất dữ liệu có giá trị từ các bài thuyết trình PowerPoint của mình một cách hiệu quả bằng Aspose.Slides Python. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

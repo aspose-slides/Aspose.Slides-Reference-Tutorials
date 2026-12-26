@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PPT till TIFF med anpassade pixelformat med Aspose.Slides .NET
 
 ## Introduktion
@@ -161,11 +156,3 @@ A5: Även om det inte finns någon explicit gräns kan prestandan försämras vi
 - **Ladda ner**: [Nedladdningar av Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Köpa**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Starta gratis provperiod](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

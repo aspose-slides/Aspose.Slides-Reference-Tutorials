@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ve Aspose.Slides Kullanarak PowerPoint Sunumlarına Dijital İmza Nasıl Eklenir
 
 Günümüzün dijital çağında, belgelerinizin gerçekliğini ve bütünlüğünü sağlamak hayati önem taşır. İster hassas bilgiler sunuyor olun ister ekipler arasında iş birliği yapıyor olun, PowerPoint sunumlarınıza dijital imza eklemek ekstra bir güvenlik katmanı sağlayabilir. Bu eğitim, PowerPoint dosyalarınızda dijital imzaları uygulamak için Aspose.Slides for Java'yı kullanmanızda size rehberlik edecektir.
@@ -169,11 +164,3 @@ Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarına dijital imza ek
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
 
 Aspose.Slides ile güvenli belge yönetimini benimseyin ve sunum becerilerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

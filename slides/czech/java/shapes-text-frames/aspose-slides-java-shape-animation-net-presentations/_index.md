@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Javu: Vytváření a animace tvarů v prezentacích .NET
 
 Vítejte v tomto komplexním průvodci, kde se ponoříme do výkonných funkcí Aspose.Slides pro Javu a zaměříme se na vytváření a animaci tvarů ve vašich prezentacích. Ať už připravujete obchodní prezentaci nebo navrhujete vzdělávací prezentaci, zvládnutí těchto funkcí může výrazně zlepšit váš výstup.
@@ -188,11 +183,3 @@ A5: Připojte se k [Fórum Aspose](https://forum.aspose.com/c/slides/11) pro pom
 - **Bezplatná zkušební verze:** [Začít hned](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Přihlaste se zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

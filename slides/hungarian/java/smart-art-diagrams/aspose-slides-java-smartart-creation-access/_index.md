@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-ábrák létrehozása és elérése Java-ban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -205,11 +200,3 @@ Következő lépésként próbálja meg integrálni ezeket a technikákat a proj
    - Ez egy hatékony könyvtár a Java prezentációs fájlok kezeléséhez.
 2. **Hogyan telepíthetem az Aspose.Slides-t?**
    - Kövesd a beállítási lépéseket Maven, Gradle vagy közvetlen letöltés használatával a fent leírtak szerint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

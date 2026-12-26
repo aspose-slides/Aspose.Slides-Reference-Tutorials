@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förhandsgranska utskrifter av presentationer i Aspose.Slides
 
 ## Introduktion
@@ -79,11 +73,3 @@ Dokumentationen finns tillgänglig på [Aspose.Slides .NET-dokumentation](https:
 Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) för att erhålla en tillfällig licens för teständamål.
 ### Behöver du stöd eller har du fler frågor?
 Besök [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11) att få hjälp och få kontakt med samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

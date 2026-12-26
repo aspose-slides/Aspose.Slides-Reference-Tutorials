@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create PowerPoint Presentations with Tables Using Aspose.Slides for .NET
 
 ## Introduction
@@ -170,11 +165,3 @@ For further exploration, consider diving deeper into other features of Aspose.Sl
 - **Support and Forums**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to streamline presentation creation with Aspose.Slides for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

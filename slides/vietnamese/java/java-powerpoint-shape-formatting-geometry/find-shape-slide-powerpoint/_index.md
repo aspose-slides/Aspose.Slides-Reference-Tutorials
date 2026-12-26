@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm Hình dạng trong Slide
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Có, Aspose.Slides hỗ trợ nhiều định dạng tệp khác nhau bao gồm 
 Có, bạn có thể nhận được bản dùng thử miễn phí từ [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn Aspose Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

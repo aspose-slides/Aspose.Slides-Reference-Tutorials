@@ -65,11 +65,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تخصيص المخططات في عروض .NET باستخدام Aspose.Slides للـ Java
 
 ## المقدمة
@@ -245,17 +240,8 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/Set_GapWidth.pptx", SaveFormat.Pptx);
 **تم الاختبار مع:** Aspose.Slides للـ Java 25.4 (JDK 16)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [كيفية إنشاء مخططات عمودية مكدسة بنسب مئوية في .NET باستخدام Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [إنشاء وتعديل سلاسل المخططات المتقدمة مع Aspose.Slides .NET لتصوير البيانات بفعالية](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [مسح نقاط بيانات سلسلة مخطط محددة باستخدام Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

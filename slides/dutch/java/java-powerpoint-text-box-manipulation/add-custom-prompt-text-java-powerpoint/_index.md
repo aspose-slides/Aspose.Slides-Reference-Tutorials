@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste prompttekst toevoegen in Java PowerPoint
 
 ## Invoering
@@ -79,11 +73,3 @@ Bezoek de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/sl
 Je kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om de volledige functies van Aspose.Slides te evalueren.
 ### Ondersteunt Aspose.Slides voor Java het toevoegen van aangepaste animaties aan dia's?
 Ja, Aspose.Slides biedt API's waarmee u dia-animaties programmatisch kunt beheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

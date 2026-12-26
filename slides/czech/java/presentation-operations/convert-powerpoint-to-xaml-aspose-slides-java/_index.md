@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést prezentace v PowerPointu do XAML pomocí Aspose.Slides v Javě pro vývoj moderního uživatelského rozhraní
 
 ## Zavedení
@@ -173,11 +168,3 @@ Pro podrobnější informace a podporu:
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte si možnosti Aspose.Slides.
 - **Dočasná licence**Získejte dočasnou licenci pro delší užívání.
 - **Podpora**Navštivte [Fóra Aspose](https://forum.aspose.com/c/slides/11) za komunitní a odbornou pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

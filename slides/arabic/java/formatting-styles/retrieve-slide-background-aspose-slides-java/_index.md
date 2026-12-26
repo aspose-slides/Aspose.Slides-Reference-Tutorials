@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرجاع خلفيات الشرائح في PowerPoint باستخدام Aspose.Slides لـ Java
 
 مرحبًا بكم في هذا الدليل الشامل حول استرداد قيم خلفيات الشرائح من عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. سواء كنت تُؤتمت التقارير، أو تُنشئ عروضًا تقديمية ديناميكية، أو ببساطة ترغب في إدارة ملفات PowerPoint برمجيًا، سيساعدك هذا البرنامج التعليمي على إتقان استخراج معلومات الشرائح الأساسية.
@@ -162,11 +157,3 @@ if (effBackground.getFillFormat().getFillType() == FillType.Solid) {
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لأتمتة وتحسين عروض PowerPoint باستخدام Aspose.Slides for Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

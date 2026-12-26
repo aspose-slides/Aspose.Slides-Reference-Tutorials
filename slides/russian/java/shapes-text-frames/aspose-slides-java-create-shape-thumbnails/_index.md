@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать миниатюры фигур в Java с помощью Aspose.Slides: пошаговое руководство
 
 Создание визуальных представлений слайдов PowerPoint может улучшить доступность и удобство использования презентации, особенно когда вам нужны эскизы или предварительные просмотры. В этом руководстве рассматривается, как создать эскиз изображения внешнего вида фигуры на слайде PowerPoint с помощью мощной библиотеки Aspose.Slides для Java.
@@ -164,11 +159,3 @@ The `save()` Метод используется здесь для сохран�
 - [Информация о бесплатной пробной версии](https://releases.aspose.com/slides/java/)
 - [Сведения о временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

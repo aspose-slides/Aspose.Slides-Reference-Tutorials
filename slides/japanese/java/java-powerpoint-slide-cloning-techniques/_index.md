@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointスライドの複製テクニック
 
 ##  導入
@@ -57,11 +51,3 @@ Aspose.Slides を使用して、Java でプレゼンテーション間でスラ�
 Aspose.Slides for Java を使って、同じプレゼンテーション内でスライドを複製する方法をガイドに沿ってご紹介します。PowerPoint の操作を効率化したい開発者に最適です。
 ### [同じプレゼンテーション内でスライドを最後まで複製する](./clone-slide-end-within-same-presentation-powerpoint/)
 Aspose.Slides for Java を使用して、スライドをプレゼンテーションの最後に複製する方法をステップバイステップで学習します。Java開発者に最適です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

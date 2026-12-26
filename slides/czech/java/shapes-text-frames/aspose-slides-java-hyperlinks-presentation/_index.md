@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Javu: Přidávání hypertextových odkazů do prezentací
 
 Vítejte u vašeho komplexního průvodce, jak využít sílu Aspose.Slides pro Javu k vytváření a formátování hypertextových odkazů v prezentacích PowerPointu. Ať už jste zkušený vývojář, nebo teprve začínáte, tento tutoriál vás vybaví vším, co potřebujete k programovému vylepšení vašich slidů.
@@ -210,11 +205,3 @@ A: Mezi běžné problémy patří nesprávné formátování adresy URL a nasta
 
 **Otázka: Kde najdu další příklady použití Aspose.Slides pro Javu?**
 A: Navštivte úředníka [Dokumentace Aspose](https://reference.aspose.com/slides/java/) pro komplexní průvodce a ukázky kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

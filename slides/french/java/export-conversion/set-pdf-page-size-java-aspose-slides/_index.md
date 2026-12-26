@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir la taille d'une page PDF pour une présentation avec Aspose.Slides pour Java
 ## Introduction
 Vous souhaitez personnaliser la taille de page d'un PDF exporté depuis votre présentation avec Java ? Que vous prépariez des diapositives pour l'impression ou que vous les partagiez numériquement, définir une taille de page appropriée est crucial. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Slides pour Java pour définir la taille de page lors de l'exportation d'une présentation au format PDF. En maîtrisant cette compétence, vous garantirez que vos présentations répondent parfaitement aux exigences de mise en forme spécifiques.
@@ -107,11 +102,3 @@ A3 : Mettez régulièrement à jour la dernière version, gérez correctement l
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/java/)
 Explorez ces ressources pour approfondir vos connaissances et développer vos compétences avec Aspose.Slides pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

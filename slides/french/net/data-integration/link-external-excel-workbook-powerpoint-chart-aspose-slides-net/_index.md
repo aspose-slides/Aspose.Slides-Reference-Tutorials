@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lier un classeur Excel externe à un graphique PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -173,11 +168,3 @@ A4 : Les problèmes courants incluent les erreurs de chemin d'accès aux fichie
 
 **Q5 : Comment gérer des fichiers Excel volumineux contenant de nombreux ensembles de données liés à une présentation ?**
 A5 : Pour optimiser les performances, envisagez de diviser les ensembles de données volumineux en plusieurs classeurs et de lier uniquement les feuilles nécessaires à chaque graphique.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

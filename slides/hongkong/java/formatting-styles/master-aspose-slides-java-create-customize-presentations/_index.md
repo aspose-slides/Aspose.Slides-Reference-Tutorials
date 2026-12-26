@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides for Java 建立和客製化簡報
 
 ## 介紹
@@ -214,11 +209,3 @@ public class FeatureSavePresentation {
 透過遵循本指南，您已經學會如何使用 Aspose.Slides for Java 以程式設計方式建立和自訂 PowerPoint 簡報。這種方法不僅節省時間，而且還增強了業務文件之間的一致性。深入探索 Aspose.Slides 庫的其他功能，例如新增動畫或從外部來源匯入資料。
 
 如需更多資源，請查看 [Aspose.Slides for Java 文檔](https://docs.aspose.com/slides/java/) 並考慮加入他們的社區論壇以與其他開發人員建立聯繫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

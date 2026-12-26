@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Руководство по добавлению направляющих для рисования в PowerPoint с использованием Aspose.Slides для .NET
 
 ## Введение
@@ -158,11 +153,3 @@ A: Да, он поддерживает различные форматы, так
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы на пути к овладению искусством добавления направляющих для рисования в PowerPoint с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

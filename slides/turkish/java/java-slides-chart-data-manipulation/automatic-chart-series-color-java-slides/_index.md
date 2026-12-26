@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Otomatik Grafik Serisi Rengi
-
 
 ## Aspose.Slides for Java'da Otomatik Grafik Serisi Rengine Giriş
 
@@ -198,11 +191,3 @@ Evet, grafik, seri ve etiketleri gerektiği gibi daha fazla biçimlendirebilirsi
 ### Aspose.Slides for Java ile çalışma hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Java için Aspose.Slides hakkında daha fazla bilgi ve ayrıntılı belgeler için referans belgelerini ziyaret edebilirsiniz [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

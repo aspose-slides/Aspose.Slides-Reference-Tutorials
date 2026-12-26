@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint Özel Özellikler Eğitimleri
 
 Özel özellik eğitimlerimiz, Python'da Aspose.Slides kullanarak sunum meta verilerini yönetmek için kapsamlı rehberlik sağlar. Bu pratik kılavuzlar, standart ve özel belge özelliklerinin nasıl ekleneceğini, düzenleneceğini ve alınacağını, belge izleme sistemlerinin nasıl uygulanacağını ve meta verilerin harici sistemlerle nasıl entegre edileceğini gösterir. Her eğitim, PowerPoint dosyalarınız hakkında yaşam döngüsü boyunca kritik bilgileri koruyan sağlam uygulamalar oluşturmanıza yardımcı olan yaygın meta veri yönetimi senaryoları için eksiksiz Python kod örnekleri içerir.
@@ -50,11 +45,3 @@ Aspose.Slides for Python kullanarak PowerPoint belge özelliklerini nasıl yöne
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

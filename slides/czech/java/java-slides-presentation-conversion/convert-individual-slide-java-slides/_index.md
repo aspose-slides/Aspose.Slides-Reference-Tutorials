@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod jednotlivých snímků v Javě
-
 
 ## Úvod do převodu jednotlivých snímků v Javě
 
@@ -178,11 +171,3 @@ Ano, kód můžete upravit tak, aby procházel více prezentačních souborů a 
 ### Jak mám zvládnout dodatečné formátování tvarů a textu v rámci snímků?
 
 Můžete prodloužit `CustomFormattingController` třída pro zpracování formátování specifického pro tvar implementací `writeShapeStart` a `writeShapeEnd` metody a aplikování vlastní logiky formátování v nich.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

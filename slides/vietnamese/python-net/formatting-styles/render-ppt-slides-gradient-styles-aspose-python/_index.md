@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết xuất slide PowerPoint với các kiểu Gradient bằng Aspose.Slides trong Python
 
 Tạo các bài thuyết trình hấp dẫn về mặt hình ảnh là điều rất quan trọng, cho dù bạn là chuyên gia kinh doanh hay nhà giáo dục. Một cách hiệu quả để nâng cao các slide của bạn là kết hợp các kiểu gradient—một tính năng có thể thêm chiều sâu và kích thước cho hình ảnh của bạn. Hướng dẫn từng bước này sẽ chỉ cho bạn cách hiển thị các slide PowerPoint với các kiểu gradient bằng Aspose.Slides for Python.
@@ -153,11 +148,3 @@ Trong hướng dẫn này, bạn đã học cách kết xuất slide PowerPoint 
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để hỗ trợ và thảo luận cộng đồng.
 
 Hãy bắt đầu áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay và mang lại sức hấp dẫn cho bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

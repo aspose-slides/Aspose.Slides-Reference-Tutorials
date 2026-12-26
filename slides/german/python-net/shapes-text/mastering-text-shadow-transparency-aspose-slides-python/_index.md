@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Passen Sie die Textschattentransparenz in PowerPoint mit Aspose.Slides für Python an
 
 ## Einführung
@@ -150,11 +145,3 @@ Experimentieren Sie mit weiteren Effekten in Aspose.Slides oder integrieren Sie 
 - **Temporäre Lizenz**: Holen Sie sich hier eins: [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Mit diesem Leitfaden können Sie Ihre PowerPoint-Präsentationen mit Aspose.Slides für Python effektiv optimieren. Erstellen Sie mühelos beeindruckende Grafiken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

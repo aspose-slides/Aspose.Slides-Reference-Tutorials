@@ -36,11 +36,6 @@ url: /zh/java/animations-transitions/extract-audio-slide-transitions-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 从转场中提取 PowerPoint 音频使用 Aspose Slides
 
 如果您需要从幻灯片转场中**提取 PowerPoint 音频**文件，您来对地方了。在本教程中，我们将逐步演示如何使用 Aspose Slides for Java 提取附加在转场上的声音。完成后，您将能够以编程方式获取这些音频字节，并在任何 Java 应用程序中重复使用它们。
@@ -205,12 +200,3 @@ A: 确保 PPTX 文件未损坏，转场确实包含音频，并且使用了正�
 - [使用 Aspose.Slides for Java 提取 PowerPoint 超链接音频：完整指南](/slides/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/)
 - [使用 Aspose.Slides Java 提取 PowerPoint 时间线音频：分步指南](/slides/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/)
 - [添加幻灯片转场 – Aspose.Slides for Java 教程](/slides/java/animations-transitions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

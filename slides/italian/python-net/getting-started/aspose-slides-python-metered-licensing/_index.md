@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementazione delle licenze a consumo in Aspose.Slides per Python: una guida completa
 
 ## Introduzione
@@ -182,11 +177,3 @@ Per ulteriore assistenza:
 - **Prova gratuita:** Provalo dal [Pagina delle versioni](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea:** Applica a [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** Partecipa alle discussioni su [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

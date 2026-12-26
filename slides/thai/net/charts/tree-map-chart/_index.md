@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # สร้างแผนภูมิ Treemap ใน PowerPoint โดยใช้ Aspose.Slides
   
 การสร้างแผนภูมิ Treemap ใน PowerPoint สามารถทำได้ง่ายๆ ด้วย Aspose.Slides สำหรับ .NET API ที่มีประสิทธิภาพนี้ช่วยให้คุณออกแบบการนำเสนอภาพที่สวยงามโดยใช้โค้ด ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีการสร้างแผนภูมิ Treemap ที่มีสาขา ลำต้น และใบตามลำดับชั้นเพื่อแสดงข้อมูลอย่างมีประสิทธิภาพ ไม่ว่าคุณจะกำลังสร้างรายงานแบบไดนามิกหรือแสดงภาพชุดข้อมูลที่ซับซ้อน Aspose.Slides ก็ทำให้ทุกอย่างง่ายดายและมีประสิทธิภาพ ปฏิบัติตามคำแนะนำทีละขั้นตอนด้านล่างเพื่อนำโซลูชันนี้ไปใช้ในแอปพลิเคชัน .NET ของคุณ  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง:  
 หากต้องการเริ่มต้นใช้งาน Aspose.Slides สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
@@ -46,11 +34,3 @@
 [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
 
 สำหรับการสนับสนุนและข้อสงสัย โปรดไปที่ [ฟอรั่มสนับสนุน Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

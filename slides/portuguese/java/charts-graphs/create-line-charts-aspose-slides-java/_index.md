@@ -13,11 +13,6 @@ url: /pt/java/charts-graphs/create-line-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criar Gráficos de Linha com Marcadores Padrão Usando Aspose.Slides para Java
 
 ## Introdução
@@ -215,11 +210,3 @@ Para aprofundar, explore a [official documentation](https://docs.aspose.com/slid
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

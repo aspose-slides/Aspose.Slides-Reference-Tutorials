@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติแบบอักษรสำหรับแผนภูมิใน Java Slides
-
 
 ## บทนำเกี่ยวกับคุณสมบัติแบบอักษรสำหรับแผนภูมิใน Java Slides
 
@@ -110,11 +103,3 @@ finally
 ### ฉันจะกำหนดคุณสมบัติแบบอักษรสำหรับองค์ประกอบแผนภูมิเฉพาะได้อย่างไร
 
 หากต้องการกำหนดคุณสมบัติฟอนต์ให้กับองค์ประกอบแผนภูมิเฉพาะ เช่น ป้ายแกนหรือข้อความคำอธิบาย คุณสามารถเข้าถึงองค์ประกอบเหล่านั้นและตั้งค่าคุณสมบัติฟอนต์ได้โดยใช้วิธีการที่คล้ายกันดังที่แสดงด้านบน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

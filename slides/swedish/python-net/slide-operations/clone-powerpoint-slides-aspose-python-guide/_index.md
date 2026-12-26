@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man klonar PowerPoint-bilder med Aspose.Slides för Python: En komplett guide
 
 ## Introduktion
@@ -171,11 +166,3 @@ Grattis! Du har lärt dig hur man klonar en bild från en presentation och infog
 - **Stöd**: [Aspose-forum för support](https://forum.aspose.com/c/slides/11) 
 
 Genom att följa den här guiden är du väl rustad att utnyttja kraften i Aspose.Slides för Python i dina presentationshanteringsuppgifter. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

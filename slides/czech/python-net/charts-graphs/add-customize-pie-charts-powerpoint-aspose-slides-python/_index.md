@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat a přizpůsobit koláčové grafy v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -207,11 +202,3 @@ Chcete-li to posunout ještě dále, prozkoumejte integraci dynamických zdrojů
 - „Aspose.Slides pro Python“
 - „Výsečkový graf v PowerPointu“
 - automatizace grafů PowerPointu pomocí Pythonu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

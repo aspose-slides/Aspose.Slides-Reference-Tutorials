@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 高效更新 PowerPoint 表格
 
 ## 介绍
@@ -171,11 +166,3 @@ void SaveFile(string fileName, byte[] content)
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 本教程提供了使用 .NET 中的 Aspose.Slides 更新 PowerPoint 表格的全面指南，确保您可以有效地管理演示内容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

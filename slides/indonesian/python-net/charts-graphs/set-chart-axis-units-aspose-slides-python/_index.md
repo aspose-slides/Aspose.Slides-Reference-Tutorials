@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Unit Sumbu Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -142,11 +137,3 @@ Bereksperimenlah dengan berbagai jenis dan konfigurasi bagan untuk lebih meningk
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan Aspose.Slides untuk Python, Anda dapat menyempurnakan presentasi PowerPoint Anda dengan unit sumbu bagan kustom, yang memastikan bahwa data Anda dapat diakses dan profesional. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

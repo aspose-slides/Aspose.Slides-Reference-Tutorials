@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la mise en forme du texte dans les tableaux PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -167,11 +162,3 @@ Explorez davantage de fonctionnalités d'Aspose.Slides en vous plongeant dans sa
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Faites le premier pas vers la conception de présentations professionnelles avec Aspose.Slides et élevez vos diapositives PowerPoint vers de nouveaux sommets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

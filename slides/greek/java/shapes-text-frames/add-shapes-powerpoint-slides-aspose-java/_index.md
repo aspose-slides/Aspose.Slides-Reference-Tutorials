@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να προσθέσετε ένα σχήμα σε μια διαφάνεια χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -30,7 +25,6 @@
 ### Απαιτούμενες βιβλιοθήκες και εξαρτήσεις
 - **Aspose.Slides για Java** βιβλιοθήκη έκδοση 25.4 ή νεότερη.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - Το JDK 16 είναι εγκατεστημένο στον υπολογιστή σας.
 
@@ -162,11 +156,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose.Slides](https://r
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Τώρα που έχετε τα εργαλεία και τις γνώσεις, ήρθε η ώρα να δημιουργήσετε τις δυναμικές σας παρουσιάσεις με το Aspose.Slides για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

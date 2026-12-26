@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledning för att lägga till videoramar med Aspose.Slides för .NET
 
 ## Introduktion
@@ -75,11 +69,3 @@ Absolut! Du har full kontroll över uppspelningsalternativ, som uppspelningsläg
 Ja, du kan utforska funktionerna i Aspose.Slides för .NET genom att ladda ner testversionen. [här](https://releases.aspose.com/).
 ### F5: Var kan jag hitta support för Aspose.Slides för .NET?
 För eventuella frågor eller hjälp, besök [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

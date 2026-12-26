@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PPT na PPTX v Pythonu pomocí Aspose.Slides: Komplexní průvodce
 
 ## Zavedení
@@ -113,11 +108,3 @@ Prozkoumejte další funkce Aspose.Slides nebo zkuste tuto konverzní funkci int
 - **Dokumentace**Prozkoumejte podrobné průvodce na [Dokumentace k Aspose Slides](https://reference.aspose.com/slides/python-net/).
 - **Stáhnout**Získejte nejnovější verzi z [Stránka s vydáními](https://releases.aspose.com/slides/python-net/).
 - **Nákup a licencování**Více informací o zakoupení nebo získání dočasné licence naleznete na adrese [Nákup Aspose](https://purchase.aspose.com/buy) a [Dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

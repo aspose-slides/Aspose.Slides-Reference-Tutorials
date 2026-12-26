@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides ile İlgi Çekici Sunumlar Oluşturma
 
 Günümüzün dijital dünyasında, görsel olarak çekici ve etkileşimli sunumlar hazırlamak, izleyicileri etkili bir şekilde etkilemek için çok önemlidir. Bu kapsamlı kılavuz, aşağıdakileri kullanarak size yol gösterecektir: **Java için Aspose.Slides** Sunum projelerinize animasyonlar ve şekiller ekleyerek onları daha dinamik ve ilgi çekici hale getirin.
@@ -229,11 +224,3 @@ Artık sunumlarınızı nasıl geliştireceğinizi öğrendiniz **Java için Asp
 - "Java için Aspose.Slides"
 - "Java sunumları"
 - "dinamik slaytlar"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

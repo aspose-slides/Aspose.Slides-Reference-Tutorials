@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Tạo và tùy chỉnh SmartArt
 
 Tận dụng sức mạnh của Aspose.Slides Java để tạo các bài thuyết trình hấp dẫn bằng cách tích hợp đồ họa SmartArt một cách liền mạch. Làm theo hướng dẫn toàn diện này để tải, chuẩn bị, thêm, tùy chỉnh và lưu bài thuyết trình với SmartArt bằng Aspose.Slides for Java.
@@ -219,11 +214,3 @@ A: Bạn cần cài đặt Java Development Kit (JDK) trên máy của mình. Đ
 
 **H: Tôi có thể sử dụng hướng dẫn này cho các dự án thương mại không?**
 A: Có, nhưng hãy đảm bảo tuân thủ các điều khoản cấp phép của Aspose nếu bạn có kế hoạch phân phối hoặc bán các ứng dụng sử dụng thư viện của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

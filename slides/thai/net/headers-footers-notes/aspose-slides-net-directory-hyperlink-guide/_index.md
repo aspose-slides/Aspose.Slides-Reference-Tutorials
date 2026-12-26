@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides .NET: การสร้างงานนำเสนอด้วยฟังก์ชันไดเร็กทอรีและไฮเปอร์ลิงก์
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ cpptxPresentation.Save("YOUR_DOCUMENT_DIRECTORY/hLinkPPTX_out.pptx", Aspose.Slid
 ## ส่วนคำถามที่พบบ่อย
 **1. ฉันจะติดตั้ง Aspose.Slides สำหรับ .NET ได้อย่างไร**
    - คุณสามารถติดตั้งได้ผ่าน .NET CLI, Package Manager Console หรือ NuGet Package Manager UI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

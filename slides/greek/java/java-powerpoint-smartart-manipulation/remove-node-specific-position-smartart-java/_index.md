@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση κόμβου σε συγκεκριμένη θέση στο SmartArt
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ pres.save(dataDir + "RemoveSmartArtNodeByPosition_out.pptx", SaveFormat.Pptx);
 Για να αγοράσετε το Aspose.Slides για Java, επισκεφθείτε τη σελίδα αγοράς [εδώ](https://purchase.aspose.com/buy).
 ### Πού μπορώ να βρω λεπτομερή τεκμηρίωση για το Aspose.Slides για Java;
 Μπορείτε να έχετε πρόσβαση στην ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

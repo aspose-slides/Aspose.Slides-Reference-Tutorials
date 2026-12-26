@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar sombra exterior en PowerPoint con Java
 
 ## Introducción
@@ -129,11 +123,3 @@ Sí, puedes aplicar efectos no sólo a las formas sino también a porciones de t
 
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Slides?
 Puedes consultar el [documentación](https://reference.aspose.com/slides/java/) para obtener referencias API detalladas y explorar la [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) Para apoyo y debates de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

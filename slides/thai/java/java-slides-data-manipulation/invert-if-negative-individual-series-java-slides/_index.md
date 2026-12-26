@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกลับด้านถ้าเป็นค่าลบสำหรับแต่ละซีรีส์ในสไลด์ Java
-
 
 ## บทนำสู่การกลับด้านถ้าเป็นค่าลบสำหรับซีรีส์แต่ละซีรีส์ในสไลด์ Java
 
@@ -139,11 +132,3 @@ finally
 ### ฉันสามารถเข้าถึงเอกสาร Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถเข้าถึงเอกสารสำหรับ Aspose.Slides สำหรับ Java ได้ที่ [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el egy szegmenst a geometriai alakzatokból PowerPointban az Aspose.Slides for Java használatával
 ## Bevezetés
 vizuálisan vonzó prezentációk készítése elengedhetetlen, akár egy ötletet mutatsz be, akár egy előadást tartasz. De mi történik, ha a diák alakzatai precíz módosításra szorulnak? Ez az oktatóanyag végigvezet azon, hogyan távolíthatsz el bizonyos szegmenseket a geometriai alakzatokból az Aspose.Slides for Java használatával. Ez a funkció ideális prezentációtervezők és szoftverfejlesztők számára egyaránt, és finomhangolt vezérlést kínál az alakzatok manipulálása felett.
@@ -124,11 +119,3 @@ V: Természetesen. Vásároljon vagy szerezzen be egy ideiglenes licencet a proj
 - **Ingyenes próbaverzió**: [Aspose.Slides ingyenes letöltések](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

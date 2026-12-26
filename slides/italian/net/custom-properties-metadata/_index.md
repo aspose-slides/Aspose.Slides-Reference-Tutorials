@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulle proprietà personalizzate e sui metadati di PowerPoint per Aspose.Slides .NET
 
 nostri tutorial sulle proprietà personalizzate illustrano come gestire i metadati dei documenti utilizzando Aspose.Slides in .NET. Queste guide pratiche mostrano come leggere e scrivere proprietà predefinite dei documenti, creare campi di metadati personalizzati, implementare sistemi di categorizzazione e sfruttare i metadati per la gestione dei documenti. Ogni tutorial include esempi di codice C# funzionante per scenari comuni di metadati, aiutandovi a creare applicazioni che gestiscono informazioni di presentazione complete per una migliore organizzazione e ricercabilità.
@@ -59,11 +54,3 @@ Scopri come aggiornare a livello di codice le proprietà delle presentazioni di 
 - [Scarica Aspose.Slides per Net](https://releases.aspose.com/slides/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

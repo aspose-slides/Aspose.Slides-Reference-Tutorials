@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bekezdések formázása diákon az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Slides által kín
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides Pythonhoz való felhasználásával dinamikus és vizuálisan vonzó szövegformázással gazdagíthatod prezentációidat. Próbáld ki ezeket a funkciókat még ma, hogy a diák készítésedet a következő szintre emeld!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

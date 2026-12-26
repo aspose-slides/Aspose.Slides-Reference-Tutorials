@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất PowerPoint sang HTML đáp ứng bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -141,11 +136,3 @@ A: Kiểm tra tài liệu hoặc diễn đàn như [Diễn đàn hỗ trợ Aspo
 - **Mua**: Các tùy chọn cấp phép được tìm thấy tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí từ [Tải xuống Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: Yêu cầu giấy phép tạm thời để truy cập đầy đủ tính năng tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

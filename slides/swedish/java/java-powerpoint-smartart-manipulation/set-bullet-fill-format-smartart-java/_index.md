@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in punktfyllningsformat i SmartArt med Java
 
 ## Introduktion
@@ -79,11 +73,3 @@ Aspose.Slides ger dig verkligen möjlighet att anpassa alla aspekter av SmartArt
 Ja, du kan utforska funktionerna i Aspose.Slides med en gratis provperiod. Ladda bara ner den från [webbplats](https://releases.aspose.com/slides/java/) och börja utforska.
 ### Var kan jag hitta support för Aspose.Slides för Java?
 För eventuella frågor eller hjälp kan du besöka Aspose.Slides-forumet på [den här länken](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

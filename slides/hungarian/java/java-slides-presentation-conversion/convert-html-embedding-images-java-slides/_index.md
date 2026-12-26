@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-beágyazású képek konvertálása Java diákba
-
 
 ## Bevezetés a HTML-be ágyazott képek konvertálásához Java diákban
 
@@ -133,12 +126,3 @@ Igen, testreszabhatod a HTML sablont az Aspose.Slides által generált HTML és 
 ### Hogyan kezeljem a konvertálás során fellépő hibákat?
 
 A konverziós kódot egy try-catch blokkba csomagolhatod, hogy kezeld a konverziós folyamat során esetlegesen előforduló kivételeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

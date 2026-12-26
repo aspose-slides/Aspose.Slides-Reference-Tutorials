@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides ile PowerPoint Özelliklerini Otomatikleştirin: Özel Özellik Yönetimine Kılavuz
 
 ## giriiş
@@ -139,11 +134,3 @@ Sunum düzenlemenizi kontrol altına almaya hazır mısınız? Bu güçlü araca
 - **Belgeleme**: Kapsamlı kılavuzları ve API referanslarını keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
 - **İndirmek**: Aspose.Slides'ın en son sürümünü şu adresten edinin: [indirme sayfası](https://releases.aspose.com/slides/python-net/).
 - **Satın almak**: Tüm özellikler için bir lisans satın almayı düşünün [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

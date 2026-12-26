@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट लेआउट को कैसे पहचानें और एक्सेस करें
 
 ## परिचय
@@ -176,11 +171,3 @@ Aspose.Slides की विशेषताओं को और अधिक ज�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी समझ को गहरा करने और अपनी परियोजनाओं में Aspose.Slides for .NET के कार्यान्वयन को बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

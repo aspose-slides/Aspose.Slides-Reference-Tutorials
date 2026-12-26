@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các đường hình mũi tên vào slide thuyết trình bằng Aspose.Slides
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Khám phá tài liệu [đây](https://reference.aspose.com/slides/net/) để b
 Có, bạn có thể trải nghiệm Aspose.Slides với bản dùng thử miễn phí. Tải xuống [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Slides như thế nào?
 Ghé thăm cộng đồng [diễn đàn](https://forum.aspose.com/c/slides/11) để được hỗ trợ hoặc giải đáp thắc mắc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

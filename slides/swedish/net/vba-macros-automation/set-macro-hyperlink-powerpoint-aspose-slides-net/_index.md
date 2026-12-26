@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in en makrohyperlänk på en form med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -149,11 +144,3 @@ A5: Ja, du kan omtilldela `SetMacroHyperlinkClick` till ett annat makro efter be
 - **Gratis provperiod:** [Starta din gratis provperiod](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens:** [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

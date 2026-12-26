@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में व्यक्तिगत श्रृंखला के लिए ऋणात्मक होने पर उलटा करें
-
 
 ## जावा स्लाइड्स में व्यक्तिगत श्रृंखला के लिए इनवर्ट इफ नेगेटिव का परिचय
 
@@ -139,11 +132,3 @@ Aspose.Slides for Java में "इनवर्ट इफ नेगेटि�
 ### मैं Aspose.Slides for Java दस्तावेज़न कहां से प्राप्त कर सकता हूं?
 
 आप Aspose.Slides for Java के दस्तावेज़ों तक यहां पहुंच सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

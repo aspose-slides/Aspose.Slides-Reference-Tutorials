@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # स्लाइड आकार पहचान में निपुणता: .NET के लिए Aspose.Slides का उपयोग करके वैकल्पिक पाठ द्वारा आकृतियाँ ढूँढना
 
 ## परिचय
@@ -164,11 +159,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/net/)
 
 इन कौशलों में निपुणता प्राप्त करके, आप .NET के लिए Aspose.Slides का उपयोग करके अपनी दस्तावेज़ प्रबंधन क्षमताओं को महत्वपूर्ण रूप से बढ़ा सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

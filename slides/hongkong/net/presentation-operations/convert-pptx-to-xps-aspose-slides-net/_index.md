@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 將 PPTX 轉換為 XPS：逐步指南
 
 ## 介紹
@@ -146,11 +141,3 @@ pres.Save(outputDir + "/XPS_Output_Without_XPSOption_out.xps", SaveFormat.Xps);
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 立即使用 Aspose.Slides for .NET 改變您的文件處理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

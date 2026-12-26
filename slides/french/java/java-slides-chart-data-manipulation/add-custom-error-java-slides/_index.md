@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une erreur personnalisée dans les diapositives Java
-
 
 ## Introduction à l'ajout de barres d'erreur personnalisées dans les diapositives Java à l'aide d'Aspose.Slides
 
@@ -158,11 +151,3 @@ Vous pouvez parcourir les points de données et définir des valeurs de barre d'
 ### Est-il possible de masquer les barres d’erreur pour des points de données spécifiques ?
 
 Oui, vous pouvez contrôler la visibilité des barres d'erreur pour des points de données individuels en définissant le `setVisible` propriété de la `IErrorBarsFormat` objet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

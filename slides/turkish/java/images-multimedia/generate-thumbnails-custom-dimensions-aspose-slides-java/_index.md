@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java'da Özel Boyutlu Küçük Resimler Oluşturun
 
 ## giriiş
@@ -171,11 +166,3 @@ C: Evet, en boy oranını koruyarak ve uygun boyutları seçerek yüksek kalitel
 - **Ücretsiz Deneme**: Özellikleri bir [ücretsiz deneme](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans**: Genişletilmiş erişim için başvuruda bulunun [geçici lisanslar](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu**: Tartışmalara katılın ve yardım alın [Aspose forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

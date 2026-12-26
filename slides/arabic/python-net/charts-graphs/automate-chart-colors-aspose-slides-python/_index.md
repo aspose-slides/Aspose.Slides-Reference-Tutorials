@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة ألوان سلسلة مخططات PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -194,11 +189,3 @@ A4: استخدم حلقة لإضافة سلسلة بشكل ديناميكي وت
 
 **س5: ماذا لو كانت بيانات الرسم البياني الخاصة بي تأتي من مصدر خارجي مثل قاعدة البيانات؟**
 A5: دمج Aspose.Slides مع موصلات قاعدة بيانات Python (على سبيل المثال، SQLAlchemy، PyODBC) لجلب البيانات وإدراجها مباشرة في المخططات البيانية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

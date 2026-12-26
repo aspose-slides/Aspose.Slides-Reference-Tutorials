@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar las comparaciones de alias en Aspose.Slides .NET: una guía completa
 
 ## Introducción
@@ -140,11 +135,3 @@ Ahora ya dominas cómo comparar alias. `EffectTypes` Usando Aspose.Slides para .
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 
 ¡Embárcate hoy en tu viaje con Aspose.Slides para .NET y lleva tus habilidades de animación al siguiente nivel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa tiêu đề và chân trang PowerPoint với Aspose.Slides cho .NET
 ## Quản lý Tiêu đề, Chân trang, Số trang và Trình giữ chỗ Ngày-Giờ trong Trang trình bày PowerPoint bằng Aspose.Slides cho .NET
 ### Giới thiệu
@@ -129,11 +124,3 @@ Hãy thoải mái áp dụng những kỹ thuật này vào dự án tiếp theo
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/net/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

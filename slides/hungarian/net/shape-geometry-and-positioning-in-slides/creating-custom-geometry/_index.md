@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni geometria létrehozása C#-ban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Igen, felfedezhetsz egy [ingyenes próba](https://releases.aspose.com/) hogy meg
 Kérj segítséget és lépj kapcsolatba a közösséggel a következő helyen: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
 ### 5. Hol vásárolhatom meg az Aspose.Slides .NET-hez készült verzióját?
 Megvásárolhatod az Aspose.Slides .NET-hez készült verzióját. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

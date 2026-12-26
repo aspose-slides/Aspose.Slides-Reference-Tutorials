@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a úpravy prezentací s Aspose.Slides pro Javu
 
 ## Zavedení
@@ -214,11 +209,3 @@ public class FeatureSavePresentation {
 Dodržováním tohoto průvodce jste se naučili, jak používat Aspose.Slides pro Javu k programovému vytváření a úpravě prezentací v PowerPointu. Tento přístup nejen šetří čas, ale také zvyšuje konzistenci napříč obchodními dokumenty. Prozkoumejte další funkce knihovny Aspose.Slides, jako je přidávání animací nebo import dat z externích zdrojů.
 
 Další zdroje naleznete v [Dokumentace k Aspose.Slides pro Javu](https://docs.aspose.com/slides/java/) a zvažte připojení se k jejich komunitním fórům, kde se můžete spojit s dalšími vývojáři.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

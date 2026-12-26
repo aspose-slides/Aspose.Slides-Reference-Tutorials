@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python과 Aspose.Slides를 사용하여 PDF 슬라이드를 PowerPoint로 가져오는 방법
 
 ## 소개
@@ -151,11 +146,3 @@ PDF에서 PowerPoint로 슬라이드를 가져오는 데는 여러 가지 실제
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드가 도움이 되었기를 바랍니다. 더 궁금한 점이 있으시면 언제든지 자료를 살펴보시거나 Aspose 지원 포럼의 커뮤니티에 문의해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

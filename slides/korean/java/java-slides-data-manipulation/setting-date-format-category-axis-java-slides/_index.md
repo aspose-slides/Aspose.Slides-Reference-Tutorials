@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 카테고리 축의 날짜 형식 설정
-
 
 ## Java Slides에서 범주 축의 날짜 형식 설정 소개
 
@@ -147,11 +140,3 @@ Aspose.Slides for Java를 사용하여 Java Slides 차트의 범주 축에 대�
 ### 차트에 더 많은 데이터 포인트를 추가하려면 어떻게 해야 하나요?
 
 차트에 더 많은 데이터 포인트를 추가하려면 다음을 사용하세요. `getDataPoints().addDataPointForLineSeries` 데이터 시리즈에 대한 방법을 사용하고 데이터 값을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

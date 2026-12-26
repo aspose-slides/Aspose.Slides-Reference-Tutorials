@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt elsajátítása Pythonban az Aspose.Slides segítségével: Dinamikus prezentációk készítése
 
 ## Bevezetés
@@ -158,11 +153,3 @@ A: Győződjön meg róla, hogy kivételkezelést használ Pythonban (try-except
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes engedélyt a termék teljes körű kiértékeléséhez.
 
 **Támogatási fórum**: Ha problémákba ütközik, látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

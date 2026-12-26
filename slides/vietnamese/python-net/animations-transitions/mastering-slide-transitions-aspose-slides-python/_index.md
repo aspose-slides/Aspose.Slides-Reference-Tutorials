@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các kiểu chuyển tiếp slide với Aspose.Slides cho Python
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách nâng cao bài thuyết trình PowerPoint của bạn bằng Aspose.Slides for Python! Hướng dẫn này sẽ hướng dẫn bạn cách áp dụng nhiều hiệu ứng chuyển tiếp slide khác nhau, hoàn hảo để làm cho slide của bạn trở nên năng động và hấp dẫn hơn.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Lưu bài thuyết trình
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

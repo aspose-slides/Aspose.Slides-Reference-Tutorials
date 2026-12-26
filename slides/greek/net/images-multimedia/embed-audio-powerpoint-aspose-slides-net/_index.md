@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενσωματώσετε ήχο σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ audioFrame.Volume = AudioVolumeMode.Low;
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να αξιοποιήσετε το Aspose.Slides για .NET στα έργα σας και να δημιουργήσετε καθηλωτικές παρουσιάσεις PowerPoint. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

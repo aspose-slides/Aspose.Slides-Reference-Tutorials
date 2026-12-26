@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verrouiller les proportions dans les tableaux PowerPoint avec Aspose.Slides pour .NET : guide complet
 ## Introduction
 Dans le monde dynamique des présentations d'aujourd'hui, maintenir une conception cohérente est crucial pour produire des diapositives d'aspect professionnel. Un défi courant pour les développeurs travaillant avec PowerPoint en C# est d'ajuster les formes des tableaux tout en préservant leurs proportions. Ce guide explique comment verrouiller ou déverrouiller les proportions d'un tableau dans une présentation PowerPoint avec Aspose.Slides .NET, garantissant ainsi un rendu impeccable à chaque fois.
@@ -108,11 +103,3 @@ A5 : Optimisez en traitant uniquement les éléments nécessaires et assurez un
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
 Lancez-vous dans la création de présentations professionnelles avec Aspose.Slides et explorez toutes ses puissantes fonctionnalités !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

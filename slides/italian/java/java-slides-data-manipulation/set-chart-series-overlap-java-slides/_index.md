@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la sovrapposizione delle serie di grafici in Java Slides
-
 
 ## Introduzione alla sovrapposizione delle serie di grafici in Java Slides
 
@@ -118,11 +111,3 @@ Assolutamente sì! Aspose.Slides per Java fornisce API per creare presentazioni 
 ### Dove posso trovare altre risorse ed esempi per Aspose.Slides per Java?
 
 Per una documentazione completa ed esempi, visita la pagina di riferimento di Aspose.Slides per Java: [Riferimento API Aspose.Slides per Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

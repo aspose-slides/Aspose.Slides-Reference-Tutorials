@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: Avancerade presentations- och texthanteringstekniker
 
 ## Introduktion
@@ -233,11 +228,3 @@ Att spara din presentation säkerställer att alla ändringar bevaras för framt
    ```
 
 **Parametrar och metod Syfte:** De `SaveFormat` uppräkning anger formatet som presentationen ska sparas i, till exempel PPTX eller PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

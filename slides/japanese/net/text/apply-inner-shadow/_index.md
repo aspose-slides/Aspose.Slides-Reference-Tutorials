@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET で TextBox を使った PowerPoint プレゼンテーションを作成する
 
 Aspose.Slides for .NETは、Microsoft PowerPointを必要とせずにPowerPointプレゼンテーションを作成、変更、変換できる強力なAPIです。この例では、カスタマイズされたテキストボックスを含むプレゼンテーションを作成し、書式を適用して、PPTXファイルとして保存する方法を示します。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由でインストールします。
@@ -42,11 +31,3 @@ Aspose.Slides for .NETは、Microsoft PowerPointを必要とせずにPowerPoint�
 
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

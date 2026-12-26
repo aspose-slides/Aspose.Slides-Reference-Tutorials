@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa thao tác bảng PowerPoint với Aspose.Slides cho .NET
 ## Giới thiệu
 Việc cập nhật bảng trong bản trình bày PowerPoint có thể gặp khó khăn khi thực hiện thủ công, đặc biệt là với các tập dữ liệu lớn. **Aspose.Slides cho .NET** cung cấp giải pháp mạnh mẽ để tự động hóa các tác vụ này, tiết kiệm thời gian và giảm lỗi.
@@ -139,11 +134,3 @@ Sau đây là một số câu hỏi thường gặp mà bạn có thể có:
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

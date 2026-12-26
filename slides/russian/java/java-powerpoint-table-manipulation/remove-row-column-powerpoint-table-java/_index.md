@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить строку или столбец в таблице PowerPoint с помощью Java
 
 ## Введение
@@ -82,11 +76,3 @@ Aspose.Slides обеспечивает комплексную поддержку
 Да, Aspose.Slides широко используется в корпоративных средах для автоматизации задач PowerPoint благодаря своим надежным функциям и производительности.
 ### Могу ли я попробовать Aspose.Slides перед покупкой?
 Да, вы можете загрузить бесплатную пробную версию Aspose.Slides с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

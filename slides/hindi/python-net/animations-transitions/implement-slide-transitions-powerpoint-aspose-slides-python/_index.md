@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python के साथ PowerPoint में स्लाइड ट्रांज़िशन में महारत हासिल करें
 
 ## परिचय
@@ -140,11 +135,3 @@ Aspose.Slides का उपयोग करते समय:
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python के साथ अपनी प्रस्तुतियों को बेहतर बनाएं और आज ही अपनी प्रस्तुति को उन्नत बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

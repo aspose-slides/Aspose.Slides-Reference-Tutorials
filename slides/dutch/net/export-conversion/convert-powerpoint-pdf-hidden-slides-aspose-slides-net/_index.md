@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PowerPoint naar PDF inclusief verborgen dia's met Aspose.Slides .NET
 
 ## Invoering
@@ -153,11 +148,3 @@ Ontdek meer door PdfOptions aan te passen en te experimenteren met andere functi
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Probeer deze oplossing vandaag nog en stroomlijn uw presentatiebeheerproces!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 이미지를 만들고 크기를 조정하는 방법
 
 **소개**
@@ -31,7 +26,6 @@ PowerPoint 슬라이드를 특정 크기를 유지하면서 이미지로 변환�
 ### 필수 라이브러리 및 버전
 - **.NET용 Aspose.Slides**: PowerPoint 파일을 조작하는 데 필요한 핵심 라이브러리입니다. 22.10 이상 버전이 설치되어 있는지 확인하세요.
   
-
 ### 환경 설정 요구 사항
 - **개발 환경**: Visual Studio(2019 이상)와 같은 .NET 개발 환경을 사용하세요.
 
@@ -167,11 +161,3 @@ img.Save(Path.Combine(outputDir, "Thumbnail2_out.jpg"), System.Drawing.Imaging.I
 - [무료 체험판](https://releases.aspose.com/slides/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

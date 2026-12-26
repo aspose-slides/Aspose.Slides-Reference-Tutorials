@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-indelingen in PowerPoint identificeren en openen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -176,11 +171,3 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u de uitgeb
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Verken deze bronnen om je begrip te verdiepen en je implementatie van Aspose.Slides voor .NET in je projecten te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

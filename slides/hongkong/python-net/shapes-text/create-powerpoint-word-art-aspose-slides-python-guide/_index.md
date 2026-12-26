@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 創建令人驚嘆的 PowerPoint Word 藝術：逐步指南
 
 在當今數位時代，創建具有視覺吸引力的簡報對於脫穎而出至關重要。無論您是商務人士、教育工作者或創意愛好者，掌握簡報設計都能增強您的訊息傳達效果。本指南介紹如何使用 Aspose.Slides for Python 創建動態且時尚的 PowerPoint 文字藝術，並利用這個強大的程式庫來添加引人入勝的文字效果。
@@ -202,11 +197,3 @@ Aspose.Slides 功能強大，有效管理資源可確保效能順利運作：
 
 **Q：可以改變陰影效果的顏色嗎？**
 答：當然！使用自訂陰影的顏色 `shadow_color。color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

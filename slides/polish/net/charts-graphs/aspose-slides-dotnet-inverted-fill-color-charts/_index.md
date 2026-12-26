@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Odwróć kolor wypełnienia na wykresach .NET za pomocą Aspose.Slides: Podręcznik programisty
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie prezentacji często wymaga dodawania wykresów, które skutecznie przekazują informacje o danych. Jeśli tworzysz prezentacje przy użyciu Aspose.Slides dla .NET, ten przewodnik pokaże Ci, jak utworzyć podstawowy wykres i zaimplementować funkcję odwróconego koloru wypełnienia — potężne narzędzie do wyróżniania wartości ujemnych w zestawach danych. Ten samouczek jest przeznaczony dla programistów, którzy chcą ulepszyć swoje prezentacje, wykorzystując solidne funkcje Aspose.Slides.
@@ -141,11 +136,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zintegrowanie wykresów z dynami
 - **Zakup**:Kup licencje bezpośrednio przez [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Funkcje testowe za pośrednictwem [strona próbna](https://releases.aspose.com/slides/net/) lub uzyskaj tymczasową licencję na ich [strona licencji](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Aby uzyskać pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

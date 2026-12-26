@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial zum Hinzufügen von Videoframes mit Aspose.Slides für .NET
 
 ## Einführung
@@ -75,11 +69,3 @@ Absolut! Sie haben die volle Kontrolle über die Wiedergabeoptionen wie Wiederga
 Ja, Sie können die Funktionen von Aspose.Slides für .NET erkunden, indem Sie die Testversion herunterladen [Hier](https://releases.aspose.com/).
 ### F5: Wo finde ich Unterstützung für Aspose.Slides für .NET?
 Bei Fragen oder für Hilfe besuchen Sie die [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

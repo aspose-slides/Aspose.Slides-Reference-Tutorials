@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia's maken en configureren met Aspose.Slides voor .NET
 
 ## Invoering
@@ -209,11 +204,3 @@ In deze tutorial hebben we onderzocht hoe je dia's kunt maken en configureren me
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Neem gerust contact op met het Aspose-forum als je nog vragen hebt of specifieke uitdagingen tegenkomt. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

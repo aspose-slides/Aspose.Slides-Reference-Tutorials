@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące obrazów PowerPoint i multimediów dla Aspose.Slides Python
 
 Nasze samouczki dotyczące obrazów i multimediów pokazują, jak ulepszyć prezentacje PowerPoint za pomocą Aspose.Slides w Pythonie. Te przewodniki krok po kroku obejmują wstawianie i formatowanie obrazów, dodawanie treści audio i wideo, zarządzanie kompresją multimediów i programowe sterowanie ustawieniami odtwarzania. Każdy samouczek zawiera kompletne przykłady kodu Pythona dla typowych scenariuszy integracji multimediów, pomagając Ci tworzyć angażujące prezentacje, które skutecznie łączą elementy wizualne z bogatą treścią multimedialną.
@@ -122,11 +117,3 @@ Dowiedz się, jak bezproblemowo przycinać i osadzać filmy w prezentacjach Powe
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

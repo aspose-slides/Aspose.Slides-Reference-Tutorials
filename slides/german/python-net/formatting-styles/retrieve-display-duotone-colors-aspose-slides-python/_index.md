@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Abrufen und Anzeigen von Duotone-Farben mit Aspose.Slides für Python
 
 ## Einführung
@@ -150,11 +145,3 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python effektive Duotonfarben 
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dieses Tutorial war hilfreich! Probieren Sie die Lösung aus und überzeugen Sie sich selbst, wie sie Ihre Präsentationen verändern kann.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

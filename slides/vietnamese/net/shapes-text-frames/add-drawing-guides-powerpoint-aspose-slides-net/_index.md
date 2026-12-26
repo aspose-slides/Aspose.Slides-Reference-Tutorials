@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn thêm hướng dẫn vẽ trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ A: Có, nó hỗ trợ nhiều định dạng khác nhau như PDF và hình ản
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên con đường thành thạo nghệ thuật thêm hướng dẫn vẽ trong PowerPoint bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

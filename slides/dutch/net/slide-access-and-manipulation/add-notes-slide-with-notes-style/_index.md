@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijlvolle notitieopmaak toevoegen met Aspose.Slides voor .NET
-
 
 In de wereld van presentaties gaat het niet alleen om de inhoud die je presenteert, maar ook om hoe je die presenteert. Stijlvolle notitieopmaak kan een groot verschil maken in de impact van je presentatie. Met Aspose.Slides voor .NET kun je je PowerPoint-presentaties eenvoudig verbeteren door stijlvolle notities toe te voegen met opsommingstekens en symbolen. In deze stapsgewijze handleiding leiden we je door het proces van het toevoegen van stijlvolle notitieopmaak aan je PowerPoint-dia's.
 
@@ -117,11 +110,3 @@ Ja, u kunt een tijdelijke licentie voor test- en evaluatiedoeleinden verkrijgen 
 
 ### Is er een communityforum of ondersteuning beschikbaar voor Aspose.Slides voor .NET?
 Ja, u kunt hulp zoeken en deelnemen aan discussies op het Aspose.Slides voor .NET communityforum [hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

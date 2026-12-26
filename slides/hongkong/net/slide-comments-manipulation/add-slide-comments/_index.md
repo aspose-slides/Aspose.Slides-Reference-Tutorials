@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在投影片中新增評論
-
 
 在簡報管理領域，為投影片添加評論的能力可能會改變遊戲規則。評論不僅可以增強協作，還有助於理解和修改投影片內容。使用功能強大且用途廣泛的函式庫 Aspose.Slides for .NET，您可以輕鬆地將註解合併到簡報投影片中。在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 在投影片中新增註解的過程。無論您是經驗豐富的開發人員還是 .NET 開發領域的新手，本教學都將提供您所需的所有見解。
 
@@ -112,11 +105,3 @@ using (Presentation pres = new Presentation())
 ### 5. 我可以在購買之前試用 Aspose.Slides for .NET 嗎？
 
 是的，您可以透過免費試用版探索 Aspose.Slides for .NET。訪問 [Aspose.Slides 免費試用頁面](https://releases.aspose.com/) 開始吧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

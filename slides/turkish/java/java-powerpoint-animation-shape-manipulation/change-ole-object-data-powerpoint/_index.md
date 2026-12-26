@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te OLE Nesne Verilerini Değiştirme
 
 ## giriiş
@@ -108,11 +102,3 @@ Evet, OLE nesnesi bir Excel elektronik tablosuysa, onu değiştirmek için Aspos
 Evet, alabilirsiniz [ücretsiz deneme](https://releases.aspose.com/) Aspose.Slides'ın özelliklerini test etmek için.
 ### Aspose.Slides'ın dokümanlarını nerede bulabilirim?
 Ayrıntılı belgeleri şu adreste bulabilirsiniz: [Aspose.Slides dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

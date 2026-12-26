@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Tabel dalam Presentasi Java dengan Aspose.Slides untuk Java
 ## Cara Membuat dan Memanipulasi Tabel dalam Presentasi Menggunakan Aspose.Slides untuk Java
 Dalam dunia digital yang serba cepat saat ini, membuat presentasi yang dinamis menjadi lebih penting dari sebelumnya. Dengan Aspose.Slides untuk Java, Anda dapat membuat dan memanipulasi tabel dalam slide PowerPoint dengan mudah hanya dengan beberapa baris kode. Tutorial ini akan memandu Anda melalui proses pengaturan Aspose.Slides untuk Java dan penerapan berbagai fitur untuk menyempurnakan presentasi Anda.
@@ -214,11 +209,3 @@ try {
 
 ### Kesimpulan
 Anda kini telah mempelajari cara menyiapkan Aspose.Slides untuk Java, membuat dan memanipulasi tabel dalam slide PowerPoint, menyesuaikan teks sel, menyelaraskan teks secara vertikal, dan menyimpan presentasi Anda. Dengan menguasai keterampilan ini, Anda dapat menyempurnakan presentasi Anda dengan tabel yang dinamis dan kaya data dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

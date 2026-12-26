@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการฟอนต์ Java PowerPoint
 
 ## การแนะนำ
@@ -80,11 +74,3 @@
 เรียนรู้การจัดรูปแบบกรอบข้อความในงานนำเสนอ PowerPoint ที่ใช้ Java ด้วย Aspose.Slides สำหรับ Java เพิ่มความน่าสนใจให้กับสไลด์ของคุณได้อย่างง่ายดาย
 ### [ข้อมูลสไตล์ข้อความที่มีประสิทธิภาพใน Java PowerPoint](./effective-text-style-data-java-powerpoint/)
 เชี่ยวชาญการจัดการรูปแบบข้อความในงานนำเสนอ PowerPoint ที่ใช้ Java ด้วย Aspose.Slides สำหรับ Java ปรับแต่งการจัดรูปแบบแบบไดนามิกเพื่อสร้างเนื้อหาที่มีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

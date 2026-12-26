@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عقد فرعية مخصصة في SmartArt باستخدام Java
 
 ## مقدمة
@@ -87,11 +81,3 @@ pres.save(dataDir + "ModifiedPresentation.pptx", SaveFormat.Pptx);
 نعم، يمكنك العثور على وثائق شاملة والوصول إلى منتديات دعم المجتمع على موقع Aspose.
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.Slides لـ Java؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides for Java من الموقع الإلكتروني لاستكشاف ميزاته وقدراته قبل إجراء عملية شراء [هنا](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

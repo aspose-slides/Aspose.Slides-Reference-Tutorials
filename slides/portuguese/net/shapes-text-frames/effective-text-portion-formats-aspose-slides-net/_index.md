@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando formatos de texto e partes no PowerPoint com Aspose.Slides para .NET
 ## Formas e Molduras de Texto
 **URL atual:** dominando-formatos-de-porções-de-texto-aspose-slides-net
@@ -146,11 +141,3 @@ Aspose.Slides suporta vários formatos como PPT, PPTX e outros, garantindo compa
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada com o Aspose.Slides para .NET e assuma o controle total das apresentações do PowerPoint programaticamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

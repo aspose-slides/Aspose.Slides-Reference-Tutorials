@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standardteckensnitt i PowerPoint med Aspose.Slides för Java
 
 ## Introduktion
@@ -79,11 +73,3 @@ Du kan få support för Aspose.Slides för Java via [Aspose-forum](https://forum
 Ja, du kan utforska Aspose.Slides för Java genom en gratis provperiod som finns tillgänglig på [releases.aspose.com](https://releases.aspose.com/).
 ### Var kan jag få en tillfällig licens för Aspose.Slides för Java?
 Du kan få en tillfällig licens för Aspose.Slides för Java från [köpsida](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

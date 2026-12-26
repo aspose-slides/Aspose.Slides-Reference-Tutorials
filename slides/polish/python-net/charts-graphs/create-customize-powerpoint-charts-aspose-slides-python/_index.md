@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia i dostosowywania wykresów w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -207,11 +202,3 @@ Postępując zgodnie z tym samouczkiem, masz teraz solidne podstawy do tworzenia
 - „Dostosowywanie wykresów PowerPoint”
 - „Tworzenie wykresów w programie PowerPoint za pomocą języka Python”
 - „Ulepszanie prezentacji w Pythonie”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

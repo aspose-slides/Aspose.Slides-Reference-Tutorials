@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات رادار ديناميكية في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -222,11 +217,3 @@ A1: مكتبة قوية لإنشاء عروض PowerPoint والتلاعب بها
 - **يدعم**: [احصل على المساعدة في المنتدى](https://forum.aspose.com/c/slides/11)
 
 استكشف Aspose.Slides لـ .NET لرفع مستوى عروضك التقديمية باستخدام مخططات الرادار المذهلة وأكثر من ذلك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

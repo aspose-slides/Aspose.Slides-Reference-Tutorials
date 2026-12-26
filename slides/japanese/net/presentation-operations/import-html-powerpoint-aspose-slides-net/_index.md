@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して HTML を PowerPoint にインポートする方法: ステップバイステップ ガイド
 
 ## 導入
@@ -167,11 +162,3 @@ A5: HTMLが適切に作成されているか、サポートされていないタ
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET のパワーを活用することで、プレゼンテーションを簡単かつプロフェッショナルなものに仕上げることができます。楽しいプレゼンテーションを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

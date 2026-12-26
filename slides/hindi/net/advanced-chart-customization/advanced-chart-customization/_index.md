@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में उन्नत चार्ट अनुकूलन
-
 
 कई अनुप्रयोगों में डेटा प्रस्तुति का एक अनिवार्य हिस्सा दृश्य रूप से आकर्षक और जानकारीपूर्ण चार्ट बनाना है। .NET के लिए Aspose.Slides चार्ट अनुकूलन के लिए मजबूत उपकरण प्रदान करता है, जिससे आप अपने चार्ट के हर पहलू को ठीक कर सकते हैं। इस ट्यूटोरियल में, हम .NET के लिए Aspose.Slides का उपयोग करके उन्नत चार्ट अनुकूलन तकनीकों का पता लगाएंगे।
 
@@ -312,11 +305,3 @@ Aspose.Slides for .NET विभिन्न .NET संस्करणों �
 
 ### मैं .NET के लिए Aspose.Slides के अधिक ट्यूटोरियल और उदाहरण कहां पा सकता हूं?
 आप Aspose.Slides पर ट्यूटोरियल, कोड उदाहरण और दस्तावेज़ों का खजाना पा सकते हैं [वेबसाइट](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

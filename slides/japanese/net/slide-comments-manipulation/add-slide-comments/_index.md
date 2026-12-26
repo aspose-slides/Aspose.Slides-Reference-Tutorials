@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドにコメントを追加する
-
 
 プレゼンテーション管理の世界では、スライドにコメントを追加できる機能は画期的なツールとなり得ます。コメントはコラボレーションを促進するだけでなく、スライドの内容を理解し、修正する上でも役立ちます。強力で多用途なライブラリであるAspose.Slides for .NETを使えば、プレゼンテーションのスライドに簡単にコメントを追加できます。このステップバイステップガイドでは、Aspose.Slides for .NETを使ってスライドにコメントを追加する手順を解説します。経験豊富な開発者の方にも、.NET開発の初心者の方にも、このチュートリアルは必要な情報をすべて提供します。
 
@@ -112,11 +105,3 @@ Aspose.Slides for .NET を .NET アプリケーションに統合するには、
 ### 5. 購入前に Aspose.Slides for .NET を試用できますか?
 
 はい、無料トライアルでAspose.Slides for .NETをお試しください。 [Aspose.Slides 無料トライアルページ](https://releases.aspose.com/) 始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

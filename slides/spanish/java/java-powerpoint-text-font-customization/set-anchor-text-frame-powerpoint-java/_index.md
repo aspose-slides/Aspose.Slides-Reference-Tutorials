@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el ancla del marco de texto en PowerPoint con Java
 
 ## Introducción
@@ -79,11 +73,3 @@ Puedes obtener una licencia temporal [aquí](https://purchase.aspose.com/tempora
 Sí, puedes descargar una prueba gratuita [aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo obtener soporte para Aspose.Slides para Java?
 Puedes visitar el foro de soporte [aquí](https://forum.aspose.com/c/slides/11) Para cualquier consulta o asistencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

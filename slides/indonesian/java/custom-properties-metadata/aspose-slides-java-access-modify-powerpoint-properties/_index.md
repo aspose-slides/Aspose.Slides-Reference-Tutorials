@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses dan Memodifikasi Properti Kustom PowerPoint dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Untuk eksplorasi dan dukungan lebih lanjut:
 - **Dokumentasi**: [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Pembelian**: Beli lisensi di [Aspose Pembelian](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

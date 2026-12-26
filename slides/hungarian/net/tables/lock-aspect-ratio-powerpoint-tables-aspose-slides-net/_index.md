@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képarány rögzítése PowerPoint-táblázatokban az Aspose.Slides for .NET használatával: Átfogó útmutató
 ## Bevezetés
 A mai dinamikus prezentációs világban az egységes dizájn fenntartása kulcsfontosságú a professzionális megjelenésű diák elkészítéséhez. A PowerPoint C#-ban történő használata során a fejlesztők egyik gyakori kihívása a táblázatok alakzatainak módosítása a képarány megőrzése mellett. Ez az útmutató bemutatja, hogyan zárolhatja vagy oldhatja fel egy táblázat alakzatának képarányát egy PowerPoint-bemutatóban az Aspose.Slides .NET használatával, biztosítva, hogy a táblázatok minden alkalommal tökéletesen nézzenek ki.
@@ -108,11 +103,3 @@ A5: Optimalizálás csak a szükséges elemek feldolgozásával, és hatékony m
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 Indulj el a professzionális prezentációk készítésének útjára az Aspose.Slides segítségével, és fedezd fel az összes hatékony funkcióját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ ngắt trong Java Slides
 
 # Giới thiệu về Hỗ trợ Ngắt trong Java Slides với Aspose.Slides cho Java
@@ -141,11 +135,3 @@ Xử lý ngắt đặc biệt hữu ích trong các tình huống mà bạn cầ
 ### Tôi có thể truy cập thêm tài nguyên và tài liệu về Aspose.Slides for Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu, hướng dẫn và ví dụ toàn diện về Aspose.Slides cho Java trên [Trang web Aspose](https://reference.aspose.com/slides/java/)Ngoài ra, bạn có thể liên hệ với nhóm hỗ trợ Aspose để được trợ giúp cho trường hợp sử dụng cụ thể của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

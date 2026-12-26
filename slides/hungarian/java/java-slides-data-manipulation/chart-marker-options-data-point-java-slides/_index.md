@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramjelölő beállítások az adatpontokon Java diákban
-
 
 ## Bevezetés a Java diák adatpontjainak diagramjelölő beállításaiba
 
@@ -162,11 +155,3 @@ Igen, a diagram különböző aspektusait, beleértve a címeket, tengelyeket, a
 ### Hol férhetek hozzá az Aspose.Slides Java dokumentációjához és letöltéseihez?
 
 A dokumentációt megtalálod a következő címen: [itt](https://reference.aspose.com/slides/java/) és töltse le a könyvtárat innen [itt](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
