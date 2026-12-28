@@ -27,11 +27,7 @@ schemas:
   type: TechArticle
 - questions:
   - answer: '`Presentation` from `com.aspose.slides`.'
-    question: "Add chart to slide** and configure it as a clustered column chart.
-      \ \n- **Create grouped column chart** by defining grouping levels for categories.
-      \ \n- **Insert data series chart** so your data is displayed correctly.  \n-
-      Save the finished presentation as a PPTX file.\n\n## Quick answers\n- **What
-      is the primary class?"
+    question: What is the primary class?
   - answer: '`ChartType.ClusteredColumn`.'
     question: Which chart type is used?
   - answer: A free trial works, but a license removes evaluation limits.

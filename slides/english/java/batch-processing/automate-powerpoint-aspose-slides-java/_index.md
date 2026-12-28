@@ -11,20 +11,19 @@ keywords:
 - how to batch slides
 - temporary license aspose
 schemas:
-- type: TechArticle
+- author: Aspose
+  dateModified: '2026-05-23'
+  description: Learn how to remove image crop, batch process slides, and manipulate
+    PowerPoint shapes using Aspose.Slides for Java with Maven integration and a temporary
+    license.
   headline: Remove Image Crop from PowerPoint with Aspose.Slides for Java – A Comprehensive
     Guide to Batch Processing
-  description: Learn how to remove image crop, batch process slides, and manipulate
+  type: TechArticle
+- description: Learn how to remove image crop, batch process slides, and manipulate
     PowerPoint shapes using Aspose.Slides for Java with Maven integration and a temporary
     license.
-  dateModified: '2026-05-23'
-  author: Aspose
-- type: HowTo
   name: Remove Image Crop from PowerPoint with Aspose.Slides for Java – A Comprehensive
     Guide to Batch Processing
-  description: Learn how to remove image crop, batch process slides, and manipulate
-    PowerPoint shapes using Aspose.Slides for Java with Maven integration and a temporary
-    license.
   steps:
   - name: Define File Path
     text: Replace `"YOUR_DOCUMENT_DIRECTORY/CroppedImage.pptx"` with the actual location
@@ -41,32 +40,21 @@ schemas:
   - name: Delete Cropped Areas
     text: '**Definition anchor:** The `deletePictureCroppedAreas()` method removes
       cropping metadata from a picture, restoring its original dimensions.'
-- type: FAQPage
-  questions:
-  - question: 'Remove image crop** from a picture frame efficiently.
-
-      - Save the updated presentation and process many files in a batch.
-
-      - Set up Maven dependencies and apply a temporary license.
-
-
-      Let’s dive in and see how you can automate this routine task!
-
-
-      ## Quick Answers
-
-      - **How do I remove image crop?'
-    answer: Call `deletePictureCroppedAreas()` on the picture’s image object after
+  type: HowTo
+- questions:
+  - answer: Call `deletePictureCroppedAreas()` on the picture’s image object after
       loading the slide.
-  - question: Which Maven artifact is required?
-    answer: '`com.aspose:aspose-slides:25.4` (or latest) added to your `pom.xml`.'
-  - question: Can I process dozens of files at once?
-    answer: Yes—loop through a directory and apply the same steps to each presentation.
-  - question: Do I need a license for batch jobs?
-    answer: A temporary license works for testing; a commercial license is required
+    question: How do I remove image crop?
+  - answer: '`com.aspose:aspose-slides:25.4` (or latest) added to your `pom.xml`.'
+    question: Which Maven artifact is required?
+  - answer: Yes—loop through a directory and apply the same steps to each presentation.
+    question: Can I process dozens of files at once?
+  - answer: A temporary license works for testing; a commercial license is required
       for production.
-  - question: Is memory usage a concern?
-    answer: Use try‑with‑resources and process slides one at a time to keep RAM low.
+    question: Do I need a license for batch jobs?
+  - answer: Use try‑with‑resources and process slides one at a time to keep RAM low.
+    question: Is memory usage a concern?
+  type: FAQPage
 ---
 
 # Remove Image Crop from PowerPoint with Aspose.Slides for Java – A Comprehensive Guide to Batch Processing

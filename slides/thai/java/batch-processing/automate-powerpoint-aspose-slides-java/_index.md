@@ -42,19 +42,7 @@ schemas:
 - questions:
   - answer: Call `deletePictureCroppedAreas()` on the picture’s image object after
       loading the slide.
-    question: 'Remove image crop** from a picture frame efficiently.
-
-      - Save the updated presentation and process many files in a batch.
-
-      - Set up Maven dependencies and apply a temporary license.
-
-
-      Let’s dive in and see how you can automate this routine task!
-
-
-      ## Quick Answers
-
-      - **How do I remove image crop?'
+    question: How do I remove image crop?
   - answer: '`com.aspose:aspose-slides:25.4` (or latest) added to your `pom.xml`.'
     question: Which Maven artifact is required?
   - answer: Yes—loop through a directory and apply the same steps to each presentation.

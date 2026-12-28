@@ -34,8 +34,8 @@ schemas:
   - name: add chart title (add chart title)
     text: '*Tip:* Using a bold, gray title makes the chart instantly recognizable.'
   - name: format axes and add grid lines (add grid lines)
-    text: '#### Vertical axis formatting *Why this matters:* Clear grid lines and
-      rotated labels improve readability, especially when data points are dense.'
+    text: Vertical axis formatting *Why this matters:* Clear grid lines and rotated
+      labels improve readability, especially when data points are dense.
   - name: save the presentation
     text: '*Result:* You now have a PowerPoint file (`FormattedChart_out.pptx`) containing
       a fully formatted line chart.'
