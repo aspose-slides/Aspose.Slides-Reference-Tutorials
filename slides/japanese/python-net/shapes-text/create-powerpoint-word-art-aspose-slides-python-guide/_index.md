@@ -190,7 +190,7 @@ Aspose.Slides for Pythonを使って、魅力的なPowerPointワードアート�
 ## FAQセクション
 
 **Q: Aspose.Slides をインストールするにはどうすればよいですか?**
-A: pipを使ってインストールします `pip install aspose。slides`.
+A: pipを使ってインストールします `pip install aspose.slides`.
 
 **Q: テキストにのみ 3D 効果を適用できますか?**
 A: はい、テキスト部分の 3D 効果を個別に設定できます。

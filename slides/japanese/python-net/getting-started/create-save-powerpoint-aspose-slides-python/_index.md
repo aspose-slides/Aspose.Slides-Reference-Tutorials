@@ -137,7 +137,7 @@ Aspose.Slides for Python を使用して、PowerPoint ファイルを作成し�
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **ストリームを使用してプレゼンテーションを PPTX 以外の形式で保存できますか?**  
 はい、希望の形式を指定してください `SaveFormat` 電話するとき `save()`。

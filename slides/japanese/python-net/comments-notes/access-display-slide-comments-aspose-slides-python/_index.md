@@ -25,7 +25,7 @@ Pythonを使ってPowerPointプレゼンテーションからプログラム的�
 
 ### 必要なライブラリとバージョン
 
-- **Python 用 Aspose.Slides**: pip 経由でインストール: `pip install aspose。slides`.
+- **Python 用 Aspose.Slides**: pip 経由でインストール: `pip install aspose.slides`.
 - **パイソン**バージョン3.6以上を推奨します。
 
 ### 環境設定要件
@@ -47,7 +47,7 @@ pip 経由でライブラリをインストールします。
 ```bash
 pip install aspose.slides
 ```
-このコマンドは、最新バージョンを取得してインストールします。 `Aspose。Slides for Python`.
+このコマンドは、最新バージョンを取得してインストールします。 `Aspose.Slides for Python`.
 
 ### ライセンス取得手順
 
@@ -74,7 +74,7 @@ class PresentationContext:
 
 ## 実装ガイド: スライドコメントのアクセスと表示
 
-スライドのコメントにアクセスして表示するプロセスを分解してみましょう。 `Aspose。Slides for Python`.
+スライドのコメントにアクセスして表示するプロセスを分解してみましょう。 `Aspose.Slides for Python`.
 
 ### 機能の概要
 

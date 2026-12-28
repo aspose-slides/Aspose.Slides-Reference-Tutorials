@@ -135,7 +135,7 @@ import aspose.slides as slides
 一个允许使用 Python 以编程方式操作 PowerPoint 文件的库。
 
 **如何安装 Aspose.Slides？**  
-通过 pip 安装： `pip install aspose。slides`.
+通过 pip 安装： `pip install aspose.slides`.
 
 **我可以在不购买 Aspose.Slides 的情况下使用此功能吗？**  
 是的，先免费试用一下，测试一下功能。

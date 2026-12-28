@@ -23,7 +23,7 @@
 
 在深入实施之前，请确保您已具备以下条件：
 - **Python环境：** 您需要在系统上安装 Python 3.6 或更高版本。
-- **Aspose.Slides for Python库：** 使用 pip 安装最新版本 `pip install aspose。slides`.
+- **Aspose.Slides for Python库：** 使用 pip 安装最新版本 `pip install aspose.slides`.
 - **库和依赖项：** 熟悉 Python 中的基本文件操作会很有帮助。
 
 设置这些组件将为顺利实施过程奠定基础。

@@ -185,7 +185,7 @@ Aspose.Slides for Python を使用してエラーバーチャートを作成し�
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pipを使ってインストールする `pip install aspose。slides`.
+pipを使ってインストールする `pip install aspose.slides`.
 
 **バブル チャート以外の種類のグラフでもエラー バーを使用できますか?**  
 はい、Aspose.Slides でサポートされているさまざまなグラフ タイプにエラー バーを適用できます。

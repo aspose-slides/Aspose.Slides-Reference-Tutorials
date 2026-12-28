@@ -145,7 +145,7 @@ extract_animation_effects('YOUR_DOCUMENT_DIRECTORY/shapes_animation_example.pptx
 是的，只要動畫應用於這些投影片中的形狀。
 
 **如果安裝失敗我該怎麼辦？**  
-檢查你的 Python 版本並嘗試使用以下方法重新安裝 `pip install --force-reinstall aspose。slides`.
+檢查你的 Python 版本並嘗試使用以下方法重新安裝 `pip install --force-reinstall aspose.slides`.
 
 **如何獲得進階功能支援？**  
 訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區專家的協助。

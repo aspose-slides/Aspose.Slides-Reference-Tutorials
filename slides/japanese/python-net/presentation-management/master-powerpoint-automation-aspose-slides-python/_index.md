@@ -153,7 +153,7 @@ Aspose.Slides for Python は、PowerPoint プレゼンテーションをプロ�
 
 **2. Aspose.Slides for Python をインストールするにはどうすればよいですか?**
 
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **3. プレゼンテーション内の既存のスライドを変更できますか?**
 

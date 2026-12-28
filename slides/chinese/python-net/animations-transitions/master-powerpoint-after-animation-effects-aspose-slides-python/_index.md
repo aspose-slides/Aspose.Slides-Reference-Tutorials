@@ -182,7 +182,7 @@ pres.save("YOUR_OUTPUT_DIRECTORY/AnimationAfterEffect-out.pptx", slides.export.S
 
 ## 常见问题解答部分
 **问题1：如何安装 Aspose.Slides for Python？**
-A1：使用 pip 安装 `pip install aspose。slides`.
+A1：使用 pip 安装 `pip install aspose.slides`.
 
 **Q2：我可以一次更改所有幻灯片上的动画效果吗？**
 A2：是的，您可以通过遍历演示文稿中的每张幻灯片来将更改应用于多张幻灯片。

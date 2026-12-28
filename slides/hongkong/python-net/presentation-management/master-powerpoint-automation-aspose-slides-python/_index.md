@@ -153,7 +153,7 @@ Aspose.Slides for Python 是一個函式庫，可讓您以程式設計方式建�
 
 **2. 如何安裝 Aspose.Slides for Python？**
 
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **3. 我可以修改簡報中現有的投影片嗎？**
 

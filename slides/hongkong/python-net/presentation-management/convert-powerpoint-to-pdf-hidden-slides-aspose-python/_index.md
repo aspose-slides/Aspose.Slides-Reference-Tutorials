@@ -108,7 +108,7 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 一個強大的庫，可讓您在 Python 應用程式中操作 PowerPoint 簡報。
 
 **如何安裝 Aspose.Slides？**  
-使用命令 `pip install aspose。slides`.
+使用命令 `pip install aspose.slides`.
 
 **我可以轉換沒有隱藏投影片的幻燈片嗎？**  
 是的，只需設定 `pdf_options。show_hidden_slides = False`.

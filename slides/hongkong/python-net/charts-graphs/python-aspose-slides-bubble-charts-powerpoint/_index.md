@@ -22,7 +22,7 @@
 ## 先決條件
 在開始之前，請確保您已：
 - **庫和依賴項**：已安裝 Python（建議使用 3.x 版本）。
-- **Aspose.Slides for Python**：使用安裝 `pip install aspose。slides`.
+- **Aspose.Slides for Python**：使用安裝 `pip install aspose.slides`.
 - **環境設定**：Python 程式設計的基礎知識是有益的。
 - **許可資訊**：了解如何從 Aspose 取得免費試用版或臨時授權。
 

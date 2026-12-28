@@ -74,7 +74,7 @@ class PresentationExample:
 
 ### 添加自定义样式的注释幻灯片
 
-本节将指导您使用以下方式访问和修改笔记幻灯片的样式 `aspose。slides`.
+本节将指导您使用以下方式访问和修改笔记幻灯片的样式 `aspose.slides`.
 
 #### 步骤 1：加载现有演示文稿
 

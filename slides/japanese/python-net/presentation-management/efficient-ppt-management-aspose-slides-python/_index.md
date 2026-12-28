@@ -126,7 +126,7 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/large_presentation.pptx", load
 
 ### トラブルシューティングのヒント
 - ドキュメントのパスが正しく、アクセス可能であることを確認してください。
-- Aspose.Slidesが正しくインストールされているか確認するには、以下のコマンドでバージョンを確認してください。 `pip show aspose。slides`.
+- Aspose.Slidesが正しくインストールされているか確認するには、以下のコマンドでバージョンを確認してください。 `pip show aspose.slides`.
 - パフォーマンスの問題が解決しない場合は、読み込む前にスライドのコンテンツを最適化することを検討してください。
 
 ## 実用的な応用

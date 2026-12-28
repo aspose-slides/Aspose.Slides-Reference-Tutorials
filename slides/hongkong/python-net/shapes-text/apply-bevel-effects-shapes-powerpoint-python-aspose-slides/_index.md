@@ -23,7 +23,7 @@
 ### 先決條件
 要遵循本教程，請確保您已具備：
 - 安裝了 Python（建議使用 3.6 或更高版本）。
-- 透過 pip 安裝 Aspose.Slides 函式庫 `pip install aspose。slides`.
+- 透過 pip 安裝 Aspose.Slides 函式庫 `pip install aspose.slides`.
 - Python 程式設計和使用函式庫的基本知識。
 - 用於編寫和執行程式碼的文字編輯器或 IDE。
 
@@ -151,7 +151,7 @@ pres.save(f"{directory}/shapes_apply_bevel_effects_out.pptx")
 它是一個用於以程式設計方式建立和操作 PowerPoint 簡報的程式庫，可讓您自動建立投影片並增強視覺效果。
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip 套件管理器： `pip install aspose。slides`.
+使用 pip 套件管理器： `pip install aspose.slides`.
 
 **我可以使用 Aspose.Slides 應用其他 3D 效果嗎？**  
 是的，除了斜面效果外，您還可以探索各種 3D 格式和預設來自訂您的投影片。

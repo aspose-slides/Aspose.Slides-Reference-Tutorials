@@ -130,7 +130,7 @@ presentation.save(f"{directory}/shapes_filltype_solid_out.pptx", slides.export.S
 Aspose.Slides for Python 讓您以程式設計方式建立、修改和轉換 PowerPoint 簡報。
 
 **2. 如何安裝 Aspose.Slides for Python？**
-您可以使用 pip 安裝它： `pip install aspose。slides`.
+您可以使用 pip 安裝它： `pip install aspose.slides`.
 
 **3. 我可以用純色以外的顏色填滿形狀嗎？**
 是的，Aspose.Slides 支援各種填充類型，包括漸層和圖案。

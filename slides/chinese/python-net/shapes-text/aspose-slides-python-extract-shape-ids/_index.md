@@ -143,7 +143,7 @@ print(str(shape_id))                      # 打印出来
 允许以编程方式创建、操作和提取 PowerPoint 文件信息的库。
 
 **如何安装 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以一次性从所有幻灯片中提取形状 ID 吗？**  
 是的，迭代 `presentation.slides` 访问每张幻灯片及其形状。

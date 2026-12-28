@@ -74,7 +74,7 @@ class PresentationExample:
 
 ### 新增自訂樣式的註釋投影片
 
-本節將引導您使用以下方式存取和修改筆記投影片的樣式 `aspose。slides`.
+本節將引導您使用以下方式存取和修改筆記投影片的樣式 `aspose.slides`.
 
 #### 步驟 1：載入現有簡報
 

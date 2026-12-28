@@ -147,7 +147,7 @@ with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/iterate_shapes.pptx') as pres:
 ## 常見問題部分
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **上下文管理器在本教程中的作用是什麼？**  
 上下文管理器確保演示文件正確關閉，防止資源洩漏。

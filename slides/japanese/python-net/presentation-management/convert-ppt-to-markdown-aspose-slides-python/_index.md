@@ -23,7 +23,7 @@ PowerPointプレゼンテーションをMarkdown形式に変換することは�
 
 続行する前に、次の条件が満たされていることを確認してください。
 - **Python環境**システムに Python 3.6 以降がインストールされていること。
-- **Aspose.Slides ライブラリ**: pipでインストールするには `pip install aspose。slides`.
+- **Aspose.Slides ライブラリ**: pipでインストールするには `pip install aspose.slides`.
 - **Pythonの基礎知識**基本的な Python 構文とファイル処理に関する知識が必要です。
 - **PowerPointファイル**変換可能な PowerPoint プレゼンテーション (.pptx)。
 

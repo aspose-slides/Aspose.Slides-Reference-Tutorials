@@ -139,7 +139,7 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 一個使用 Python 建立、修改和轉換 PowerPoint 簡報的強大函式庫。
 
 **如何開始使用 Aspose.Slides？**  
-首先透過 pip 安裝它： `pip install aspose。slides`.
+首先透過 pip 安裝它： `pip install aspose.slides`.
 
 **我可以向任何占位符類型添加自訂文字嗎？**  
 是的，您可以定位不同類型的佔位符，例如標題和副標題。

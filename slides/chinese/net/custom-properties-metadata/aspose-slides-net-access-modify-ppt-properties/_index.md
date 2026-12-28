@@ -215,7 +215,7 @@ documentInfo.WriteBindedPresentation(resultPath);
 ### 常见问题解答部分
 
 **问题1：如何在 Visual Studio 中安装 Aspose.Slides for .NET？**
-- 使用 NuGet 包管理器或 CLI 命令 `dotnet add package Aspose。Slides`.
+- 使用 NuGet 包管理器或 CLI 命令 `dotnet add package Aspose.Slides`.
 
 **问题2：我可以使用 Aspose.Slides 修改所有文档属性吗？**
 - 虽然您可以修改某些布尔属性，但其他属性是只读的。

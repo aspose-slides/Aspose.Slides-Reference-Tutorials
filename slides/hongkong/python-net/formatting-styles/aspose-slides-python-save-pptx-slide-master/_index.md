@@ -22,7 +22,7 @@
 ## 先決條件
 在開始之前，請確保您已具備以下條件：
 - **Python 環境**：您的機器上安裝了 Python 3.6 或更高版本。
-- **Aspose.Slides 庫**：使用 pip 安裝 `pip install aspose。slides`.
+- **Aspose.Slides 庫**：使用 pip 安裝 `pip install aspose.slides`.
 - **許可證資訊**：要獲得完整功能，請從 Aspose 取得臨時許可證。
 
 您需要熟悉 Python 程式設計的基本知識以及透過 pip 使用函式庫。

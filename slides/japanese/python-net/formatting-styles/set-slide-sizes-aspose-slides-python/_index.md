@@ -120,7 +120,7 @@ output_path = 'YOUR_OUTPUT_DIRECTORY/layout_slide_size_scale_out.pptx'
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **Aspose.Slides のライセンス オプションは何ですか?**  
 完全なライセンスを購入するか、評価目的で一時的なライセンスを取得できます。

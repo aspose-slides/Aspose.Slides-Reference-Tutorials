@@ -93,7 +93,7 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_precision_of_data_out.pptx", slides.expo
 ## 常见问题解答部分
 
 **如何安装 Aspose.Slides for Python？**  
-使用命令： `pip install aspose。slides`.
+使用命令： `pip install aspose.slides`.
 
 **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
 是的，但有限制。您可以考虑购买临时许可证或完整许可证以扩展功能。

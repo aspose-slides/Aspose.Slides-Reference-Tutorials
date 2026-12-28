@@ -159,7 +159,7 @@ Aspose.Slides for Python を使用して、PowerPoint の図形にグラデー�
 Python を使用してプログラムで PowerPoint プレゼンテーションを操作するためのライブラリ。
 
 **Aspose.Slides をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **他の図形にもグラデーションを適用できますか?**  
 はい、Aspose.Slides でサポートされているさまざまな図形にグラデーション塗りつぶしを適用できます。

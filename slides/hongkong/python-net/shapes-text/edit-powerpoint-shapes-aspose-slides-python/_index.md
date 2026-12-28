@@ -179,7 +179,7 @@ import aspose.pydrawing as drawing
 ## 常見問題部分
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **我可以編輯形狀而不修改其原始路徑嗎？**  
 是的，您可以覆蓋新路徑，同時保留原始路徑。

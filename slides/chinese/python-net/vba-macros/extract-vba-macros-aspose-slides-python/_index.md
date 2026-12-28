@@ -143,7 +143,7 @@ for module in pres.vba_project.modules:
 一个强大的库，可以以编程方式操作 PowerPoint 演示文稿。
 
 **如何安装 Aspose.Slides？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以从未启用宏的演示文稿中提取宏吗？**  
 不，你需要一个 `.pptm` 嵌入 VBA 项目的文件。

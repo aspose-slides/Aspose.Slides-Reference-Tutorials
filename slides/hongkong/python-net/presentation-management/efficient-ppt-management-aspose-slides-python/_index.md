@@ -126,7 +126,7 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/large_presentation.pptx", load
 
 ### 故障排除提示
 - 確保您的文件路徑正確且可存取。
-- 透過檢查其版本來驗證 Aspose.Slides 是否已正確安裝 `pip show aspose。slides`.
+- 透過檢查其版本來驗證 Aspose.Slides 是否已正確安裝 `pip show aspose.slides`.
 - 如果效能問題仍然存在，請考慮在載入之前優化投影片內容。
 
 ## 實際應用

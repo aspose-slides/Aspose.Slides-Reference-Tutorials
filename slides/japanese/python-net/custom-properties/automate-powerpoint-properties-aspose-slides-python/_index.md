@@ -121,7 +121,7 @@ PowerPoint のプロパティを変更すると便利な実際のアプリケー
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-コマンドを使用する `pip install aspose。slides`.
+コマンドを使用する `pip install aspose.slides`.
 
 **著者とタイトル以外のプロパティを変更できますか?**  
 はい、Aspose.Slides を使用すると、さまざまなドキュメント プロパティを編集できます。

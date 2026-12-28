@@ -191,7 +191,7 @@ def initialize_presentation():
 ## 常見問題部分
 
 **如何安裝 Aspose.Slides for Python？**  
-使用安裝 `pip install aspose。slides`.
+使用安裝 `pip install aspose.slides`.
 
 **我可以使用任何格式的圖像作為標記嗎？**  
 是的，確保影像路徑正確且受您的環境支援。

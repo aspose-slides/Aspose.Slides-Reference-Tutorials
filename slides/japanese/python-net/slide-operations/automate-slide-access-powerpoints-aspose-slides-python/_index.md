@@ -102,7 +102,7 @@ Aspose.Slides は他の Python ライブラリともシームレスに統合さ�
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip 経由でインストール: `pip install aspose。slides`.
+pip 経由でインストール: `pip install aspose.slides`.
 
 **最初のスライド以外のスライドにアクセスできますか?**  
 はい、スライドインデックスを使用して特定のスライドにアクセスできます（例： `pres.slides[1]` （2 番目のスライドについて）

@@ -132,7 +132,7 @@ def demonstrate_font_fallback():
 如果主字體中沒有特定字符，它可以確保使用替代字體。
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **我可以在單一後備規則中使用多種字體嗎？**  
 是的，您可以指定多種字體，以逗號分隔。

@@ -165,7 +165,7 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 ## 常见问题解答部分（H2）
 
 **如何安装 Aspose.Slides for .NET？**  
-使用 NuGet 安装 `Install-Package Aspose。Slides`.
+使用 NuGet 安装 `Install-Package Aspose.Slides`.
 
 **我可以选择性地对齐组形状内的形状吗？**  
 是的，使用 `AlignShapes` 具有特定指标的方法。

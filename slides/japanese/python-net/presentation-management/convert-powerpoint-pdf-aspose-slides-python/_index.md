@@ -134,7 +134,7 @@ Aspose.Slides for Pythonを使ってPowerPointファイルをPDFに変換する�
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **複数のプレゼンテーションを一度に変換できますか?**  
 はい、ファイルを反復処理して変換関数を適用します。

@@ -23,7 +23,7 @@
 ### 前提条件
 このチュートリアルを実行するには、次のものを用意してください。
 - Python がインストールされています (バージョン 3.6 以上を推奨)。
-- Aspose.Slidesライブラリはpip経由でインストールされます。 `pip install aspose。slides`.
+- Aspose.Slidesライブラリはpip経由でインストールされます。 `pip install aspose.slides`.
 - Python プログラミングとライブラリの操作に関する基本的な知識。
 - コードを記述して実行するためのテキスト エディターまたは IDE。
 
@@ -151,7 +151,7 @@ Aspose.Slides をデータ システムに統合すると、動的なプレゼ�
 これは、PowerPoint プレゼンテーションをプログラムで作成および操作するために設計されたライブラリであり、スライドの作成を自動化し、視覚効果を強化することができます。
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip パッケージ マネージャーを使用します。 `pip install aspose。slides`.
+pip パッケージ マネージャーを使用します。 `pip install aspose.slides`.
 
 **Aspose.Slides を使用して他の 3D 効果を適用できますか?**  
 はい、ベベル効果以外にも、さまざまな 3D 形式やプリセットを試してスライドをカスタマイズできます。

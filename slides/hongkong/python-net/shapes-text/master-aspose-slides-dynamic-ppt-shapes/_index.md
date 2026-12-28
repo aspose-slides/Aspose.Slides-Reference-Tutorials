@@ -19,7 +19,7 @@
 ### 先決條件
 在開始之前，請確保您具備以下條件：
 #### 所需的函式庫、版本和相依性
-- **Aspose.Slides for Python**：處理 PowerPoint 簡報的主要資料庫。使用 pip 安裝 `pip install aspose。slides`.
+- **Aspose.Slides for Python**：處理 PowerPoint 簡報的主要資料庫。使用 pip 安裝 `pip install aspose.slides`.
 - **Python 環境**：確保您的系統上安裝了 Python 3.x。
 #### 環境設定要求
 您需要一個適當的開發環境來執行 Python 腳本，例如 PyCharm、VSCode 或命令列。

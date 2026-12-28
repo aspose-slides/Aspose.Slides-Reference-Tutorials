@@ -134,7 +134,7 @@ Aspose.Slides を使用する場合:
 PowerPoint プレゼンテーションをプログラムで操作するための強力なライブラリ。
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **ライセンスなしで Aspose.Slides を使用できますか?**  
 はい、ただし制限があります。より多くの機能をご利用いただくには、一時ライセンスまたはフルライセンスの取得をご検討ください。

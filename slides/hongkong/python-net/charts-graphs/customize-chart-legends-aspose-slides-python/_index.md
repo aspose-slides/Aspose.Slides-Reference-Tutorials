@@ -120,7 +120,7 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 它是一個允許使用 Python 以程式設計方式操作 PowerPoint 簡報的程式庫。
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以在多種圖表類型上使用它嗎？**  
 是的，客製化技術適用於 Aspose.Slides 中可用的各種圖表類型。

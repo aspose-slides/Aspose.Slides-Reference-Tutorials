@@ -145,7 +145,7 @@ print("Lines Count after changing shape width =", para.get_lines_count())
 ## 常見問題部分
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以不購買就使用 Aspose.Slides 嗎？**  
 是的，可以免費試用。

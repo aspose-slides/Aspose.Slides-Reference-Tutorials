@@ -121,7 +121,7 @@ IPortionFormatEffectiveData effectivePortionFormat = localPortionFormat.GetEffec
 Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員以程式設計方式操作 PowerPoint 簡報，而無需伺服器上的 Microsoft Office。
 
 **2. 如何在我的專案中安裝 Aspose.Slides for .NET？**
-使用 NuGet 套件管理器安裝 `Install-Package Aspose.Slides.NET` 或透過 .NET CLI 使用 `dotnet add package Aspose。Slides`.
+使用 NuGet 套件管理器安裝 `Install-Package Aspose.Slides.NET` 或透過 .NET CLI 使用 `dotnet add package Aspose.Slides`.
 
 **3. 我可以使用 Aspose.Slides 修改現有的 PowerPoint 簡報嗎？**
 是的，您可以透過程式設計方式載入、編輯和儲存現有簡報。

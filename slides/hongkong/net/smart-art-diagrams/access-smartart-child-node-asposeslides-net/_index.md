@@ -138,7 +138,7 @@ string outString = string.Format("j = {0}, Text = {1}, Level = {2}, Position = {
 ## 常見問題部分
 
 **問題1：如何安裝 Aspose.Slides for .NET？**
-A1：透過 NuGet 套件管理器安裝 `Install-Package Aspose。Slides`.
+A1：透過 NuGet 套件管理器安裝 `Install-Package Aspose.Slides`.
 
 **Q2：我可以一次造訪多個子節點嗎？**
 A2：是的，迭代 `ChildNodes` 集合來單獨處理每個節點。

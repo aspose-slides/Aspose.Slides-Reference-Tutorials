@@ -102,7 +102,7 @@ Aspose.Slides 还与其他 Python 库无缝集成，增强了其更广泛的应�
 ## 常见问题解答部分
 
 **如何安装 Aspose.Slides for Python？**  
-通过 pip 安装： `pip install aspose。slides`.
+通过 pip 安装： `pip install aspose.slides`.
 
 **我是否可以访问第一张幻灯片以外的幻灯片？**  
 是的，使用幻灯片索引来访问任何特定的幻灯片（例如， `pres.slides[1]` （见第二张幻灯片）。

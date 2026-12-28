@@ -139,7 +139,7 @@ presentation.save(out_dir + "charts_change_chart_category_axis_out.pptx", slides
 ## 常見問題部分
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以更改圖表中的其他類型的軸嗎？**  
 是的，使用類似的方法來探索垂直軸或次軸。

@@ -93,7 +93,7 @@ Aspose.Slides for Pythonを使って、グラフを正確に作成し、書式�
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-次のコマンドを使用します: `pip install aspose。slides`.
+次のコマンドを使用します: `pip install aspose.slides`.
 
 **ライセンスなしで Aspose.Slides を使用できますか?**  
 はい、ただし制限があります。機能を拡張するには、一時ライセンスまたはフルライセンスの取得をご検討ください。

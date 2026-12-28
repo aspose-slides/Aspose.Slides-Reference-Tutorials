@@ -24,7 +24,7 @@ Aspose.Slides for .NET 是一个功能强大的库，使开发人员能够无缝
    ```
 
 3. 添加所需参考  
-   在您的 Visual Studio 项目中，添加对 `Aspose。Slides.dll`.
+   在您的 Visual Studio 项目中，添加对 `Aspose.Slides.dll`.
 
 4. 导入命名空间  
    在代码开头添加必要的命名空间：

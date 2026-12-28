@@ -190,7 +190,7 @@ Aspose.Slides 功能强大，有效管理资源可确保性能平稳运行：
 ## 常见问题解答部分
 
 **问：如何安装 Aspose.Slides？**
-答：使用 pip 安装 `pip install aspose。slides`.
+答：使用 pip 安装 `pip install aspose.slides`.
 
 **问：我可以只将 3D 效果应用于文本吗？**
 答：是的，您可以单独为文本部分配置 3D 效果。

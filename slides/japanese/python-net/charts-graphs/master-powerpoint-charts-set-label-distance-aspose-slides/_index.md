@@ -128,7 +128,7 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 **説明**このコードは編集したプレゼンテーションを保存します。 `"YOUR_OUTPUT_DIRECTORY"` システム上の実際のパスを使用します。
 
 ### トラブルシューティングのヒント
-- **エラー: インポートエラー**Aspose.Slidesが正しくインストールされていることを確認してください。 `pip install aspose。slides`.
+- **エラー: インポートエラー**Aspose.Slidesが正しくインストールされていることを確認してください。 `pip install aspose.slides`.
 - **チャートが表示されない**スライドの寸法内での可視性を確保するために、グラフの位置とサイズのパラメータを確認します。
   
 ## 実用的な応用

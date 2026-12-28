@@ -165,7 +165,7 @@ def manage_individual_notes_slide_header_footer():
 當然，每張幻燈片的頁首/頁尾管理器都允許獨特的客製化。
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip 指令： `pip install aspose。slides`.
+使用 pip 指令： `pip install aspose.slides`.
 
 **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
 您可以從免費試用開始，但要獲得完整功能，建議取得許可證。

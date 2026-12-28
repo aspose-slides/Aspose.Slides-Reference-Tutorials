@@ -143,7 +143,7 @@ Aspose.Slides for Pythonを使ってPowerPointプレゼンテーションからV
 PowerPoint プレゼンテーションをプログラムで操作できるようにする強力なライブラリ。
 
 **Aspose.Slides をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **マクロが有効になっていないプレゼンテーションからマクロを抽出できますか?**  
 いいえ、 `.pptm` VBA プロジェクトが埋め込まれたファイル。

@@ -134,7 +134,7 @@ Aspose.Slides for Python 开辟了无数的可能性：
 一个强大的库，用于以编程方式操作 PowerPoint 演示文稿。
 
 **如何安装 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
 是的，但有限制。请考虑购买临时许可证或完整许可证以获得更多功能。

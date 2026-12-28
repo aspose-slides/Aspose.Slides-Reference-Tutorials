@@ -145,7 +145,7 @@ dbl_rows = [70, 70, 70, 70]  # 行高（以磅为单位）
 A1：它是一个允许开发人员在 Python 应用程序中创建、操作和转换 PowerPoint 演示文稿的库。
 
 **问题 2：我可以使用红色以外的颜色自定义表格边框吗？**
-A2：是的，您可以更改 `solid_fill_color.color` 属性为定义的任何颜色 `aspose。pydrawing.Color`.
+A2：是的，您可以更改 `solid_fill_color.color` 属性为定义的任何颜色 `aspose.pydrawing.Color`.
 
 **Q3：如何将演示文稿保存到特定目录？**
 A3：使用 `pres.save()` 方法并提供所需的文件路径作为参数。

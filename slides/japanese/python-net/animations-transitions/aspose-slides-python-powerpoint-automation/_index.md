@@ -145,7 +145,7 @@ Aspose.Slides for Python を使って PowerPoint プレゼンテーションを�
 はい、アニメーションがスライド内の図形に適用されている場合は可能です。
 
 **インストールに失敗した場合はどうすればいいですか?**  
-Pythonのバージョンを確認し、再インストールしてみてください。 `pip install --force-reinstall aspose。slides`.
+Pythonのバージョンを確認し、再インストールしてみてください。 `pip install --force-reinstall aspose.slides`.
 
 **高度な機能のサポートを受けるにはどうすればよいですか?**  
 訪問 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) コミュニティの専門家からのサポートを受けることができます。

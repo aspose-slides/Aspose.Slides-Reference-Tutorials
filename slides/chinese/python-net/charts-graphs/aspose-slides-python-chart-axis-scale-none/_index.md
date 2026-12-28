@@ -96,7 +96,7 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_time_unit_type_enum_out.pptx", slides.ex
 ## 常见问题解答部分
 
 **如何更新 Aspose.Slides？**  
-使用 `pip install --upgrade aspose。slides`.
+使用 `pip install --upgrade aspose.slides`.
 
 **我可以将水平轴和垂直轴刻度都设置为“无”吗？**  
 是的，使用 `chart。axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.

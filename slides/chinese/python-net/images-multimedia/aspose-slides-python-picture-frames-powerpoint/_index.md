@@ -164,7 +164,7 @@ pres.save('YOUR_OUTPUT_DIRECTORY/shapes_stretch_offset_out.pptx', slides.export.
 一个用于以编程方式操作 PowerPoint 演示文稿的强大库。
 
 **如何安装 Aspose.Slides？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以将 Aspose.Slides 与任意尺寸的图像一起使用吗？**  
 是的，但优化图像大小可以提高性能。

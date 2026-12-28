@@ -96,7 +96,7 @@ Aspose.Slides for Python を使用してグラフの軸スケールをカスタ�
 ## FAQセクション
 
 **Aspose.Slides を更新するにはどうすればよいですか?**  
-使用 `pip install --upgrade aspose。slides`.
+使用 `pip install --upgrade aspose.slides`.
 
 **水平軸と垂直軸の両方のスケールを「NONE」に設定できますか?**  
 はい、使います `chart。axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.

@@ -21,7 +21,7 @@
 ## 前提条件
 このチュートリアルを実行するには、次のものを用意してください。
 1. **Python がインストールされている:** システムに Python 3.x がインストールされていることを確認してください。
-2. **Aspose.Slides ライブラリ:** pipでインストールするには `pip install aspose。slides`.
+2. **Aspose.Slides ライブラリ:** pipでインストールするには `pip install aspose.slides`.
 3. **基本的な Python の知識:** Python プログラミングの基礎知識があると役立ちます。
 
 ## Python 用 Aspose.Slides の設定

@@ -145,7 +145,7 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_get_values_and_unit_scale_from_axis_out.
 雖然您可以從免費試用開始，但長期和商業使用則需要購買或臨時授權。
 
 **如何更新 Aspose.Slides？**  
-使用 pip： `pip install --upgrade aspose。slides`.
+使用 pip： `pip install --upgrade aspose.slides`.
 
 **在哪裡可以找到有關 Aspose.Slides 的更多資源？**  
 看官方 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).

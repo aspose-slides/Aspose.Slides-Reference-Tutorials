@@ -123,7 +123,7 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 
 ## 常见问题解答部分
 **问题1：如何安装 Aspose.Slides for Python？**
-A1：使用 pip 安装库 `pip install aspose。slides`.
+A1：使用 pip 安装库 `pip install aspose.slides`.
 
 **问题 2：我可以使用 Aspose.Slides 在 PowerPoint 中向图像添加超链接吗？**
 A2：是的，您可以将超链接附加到包含图像的形状。

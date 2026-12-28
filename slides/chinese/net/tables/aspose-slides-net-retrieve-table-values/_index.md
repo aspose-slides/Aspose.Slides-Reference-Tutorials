@@ -158,7 +158,7 @@ System.Console.WriteLine("Output Directory: " + outputDir);
 ## 常见问题解答部分
 
 **问题 1：如何在我的 .NET 项目中安装 Aspose.Slides？**
-A1：使用 .NET CLI、包管理器或 NuGet 包管理器 UI 使用以下命令进行安装 `dotnet add package Aspose。Slides`.
+A1：使用 .NET CLI、包管理器或 NuGet 包管理器 UI 使用以下命令进行安装 `dotnet add package Aspose.Slides`.
 
 **问题2：检索表属性后我可以修改它们吗？**
 A2：是的，一旦您访问了表格的格式设置，您就可以根据需要以编程方式调整它们。

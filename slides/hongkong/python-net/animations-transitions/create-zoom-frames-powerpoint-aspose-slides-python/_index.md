@@ -168,7 +168,7 @@ def create_zoom_frames():
    - 一個用於在 Python 中建立、操作和轉換 PowerPoint 簡報的綜合庫。
 
 **2. 如何安裝 Aspose.Slides for Python？**
-   - 使用 pip： `pip install aspose。slides`.
+   - 使用 pip： `pip install aspose.slides`.
 
 **3. 我可以對任何圖像檔案類型使用縮放框架嗎？**
    - 是的，但要確保圖像格式受 Aspose.Slides 支援。

@@ -104,7 +104,7 @@ Aspose.Slides for Python を使用して、カスタムスケール係数でサ�
 これは、PowerPoint プレゼンテーションを Python で操作し、スライドの作成、編集、変換を可能にするライブラリです。
 
 **Aspose.Slides Python をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **この方法は他のファイル形式でも使用できますか?**  
 Aspose.Slides は PPTX ファイル向けにカスタマイズされていますが、さまざまな形式をサポートしています。詳細についてはドキュメントを参照してください。

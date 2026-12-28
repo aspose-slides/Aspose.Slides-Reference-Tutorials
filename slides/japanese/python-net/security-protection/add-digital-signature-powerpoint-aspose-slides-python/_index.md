@@ -27,7 +27,7 @@
 
 始める前に、次のものを用意してください。
 
-- **ライブラリと依存関係**pip 経由で Aspose.Slides for Python をインストールします。 `pip install aspose。slides`.
+- **ライブラリと依存関係**pip 経由で Aspose.Slides for Python をインストールします。 `pip install aspose.slides`.
 - **環境設定**Python 環境が設定されていることを確認します (Python 3.6 以降を推奨)。
 - **証明書ファイル**デジタル署名を作成するには、デジタル証明書 (.pfx ファイル) とそのパスワードを用意してください。
 

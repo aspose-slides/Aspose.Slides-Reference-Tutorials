@@ -23,7 +23,7 @@ PowerPointで動的なデータドリブングラフを作成すると、視覚�
 
 この機能を効果的に実装するには、次のものを用意してください。
 - **Python環境**Python 3.6 以降を実行する必要があります。
-- **Python 用 Aspose.Slides**pipを使ってインストールする `pip install aspose。slides`.
+- **Python 用 Aspose.Slides**pipを使ってインストールする `pip install aspose.slides`.
 - **Excelファイル**外部ブックとして使用する Excel ファイルを準備します。
 
 Pythonプログラミングの基礎知識とPowerPointプレゼンテーションの使い慣れていることが推奨されます。Aspose.Slidesを初めて使用する場合は、ライブラリの設定方法の概要を後述します。

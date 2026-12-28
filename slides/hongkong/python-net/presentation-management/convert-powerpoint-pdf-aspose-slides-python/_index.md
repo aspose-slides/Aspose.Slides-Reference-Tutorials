@@ -134,7 +134,7 @@ convert_to_pdf("path/to/presentation.pptx", "output/path/output.pdf")
 ## 常見問題部分
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **我可以一次轉換多個簡報嗎？**  
 是的，迭代文件並應用轉換函數。

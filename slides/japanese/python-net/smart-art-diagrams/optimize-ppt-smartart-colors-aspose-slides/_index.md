@@ -24,7 +24,7 @@ Aspose.Slides for Pythonを使ってSmartArtグラフィックの色をカスタ
 
 始める前に、次のものを用意してください。
 - **Python 環境:** Python 3.x がシステムにインストールされています。
-- **Aspose.Slides for Python ライブラリ:** pipでインストールするには `pip install aspose。slides`.
+- **Aspose.Slides for Python ライブラリ:** pipでインストールするには `pip install aspose.slides`.
 - **Pythonの基礎知識:** ファイル処理やループなどのプログラミング概念に精通していることが不可欠です。
 
 これらを設定したら、Aspose.Slides for Python の設定に進みます。

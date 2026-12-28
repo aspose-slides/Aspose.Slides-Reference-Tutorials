@@ -102,7 +102,7 @@ pres.save("YOUR_OUTPUT_DIRECTORY/presentation_normal_view_state.pptx", slides.ex
 一個用於在 Python 中管理 PowerPoint 文件的強大庫。
 
 **如何安裝 Aspose.Slides？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以使用免費試用版嗎？**  
 是的，先免費試用一下，探索所有功能。

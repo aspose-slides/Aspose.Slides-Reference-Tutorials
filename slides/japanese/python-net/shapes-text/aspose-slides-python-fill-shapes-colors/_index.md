@@ -130,7 +130,7 @@ PythonでAspose.Slidesを使って図形を単色で塗りつぶすのは、プ�
 Aspose.Slides for Python を使用すると、PowerPoint プレゼンテーションをプログラムで作成、変更、変換できます。
 
 **2. Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-pip を使用してインストールできます。 `pip install aspose。slides`.
+pip を使用してインストールできます。 `pip install aspose.slides`.
 
 **3. 図形を単色以外の色で塗りつぶすことはできますか?**
 はい、Aspose.Slides はグラデーションやパターンを含むさまざまな塗りつぶしの種類をサポートしています。

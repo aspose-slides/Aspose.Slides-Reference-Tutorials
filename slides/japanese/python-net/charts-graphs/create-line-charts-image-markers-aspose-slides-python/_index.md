@@ -191,7 +191,7 @@ Aspose.Slides for Pythonを使って、画像マーカー付きの折れ線グ�
 ## FAQセクション
 
 **Q1: Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-インストール方法 `pip install aspose。slides`.
+インストール方法 `pip install aspose.slides`.
 
 **Q2: あらゆる形式の画像をマーカーとして使用できますか?**  
 はい、イメージ パスが正しく、環境でサポートされていることを確認してください。

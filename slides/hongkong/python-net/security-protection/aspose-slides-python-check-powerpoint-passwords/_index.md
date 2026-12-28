@@ -182,7 +182,7 @@ import aspose.slides as slides
 用於以程式設計方式管理 PowerPoint 簡報的程式庫。
 
 **如何安裝 Aspose.Slides？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以使用這個函式庫檢查 OpenXML 格式的密碼嗎？**  
 是的，Aspose.Slides 支援各種 Microsoft Office 檔案格式，包括 OpenXML。

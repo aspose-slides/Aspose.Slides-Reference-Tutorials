@@ -108,7 +108,7 @@ Aspose.Slides をプロジェクトに統合し、その包括的な機能セッ
 ## FAQセクション（H2）
 
 **Q1: Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **Q2: 楕円以外の図形を追加できますか?**  
 はい、Aspose.Slides は長方形や線などのさまざまな図形をサポートしています。

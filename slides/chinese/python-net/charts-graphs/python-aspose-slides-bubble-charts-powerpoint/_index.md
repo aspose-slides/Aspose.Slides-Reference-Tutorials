@@ -22,7 +22,7 @@
 ## 先决条件
 在开始之前，请确保您已：
 - **库和依赖项**：已安装 Python（建议使用 3.x 版本）。
-- **Aspose.Slides for Python**：使用安装 `pip install aspose。slides`.
+- **Aspose.Slides for Python**：使用安装 `pip install aspose.slides`.
 - **环境设置**：Python 编程的基础知识是有益的。
 - **许可信息**：了解如何从 Aspose 获取免费试用版或临时许可证。
 

@@ -182,7 +182,7 @@ Aspose.Slides for Python を使用して、PowerPoint で様々なアニメー�
 
 ## FAQセクション
 **Q1: Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-A1: pipでインストールするには `pip install aspose。slides`.
+A1: pipでインストールするには `pip install aspose.slides`.
 
 **Q2: すべてのスライドのアニメーション効果を一度に変更できますか?**
 A2: はい、プレゼンテーション内の各スライドを反復処理することで、複数のスライドにわたって変更を適用できます。

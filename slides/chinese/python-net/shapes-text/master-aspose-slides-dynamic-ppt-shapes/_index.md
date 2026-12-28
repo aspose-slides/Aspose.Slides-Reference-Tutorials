@@ -19,7 +19,7 @@
 ### 先决条件
 在开始之前，请确保您具备以下条件：
 #### 所需的库、版本和依赖项
-- **Aspose.Slides for Python**：处理 PowerPoint 演示文稿的主要库。使用 pip 安装 `pip install aspose。slides`.
+- **Aspose.Slides for Python**：处理 PowerPoint 演示文稿的主要库。使用 pip 安装 `pip install aspose.slides`.
 - **Python 环境**：确保您的系统上安装了 Python 3.x。
 #### 环境设置要求
 您需要一个合适的开发环境来执行 Python 脚本，例如 PyCharm、VSCode 或命令行。

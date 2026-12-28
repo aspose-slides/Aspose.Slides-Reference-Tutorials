@@ -23,7 +23,7 @@
 
 為了有效實現此功能，請確保您已：
 - **Python 環境**：需要運行 Python 3.6 或更高版本。
-- **Aspose.Slides for Python**：使用 pip 安裝 `pip install aspose。slides`.
+- **Aspose.Slides for Python**：使用 pip 安裝 `pip install aspose.slides`.
 - **Excel 檔案**：準備一個 Excel 檔案作為您的外部工作簿。
 
 建議對 Python 程式設計有基本的了解並熟悉 PowerPoint 簡報。如果您之前沒有使用過 Aspose.Slides，以下將簡要介紹如何設定庫。

@@ -143,7 +143,7 @@ for module in pres.vba_project.modules:
 一個強大的庫，可以以程式設計方式操作 PowerPoint 簡報。
 
 **如何安裝 Aspose.Slides？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以從未啟用巨集的簡報中提取巨集嗎？**  
 不，你需要一個 `.pptm` 嵌入 VBA 專案的文件。

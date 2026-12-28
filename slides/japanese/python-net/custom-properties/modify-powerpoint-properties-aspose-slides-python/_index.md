@@ -127,7 +127,7 @@ PowerPointのプロパティを変更する **Python 用 Aspose.Slides** 手順�
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **ライセンスなしでプロパティを変更できますか?**  
 はい、ただし制限があります。一時ライセンスまたはフルライセンスの取得をご検討ください。

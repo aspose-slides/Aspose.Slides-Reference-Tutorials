@@ -208,7 +208,7 @@ using (Presentation pres = new Presentation())
 一個強大的庫，用於在 .NET 應用程式中以程式設計方式建立、修改和管理 PowerPoint 簡報。
 
 **如何安裝 Aspose.Slides for .NET？**  
-使用 NuGet 套件管理器和命令 `Install-Package Aspose。Slides`.
+使用 NuGet 套件管理器和命令 `Install-Package Aspose.Slides`.
 
 **我可以使用 Aspose.Slides 添加自訂動畫嗎？**  
 是的，您可以定義自訂動畫路徑並將其套用至形狀。

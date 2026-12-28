@@ -23,7 +23,7 @@
 
 実装に進む前に、次のものを用意してください。
 - **Python 環境:** システムに Python 3.6 以降がインストールされている必要があります。
-- **Aspose.Slides for Python ライブラリ:** pipを使用して最新バージョンをインストールする `pip install aspose。slides`.
+- **Aspose.Slides for Python ライブラリ:** pipを使用して最新バージョンをインストールする `pip install aspose.slides`.
 - **ライブラリと依存関係:** Python での基本的なファイル操作に関する知識が役立ちます。
 
 これらのコンポーネントを設定することで、スムーズな実装プロセスの基盤が築かれます。

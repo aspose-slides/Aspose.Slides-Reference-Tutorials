@@ -153,7 +153,7 @@ Aspose.Slides for Python 是一个库，可让您以编程方式创建和操作 
 
 **2. 如何安装 Aspose.Slides for Python？**
 
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **3. 我可以修改演示文稿中现有的幻灯片吗？**
 

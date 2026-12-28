@@ -158,7 +158,7 @@ System.Console.WriteLine("Output Directory: " + outputDir);
 ## FAQセクション
 
 **Q1: .NET プロジェクトに Aspose.Slides をインストールするにはどうすればよいですか?**
-A1: .NET CLI、パッケージマネージャー、またはNuGetパッケージマネージャーUIを使用して、次のコマンドでインストールします。 `dotnet add package Aspose。Slides`.
+A1: .NET CLI、パッケージマネージャー、またはNuGetパッケージマネージャーUIを使用して、次のコマンドでインストールします。 `dotnet add package Aspose.Slides`.
 
 **Q2: テーブルのプロパティを取得後に変更することはできますか?**
 A2: はい、テーブルの形式設定にアクセスしたら、必要に応じてプログラムで調整できます。

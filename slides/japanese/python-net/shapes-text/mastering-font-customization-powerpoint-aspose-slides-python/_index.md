@@ -154,7 +154,7 @@ Aspose.Slides の機能をさらに詳しく調べるには、包括的なドキ
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pipでインストールするには `pip install aspose。slides`.
+pipでインストールするには `pip install aspose.slides`.
 
 **テキストの複数の部分に異なるフォントプロパティを設定できますか?**  
 はい、TextFrame 内の各部分を個別にカスタマイズできます。

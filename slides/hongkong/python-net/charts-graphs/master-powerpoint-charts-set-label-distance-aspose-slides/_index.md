@@ -128,7 +128,7 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 **解釋**：此程式碼儲存您編輯的簡報。確保更換 `"YOUR_OUTPUT_DIRECTORY"` 使用系統上的實際路徑。
 
 ### 故障排除提示
-- **錯誤：導入錯誤**：確保使用 Aspose.Slides 正確安裝 `pip install aspose。slides`.
+- **錯誤：導入錯誤**：確保使用 Aspose.Slides 正確安裝 `pip install aspose.slides`.
 - **圖表未顯示**：驗證圖表的位置和大小參數，以確保在投影片尺寸範圍內的可見性。
   
 ## 實際應用

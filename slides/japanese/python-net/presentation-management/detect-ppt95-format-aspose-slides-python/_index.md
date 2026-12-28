@@ -128,7 +128,7 @@ Aspose.Slides を Python で使用する場合のパフォーマンスを最適�
 PPT や PPTX などのさまざまな形式をサポートし、Python で PowerPoint ファイルを操作できるライブラリです。
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip コマンドを使用します。 `pip install aspose。slides`.
+pip コマンドを使用します。 `pip install aspose.slides`.
 
 **ライセンスなしで Aspose.Slides を使用できますか?**  
 はい、ただし制限があります。全機能を利用するには、無料トライアルまたは一時ライセンスを取得してください。

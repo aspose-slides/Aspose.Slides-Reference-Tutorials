@@ -24,7 +24,7 @@
 在深入实施之前，请确保您的环境已准备好运行 Aspose.Slides for Python。您需要准备以下材料：
 
 1. **Python 环境**：确保您的系统上安装了 Python 3.x。
-2. **Aspose.Slides 库**：使用 pip 安装 `pip install aspose。slides`.
+2. **Aspose.Slides 库**：使用 pip 安装 `pip install aspose.slides`.
 3. **依赖项**：除了标准 Python 库之外，不需要任何其他依赖项。
 
 ### 知识前提
@@ -126,7 +126,7 @@ license.set_license("Aspose.Total.lic")
 它是一个功能强大的库，可以以编程方式创建、修改和打开 PowerPoint 演示文稿。
 
 **如何在我的 Python 环境中安装 Aspose.Slides？**  
-使用 pip 命令： `pip install aspose。slides`.
+使用 pip 命令： `pip install aspose.slides`.
 
 **我可以免费使用 Aspose.Slides 吗？**  
 是的，有一个免费试用许可证可供使用，允许暂时完全访问其功能。

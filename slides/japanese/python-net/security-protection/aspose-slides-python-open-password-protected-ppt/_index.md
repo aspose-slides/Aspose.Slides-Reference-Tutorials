@@ -24,7 +24,7 @@
 実装を始める前に、Aspose.Slides for Python が使用できる環境が整っていることを確認してください。必要なものは以下のとおりです。
 
 1. **Python環境**システムに Python 3.x がインストールされていることを確認してください。
-2. **Aspose.Slides ライブラリ**pipを使ってインストールする `pip install aspose。slides`.
+2. **Aspose.Slides ライブラリ**pipを使ってインストールする `pip install aspose.slides`.
 3. **依存関係**標準の Python ライブラリ以外に追加の依存関係は必要ありません。
 
 ### 知識の前提条件
@@ -126,7 +126,7 @@ Aspose.Slides の使用中に最適なパフォーマンスを確保するには
 これは、PowerPoint プレゼンテーションをプログラムで作成、変更、および開くための強力なライブラリです。
 
 **Python 環境に Aspose.Slides をインストールするにはどうすればよいですか?**  
-pip コマンドを使用します。 `pip install aspose。slides`.
+pip コマンドを使用します。 `pip install aspose.slides`.
 
 **Aspose.Slides を無料で使用できますか?**  
 はい、一時的に全機能にアクセスできる無料試用ライセンスがあります。

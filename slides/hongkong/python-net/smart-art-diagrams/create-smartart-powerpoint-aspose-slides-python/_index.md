@@ -90,7 +90,7 @@ def create_smart_art_shape():
 ### 關於使用 Aspose.slides for Python 的常見問題
 
 **如何在我的系統上安裝 Aspose.Slides？**  
-使用 pip 指令： `pip install aspose。slides`.
+使用 pip 指令： `pip install aspose.slides`.
 
 **Aspose.Slides 中有哪些常見的 SmartArt 佈局？**  
 流行的包括基本塊清單、流程和層次結構。

@@ -149,7 +149,7 @@ Aspose.Slides が提供する高度なアニメーションや複数のプレゼ
 ## FAQセクション
 
 **Q1: Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-A1: pipを使ってライブラリをインストールします `pip install aspose。slides`.
+A1: pipを使ってライブラリをインストールします `pip install aspose.slides`.
 
 **Q2: 内容を変更せずに図形の順序を変更できますか?**
 A2: はい、並べ替えでは図形の視覚的な順序のみが変更され、図形のプロパティや内容は変更されません。

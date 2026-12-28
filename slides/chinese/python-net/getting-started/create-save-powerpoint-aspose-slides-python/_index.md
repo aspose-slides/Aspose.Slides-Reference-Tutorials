@@ -137,7 +137,7 @@ demo_ppt_stream = save_to_stream(demo_presentation)
 ## 常见问题解答部分
 
 **如何安装 Aspose.Slides for Python？**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **我可以使用流将演示文稿保存为 PPTX 以外的格式吗？**  
 是的，请在 `SaveFormat` 调用时 `save()`。

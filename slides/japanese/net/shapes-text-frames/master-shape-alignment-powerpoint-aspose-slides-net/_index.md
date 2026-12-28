@@ -165,7 +165,7 @@ Aspose.Slides for .NET で図形の配置をマスターすれば、PowerPoint �
 ## FAQセクション（H2）
 
 **Aspose.Slides for .NET をインストールするにはどうすればよいですか?**  
-NuGet経由でインストールするには `Install-Package Aspose。Slides`.
+NuGet経由でインストールするには `Install-Package Aspose.Slides`.
 
 **グループ図形内の図形を選択的に整列させることはできますか?**  
 はい、 `AlignShapes` 特定のインデックスを持つメソッド。

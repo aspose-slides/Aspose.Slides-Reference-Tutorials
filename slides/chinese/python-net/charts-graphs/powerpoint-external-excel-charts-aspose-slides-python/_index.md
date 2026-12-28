@@ -142,7 +142,7 @@ def create_presentation_with_external_chart():
 ## 常见问题解答部分
 
 **如何安装 Aspose.Slides for Python？**  
-使用 pip 命令： `pip install aspose。slides`.
+使用 pip 命令： `pip install aspose.slides`.
 
 **我可以将 Aspose.Slides 与 Excel 以外的其他数据源一起使用吗？**  
 是的，Aspose.Slides 支持各种数据格式，但本教程重点介绍 Excel 工作簿。

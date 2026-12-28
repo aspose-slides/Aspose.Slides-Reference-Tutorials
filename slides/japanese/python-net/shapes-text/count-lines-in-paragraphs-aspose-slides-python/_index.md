@@ -145,7 +145,7 @@ Aspose.Slides の広範なドキュメントを詳しく調べたり、アニメ
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **Aspose.Slides を購入せずに使用できますか?**  
 はい、無料トライアルをご利用いただけます。

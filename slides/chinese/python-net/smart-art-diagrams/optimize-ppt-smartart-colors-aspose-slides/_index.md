@@ -24,7 +24,7 @@
 
 在开始之前，请确保您已：
 - **Python环境：** 您的系统上安装了 Python 3.x。
-- **Aspose.Slides for Python库：** 使用 pip 安装 `pip install aspose。slides`.
+- **Aspose.Slides for Python库：** 使用 pip 安装 `pip install aspose.slides`.
 - **Python基础知识：** 熟悉文件处理和循环等编程概念至关重要。
 
 设置完这些之后，让我们继续设置 Python 的 Aspose.Slides。

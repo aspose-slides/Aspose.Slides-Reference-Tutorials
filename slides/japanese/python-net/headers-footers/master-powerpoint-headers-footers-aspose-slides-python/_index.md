@@ -165,7 +165,7 @@ Aspose.Slides for Python を活用して、PowerPoint プレゼンテーショ�
 はい、各スライドのヘッダー/フッター マネージャーでは独自のカスタマイズが可能です。
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip コマンドを使用します。 `pip install aspose。slides`.
+pip コマンドを使用します。 `pip install aspose.slides`.
 
 **ライセンスなしで Aspose.Slides を使用できますか?**  
 無料トライアルから始めることもできますが、完全な機能を利用するにはライセンスの取得をお勧めします。

@@ -21,7 +21,7 @@
 ### 前提条件
 始める前に、次のものを用意してください。
 - **Python環境**システムに Python 3.x をインストールします。
-- **Python 用 Aspose.Slides**: pip を使用してインストールします: `pip install aspose。slides`.
+- **Python 用 Aspose.Slides**: pip を使用してインストールします: `pip install aspose.slides`.
 - **ライセンス**無料トライアルを利用するか、一時ライセンスを取得する [アポーズ](https://purchase.aspose.com/temporary-license/) 評価期間中は完全な機能をご利用いただけます。
 
 Python と PowerPoint ファイルの処理に関する基本的な理解は、初心者にとって役立ちます。

@@ -185,7 +185,7 @@ class SavePresentation:
 ## 常见问题解答部分
 
 **如何安装 Aspose.Slides for Python？**  
-使用 pip 安装 `pip install aspose。slides`.
+使用 pip 安装 `pip install aspose.slides`.
 
 **我可以将误差线与气泡图以外的图表类型一起使用吗？**  
 是的，您可以将误差线应用于 Aspose.Slides 支持的各种图表类型。

@@ -22,7 +22,7 @@ Pythonで視覚的に魅力的なバブルチャートを作成し、PowerPoint�
 ## 前提条件
 始める前に、以下のものを用意してください。
 - **ライブラリと依存関係**Python がインストールされています (バージョン 3.x を推奨)。
-- **Python 用 Aspose.Slides**: インストール方法 `pip install aspose。slides`.
+- **Python 用 Aspose.Slides**: インストール方法 `pip install aspose.slides`.
 - **環境設定**Python プログラミングの基礎知識があると有利です。
 - **ライセンス情報**Aspose から無料試用版または一時ライセンスを取得する方法について説明します。
 

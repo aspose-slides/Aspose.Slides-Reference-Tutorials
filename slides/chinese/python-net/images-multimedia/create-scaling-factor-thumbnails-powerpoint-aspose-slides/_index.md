@@ -104,7 +104,7 @@ with shape.get_image(slides.ShapeThumbnailBounds.SHAPE, 2, 2) as image:
 它是一个用 Python 操作 PowerPoint 演示文稿的库，允许创建、编辑和转换幻灯片。
 
 **如何安装 Aspose.Slides Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以将此方法用于其他文件格式吗？**  
 虽然针对 PPTX 文件进行了定制，但 Aspose.Slides 还支持多种格式；有关详细信息，请参阅文档。

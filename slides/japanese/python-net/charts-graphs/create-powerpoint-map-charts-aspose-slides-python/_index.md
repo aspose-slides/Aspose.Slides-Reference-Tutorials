@@ -162,7 +162,7 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_map_chart_out.pptx", slides.expo
 
 ### トラブルシューティングのヒント
 
-- すべてのインポートが正しいことを確認します。 `aspose.slides` そして `aspose。pydrawing`.
+- すべてのインポートが正しいことを確認します。 `aspose.slides` そして `aspose.pydrawing`.
 - 保存する前に出力ディレクトリが存在するかどうかを確認してください。
 - さまざまなデータセットでテストしてデータの整合性を検証します。
 
@@ -197,7 +197,7 @@ Aspose.Slides for Pythonを使って、マップチャートを使ったPowerPoi
 ## FAQセクション
 
 **Aspose.Slides をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **Aspose.Slides で他の種類のグラフをカスタマイズできますか?**  
 はい、Aspose.Slides はさまざまな種類のグラフをサポートしています。

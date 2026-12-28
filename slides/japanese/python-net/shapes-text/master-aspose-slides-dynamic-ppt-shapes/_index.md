@@ -19,7 +19,7 @@
 ### 前提条件
 始める前に、以下のものを用意してください。
 #### 必要なライブラリ、バージョン、依存関係
-- **Python 用 Aspose.Slides**: PowerPointプレゼンテーションを扱うための主要ライブラリ。pipでインストールするには、 `pip install aspose。slides`.
+- **Python 用 Aspose.Slides**: PowerPointプレゼンテーションを扱うための主要ライブラリ。pipでインストールするには、 `pip install aspose.slides`.
 - **Python環境**システムに Python 3.x がインストールされていることを確認してください。
 #### 環境設定要件
 Python スクリプトを実行するには、PyCharm、VSCode、コマンドラインなどの適切な開発環境が必要です。

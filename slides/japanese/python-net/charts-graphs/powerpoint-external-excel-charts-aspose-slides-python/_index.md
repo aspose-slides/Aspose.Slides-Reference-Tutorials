@@ -142,7 +142,7 @@ Aspose.Slides for Pythonをワークフローに統合することで、ダイ�
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip コマンドを使用します。 `pip install aspose。slides`.
+pip コマンドを使用します。 `pip install aspose.slides`.
 
 **Aspose.Slides を Excel 以外のデータ ソースで使用できますか?**  
 はい、Aspose.Slides はさまざまなデータ形式をサポートしていますが、このチュートリアルでは Excel ブックに重点を置いています。

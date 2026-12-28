@@ -27,7 +27,7 @@
 
 在開始之前，請確保您已：
 
-- **庫和依賴項**：透過 pip 安裝 Aspose.Slides for Python： `pip install aspose。slides`.
+- **庫和依賴項**：透過 pip 安裝 Aspose.Slides for Python： `pip install aspose.slides`.
 - **環境設定**：確保已設定 Python 環境（建議使用 Python 3.6 或更高版本）。
 - **證書文件**：準備好您的數位憑證（.pfx 檔案）及其密碼以建立數位簽章。
 

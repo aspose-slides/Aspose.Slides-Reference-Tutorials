@@ -23,7 +23,7 @@
 要使用 Aspose.Slides for Python 创建和制作动画形状，请确保您具有：
 
 ### 所需的库和版本
-- **Aspose.Slides for Python**：通过 pip 安装 `pip install aspose。slides`.
+- **Aspose.Slides for Python**：通过 pip 安装 `pip install aspose.slides`.
 
 ### 环境设置要求
 - 一个可用的 Python 环境（建议使用 Python 3.6+）。
@@ -174,7 +174,7 @@ def save_presentation():
 一个强大的库，用于管理和操作 Python 中的演示文稿。
 
 **如何安装 Aspose.Slides for Python？**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **我可以使用 Aspose.Slides 中的淡入淡出缩放以外的动画吗？**  
 是的，Aspose.Slides 支持多种可应用于形状的动画效果。

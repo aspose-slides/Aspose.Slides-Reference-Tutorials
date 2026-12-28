@@ -123,7 +123,7 @@ Aspose.Slides for Python を使用して、PowerPoint スライド内のテキ�
 
 ## FAQセクション
 **Q1: Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-A1: pipを使ってライブラリをインストールします `pip install aspose。slides`.
+A1: pipを使ってライブラリをインストールします `pip install aspose.slides`.
 
 **Q2: Aspose.Slides を使用して PowerPoint の画像にハイパーリンクを追加できますか?**
 A2: はい、画像を含む図形にハイパーリンクを添付できます。

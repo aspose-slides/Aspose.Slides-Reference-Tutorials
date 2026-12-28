@@ -23,7 +23,7 @@
 Aspose.Slides for Python を使用して図形を作成し、アニメーション化するには、次のものを用意してください。
 
 ### 必要なライブラリとバージョン
-- **Python 用 Aspose.Slides**: pipでインストール `pip install aspose。slides`.
+- **Python 用 Aspose.Slides**: pipでインストール `pip install aspose.slides`.
 
 ### 環境設定要件
 - 動作する Python 環境 (Python 3.6 以上を推奨)。
@@ -174,7 +174,7 @@ Aspose.Slides for Python の機能をさらに詳しく調べるには、ライ�
 Python でプレゼンテーションを管理および操作するための強力なライブラリ。
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **Aspose.Slides でフェードズーム以外のアニメーションを使用できますか?**  
 はい、Aspose.Slides は図形に適用できるさまざまなアニメーション効果をサポートしています。

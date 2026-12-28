@@ -16,7 +16,7 @@
 ### 先决条件
 在开始之前，请确保您具备以下条件：
 #### 所需的库和环境设置：
-- **Aspose.Slides for Python**：使用 pip 安装 `pip install aspose。slides`.
+- **Aspose.Slides for Python**：使用 pip 安装 `pip install aspose.slides`.
 - 对 Python 编程有基本的了解。
 - 访问您想要导入 PowerPoint 幻灯片的 HTML 文件。
 ### 为 Python 设置 Aspose.Slides

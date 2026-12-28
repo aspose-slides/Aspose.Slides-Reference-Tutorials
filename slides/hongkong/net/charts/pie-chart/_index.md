@@ -24,7 +24,7 @@ Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員無
    ```
 
 3. 新增所需參考  
-   在您的 Visual Studio 專案中，新增對 `Aspose。Slides.dll`.
+   在您的 Visual Studio 專案中，新增對 `Aspose.Slides.dll`.
 
 4. 導入命名空間  
    在程式碼開頭加入必要的命名空間：

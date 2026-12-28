@@ -21,7 +21,7 @@ PowerPointプレゼンテーションをHTMLに変換すると、アクセシビ
 ## 前提条件
 このチュートリアルを実行するには、次のものを用意してください。
 - **Python環境**マシンに Python 3.x がインストールされています。
-- **Aspose.Slides for Python ライブラリ**pipを使ってインストールします `pip install aspose。slides`.
+- **Aspose.Slides for Python ライブラリ**pipを使ってインストールします `pip install aspose.slides`.
 - **PowerPointドキュメント**変換可能なサンプルの PowerPoint プレゼンテーション ファイル。
 
 さらに、Python プログラミングに関する知識と HTML の基礎知識があると有利です。

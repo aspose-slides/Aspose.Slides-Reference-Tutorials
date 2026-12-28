@@ -22,7 +22,7 @@
 ## 前提条件
 始める前に、次のものを用意してください。
 - **Python環境**マシンに Python 3.6 以降がインストールされていること。
-- **Aspose.Slides ライブラリ**: pipでインストールするには `pip install aspose。slides`.
+- **Aspose.Slides ライブラリ**: pipでインストールするには `pip install aspose.slides`.
 - **ライセンス情報**完全な機能を利用するには、Aspose から一時ライセンスを取得してください。
 
 Python プログラミングと pip を介したライブラリの操作に関する基本的な知識が必要です。

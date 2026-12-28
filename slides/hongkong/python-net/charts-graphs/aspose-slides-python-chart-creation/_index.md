@@ -79,7 +79,7 @@ for worksheet in workbook.worksheets:
 - **資料來源集成**：將圖表直接與資料來源連結以實現自動更新。
 ### 故障排除提示
 - 如果遇到安裝問題，請驗證 Python 的版本並檢查 pip 的網際網路連線。
-- 透過執行以下命令確保 Aspose.Slides 庫已正確安裝 `pip show aspose。slides`.
+- 透過執行以下命令確保 Aspose.Slides 庫已正確安裝 `pip show aspose.slides`.
 ## 實際應用
 了解如何以程式設計方式建立圖表可以開啟幾個實際應用：
 1. **商務簡報**：自動實現季度報告中的財務數據視覺化。

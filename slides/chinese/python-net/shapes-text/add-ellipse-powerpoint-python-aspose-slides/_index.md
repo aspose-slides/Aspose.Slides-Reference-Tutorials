@@ -108,7 +108,7 @@ def add_ellipse_to_slide():
 ## 常见问题解答部分（H2）
 
 **如何安装 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **除了椭圆，我还可以添加其他形状吗？**  
 是的，Aspose.Slides 支持各种形状，如矩形和线条。

@@ -24,7 +24,7 @@
 
 ### 所需的库和版本：
 - 您的机器上安装了 Python。
-- 通过 .NET 库安装 Aspose.Slides for Python。使用以下命令安装 `pip install aspose。slides`.
+- 通过 .NET 库安装 Aspose.Slides for Python。使用以下命令安装 `pip install aspose.slides`.
 
 ### 环境设置要求：
 - 使用 Python（最好是 3.x）设置的开发环境。

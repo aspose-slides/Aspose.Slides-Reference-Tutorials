@@ -154,7 +154,7 @@ self.pres.save("YOUR_OUTPUT_DIRECTORY/text_font_family_out.pptx", slides.export.
 ## 常見問題部分
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip 安裝 `pip install aspose。slides`.
+使用 pip 安裝 `pip install aspose.slides`.
 
 **我可以為多個文字部分設定不同的字體屬性嗎？**  
 是的，您可以單獨自訂 TextFrame 中的每個部分。

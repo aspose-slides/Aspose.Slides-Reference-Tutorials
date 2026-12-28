@@ -102,7 +102,7 @@ for shape in presentation.slides[0].shapes:
 
 - **ファイルが見つかりません**パスを確認してください `DOCUMENT_DIRECTORY + "Video.pptx"` 正解です。
 - **権限の問題**書き込みエラーが発生した場合は、ディレクトリの権限を確認してください。
-- **ライブラリエラー**Aspose.Slidesがインストールされ、最新の状態であることを確認してください。 `pip show aspose。slides`.
+- **ライブラリエラー**Aspose.Slidesがインストールされ、最新の状態であることを確認してください。 `pip show aspose.slides`.
 
 ## 実用的な応用
 

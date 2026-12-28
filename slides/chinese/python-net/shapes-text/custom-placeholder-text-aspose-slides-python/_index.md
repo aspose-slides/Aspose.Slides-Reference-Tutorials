@@ -139,7 +139,7 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 一个使用 Python 创建、修改和转换 PowerPoint 演示文稿的强大库。
 
 **如何开始使用 Aspose.Slides？**  
-首先通过 pip 安装它： `pip install aspose。slides`.
+首先通过 pip 安装它： `pip install aspose.slides`.
 
 **我可以向任何占位符类型添加自定义文本吗？**  
 是的，您可以定位不同类型的占位符，例如标题和副标题。

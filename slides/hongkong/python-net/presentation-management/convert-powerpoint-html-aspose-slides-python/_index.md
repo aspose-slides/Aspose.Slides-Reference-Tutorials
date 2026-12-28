@@ -21,7 +21,7 @@
 ## 先決條件
 要遵循本教程，請確保您已具備：
 - **Python 環境**：您的機器上安裝了 Python 3.x。
-- **Aspose.Slides for Python函式庫**：使用 pip 安裝 `pip install aspose。slides`.
+- **Aspose.Slides for Python函式庫**：使用 pip 安裝 `pip install aspose.slides`.
 - **PowerPoint 文檔**：準備轉換的範例 PowerPoint 簡報文件。
 
 此外，熟悉 Python 程式設計和 HTML 基礎知識也會有所幫助。

@@ -21,7 +21,7 @@
 ## 先决条件
 要遵循本教程，请确保您已具备：
 1. **Python已安装：** 确保您的系统上安装了 Python 3.x。
-2. **Aspose.Slides库：** 通过 pip 安装 `pip install aspose。slides`.
+2. **Aspose.Slides库：** 通过 pip 安装 `pip install aspose.slides`.
 3. **Python基础知识：** 熟悉 Python 编程基础知识将会有所帮助。
 
 ## 为 Python 设置 Aspose.Slides

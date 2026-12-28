@@ -139,7 +139,7 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 Python を使用して PowerPoint プレゼンテーションを作成、変更、変換するための強力なライブラリ。
 
 **Aspose.Slides を使い始めるにはどうすればよいですか?**  
-まず、pip 経由でインストールします。 `pip install aspose。slides`.
+まず、pip 経由でインストールします。 `pip install aspose.slides`.
 
 **任意のプレースホルダー タイプにカスタム テキストを追加できますか?**  
 はい、タイトルやサブタイトルなど、さまざまな種類のプレースホルダーをターゲットにすることができます。

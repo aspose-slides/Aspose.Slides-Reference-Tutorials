@@ -122,7 +122,7 @@ PythonでAspose.Slidesを使用してチャート系列の重なりを調整し�
    - これは、Python を使用してプログラムで PowerPoint プレゼンテーションを作成および操作できる強力なライブラリです。
 
 2. **Aspose.Slides をインストールするにはどうすればよいですか?**
-   - pipでインストールするには `pip install aspose。slides`.
+   - pipでインストールするには `pip install aspose.slides`.
 
 3. **重なり以外のグラフのプロパティを調整できますか?**
    - はい、Aspose.Slides は、グラフとスライドの幅広いカスタマイズ オプションをサポートしています。

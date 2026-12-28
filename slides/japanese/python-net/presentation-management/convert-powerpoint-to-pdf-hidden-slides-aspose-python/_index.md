@@ -108,7 +108,7 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 Python アプリケーション内で PowerPoint プレゼンテーションを操作できる強力なライブラリです。
 
 **Aspose.Slides をインストールするにはどうすればよいですか?**  
-コマンドを使用する `pip install aspose。slides`.
+コマンドを使用する `pip install aspose.slides`.
 
 **非表示のスライドなしでスライドを変換できますか?**  
 はい、設定するだけです `pdf_options。show_hidden_slides = False`.

@@ -121,7 +121,7 @@ info.write_binded_presentation(document_path)
 ## 常见问题解答部分
 
 **如何安装 Aspose.Slides for Python？**  
-使用命令 `pip install aspose。slides`.
+使用命令 `pip install aspose.slides`.
 
 **除了作者和标题之外，我还可以修改其他属性吗？**  
 是的，Aspose.Slides 允许您编辑各种文档属性。

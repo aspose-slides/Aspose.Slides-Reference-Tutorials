@@ -23,7 +23,7 @@
 
 在继续之前，请确保以下事项已到位：
 - **Python 环境**：您的系统上安装了 Python 3.6 或更高版本。
-- **Aspose.Slides 库**：使用 pip 安装 `pip install aspose。slides`.
+- **Aspose.Slides 库**：使用 pip 安装 `pip install aspose.slides`.
 - **Python 基础知识**：需要熟悉基本的 Python 语法和文件处理。
 - **PowerPoint 文件**：准备转换的 PowerPoint 演示文稿 (.pptx)。
 

@@ -24,7 +24,7 @@ Aspose.Slides for .NET を使い始めるには、次の手順に従います。
    ```
 
 3. 必要な参照を追加する  
-   Visual Studioプロジェクトで、 `Aspose。Slides.dll`.
+   Visual Studioプロジェクトで、 `Aspose.Slides.dll`.
 
 4. 名前空間のインポート  
    コードの先頭に必要な名前空間を追加します。

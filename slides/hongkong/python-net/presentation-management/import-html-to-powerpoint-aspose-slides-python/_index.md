@@ -16,7 +16,7 @@
 ### 先決條件
 在開始之前，請確保您具備以下條件：
 #### 所需的庫和環境設定：
-- **Aspose.Slides for Python**：使用 pip 安裝 `pip install aspose。slides`.
+- **Aspose.Slides for Python**：使用 pip 安裝 `pip install aspose.slides`.
 - 對 Python 程式設計有基本的了解。
 - 存取您想要匯入 PowerPoint 投影片的 HTML 檔案。
 ### 為 Python 設定 Aspose.Slides

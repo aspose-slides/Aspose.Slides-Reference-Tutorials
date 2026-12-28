@@ -122,7 +122,7 @@ presentation.save(destination_path, slides.export.SaveFormat.PPTX)
    - 它是一個強大的庫，可讓您使用 Python 以程式設計方式建立和操作 PowerPoint 簡報。
 
 2. **如何安裝 Aspose.Slides？**
-   - 透過 pip 安裝 `pip install aspose。slides`.
+   - 透過 pip 安裝 `pip install aspose.slides`.
 
 3. **除了重疊之外，我還可以調整其他圖表屬性嗎？**
    - 是的，Aspose.Slides 支援圖表和投影片的各種自訂選項。

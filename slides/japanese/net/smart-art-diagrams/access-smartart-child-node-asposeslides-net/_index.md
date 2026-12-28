@@ -138,7 +138,7 @@ Aspose.Slides .NET を使用して SmartArt 図形内の特定の子ノードに
 ## FAQセクション
 
 **Q1: Aspose.Slides for .NET をインストールするにはどうすればよいですか?**
-A1: NuGetパッケージマネージャーを使用してインストールします。 `Install-Package Aspose。Slides`.
+A1: NuGetパッケージマネージャーを使用してインストールします。 `Install-Package Aspose.Slides`.
 
 **Q2: 一度に複数の子ノードにアクセスできますか?**
 A2: はい、繰り返します `ChildNodes` 各ノードを個別に処理するためのコレクション。

@@ -139,7 +139,7 @@ Aspose.Slides for Python を使用して、PowerPoint のグラフのカテゴ�
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **グラフ内の他の種類の軸を変更できますか?**  
 はい、同様の方法を使用して垂直軸または二次軸を調べます。

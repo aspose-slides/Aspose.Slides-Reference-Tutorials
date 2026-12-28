@@ -120,7 +120,7 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 これは、Python を使用してプログラムで PowerPoint プレゼンテーションを操作できるライブラリです。
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **これを複数のチャートタイプで使用できますか?**  
 はい、カスタマイズ手法は Aspose.Slides で使用できるさまざまなグラフ タイプに適用されます。

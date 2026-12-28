@@ -145,7 +145,7 @@ Python を含むさまざまなプログラミング言語で PowerPoint プレ�
 無料トライアルから始めることもできますが、長期的および商用での使用には、購入したライセンスまたは一時ライセンスが必要です。
 
 **Aspose.Slides を更新するにはどうすればよいですか?**  
-pip を使用します: `pip install --upgrade aspose。slides`.
+pip を使用します: `pip install --upgrade aspose.slides`.
 
 **Aspose.Slides に関するその他のリソースはどこで見つかりますか?**  
 公式をチェック [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).

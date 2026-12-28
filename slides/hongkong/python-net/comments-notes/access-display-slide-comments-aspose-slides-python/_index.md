@@ -25,7 +25,7 @@
 
 ### 所需的庫和版本
 
-- **Aspose.Slides for Python**：透過 pip 安裝： `pip install aspose。slides`.
+- **Aspose.Slides for Python**：透過 pip 安裝： `pip install aspose.slides`.
 - **Python**：建議使用 3.6 或更高版本。
 
 ### 環境設定要求
@@ -47,7 +47,7 @@
 ```bash
 pip install aspose.slides
 ```
-此命令取得並安裝最新版本的 `Aspose。Slides for Python`.
+此命令取得並安裝最新版本的 `Aspose.Slides for Python`.
 
 ### 許可證取得步驟
 
@@ -74,7 +74,7 @@ class PresentationContext:
 
 ## 實施指南：存取和顯示投影片註釋
 
-讓我們分解一下使用 `Aspose。Slides for Python`.
+讓我們分解一下使用 `Aspose.Slides for Python`.
 
 ### 功能概述
 

@@ -127,7 +127,7 @@ with slides.Presentation(input_path) as presentation:
 ## 常見問題部分
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **我可以在沒有許可證的情況下修改屬性嗎？**  
 是的，但有限制。考慮取得臨時或完整許可證。

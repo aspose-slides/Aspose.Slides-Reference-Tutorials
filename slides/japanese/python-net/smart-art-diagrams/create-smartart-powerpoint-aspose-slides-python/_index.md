@@ -90,7 +90,7 @@ Aspose.Slides for Pythonを使ってSmartArt図形を作成する方法を学び
 ### Aspose.Slides for Python の使用に関するよくある質問
 
 **システムに Aspose.Slides をインストールするにはどうすればよいですか?**  
-pip コマンドを使用します。 `pip install aspose。slides`.
+pip コマンドを使用します。 `pip install aspose.slides`.
 
 **Aspose.Slides で使用できる一般的な SmartArt レイアウトにはどのようなものがありますか?**  
 人気のあるものには、基本ブロック リスト、プロセス フロー、階層などがあります。

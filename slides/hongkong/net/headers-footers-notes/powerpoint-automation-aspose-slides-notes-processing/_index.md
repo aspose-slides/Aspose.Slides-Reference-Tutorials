@@ -128,7 +128,7 @@ using (Presentation pres = new Presentation(pptxFileName))
 
 ## 常見問題部分
 **1. 如何在Linux上安裝Aspose.Slides？**
-   - 使用 .NET Core CLI 或套件管理器 `dotnet add package Aspose。Slides`.
+   - 使用 .NET Core CLI 或套件管理器 `dotnet add package Aspose.Slides`.
 
 **2. Aspose.Slides 可以在雲端應用程式中使用嗎？**
    - 是的，它可以整合到任何運行受支援的 .NET 環境的應用程式中。

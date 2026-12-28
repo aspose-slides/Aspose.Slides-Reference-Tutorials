@@ -179,7 +179,7 @@ Aspose.Slidesと連携して最適なパフォーマンスを確保するには 
 ## FAQセクション
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-使用 `pip install aspose。slides`.
+使用 `pip install aspose.slides`.
 
 **元のパスを変えずに図形を編集できますか?**  
 はい、元のパスを保持しながら新しいパスをオーバーレイできます。

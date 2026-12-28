@@ -164,7 +164,7 @@ Aspose.Slides を使用する場合は、最適なパフォーマンスを得る
 PowerPoint プレゼンテーションをプログラムで操作するための強力なライブラリ。
 
 **Aspose.Slides をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **Aspose.Slides はあらゆるサイズの画像で使用できますか?**  
 はい、ただし画像サイズを最適化するとパフォーマンスが向上します。

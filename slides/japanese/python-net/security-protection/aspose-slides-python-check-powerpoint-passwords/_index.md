@@ -182,7 +182,7 @@ Aspose.Slides を使用する場合は、最適なパフォーマンスを得る
 PowerPoint プレゼンテーションをプログラムで管理するためのライブラリ。
 
 **Aspose.Slides をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **このライブラリを使用して OpenXML 形式のパスワードをチェックできますか?**  
 はい、Aspose.Slides は OpenXML を含むさまざまな Microsoft Office ファイル形式をサポートしています。

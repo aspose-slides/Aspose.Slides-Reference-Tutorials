@@ -45,7 +45,7 @@ pip install aspose.slides
 
 安装后，让我们探索一下基本设置：
 
-1. **初始化**：从中导入必要的模块 `aspose。slides`.
+1. **初始化**：从中导入必要的模块 `aspose.slides`.
 2. **许可证激活** （如果适用）：使用您的许可证文件来解锁全部功能。
 
 以下是如何在 Python 中初始化 Aspose.Slides：

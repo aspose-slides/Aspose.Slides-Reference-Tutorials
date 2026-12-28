@@ -215,7 +215,7 @@ Aspose.Slides for .NET を習得することで、ドキュメント管理能力
 ### FAQセクション
 
 **Q1: Visual Studio に Aspose.Slides for .NET をインストールするにはどうすればよいですか?**
-- NuGetパッケージマネージャーまたはCLIコマンドを使用する `dotnet add package Aspose。Slides`.
+- NuGetパッケージマネージャーまたはCLIコマンドを使用する `dotnet add package Aspose.Slides`.
 
 **Q2: Aspose.Slides ですべてのドキュメント プロパティを変更できますか?**
 - 一部のブール型プロパティは変更できますが、その他は読み取り専用です。

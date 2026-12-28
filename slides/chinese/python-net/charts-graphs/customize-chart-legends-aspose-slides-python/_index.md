@@ -120,7 +120,7 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 它是一个允许使用 Python 以编程方式操作 PowerPoint 演示文稿的库。
 
 **如何安装 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以在多种图表类型上使用它吗？**  
 是的，定制技术适用于 Aspose.Slides 中可用的各种图表类型。

@@ -16,7 +16,7 @@ Web コンテンツを洗練されたプレゼンテーションに変換する�
 ### 前提条件
 始める前に、以下のものを用意してください。
 #### 必要なライブラリと環境設定:
-- **Python 用 Aspose.Slides**: pipでインストールするには `pip install aspose。slides`.
+- **Python 用 Aspose.Slides**: pipでインストールするには `pip install aspose.slides`.
 - Python プログラミングの基本的な理解。
 - PowerPoint スライドにインポートする HTML ファイルにアクセスします。
 ### Python 用 Aspose.Slides の設定

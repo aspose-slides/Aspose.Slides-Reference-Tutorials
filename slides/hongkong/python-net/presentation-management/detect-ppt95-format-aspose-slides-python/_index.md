@@ -128,7 +128,7 @@ return is_old_format
 一個允許使用 Python 操作 PowerPoint 檔案的函式庫，支援包括 PPT 和 PPTX 在內的各種格式。
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip 指令： `pip install aspose。slides`.
+使用 pip 指令： `pip install aspose.slides`.
 
 **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
 是的，但有限制。獲得免費試用或臨時許可證以解鎖全部功能。

@@ -27,7 +27,7 @@
 
 在开始之前，请确保您已：
 
-- **库和依赖项**：通过 pip 安装 Aspose.Slides for Python： `pip install aspose。slides`.
+- **库和依赖项**：通过 pip 安装 Aspose.Slides for Python： `pip install aspose.slides`.
 - **环境设置**：确保已设置 Python 环境（建议使用 Python 3.6 或更高版本）。
 - **证书文件**：准备好您的数字证书（.pfx 文件）及其密码以创建数字签名。
 

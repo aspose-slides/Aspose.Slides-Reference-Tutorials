@@ -143,7 +143,7 @@ print(str(shape_id))                      # 印刷する
 プログラムによって PowerPoint ファイルから情報を作成、操作、抽出できるライブラリ。
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **すべてのスライドから図形 ID を一度に抽出できますか?**  
 はい、繰り返します `presentation.slides` 各スライドとその図形にアクセスします。

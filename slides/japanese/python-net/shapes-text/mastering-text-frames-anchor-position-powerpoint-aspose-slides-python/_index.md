@@ -24,7 +24,7 @@
 
 ### 必要なライブラリとバージョン:
 - マシンに Python がインストールされています。
-- Aspose.Slides for Python は .NET ライブラリ経由でインストールできます。 `pip install aspose。slides`.
+- Aspose.Slides for Python は .NET ライブラリ経由でインストールできます。 `pip install aspose.slides`.
 
 ### 環境設定要件:
 - Python (3.x が望ましい) でセットアップされた開発環境。

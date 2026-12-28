@@ -79,7 +79,7 @@ for worksheet in workbook.worksheets:
 - **数据源集成**：将图表直接与数据源链接以实现自动更新。
 ### 故障排除提示
 - 如果遇到安装问题，请验证 Python 的版本并检查 pip 的互联网连接。
-- 通过运行以下命令确保 Aspose.Slides 库已正确安装 `pip show aspose。slides`.
+- 通过运行以下命令确保 Aspose.Slides 库已正确安装 `pip show aspose.slides`.
 ## 实际应用
 了解如何以编程方式创建图表可以开启几个实际应用：
 1. **商务演示**：自动实现季度报告中的财务数据可视化。

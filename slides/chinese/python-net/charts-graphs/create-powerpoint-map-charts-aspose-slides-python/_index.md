@@ -162,7 +162,7 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_map_chart_out.pptx", slides.expo
 
 ### 故障排除提示
 
-- 确保所有导入都是正确的： `aspose.slides` 和 `aspose。pydrawing`.
+- 确保所有导入都是正确的： `aspose.slides` 和 `aspose.pydrawing`.
 - 保存之前检查输出目录是否存在。
 - 通过使用不同的数据集进行测试来验证数据完整性。
 
@@ -197,7 +197,7 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_map_chart_out.pptx", slides.expo
 ## 常见问题解答部分
 
 **如何安装 Aspose.Slides？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以使用 Aspose.Slides 自定义其他图表类型吗？**  
 是的，Aspose.Slides 支持多种图表类型。

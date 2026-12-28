@@ -149,7 +149,7 @@ presentation.save(output_dir + 'shapes_reorder_out.pptx', slides.export.SaveForm
 ## 常見問題部分
 
 **問題1：如何安裝 Aspose.Slides for Python？**
-A1：使用 pip 安裝庫 `pip install aspose。slides`.
+A1：使用 pip 安裝庫 `pip install aspose.slides`.
 
 **問題 2：我可以重新排序形狀而不改變其內容嗎？**
 A2：是的，重新排序只會改變形狀的視覺順序，而不會改變其屬性或內容。

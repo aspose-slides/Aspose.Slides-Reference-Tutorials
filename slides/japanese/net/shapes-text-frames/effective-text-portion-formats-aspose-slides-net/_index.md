@@ -121,7 +121,7 @@ Aspose.Slides を使用する場合は、次のヒントを考慮してくださ
 Aspose.Slides for .NET は、サーバー上に Microsoft Office がなくても、開発者がプログラムで PowerPoint プレゼンテーションを操作できるようにする強力なライブラリです。
 
 **2. プロジェクトに Aspose.Slides for .NET をインストールするにはどうすればよいですか?**
-NuGetパッケージマネージャーを使用してインストールします。 `Install-Package Aspose.Slides.NET` または.NET CLI経由で `dotnet add package Aspose。Slides`.
+NuGetパッケージマネージャーを使用してインストールします。 `Install-Package Aspose.Slides.NET` または.NET CLI経由で `dotnet add package Aspose.Slides`.
 
 **3. Aspose.Slides を使用して既存の PowerPoint プレゼンテーションを変更できますか?**
 はい、既存のプレゼンテーションをプログラムで読み込み、編集し、保存できます。

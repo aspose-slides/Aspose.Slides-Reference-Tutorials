@@ -135,7 +135,7 @@ Aspose.Slides for Python を使用して、3D シェイプの上面からベベ�
 Python を使用してプログラム的に PowerPoint ファイルを操作できるライブラリ。
 
 **Aspose.Slides をインストールするにはどうすればよいですか?**  
-pip 経由でインストール: `pip install aspose。slides`.
+pip 経由でインストール: `pip install aspose.slides`.
 
 **Aspose.Slides を購入せずにこの機能を使用できますか?**  
 はい、まずは無料トライアルで機能をテストしてください。

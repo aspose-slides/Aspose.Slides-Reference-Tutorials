@@ -151,7 +151,7 @@ img.save("YOUR_OUTPUT_DIRECTORY/text_rule_based_font_replacement_out.jpg", slide
 它允許您在原始字體無法存取時指定後備字體，以確保格式一致。
 
 **如何安裝 Aspose.Slides for Python？**  
-使用 pip： `pip install aspose。slides`.
+使用 pip： `pip install aspose.slides`.
 
 **我可以一次替換多種字型嗎？**  
 是的，創建並添加多個 `FontSubstRule` 物件加入到規則集合中。

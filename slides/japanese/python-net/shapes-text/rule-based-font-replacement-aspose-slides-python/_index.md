@@ -151,7 +151,7 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 元のフォントにアクセスできない場合にフォールバック フォントを指定できるため、一貫した書式設定が保証されます。
 
 **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-pip を使用します: `pip install aspose。slides`.
+pip を使用します: `pip install aspose.slides`.
 
 **一度に複数のフォントを置き換えることはできますか?**  
 はい、複数作成して追加します `FontSubstRule` ルール コレクションにオブジェクトを追加します。
