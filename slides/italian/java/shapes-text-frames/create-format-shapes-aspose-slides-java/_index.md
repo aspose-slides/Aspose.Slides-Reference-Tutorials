@@ -204,8 +204,3 @@ Automatizza la creazione, la modifica e la gestione delle presentazioni nelle ap
 
 **Posso creare layout di diapositive complessi utilizzando Aspose.Slides?**  
 Sì, puoi creare intricati design di diapositive combinando varie forme,
-
-## Consigli per le parole chiave
-- "Aspose.Slides per Java"
-- "Creare directory in Java"
-- "Formattare le forme con Aspose.Slides"

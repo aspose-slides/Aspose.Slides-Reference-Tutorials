@@ -197,8 +197,3 @@ Bei der Arbeit mit Aspose.Slides und Python:
 Sie verfügen nun über umfassende Kenntnisse zum Erstellen und Anpassen von Kreisdiagrammen in PowerPoint mit Aspose.Slides für Python. Durch die Automatisierung dieser Aufgaben steigern Sie Ihre Produktivität deutlich und gewährleisten gleichzeitig die Konsistenz Ihrer Präsentationen. 
 
 Um noch einen Schritt weiterzugehen, prüfen Sie die Integration dynamischer Datenquellen oder die Automatisierung der Erstellung ganzer Foliensätze.
-
-## Keyword-Empfehlungen
-- „Aspose.Slides für Python“
-- "PowerPoint-Kreisdiagramm"
-- „PowerPoint-Diagramme mit Python automatisieren“

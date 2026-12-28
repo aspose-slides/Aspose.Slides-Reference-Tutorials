@@ -204,8 +204,3 @@ Automatisieren Sie die Erstellung, Bearbeitung und Verwaltung von Präsentatione
 
 **Kann ich mit Aspose.Slides komplexe Folienlayouts erstellen?**  
 Ja, Sie können komplizierte Foliendesigns erstellen, indem Sie verschiedene Formen kombinieren,
-
-## Keyword-Empfehlungen
-- „Aspose.Slides für Java“
-- "Verzeichnisse in Java erstellen"
-- „Formen mit Aspose.Slides formatieren“

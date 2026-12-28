@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Conclusione
 Seguendo questo tutorial, avrai solide basi per creare e personalizzare grafici in PowerPoint utilizzando Aspose.Slides per Python. Che si tratti di aggiungere nuove serie di dati o di migliorare le visualizzazioni con marcatori di immagini, queste tecniche ti aiuteranno a creare presentazioni di maggiore impatto.
-
-## Consigli per le parole chiave
-- "Aspose.Slides per Python"
-- "Personalizzazione dei grafici di PowerPoint"
-- "creare grafici in PowerPoint usando Python"
-- "Miglioramento della presentazione Python"

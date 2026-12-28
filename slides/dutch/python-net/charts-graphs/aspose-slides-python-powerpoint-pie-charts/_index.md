@@ -203,8 +203,3 @@ Ja, u kunt beginnen met een proeflicentie of de mogelijkheden ervan evalueren vo
 
 **Welke andere diagramtypen kan ik maken?**  
 Met Aspose.Slides kunt u naast cirkeldiagrammen ook staafdiagrammen, lijndiagrammen, spreidingsdiagrammen en meer maken.
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.Slides voor Python"
-- "PowerPoint-cirkeldiagram"
-- "Python PowerPoint-grafieken"

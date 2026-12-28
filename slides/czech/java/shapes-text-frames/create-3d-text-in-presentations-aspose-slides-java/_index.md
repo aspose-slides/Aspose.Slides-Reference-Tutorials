@@ -199,8 +199,3 @@ Prozkoumejte další funkce v [Dokumentace k Aspose.Slides](https://reference.as
 
 5. **Jak uložím prezentaci jako obrázek?**
    - Použijte `save` metodu na objektu snímku s požadovaným formátem.
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Javu“
-- "3D text v prezentacích v PowerPointu"
-- "Knihovna PowerPointu v Javě"

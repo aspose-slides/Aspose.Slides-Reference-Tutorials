@@ -221,8 +221,3 @@ För att säkerställa optimal prestanda när du använder Aspose.Slides:
 Du har nu bemästrat grunderna i att skapa och hantera presentationer med Aspose.Slides för Java. Med dessa färdigheter kan du automatisera skapandet av bilder, öka produktiviteten och leverera snygga presentationer utan ansträngning. 
 
 **Nästa steg:** Utforska avancerade funktioner i Aspose.Slides för att ytterligare förfina din presentationsautomationsprocess.
-
-## Nyckelordsrekommendationer
-- "Aspose.Slides för Java"
-- "automatisera skapande av bilder"
-- "presentationshantering i Java"

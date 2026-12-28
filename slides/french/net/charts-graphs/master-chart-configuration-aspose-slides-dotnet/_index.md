@@ -197,8 +197,3 @@ Un titre d'axe de catégorie descriptif améliore la compréhension du graphique
 
 ## Conclusion
 Grâce à ces étapes, vous avez appris à configurer efficacement des graphiques avec Aspose.Slides pour .NET. Testez différents styles et formats pour sublimer vos présentations.
-
-**Recommandations de mots clés :**
-- « Aspose.Slides pour .NET »
-- « Configuration des graphiques dans .NET »
-- « Personnalisation des graphiques Aspose.Slides »

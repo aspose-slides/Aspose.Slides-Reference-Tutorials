@@ -204,8 +204,3 @@ Automatisez la création, l’édition et la gestion des présentations dans les
 
 **Puis-je créer des mises en page de diapositives complexes à l’aide d’Aspose.Slides ?**  
 Oui, vous pouvez créer des conceptions de diapositives complexes en combinant différentes formes,
-
-## Recommandations de mots clés
-- « Aspose.Slides pour Java »
-- « Créer des répertoires en Java »
-- « Formater des formes avec Aspose.Slides »

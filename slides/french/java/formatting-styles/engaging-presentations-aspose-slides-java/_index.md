@@ -219,8 +219,3 @@ try {
 
 ## Conclusion
 Vous avez maintenant appris à améliorer les présentations en utilisant **Aspose.Slides pour Java**, de l'ajout de formes et d'animations à la création d'éléments interactifs. Pour en savoir plus, consultez [Documentation officielle d'Aspose](https://docs.aspose.com/slides/java/)Continuez à expérimenter différents effets et configurations pour découvrir de nouvelles possibilités créatives.
-
-## Recommandations de mots clés
-- « Aspose.Slides pour Java »
-- « Présentations Java »
-- « diapositives dynamiques »

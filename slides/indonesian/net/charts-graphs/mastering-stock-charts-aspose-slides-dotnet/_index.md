@@ -177,8 +177,3 @@ Untuk kinerja optimal, pertimbangkan hal berikut:
 ## Kesimpulan
 
 Menguasai grafik saham dengan Aspose.Slides .NET memungkinkan Anda membuat presentasi keuangan yang dinamis dan berwawasan. Dengan mengikuti panduan ini, Anda dapat meningkatkan keterampilan visualisasi data dan menerapkannya secara efektif dalam berbagai lingkungan profesional. Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan berbagai gaya grafik dan mengintegrasikan fitur-fitur canggih yang tersedia di pustaka Aspose.Slides.
-
-## Rekomendasi Kata Kunci
-- "Apose.Slides .NET"
-- "pembuatan grafik saham"
-- "visualisasi pelaporan keuangan"

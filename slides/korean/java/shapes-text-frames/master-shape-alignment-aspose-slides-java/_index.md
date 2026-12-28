@@ -186,8 +186,3 @@ Maven이나 Gradle 종속성을 사용하거나 Aspose 웹사이트에서 직접
 - **선적 서류 비치**: [Aspose.Slides Java API 참조](https://reference.aspose.com/slides/java/)
 - **다운로드**: [Java용 Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/)
 - **특허**: [모든 기능에 대한 라이센스를 취득하세요](https://purchase.aspose.com/pricing/asposeslides)
-
-## 키워드 추천
-- "파워포인트 모양 정렬"
-- "Aspose.Slides Java 튜토리얼"
-- "자바 프레젠테이션 라이브러리"

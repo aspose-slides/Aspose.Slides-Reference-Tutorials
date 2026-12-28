@@ -202,9 +202,3 @@ def set_chart_markers_with_images():
 
 ## Conclusion
 By following this tutorial, you now have a solid foundation for creating and customizing charts in PowerPoint using Aspose.Slides for Python. Whether it's adding new data series or enhancing your visualizations with image markers, these techniques will help you create more impactful presentations.
-
-## Keyword Recommendations
-- "Aspose.Slides for Python"
-- "PowerPoint chart customization"
-- "create charts in PowerPoint using Python"
-- "Python presentation enhancement"

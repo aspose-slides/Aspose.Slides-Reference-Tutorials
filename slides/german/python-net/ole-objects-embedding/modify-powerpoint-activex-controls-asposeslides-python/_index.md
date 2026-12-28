@@ -180,9 +180,3 @@ def move_active_x_controls_and_save():
 ```
 **Abschluss:**
 Mit dieser Anleitung können Sie PowerPoint-ActiveX-Steuerelemente mit Aspose.Slides für Python effektiv anpassen. Dies verbessert die Interaktivität und Individualisierung Ihrer Präsentationen und macht sie für Ihr Publikum ansprechender.
-
-## Keyword-Empfehlungen
-- „PowerPoint ActiveX-Steuerelemente ändern“
-- „Aspose.Slides für Python“
-- „TextBox-Text in PowerPoint ändern“
-- "Bilder in ActiveX-Steuerelementen ersetzen"

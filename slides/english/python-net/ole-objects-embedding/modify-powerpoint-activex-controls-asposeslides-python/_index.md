@@ -186,9 +186,3 @@ def move_active_x_controls_and_save():
 ```
 **Conclusion:**
 By following this guide, you can effectively modify PowerPoint ActiveX controls using Aspose.Slides for Python. This enhances the interactivity and customization of your presentations, making them more engaging for your audience.
-
-## Keyword Recommendations
-- "Modify PowerPoint ActiveX Controls"
-- "Aspose.Slides for Python"
-- "Change TextBox text in PowerPoint"
-- "Substitute images in ActiveX controls"

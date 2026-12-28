@@ -199,8 +199,3 @@ def calculate_formulas():
 ### 结论
 
 遵循本指南，您可以有效地使用 Aspose.Slides for Python 创建动态 PowerPoint 图表并执行复杂的公式计算。这些功能对于创建信息丰富且视觉吸引力十足的数据驱动型演示文稿至关重要。您可以尝试不同的图表类型和公式，在您的项目中充分利用 Aspose.Slides 的强大功能。
-
-### 关键词推荐
-- **主要关键字**Aspose.Slides for Python
-- **次要关键词 1**：PowerPoint 图表创建
-- **次要关键词 2**：PowerPoint 中的公式计算

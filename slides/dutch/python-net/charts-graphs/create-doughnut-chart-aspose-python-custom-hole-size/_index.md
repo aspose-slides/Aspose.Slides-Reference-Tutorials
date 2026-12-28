@@ -11,8 +11,6 @@
 ## Invoering
 Het maken van visueel aantrekkelijke grafieken in PowerPoint kan uw gegevens aantrekkelijker en begrijpelijker maken. Een veelvoorkomend probleem is het gebrek aan aanpassingsmogelijkheden bij het programmatisch genereren van deze grafieken. Deze tutorial lost dit op door te laten zien hoe u een ringdiagram met een aangepaste gatgrootte maakt met Aspose.Slides voor Python.
 
-**Trefwoorden:** Aspose.Slides Python, Donutdiagram, Aangepaste gatgrootte
-
 ### Wat je leert:
 - Aspose.Slides voor Python instellen en gebruiken
 - Een ringdiagram maken in PowerPoint

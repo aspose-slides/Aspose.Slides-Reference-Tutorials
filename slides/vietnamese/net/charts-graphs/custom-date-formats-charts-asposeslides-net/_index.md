@@ -244,8 +244,3 @@ A2: Tối ưu hóa bằng cách quản lý tài nguyên hợp lý và sử dụn
 
 **Câu hỏi 3: Tôi có thể tích hợp Aspose.Slides cho .NET với các ứng dụng hoặc cơ sở dữ liệu khác để tự động tạo biểu đồ không?**
 A3: Có, bạn có thể tích hợp nó với các hệ thống như Excel hoặc cơ sở dữ liệu SQL để tự động hóa quá trình đưa dữ liệu vào biểu đồ.
-
-## Khuyến nghị từ khóa
-- "Tùy chỉnh định dạng ngày tháng trong biểu đồ"
-- "Aspose.Slides cho .NET"
-- "Hướng dẫn tùy chỉnh biểu đồ"

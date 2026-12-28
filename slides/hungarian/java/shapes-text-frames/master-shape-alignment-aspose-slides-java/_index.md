@@ -186,8 +186,3 @@ Ingyenes próbaverzió érhető el, de a teljes hozzáféréshez licenc szüksé
 - **Dokumentáció**: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)
 - **Letöltés**: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/)
 - **Engedély**: [Licenc beszerzése a teljes funkciók használatához](https://purchase.aspose.com/pricing/asposeslides)
-
-## Kulcsszóajánlások
-- "alakzatigazítás PowerPoint"
-- "Aspose.Slides Java útmutató"
-- "Java prezentációs könyvtár"

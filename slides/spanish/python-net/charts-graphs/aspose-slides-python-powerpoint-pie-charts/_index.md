@@ -203,8 +203,3 @@ Sí, puedes comenzar con una licencia de prueba o evaluar sus capacidades antes 
 
 **¿Qué otros tipos de gráficos puedo crear?**  
 Además de gráficos circulares, puede crear gráficos de barras, gráficos de líneas, gráficos de dispersión y más utilizando Aspose.Slides.
-
-## Recomendaciones de palabras clave
-- "Aspose.Slides para Python"
-- "Gráfico circular de PowerPoint"
-- Gráficos de PowerPoint en Python

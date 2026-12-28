@@ -197,8 +197,3 @@ När du arbetar med Aspose.Slides och Python:
 Du har nu en omfattande förståelse för hur man skapar och anpassar cirkeldiagram i PowerPoint med hjälp av Aspose.Slides för Python. Genom att automatisera dessa uppgifter kan du avsevärt förbättra produktiviteten samtidigt som du säkerställer enhetlighet i dina presentationer. 
 
 För att ta detta vidare, utforska möjligheten att integrera dynamiska datakällor eller automatisera genereringen av hela bildspel.
-
-## Nyckelordsrekommendationer
-- "Aspose.Slides för Python"
-- "PowerPoint-cirkeldiagram"
-- "automatisera PowerPoint-diagram med Python"

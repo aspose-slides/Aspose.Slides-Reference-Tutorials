@@ -204,8 +204,3 @@ def calculate_formulas():
 ### Conclusion
 
 By following this guide, you can effectively use Aspose.Slides for Python to create dynamic PowerPoint charts and perform complex formula calculations. These capabilities are essential for creating data-driven presentations that are both informative and visually appealing. Experiment with different chart types and formulas to fully leverage the power of Aspose.Slides in your projects.
-
-### Keyword Recommendations
-- **Primary keyword**: Aspose.Slides for Python
-- **Secondary keyword 1**: PowerPoint chart creation
-- **Secondary keyword 2**: Formula calculations in PowerPoint

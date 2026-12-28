@@ -199,8 +199,3 @@ Om diepte en visuele interesse aan uw dia's toe te voegen, waardoor ze aantrekke
 
 **Hoe sla ik mijn presentatie op als afbeelding?**  
 Gebruik de `save` methode op een dia-object met het gewenste formaat.
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.Slides voor Java"
-- "3D-tekst in PowerPoint-presentaties"
-- "Java PowerPoint-bibliotheek"

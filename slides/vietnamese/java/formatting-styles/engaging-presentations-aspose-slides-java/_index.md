@@ -219,8 +219,3 @@ try {
 
 ## Phần kết luận
 Bây giờ bạn đã học được cách cải thiện bài thuyết trình bằng cách sử dụng **Aspose.Slides cho Java**, từ việc thêm hình dạng và hoạt ảnh đến việc tạo ra các thành phần tương tác. Để khám phá thêm, hãy tham khảo [Tài liệu chính thức của Aspose](https://docs.aspose.com/slides/java/). Tiếp tục thử nghiệm với nhiều hiệu ứng và cấu hình khác nhau để khám phá những khả năng sáng tạo mới.
-
-## Khuyến nghị từ khóa
-- "Aspose.Slides cho Java"
-- "Bài thuyết trình Java"
-- "slide động"

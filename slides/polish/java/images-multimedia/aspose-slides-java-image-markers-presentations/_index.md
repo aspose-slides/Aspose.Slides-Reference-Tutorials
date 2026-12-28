@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Wniosek
 
 Wykonując te kroki, możesz tworzyć wizualnie angażujące prezentacje z dostosowanymi wykresami przy użyciu Aspose.Slides for Java. Te techniki ulepszają wizualizację danych i sprawiają, że Twoje prezentacje są bardziej efektywne i atrakcyjne.
-
-## Rekomendacje słów kluczowych
-- „Tworzenie angażujących prezentacji”
-- „Znaczniki obrazu na wykresach”
-- „Aspose.Slides dla Java”

@@ -206,8 +206,3 @@ table.get_Item(1, 0).getTextFrame().setText("Γραμμή 1 Κελί 2");
 ### Επόμενα βήματα:
 - Εξερευνήστε επιπλέον χαρακτηριστικά του Aspose.Slides ελέγχοντας το [επίσημη τεκμηρίωση](https://reference.aspose.com/slides/java/).
 - Πειραματιστείτε με την ενσωμάτωση του Aspose.Slides στις υπάρχουσες εφαρμογές Java που διαθέτετε.
-
-## Προτάσεις λέξεων-κλειδιών
-- "Aspose.Slides για Java"
-- "Χειρισμός πίνακα PPTX"
-- "Αυτοματοποίηση PowerPoint με Java"

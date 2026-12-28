@@ -175,8 +175,3 @@ PPTX फ़ाइलों में SVG छवियाँ जोड़ने �
 - मुफ्त परीक्षण: [Aspose.Slides निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [एस्पोज फोरम - स्लाइड अनुभाग](https://forum.aspose.com/c/slides)
-
-## कीवर्ड अनुशंसाएँ
-- "PPTX में SVG जोड़ें"
-- "जावा Aspose.Slides एकीकरण"
-- "पावरपॉइंट में SVG एम्बेड करना"

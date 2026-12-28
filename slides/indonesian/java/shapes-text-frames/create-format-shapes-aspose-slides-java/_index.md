@@ -204,8 +204,3 @@ Otomatisasi pembuatan, pengeditan, dan pengelolaan presentasi dalam aplikasi Jav
 
 **Bisakah saya membuat tata letak slide yang rumit menggunakan Aspose.Slides?**  
 Ya, Anda dapat membuat desain slide yang rumit dengan menggabungkan berbagai bentuk,
-
-## Rekomendasi Kata Kunci
-- "Aspose.Slides untuk Java"
-- "Buat direktori di Java"
-- "Format bentuk dengan Aspose.Slides"

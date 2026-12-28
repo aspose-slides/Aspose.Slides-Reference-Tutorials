@@ -187,8 +187,3 @@ Lorsque vous travaillez avec de grandes présentations ou des images haute réso
 
 ## Conclusion
 Ce guide propose une présentation complète de l'utilisation d'Aspose.Slides pour Java pour charger, manipuler, compresser et enregistrer des présentations PowerPoint. Grâce à ces techniques, vous pouvez améliorer votre productivité en automatisant les tâches répétitives et en optimisant la taille des fichiers. Pour explorer davantage les possibilités d'Aspose.Slides, n'hésitez pas à expérimenter des fonctionnalités supplémentaires telles que le clonage de diapositives ou les transitions.
-
-## Recommandations de mots clés
-- « Compresser des images dans PowerPoint »
-- « Aspose.Slides pour Java »
-- « Outils d'optimisation PowerPoint »

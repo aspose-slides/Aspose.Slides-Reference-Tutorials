@@ -17,9 +17,6 @@ keywords:
 
 Are you looking to streamline your PowerPoint presentations by aligning text precisely? Struggling with manual adjustments every time you need a quick change? With the power of Aspose.Slides for Python, automating these tasks becomes effortless. This guide will walk you through using Python to efficiently manage paragraph alignment within your slides.
 
-**Primary Keyword:** Aspose.Slides Python Automation  
-**Secondary Keywords:** PowerPoint text alignment, presentation enhancement automation
-
 ### What You'll Learn:
 - How to align text paragraphs in PowerPoint using Aspose.Slides for Python.
 - Techniques for loading and saving presentations with modified content.

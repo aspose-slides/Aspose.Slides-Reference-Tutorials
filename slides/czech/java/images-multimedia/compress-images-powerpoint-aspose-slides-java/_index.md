@@ -187,8 +187,3 @@ Při práci s velkými prezentacemi nebo obrázky ve vysokém rozlišení zvažt
 
 ## Závěr
 Tato příručka poskytla komplexní návod, jak používat Aspose.Slides pro Javu k načítání, manipulaci, kompresi a ukládání prezentací v PowerPointu. Pomocí těchto technik můžete zvýšit svou produktivitu automatizací opakujících se úkolů a optimalizací velikosti souborů. Chcete-li dále prozkoumat, co Aspose.Slides nabízí, zvažte experimentování s dalšími funkcemi, jako je klonování snímků nebo přechody.
-
-## Doporučení klíčových slov
-- "Komprimace obrázků v PowerPointu"
-- „Aspose.Slides pro Javu“
-- Nástroje pro optimalizaci PowerPointu

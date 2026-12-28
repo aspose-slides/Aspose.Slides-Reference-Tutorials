@@ -186,8 +186,3 @@ Maven या Gradle निर्भरता का उपयोग करें
 - **प्रलेखन**: [Aspose.Slides जावा API संदर्भ](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना**: [Aspose.Slides for Java रिलीज़](https://releases.aspose.com/slides/java/)
 - **लाइसेंस**: [संपूर्ण सुविधाओं के लिए लाइसेंस प्राप्त करें](https://purchase.aspose.com/pricing/asposeslides)
-
-## कीवर्ड अनुशंसाएँ
-- "आकार संरेखण पावरपॉइंट"
-- "Aspose.Slides जावा ट्यूटोरियल"
-- "जावा प्रेजेंटेशन लाइब्रेरी"

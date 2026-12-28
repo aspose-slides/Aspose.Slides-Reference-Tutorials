@@ -180,9 +180,3 @@ def move_active_x_controls_and_save():
 ```
 **Conclusie:**
 Door deze handleiding te volgen, kunt u PowerPoint ActiveX-besturingselementen effectief aanpassen met Aspose.Slides voor Python. Dit verbetert de interactiviteit en personalisatie van uw presentaties, waardoor ze aantrekkelijker worden voor uw publiek.
-
-## Aanbevelingen voor trefwoorden
-- 'PowerPoint ActiveX-besturingselementen wijzigen'
-- "Aspose.Slides voor Python"
-- "Tekstvaktekst wijzigen in PowerPoint"
-- "Afbeeldingen vervangen in ActiveX-besturingselementen"

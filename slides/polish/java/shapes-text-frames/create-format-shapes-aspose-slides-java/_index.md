@@ -204,8 +204,3 @@ Zautomatyzuj tworzenie, edycję i zarządzanie prezentacjami w aplikacjach Java.
 
 **Czy mogę tworzyć złożone układy slajdów za pomocą Aspose.Slides?**  
 Tak, możesz tworzyć skomplikowane projekty slajdów, łącząc różne kształty,
-
-## Rekomendacje słów kluczowych
-- „Aspose.Slides dla Java”
-- „Tworzenie katalogów w Javie”
-- „Formatowanie kształtów za pomocą Aspose.Slides”

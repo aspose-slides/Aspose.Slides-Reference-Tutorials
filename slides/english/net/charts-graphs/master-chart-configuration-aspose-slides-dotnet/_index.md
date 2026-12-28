@@ -202,8 +202,3 @@ A descriptive category axis title enhances chart comprehension. Let's configure 
 
 ## Conclusion
 With these steps, you've learned how to effectively configure charts using Aspose.Slides for .NET. Experiment with different styles and formats to make your presentations stand out.
-
-**Keyword Recommendations:**
-- "Aspose.Slides for .NET"
-- "chart configuration in .NET"
-- "Aspose.Slides chart customization"

@@ -203,8 +203,3 @@ Sì, puoi iniziare con una licenza di prova o valutarne le funzionalità prima d
 
 **Quali altri tipi di grafici posso creare?**  
 Oltre ai grafici a torta, con Aspose.Slides puoi creare grafici a barre, grafici a linee, grafici a dispersione e altro ancora.
-
-## Consigli per le parole chiave
-- "Aspose.Slides per Python"
-- "Grafico a torta di PowerPoint"
-- "Grafici Python di PowerPoint"

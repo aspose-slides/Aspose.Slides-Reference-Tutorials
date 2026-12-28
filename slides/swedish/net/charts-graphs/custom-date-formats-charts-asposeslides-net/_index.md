@@ -244,8 +244,3 @@ A2: Optimera genom att hantera resurser korrekt och använda effektiva datastruk
 
 **F3: Kan jag integrera Aspose.Slides för .NET med andra applikationer eller databaser för att automatisera skapandet av diagram?**
 A3: Ja, du kan integrera det med system som Excel- eller SQL-databaser för att automatisera processen att mata in data i dina diagram.
-
-## Nyckelordsrekommendationer
-- "Anpassa datumformat i diagram"
-- "Aspose.Slides för .NET"
-- "Handledning för anpassning av diagram"

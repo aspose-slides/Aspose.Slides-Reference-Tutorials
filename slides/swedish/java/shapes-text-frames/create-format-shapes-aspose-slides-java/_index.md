@@ -204,8 +204,3 @@ Automatisera skapande, redigering och hantering av presentationer i Java-applika
 
 **Kan jag skapa komplexa bildlayouter med Aspose.Slides?**  
 Ja, du kan bygga invecklade bilddesigner genom att kombinera olika former,
-
-## Nyckelordsrekommendationer
-- "Aspose.Slides för Java"
-- "Skapa kataloger i Java"
-- "Formatera former med Aspose.Slides"

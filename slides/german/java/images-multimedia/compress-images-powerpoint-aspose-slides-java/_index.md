@@ -187,8 +187,3 @@ Beachten Sie beim Arbeiten mit großen Präsentationen oder hochauflösenden Bil
 
 ## Abschluss
 Dieses Handbuch bietet eine umfassende Einführung in die Verwendung von Aspose.Slides für Java zum Laden, Bearbeiten, Komprimieren und Speichern von PowerPoint-Präsentationen. Mit diesen Techniken können Sie Ihre Produktivität steigern, indem Sie wiederkehrende Aufgaben automatisieren und Dateigrößen optimieren. Um die Möglichkeiten von Aspose.Slides noch weiter zu erkunden, können Sie mit zusätzlichen Funktionen wie Folienklonen oder Übergängen experimentieren.
-
-## Keyword-Empfehlungen
-- "Bilder in PowerPoint komprimieren"
-- „Aspose.Slides für Java“
-- „PowerPoint-Optimierungstools“

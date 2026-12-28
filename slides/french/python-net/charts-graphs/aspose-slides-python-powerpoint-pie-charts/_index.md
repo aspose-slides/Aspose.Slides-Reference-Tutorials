@@ -203,8 +203,3 @@ Oui, vous pouvez commencer avec une licence d’essai ou évaluer ses capacités
 
 **Quels sont les autres types de graphiques que je peux créer ?**  
 Outre les graphiques à secteurs, vous pouvez créer des graphiques à barres, des graphiques linéaires, des nuages de points et bien plus encore à l'aide d'Aspose.Slides.
-
-## Recommandations de mots clés
-- « Aspose.Slides pour Python »
-- « Graphique à secteurs PowerPoint »
-- « Graphiques PowerPoint Python »

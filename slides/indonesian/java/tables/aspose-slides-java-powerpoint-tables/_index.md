@@ -192,8 +192,3 @@ Ya, gunakan `setColor()` dengan nilai warna yang diinginkan.
 
 **Apa saja penggunaan umum untuk menggabungkan sel dalam tabel?**  
 Penggabungan sel berguna untuk membuat tajuk atau menggabungkan informasi di beberapa kolom/baris.
-
-## Rekomendasi Kata Kunci
-- "Aspose.Slides untuk Java"
-- "Membuat tabel PowerPoint"
-- "Sesuaikan presentasi PowerPoint secara terprogram"

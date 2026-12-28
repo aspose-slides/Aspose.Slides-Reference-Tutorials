@@ -204,8 +204,3 @@ Aspose.Slides可以集成到各种实际场景中：
 
 **我可以使用 Aspose.Slides 创建复杂的幻灯片布局吗？**  
 是的，你可以通过组合各种形状来构建复杂的幻灯片设计，
-
-## 关键词推荐
-- “Aspose.Slides for Java”
-- “在 Java 中创建目录”
-- “使用 Aspose.Slides 格式化形状”

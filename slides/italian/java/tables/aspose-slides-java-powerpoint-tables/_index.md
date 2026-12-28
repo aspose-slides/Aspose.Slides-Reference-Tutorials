@@ -192,8 +192,3 @@ Sì, usa `setColor()` con qualsiasi valore di colore desiderato.
 
 **Quali sono alcuni usi comuni dell'unione delle celle in una tabella?**  
 Unire le celle è utile per creare intestazioni o combinare informazioni su più colonne/righe.
-
-## Consigli per le parole chiave
-- "Aspose.Slides per Java"
-- "Crea tabelle di PowerPoint"
-- "Personalizza le presentazioni di PowerPoint a livello di programmazione"

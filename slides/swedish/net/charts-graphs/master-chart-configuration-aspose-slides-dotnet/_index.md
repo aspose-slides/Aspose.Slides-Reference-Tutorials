@@ -197,8 +197,3 @@ En beskrivande kategoriaxeltitel förbättrar diagrammets förståelse. Nu konfi
 
 ## Slutsats
 Med dessa steg har du lärt dig hur du effektivt konfigurerar diagram med Aspose.Slides för .NET. Experimentera med olika stilar och format för att få dina presentationer att sticka ut.
-
-**Nyckelordsrekommendationer:**
-- "Aspose.Slides för .NET"
-- "diagramkonfiguration i .NET"
-- "Anpassning av Aspose.Slides-diagram"

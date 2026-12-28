@@ -12,8 +12,6 @@
 
 Bạn có muốn tự động hóa việc tạo các bài thuyết trình PowerPoint động bằng Python không? Cho dù bạn đang tạo báo cáo, tạo tài liệu giáo dục hay trình bày phân tích dữ liệu, việc thành thạo khả năng thêm bảng theo chương trình có thể là một bước ngoặt. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách tận dụng Aspose.Slides for Python để tạo và thao tác các tệp PPTX một cách dễ dàng.
 
-**Từ khóa chính:** Aspose.Slides Python, Tạo bảng PowerPoint, Tự động hóa bảng PPTX
-
 Trong thế giới kỹ thuật số phát triển nhanh như ngày nay, việc tự động hóa các tác vụ lặp đi lặp lại như tạo bản trình bày PowerPoint có thể tiết kiệm thời gian quý báu. Bằng cách sử dụng Aspose.Slides, bạn không chỉ hợp lý hóa quy trình này mà còn kiểm soát chính xác thiết kế và biểu diễn dữ liệu của bản trình bày.
 
 **Những gì bạn sẽ học được:**

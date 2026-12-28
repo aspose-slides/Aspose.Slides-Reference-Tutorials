@@ -221,8 +221,3 @@ Per garantire prestazioni ottimali durante l'utilizzo di Aspose.Slides:
 Ora hai acquisito le basi per creare e gestire presentazioni con Aspose.Slides per Java. Grazie a queste competenze, puoi automatizzare la creazione di diapositive, migliorare la produttività e realizzare presentazioni impeccabili senza sforzo. 
 
 **Prossimi passi:** Esplora le funzionalità avanzate di Aspose.Slides per perfezionare ulteriormente il processo di automazione delle tue presentazioni.
-
-## Consigli per le parole chiave
-- "Aspose.Slides per Java"
-- "automatizzare la creazione di diapositive"
-- "gestione delle presentazioni in Java"

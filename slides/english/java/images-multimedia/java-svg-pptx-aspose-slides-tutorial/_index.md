@@ -180,8 +180,3 @@ Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or request a tem
 - Free Trial: [Aspose.Slides Free Trial](https://releases.aspose.com/slides/java/)
 - Temporary License: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - Support: [Aspose Forum - Slides Section](https://forum.aspose.com/c/slides)
-
-## Keyword Recommendations
-- "Add SVG to PPTX"
-- "Java Aspose.Slides integration"
-- "Embedding SVG in PowerPoint"

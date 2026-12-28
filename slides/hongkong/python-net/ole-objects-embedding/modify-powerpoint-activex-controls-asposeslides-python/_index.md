@@ -180,9 +180,3 @@ def move_active_x_controls_and_save()：
 ```
 **結論：**
 透過遵循本指南，您可以使用 Aspose.Slides for Python 有效地修改 PowerPoint ActiveX 控制項。這增強了簡報的互動性和客製化性，使其更能吸引觀眾。
-
-## 關鍵字推薦
-- “修改 PowerPoint ActiveX 控制項”
-- “Aspose.Slides for Python”
-- “在 PowerPoint 中更改文字方塊文字”
-- “在 ActiveX 控制項中替換圖片”

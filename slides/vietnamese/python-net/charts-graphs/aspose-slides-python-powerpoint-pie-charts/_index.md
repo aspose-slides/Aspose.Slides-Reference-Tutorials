@@ -203,8 +203,3 @@ Có, bạn có thể bắt đầu bằng giấy phép dùng thử hoặc đánh 
 
 **Tôi có thể tạo những loại biểu đồ nào khác?**  
 Ngoài biểu đồ hình tròn, bạn có thể tạo biểu đồ thanh, biểu đồ đường, biểu đồ phân tán và nhiều biểu đồ khác bằng Aspose.Slides.
-
-## Khuyến nghị từ khóa
-- "Aspose.Slides cho Python"
-- "Biểu đồ hình tròn PowerPoint"
-- "Biểu đồ PowerPoint Python"

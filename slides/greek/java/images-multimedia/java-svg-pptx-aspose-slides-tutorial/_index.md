@@ -170,8 +170,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - Δωρεάν δοκιμή: [Δωρεάν δοκιμή Aspose.Slides](https://releases.aspose.com/slides/java/)
 - Προσωρινή Άδεια: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - Υποστήριξη: [Φόρουμ Aspose - Ενότητα Διαφανειών](https://forum.aspose.com/c/slides)
-
-## Προτάσεις λέξεων-κλειδιών
-- "Προσθήκη SVG σε PPTX"
-- "Ενσωμάτωση Java Aspose.Slides"
-- "Ενσωμάτωση SVG στο PowerPoint"

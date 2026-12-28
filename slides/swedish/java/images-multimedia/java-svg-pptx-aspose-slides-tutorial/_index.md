@@ -175,8 +175,3 @@ Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller begära en till
 - Gratis provperiod: [Aspose.Slides Gratis provperiod](https://releases.aspose.com/slides/java/)
 - Tillfällig licens: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - Stöd: [Aspose Forum - Bildsektion](https://forum.aspose.com/c/slides)
-
-## Nyckelordsrekommendationer
-- "Lägg till SVG till PPTX"
-- "Java Aspose.Slides-integration"
-- "Bädda in SVG i PowerPoint"

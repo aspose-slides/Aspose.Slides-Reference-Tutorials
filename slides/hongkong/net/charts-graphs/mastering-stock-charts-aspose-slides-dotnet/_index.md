@@ -177,8 +177,3 @@ closeSeries.DataPoints.AddDataPointForStockSeries(wb.GetCell(0, 3, 4, 50));
 ## 結論
 
 使用 Aspose.Slides .NET 掌握股票圖表可以讓您建立動態且富有洞察力的財務簡報。透過遵循本指南，您可以增強資料視覺化技能並將其有效地應用於各種專業設定。為了進一步探索，請考慮嘗試不同的圖表樣式並整合 Aspose.Slides 庫中提供的進階功能。
-
-## 關鍵字推薦
-- “Aspose.Slides .NET”
-- “股票圖表創建”
-- “財務報告可視化”

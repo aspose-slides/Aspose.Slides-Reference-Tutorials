@@ -221,8 +221,3 @@ Pro zajištění optimálního výkonu při používání Aspose.Slides:
 Nyní jste zvládli základy vytváření a správy prezentací pomocí Aspose.Slides pro Javu. S těmito dovednostmi můžete automatizovat vytváření snímků, zvýšit produktivitu a bez námahy prezentovat elegantní prezentace. 
 
 **Další kroky:** Prozkoumejte pokročilé funkce Aspose.Slides a dále zdokonalte proces automatizace prezentací.
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Javu“
-- "automatizace vytváření snímků"
-- "správa prezentací v Javě"

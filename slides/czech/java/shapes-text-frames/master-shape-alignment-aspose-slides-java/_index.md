@@ -185,8 +185,3 @@ Zvládnutím zarovnávání tvarů s Aspose.Slides pro Javu můžete vytvářet 
 - **Dokumentace**: [Referenční příručka k rozhraní Aspose.Slides pro Java API](https://reference.aspose.com/slides/java/)
 - **Stáhnout**: [Aspose.Slides pro verze Java](https://releases.aspose.com/slides/java/)
 - **Licence**: [Získejte licenci pro všechny funkce](https://purchase.aspose.com/pricing/asposeslides)
-
-## Doporučení klíčových slov
-- „Zarovnání tvarů v PowerPointu“
-- Výukový program Aspose.Slides v Javě
-- "Knihovna prezentací v Javě"

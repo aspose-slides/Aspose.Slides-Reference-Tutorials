@@ -12,9 +12,6 @@
 
 您是否希望通过精确对齐文本来简化 PowerPoint 演示文稿？每次需要快速更改时，您是否都在苦苦挣扎于手动调整？借助 Aspose.Slides for Python 的强大功能，自动化这些任务变得轻而易举。本指南将指导您如何使用 Python 高效地管理幻灯片中的段落对齐。
 
-**主要关键字：** Aspose.Slides Python自动化  
-**次要关键词：** PowerPoint 文本对齐、演示增强自动化
-
 ### 您将学到什么：
 - 如何使用 Aspose.Slides for Python 在 PowerPoint 中对齐文本段落。
 - 加载和保存已修改内容的演示文稿的技术。

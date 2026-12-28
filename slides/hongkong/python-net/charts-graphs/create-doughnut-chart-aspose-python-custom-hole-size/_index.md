@@ -11,8 +11,6 @@
 ## 介紹
 在 PowerPoint 中建立視覺上吸引人的圖表可以讓您的資料更具吸引力且更易於理解。一個常見的挑戰是以程式方式產生這些圖表時缺乏自訂選項。本教學透過示範如何使用 Aspose.Slides for Python 建立具有自訂孔徑大小的甜甜圈圖來解決此問題。
 
-**關鍵字：** Aspose.Slides Python，圓環圖，自訂孔徑
-
 ### 您將學到什麼：
 - 設定並使用 Aspose.Slides for Python
 - 在 PowerPoint 中建立圓環圖

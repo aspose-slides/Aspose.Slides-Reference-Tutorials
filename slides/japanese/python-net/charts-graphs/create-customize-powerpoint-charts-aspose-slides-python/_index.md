@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## 結論
 このチュートリアルに従うことで、Aspose.Slides for Python を使って PowerPoint でグラフを作成およびカスタマイズするための確かな基礎を身に付けることができます。新しいデータ系列を追加したり、画像マーカーを使って視覚効果を強化したりするなど、これらのテクニックはよりインパクトのあるプレゼンテーションを作成するのに役立ちます。
-
-## キーワードの推奨事項
-- 「Python 用 Aspose.Slides」
-- 「PowerPoint グラフのカスタマイズ」
-- 「Python を使用して PowerPoint でグラフを作成する」
-- 「Python プレゼンテーションの強化」

@@ -175,8 +175,3 @@ Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc
 - Dùng thử miễn phí: [Dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/java/)
 - Giấy phép tạm thời: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - Ủng hộ: [Diễn đàn Aspose - Phần Slides](https://forum.aspose.com/c/slides)
-
-## Khuyến nghị từ khóa
-- "Thêm SVG vào PPTX"
-- "Tích hợp Java Aspose.Slides"
-- "Nhúng SVG vào PowerPoint"

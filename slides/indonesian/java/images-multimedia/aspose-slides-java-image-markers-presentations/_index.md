@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Kesimpulan
 
 Dengan mengikuti langkah-langkah ini, Anda dapat membuat presentasi yang menarik secara visual dengan bagan yang disesuaikan menggunakan Aspose.Slides untuk Java. Teknik-teknik ini meningkatkan visualisasi data dan membuat presentasi Anda lebih efektif dan menarik.
-
-## Rekomendasi Kata Kunci
-- "Membuat Presentasi yang Menarik"
-- "Penanda Gambar dalam Bagan"
-- "Aspose.Slides untuk Java"

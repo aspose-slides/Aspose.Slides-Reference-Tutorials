@@ -204,8 +204,3 @@ Java uygulamalarında sunum oluşturma, düzenleme ve yönetimini otomatikleşti
 
 **Aspose.Slides kullanarak karmaşık slayt düzenleri oluşturabilir miyim?**  
 Evet, çeşitli şekilleri birleştirerek karmaşık slayt tasarımları oluşturabilirsiniz.
-
-## Anahtar Kelime Önerileri
-- "Java için Aspose.Slides"
-- "Java'da dizinler oluştur"
-- "Aspose.Slides ile şekilleri biçimlendirin"

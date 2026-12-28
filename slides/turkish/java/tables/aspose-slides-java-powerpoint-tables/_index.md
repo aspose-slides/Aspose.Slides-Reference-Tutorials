@@ -192,8 +192,3 @@ Evet, kullan `setColor()` istenilen renk değeri ile.
 
 **Bir tabloda hücreleri birleştirmenin bazı yaygın kullanımları nelerdir?**  
 Hücreleri birleştirmek, başlıklar oluşturmak veya birden fazla sütun/satırdaki bilgileri birleştirmek için kullanışlıdır.
-
-## Anahtar Kelime Önerileri
-- "Java için Aspose.Slides"
-- "PowerPoint tabloları oluştur"
-- "PowerPoint sunumlarını programatik olarak özelleştirin"

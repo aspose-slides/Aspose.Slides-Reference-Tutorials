@@ -170,8 +170,3 @@ Dodržováním tohoto návodu jste se naučili, jak bezproblémově integrovat o
 - Bezplatná zkušební verze: [Bezplatná zkušební verze Aspose.Slides](https://releases.aspose.com/slides/java/)
 - Dočasná licence: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose - Sekce prezentací](https://forum.aspose.com/c/slides)
-
-## Doporučení klíčových slov
-- "Přidat SVG do PPTX"
-- Integrace Java Aspose.Slides
-- Vkládání SVG do PowerPointu

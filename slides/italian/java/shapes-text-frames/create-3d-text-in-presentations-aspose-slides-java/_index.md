@@ -199,8 +199,3 @@ Per aggiungere profondità e interesse visivo alle tue diapositive, rendendole p
 
 **Come posso salvare la mia presentazione come immagine?**  
 Utilizzare il `save` metodo su un oggetto diapositiva con il formato desiderato.
-
-## Consigli per le parole chiave
-- "Aspose.Slides per Java"
-- "Testo 3D nelle presentazioni PowerPoint"
-- "Libreria Java PowerPoint"

@@ -180,9 +180,3 @@ def move_active_x_controls_and_save():
 ```
 **Wniosek:**
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie modyfikować kontrolki ActiveX programu PowerPoint za pomocą Aspose.Slides dla Pythona. Zwiększa to interaktywność i personalizację prezentacji, czyniąc je bardziej angażującymi dla odbiorców.
-
-## Rekomendacje słów kluczowych
-- „Modyfikuj kontrolki ActiveX programu PowerPoint”
-- „Aspose.Slides dla Pythona”
-- „Zmień tekst pola tekstowego w programie PowerPoint”
-- „Podmiana obrazów w kontrolkach ActiveX”

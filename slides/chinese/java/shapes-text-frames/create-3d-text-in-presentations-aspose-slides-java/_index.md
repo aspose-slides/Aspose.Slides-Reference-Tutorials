@@ -199,8 +199,3 @@ Presentation pres = new Presentation();
 
 **如何将我的演示文稿保存为图像？**  
 使用 `save` 方法在具有所需格式的幻灯片对象上。
-
-## 关键词推荐
-- “Aspose.Slides for Java”
-- “PowerPoint 演示文稿中的 3D 文本”
-- “Java PowerPoint 库”

@@ -11,9 +11,6 @@
 ## Perkenalan
 Apakah Anda ingin mengonversi presentasi PowerPoint Anda ke format yang ramah web tanpa kehilangan font aslinya? Mempertahankan integritas desain presentasi sangatlah penting, dan panduan ini akan menunjukkan kepada Anda cara mengonversi file PPTX ke HTML dengan mudah sambil mempertahankan font aslinya menggunakan Aspose.Slides for .NET.
 
-**Kata Kunci Utama:** Aspose.Slide .NET
-**Kata Kunci Sekunder:** Konversi PowerPoint, ekspor HTML, pelestarian font
-
 ### Apa yang Akan Anda Pelajari:
 - Cara mengatur Aspose.Slides untuk .NET
 - Konversi file PPTX ke HTML dengan mempertahankan font asli

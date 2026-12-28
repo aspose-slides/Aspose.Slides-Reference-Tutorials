@@ -177,8 +177,3 @@ Para um desempenho ideal, considere o seguinte:
 ## Conclusão
 
 Dominar gráficos de ações com o Aspose.Slides .NET permite criar apresentações financeiras dinâmicas e perspicazes. Seguindo este guia, você poderá aprimorar suas habilidades de visualização de dados e aplicá-las com eficácia em diversos ambientes profissionais. Para explorar mais a fundo, considere experimentar diferentes estilos de gráficos e integrar os recursos avançados disponíveis na biblioteca Aspose.Slides.
-
-## Recomendações de palavras-chave
-- "Aspose.Slides .NET"
-- "criação de gráficos de ações"
-- "visualização de relatórios financeiros"

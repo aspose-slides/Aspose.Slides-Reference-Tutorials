@@ -203,8 +203,3 @@ import aspose.pydrawing as drawing
 
 **他に作成できるグラフの種類にはどのようなものがありますか?**  
 Aspose.Slides を使用すると、円グラフの他に、棒グラフ、折れ線グラフ、散布図などを作成できます。
-
-## キーワードの推奨事項
-- 「Python 用 Aspose.Slides」
-- 「PowerPoint 円グラフ」
-- 「Python PowerPoint チャート」

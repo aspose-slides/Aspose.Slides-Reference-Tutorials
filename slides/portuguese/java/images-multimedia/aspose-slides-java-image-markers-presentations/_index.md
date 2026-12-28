@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Conclusão
 
 Seguindo estes passos, você pode criar apresentações visualmente envolventes com gráficos personalizados usando o Aspose.Slides para Java. Essas técnicas aprimoram a visualização de dados e tornam suas apresentações mais eficazes e atraentes.
-
-## Recomendações de palavras-chave
-- "Criando Apresentações Envolventes"
-- "Marcadores de imagem em gráficos"
-- "Aspose.Slides para Java"

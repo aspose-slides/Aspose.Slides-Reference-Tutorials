@@ -203,8 +203,3 @@ Ja, du kan börja med en testlicens eller utvärdera dess funktioner innan du k�
 
 **Vilka andra diagramtyper kan jag skapa?**  
 Förutom cirkeldiagram kan du skapa stapeldiagram, linjediagram, punktdiagram och mer med Aspose.Slides.
-
-## Nyckelordsrekommendationer
-- "Aspose.Slides för Python"
-- "PowerPoint-cirkeldiagram"
-- "Python PowerPoint-diagram"

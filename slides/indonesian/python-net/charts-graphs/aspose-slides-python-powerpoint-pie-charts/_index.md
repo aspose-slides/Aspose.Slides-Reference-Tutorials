@@ -203,8 +203,3 @@ Ya, Anda dapat memulai dengan lisensi uji coba atau mengevaluasi kemampuannya se
 
 **Apa saja jenis bagan lain yang dapat saya buat?**  
 Selain diagram lingkaran, Anda dapat membuat diagram batang, diagram garis, diagram sebar, dan lainnya menggunakan Aspose.Slides.
-
-## Rekomendasi Kata Kunci
-- "Aspose.Slides untuk Python"
-- "Diagram Lingkaran PowerPoint"
-- "Grafik PowerPoint Python"

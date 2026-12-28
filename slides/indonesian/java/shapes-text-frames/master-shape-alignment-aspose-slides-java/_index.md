@@ -186,8 +186,3 @@ Uji coba gratis tersedia, tetapi lisensi diperlukan untuk akses penuh.
 - **Dokumentasi**: [Referensi API Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh**: [Aspose.Slides untuk rilis Java](https://releases.aspose.com/slides/java/)
 - **Lisensi**: [Dapatkan lisensi untuk fitur lengkap](https://purchase.aspose.com/pricing/asposeslides)
-
-## Rekomendasi Kata Kunci
-- "Penyelarasan bentuk PowerPoint"
-- "Tutorial Java Aspose.Slides"
-- "Perpustakaan presentasi Java"

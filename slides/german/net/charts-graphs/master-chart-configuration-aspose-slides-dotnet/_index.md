@@ -197,8 +197,3 @@ Ein aussagekräftiger Titel für die Kategorieachse verbessert die Übersichtlic
 
 ## Abschluss
 Mit diesen Schritten haben Sie gelernt, wie Sie Diagramme mit Aspose.Slides für .NET effektiv konfigurieren. Experimentieren Sie mit verschiedenen Stilen und Formaten, um Ihre Präsentationen hervorzuheben.
-
-**Keyword-Empfehlungen:**
-- „Aspose.Slides für .NET“
-- "Diagrammkonfiguration in .NET"
-- „Aspose.Slides-Diagrammanpassung“

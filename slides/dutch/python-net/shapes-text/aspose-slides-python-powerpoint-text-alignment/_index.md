@@ -12,9 +12,6 @@
 
 Wilt u uw PowerPoint-presentaties stroomlijnen door tekst nauwkeurig uit te lijnen? Worstelt u elke keer met handmatige aanpassingen wanneer u snel iets moet wijzigen? Met de kracht van Aspose.Slides voor Python wordt het automatiseren van deze taken een fluitje van een cent. Deze handleiding begeleidt u bij het efficiënt beheren van alinea-uitlijning in uw dia's met Python.
 
-**Primair trefwoord:** Aspose.Slides Python-automatisering  
-**Secundaire trefwoorden:** PowerPoint-tekstuitlijning, automatisering van presentatieverbetering
-
 ### Wat je leert:
 - Hoe u tekstalinea's in PowerPoint kunt uitlijnen met Aspose.Slides voor Python.
 - Technieken voor het laden en opslaan van presentaties met aangepaste inhoud.

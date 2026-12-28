@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Abschluss
 
 Mit diesen Schritten erstellen Sie mit Aspose.Slides für Java visuell ansprechende Präsentationen mit individuellen Diagrammen. Diese Techniken verbessern die Datenvisualisierung und machen Ihre Präsentationen effektiver und ansprechender.
-
-## Keyword-Empfehlungen
-- „Erstellen spannender Präsentationen“
-- „Bildmarkierungen in Diagrammen“
-- „Aspose.Slides für Java“

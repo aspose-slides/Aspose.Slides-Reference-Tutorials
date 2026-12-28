@@ -177,8 +177,3 @@ Pour des performances optimales, tenez compte des éléments suivants :
 ## Conclusion
 
 Maîtriser les graphiques boursiers avec Aspose.Slides .NET vous permet de créer des présentations financières dynamiques et pertinentes. En suivant ce guide, vous pourrez améliorer vos compétences en visualisation de données et les appliquer efficacement dans divers contextes professionnels. Pour approfondir vos connaissances, n'hésitez pas à expérimenter différents styles de graphiques et à intégrer les fonctionnalités avancées de la bibliothèque Aspose.Slides.
-
-## Recommandations de mots clés
-- « Aspose.Slides .NET »
-- « création de graphiques boursiers »
-- « Visualisation des rapports financiers »

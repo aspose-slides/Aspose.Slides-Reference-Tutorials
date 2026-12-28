@@ -185,8 +185,3 @@ Presentation pres = new Presentation();
 - **เอกสารประกอบ**- [เอกสารอ้างอิง Java API ของ Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด**- [Aspose.Slides สำหรับการเปิดตัว Java](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาต**- [รับสิทธิ์ใช้งานฟีเจอร์เต็มรูปแบบ](https://purchase.aspose.com/pricing/asposeslides)
-
-## คำแนะนำคีย์เวิร์ด
-- "การจัดตำแหน่งรูปร่าง PowerPoint"
-- "บทช่วยสอน Java ของ Aspose.Slides"
-- “ห้องสมุดนำเสนอภาษา Java”

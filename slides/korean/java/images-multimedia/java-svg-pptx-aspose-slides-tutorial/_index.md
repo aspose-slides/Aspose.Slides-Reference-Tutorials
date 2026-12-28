@@ -175,8 +175,3 @@ Aspose.Slides는 다양한 SVG 기능을 지원하지만, 일부 복잡한 애�
 - 무료 체험: [Aspose.Slides 무료 체험판](https://releases.aspose.com/slides/java/)
 - 임시 면허: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 포럼 - 슬라이드 섹션](https://forum.aspose.com/c/slides)
-
-## 키워드 추천
-- "PPTX에 SVG 추가"
-- "Java Aspose.Slides 통합"
-- "PowerPoint에 SVG 포함"

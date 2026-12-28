@@ -199,8 +199,3 @@ Slaytlarınıza derinlik ve görsel ilgi katarak onları daha ilgi çekici hale 
 
 **Sunumumu resim olarak nasıl kaydedebilirim?**  
 Kullanın `save` İstenilen formattaki bir slayt nesnesi üzerinde yöntem.
-
-## Anahtar Kelime Önerileri
-- "Java için Aspose.Slides"
-- "PowerPoint sunumlarında 3D metin"
-- "Java PowerPoint kütüphanesi"

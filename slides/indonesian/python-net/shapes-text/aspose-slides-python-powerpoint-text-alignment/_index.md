@@ -12,9 +12,6 @@
 
 Apakah Anda ingin menyederhanakan presentasi PowerPoint dengan menyelaraskan teks secara tepat? Kesulitan dengan penyesuaian manual setiap kali Anda memerlukan perubahan cepat? Dengan kekuatan Aspose.Slides untuk Python, mengotomatiskan tugas-tugas ini menjadi mudah. Panduan ini akan memandu Anda menggunakan Python untuk mengelola penyelarasan paragraf secara efisien dalam slide Anda.
 
-**Kata Kunci Utama:** Otomatisasi Python Aspose.Slides  
-**Kata Kunci Sekunder:** Penyelarasan teks PowerPoint, otomatisasi peningkatan presentasi
-
 ### Apa yang Akan Anda Pelajari:
 - Cara menyelaraskan paragraf teks di PowerPoint menggunakan Aspose.Slides untuk Python.
 - Teknik untuk memuat dan menyimpan presentasi dengan konten yang dimodifikasi.

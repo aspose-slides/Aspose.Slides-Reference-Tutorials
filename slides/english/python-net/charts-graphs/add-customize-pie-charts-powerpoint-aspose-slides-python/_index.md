@@ -202,8 +202,3 @@ When working with Aspose.Slides and Python:
 You now have a comprehensive understanding of how to create and customize pie charts in PowerPoint using Aspose.Slides for Python. By automating these tasks, you can significantly enhance productivity while ensuring consistency across your presentations. 
 
 To take this further, explore integrating dynamic data sources or automating the generation of entire slide decks.
-
-## Keyword Recommendations
-- "Aspose.Slides for Python"
-- "PowerPoint pie chart"
-- "automate PowerPoint charts with Python"

@@ -192,8 +192,3 @@ Igen, használom `setColor()` bármilyen kívánt színértékkel.
 
 **Milyen gyakori felhasználási módjai vannak a táblázat celláinak egyesítésének?**  
 A cellák egyesítése hasznos fejlécek létrehozásához vagy információk több oszlopban/sorban történő egyesítéséhez.
-
-## Kulcsszóajánlások
-- "Aspose.Slides Java-hoz"
-- "PowerPoint-táblázatok létrehozása"
-- "PowerPoint-bemutatók programozott testreszabása"

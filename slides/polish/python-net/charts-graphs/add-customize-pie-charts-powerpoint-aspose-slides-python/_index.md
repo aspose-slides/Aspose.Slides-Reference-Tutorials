@@ -197,8 +197,3 @@ Podczas pracy z Aspose.Slides i Pythonem:
 Teraz masz kompleksowe zrozumienie, jak tworzyć i dostosowywać wykresy kołowe w programie PowerPoint przy użyciu Aspose.Slides dla języka Python. Automatyzując te zadania, możesz znacznie zwiększyć produktywność, zapewniając jednocześnie spójność prezentacji. 
 
 Aby rozwinąć tę ideę, rozważ integrację dynamicznych źródeł danych lub zautomatyzowanie generowania całych slajdów.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Slides dla Pythona”
-- „Wykres kołowy programu PowerPoint”
-- „automatyzacja wykresów PowerPoint za pomocą Pythona”

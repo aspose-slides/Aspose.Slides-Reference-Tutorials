@@ -11,9 +11,6 @@
 ## Introducción
 ¿Quieres convertir tus presentaciones de PowerPoint a formatos web sin perder las fuentes originales? Mantener la integridad del diseño de la presentación es crucial, y esta guía te mostrará cómo convertir fácilmente archivos PPTX a HTML conservando sus fuentes originales usando Aspose.Slides para .NET.
 
-**Palabra clave principal:** Aspose.Slides .NET
-**Palabras clave secundarias:** Conversión de PowerPoint, exportación a HTML, conservación de fuentes
-
 ### Lo que aprenderás:
 - Cómo configurar Aspose.Slides para .NET
 - Convierte archivos PPTX a HTML conservando las fuentes originales

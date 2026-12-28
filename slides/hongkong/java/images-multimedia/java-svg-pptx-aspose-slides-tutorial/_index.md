@@ -175,8 +175,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - 免費試用： [Aspose.Slides 免費試用](https://releases.aspose.com/slides/java/)
 - 臨時執照： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 論壇 - 幻燈片部分](https://forum.aspose.com/c/slides)
-
-## 關鍵字推薦
-- “將 SVG 加入 PPTX”
-- “Java Aspose.Slides整合”
-- “在 PowerPoint 中嵌入 SVG”

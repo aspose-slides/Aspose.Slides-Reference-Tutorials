@@ -197,8 +197,3 @@ Opisowy tytuł osi kategorii poprawia zrozumienie wykresu. Skonfigurujmy właśc
 
 ## Wniosek
 Dzięki tym krokom nauczyłeś się, jak skutecznie konfigurować wykresy za pomocą Aspose.Slides dla .NET. Eksperymentuj z różnymi stylami i formatami, aby wyróżnić swoje prezentacje.
-
-**Rekomendacje słów kluczowych:**
-- „Aspose.Slides dla .NET”
-- „konfiguracja wykresu w .NET”
-- „Dostosowywanie wykresu Aspose.Slides”

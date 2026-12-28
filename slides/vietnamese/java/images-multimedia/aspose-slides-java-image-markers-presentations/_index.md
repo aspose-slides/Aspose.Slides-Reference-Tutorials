@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Phần kết luận
 
 Bằng cách làm theo các bước này, bạn có thể tạo các bài thuyết trình hấp dẫn trực quan với các biểu đồ tùy chỉnh bằng Aspose.Slides for Java. Các kỹ thuật này tăng cường khả năng trực quan hóa dữ liệu và làm cho bài thuyết trình của bạn hiệu quả và hấp dẫn hơn.
-
-## Khuyến nghị từ khóa
-- "Tạo bài thuyết trình hấp dẫn"
-- "Đánh dấu hình ảnh trong biểu đồ"
-- "Aspose.Slides cho Java"

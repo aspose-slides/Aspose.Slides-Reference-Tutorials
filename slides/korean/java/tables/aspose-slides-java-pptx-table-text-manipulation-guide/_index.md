@@ -206,8 +206,3 @@ Java용 Aspose.Slides는 다양한 실제 응용 프로그램을 제공합니다
 ### 다음 단계:
 - Aspose.Slides의 추가 기능을 알아보려면 다음을 확인하세요. [공식 문서](https://reference.aspose.com/slides/java/).
 - 기존 Java 애플리케이션에 Aspose.Slides를 통합해 보세요.
-
-## 키워드 추천
-- "자바용 Aspose.Slides"
-- "PPTX 테이블 조작"
-- "Java를 이용한 PowerPoint 자동화"

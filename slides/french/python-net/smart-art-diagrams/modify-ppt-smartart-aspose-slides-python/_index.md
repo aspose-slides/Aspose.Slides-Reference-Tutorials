@@ -12,9 +12,6 @@
 
 Gérer efficacement des présentations peut s'avérer complexe, notamment lorsqu'il s'agit de personnaliser des éléments tels que les graphiques SmartArt pour améliorer la clarté et l'impact. Ce tutoriel explique comment utiliser la puissante bibliothèque Aspose.Slides pour accéder à des nœuds spécifiques des graphiques SmartArt de vos présentations PowerPoint et les modifier à l'aide de Python.
 
-**Mots clés principaux :** Aspose.Slides Python, Modifier SmartArt
-**Mots-clés secondaires :** Personnalisation SmartArt, amélioration de la présentation
-
 Ce que vous apprendrez :
 - Configuration d'Aspose.Slides pour Python
 - Accéder et modifier les nœuds SmartArt dans une présentation

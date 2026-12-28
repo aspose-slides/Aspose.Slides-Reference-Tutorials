@@ -185,8 +185,3 @@ Presentation pres = new Presentation();
 - **Απόδειξη με έγγραφα**: [Αναφορά API Java για το Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Λήψη**: [Aspose.Slides για εκδόσεις Java](https://releases.aspose.com/slides/java/)
 - **Αδεια**: [Αποκτήστε μια άδεια χρήσης για πλήρεις λειτουργίες](https://purchase.aspose.com/pricing/asposeslides)
-
-## Προτάσεις λέξεων-κλειδιών
-- "ευθυγράμμιση σχήματος PowerPoint"
-- "Εκπαιδευτικό σεμινάριο για το Aspose.Slides Java"
-- "Βιβλιοθήκη παρουσιάσεων Java"

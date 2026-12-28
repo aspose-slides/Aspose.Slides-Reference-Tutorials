@@ -12,8 +12,6 @@
 
 Vill du automatisera skapandet av dynamiska PowerPoint-presentationer med Python? Oavsett om du genererar rapporter, skapar utbildningsmaterial eller presenterar dataanalyser kan det vara revolutionerande att bemästra möjligheten att programmatiskt lägga till tabeller. I den här handledningen guidar vi dig genom att använda Aspose.Slides för Python för att enkelt skapa och manipulera PPTX-filer.
 
-**Primära nyckelord:** Aspose.Slides Python, Skapa PowerPoint-tabeller, PPTX-tabellautomation
-
 dagens snabba digitala värld kan automatisering av repetitiva uppgifter som att skapa PowerPoint-presentationer spara värdefull tid. Genom att använda Aspose.Slides effektiviserar du inte bara denna process utan får också exakt kontroll över din presentations design och datarepresentation.
 
 **Vad du kommer att lära dig:**

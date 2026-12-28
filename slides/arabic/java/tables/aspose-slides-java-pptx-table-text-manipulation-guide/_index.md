@@ -206,8 +206,3 @@ table.get_Item(1, 0).getTextFrame().setText("الصف 1 الخلية 2");
 ### الخطوات التالية:
 - استكشف الميزات الإضافية لـ Aspose.Slides من خلال التحقق من [الوثائق الرسمية](https://reference.aspose.com/slides/java/).
 - قم بتجربة دمج Aspose.Slides في تطبيقات Java الموجودة لديك.
-
-## توصيات الكلمات الرئيسية
-- "Aspose.Slides لـ Java"
-- "التلاعب بجدول PPTX"
-- "أتمتة PowerPoint باستخدام Java"

@@ -208,8 +208,3 @@ Yes, you can start with a trial license or evaluate its capabilities before purc
 
 **What are some other chart types I can create?**  
 Apart from pie charts, you can create bar charts, line graphs, scatter plots, and more using Aspose.Slides.
-
-## Keyword Recommendations
-- "Aspose.Slides for Python"
-- "PowerPoint Pie Chart"
-- "Python PowerPoint Charts"

@@ -221,8 +221,3 @@ Aspose.Slides kullanırken en iyi performansı sağlamak için:
 Artık Aspose.Slides for Java ile sunum oluşturma ve yönetme temellerinde ustalaştınız. Bu becerilerle slayt oluşturmayı otomatikleştirebilir, üretkenliği artırabilir ve cilalı sunumları zahmetsizce sunabilirsiniz. 
 
 **Sonraki Adımlar:** Sunum otomasyon sürecinizi daha da iyileştirmek için Aspose.Slides'ın gelişmiş özelliklerini keşfedin.
-
-## Anahtar Kelime Önerileri
-- "Java için Aspose.Slides"
-- "slayt oluşturmayı otomatikleştir"
-- "Java'da sunum yönetimi"

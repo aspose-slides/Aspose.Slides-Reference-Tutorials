@@ -12,9 +12,6 @@
 
 Sunumları etkin bir şekilde yönetmek, özellikle SmartArt grafikleri gibi öğeleri netliği ve etkiyi artırmak için özelleştirirken zor olabilir. Bu eğitim, Python kullanarak PowerPoint sunumlarınızdaki SmartArt grafikleri içindeki belirli düğümlere erişmek ve bunları değiştirmek için güçlü Aspose.Slides kitaplığını nasıl kullanabileceğinizi inceler.
 
-**Birincil Anahtar Sözcükler:** Aspose.Slides Python, SmartArt'ı Değiştir
-**İkincil Anahtar Sözcükler:** SmartArt özelleştirme, sunum geliştirme
-
 Ne Öğreneceksiniz:
 - Python için Aspose.Slides Kurulumu
 - Bir sunumdaki SmartArt düğümlerine erişme ve bunları değiştirme

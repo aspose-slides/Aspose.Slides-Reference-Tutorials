@@ -221,8 +221,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 現在您已經掌握了使用 Aspose.Slides for Java 建立和管理簡報的基礎知識。有了這些技能，您可以自動建立投影片，提高工作效率，並毫不費力地提供精美的簡報。 
 
 **後續步驟：** 探索 Aspose.Slides 的進階功能，進一步完善您的簡報自動化流程。
-
-## 關鍵字推薦
-- “Aspose.Slides for Java”
-- “自動建立幻燈片”
-- “Java 中的演示管理”

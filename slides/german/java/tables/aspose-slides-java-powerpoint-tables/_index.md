@@ -192,8 +192,3 @@ Ja, verwenden `setColor()` mit jedem gewünschten Farbwert.
 
 **Welche häufigen Verwendungszwecke gibt es für das Zusammenführen von Zellen in einer Tabelle?**  
 Das Zusammenführen von Zellen ist nützlich, um Überschriften zu erstellen oder Informationen über mehrere Spalten/Zeilen hinweg zu kombinieren.
-
-## Keyword-Empfehlungen
-- „Aspose.Slides für Java“
-- "PowerPoint-Tabellen erstellen"
-- „PowerPoint-Präsentationen programmgesteuert anpassen“

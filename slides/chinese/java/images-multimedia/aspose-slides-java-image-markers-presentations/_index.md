@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### 结论
 
 按照以下步骤，您可以使用 Aspose.Slides for Java 创建带有自定义图表的、视觉上引人入胜的演示文稿。这些技术可以增强数据可视化，让您的演示文稿更加高效、更具吸引力。
-
-## 关键词推荐
-- “创建引人入胜的演示文稿”
-- “图表中的图像标记”
-- “Aspose.Slides for Java”

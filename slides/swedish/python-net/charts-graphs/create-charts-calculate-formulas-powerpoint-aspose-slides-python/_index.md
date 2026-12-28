@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Slutsats
 
 Genom att följa den här guiden kan du effektivt använda Aspose.Slides för Python för att skapa dynamiska PowerPoint-diagram och utföra komplexa formelberäkningar. Dessa funktioner är viktiga för att skapa datadrivna presentationer som är både informativa och visuellt tilltalande. Experimentera med olika diagramtyper och formler för att fullt utnyttja kraften i Aspose.Slides i dina projekt.
-
-### Nyckelordsrekommendationer
-- **Primärt sökord**Aspose.Slides för Python
-- **Sekundärt sökord 1**Skapa PowerPoint-diagram
-- **Sekundärt sökord 2**Formelberäkningar i PowerPoint

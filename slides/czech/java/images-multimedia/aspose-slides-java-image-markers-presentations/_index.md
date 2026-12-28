@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Závěr
 
 Dodržováním těchto kroků můžete pomocí Aspose.Slides pro Javu vytvářet vizuálně poutavé prezentace s přizpůsobenými grafy. Tyto techniky vylepšují vizualizaci dat a zvyšují efektivitu a atraktivnost vašich prezentací.
-
-## Doporučení klíčových slov
-- "Tvorba poutavých prezentací"
-- „Značky obrázků v grafech“
-- „Aspose.Slides pro Javu“

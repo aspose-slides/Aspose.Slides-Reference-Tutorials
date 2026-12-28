@@ -12,9 +12,6 @@
 
 Efektivní správa prezentací může být náročná, zejména při úpravě prvků, jako jsou obrázky SmartArt, pro zvýšení přehlednosti a působivosti. Tento tutoriál se zabývá tím, jak můžete pomocí výkonné knihovny Aspose.Slides přistupovat k určitým uzlům v rámci obrázků SmartArt ve vašich prezentacích v PowerPointu a upravovat je pomocí Pythonu.
 
-**Hlavní klíčová slova:** Aspose.Slides v Pythonu, úprava SmartArt
-**Sekundární klíčová slova:** Přizpůsobení SmartArt, vylepšení prezentace
-
 Co se naučíte:
 - Nastavení Aspose.Slides pro Python
 - Přístup k uzlům SmartArt v prezentaci a jejich úprava

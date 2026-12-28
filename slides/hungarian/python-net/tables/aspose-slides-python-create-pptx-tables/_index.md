@@ -12,8 +12,6 @@
 
 Szeretnéd automatizálni a dinamikus PowerPoint prezentációk létrehozását Python használatával? Akár jelentéseket generálsz, akár oktatási anyagokat készítesz, akár adatelemzéseket mutatsz be, a táblázatok programozott hozzáadásának elsajátítása gyökeresen megváltoztathatja a játékszabályokat. Ebben az oktatóanyagban végigvezetünk azon, hogyan használhatod az Aspose.Slides Pythonhoz való használatát PPTX fájlok egyszerű létrehozásához és kezeléséhez.
 
-**Elsődleges kulcsszavak:** Aspose.Slides Python, PowerPoint táblázatok létrehozása, PPTX táblázatautomatizálás
-
 mai gyors tempójú digitális világban az ismétlődő feladatok, például a PowerPoint-prezentációk létrehozásának automatizálása értékes időt takaríthat meg. Az Aspose.Slides használatával nemcsak egyszerűsítheti ezt a folyamatot, hanem pontos irányítást is szerezhet a prezentációja tervezése és az adatok ábrázolása felett.
 
 **Amit tanulni fogsz:**

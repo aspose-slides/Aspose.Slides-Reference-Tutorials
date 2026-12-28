@@ -197,8 +197,3 @@ Een beschrijvende categorie-astitel verbetert de begrijpelijkheid van de grafiek
 
 ## Conclusie
 Met deze stappen heb je geleerd hoe je effectief grafieken kunt configureren met Aspose.Slides voor .NET. Experimenteer met verschillende stijlen en formaten om je presentaties te laten opvallen.
-
-**Aanbevelingen voor trefwoorden:**
-- "Aspose.Slides voor .NET"
-- "grafiekconfiguratie in .NET"
-- "Aspose.Slides-diagram aanpassen"

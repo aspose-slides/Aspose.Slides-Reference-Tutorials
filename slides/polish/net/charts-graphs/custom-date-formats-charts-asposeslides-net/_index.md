@@ -244,8 +244,3 @@ A2: Optymalizuj, zarządzając zasobami prawidłowo i używając wydajnych struk
 
 **P3: Czy mogę zintegrować Aspose.Slides for .NET z innymi aplikacjami lub bazami danych w celu zautomatyzowania tworzenia wykresów?**
 A3: Tak, można zintegrować go z systemami typu Excel lub bazy danych SQL, aby zautomatyzować proces wprowadzania danych do wykresów.
-
-## Rekomendacje słów kluczowych
-- „Dostosuj formaty dat na wykresach”
-- „Aspose.Slides dla .NET”
-- „Samouczek dostosowywania wykresu”

@@ -187,8 +187,3 @@ Khi làm việc với các bài thuyết trình lớn hoặc hình ảnh có đ�
 
 ## Phần kết luận
 Hướng dẫn này cung cấp hướng dẫn toàn diện về cách sử dụng Aspose.Slides for Java để tải, thao tác, nén và lưu các bài thuyết trình PowerPoint. Với các kỹ thuật này, bạn có thể nâng cao năng suất của mình bằng cách tự động hóa các tác vụ lặp lại và tối ưu hóa kích thước tệp. Để khám phá thêm những gì Aspose.Slides cung cấp, hãy cân nhắc thử nghiệm các tính năng bổ sung như sao chép slide hoặc chuyển tiếp.
-
-## Khuyến nghị từ khóa
-- "Nén hình ảnh trong PowerPoint"
-- "Aspose.Slides cho Java"
-- "Công cụ tối ưu hóa PowerPoint"

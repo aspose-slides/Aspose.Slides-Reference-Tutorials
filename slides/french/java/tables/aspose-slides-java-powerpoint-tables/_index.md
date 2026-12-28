@@ -192,8 +192,3 @@ Oui, utilisez `setColor()` avec n'importe quelle valeur de couleur souhaitée.
 
 **Quelles sont les utilisations courantes de la fusion de cellules dans un tableau ?**  
 La fusion de cellules est utile pour créer des en-têtes ou combiner des informations sur plusieurs colonnes/lignes.
-
-## Recommandations de mots clés
-- « Aspose.Slides pour Java »
-- « Créer des tableaux PowerPoint »
-- « Personnaliser les présentations PowerPoint par programmation »

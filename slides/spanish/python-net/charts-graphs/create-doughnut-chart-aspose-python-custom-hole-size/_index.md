@@ -11,8 +11,6 @@
 ## Introducción
 Crear gráficos visualmente atractivos en PowerPoint puede hacer que tus datos sean más atractivos y fáciles de comprender. Un desafío común es la falta de opciones de personalización al generar estos gráficos programáticamente. Este tutorial soluciona este problema mostrando cómo crear un gráfico de anillos con un tamaño de agujero personalizado usando Aspose.Slides para Python.
 
-**Palabras clave:** Aspose.Slides Python, gráfico de anillos, tamaño de agujero personalizado
-
 ### Lo que aprenderás:
 - Configuración y uso de Aspose.Slides para Python
 - Cómo crear un gráfico de anillos en PowerPoint

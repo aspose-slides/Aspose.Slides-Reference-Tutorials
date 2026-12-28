@@ -185,8 +185,3 @@ Presentation pres = new Presentation();
 - **Документация**: [Справочник по API Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Скачать**: [Aspose.Slides для релизов Java](https://releases.aspose.com/slides/java/)
 - **Лицензия**: [Приобретите лицензию для полного функционала](https://purchase.aspose.com/pricing/asposeslides)
-
-## Рекомендации по ключевым словам
-- "выравнивание формы PowerPoint"
-- «Учебник по Java Aspose.Slides»
-- «Библиотека презентаций Java»

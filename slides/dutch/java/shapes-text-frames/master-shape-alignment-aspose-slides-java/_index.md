@@ -186,8 +186,3 @@ Er is een gratis proefversie beschikbaar, maar voor volledige toegang is een lic
 - **Documentatie**: [Aspose.Slides Java API-referentie](https://reference.aspose.com/slides/java/)
 - **Download**: [Aspose.Slides voor Java-releases](https://releases.aspose.com/slides/java/)
 - **Licentie**: [Koop een licentie voor alle functies](https://purchase.aspose.com/pricing/asposeslides)
-
-## Aanbevelingen voor trefwoorden
-- "Vormuitlijning PowerPoint"
-- "Aspose.Slides Java-zelfstudie"
-- "Java-presentatiebibliotheek"

@@ -12,8 +12,6 @@
 
 您是否希望使用 Python 自動建立動態 PowerPoint 簡報？無論您是產生報告、創建教育材料還是展示數據分析，掌握以程式設計方式添加表格的能力都可能改變遊戲規則。在本教程中，我們將指導您利用 Aspose.Slides for Python 輕鬆建立和操作 PPTX 檔案。
 
-**主要關鍵字：** Aspose.Slides Python，建立 PowerPoint 表格，PPTX 表格自動化
-
 在當今快節奏的數位世界中，自動執行建立 PowerPoint 簡報等重複性任務可以節省寶貴的時間。透過使用 Aspose.Slides，您不僅可以簡化此過程，還可以精確控制簡報的設計和資料表示。
 
 **您將學到什麼：**

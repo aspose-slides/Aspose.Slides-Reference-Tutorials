@@ -244,8 +244,3 @@ A2: Kaynakları düzgün bir şekilde yöneterek ve verimli veri yapıları kull
 
 **S3: Grafik oluşturmayı otomatikleştirmek için Aspose.Slides for .NET'i diğer uygulamalarla veya veritabanlarıyla entegre edebilir miyim?**
 C3: Evet, grafiklerinize veri besleme sürecini otomatikleştirmek için Excel veya SQL veritabanları gibi sistemlerle entegre edebilirsiniz.
-
-## Anahtar Kelime Önerileri
-- "Grafiklerdeki tarih biçimlerini özelleştir"
-- ".NET için Aspose.Slides"
-- "Grafik özelleştirme eğitimi"

@@ -197,8 +197,3 @@ Saat bekerja dengan Aspose.Slides dan Python:
 Kini Anda memiliki pemahaman menyeluruh tentang cara membuat dan menyesuaikan diagram pai di PowerPoint menggunakan Aspose.Slides untuk Python. Dengan mengotomatiskan tugas-tugas ini, Anda dapat meningkatkan produktivitas secara signifikan sekaligus memastikan konsistensi di seluruh presentasi Anda. 
 
 Untuk melangkah lebih jauh, jelajahi kemungkinan pengintegrasian sumber data dinamis atau otomatisasi pembuatan keseluruhan slide deck.
-
-## Rekomendasi Kata Kunci
-- "Aspose.Slides untuk Python"
-- "Diagram pai PowerPoint"
-- "otomatiskan bagan PowerPoint dengan Python"

@@ -204,8 +204,3 @@ Automatizálja a prezentációk létrehozását, szerkesztését és kezelését
 
 **Létrehozhatok összetett diaelrendezéseket az Aspose.Slides segítségével?**  
 Igen, bonyolult diadizájnokat hozhat létre különféle alakzatok kombinálásával,
-
-## Kulcsszóajánlások
-- "Aspose.Slides Java-hoz"
-- "Könyvtárak létrehozása Java nyelven"
-- "Alakzatok formázása az Aspose.Slides segítségével"

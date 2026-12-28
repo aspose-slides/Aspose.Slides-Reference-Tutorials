@@ -204,8 +204,3 @@ Automatiseer het maken, bewerken en beheren van presentaties in Java-toepassinge
 
 **Kan ik complexe dia-indelingen maken met Aspose.Slides?**  
 Ja, u kunt ingewikkelde dia-ontwerpen maken door verschillende vormen te combineren,
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.Slides voor Java"
-- "Mappen aanmaken in Java"
-- "Vormen opmaken met Aspose.Slides"

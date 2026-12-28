@@ -177,8 +177,3 @@ För optimal prestanda, tänk på följande:
 ## Slutsats
 
 Att bemästra aktiediagram med Aspose.Slides .NET låter dig skapa dynamiska och insiktsfulla finansiella presentationer. Genom att följa den här guiden kan du förbättra dina färdigheter inom datavisualisering och tillämpa dem effektivt i olika professionella sammanhang. För vidare utforskning kan du experimentera med olika diagramstilar och integrera avancerade funktioner som finns tillgängliga i Aspose.Slides-biblioteket.
-
-## Nyckelordsrekommendationer
-- "Aspose.Slides .NET"
-- "skapande av aktiediagram"
-- "visualisering av finansiell rapportering"

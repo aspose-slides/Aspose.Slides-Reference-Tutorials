@@ -11,8 +11,6 @@
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie wykresów w programie PowerPoint może sprawić, że Twoje dane będą bardziej angażujące i łatwiejsze do zrozumienia. Częstym wyzwaniem jest brak opcji dostosowywania podczas generowania tych wykresów programowo. Ten samouczek rozwiązuje ten problem, pokazując, jak utworzyć wykres pierścieniowy z niestandardowym rozmiarem otworu przy użyciu Aspose.Slides dla języka Python.
 
-**Słowa kluczowe:** Aspose.Slides Python, Wykres pierścieniowy, Niestandardowy rozmiar otworu
-
 ### Czego się nauczysz:
 - Konfigurowanie i używanie Aspose.Slides dla Pythona
 - Tworzenie wykresu pierścieniowego w programie PowerPoint

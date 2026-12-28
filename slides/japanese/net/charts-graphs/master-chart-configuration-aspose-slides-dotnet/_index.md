@@ -197,8 +197,3 @@ Presentation pres = new Presentation();
 
 ## 結論
 これらの手順で、Aspose.Slides for .NET を使用してグラフを効果的に構成する方法を学習しました。さまざまなスタイルや形式を試して、プレゼンテーションを際立たせましょう。
-
-**キーワードの推奨事項:**
-- 「Aspose.Slides for .NET」
-- 「.NET でのチャート構成」
-- 「Aspose.Slides チャートのカスタマイズ」

@@ -197,8 +197,3 @@ Açıklayıcı bir kategori ekseni başlığı grafik anlayışını geliştirir
 
 ## Çözüm
 Bu adımlarla, Aspose.Slides for .NET kullanarak grafikleri etkili bir şekilde nasıl yapılandıracağınızı öğrendiniz. Sunumlarınızın öne çıkması için farklı stiller ve formatlar deneyin.
-
-**Anahtar Kelime Önerileri:**
-- ".NET için Aspose.Slides"
-- ".NET'te grafik yapılandırması"
-- "Aspose.Slides grafik özelleştirme"

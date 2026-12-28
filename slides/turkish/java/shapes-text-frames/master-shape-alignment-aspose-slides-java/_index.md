@@ -186,8 +186,3 @@ Kaynakları doğru şekilde kullanın ve performans optimizasyonu için toplu i�
 - **Belgeleme**: [Aspose.Slides Java API Başvurusu](https://reference.aspose.com/slides/java/)
 - **İndirmek**: [Java sürümleri için Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisans**: [Tüm özellikler için bir lisans edinin](https://purchase.aspose.com/pricing/asposeslides)
-
-## Anahtar Kelime Önerileri
-- "şekil hizalaması PowerPoint"
-- "Aspose.Slides Java eğitimi"
-- "Java sunum kütüphanesi"

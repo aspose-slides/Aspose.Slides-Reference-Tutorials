@@ -11,8 +11,6 @@
 ## Introduzione
 Creare grafici visivamente accattivanti in PowerPoint può rendere i dati più accattivanti e facili da comprendere. Una sfida comune è la mancanza di opzioni di personalizzazione quando si generano questi grafici a livello di codice. Questo tutorial risolve questo problema mostrando come creare un grafico a ciambella con una dimensione del foro personalizzata utilizzando Aspose.Slides per Python.
 
-**Parole chiave:** Aspose.Slides Python, grafico a ciambella, dimensione del foro personalizzata
-
 ### Cosa imparerai:
 - Configurazione e utilizzo di Aspose.Slides per Python
 - Creare un grafico a ciambella in PowerPoint

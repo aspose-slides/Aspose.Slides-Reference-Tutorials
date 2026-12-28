@@ -12,9 +12,6 @@
 
 Mengelola presentasi secara efisien bisa menjadi tantangan, terutama saat menyesuaikan elemen seperti grafik SmartArt untuk meningkatkan kejelasan dan dampak. Tutorial ini membahas cara menggunakan pustaka Aspose.Slides yang canggih untuk mengakses dan mengubah simpul tertentu dalam grafik SmartArt di presentasi PowerPoint Anda menggunakan Python.
 
-**Kata Kunci Utama:** Aspose.Slides Python, Ubah SmartArt
-**Kata Kunci Sekunder:** Kustomisasi SmartArt, peningkatan presentasi
-
 Apa yang Akan Anda Pelajari:
 - Menyiapkan Aspose.Slides untuk Python
 - Mengakses dan memodifikasi node SmartArt dalam presentasi

@@ -203,8 +203,3 @@ Evet, deneme lisansıyla başlayabilir veya satın almadan önce yeteneklerini d
 
 **Başka hangi grafik türlerini oluşturabilirim?**  
 Aspose.Slides'ı kullanarak pasta grafiklerinin yanı sıra çubuk grafikler, çizgi grafikler, dağılım grafikleri ve daha fazlasını oluşturabilirsiniz.
-
-## Anahtar Kelime Önerileri
-- "Python için Aspose.Slides"
-- "PowerPoint Pasta Grafiği"
-- "Python PowerPoint Grafikleri"

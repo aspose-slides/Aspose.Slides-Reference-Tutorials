@@ -197,8 +197,3 @@ Ao trabalhar com Aspose.Slides e Python:
 Agora você tem um conhecimento abrangente de como criar e personalizar gráficos de pizza no PowerPoint usando o Aspose.Slides para Python. Ao automatizar essas tarefas, você pode aumentar significativamente a produtividade e, ao mesmo tempo, garantir a consistência em todas as suas apresentações. 
 
 Para ir mais longe, explore a integração de fontes de dados dinâmicas ou a automação da geração de conjuntos de slides inteiros.
-
-## Recomendações de palavras-chave
-- "Aspose.Slides para Python"
-- "Gráfico de pizza do PowerPoint"
-- "automatize gráficos do PowerPoint com Python"

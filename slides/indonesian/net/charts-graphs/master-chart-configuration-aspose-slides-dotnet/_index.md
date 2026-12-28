@@ -197,8 +197,3 @@ Judul kategori deskriptif meningkatkan pemahaman diagram. Mari konfigurasikan pr
 
 ## Kesimpulan
 Dengan langkah-langkah ini, Anda telah mempelajari cara mengonfigurasi grafik secara efektif menggunakan Aspose.Slides for .NET. Bereksperimenlah dengan berbagai gaya dan format untuk membuat presentasi Anda menonjol.
-
-**Rekomendasi Kata Kunci:**
-- "Aspose.Slides untuk .NET"
-- "konfigurasi grafik di .NET"
-- "Kustomisasi bagan Aspose.Slides"

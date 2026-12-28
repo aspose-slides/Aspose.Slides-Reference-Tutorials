@@ -12,9 +12,6 @@
 
 Bạn có muốn sắp xếp hợp lý các bài thuyết trình PowerPoint của mình bằng cách căn chỉnh văn bản chính xác không? Bạn đang vật lộn với các điều chỉnh thủ công mỗi khi cần thay đổi nhanh chóng? Với sức mạnh của Aspose.Slides for Python, việc tự động hóa các tác vụ này trở nên dễ dàng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Python để quản lý hiệu quả việc căn chỉnh đoạn văn trong các slide của mình.
 
-**Từ khóa chính:** Tự động hóa Python Aspose.Slides  
-**Từ khóa phụ:** Căn chỉnh văn bản PowerPoint, tự động cải thiện bài thuyết trình
-
 ### Những gì bạn sẽ học được:
 - Cách căn chỉnh đoạn văn bản trong PowerPoint bằng Aspose.Slides cho Python.
 - Kỹ thuật tải và lưu bài thuyết trình có nội dung đã sửa đổi.

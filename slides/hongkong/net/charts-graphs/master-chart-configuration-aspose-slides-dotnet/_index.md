@@ -197,8 +197,3 @@ Presentation pres = new Presentation();
 
 ## 結論
 透過這些步驟，您已經了解如何使用 Aspose.Slides for .NET 有效地設定圖表。嘗試不同的風格和格式，讓您的簡報脫穎而出。
-
-**關鍵字建議：**
-- “Aspose.Slides for .NET”
-- “.NET 中的圖表配置”
-- “Aspose.Slides圖表自訂”

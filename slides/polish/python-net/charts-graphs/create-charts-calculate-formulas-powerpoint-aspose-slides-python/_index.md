@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Wniosek
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie używać Aspose.Slides for Python do tworzenia dynamicznych wykresów PowerPoint i wykonywania złożonych obliczeń formuł. Te możliwości są niezbędne do tworzenia prezentacji opartych na danych, które są zarówno informacyjne, jak i atrakcyjne wizualnie. Eksperymentuj z różnymi typami wykresów i formułami, aby w pełni wykorzystać moc Aspose.Slides w swoich projektach.
-
-### Rekomendacje słów kluczowych
-- **Podstawowe słowo kluczowe**:Aspose.Slides dla Pythona
-- **Słowo kluczowe drugorzędne 1**:Tworzenie wykresów PowerPoint
-- **Słowo kluczowe drugorzędne 2**:Obliczenia formuł w programie PowerPoint

@@ -175,8 +175,3 @@ Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) 
 - Ücretsiz Deneme: [Aspose.Slides Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - Geçici Lisans: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - Destek: [Aspose Forum - Slaytlar Bölümü](https://forum.aspose.com/c/slides)
-
-## Anahtar Kelime Önerileri
-- "PPTX'e SVG ekle"
-- "Java Aspose.Slides entegrasyonu"
-- "SVG'yi PowerPoint'e yerleştirme"

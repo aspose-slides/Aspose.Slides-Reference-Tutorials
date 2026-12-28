@@ -219,8 +219,3 @@ try {
 
 ## Çözüm
 Artık sunumlarınızı nasıl geliştireceğinizi öğrendiniz **Java için Aspose.Slides**, şekiller ve animasyonlar eklemekten etkileşimli öğeler oluşturmaya kadar. Daha fazla araştırma için bkz. [Aspose'un resmi belgeleri](https://docs.aspose.com/slides/java/)Yeni yaratıcı olasılıkları keşfetmek için farklı efektler ve yapılandırmalarla denemeler yapmaya devam edin.
-
-## Anahtar Kelime Önerileri
-- "Java için Aspose.Slides"
-- "Java sunumları"
-- "dinamik slaytlar"

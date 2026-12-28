@@ -203,8 +203,3 @@ Sim, você pode começar com uma licença de teste ou avaliar seus recursos ante
 
 **Quais outros tipos de gráficos posso criar?**  
 Além de gráficos de pizza, você pode criar gráficos de barras, gráficos de linhas, gráficos de dispersão e muito mais usando o Aspose.Slides.
-
-## Recomendações de palavras-chave
-- "Aspose.Slides para Python"
-- "Gráfico de pizza do PowerPoint"
-- "Gráficos do PowerPoint em Python"

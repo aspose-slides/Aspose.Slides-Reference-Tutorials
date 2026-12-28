@@ -192,8 +192,3 @@ Sim, use `setColor()` com qualquer valor de cor desejado.
 
 **Quais são alguns usos comuns para mesclar células em uma tabela?**  
 Mesclar células é útil para criar cabeçalhos ou combinar informações de várias colunas/linhas.
-
-## Recomendações de palavras-chave
-- "Aspose.Slides para Java"
-- "Criar tabelas do PowerPoint"
-- "Personalize apresentações do PowerPoint programaticamente"

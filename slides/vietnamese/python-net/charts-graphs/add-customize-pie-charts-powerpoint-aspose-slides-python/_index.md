@@ -197,8 +197,3 @@ Khi làm việc với Aspose.Slides và Python:
 Bây giờ bạn đã hiểu toàn diện về cách tạo và tùy chỉnh biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides for Python. Bằng cách tự động hóa các tác vụ này, bạn có thể tăng đáng kể năng suất đồng thời đảm bảo tính nhất quán trong các bài thuyết trình của mình. 
 
 Để tiến xa hơn, hãy khám phá việc tích hợp các nguồn dữ liệu động hoặc tự động tạo toàn bộ bộ slide.
-
-## Khuyến nghị từ khóa
-- "Aspose.Slides cho Python"
-- "Biểu đồ hình tròn PowerPoint"
-- "tự động hóa biểu đồ PowerPoint bằng Python"

@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Conclusie
 
 Door deze handleiding te volgen, kunt u Aspose.Slides voor Python effectief gebruiken om dynamische PowerPoint-grafieken te maken en complexe formuleberekeningen uit te voeren. Deze mogelijkheden zijn essentieel voor het maken van datagestuurde presentaties die zowel informatief als visueel aantrekkelijk zijn. Experimenteer met verschillende grafiektypen en formules om de kracht van Aspose.Slides in uw projecten optimaal te benutten.
-
-### Aanbevelingen voor trefwoorden
-- **Primair trefwoord**: Aspose.Slides voor Python
-- **Secundair trefwoord 1**: PowerPoint-grafiek maken
-- **Secundair trefwoord 2**: Formuleberekeningen in PowerPoint

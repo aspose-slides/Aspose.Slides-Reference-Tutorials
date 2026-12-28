@@ -11,9 +11,6 @@
 ## giriiş
 PowerPoint sunumlarınızı orijinal yazı tiplerini kaybetmeden web dostu formatlara dönüştürmek mi istiyorsunuz? Sunumun tasarım bütünlüğünü korumak çok önemlidir ve bu kılavuz, Aspose.Slides for .NET kullanarak PPTX dosyalarını orijinal yazı tiplerini koruyarak HTML'ye zahmetsizce nasıl dönüştüreceğinizi gösterecektir.
 
-**Birincil Anahtar Kelime:** Aspose.Slaytlar .NET
-**İkincil Anahtar Sözcükler:** PowerPoint dönüştürme, HTML dışa aktarma, yazı tipi koruma
-
 ### Ne Öğreneceksiniz:
 - Aspose.Slides .NET için nasıl kurulur
 - PPTX dosyalarını orijinal yazı tiplerini koruyarak HTML'ye dönüştürün

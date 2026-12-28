@@ -12,9 +12,6 @@
 
 高效管理演示文稿可能颇具挑战性，尤其是在自定义 SmartArt 图形等元素以增强清晰度和影响力时。本教程将探讨如何使用强大的 Aspose.Slides 库，通过 Python 访问和修改 PowerPoint 演示文稿中 SmartArt 图形内的特定节点。
 
-**主要关键词：** Aspose.Slides Python，修改SmartArt
-**次要关键词：** SmartArt 自定义、演示增强
-
 您将学到什么：
 - 为 Python 设置 Aspose.Slides
 - 访问和修改演示文稿中的 SmartArt 节点

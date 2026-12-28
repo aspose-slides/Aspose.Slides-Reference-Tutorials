@@ -187,8 +187,3 @@ Pracując z dużymi prezentacjami lub obrazami o wysokiej rozdzielczości, nale�
 
 ## Wniosek
 Ten przewodnik zawiera kompleksowy przewodnik po korzystaniu z Aspose.Slides for Java do ładowania, manipulowania, kompresowania i zapisywania prezentacji PowerPoint. Dzięki tym technikom możesz zwiększyć swoją produktywność, automatyzując powtarzalne zadania i optymalizując rozmiary plików. Aby lepiej poznać ofertę Aspose.Slides, rozważ eksperymentowanie z dodatkowymi funkcjami, takimi jak klonowanie slajdów lub przejścia.
-
-## Rekomendacje słów kluczowych
-- „Kompresuj obrazy w programie PowerPoint”
-- „Aspose.Slides dla Java”
-- „Narzędzia optymalizacji programu PowerPoint”

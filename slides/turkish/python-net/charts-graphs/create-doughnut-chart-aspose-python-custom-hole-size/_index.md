@@ -11,8 +11,6 @@
 ## giriiş
 PowerPoint'te görsel olarak çekici grafikler oluşturmak verilerinizi daha ilgi çekici ve anlaşılması daha kolay hale getirebilir. Bu grafikleri programatik olarak oluştururken karşılaşılan yaygın bir zorluk, özelleştirme seçeneklerinin olmamasıdır. Bu eğitim, Python için Aspose.Slides kullanarak özel delik boyutuna sahip bir halka grafiğinin nasıl oluşturulacağını göstererek bunu çözer.
 
-**Anahtar kelimeler:** Aspose.Slides Python, Halka Grafiği, Özel Delik Boyutu
-
 ### Ne Öğreneceksiniz:
 - Python için Aspose.Slides'ı kurma ve kullanma
 - PowerPoint'te halka grafiği oluşturma

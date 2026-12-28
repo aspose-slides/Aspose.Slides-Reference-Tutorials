@@ -203,8 +203,3 @@ Ja, Sie können mit einer Testlizenz beginnen oder die Funktionen vor dem Kauf t
 
 **Welche anderen Diagrammtypen kann ich erstellen?**  
 Neben Kreisdiagrammen können Sie mit Aspose.Slides auch Balkendiagramme, Liniendiagramme, Streudiagramme und mehr erstellen.
-
-## Keyword-Empfehlungen
-- „Aspose.Slides für Python“
-- "PowerPoint-Kreisdiagramm"
-- „Python PowerPoint-Diagramme“

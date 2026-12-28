@@ -197,8 +197,3 @@ Quando si lavora con Aspose.Slides e Python:
 Ora hai una conoscenza approfondita di come creare e personalizzare grafici a torta in PowerPoint utilizzando Aspose.Slides per Python. Automatizzando queste attività, puoi migliorare significativamente la produttività, garantendo al contempo la coerenza delle tue presentazioni. 
 
 Per approfondire ulteriormente, prova ad integrare fonti di dati dinamiche o ad automatizzare la generazione di intere serie di diapositive.
-
-## Consigli per le parole chiave
-- "Aspose.Slides per Python"
-- "Grafico a torta di PowerPoint"
-- "automatizzare i grafici di PowerPoint con Python"

@@ -199,8 +199,3 @@ Aby dodać głębi i atrakcyjności wizualnej do slajdów, czyniąc je bardziej 
 
 **Jak zapisać prezentację jako obraz?**  
 Użyj `save` metodę na obiekcie slajdu o pożądanym formacie.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Slides dla Java”
-- „Tekst 3D w prezentacjach PowerPoint”
-- „Biblioteka Java PowerPoint”

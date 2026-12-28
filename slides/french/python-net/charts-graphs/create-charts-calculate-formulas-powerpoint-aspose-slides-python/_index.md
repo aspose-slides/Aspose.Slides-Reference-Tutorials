@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Conclusion
 
 En suivant ce guide, vous pourrez utiliser efficacement Aspose.Slides pour Python pour créer des graphiques PowerPoint dynamiques et effectuer des calculs complexes à l'aide de formules. Ces fonctionnalités sont essentielles pour créer des présentations basées sur les données, à la fois informatives et visuellement attrayantes. Expérimentez différents types de graphiques et de formules pour exploiter pleinement la puissance d'Aspose.Slides dans vos projets.
-
-### Recommandations de mots clés
-- **Mot-clé principal**: Aspose.Slides pour Python
-- **Mot-clé secondaire 1**: Création de graphiques PowerPoint
-- **Mot-clé secondaire 2**: Calculs de formules dans PowerPoint

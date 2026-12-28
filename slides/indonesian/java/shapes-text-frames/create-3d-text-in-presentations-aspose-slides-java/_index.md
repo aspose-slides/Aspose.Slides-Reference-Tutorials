@@ -199,8 +199,3 @@ Untuk menambahkan kedalaman dan minat visual pada slide Anda, sehingga lebih men
 
 **Bagaimana cara menyimpan presentasi saya sebagai gambar?**  
 Gunakan `save` metode pada objek slide dengan format yang diinginkan.
-
-## Rekomendasi Kata Kunci
-- "Aspose.Slides untuk Java"
-- "Teks 3D dalam presentasi PowerPoint"
-- "Perpustakaan PowerPoint Java"

@@ -206,8 +206,3 @@ Aspose.Slides สำหรับ Java นำเสนอแอปพลิเค
 ### ขั้นตอนต่อไป:
 - สำรวจคุณสมบัติเพิ่มเติมของ Aspose.Slides โดยตรวจสอบ [เอกสารอย่างเป็นทางการ](https://reference-aspose.com/slides/java/).
 - ทดลองบูรณาการ Aspose.Slides เข้ากับแอปพลิเคชัน Java ที่มีอยู่ของคุณ
-
-## คำแนะนำคีย์เวิร์ด
-- "Aspose.Slides สำหรับ Java"
-- "การจัดการตาราง PPTX"
-- “การทำงานอัตโนมัติของ PowerPoint ด้วย Java”

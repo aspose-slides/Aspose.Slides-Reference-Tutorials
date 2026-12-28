@@ -11,9 +11,6 @@
 ## Giới thiệu
 Bạn có muốn chuyển đổi các bài thuyết trình PowerPoint của mình sang các định dạng thân thiện với web mà không làm mất phông chữ gốc không? Duy trì tính toàn vẹn của thiết kế bài thuyết trình là rất quan trọng và hướng dẫn này sẽ chỉ cho bạn cách chuyển đổi dễ dàng các tệp PPTX sang HTML trong khi vẫn giữ nguyên phông chữ gốc của chúng bằng Aspose.Slides cho .NET.
 
-**Từ khóa chính:** Aspose.Slides .NET
-**Từ khóa phụ:** Chuyển đổi PowerPoint, xuất HTML, giữ nguyên phông chữ
-
 ### Những gì bạn sẽ học được:
 - Cách thiết lập Aspose.Slides cho .NET
 - Chuyển đổi các tệp PPTX sang HTML với phông chữ gốc được giữ nguyên

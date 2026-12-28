@@ -193,8 +193,3 @@ A free trial is available, but a license is required for full access.
 - **Documentation**: [Aspose.Slides Java API Reference](https://reference.aspose.com/slides/java/)
 - **Download**: [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/)
 - **License**: [Acquire a license for full features](https://purchase.aspose.com/pricing/asposeslides)
-
-## Keyword Recommendations
-- "shape alignment PowerPoint"
-- "Aspose.Slides Java tutorial"
-- "Java presentation library"

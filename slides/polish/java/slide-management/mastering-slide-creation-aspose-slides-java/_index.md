@@ -221,8 +221,3 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Slides:
 Opanowałeś już podstawy tworzenia i zarządzania prezentacjami za pomocą Aspose.Slides for Java. Dzięki tym umiejętnościom możesz zautomatyzować tworzenie slajdów, zwiększyć produktywność i bez wysiłku dostarczać dopracowane prezentacje. 
 
 **Następne kroki:** Poznaj zaawansowane funkcje Aspose.Slides, aby jeszcze bardziej udoskonalić proces automatyzacji prezentacji.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Slides dla Java”
-- „automatyzacja tworzenia slajdów”
-- „zarządzanie prezentacjami w Javie”

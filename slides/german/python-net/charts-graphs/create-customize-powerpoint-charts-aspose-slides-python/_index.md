@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Abschluss
 Mit diesem Tutorial verfügen Sie nun über eine solide Grundlage für die Erstellung und Anpassung von Diagrammen in PowerPoint mit Aspose.Slides für Python. Ob Sie neue Datenreihen hinzufügen oder Ihre Visualisierungen mit Bildmarkierungen verbessern – diese Techniken helfen Ihnen, wirkungsvollere Präsentationen zu erstellen.
-
-## Keyword-Empfehlungen
-- „Aspose.Slides für Python“
-- „PowerPoint-Diagrammanpassung“
-- „Diagramme in PowerPoint mit Python erstellen“
-- „Python-Präsentationsverbesserung“

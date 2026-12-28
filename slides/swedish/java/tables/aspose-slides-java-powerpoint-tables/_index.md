@@ -192,8 +192,3 @@ Ja, använd `setColor()` med valfritt önskat färgvärde.
 
 **Vilka är några vanliga användningsområden för att sammanfoga celler i en tabell?**  
 Att sammanfoga celler är användbart för att skapa rubriker eller kombinera information över flera kolumner/rader.
-
-## Nyckelordsrekommendationer
-- "Aspose.Slides för Java"
-- "Skapa PowerPoint-tabeller"
-- "Anpassa PowerPoint-presentationer programmatiskt"

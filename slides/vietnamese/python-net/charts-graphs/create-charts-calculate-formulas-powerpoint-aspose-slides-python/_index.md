@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn có thể sử dụng Aspose.Slides for Python một cách hiệu quả để tạo biểu đồ PowerPoint động và thực hiện các phép tính công thức phức tạp. Các khả năng này rất cần thiết để tạo các bài thuyết trình dựa trên dữ liệu vừa mang tính thông tin vừa hấp dẫn về mặt hình ảnh. Thử nghiệm với các loại biểu đồ và công thức khác nhau để tận dụng tối đa sức mạnh của Aspose.Slides trong các dự án của bạn.
-
-### Khuyến nghị từ khóa
-- **Từ khóa chính**: Aspose.Slides cho Python
-- **Từ khóa phụ 1**: Tạo biểu đồ PowerPoint
-- **Từ khóa phụ 2**: Công thức tính toán trong PowerPoint

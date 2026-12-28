@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Závěr
 
 Dodržováním tohoto návodu můžete efektivně používat Aspose.Slides pro Python k vytváření dynamických grafů PowerPointu a provádění složitých výpočtů se vzorci. Tyto funkce jsou nezbytné pro vytváření prezentací založených na datech, které jsou informativní i vizuálně přitažlivé. Experimentujte s různými typy grafů a vzorců, abyste plně využili sílu Aspose.Slides ve svých projektech.
-
-### Doporučení klíčových slov
-- **Primární klíčové slovo**Aspose.Slides pro Python
-- **Sekundární klíčové slovo 1**Vytvoření grafu v PowerPointu
-- **Sekundární klíčové slovo 2**Výpočty vzorců v PowerPointu

@@ -11,8 +11,6 @@
 ## Introduktion
 Att skapa visuellt tilltalande diagram i PowerPoint kan göra dina data mer engagerande och lättare att förstå. En vanlig utmaning är bristen på anpassningsalternativ när man genererar dessa diagram programmatiskt. Den här handledningen löser detta genom att visa hur man skapar ett ringdiagram med en anpassad hålstorlek med Aspose.Slides för Python.
 
-**Nyckelord:** Aspose.Slides Python, Munkdiagram, Anpassad hålstorlek
-
 ### Vad du kommer att lära dig:
 - Konfigurera och använda Aspose.Slides för Python
 - Skapa ett ringdiagram i PowerPoint

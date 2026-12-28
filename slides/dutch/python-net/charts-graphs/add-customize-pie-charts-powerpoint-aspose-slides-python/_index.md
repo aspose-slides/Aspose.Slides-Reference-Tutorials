@@ -197,8 +197,3 @@ Bij het werken met Aspose.Slides en Python:
 Je hebt nu een grondige kennis van het maken en aanpassen van cirkeldiagrammen in PowerPoint met Aspose.Slides voor Python. Door deze taken te automatiseren, kun je de productiviteit aanzienlijk verhogen en tegelijkertijd de consistentie in je presentaties waarborgen. 
 
 U kunt dit nog verder uitbreiden door dynamische gegevensbronnen te integreren of de generatie van volledige diapresentaties te automatiseren.
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.Slides voor Python"
-- "PowerPoint-cirkeldiagram"
-- "PowerPoint-grafieken automatiseren met Python"

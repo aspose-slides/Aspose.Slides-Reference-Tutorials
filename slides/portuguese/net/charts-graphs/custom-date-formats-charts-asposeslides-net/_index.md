@@ -244,8 +244,3 @@ A2: Otimize gerenciando recursos adequadamente e utilizando estruturas de dados 
 
 **P3: Posso integrar o Aspose.Slides para .NET com outros aplicativos ou bancos de dados para automatizar a criação de gráficos?**
 R3: Sim, você pode integrá-lo com sistemas como Excel ou bancos de dados SQL para automatizar o processo de alimentação de dados em seus gráficos.
-
-## Recomendações de palavras-chave
-- "Personalizar formatos de data em gráficos"
-- "Aspose.Slides para .NET"
-- "Tutorial de personalização de gráficos"

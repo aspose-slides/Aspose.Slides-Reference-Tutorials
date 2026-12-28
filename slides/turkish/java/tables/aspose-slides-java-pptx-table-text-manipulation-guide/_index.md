@@ -206,8 +206,3 @@ Artık PPTX dosyalarındaki tabloları ve metinleri düzenlemek için Aspose.Sli
 ### Sonraki Adımlar:
 - Aspose.Slides'ın ek özelliklerini keşfetmek için şuraya göz atın: [resmi belgeler](https://reference.aspose.com/slides/java/).
 - Aspose.Slides'ı mevcut Java uygulamalarınıza entegre etmeyi deneyin.
-
-## Anahtar Kelime Önerileri
-- "Java için Aspose.Slides"
-- "PPTX tablo manipülasyonu"
-- "Java ile PowerPoint otomasyonu"

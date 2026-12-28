@@ -197,8 +197,3 @@ Při práci s Aspose.Slides a Pythonem:
 Nyní máte komplexní znalosti o tom, jak vytvářet a upravovat koláčové grafy v PowerPointu pomocí Aspose.Slides pro Python. Automatizací těchto úkolů můžete výrazně zvýšit produktivitu a zároveň zajistit konzistenci napříč vašimi prezentacemi. 
 
 Chcete-li to posunout ještě dále, prozkoumejte integraci dynamických zdrojů dat nebo automatizaci generování celých slideshowů.
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Python“
-- „Výsečkový graf v PowerPointu“
-- automatizace grafů PowerPointu pomocí Pythonu

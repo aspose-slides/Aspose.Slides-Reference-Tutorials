@@ -12,9 +12,6 @@
 
 Chcete zefektivnit své prezentace v PowerPointu přesným zarovnáním textu? Máte potíže s ručními úpravami pokaždé, když potřebujete rychlou změnu? Díky Aspose.Slides pro Python se automatizace těchto úkolů stává snadnou. Tato příručka vás provede používáním Pythonu pro efektivní správu zarovnání odstavců ve vašich snímcích.
 
-**Primární klíčové slovo:** Automatizace Aspose.Slides v Pythonu  
-**Sekundární klíčová slova:** Zarovnání textu v PowerPointu, automatizace vylepšení prezentací
-
 ### Co se naučíte:
 - Jak zarovnat odstavce textu v PowerPointu pomocí Aspose.Slides pro Python.
 - Techniky načítání a ukládání prezentací s upraveným obsahem.

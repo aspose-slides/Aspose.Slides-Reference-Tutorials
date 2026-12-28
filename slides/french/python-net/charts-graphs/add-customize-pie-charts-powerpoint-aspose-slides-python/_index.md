@@ -197,8 +197,3 @@ Lorsque vous travaillez avec Aspose.Slides et Python :
 Vous maîtrisez désormais parfaitement la création et la personnalisation de graphiques à secteurs dans PowerPoint avec Aspose.Slides pour Python. En automatisant ces tâches, vous pouvez considérablement améliorer votre productivité tout en garantissant la cohérence de vos présentations. 
 
 Pour aller plus loin, envisagez d’intégrer des sources de données dynamiques ou d’automatiser la génération de diapositives entières.
-
-## Recommandations de mots clés
-- « Aspose.Slides pour Python »
-- « Graphique à secteurs PowerPoint »
-- « Automatiser les graphiques PowerPoint avec Python »

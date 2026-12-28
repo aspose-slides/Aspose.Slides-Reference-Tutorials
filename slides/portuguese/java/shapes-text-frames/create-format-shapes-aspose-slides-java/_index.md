@@ -204,8 +204,3 @@ Automatize a criação, edição e gerenciamento de apresentações em aplicativ
 
 **Posso criar layouts de slides complexos usando o Aspose.Slides?**  
 Sim, você pode criar designs de slides complexos combinando várias formas,
-
-## Recomendações de palavras-chave
-- "Aspose.Slides para Java"
-- "Criar diretórios em Java"
-- "Formatar formas com Aspose.Slides"

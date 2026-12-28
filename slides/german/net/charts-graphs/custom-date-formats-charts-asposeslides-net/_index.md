@@ -244,8 +244,3 @@ A2: Optimieren Sie durch die richtige Verwaltung der Ressourcen und die Verwendu
 
 **F3: Kann ich Aspose.Slides für .NET in andere Anwendungen oder Datenbanken integrieren, um die Diagrammerstellung zu automatisieren?**
 A3: Ja, Sie können es in Systeme wie Excel oder SQL-Datenbanken integrieren, um die Datenübertragung in Ihre Diagramme zu automatisieren.
-
-## Keyword-Empfehlungen
-- "Datumsformate in Diagrammen anpassen"
-- „Aspose.Slides für .NET“
-- „Tutorial zur Diagrammanpassung“

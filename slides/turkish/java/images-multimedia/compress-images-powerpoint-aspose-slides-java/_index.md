@@ -187,8 +187,3 @@ Büyük sunumlarla veya yüksek çözünürlüklü görsellerle çalışırken �
 
 ## Çözüm
 Bu kılavuz, PowerPoint sunumlarını yüklemek, düzenlemek, sıkıştırmak ve kaydetmek için Aspose.Slides for Java'yı kullanma konusunda kapsamlı bir yol gösterici bilgi sağladı. Bu tekniklerle, tekrarlayan görevleri otomatikleştirerek ve dosya boyutlarını optimize ederek üretkenliğinizi artırabilirsiniz. Aspose.Slides'ın sunduklarını daha fazla keşfetmek için slayt klonlama veya geçişler gibi ek özelliklerle denemeler yapmayı düşünün.
-
-## Anahtar Kelime Önerileri
-- "PowerPoint'teki resimleri sıkıştır"
-- "Java için Aspose.Slides"
-- "PowerPoint optimizasyon araçları"

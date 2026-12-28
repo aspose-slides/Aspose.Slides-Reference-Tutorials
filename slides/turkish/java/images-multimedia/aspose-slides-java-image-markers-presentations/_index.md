@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Çözüm
 
 Bu adımları izleyerek, Aspose.Slides for Java kullanarak özelleştirilmiş grafiklerle görsel olarak ilgi çekici sunumlar oluşturabilirsiniz. Bu teknikler veri görselleştirmeyi geliştirir ve sunumlarınızı daha etkili ve çekici hale getirir.
-
-## Anahtar Kelime Önerileri
-- "İlgi Çekici Sunumlar Oluşturma"
-- "Grafiklerdeki Görüntü İşaretleyicileri"
-- "Java için Aspose.Slides"

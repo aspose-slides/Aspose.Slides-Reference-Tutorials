@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## 결론
 이 튜토리얼을 따라 하면 이제 Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트를 만들고 사용자 정의하는 데 필요한 탄탄한 기반을 갖추게 됩니다. 새로운 데이터 시리즈를 추가하거나 이미지 마커를 사용하여 시각화를 강화하는 등, 이러한 기술을 활용하면 더욱 효과적인 프레젠테이션을 만들 수 있습니다.
-
-## 키워드 추천
-- "Python용 Aspose.Slides"
-- "PowerPoint 차트 사용자 지정"
-- "Python을 사용하여 PowerPoint에서 차트 만들기"
-- "파이썬 프레젠테이션 향상"

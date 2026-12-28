@@ -12,9 +12,6 @@
 
 Het efficiënt beheren van presentaties kan een uitdaging zijn, vooral wanneer u elementen zoals SmartArt-afbeeldingen aanpast om de helderheid en impact te vergroten. Deze tutorial laat zien hoe u de krachtige Aspose.Slides-bibliotheek kunt gebruiken om specifieke knooppunten in SmartArt-afbeeldingen in uw PowerPoint-presentaties te openen en te wijzigen met Python.
 
-**Primaire trefwoorden:** Aspose.Slides Python, SmartArt wijzigen
-**Secundaire trefwoorden:** SmartArt-aanpassing, presentatieverbetering
-
 Wat je leert:
 - Aspose.Slides instellen voor Python
 - Toegang krijgen tot en wijzigen van SmartArt-knooppunten in een presentatie

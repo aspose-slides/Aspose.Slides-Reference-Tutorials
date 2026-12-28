@@ -219,8 +219,3 @@ try {
 
 ## Wniosek
 Teraz wiesz, jak ulepszyć prezentacje, używając **Aspose.Slides dla Java**, od dodawania kształtów i animacji po tworzenie elementów interaktywnych. Aby uzyskać dalsze informacje, zapoznaj się z [Oficjalna dokumentacja Aspose](https://docs.aspose.com/slides/java/). Eksperymentuj z różnymi efektami i konfiguracjami, aby odkryć nowe możliwości twórcze.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Slides dla Java”
-- „Prezentacje Java”
-- „dynamiczne slajdy”

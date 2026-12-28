@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Következtetés
 
 Az útmutató követésével hatékonyan használhatod az Aspose.Slides Pythonhoz készült változatát dinamikus PowerPoint-diagramok létrehozására és összetett képletszámítások elvégzésére. Ezek a képességek elengedhetetlenek az informatív és vizuálisan vonzó, adatvezérelt prezentációk létrehozásához. Kísérletezz különböző diagramtípusokkal és képletekkel, hogy teljes mértékben kihasználhasd az Aspose.Slides erejét a projektjeidben.
-
-### Kulcsszóajánlások
-- **Elsődleges kulcsszó**Aspose.Slides Pythonhoz
-- **1. másodlagos kulcsszó**PowerPoint diagram létrehozása
-- **2. másodlagos kulcsszó**Képletszámítások a PowerPointban

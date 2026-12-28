@@ -175,8 +175,3 @@ Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vag
 - Ingyenes próbaverzió: [Aspose.Slides ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - Ideiglenes engedély: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum - Diák szekció](https://forum.aspose.com/c/slides)
-
-## Kulcsszóajánlások
-- "SVG hozzáadása PPTX-hez"
-- "Java Aspose.Slides integráció"
-- "SVG beágyazása PowerPointban"

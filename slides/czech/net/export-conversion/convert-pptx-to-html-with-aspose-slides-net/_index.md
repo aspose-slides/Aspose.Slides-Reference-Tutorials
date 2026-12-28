@@ -11,9 +11,6 @@
 ## Zavedení
 Chcete převést své prezentace v PowerPointu do webových formátů bez ztráty původních písem? Zachování integrity designu prezentace je klíčové a tato příručka vám ukáže, jak snadno převést soubory PPTX do HTML se zachováním původních písem pomocí Aspose.Slides pro .NET.
 
-**Primární klíčové slovo:** Aspose.Slides .NET
-**Sekundární klíčová slova:** Konverze PowerPointu, export HTML, zachování fontů
-
 ### Co se naučíte:
 - Jak nastavit Aspose.Slides pro .NET
 - Převod souborů PPTX do HTML se zachováním původních písem

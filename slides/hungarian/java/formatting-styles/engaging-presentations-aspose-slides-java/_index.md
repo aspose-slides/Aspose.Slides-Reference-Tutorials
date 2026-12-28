@@ -219,8 +219,3 @@ try {
 
 ## Következtetés
 Most már megtanultad, hogyan teheted még jobbá a prezentációidat a következők segítségével: **Aspose.Slides Java-hoz**, az alakzatok és animációk hozzáadásától kezdve az interaktív elemek létrehozásáig. További információkért lásd: [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/slides/java/)Kísérletezz folyamatosan különböző effektusokkal és konfigurációkkal, hogy új kreatív lehetőségeket fedezz fel.
-
-## Kulcsszóajánlások
-- "Aspose.Slides Java-hoz"
-- "Java prezentációk"
-- "dinamikus diák"

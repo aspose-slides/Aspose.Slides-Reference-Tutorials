@@ -180,9 +180,3 @@ def move_active_x_controls_and_save()：
 ```
 **结论：**
 按照本指南，您可以使用 Aspose.Slides for Python 有效地修改 PowerPoint ActiveX 控件。这将增强演示文稿的互动性和可定制性，从而更吸引观众。
-
-## 关键词推荐
-- “修改 PowerPoint ActiveX 控件”
-- “Aspose.Slides for Python”
-- “在 PowerPoint 中更改文本框文本”
-- “在 ActiveX 控件中替换图像”

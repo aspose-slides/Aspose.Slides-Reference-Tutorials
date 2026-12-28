@@ -206,8 +206,3 @@ Aspose.Slides for Javaを使ってPPTXファイル内の表やテキストを操
 ### 次のステップ:
 - Aspose.Slidesのその他の機能については、以下をご覧ください。 [公式文書](https://reference。aspose.com/slides/java/).
 - Aspose.Slides を既存の Java アプリケーションに統合してみます。
-
-## キーワードの推奨事項
-- 「Aspose.Slides for Java」
-- 「PPTXテーブル操作」
-- 「Java による PowerPoint の自動化」

@@ -12,9 +12,6 @@
 
 Quản lý bài thuyết trình hiệu quả có thể là một thách thức, đặc biệt là khi tùy chỉnh các thành phần như đồ họa SmartArt để tăng cường độ rõ nét và tác động. Hướng dẫn này khám phá cách bạn có thể sử dụng thư viện Aspose.Slides mạnh mẽ để truy cập và sửa đổi các nút cụ thể trong đồ họa SmartArt trong bài thuyết trình PowerPoint của bạn bằng Python.
 
-**Từ khóa chính:** Aspose.Slides Python, Sửa đổi SmartArt
-**Từ khóa phụ:** Tùy chỉnh SmartArt, cải tiến bài thuyết trình
-
 Những gì bạn sẽ học được:
 - Thiết lập Aspose.Slides cho Python
 - Truy cập và sửa đổi các nút SmartArt trong bản trình bày

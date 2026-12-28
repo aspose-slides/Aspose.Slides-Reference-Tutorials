@@ -244,8 +244,3 @@ A2: Optimalizálás az erőforrások megfelelő kezelésével és hatékony adat
 
 **3. kérdés: Integrálhatom az Aspose.Slides for .NET-et más alkalmazásokkal vagy adatbázisokkal a diagramok létrehozásának automatizálása érdekében?**
 A3: Igen, integrálható olyan rendszerekkel, mint az Excel vagy az SQL adatbázisok, hogy automatizálja az adatok diagramokba való betáplálásának folyamatát.
-
-## Kulcsszóajánlások
-- "Dátumformátumok testreszabása diagramokban"
-- "Aspose.Slides .NET-hez"
-- "Diagram testreszabási útmutató"

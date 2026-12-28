@@ -197,8 +197,3 @@ Yes, use `setColor()` with any desired color value.
 
 **What are some common uses for merging cells in a table?**  
 Merging cells is useful for creating headers or combining information across multiple columns/rows.
-
-## Keyword Recommendations
-- "Aspose.Slides for Java"
-- "Create PowerPoint tables"
-- "Customize PowerPoint presentations programmatically"

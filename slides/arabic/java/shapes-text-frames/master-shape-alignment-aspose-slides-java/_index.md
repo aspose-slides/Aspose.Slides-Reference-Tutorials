@@ -186,8 +186,3 @@ Presentation pres = new Presentation();
 - **التوثيق**: [مرجع واجهة برمجة تطبيقات Aspose.Slides Java](https://reference.aspose.com/slides/java/)
 - **تحميل**: [إصدارات Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - **رخصة**: [احصل على ترخيص للميزات الكاملة](https://purchase.aspose.com/pricing/asposeslides)
-
-## توصيات الكلمات الرئيسية
-- "محاذاة الأشكال في PowerPoint"
-- "دليل Aspose.Slides لجافا"
-- "مكتبة العروض التقديمية Java"

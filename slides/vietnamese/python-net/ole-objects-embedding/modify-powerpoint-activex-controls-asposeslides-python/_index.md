@@ -180,9 +180,3 @@ Tìm hiểu cách định vị lại các điều khiển ActiveX trong slide, t
 ```
 **Phần kết luận:**
 Bằng cách làm theo hướng dẫn này, bạn có thể hiệu quả sửa đổi các điều khiển PowerPoint ActiveX bằng Aspose.Slides for Python. Điều này tăng cường tính tương tác và tùy chỉnh các bài thuyết trình của bạn, khiến chúng hấp dẫn hơn đối với khán giả của bạn.
-
-## Khuyến nghị từ khóa
-- "Sửa đổi các điều khiển ActiveX của PowerPoint"
-- "Aspose.Slides cho Python"
-- "Thay đổi văn bản TextBox trong PowerPoint"
-- "Thay thế hình ảnh trong các điều khiển ActiveX"

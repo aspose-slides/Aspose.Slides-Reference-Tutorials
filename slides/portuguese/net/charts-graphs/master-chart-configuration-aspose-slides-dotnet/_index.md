@@ -197,8 +197,3 @@ Um título descritivo para o eixo da categoria melhora a compreensão do gráfic
 
 ## Conclusão
 Com estes passos, você aprendeu a configurar gráficos de forma eficaz usando o Aspose.Slides para .NET. Experimente diferentes estilos e formatos para destacar suas apresentações.
-
-**Recomendações de palavras-chave:**
-- "Aspose.Slides para .NET"
-- "configuração de gráfico em .NET"
-- "Personalização de gráficos Aspose.Slides"

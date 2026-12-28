@@ -11,9 +11,6 @@
 ## Introduction
 Vous souhaitez convertir vos présentations PowerPoint en formats web sans perdre les polices d'origine ? Préserver l'intégrité de la présentation est crucial, et ce guide vous explique comment convertir facilement des fichiers PPTX en HTML tout en préservant leurs polices d'origine grâce à Aspose.Slides pour .NET.
 
-**Mot-clé principal :** Aspose.Slides .NET
-**Mots-clés secondaires :** Conversion PowerPoint, exportation HTML, préservation des polices
-
 ### Ce que vous apprendrez :
 - Comment configurer Aspose.Slides pour .NET
 - Convertir des fichiers PPTX en HTML avec les polices d'origine préservées

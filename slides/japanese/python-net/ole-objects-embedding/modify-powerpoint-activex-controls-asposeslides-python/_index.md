@@ -180,9 +180,3 @@ def move_active_x_controls_and_save():
 ```
 **結論：**
 このガイドに従うことで、Aspose.Slides for Python を使用して PowerPoint ActiveX コントロールを効果的に変更できます。これにより、プレゼンテーションのインタラクティブ性とカスタマイズ性が向上し、視聴者にとってより魅力的なプレゼンテーションになります。
-
-## キーワードの推奨事項
-- 「PowerPoint ActiveX コントロールの変更」
-- 「Python 用 Aspose.Slides」
-- 「PowerPoint のテキスト ボックスのテキストを変更する」
-- 「ActiveX コントロール内の画像を置き換える」

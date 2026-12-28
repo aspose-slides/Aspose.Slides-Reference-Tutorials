@@ -187,8 +187,3 @@ Aspose.Slides 提供多种功能，非常适合：
 
 ## 结论
 本指南全面讲解了如何使用 Aspose.Slides for Java 加载、操作、压缩和保存 PowerPoint 演示文稿。借助这些技巧，您可以自动执行重复性任务并优化文件大小，从而提高工作效率。如需进一步探索 Aspose.Slides 的功能，您可以尝试幻灯片克隆或过渡效果等其他功能。
-
-## 关键词推荐
-- “在 PowerPoint 中压缩图像”
-- “Aspose.Slides for Java”
-- “PowerPoint优化工具”

@@ -197,8 +197,3 @@ Aspose.Slides és Python használatakor:
 Most már átfogó ismeretekkel rendelkezel arról, hogyan hozhatsz létre és szabhatsz testre kördiagramokat PowerPointban az Aspose.Slides for Python segítségével. Ezen feladatok automatizálásával jelentősen növelheted a termelékenységet, miközben biztosítod a prezentációk egységességét. 
 
 Ennek további fejlesztéséhez érdemes lehet dinamikus adatforrásokat integrálni, vagy teljes diavetítések létrehozását automatizálni.
-
-## Kulcsszóajánlások
-- "Aspose.Slides Pythonhoz"
-- "PowerPoint kördiagram"
-- "PowerPoint diagramok automatizálása Pythonnal"

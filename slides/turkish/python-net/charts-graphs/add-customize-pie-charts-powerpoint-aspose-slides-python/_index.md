@@ -197,8 +197,3 @@ Aspose.Slides ve Python ile çalışırken:
 Artık Aspose.Slides for Python kullanarak PowerPoint'te pasta grafiklerinin nasıl oluşturulacağı ve özelleştirileceği konusunda kapsamlı bir anlayışa sahipsiniz. Bu görevleri otomatikleştirerek, sunumlarınızda tutarlılığı sağlarken üretkenliği önemli ölçüde artırabilirsiniz. 
 
 Bunu daha da ileri götürmek için dinamik veri kaynaklarını entegre etmeyi veya tüm slayt destelerinin oluşturulmasını otomatikleştirmeyi deneyin.
-
-## Anahtar Kelime Önerileri
-- "Python için Aspose.Slides"
-- "PowerPoint pasta grafiği"
-- "PowerPoint grafiklerini Python ile otomatikleştirin"

@@ -12,9 +12,6 @@
 
 Efektywne zarządzanie prezentacjami może być trudne, szczególnie podczas dostosowywania elementów, takich jak grafiki SmartArt, w celu zwiększenia przejrzystości i wpływu. Ten samouczek pokazuje, jak można użyć potężnej biblioteki Aspose.Slides do uzyskiwania dostępu i modyfikowania określonych węzłów w grafikach SmartArt w prezentacjach PowerPoint przy użyciu Pythona.
 
-**Główne słowa kluczowe:** Aspose.Slides Python, Modyfikuj SmartArt
-**Słowa kluczowe drugorzędne:** Dostosowywanie SmartArt, ulepszanie prezentacji
-
 Czego się nauczysz:
 - Konfigurowanie Aspose.Slides dla Pythona
 - Uzyskiwanie dostępu do węzłów SmartArt w prezentacji i ich modyfikowanie

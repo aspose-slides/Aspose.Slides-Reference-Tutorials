@@ -206,8 +206,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về cách sử d�
 ### Các bước tiếp theo:
 - Khám phá các tính năng bổ sung của Aspose.Slides bằng cách kiểm tra [tài liệu chính thức](https://reference.aspose.com/slides/java/).
 - Thử nghiệm tích hợp Aspose.Slides vào các ứng dụng Java hiện có của bạn.
-
-## Khuyến nghị từ khóa
-- "Aspose.Slides cho Java"
-- "Điều khiển bảng PPTX"
-- "Tự động hóa PowerPoint với Java"

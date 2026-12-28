@@ -177,8 +177,3 @@ Az optimális teljesítmény érdekében vegye figyelembe a következőket:
 ## Következtetés
 
 Az Aspose.Slides .NET segítségével elsajátítható a részvénydiagramok készítése, így dinamikus és hasznos pénzügyi prezentációkat készíthet. Az útmutató követésével fejlesztheti adatvizualizációs készségeit, és hatékonyan alkalmazhatja azokat különféle szakmai környezetben. További felfedezésekért érdemes lehet kísérletezni különböző diagramstílusokkal, és integrálni az Aspose.Slides könyvtárban elérhető speciális funkciókat.
-
-## Kulcsszóajánlások
-- "Aspose.Slides .NET"
-- "részvénydiagramok létrehozása"
-- "pénzügyi jelentések vizualizációja"

@@ -186,8 +186,3 @@ Presentation pres = new Presentation();
 - **文件**： [Aspose.Slides Java API參考](https://reference.aspose.com/slides/java/)
 - **下載**： [Aspose.Slides for Java 發布](https://releases.aspose.com/slides/java/)
 - **執照**： [取得完整功能的許可證](https://purchase.aspose.com/pricing/asposeslides)
-
-## 關鍵字推薦
-- “形狀對齊 PowerPoint”
-- “Aspose.Slides Java 教程”
-- “Java 演示庫”

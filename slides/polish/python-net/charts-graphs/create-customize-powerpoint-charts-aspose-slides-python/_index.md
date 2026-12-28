@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Wniosek
 Postępując zgodnie z tym samouczkiem, masz teraz solidne podstawy do tworzenia i dostosowywania wykresów w programie PowerPoint przy użyciu Aspose.Slides dla języka Python. Niezależnie od tego, czy dodajesz nowe serie danych, czy ulepszasz wizualizacje za pomocą znaczników obrazu, te techniki pomogą Ci tworzyć bardziej efektowne prezentacje.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Slides dla Pythona”
-- „Dostosowywanie wykresów PowerPoint”
-- „Tworzenie wykresów w programie PowerPoint za pomocą języka Python”
-- „Ulepszanie prezentacji w Pythonie”

@@ -192,8 +192,3 @@ Tak, użyj `setColor()` z dowolną wartością koloru.
 
 **Jakie są najczęstsze zastosowania scalania komórek w tabeli?**  
 Łączenie komórek przydaje się do tworzenia nagłówków lub łączenia informacji znajdujących się w wielu kolumnach/wierszach.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Slides dla Java”
-- „Utwórz tabele programu PowerPoint”
-- „Dostosuj prezentacje PowerPoint programowo”

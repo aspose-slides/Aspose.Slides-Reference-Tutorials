@@ -11,8 +11,6 @@
 ## 介绍
 在 PowerPoint 中创建视觉上引人入胜的图表可以让您的数据更具吸引力，更易于理解。一个常见的挑战是，以编程方式生成这些图表时缺乏自定义选项。本教程将演示如何使用 Aspose.Slides for Python 创建具有自定义孔径的圆环图来解决这个问题。
 
-**关键词：** Aspose.Slides Python，圆环图，自定义孔径
-
 ### 您将学到什么：
 - 设置并使用 Aspose.Slides for Python
 - 在 PowerPoint 中创建圆环图

@@ -175,8 +175,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - نسخة تجريبية مجانية: [نسخة تجريبية مجانية من Aspose.Slides](https://releases.aspose.com/slides/java/)
 - رخصة مؤقتة: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى Aspose - قسم الشرائح](https://forum.aspose.com/c/slides)
-
-## توصيات الكلمات الرئيسية
-- "إضافة SVG إلى PPTX"
-- تكامل Java Aspose.Slides
-- تضمين SVG في PowerPoint

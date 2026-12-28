@@ -11,8 +11,6 @@
 ## Perkenalan
 Membuat bagan yang menarik secara visual di PowerPoint dapat membuat data Anda lebih menarik dan lebih mudah dipahami. Tantangan umum adalah kurangnya opsi penyesuaian saat membuat bagan ini secara terprogram. Tutorial ini mengatasinya dengan menunjukkan cara membuat bagan donat dengan ukuran lubang khusus menggunakan Aspose.Slides untuk Python.
 
-**Kata kunci:** Aspose.Slides Python, Bagan Donat, Ukuran Lubang Kustom
-
 ### Apa yang Akan Anda Pelajari:
 - Menyiapkan dan menggunakan Aspose.Slides untuk Python
 - Membuat bagan donat di PowerPoint

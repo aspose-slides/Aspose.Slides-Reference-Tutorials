@@ -221,8 +221,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 现在您已经掌握了使用 Aspose.Slides for Java 创建和管理演示文稿的基础知识。掌握这些技能后，您可以自动化幻灯片创建，提高工作效率，并轻松交付精美的演示文稿。 
 
 **后续步骤：** 探索 Aspose.Slides 的高级功能，进一步完善您的演示自动化流程。
-
-## 关键词推荐
-- “Aspose.Slides for Java”
-- “自动创建幻灯片”
-- “Java 中的演示管理”

@@ -11,8 +11,6 @@
 ## Einführung
 Visuell ansprechende Diagramme in PowerPoint machen Ihre Daten ansprechender und verständlicher. Ein häufiges Problem sind fehlende Anpassungsmöglichkeiten bei der programmgesteuerten Erstellung dieser Diagramme. Dieses Tutorial löst dieses Problem, indem es zeigt, wie Sie mit Aspose.Slides für Python ein Ringdiagramm mit benutzerdefinierter Lochgröße erstellen.
 
-**Schlüsselwörter:** Aspose.Slides Python, Donut-Diagramm, benutzerdefinierte Lochgröße
-
 ### Was Sie lernen werden:
 - Einrichten und Verwenden von Aspose.Slides für Python
 - Erstellen eines Ringdiagramms in PowerPoint

@@ -192,8 +192,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table.pptx", SaveFormat.Pptx);
 
 **合并表格中的单元格有哪些常见用途？**  
 合并单元格对于创建标题或合并多列/行的信息很有用。
-
-## 关键词推荐
-- “Aspose.Slides for Java”
-- “创建 PowerPoint 表格”
-- “以编程方式自定义 PowerPoint 演示文稿”

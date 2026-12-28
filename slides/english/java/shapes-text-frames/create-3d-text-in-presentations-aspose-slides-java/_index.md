@@ -204,8 +204,3 @@ To add depth and visual interest to your slides, making them more engaging.
 
 **How do I save my presentation as an image?**  
 Use the `save` method on a slide object with the desired format.
-
-## Keyword Recommendations
-- "Aspose.Slides for Java"
-- "3D text in PowerPoint presentations"
-- "Java PowerPoint library"

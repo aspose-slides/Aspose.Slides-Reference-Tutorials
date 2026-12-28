@@ -12,9 +12,6 @@
 
 ¿Buscas optimizar tus presentaciones de PowerPoint alineando el texto con precisión? ¿Te cuesta hacer ajustes manuales cada vez que necesitas un cambio rápido? Con la potencia de Aspose.Slides para Python, automatizar estas tareas es pan comido. Esta guía te guiará en el uso de Python para gestionar eficientemente la alineación de párrafos en tus diapositivas.
 
-**Palabra clave principal:** Automatización de Python de Aspose.Slides  
-**Palabras clave secundarias:** Alineación de texto de PowerPoint, automatización de la mejora de presentaciones
-
 ### Lo que aprenderás:
 - Cómo alinear párrafos de texto en PowerPoint usando Aspose.Slides para Python.
 - Técnicas para cargar y guardar presentaciones con contenido modificado.

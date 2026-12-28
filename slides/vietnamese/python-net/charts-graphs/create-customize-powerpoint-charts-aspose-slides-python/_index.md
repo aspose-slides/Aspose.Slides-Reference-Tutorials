@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Phần kết luận
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có nền tảng vững chắc để tạo và tùy chỉnh biểu đồ trong PowerPoint bằng Aspose.Slides for Python. Cho dù là thêm chuỗi dữ liệu mới hay tăng cường hình ảnh trực quan của bạn bằng các điểm đánh dấu hình ảnh, các kỹ thuật này sẽ giúp bạn tạo ra các bài thuyết trình có tác động hơn.
-
-## Khuyến nghị từ khóa
-- "Aspose.Slides cho Python"
-- "Tùy chỉnh biểu đồ PowerPoint"
-- "tạo biểu đồ trong PowerPoint bằng Python"
-- "Cải tiến trình bày Python"

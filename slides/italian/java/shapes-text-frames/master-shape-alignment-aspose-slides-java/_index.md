@@ -186,8 +186,3 @@ Smaltire le risorse in modo appropriato e utilizzare l'elaborazione in batch per
 - **Documentazione**: [Riferimento API Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Scaricamento**: [Aspose.Slides per le versioni Java](https://releases.aspose.com/slides/java/)
 - **Licenza**: [Acquista una licenza per tutte le funzionalità](https://purchase.aspose.com/pricing/asposeslides)
-
-## Consigli per le parole chiave
-- "allineamento delle forme PowerPoint"
-- "Tutorial Java su Aspose.Slides"
-- "Libreria di presentazione Java"

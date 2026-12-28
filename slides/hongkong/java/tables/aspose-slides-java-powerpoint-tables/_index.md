@@ -192,8 +192,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table.pptx", SaveFormat.Pptx);
 
 **合併表格中的儲存格有哪些常見用途？**  
 合併儲存格對於建立標題或合併多列/行的資訊很有用。
-
-## 關鍵字推薦
-- “Aspose.Slides for Java”
-- “建立 PowerPoint 表格”
-- “以程式設計方式自訂 PowerPoint 簡報”

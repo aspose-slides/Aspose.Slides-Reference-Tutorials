@@ -12,9 +12,6 @@
 
 有效管理簡報可能具有挑戰性，尤其是在自訂 SmartArt 圖形等元素以增強清晰度和影響力時。本教學探討如何使用強大的 Aspose.Slides 函式庫透過 Python 存取和修改 PowerPoint 簡報中 SmartArt 圖形內的特定節點。
 
-**主要關鍵字：** Aspose.Slides Python，修改SmartArt
-**次要關鍵字：** SmartArt 自訂、演示增強
-
 您將學到什麼：
 - 為 Python 設定 Aspose.Slides
 - 存取和修改簡報中的 SmartArt 節點

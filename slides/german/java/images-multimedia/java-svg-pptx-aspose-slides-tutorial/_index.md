@@ -175,8 +175,3 @@ Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder fordern Sie e
 - Kostenlose Testversion: [Kostenlose Testversion von Aspose.Slides](https://releases.aspose.com/slides/java/)
 - Temporäre Lizenz: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - Unterstützung: [Aspose-Forum – Folienbereich](https://forum.aspose.com/c/slides)
-
-## Keyword-Empfehlungen
-- „SVG zu PPTX hinzufügen“
-- „Java Aspose.Slides-Integration“
-- „SVG in PowerPoint einbetten“

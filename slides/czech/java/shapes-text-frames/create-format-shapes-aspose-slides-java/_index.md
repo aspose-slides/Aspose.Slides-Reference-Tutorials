@@ -203,8 +203,3 @@ Díky tomuto tutoriálu jste se naučili, jak nastavit Aspose.Slides pro Javu, v
    - Automatizujte vytváření, úpravy a správu prezentací v aplikacích Java.
 2. **Mohu pomocí Aspose.Slides vytvářet složité rozvržení snímků?**
    - Ano, můžete vytvářet složité návrhy snímků kombinací různých tvarů,
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Javu“
-- "Vytváření adresářů v Javě"
-- Formátování tvarů pomocí Aspose.Slides

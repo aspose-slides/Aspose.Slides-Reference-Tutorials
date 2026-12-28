@@ -186,8 +186,3 @@ Eine kostenlose Testversion ist verfügbar, für den vollständigen Zugriff ist 
 - **Dokumentation**: [Aspose.Slides Java API-Referenz](https://reference.aspose.com/slides/java/)
 - **Herunterladen**: [Aspose.Slides für Java-Versionen](https://releases.aspose.com/slides/java/)
 - **Lizenz**: [Erwerben Sie eine Lizenz für alle Funktionen](https://purchase.aspose.com/pricing/asposeslides)
-
-## Keyword-Empfehlungen
-- „Formausrichtung PowerPoint“
-- „Aspose.Slides Java-Tutorial“
-- "Java-Präsentationsbibliothek"

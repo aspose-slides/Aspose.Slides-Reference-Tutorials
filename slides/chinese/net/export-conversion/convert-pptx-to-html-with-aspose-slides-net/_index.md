@@ -11,9 +11,6 @@
 ## 介绍
 您是否希望将 PowerPoint 演示文稿转换为适合网页浏览的格式，且不丢失原始字体？保持演示文稿的设计完整性至关重要，本指南将向您展示如何使用 Aspose.Slides for .NET 轻松地将 PPTX 文件转换为 HTML，同时保留其原始字体。
 
-**主要关键字：** Aspose.Slides .NET
-**次要关键词：** PowerPoint 转换、HTML 导出、字体保存
-
 ### 您将学到什么：
 - 如何设置 Aspose.Slides for .NET
 - 将 PPTX 文件转换为 HTML 并保留原始字体

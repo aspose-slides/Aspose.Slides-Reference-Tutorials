@@ -12,8 +12,6 @@
 
 Apakah Anda ingin mengotomatiskan pembuatan presentasi PowerPoint yang dinamis menggunakan Python? Baik Anda membuat laporan, membuat materi pendidikan, atau menyajikan analisis data, menguasai kemampuan untuk menambahkan tabel secara terprogram dapat menjadi pengubah permainan. Dalam tutorial ini, kami akan memandu Anda memanfaatkan Aspose.Slides untuk Python untuk membuat dan memanipulasi file PPTX dengan mudah.
 
-**Kata Kunci Utama:** Aspose.Slides Python, Membuat Tabel PowerPoint, Otomatisasi Tabel PPTX
-
 Dalam dunia digital yang serba cepat saat ini, mengotomatiskan tugas-tugas berulang seperti membuat presentasi PowerPoint dapat menghemat waktu yang berharga. Dengan menggunakan Aspose.Slides, Anda tidak hanya menyederhanakan proses ini tetapi juga memperoleh kendali yang tepat atas desain dan representasi data presentasi Anda.
 
 **Apa yang Akan Anda Pelajari:**

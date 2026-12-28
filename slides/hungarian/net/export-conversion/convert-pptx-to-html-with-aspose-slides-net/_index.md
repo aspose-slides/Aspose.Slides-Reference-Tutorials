@@ -11,9 +11,6 @@
 ## Bevezetés
 Szeretnéd PowerPoint prezentációidat webbarát formátumba konvertálni az eredeti betűtípusok elvesztése nélkül? A prezentáció design integritásának megőrzése kulcsfontosságú, és ez az útmutató megmutatja, hogyan konvertálhatod könnyedén a PPTX fájlokat HTML-be az eredeti betűtípusok megőrzése mellett az Aspose.Slides for .NET segítségével.
 
-**Elsődleges kulcsszó:** Aspose.Slides .NET
-**Másodlagos kulcsszavak:** PowerPoint konvertálás, HTML exportálás, betűtípus-megőrzés
-
 ### Amit tanulni fogsz:
 - Az Aspose.Slides beállítása .NET-hez
 - PPTX fájlok konvertálása HTML-be az eredeti betűtípusok megőrzésével

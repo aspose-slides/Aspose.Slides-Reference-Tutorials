@@ -186,8 +186,3 @@ Hay una prueba gratuita disponible, pero se requiere una licencia para tener acc
 - **Documentación**: [Referencia de la API de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Descargar**: [Lanzamientos de Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - **Licencia**: [Adquiera una licencia para disfrutar de todas las funciones](https://purchase.aspose.com/pricing/asposeslides)
-
-## Recomendaciones de palabras clave
-- Presentación de PowerPoint sobre alineación de formas
-- Tutorial de Java de Aspose.Slides
-- Biblioteca de presentaciones Java

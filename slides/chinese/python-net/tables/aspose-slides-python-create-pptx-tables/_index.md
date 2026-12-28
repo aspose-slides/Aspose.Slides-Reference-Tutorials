@@ -12,8 +12,6 @@
 
 您是否想使用 Python 自动创建动态 PowerPoint 演示文稿？无论您是生成报告、创建教学材料还是展示数据分析，掌握以编程方式添加表格的能力都将带来显著的改变。在本教程中，我们将指导您利用 Aspose.Slides for Python 轻松创建和操作 PPTX 文件。
 
-**主要关键词：** Aspose.Slides Python，创建 PowerPoint 表格，PPTX 表格自动化
-
 在当今快节奏的数字世界中，自动化诸如创建 PowerPoint 演示文稿之类的重复性任务可以节省宝贵的时间。使用 Aspose.Slides，您不仅可以简化此流程，还可以精确控制演示文稿的设计和数据呈现。
 
 **您将学到什么：**

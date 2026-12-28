@@ -187,8 +187,3 @@ Nagyméretű prezentációk vagy nagy felbontású képek kezelésekor vegye fig
 
 ## Következtetés
 Ez az útmutató átfogó áttekintést nyújtott az Aspose.Slides Java-alapú használatáról PowerPoint-bemutatók betöltéséhez, kezeléséhez, tömörítéséhez és mentéséhez. Ezekkel a technikákkal növelheti a termelékenységet az ismétlődő feladatok automatizálásával és a fájlméretek optimalizálásával. Az Aspose.Slides kínálta lehetőségek további megismeréséhez érdemes kipróbálni további funkciókat, például a diák klónozását vagy az átmeneteket.
-
-## Kulcsszóajánlások
-- "Képek tömörítése PowerPointban"
-- "Aspose.Slides Java-hoz"
-- "PowerPoint optimalizáló eszközök"

@@ -203,8 +203,3 @@ Tak, możesz zacząć od licencji próbnej lub ocenić jej możliwości przed za
 
 **Jakie inne typy wykresów mogę utworzyć?**  
 Oprócz wykresów kołowych można tworzyć także wykresy słupkowe, liniowe, punktowe i inne za pomocą Aspose.Slides.
-
-## Rekomendacje słów kluczowych
-- „Aspose.Slides dla Pythona”
-- „Wykres kołowy programu PowerPoint”
-- „Wykresy PowerPoint w języku Python”

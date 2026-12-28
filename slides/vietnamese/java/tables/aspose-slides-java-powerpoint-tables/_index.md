@@ -192,8 +192,3 @@ Có, sử dụng `setColor()` với bất kỳ giá trị màu mong muốn nào.
 
 **Một số cách sử dụng phổ biến khi gộp ô trong bảng là gì?**  
 Việc gộp ô rất hữu ích khi tạo tiêu đề hoặc kết hợp thông tin trên nhiều cột/hàng.
-
-## Khuyến nghị từ khóa
-- "Aspose.Slides cho Java"
-- "Tạo bảng PowerPoint"
-- "Tùy chỉnh bài thuyết trình PowerPoint theo chương trình"

@@ -197,8 +197,3 @@ Egy leíró kategóriatengely-cím javítja a diagram megértését. Konfigurál
 
 ## Következtetés
 Ezekkel a lépésekkel megtanultad, hogyan konfigurálhatsz hatékonyan diagramokat az Aspose.Slides for .NET használatával. Kísérletezz különböző stílusokkal és formátumokkal, hogy prezentációid kitűnjenek a tömegből.
-
-**Kulcsszóajánlások:**
-- "Aspose.Slides .NET-hez"
-- "diagram konfiguráció .NET-ben"
-- "Aspose.Slides diagram testreszabása"

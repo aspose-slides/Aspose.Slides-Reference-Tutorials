@@ -197,8 +197,3 @@ with slides.Presentation() as presentation:
 現在您已經全面了解如何使用 Aspose.Slides for Python 在 PowerPoint 中建立和自訂圓餅圖。透過自動執行這些任務，您可以顯著提高生產力，同時確保簡報的一致性。 
 
 為了進一步實現這一點，探索整合動態資料來源或自動產生整個幻燈片。
-
-## 關鍵字推薦
-- “Aspose.Slides for Python”
-- “PowerPoint 圓餅圖”
-- “使用 Python 自動化 PowerPoint 圖表”

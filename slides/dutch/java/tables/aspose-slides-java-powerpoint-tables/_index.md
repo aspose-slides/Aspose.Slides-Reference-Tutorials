@@ -192,8 +192,3 @@ Ja, gebruik `setColor()` met elke gewenste kleurwaarde.
 
 **Wat zijn enkele veelvoorkomende toepassingen voor het samenvoegen van cellen in een tabel?**  
 Het samenvoegen van cellen is handig als u kopteksten wilt maken of informatie uit meerdere kolommen/rijen wilt combineren.
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.Slides voor Java"
-- "PowerPoint-tabellen maken"
-- "PowerPoint-presentaties programmatisch aanpassen"

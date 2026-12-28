@@ -177,8 +177,3 @@ Um eine optimale Leistung zu erzielen, beachten Sie Folgendes:
 ## Abschluss
 
 Mit Aspose.Slides .NET erstellen Sie dynamische und aussagekräftige Finanzpräsentationen. Mit dieser Anleitung verbessern Sie Ihre Fähigkeiten zur Datenvisualisierung und können diese in verschiedenen professionellen Umgebungen effektiv anwenden. Experimentieren Sie mit verschiedenen Diagrammstilen und integrieren Sie erweiterte Funktionen der Aspose.Slides-Bibliothek, um die Möglichkeiten zu vertiefen.
-
-## Keyword-Empfehlungen
-- "Aspose.Slides .NET"
-- "Erstellung von Aktiencharts"
-- „Visualisierung der Finanzberichterstattung“

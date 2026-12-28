@@ -206,8 +206,3 @@ Most már elsajátítottad az Aspose.Slides Java-ban való használatának alapj
 ### Következő lépések:
 - Fedezze fel az Aspose.Slides további funkcióit a következő megtekintésével: [hivatalos dokumentáció](https://reference.aspose.com/slides/java/).
 - Kísérletezz az Aspose.Slides integrálásával a meglévő Java alkalmazásaidba.
-
-## Kulcsszóajánlások
-- "Aspose.Slides Java-hoz"
-- "PPTX tábla manipuláció"
-- "PowerPoint automatizálás Javával"

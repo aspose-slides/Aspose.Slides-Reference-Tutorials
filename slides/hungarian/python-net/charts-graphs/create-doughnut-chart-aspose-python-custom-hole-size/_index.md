@@ -11,8 +11,6 @@
 ## Bevezetés
 A PowerPointban vizuálisan vonzó diagramok készítésével az adatok vonzóbbá és könnyebben érthetővé tehetők. Gyakori kihívás a testreszabási lehetőségek hiánya ezeknek a diagramoknak a programozott létrehozásakor. Ez az oktatóanyag ezt a problémát oldja meg azáltal, hogy bemutatja, hogyan hozhat létre egyéni lyukméretű fánkdiagramot az Aspose.Slides Pythonhoz való használatával.
 
-**Kulcsszavak:** Aspose.Slides Python, fánkdiagram, egyedi lyukméret
-
 ### Amit tanulni fogsz:
 - Az Aspose.Slides beállítása és használata Pythonban
 - Fánkdiagram létrehozása PowerPointban

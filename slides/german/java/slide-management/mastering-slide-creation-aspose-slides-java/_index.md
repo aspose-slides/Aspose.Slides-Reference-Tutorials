@@ -221,8 +221,3 @@ So gewährleisten Sie eine optimale Leistung bei der Verwendung von Aspose.Slide
 Sie beherrschen nun die Grundlagen der Erstellung und Verwaltung von Präsentationen mit Aspose.Slides für Java. Mit diesen Kenntnissen können Sie die Folienerstellung automatisieren, die Produktivität steigern und mühelos anspruchsvolle Präsentationen erstellen. 
 
 **Nächste Schritte:** Entdecken Sie die erweiterten Funktionen von Aspose.Slides, um Ihren Präsentationsautomatisierungsprozess weiter zu verfeinern.
-
-## Keyword-Empfehlungen
-- „Aspose.Slides für Java“
-- „Automatisieren Sie die Folienerstellung“
-- „Präsentationsmanagement in Java“

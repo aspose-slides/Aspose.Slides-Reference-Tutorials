@@ -197,8 +197,3 @@ Al trabajar con Aspose.Slides y Python:
 Ahora comprende completamente cómo crear y personalizar gráficos circulares en PowerPoint con Aspose.Slides para Python. Al automatizar estas tareas, puede mejorar significativamente la productividad y garantizar la coherencia en sus presentaciones. 
 
 Para llevar esto más allá, explore la integración de fuentes de datos dinámicas o la automatización de la generación de presentaciones completas.
-
-## Recomendaciones de palabras clave
-- "Aspose.Slides para Python"
-- "Gráfico circular de PowerPoint"
-- Automatizar gráficos de PowerPoint con Python

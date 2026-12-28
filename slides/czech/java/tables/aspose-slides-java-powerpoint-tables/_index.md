@@ -189,8 +189,3 @@ Experimentujte s různými styly a rozvrženími tabulek, integrujte grafy do ta
    - Ano, použijte `setColor()` s libovolnou požadovanou hodnotou barvy.
 4. **Jaké jsou některé běžné způsoby použití pro sloučení buněk v tabulce?**
    - Sloučení buněk je užitečné pro vytváření záhlaví nebo kombinování informací z více sloupců/řádků.
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Javu“
-- "Vytvořit tabulky v PowerPointu"
-- "Programově upravte prezentace v PowerPointu"

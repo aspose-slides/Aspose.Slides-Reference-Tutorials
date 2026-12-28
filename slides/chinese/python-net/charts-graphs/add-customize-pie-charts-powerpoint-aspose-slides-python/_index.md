@@ -197,8 +197,3 @@ with slides.Presentation() as presentation:
 现在，您已经全面了解了如何使用 Aspose.Slides for Python 在 PowerPoint 中创建和自定义饼图。通过自动执行这些任务，您可以显著提高工作效率，同时确保演示文稿的一致性。 
 
 为了进一步实现这一点，探索集成动态数据源或自动生成整个幻灯片。
-
-## 关键词推荐
-- “Aspose.Slides for Python”
-- “PowerPoint 饼图”
-- “使用 Python 自动化 PowerPoint 图表”

@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## 結論
 透過學習本教程，您現在已經掌握了使用 Aspose.Slides for Python 在 PowerPoint 中建立和自訂圖表的堅實基礎。無論是新增新的資料系列還是使用影像標記增強視覺化效果，這些技術都將幫助您創建更具影響力的簡報。
-
-## 關鍵字推薦
-- “Aspose.Slides for Python”
-- “PowerPoint 圖表自訂”
-- “使用 Python 在 PowerPoint 中建立圖表”
-- “Python 演示增強”

@@ -197,8 +197,3 @@ Tiêu đề trục danh mục mô tả giúp tăng cường khả năng hiểu b
 
 ## Phần kết luận
 Với các bước này, bạn đã học cách cấu hình biểu đồ hiệu quả bằng Aspose.Slides cho .NET. Thử nghiệm với nhiều kiểu dáng và định dạng khác nhau để làm cho bài thuyết trình của bạn nổi bật.
-
-**Đề xuất từ khóa:**
-- "Aspose.Slides cho .NET"
-- "cấu hình biểu đồ trong .NET"
-- "Tùy chỉnh biểu đồ Aspose.Slides"

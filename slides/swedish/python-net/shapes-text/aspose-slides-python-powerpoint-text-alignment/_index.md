@@ -12,9 +12,6 @@
 
 Vill du effektivisera dina PowerPoint-presentationer genom att justera text exakt? Har du svårt att manuellt justera varje gång du behöver göra en snabb ändring? Med kraften i Aspose.Slides för Python blir det enkelt att automatisera dessa uppgifter. Den här guiden guidar dig genom hur du använder Python för att effektivt hantera styckejustering i dina bilder.
 
-**Primärt nyckelord:** Aspose.Slides Python-automatisering  
-**Sekundära sökord:** PowerPoint-textjustering, automatisering av presentationsförbättring
-
 ### Vad du kommer att lära dig:
 - Hur man justerar textstycken i PowerPoint med Aspose.Slides för Python.
 - Tekniker för att ladda och spara presentationer med modifierat innehåll.

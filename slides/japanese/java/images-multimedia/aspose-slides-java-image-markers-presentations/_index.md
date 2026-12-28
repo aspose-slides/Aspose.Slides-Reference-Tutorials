@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### 結論
 
 以下の手順に従うことで、Aspose.Slides for Java を使って、カスタマイズされたグラフを含む視覚的に魅力的なプレゼンテーションを作成できます。これらのテクニックはデータの視覚化を強化し、プレゼンテーションをより効果的で魅力的なものにします。
-
-## キーワードの推奨事項
-- 「魅力的なプレゼンテーションの作成」
-- 「チャート内の画像マーカー」
-- 「Aspose.Slides for Java」

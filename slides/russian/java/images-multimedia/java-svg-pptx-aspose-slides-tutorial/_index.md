@@ -170,8 +170,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - Бесплатная пробная версия: [Бесплатная пробная версия Aspose.Slides](https://releases.aspose.com/slides/java/)
 - Временная лицензия: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - Поддерживать: [Форум Aspose - Раздел слайдов](https://forum.aspose.com/c/slides)
-
-## Рекомендации по ключевым словам
-- «Добавить SVG в PPTX»
-- «Интеграция Java Aspose.Slides»
-- «Внедрение SVG в PowerPoint»

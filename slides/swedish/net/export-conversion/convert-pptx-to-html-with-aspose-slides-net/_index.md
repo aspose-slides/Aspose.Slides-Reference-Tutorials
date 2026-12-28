@@ -11,9 +11,6 @@
 ## Introduktion
 Vill du konvertera dina PowerPoint-presentationer till webbvänliga format utan att förlora de ursprungliga teckensnitten? Att behålla presentationens designintegritet är avgörande, och den här guiden visar dig hur du enkelt konverterar PPTX-filer till HTML samtidigt som du behåller deras ursprungliga teckensnitt med Aspose.Slides för .NET.
 
-**Primärt nyckelord:** Aspose.Slides .NET
-**Sekundära sökord:** PowerPoint-konvertering, HTML-export, teckensnittsbevarande
-
 ### Vad du kommer att lära dig:
 - Hur man konfigurerar Aspose.Slides för .NET
 - Konvertera PPTX-filer till HTML med bevarade originalteckensnitt

@@ -16,8 +16,6 @@ keywords:
 ## Introduction
 Creating visually appealing charts in PowerPoint can make your data more engaging and easier to understand. A common challenge is the lack of customization options when generating these charts programmatically. This tutorial solves this by demonstrating how to create a doughnut chart with a custom hole size using Aspose.Slides for Python.
 
-**Keywords:** Aspose.Slides Python, Doughnut Chart, Custom Hole Size
-
 ### What You'll Learn:
 - Setting up and using Aspose.Slides for Python
 - Creating a doughnut chart in PowerPoint

@@ -197,8 +197,3 @@ Presentation pres = new Presentation();
 
 ## 결론
 이 단계를 통해 Aspose.Slides for .NET을 사용하여 차트를 효과적으로 구성하는 방법을 알아보았습니다. 다양한 스타일과 형식을 실험하여 프레젠테이션을 돋보이게 만들어 보세요.
-
-**키워드 추천:**
-- ".NET용 Aspose.Slides"
-- ".NET에서의 차트 구성"
-- "Aspose.Slides 차트 사용자 정의"

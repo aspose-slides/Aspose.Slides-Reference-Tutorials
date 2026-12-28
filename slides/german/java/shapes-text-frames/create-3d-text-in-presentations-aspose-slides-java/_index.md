@@ -199,8 +199,3 @@ Um Ihren Folien mehr Tiefe und visuelles Interesse zu verleihen und sie ansprech
 
 **Wie speichere ich meine Präsentation als Bild?**  
 Verwenden Sie die `save` -Methode auf einem Folienobjekt mit dem gewünschten Format.
-
-## Keyword-Empfehlungen
-- „Aspose.Slides für Java“
-- „3D-Text in PowerPoint-Präsentationen“
-- „Java PowerPoint-Bibliothek“

@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Conclusie
 
 Door deze stappen te volgen, kunt u visueel aantrekkelijke presentaties maken met aangepaste grafieken met Aspose.Slides voor Java. Deze technieken verbeteren de datavisualisatie en maken uw presentaties effectiever en aantrekkelijker.
-
-## Aanbevelingen voor trefwoorden
-- "Boeiende presentaties maken"
-- "Afbeeldingsmarkeringen in diagrammen"
-- "Aspose.Slides voor Java"

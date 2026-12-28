@@ -244,8 +244,3 @@ A2: Optimalizujte správnou správou zdrojů a používáním efektivních datov
 
 **Q3: Mohu integrovat Aspose.Slides pro .NET s jinými aplikacemi nebo databázemi pro automatizaci vytváření grafů?**
 A3: Ano, můžete jej integrovat se systémy, jako jsou databáze Excel nebo SQL, a automatizovat tak proces vkládání dat do grafů.
-
-## Doporučení klíčových slov
-- "Přizpůsobení formátů data v grafech"
-- „Aspose.Slides pro .NET“
-- "Výukový program pro přizpůsobení grafů"

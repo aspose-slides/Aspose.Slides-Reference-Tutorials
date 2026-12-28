@@ -203,8 +203,3 @@ import aspose.pydrawing as drawing
 
 **我还可以创建哪些其他图表类型？**  
 除了饼图，您还可以使用 Aspose.Slides 创建条形图、折线图、散点图等。
-
-## 关键词推荐
-- “Aspose.Slides for Python”
-- “PowerPoint 饼图”
-- 《Python PowerPoint 图表》

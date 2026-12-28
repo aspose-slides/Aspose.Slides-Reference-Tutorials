@@ -221,8 +221,3 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Slides:
 Anda kini telah menguasai dasar-dasar pembuatan dan pengelolaan presentasi dengan Aspose.Slides untuk Java. Dengan keterampilan ini, Anda dapat mengotomatiskan pembuatan slide, meningkatkan produktivitas, dan menyampaikan presentasi yang memukau dengan mudah. 
 
 **Langkah Berikutnya:** Jelajahi fitur-fitur canggih Aspose.Slides untuk lebih menyempurnakan proses otomatisasi presentasi Anda.
-
-## Rekomendasi Kata Kunci
-- "Aspose.Slides untuk Java"
-- "otomatiskan pembuatan slide"
-- “manajemen presentasi di Java”

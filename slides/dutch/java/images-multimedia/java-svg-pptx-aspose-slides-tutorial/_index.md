@@ -175,8 +175,3 @@ Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag e
 - Gratis proefperiode: [Aspose.Slides gratis proefversie](https://releases.aspose.com/slides/java/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum - Dia's Sectie](https://forum.aspose.com/c/slides)
-
-## Aanbevelingen voor trefwoorden
-- "SVG toevoegen aan PPTX"
-- "Java Aspose.Slides-integratie"
-- SVG insluiten in PowerPoint

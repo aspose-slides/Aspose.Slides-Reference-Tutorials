@@ -12,9 +12,6 @@
 
 Metni tam olarak hizalayarak PowerPoint sunumlarınızı kolaylaştırmak mı istiyorsunuz? Hızlı bir değişikliğe ihtiyaç duyduğunuz her seferinde manuel ayarlamalarla mı boğuşuyorsunuz? Python için Aspose.Slides'ın gücüyle bu görevleri otomatikleştirmek zahmetsiz hale geliyor. Bu kılavuz, slaytlarınızdaki paragraf hizalamasını verimli bir şekilde yönetmek için Python'ı kullanma konusunda size yol gösterecek.
 
-**Birincil Anahtar Kelime:** Aspose.Slides Python Otomasyonu  
-**İkincil Anahtar Sözcükler:** PowerPoint metin hizalaması, sunum geliştirme otomasyonu
-
 ### Ne Öğreneceksiniz:
 - Aspose.Slides for Python kullanılarak PowerPoint'te metin paragrafları nasıl hizalanır.
 - Değiştirilmiş içerikli sunumları yükleme ve kaydetme teknikleri.

@@ -11,8 +11,6 @@
 ## Giới thiệu
 Tạo biểu đồ hấp dẫn trực quan trong PowerPoint có thể giúp dữ liệu của bạn hấp dẫn hơn và dễ hiểu hơn. Một thách thức phổ biến là thiếu tùy chọn tùy chỉnh khi tạo các biểu đồ này theo chương trình. Hướng dẫn này giải quyết vấn đề này bằng cách trình bày cách tạo biểu đồ hình tròn có kích thước lỗ tùy chỉnh bằng Aspose.Slides for Python.
 
-**Từ khóa:** Aspose.Slides Python, Biểu đồ hình tròn, Kích thước lỗ tùy chỉnh
-
 ### Những gì bạn sẽ học được:
 - Thiết lập và sử dụng Aspose.Slides cho Python
 - Tạo biểu đồ hình tròn trong PowerPoint

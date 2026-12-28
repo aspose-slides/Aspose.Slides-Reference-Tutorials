@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Conclusie
 Door deze tutorial te volgen, heb je nu een solide basis voor het maken en aanpassen van diagrammen in PowerPoint met Aspose.Slides voor Python. Of het nu gaat om het toevoegen van nieuwe gegevensreeksen of het verbeteren van je visualisaties met afbeeldingsmarkeringen, deze technieken helpen je om effectievere presentaties te maken.
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.Slides voor Python"
-- "PowerPoint-diagram aanpassen"
-- "Maak diagrammen in PowerPoint met Python"
-- Verbetering van de Python-presentatie

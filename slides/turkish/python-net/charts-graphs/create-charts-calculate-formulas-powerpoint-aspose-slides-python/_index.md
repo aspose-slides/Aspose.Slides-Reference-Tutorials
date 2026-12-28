@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Çözüm
 
 Bu kılavuzu izleyerek, dinamik PowerPoint grafikleri oluşturmak ve karmaşık formül hesaplamaları yapmak için Python için Aspose.Slides'ı etkili bir şekilde kullanabilirsiniz. Bu yetenekler, hem bilgilendirici hem de görsel olarak çekici olan veri odaklı sunumlar oluşturmak için olmazsa olmazdır. Projelerinizde Aspose.Slides'ın gücünden tam olarak yararlanmak için farklı grafik türleri ve formüllerle denemeler yapın.
-
-### Anahtar Kelime Önerileri
-- **Birincil anahtar kelime**: Python için Aspose.Slides
-- **İkincil anahtar kelime 1**: PowerPoint grafik oluşturma
-- **İkincil anahtar kelime 2**: PowerPoint'te formül hesaplamaları

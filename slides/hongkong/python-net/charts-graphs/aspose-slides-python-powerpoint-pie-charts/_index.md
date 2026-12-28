@@ -203,8 +203,3 @@ import aspose.pydrawing as drawing
 
 **我還可以建立哪些其他圖表類型？**  
 除了圓餅圖，您還可以使用 Aspose.Slides 建立長條圖、折線圖、散佈圖等。
-
-## 關鍵字推薦
-- “Aspose.Slides for Python”
-- “PowerPoint 圓餅圖”
-- 《Python PowerPoint 圖表》

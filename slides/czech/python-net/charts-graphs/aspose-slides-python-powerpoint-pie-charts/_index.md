@@ -201,8 +201,3 @@ Dodržováním tohoto návodu jste se naučili, jak vytvořit koláčový graf v
    - Ano, můžete začít se zkušební licencí nebo si před zakoupením otestovat její možnosti.
 3. **Jaké další typy grafů mohu vytvořit?**
    - Kromě koláčových grafů můžete pomocí Aspose.Slides vytvářet sloupcové grafy, spojnicové grafy, bodové grafy a další.
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Python“
-- „PowerPointový koláčový graf“
-- „Grafy PowerPointu v Pythonu“

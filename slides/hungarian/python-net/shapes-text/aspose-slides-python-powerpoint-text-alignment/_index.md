@@ -12,9 +12,6 @@
 
 Szeretnéd egyszerűsíteni PowerPoint prezentációidat a szöveg pontos igazításával? Nehezen tudod elvégezni a manuális korrekciókat minden alkalommal, amikor gyors változtatásra van szükséged? Az Aspose.Slides Pythonhoz készült verziójának erejével ezeknek a feladatoknak az automatizálása gyerekjáték. Ez az útmutató végigvezet a Python használatán a diákon belüli bekezdésigazítás hatékony kezelésében.
 
-**Elsődleges kulcsszó:** Aspose.Slides Python automatizálás  
-**Másodlagos kulcsszavak:** PowerPoint szövegigazítás, prezentációjavítás automatizálása
-
 ### Amit tanulni fogsz:
 - Hogyan igazítsuk a szöveges bekezdéseket PowerPointban az Aspose.Slides for Python használatával.
 - Módosított tartalmú prezentációk betöltésének és mentésének technikái.

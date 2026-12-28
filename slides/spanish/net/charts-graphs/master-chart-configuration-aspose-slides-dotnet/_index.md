@@ -197,8 +197,3 @@ Un título descriptivo para el eje de categorías facilita la comprensión del g
 
 ## Conclusión
 Con estos pasos, has aprendido a configurar gráficos eficazmente con Aspose.Slides para .NET. Experimenta con diferentes estilos y formatos para que tus presentaciones destaquen.
-
-**Recomendaciones de palabras clave:**
-- "Aspose.Slides para .NET"
-- Configuración de gráficos en .NET
-- Personalización de gráficos de Aspose.Slides

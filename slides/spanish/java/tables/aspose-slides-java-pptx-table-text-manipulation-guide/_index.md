@@ -206,8 +206,3 @@ Ya dominas los conceptos básicos de Aspose.Slides para Java para manipular tabl
 ### Próximos pasos:
 - Explora funciones adicionales de Aspose.Slides consultando [documentación oficial](https://reference.aspose.com/slides/java/).
 - Experimente con la integración de Aspose.Slides en sus aplicaciones Java existentes.
-
-## Recomendaciones de palabras clave
-- "Aspose.Slides para Java"
-- Manipulación de tablas PPTX
-- Automatización de PowerPoint con Java

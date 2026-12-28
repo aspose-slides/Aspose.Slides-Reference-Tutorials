@@ -206,8 +206,3 @@ Nyní jste zvládli základy používání Aspose.Slides pro Javu k manipulaci s
 ### Další kroky:
 - Prozkoumejte další funkce Aspose.Slides na [oficiální dokumentace](https://reference.aspose.com/slides/java/).
 - Experimentujte s integrací Aspose.Slides do vašich stávajících Java aplikací.
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Javu“
-- „Manipulace s tabulkami PPTX“
-- "Automatizace PowerPointu s Javou"

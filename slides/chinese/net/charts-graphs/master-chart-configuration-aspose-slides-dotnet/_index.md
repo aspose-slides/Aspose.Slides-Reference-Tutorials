@@ -197,8 +197,3 @@ Presentation pres = new Presentation();
 
 ## 结论
 通过这些步骤，您已经学会了如何使用 Aspose.Slides for .NET 高效地配置图表。尝试不同的样式和格式，让您的演示文稿脱颖而出。
-
-**关键词建议：**
-- “Aspose.Slides for .NET”
-- “.NET 中的图表配置”
-- “Aspose.Slides图表定制”

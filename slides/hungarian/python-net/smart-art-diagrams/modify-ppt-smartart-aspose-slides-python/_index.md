@@ -12,9 +12,6 @@
 
 prezentációk hatékony kezelése kihívást jelenthet, különösen akkor, ha olyan elemeket testreszabunk, mint a SmartArt grafikák, az áttekinthetőség és a hatás fokozása érdekében. Ez az oktatóanyag bemutatja, hogyan használhatod a hatékony Aspose.Slides könyvtárat a SmartArt grafikákon belüli adott csomópontok eléréséhez és módosításához PowerPoint prezentációidban Python használatával.
 
-**Elsődleges kulcsszavak:** Aspose.Slides Python, SmartArt módosítása
-**Másodlagos kulcsszavak:** SmartArt testreszabás, prezentációfejlesztés
-
 Amit tanulni fogsz:
 - Az Aspose.Slides beállítása Pythonhoz
 - SmartArt-csomópontok elérése és módosítása egy bemutatóban

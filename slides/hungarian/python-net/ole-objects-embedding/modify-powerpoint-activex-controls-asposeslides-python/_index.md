@@ -180,9 +180,3 @@ def move_active_x_controls_and_save():
 ```
 **Következtetés:**
 Ezt az útmutatót követve hatékonyan módosíthatja a PowerPoint ActiveX-vezérlőit az Aspose.Slides for Python segítségével. Ez fokozza prezentációi interaktivitását és testreszabhatóságát, így azok vonzóbbak lesznek a közönség számára.
-
-## Kulcsszóajánlások
-- "PowerPoint ActiveX-vezérlők módosítása"
-- "Aspose.Slides Pythonhoz"
-- "Szövegmező szövegének módosítása PowerPointban"
-- "Képek helyettesítése az ActiveX-vezérlőkben"

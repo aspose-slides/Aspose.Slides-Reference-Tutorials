@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Kesimpulan
 Dengan mengikuti tutorial ini, Anda kini memiliki dasar yang kuat untuk membuat dan menyesuaikan diagram di PowerPoint menggunakan Aspose.Slides untuk Python. Baik itu menambahkan rangkaian data baru atau menyempurnakan visualisasi Anda dengan penanda gambar, teknik-teknik ini akan membantu Anda membuat presentasi yang lebih berkesan.
-
-## Rekomendasi Kata Kunci
-- "Aspose.Slides untuk Python"
-- "Kustomisasi bagan PowerPoint"
-- "membuat grafik di PowerPoint menggunakan Python"
-- "Peningkatan presentasi Python"

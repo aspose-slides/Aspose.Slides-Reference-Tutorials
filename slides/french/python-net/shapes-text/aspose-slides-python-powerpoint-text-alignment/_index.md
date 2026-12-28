@@ -12,9 +12,6 @@
 
 Vous souhaitez optimiser vos présentations PowerPoint en alignant le texte avec précision ? Vous avez du mal à effectuer des ajustements manuels à chaque modification rapide ? Grâce à la puissance d'Aspose.Slides pour Python, automatiser ces tâches devient un jeu d'enfant. Ce guide vous explique comment utiliser Python pour gérer efficacement l'alignement des paragraphes de vos diapositives.
 
-**Mot-clé principal :** Automatisation Python Aspose.Slides  
-**Mots-clés secondaires :** Alignement du texte PowerPoint, automatisation de l'amélioration des présentations
-
 ### Ce que vous apprendrez :
 - Comment aligner des paragraphes de texte dans PowerPoint à l'aide d'Aspose.Slides pour Python.
 - Techniques de chargement et de sauvegarde de présentations avec du contenu modifié.

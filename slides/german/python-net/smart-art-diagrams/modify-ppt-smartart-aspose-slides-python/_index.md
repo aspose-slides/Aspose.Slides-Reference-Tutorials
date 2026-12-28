@@ -12,9 +12,6 @@
 
 Die effiziente Verwaltung von Präsentationen kann eine Herausforderung sein, insbesondere beim Anpassen von Elementen wie SmartArt-Grafiken zur Verbesserung von Klarheit und Wirkung. Dieses Tutorial zeigt Ihnen, wie Sie mit der leistungsstarken Aspose.Slides-Bibliothek bestimmte Knoten in SmartArt-Grafiken in Ihren PowerPoint-Präsentationen mit Python aufrufen und bearbeiten können.
 
-**Primäre Schlüsselwörter:** Aspose.Slides Python, SmartArt ändern
-**Sekundäre Schlüsselwörter:** SmartArt-Anpassung, Präsentationsverbesserung
-
 Was Sie lernen werden:
 - Einrichten von Aspose.Slides für Python
 - Zugreifen auf und Ändern von SmartArt-Knoten in einer Präsentation

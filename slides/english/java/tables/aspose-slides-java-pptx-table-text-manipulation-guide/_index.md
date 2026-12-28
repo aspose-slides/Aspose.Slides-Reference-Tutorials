@@ -211,8 +211,3 @@ You've now mastered the basics of using Aspose.Slides for Java to manipulate tab
 ### Next Steps:
 - Explore additional features of Aspose.Slides by checking out the [official documentation](https://reference.aspose.com/slides/java/).
 - Experiment with integrating Aspose.Slides into your existing Java applications.
-
-## Keyword Recommendations
-- "Aspose.Slides for Java"
-- "PPTX table manipulation"
-- "PowerPoint automation with Java"

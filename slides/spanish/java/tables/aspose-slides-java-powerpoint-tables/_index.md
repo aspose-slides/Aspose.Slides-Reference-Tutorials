@@ -192,8 +192,3 @@ Sí, usar `setColor()` con cualquier valor de color deseado.
 
 **¿Cuáles son algunos usos comunes para fusionar celdas en una tabla?**  
 La fusión de celdas es útil para crear encabezados o combinar información en múltiples columnas/filas.
-
-## Recomendaciones de palabras clave
-- "Aspose.Slides para Java"
-- "Crear tablas de PowerPoint"
-- Personaliza presentaciones de PowerPoint mediante programación.

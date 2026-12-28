@@ -186,8 +186,3 @@ Maven または Gradle の依存関係を使用するか、Aspose Web サイト�
 - **ドキュメント**： [Aspose.Slides Java API リファレンス](https://reference.aspose.com/slides/java/)
 - **ダウンロード**： [Aspose.Slides for Java リリース](https://releases.aspose.com/slides/java/)
 - **ライセンス**： [全機能のライセンスを取得する](https://purchase.aspose.com/pricing/asposeslides)
-
-## キーワードの推奨事項
-- 「図形の配置 PowerPoint」
-- 「Aspose.Slides Java チュートリアル」
-- 「Javaプレゼンテーションライブラリ」

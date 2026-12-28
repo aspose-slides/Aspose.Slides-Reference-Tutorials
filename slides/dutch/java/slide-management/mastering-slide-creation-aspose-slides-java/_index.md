@@ -221,8 +221,3 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.Slides:
 Je beheerst nu de basisprincipes van het maken en beheren van presentaties met Aspose.Slides voor Java. Met deze vaardigheden kun je het maken van dia's automatiseren, de productiviteit verhogen en moeiteloos verzorgde presentaties geven. 
 
 **Volgende stappen:** Ontdek de geavanceerde functies van Aspose.Slides om uw presentatie-automatiseringsproces verder te verfijnen.
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.Slides voor Java"
-- "automatisch dia's maken"
-- "presentatiebeheer in Java"

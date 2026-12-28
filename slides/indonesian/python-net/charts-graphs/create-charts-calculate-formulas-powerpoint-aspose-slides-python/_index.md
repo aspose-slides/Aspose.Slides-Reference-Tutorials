@@ -199,8 +199,3 @@ def calculate_formulas():
 ### Kesimpulan
 
 Dengan mengikuti panduan ini, Anda dapat menggunakan Aspose.Slides for Python secara efektif untuk membuat bagan PowerPoint yang dinamis dan melakukan kalkulasi rumus yang rumit. Kemampuan ini penting untuk membuat presentasi berbasis data yang informatif dan menarik secara visual. Bereksperimenlah dengan berbagai jenis bagan dan rumus untuk memanfaatkan sepenuhnya kekuatan Aspose.Slides dalam proyek Anda.
-
-### Rekomendasi Kata Kunci
-- **Kata kunci utama**: Aspose.Slides untuk Python
-- **Kata kunci sekunder 1**: Pembuatan bagan PowerPoint
-- **Kata kunci sekunder 2**: Perhitungan rumus di PowerPoint

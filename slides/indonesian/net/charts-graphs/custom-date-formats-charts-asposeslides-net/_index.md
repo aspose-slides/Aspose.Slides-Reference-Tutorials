@@ -244,8 +244,3 @@ A2: Optimalkan dengan mengelola sumber daya dengan tepat dan menggunakan struktu
 
 **Q3: Dapatkah saya mengintegrasikan Aspose.Slides for .NET dengan aplikasi atau database lain untuk mengotomatiskan pembuatan bagan?**
 A3: Ya, Anda dapat mengintegrasikannya dengan sistem seperti Excel atau database SQL untuk mengotomatiskan proses memasukkan data ke dalam bagan Anda.
-
-## Rekomendasi Kata Kunci
-- "Sesuaikan format tanggal dalam grafik"
-- "Aspose.Slides untuk .NET"
-- "Tutorial kustomisasi grafik"

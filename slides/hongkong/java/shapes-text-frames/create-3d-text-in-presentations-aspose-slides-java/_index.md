@@ -199,8 +199,3 @@ Presentation pres = new Presentation();
 
 **如何將我的簡報儲存為圖像？**  
 使用 `save` 方法在具有所需格式的幻燈片物件上。
-
-## 關鍵字推薦
-- “Aspose.Slides for Java”
-- “PowerPoint 簡報中的 3D 文字”
-- “Java PowerPoint 函式庫”

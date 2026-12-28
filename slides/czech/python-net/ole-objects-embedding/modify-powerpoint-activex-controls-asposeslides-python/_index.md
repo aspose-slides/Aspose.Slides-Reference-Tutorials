@@ -180,9 +180,3 @@ def přesunout_aktivní_x_kontroly_a_uložit():
 ```
 **Závěr:**
 Dodržováním tohoto návodu můžete efektivně upravovat ovládací prvky ActiveX v PowerPointu pomocí Aspose.Slides pro Python. To vylepší interaktivitu a přizpůsobení vašich prezentací, čímž je učiní poutavějšími pro vaše publikum.
-
-## Doporučení klíčových slov
-- "Upravit ovládací prvky ActiveX v PowerPointu"
-- „Aspose.Slides pro Python“
-- "Změna textu textového pole v PowerPointu"
-- "Nahrazení obrázků v ovládacích prvcích ActiveX"

@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Slutsats
 
 Genom att följa dessa steg kan du skapa visuellt engagerande presentationer med anpassade diagram med hjälp av Aspose.Slides för Java. Dessa tekniker förbättrar datavisualisering och gör dina presentationer mer effektiva och tilltalande.
-
-## Nyckelordsrekommendationer
-- "Skapa engagerande presentationer"
-- "Bildmarkörer i diagram"
-- "Aspose.Slides för Java"

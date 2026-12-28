@@ -11,8 +11,6 @@
 ## Introduction
 Créer des graphiques attrayants dans PowerPoint peut rendre vos données plus attrayantes et plus compréhensibles. Le manque d'options de personnalisation lors de la génération de ces graphiques par programmation constitue un problème fréquent. Ce tutoriel résout ce problème en montrant comment créer un graphique en anneau avec une taille de trou personnalisée à l'aide d'Aspose.Slides pour Python.
 
-**Mots-clés:** Aspose.Slides Python, graphique en anneau, taille de trou personnalisée
-
 ### Ce que vous apprendrez :
 - Configuration et utilisation d'Aspose.Slides pour Python
 - Créer un graphique en anneau dans PowerPoint

@@ -12,9 +12,6 @@
 
 Möchten Sie Ihre PowerPoint-Präsentationen durch präzise Textausrichtung optimieren? Müssen Sie bei jeder schnellen Änderung manuelle Anpassungen vornehmen? Mit Aspose.Slides für Python wird die Automatisierung dieser Aufgaben zum Kinderspiel. Diese Anleitung führt Sie durch die effiziente Absatzausrichtung Ihrer Folien mit Python.
 
-**Primäres Schlüsselwort:** Aspose.Slides Python-Automatisierung  
-**Sekundäre Schlüsselwörter:** PowerPoint-Textausrichtung, Automatisierung der Präsentationsverbesserung
-
 ### Was Sie lernen werden:
 - So richten Sie Textabsätze in PowerPoint mit Aspose.Slides für Python aus.
 - Techniken zum Laden und Speichern von Präsentationen mit geändertem Inhalt.

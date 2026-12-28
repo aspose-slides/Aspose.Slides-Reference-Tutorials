@@ -219,8 +219,3 @@ try {
 
 ## 结论
 您现在已经学会了如何使用 **Aspose.Slides for Java**，从添加形状和动画到创建交互元素。如需进一步了解，请参阅 [Aspose的官方文档](https://docs.aspose.com/slides/java/)。不断尝试不同的效果和配置，以发现新的创造可能性。
-
-## 关键词推荐
-- “Aspose.Slides for Java”
-- “Java 演示文稿”
-- “动态幻灯片”

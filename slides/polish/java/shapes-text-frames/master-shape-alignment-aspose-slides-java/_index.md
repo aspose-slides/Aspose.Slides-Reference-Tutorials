@@ -186,8 +186,3 @@ Dostępna jest bezpłatna wersja próbna, jednak w celu uzyskania pełnego dost�
 - **Dokumentacja**: [Aspose.Slides Dokumentacja API Java](https://reference.aspose.com/slides/java/)
 - **Pobierać**: [Aspose.Slides dla wydań Java](https://releases.aspose.com/slides/java/)
 - **Licencja**: [Uzyskaj licencję na pełen zakres funkcji](https://purchase.aspose.com/pricing/asposeslides)
-
-## Rekomendacje słów kluczowych
-- „wyrównanie kształtu PowerPoint”
-- „Samouczek języka Java dla Aspose.Slides”
-- „Biblioteka prezentacji Java”

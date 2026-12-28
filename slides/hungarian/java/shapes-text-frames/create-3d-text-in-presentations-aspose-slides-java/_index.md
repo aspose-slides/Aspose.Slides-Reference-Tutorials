@@ -199,8 +199,3 @@ Mélységet és vizuális érdekességet adhatsz a diákhoz, így azok lebilincs
 
 **Hogyan menthetem el a prezentációmat képként?**  
 Használd a `save` metódust egy kívánt formátumú dia objektumon.
-
-## Kulcsszóajánlások
-- "Aspose.Slides Java-hoz"
-- "3D szöveg PowerPoint-bemutatókban"
-- "Java PowerPoint könyvtár"

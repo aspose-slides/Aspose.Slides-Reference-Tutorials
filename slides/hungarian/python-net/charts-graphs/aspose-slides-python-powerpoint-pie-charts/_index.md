@@ -203,8 +203,3 @@ Igen, elkezdheti próbalicenccel, vagy kiértékelheti a képességeit a vásár
 
 **Milyen más diagramtípusokat hozhatok létre?**  
 A kördiagramokon kívül oszlopdiagramokat, vonaldiagramokat, szóródási diagramokat és egyebeket is létrehozhatsz az Aspose.Slides segítségével.
-
-## Kulcsszóajánlások
-- "Aspose.Slides Pythonhoz"
-- "PowerPoint kördiagram"
-- "Python PowerPoint diagramok"

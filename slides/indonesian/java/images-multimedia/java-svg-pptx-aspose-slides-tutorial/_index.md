@@ -175,8 +175,3 @@ Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) atau mem
 - Uji Coba Gratis: [Uji Coba Gratis Aspose.Slides](https://releases.aspose.com/slides/java/)
 - Lisensi Sementara: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Mendukung: [Forum Aspose - Bagian Slide](https://forum.aspose.com/c/slides)
-
-## Rekomendasi Kata Kunci
-- "Tambahkan SVG ke PPTX"
-- "Integrasi Java Aspose.Slides"
-- "Menanamkan SVG di PowerPoint"

@@ -12,9 +12,6 @@
 
 Czy chcesz usprawnić swoje prezentacje PowerPoint, precyzyjnie wyrównując tekst? Masz problemy z ręcznymi korektami za każdym razem, gdy potrzebujesz szybkiej zmiany? Dzięki mocy Aspose.Slides dla Pythona automatyzacja tych zadań staje się bezwysiłkowa. Ten przewodnik przeprowadzi Cię przez używanie Pythona do efektywnego zarządzania wyrównaniem akapitów w slajdach.
 
-**Główne słowo kluczowe:** Aspose.Slides Automatyzacja Pythona  
-**Słowa kluczowe drugorzędne:** Wyrównywanie tekstu w programie PowerPoint, automatyzacja udoskonalania prezentacji
-
 ### Czego się nauczysz:
 - Jak wyrównywać akapity tekstowe w programie PowerPoint za pomocą Aspose.Slides dla języka Python.
 - Techniki ładowania i zapisywania prezentacji ze zmodyfikowaną treścią.

@@ -221,8 +221,3 @@ Az Aspose.Slides optimális teljesítményének biztosítása érdekében:
 Most már elsajátítottad a prezentációk létrehozásának és kezelésének alapjait az Aspose.Slides for Java segítségével. Ezekkel a készségekkel automatizálhatod a diák létrehozását, növelheted a termelékenységet és könnyedén kifinomult prezentációkat készíthetsz. 
 
 **Következő lépések:** Fedezze fel az Aspose.Slides speciális funkcióit, hogy tovább finomítsa prezentációautomatizálási folyamatát.
-
-## Kulcsszóajánlások
-- "Aspose.Slides Java-hoz"
-- "dia létrehozásának automatizálása"
-- "prezentációkezelés Java nyelven"

@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Következtetés
 
 következő lépéseket követve vizuálisan lebilincselő prezentációkat hozhat létre testreszabott diagramokkal az Aspose.Slides for Java segítségével. Ezek a technikák javítják az adatvizualizációt, és hatékonyabbá és vonzóbbá teszik a prezentációit.
-
-## Kulcsszóajánlások
-- "Lebilincselő prezentációk készítése"
-- "Képjelölők a diagramokban"
-- "Aspose.Slides Java-hoz"

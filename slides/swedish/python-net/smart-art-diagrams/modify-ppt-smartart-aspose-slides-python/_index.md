@@ -12,9 +12,6 @@
 
 Att hantera presentationer effektivt kan vara utmanande, särskilt när man anpassar element som SmartArt-grafik för att förbättra tydlighet och effekt. Den här handledningen utforskar hur du kan använda det kraftfulla Aspose.Slides-biblioteket för att komma åt och ändra specifika noder i SmartArt-grafik i dina PowerPoint-presentationer med Python.
 
-**Primära nyckelord:** Aspose.Slides Python, Modifiera SmartArt
-**Sekundära sökord:** SmartArt-anpassning, presentationsförbättring
-
 Vad du kommer att lära dig:
 - Konfigurera Aspose.Slides för Python
 - Åtkomst till och ändring av SmartArt-noder i en presentation

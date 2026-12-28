@@ -12,9 +12,6 @@
 
 프레젠테이션을 효율적으로 관리하는 것은 어려울 수 있습니다. 특히 SmartArt 그래픽과 같은 요소를 사용자 지정하여 명확성과 효과를 높이는 경우에는 더욱 그렇습니다. 이 튜토리얼에서는 Python을 사용하여 PowerPoint 프레젠테이션의 SmartArt 그래픽 내 특정 노드에 접근하고 수정하는 강력한 Aspose.Slides 라이브러리를 사용하는 방법을 살펴봅니다.
 
-**주요 키워드:** Aspose.Slides Python, SmartArt 수정
-**보조 키워드:** SmartArt 사용자 지정, 프레젠테이션 향상
-
 배울 내용:
 - Python용 Aspose.Slides 설정
 - 프레젠테이션에서 SmartArt 노드 액세스 및 수정

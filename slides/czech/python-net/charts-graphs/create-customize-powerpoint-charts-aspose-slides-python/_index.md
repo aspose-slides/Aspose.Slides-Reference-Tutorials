@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Závěr
 Díky tomuto tutoriálu nyní máte solidní základ pro vytváření a úpravu grafů v PowerPointu pomocí Aspose.Slides pro Python. Ať už jde o přidávání nových datových řad nebo vylepšení vizualizací pomocí obrazových značek, tyto techniky vám pomohou vytvářet působivější prezentace.
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Python“
-- "Přizpůsobení grafů v PowerPointu"
-- "vytváření grafů v PowerPointu pomocí Pythonu"
-- "Vylepšení prezentace v Pythonu"

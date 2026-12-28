@@ -11,9 +11,6 @@
 ## 소개
 PowerPoint 프레젠테이션을 원본 글꼴을 그대로 유지하면서 웹 친화적인 형식으로 변환하고 싶으신가요? 프레젠테이션의 디자인 일관성을 유지하는 것은 매우 중요합니다. 이 가이드에서는 Aspose.Slides for .NET을 사용하여 원본 글꼴을 유지하면서 PPTX 파일을 HTML로 손쉽게 변환하는 방법을 보여줍니다.
 
-**기본 키워드:** Aspose.Slides .NET
-**보조 키워드:** PowerPoint 변환, HTML 내보내기, 글꼴 보존
-
 ### 배울 내용:
 - .NET용 Aspose.Slides를 설정하는 방법
 - 원본 글꼴을 보존하여 PPTX 파일을 HTML로 변환

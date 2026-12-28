@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Conclusión
 
 Siguiendo estos pasos, puede crear presentaciones visualmente atractivas con gráficos personalizados usando Aspose.Slides para Java. Estas técnicas mejoran la visualización de datos y hacen que sus presentaciones sean más efectivas y atractivas.
-
-## Recomendaciones de palabras clave
-- "Creando presentaciones atractivas"
-- Marcadores de imagen en gráficos
-- "Aspose.Slides para Java"

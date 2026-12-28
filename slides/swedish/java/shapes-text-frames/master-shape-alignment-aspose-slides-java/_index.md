@@ -186,8 +186,3 @@ En gratis provperiod är tillgänglig, men en licens krävs för fullständig å
 - **Dokumentation**: [Aspose.Slides Java API-referens](https://reference.aspose.com/slides/java/)
 - **Ladda ner**: [Aspose.Slides för Java-versioner](https://releases.aspose.com/slides/java/)
 - **Licens**: [Skaffa en licens för alla funktioner](https://purchase.aspose.com/pricing/asposeslides)
-
-## Nyckelordsrekommendationer
-- "PowerPoint med formjustering"
-- "Aspose.Slides Java-handledning"
-- "Java-presentationsbibliotek"

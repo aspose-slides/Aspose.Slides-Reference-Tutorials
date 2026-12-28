@@ -11,9 +11,6 @@
 ## Wstęp
 Czy chcesz przekonwertować swoje prezentacje PowerPoint do formatów przyjaznych dla sieci bez utraty oryginalnych czcionek? Zachowanie integralności projektu prezentacji jest kluczowe, a ten przewodnik pokaże Ci, jak bez wysiłku przekonwertować pliki PPTX na HTML, zachowując jednocześnie ich oryginalne czcionki za pomocą Aspose.Slides dla .NET.
 
-**Główne słowo kluczowe:** Aspose.Slajdy .NET
-**Słowa kluczowe drugorzędne:** Konwersja PowerPoint, eksport HTML, zachowanie czcionek
-
 ### Czego się nauczysz:
 - Jak skonfigurować Aspose.Slides dla .NET
 - Konwertuj pliki PPTX do formatu HTML, zachowując oryginalne czcionki

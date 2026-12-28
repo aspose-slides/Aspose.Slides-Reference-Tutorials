@@ -197,8 +197,3 @@ Popisný název osy kategorií zlepšuje pochopení grafu. Pojďme nakonfigurova
 
 ## Závěr
 Díky těmto krokům jste se naučili, jak efektivně konfigurovat grafy pomocí Aspose.Slides pro .NET. Experimentujte s různými styly a formáty, aby vaše prezentace vynikly.
-
-**Doporučení klíčových slov:**
-- „Aspose.Slides pro .NET“
-- konfigurace grafu v .NET
-- "Přizpůsobení grafu v Aspose.Slides"

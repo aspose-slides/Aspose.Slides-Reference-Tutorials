@@ -187,8 +187,3 @@ Saat bekerja dengan presentasi besar atau gambar beresolusi tinggi, pertimbangka
 
 ## Kesimpulan
 Panduan ini menyediakan panduan lengkap tentang penggunaan Aspose.Slides untuk Java guna memuat, memanipulasi, mengompres, dan menyimpan presentasi PowerPoint. Dengan teknik ini, Anda dapat meningkatkan produktivitas dengan mengotomatiskan tugas berulang dan mengoptimalkan ukuran file. Untuk lebih mengeksplorasi apa yang ditawarkan Aspose.Slides, pertimbangkan untuk bereksperimen dengan fitur tambahan seperti kloning slide atau transisi.
-
-## Rekomendasi Kata Kunci
-- "Kompres gambar di PowerPoint"
-- "Aspose.Slides untuk Java"
-- "Alat optimasi PowerPoint"

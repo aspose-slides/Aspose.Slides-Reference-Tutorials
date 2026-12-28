@@ -219,8 +219,3 @@ try {
 
 ## Závěr
 Nyní jste se naučili, jak vylepšit prezentace pomocí **Aspose.Slides pro Javu**, od přidávání tvarů a animací až po vytváření interaktivních prvků. Další informace naleznete v [Oficiální dokumentace Aspose](https://docs.aspose.com/slides/java/)Neustále experimentujte s různými efekty a konfiguracemi, abyste objevili nové kreativní možnosti.
-
-## Doporučení klíčových slov
-- „Aspose.Slides pro Javu“
-- "Prezentace v Javě"
-- „dynamické snímky“

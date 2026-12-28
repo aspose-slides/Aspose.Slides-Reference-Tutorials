@@ -199,8 +199,3 @@ Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm th�
 
 **Làm thế nào để lưu bài thuyết trình của tôi dưới dạng hình ảnh?**  
 Sử dụng `save` phương pháp trên một đối tượng slide có định dạng mong muốn.
-
-## Khuyến nghị từ khóa
-- "Aspose.Slides cho Java"
-- "Văn bản 3D trong bài thuyết trình PowerPoint"
-- "Thư viện Java PowerPoint"

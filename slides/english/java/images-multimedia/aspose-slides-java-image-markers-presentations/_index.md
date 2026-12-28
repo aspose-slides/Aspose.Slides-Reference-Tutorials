@@ -218,8 +218,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### Conclusion
 
 By following these steps, you can create visually engaging presentations with customized charts using Aspose.Slides for Java. These techniques enhance data visualization and make your presentations more effective and appealing.
-
-## Keyword Recommendations
-- "Creating Engaging Presentations"
-- "Image Markers in Charts"
-- "Aspose.Slides for Java"

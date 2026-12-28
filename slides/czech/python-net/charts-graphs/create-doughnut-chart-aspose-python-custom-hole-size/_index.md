@@ -11,8 +11,6 @@
 ## Zavedení
 Vytváření vizuálně poutavých grafů v PowerPointu může vaše data učinit poutavějšími a srozumitelnějšími. Častým problémem je nedostatek možností přizpůsobení při programovém generování těchto grafů. Tento tutoriál to řeší demonstrací, jak vytvořit prstencový graf s vlastní velikostí otvoru pomocí Aspose.Slides pro Python.
 
-**Klíčová slova:** Aspose.Slides Python, prstencový graf, vlastní velikost otvoru
-
 ### Co se naučíte:
 - Nastavení a používání Aspose.Slides pro Python
 - Vytvoření prstencového grafu v PowerPointu

@@ -221,8 +221,3 @@ Sau đây là một số tình huống thực tế có thể áp dụng chức n
 Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo và quản lý bài thuyết trình với Aspose.Slides for Java. Với những kỹ năng này, bạn có thể tự động tạo slide, nâng cao năng suất và cung cấp các bài thuyết trình hoàn chỉnh một cách dễ dàng. 
 
 **Các bước tiếp theo:** Khám phá các tính năng nâng cao của Aspose.Slides để tinh chỉnh hơn nữa quy trình tự động hóa bài thuyết trình của bạn.
-
-## Khuyến nghị từ khóa
-- "Aspose.Slides cho Java"
-- "tự động tạo slide"
-- "quản lý trình bày trong Java"

@@ -186,8 +186,3 @@ Có bản dùng thử miễn phí nhưng cần phải có giấy phép để có
 - **Tài liệu**: [Tài liệu tham khảo Java API Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Tải về**: [Aspose.Slides cho bản phát hành Java](https://releases.aspose.com/slides/java/)
 - **Giấy phép**: [Nhận giấy phép cho đầy đủ tính năng](https://purchase.aspose.com/pricing/asposeslides)
-
-## Khuyến nghị từ khóa
-- "căn chỉnh hình dạng PowerPoint"
-- "Hướng dẫn sử dụng Java Aspose.Slides"
-- "Thư viện trình bày Java"

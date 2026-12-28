@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### 결론
 
 다음 단계를 따르면 Aspose.Slides for Java를 사용하여 사용자 지정 차트를 활용하여 시각적으로 매력적인 프레젠테이션을 만들 수 있습니다. 이러한 기법은 데이터 시각화를 향상시키고 프레젠테이션을 더욱 효과적이고 매력적으로 만들어 줍니다.
-
-## 키워드 추천
-- "매력적인 프레젠테이션 만들기"
-- "차트의 이미지 마커"
-- "자바용 Aspose.Slides"

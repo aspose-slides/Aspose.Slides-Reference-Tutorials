@@ -211,8 +211,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 ### 結論
 
 透過遵循這些步驟，您可以使用 Aspose.Slides for Java 建立具有自訂圖表的視覺吸引力的簡報。這些技術增強了數據視覺化並使您的演示更有效、更有吸引力。
-
-## 關鍵字推薦
-- “創建引人入勝的簡報”
-- “圖表中的圖像標記”
-- “Aspose.Slides for Java”

@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Çözüm
 Bu öğreticiyi takip ederek artık Aspose.Slides for Python kullanarak PowerPoint'te grafikler oluşturmak ve özelleştirmek için sağlam bir temele sahipsiniz. İster yeni veri serileri eklemek ister görselleştirmelerinizi resim işaretleyicileriyle geliştirmek olsun, bu teknikler daha etkili sunumlar oluşturmanıza yardımcı olacaktır.
-
-## Anahtar Kelime Önerileri
-- "Python için Aspose.Slides"
-- "PowerPoint grafik özelleştirme"
-- "Python kullanarak PowerPoint'te grafikler oluşturun"
-- "Python sunum geliştirme"

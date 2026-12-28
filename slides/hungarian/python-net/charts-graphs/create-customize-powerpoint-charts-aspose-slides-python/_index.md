@@ -196,9 +196,3 @@ def set_chart_markers_with_images():
 
 ## Következtetés
 Ennek az oktatóanyagnak a követésével szilárd alapot kapsz ahhoz, hogy diagramokat hozz létre és testreszabj PowerPointban az Aspose.Slides for Python segítségével. Akár új adatsorokat adsz hozzá, akár képjelölőkkel szeretnél javítani a vizualizációidon, ezek a technikák segítenek hatásosabb prezentációk készítésében.
-
-## Kulcsszóajánlások
-- "Aspose.Slides Pythonhoz"
-- "PowerPoint diagram testreszabása"
-- "diagramok létrehozása PowerPointban Python használatával"
-- "Python prezentáció fejlesztése"

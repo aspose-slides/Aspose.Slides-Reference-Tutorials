@@ -206,8 +206,3 @@ Du har nu bemästrat grunderna i att använda Aspose.Slides för Java för att m
 ### Nästa steg:
 - Utforska ytterligare funktioner i Aspose.Slides genom att kolla in [officiell dokumentation](https://reference.aspose.com/slides/java/).
 - Experimentera med att integrera Aspose.Slides i dina befintliga Java-applikationer.
-
-## Nyckelordsrekommendationer
-- "Aspose.Slides för Java"
-- "Manipulation av PPTX-tabell"
-- "PowerPoint-automatisering med Java"

@@ -199,8 +199,3 @@ För att ge dina bilder djup och visuellt intresse, vilket gör dem mer engagera
 
 **Hur sparar jag min presentation som en bild?**  
 Använd `save` metod på ett bildobjekt med önskat format.
-
-## Nyckelordsrekommendationer
-- "Aspose.Slides för Java"
-- "3D-text i PowerPoint-presentationer"
-- "Java PowerPoint-bibliotek"
