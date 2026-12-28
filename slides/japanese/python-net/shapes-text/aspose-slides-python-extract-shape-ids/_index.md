@@ -139,16 +139,20 @@ print(str(shape_id))                      # 印刷する
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python とは何ですか?**
-   - プログラムによって PowerPoint ファイルから情報を作成、操作、抽出できるライブラリ。
-2. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - pip を使用します: `pip install aspose。slides`.
-3. **すべてのスライドから図形 ID を一度に抽出できますか?**
-   - はい、繰り返します `presentation.slides` 各スライドとその図形にアクセスします。
-4. **図形にアクセスするときによくある問題は何ですか?**
-   - ファイル パスが正しいこと、権限が設定されていること、依存関係がインストールされていることを確認します。
-5. **Aspose.Slides のライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [このページ](https://purchase.aspose.com/buy) 一時ライセンスを購入またはリクエストします。
+**Aspose.Slides for Python とは何ですか?**  
+プログラムによって PowerPoint ファイルから情報を作成、操作、抽出できるライブラリ。
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+pip を使用します: `pip install aspose。slides`.
+
+**すべてのスライドから図形 ID を一度に抽出できますか?**  
+はい、繰り返します `presentation.slides` 各スライドとその図形にアクセスします。
+
+**図形にアクセスするときによくある問題は何ですか?**  
+ファイル パスが正しいこと、権限が設定されていること、依存関係がインストールされていることを確認します。
+
+**Aspose.Slides のライセンスを取得するにはどうすればよいですか?**  
+訪問 [このページ](https://purchase.aspose.com/buy) 一時ライセンスを購入またはリクエストします。
 
 ## リソース
 - [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/)

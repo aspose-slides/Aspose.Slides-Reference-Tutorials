@@ -102,16 +102,22 @@ Aspose.Slides for Java を使用する場合は、次のパフォーマンスの
 このガイドでは、Aspose.Slides for Java を使用して PowerPoint プレゼンテーション内の幾何学図形を操作する方法を学習しました。この機能により、スライドのデザインを正確に制御できるようになり、プロフェッショナルなプレゼンテーションを作成するための強力なツールとなります。
 さらに詳しく知りたい方は、Aspose.Slides が提供する他の図形操作機能もぜひお試しください。次のプロジェクトでこのソリューションをぜひ実装してみてください。
 ## FAQセクション
-**Q: Aspose.Slides for Java とは何ですか?**
+
+**Q: Aspose.Slides for Java とは何ですか?**  
 A: 開発者が Java を使用してプログラム的に PowerPoint プレゼンテーションを作成および操作できるようにするライブラリです。
-**Q: 複数のセグメントを一度に削除できますか?**
+
+**Q: 複数のセグメントを一度に削除できますか?**  
 A: はい、電話できます `removeAt()` 削除するセグメント インデックスごとにループを実行します。
-**Q: Aspose.Slides for Java を使い始めるにはどうすればよいですか?**
+
+**Q: Aspose.Slides for Java を使い始めるにはどうすればよいですか?**  
 A: まず、Maven または Gradle を使用して上記のように設定するか、公式サイトから直接ダウンロードしてください。
-**Q: PPTX 以外のファイル形式もサポートされていますか?**
+
+**Q: PPTX 以外のファイル形式もサポートされていますか?**  
 A: はい、Aspose.Slides は PDF や画像のエクスポートなど、さまざまなプレゼンテーション形式をサポートしています。
-**Q: Aspose.Slides for Java を商用プロジェクトで使用できますか?**
+
+**Q: Aspose.Slides for Java を商用プロジェクトで使用できますか?**  
 A: もちろんです。プロジェクトの完全な機能を確保するには、一時ライセンスを購入または取得してください。
+
 ## リソース
 - **ドキュメント**： [Aspose.Slides Java API リファレンス](https://reference.aspose.com/slides/java/)
 - **ダウンロード**： [最新の Aspose.Slides リリース](https://releases.aspose.com/slides/java/)

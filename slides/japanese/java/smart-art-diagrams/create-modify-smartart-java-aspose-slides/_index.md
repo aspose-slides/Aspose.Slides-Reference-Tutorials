@@ -143,16 +143,21 @@ Aspose.Slides for Java を使用してプレゼンテーションで SmartArt �
 **次のステップ:** Aspose.Slides の追加機能を活用して、プレゼンテーションをさらに強化しましょう。
 
 ## FAQセクション
-1. **新しいスライドに SmartArt を追加できますか?**
-   - はい、新しいスライドを作成し、上記のように SmartArt を追加できます。
-2. **SmartArt で使用できるさまざまなレイアウト タイプにはどのようなものがありますか?**
-   - Aspose.Slides は、BasicBlockList、BasicProcess などのさまざまなレイアウトを提供します。
-3. **プレゼンテーション ファイルが正しく保存されていることを確認するにはどうすればよいですか?**
-   - 常に使用する `presentation.save(outputPath, SaveFormat.Pptx);` 有効なパスと形式を使用します。
-4. **スライドに SmartArt が表示されない場合はどうすればいいですか?**
-   - 寸法と位置を再確認し、スライドの境界内にあることを確認してください。
-5. **Aspose.Slides の機能について詳しく知るにはどうすればよいですか?**
-   - 訪問する [公式文書](https://reference.aspose.com/slides/java/) 包括的なガイドと例については、こちらをご覧ください。
+
+**新しいスライドに SmartArt を追加できますか?**  
+はい、新しいスライドを作成し、上記のように SmartArt を追加できます。
+
+**SmartArt で使用できるさまざまなレイアウト タイプにはどのようなものがありますか?**  
+Aspose.Slides は、BasicBlockList、BasicProcess などのさまざまなレイアウトを提供します。
+
+**プレゼンテーション ファイルが正しく保存されていることを確認するにはどうすればよいですか?**  
+常に使用する `presentation.save(outputPath, SaveFormat.Pptx);` 有効なパスと形式を使用します。
+
+**スライドに SmartArt が表示されない場合はどうすればいいですか?**  
+寸法と位置を再確認し、スライドの境界内にあることを確認してください。
+
+**Aspose.Slides の機能について詳しく知るにはどうすればよいですか?**  
+訪問する [公式文書](https://reference.aspose.com/slides/java/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/)

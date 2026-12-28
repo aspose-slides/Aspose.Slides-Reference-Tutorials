@@ -144,16 +144,20 @@ Aspose.Slides の広範なドキュメントを詳しく調べたり、アニメ
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - pip を使用します: `pip install aspose。slides`.
-2. **Aspose.Slides を購入せずに使用できますか?**
-   - はい、無料トライアルをご利用いただけます。
-3. **行数で図形の幅を変更する目的は何ですか?**
-   - 図形のサイズを変更すると、テキストの折り返しが変わり、行数に影響する可能性があります。
-4. **大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**
-   - 未使用のオブジェクトを破棄してメモリを管理し、ライブラリを最新の状態に保ちます。
-5. **Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+pip を使用します: `pip install aspose。slides`.
+
+**Aspose.Slides を購入せずに使用できますか?**  
+はい、無料トライアルをご利用いただけます。
+
+**行数で図形の幅を変更する目的は何ですか?**  
+図形のサイズを変更すると、テキストの折り返しが変わり、行数に影響する可能性があります。
+
+**大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**  
+未使用のオブジェクトを破棄してメモリを管理し、ライブラリを最新の状態に保ちます。
+
+**Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
 
 ## リソース
 - **ドキュメント**： [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/)

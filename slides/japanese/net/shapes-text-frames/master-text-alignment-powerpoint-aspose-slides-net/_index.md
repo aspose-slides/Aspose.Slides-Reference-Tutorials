@@ -149,20 +149,21 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/Vertical_Align_Text_out.pptx", SaveForm
 これをプロジェクトに実装する準備はできましたか？以下のリソースを参照して、今すぐテキスト配置を試してみましょう。
 
 ## FAQセクション
-1. **テキストを水平方向と垂直方向に中央揃えにするにはどうすればいいですか?**
-   使用 `TextAnchorType.Center` 水平方向の中央揃えと `TextVerticalType.Vertical270` 垂直配置用。
 
-2. **Aspose.Slides は既存のプレゼンテーションを操作できますか?**
-   はい、既存のプレゼンテーションを読み込んで、必要に応じて変更できます。
+**テキストを水平方向と垂直方向に中央揃えにするにはどうすればいいですか?**  
+使用 `TextAnchorType.Center` 水平方向の中央揃えと `TextVerticalType.Vertical270` 垂直配置用。
 
-3. **ネイティブの PowerPoint 操作よりも Aspose.Slides を使用する主な利点は何ですか?**
-   Aspose.Slides はプログラムによる制御を提供するため、反復的なタスクの自動化や他のシステムとの統合が容易になります。
+**Aspose.Slides は既存のプレゼンテーションを操作できますか?**  
+はい、既存のプレゼンテーションを読み込んで、必要に応じて変更できます。
 
-4. **Aspose.Slides のテキスト配置方法にはパフォーマンスの違いがありますか?**
-   テキストの配置はライブラリ内で最適化されていますが、効率性を確保するため、必ず特定のユースケースをテストしてください。
+**ネイティブの PowerPoint 操作よりも Aspose.Slides を使用する主な利点は何ですか?**  
+Aspose.Slides はプログラムによる制御を提供するため、反復的なタスクの自動化や他のシステムとの統合が容易になります。
 
-5. **Aspose.Slides を使用してテキストを任意の角度に回転できますか?**
-   はい、 `TextVerticalType` 垂直方向の配置用の Vertical270 を含む、さまざまな回転角度をサポートします。
+**Aspose.Slides のテキスト配置方法にはパフォーマンスの違いがありますか?**  
+テキストの配置はライブラリ内で最適化されていますが、効率性を確保するため、必ず特定のユースケースをテストしてください。
+
+**Aspose.Slides を使用してテキストを任意の角度に回転できますか?**  
+はい、 `TextVerticalType` 垂直方向の配置用の Vertical270 を含む、さまざまな回転角度をサポートします。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides .NET リファレンス](https://reference.aspose.com/slides/net/)

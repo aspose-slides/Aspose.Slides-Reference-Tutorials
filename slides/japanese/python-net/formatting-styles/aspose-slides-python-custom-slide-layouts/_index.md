@@ -177,20 +177,20 @@ Aspose.Slides を使用する場合は、次のパフォーマンスのヒント
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` 環境に追加します。
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` 環境に追加します。
 
-2. **ライセンスなしで Aspose.Slides を使用できますか?**
-   - はい、ただし制限があります。拡張機能をご利用いただくには、一時ライセンスまたはフルライセンスの取得をご検討ください。
+**ライセンスなしで Aspose.Slides を使用できますか?**  
+はい、ただし制限があります。拡張機能をご利用いただくには、一時ライセンスまたはフルライセンスの取得をご検討ください。
 
-3. **どのような種類のプレースホルダーを追加できますか?**
-   - コンテンツ、テキスト (垂直)、グラフ、および表のプレースホルダーが利用できます。
+**どのような種類のプレースホルダーを追加できますか?**  
+コンテンツ、テキスト (垂直)、グラフ、および表のプレースホルダーが利用できます。
 
-4. **プレゼンテーションをさまざまな形式で保存するにはどうすればよいですか?**
-   - 使用 `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` フォーマットを指定します。
+**プレゼンテーションをさまざまな形式で保存するにはどうすればよいですか?**  
+使用 `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` フォーマットを指定します。
 
-5. **Aspose.Slides for Python の詳細なドキュメントはどこで入手できますか?**
-   - 訪問 [Aspose のドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Slides for Python の詳細なドキュメントはどこで入手できますか?**  
+訪問 [Aspose のドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

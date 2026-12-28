@@ -135,20 +135,21 @@ Aspose.Slides for .NET を使用してスライドにテキストを追加およ
 **プレゼンテーションスキルを向上させる準備はできていますか?** 今すぐ Aspose.Slides を使い始めて、スライドの作成方法を変革しましょう。
 
 ## FAQセクション（H2）
-1. **Aspose.Slides でテキストの色をカスタマイズするにはどうすればよいですか?**
-   - 使用 `PortionFormat.FillFormat` テキスト部分の希望の塗りつぶし色を設定するプロパティ。
 
-2. **Aspose.Slides を使用して箇条書きを追加できますか?**
-   - はい、設定します `Paragraph.ParagraphFormat.Bullet.Type` そして `Paragraph.ParagraphFormat.Bullet.Char` プロパティ。
+**Aspose.Slides でテキストの色をカスタマイズするにはどうすればよいですか?**  
+使用 `PortionFormat.FillFormat` テキスト部分の希望の塗りつぶし色を設定するプロパティ。
 
-3. **複数の段落を一度にフォーマットすることは可能ですか?**
-   - 個別のカスタマイズは簡単ですが、段落をループして一括書式変更を適用することを検討してください。
+**Aspose.Slides を使用して箇条書きを追加できますか?**  
+はい、設定します `Paragraph.ParagraphFormat.Bullet.Type` そして `Paragraph.ParagraphFormat.Bullet.Char` プロパティ。
 
-4. **大規模なプレゼンテーションを効率的に処理するにはどうすればよいでしょうか?**
-   - リソースを大量に消費する要素を最小限に抑え、使用されていないオブジェクトを定期的に破棄することで最適化します。
+**複数の段落を一度にフォーマットすることは可能ですか?**  
+個別のカスタマイズは簡単ですが、段落をループして一括書式変更を適用することを検討してください。
 
-5. **Aspose.Slides の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   - チェックしてください [Aspose.Slides GitHub リポジトリ](https://github.com/aspose-slides/Aspose.Slides-for-.NET) コミュニティが寄稿したサンプル。
+**大規模なプレゼンテーションを効率的に処理するにはどうすればよいでしょうか?**  
+リソースを大量に消費する要素を最小限に抑え、使用されていないオブジェクトを定期的に破棄することで最適化します。
+
+**Aspose.Slides の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+チェックしてください [Aspose.Slides GitHub リポジトリ](https://github.com/aspose-slides/Aspose.Slides-for-.NET) コミュニティが寄稿したサンプル。
 
 ## リソース
 - **ドキュメント:** 詳細なガイドをご覧ください [Aspose ドキュメント](https://reference。aspose.com/slides/net/).

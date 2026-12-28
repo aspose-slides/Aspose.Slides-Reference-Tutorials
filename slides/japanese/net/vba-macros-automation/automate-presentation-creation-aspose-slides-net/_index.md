@@ -182,7 +182,9 @@ Aspose.Slides for .NET を使用して、差し込み印刷による PowerPoint 
 **行動喚起**このソリューションをプロジェクトに実装して、生産性と精度がどのように向上するかを確認してください。
 
 ## FAQセクション
-1. **Aspose.Slides for .NET とは何ですか?**
-   - Microsoft Office をインストールしなくても、開発者がプログラムで PowerPoint プレゼンテーションを操作できるようにするライブラリ。
-2. **Aspose.Slides のライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [aspose.comで購入](https://purchase.aspose.com/buy) 試用ライセンスの購入またはリクエストに関する詳細情報を取得します。
+
+**Aspose.Slides for .NET とは何ですか?**  
+Microsoft Office をインストールしなくても、開発者がプログラムで PowerPoint プレゼンテーションを操作できるようにするライブラリ。
+
+**Aspose.Slides のライセンスを取得するにはどうすればよいですか?**  
+訪問 [aspose.comで購入](https://purchase.aspose.com/buy) 試用ライセンスの購入またはリクエストに関する詳細情報を取得します。

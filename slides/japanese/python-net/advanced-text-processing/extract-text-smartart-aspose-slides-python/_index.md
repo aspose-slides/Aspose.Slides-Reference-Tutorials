@@ -125,19 +125,19 @@ Aspose.Slides for Pythonを使ってPowerPointのSmartArtノードからテキ�
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python とは何ですか?**
-   - PowerPoint プレゼンテーションをプログラムで管理するための強力なライブラリ。
+**Aspose.Slides for Python とは何ですか?**  
+PowerPoint プレゼンテーションをプログラムで管理するための強力なライブラリ。
 
-2. **Aspose.Slides をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` パッケージをダウンロードしてインストールします。
+**Aspose.Slides をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` パッケージをダウンロードしてインストールします。
 
-3. **ライセンスなしで Aspose.Slides を使用できますか?**
-   - はい、無料トライアルまたは一時ライセンスを使用してフルアクセスするにはいくつかの制限があります。
+**ライセンスなしで Aspose.Slides を使用できますか?**  
+はい、無料トライアルまたは一時ライセンスを使用してフルアクセスするにはいくつかの制限があります。
 
-4. **大きな PowerPoint ファイルを効率的に処理するにはどうすればよいですか?**
-   - メモリを効果的に管理し、オブジェクトをすぐに閉じることで、リソースの使用を最適化します。
+**大きな PowerPoint ファイルを効率的に処理するにはどうすればよいですか?**  
+メモリを効果的に管理し、オブジェクトをすぐに閉じることで、リソースの使用を最適化します。
 
-5. **Aspose.Slides に関する追加リソースはどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと例については、こちらをご覧ください。
+**Aspose.Slides に関する追加リソースはどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと例については、こちらをご覧ください。
 
 今すぐ Aspose.Slides for Python を使い始め、PowerPoint プレゼンテーションをプログラムで管理する方法を変革しましょう。

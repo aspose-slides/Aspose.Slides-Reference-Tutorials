@@ -135,20 +135,20 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 
 ## FAQセクション
 
-1. **Aspose.Slides とは何ですか?**
-   - Python を含むさまざまなプログラミング言語で PowerPoint プレゼンテーションを操作するための強力なライブラリです。
+**Aspose.Slides とは何ですか?**  
+Python を含むさまざまなプログラミング言語で PowerPoint プレゼンテーションを操作するための強力なライブラリです。
 
-2. **すべての種類のグラフから軸の値を抽出できますか?**
-   - はい、Aspose.Slides でサポートされているほとんどのグラフ タイプでは値の抽出が可能です。
+**すべての種類のグラフから軸の値を抽出できますか?**  
+はい、Aspose.Slides でサポートされているほとんどのグラフ タイプでは値の抽出が可能です。
 
-3. **Aspose.Slides を本番環境で使用するにはライセンスが必要ですか?**
-   - 無料トライアルから始めることもできますが、長期的および商用での使用には、購入したライセンスまたは一時ライセンスが必要です。
+**Aspose.Slides を本番環境で使用するにはライセンスが必要ですか?**  
+無料トライアルから始めることもできますが、長期的および商用での使用には、購入したライセンスまたは一時ライセンスが必要です。
 
-4. **Aspose.Slides を更新するにはどうすればよいですか?**
-   - pip を使用します: `pip install --upgrade aspose。slides`.
+**Aspose.Slides を更新するにはどうすればよいですか?**  
+pip を使用します: `pip install --upgrade aspose。slides`.
 
-5. **Aspose.Slides に関するその他のリソースはどこで見つかりますか?**
-   - 公式をチェック [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
+**Aspose.Slides に関するその他のリソースはどこで見つかりますか?**  
+公式をチェック [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
 
 ## リソース
 - **ドキュメント:** [Aspose Slides for Python.NET ドキュメント](https://reference.aspose.com/slides/python-net/)

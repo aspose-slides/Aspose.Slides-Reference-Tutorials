@@ -171,11 +171,14 @@ Aspose.Slides の機能をさらに詳しく調べるには、包括的なドキ
 
 ## FAQセクション
 
-1. **Aspose.Slides for Java とは何ですか?**
-   - Java アプリケーションでプログラムによって PowerPoint プレゼンテーションを管理できるようにするライブラリ。
-2. **テスト用に一時ライセンスを設定するにはどうすればよいですか?**
-   - 訪問 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/) 提供された指示に従ってください。
-3. **Aspose.Slides を他のプログラミング言語で使用できますか?**
-   - はい、Aspose は .NET、C++、PHP、Python、Android、Node.js などのライブラリを提供します。
-4. **変換後にフォントが正しく表示されない場合はどうすればよいですか?**
-   - フォント ファイルがアクセス可能であり、適切に参照されていることを確認します。
+**Aspose.Slides for Java とは何ですか?**  
+Java アプリケーションでプログラムによって PowerPoint プレゼンテーションを管理できるようにするライブラリ。
+
+**テスト用に一時ライセンスを設定するにはどうすればよいですか?**  
+訪問 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/) 提供された指示に従ってください。
+
+**Aspose.Slides を他のプログラミング言語で使用できますか?**  
+はい、Aspose は .NET、C++、PHP、Python、Android、Node.js などのライブラリを提供します。
+
+**変換後にフォントが正しく表示されない場合はどうすればよいですか?**  
+フォント ファイルがアクセス可能であり、適切に参照されていることを確認します。

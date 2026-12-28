@@ -155,20 +155,20 @@ auxPresentation.save(dataDir + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 
 ## FAQセクション
 
-1. **Aspose.Slides for Java を使用して複数のスライドを抽出するにはどうすればよいですか?**
-   - スライド コレクションを反復処理し、必要な各スライドを新しいプレゼンテーションに複製してから保存します。
-   
-2. **ノートの位置をさらにカスタマイズできますか?**
-   - はい、探検しましょう `NotesCommentsLayoutingOptions` さらにカスタマイズします。
+**Aspose.Slides for Java を使用して複数のスライドを抽出するにはどうすればよいですか?**  
+スライド コレクションを反復処理し、必要な各スライドを新しいプレゼンテーションに複製してから保存します。
 
-3. **PDF 出力が大きすぎる場合はどうなりますか?**
-   - スライドのサイズを調整したり、スライド内の画像を圧縮したりします。
+**ノートの位置をさらにカスタマイズできますか?**  
+はい、探検しましょう `NotesCommentsLayoutingOptions` さらにカスタマイズします。
 
-4. **他のファイル形式はサポートされていますか?**
-   - Aspose.Slidesはさまざまな形式をサポートしています。 [ドキュメント](https://reference。aspose.com/slides/java/).
+**PDF 出力が大きすぎる場合はどうなりますか?**  
+スライドのサイズを調整したり、スライド内の画像を圧縮したりします。
 
-5. **この機能を既存の Java アプリケーションに統合するにはどうすればよいですか?**
-   - Aspose.Slides を依存関係として追加し、プロジェクトのロジック内で同様のコード構造を使用します。
+**他のファイル形式はサポートされていますか?**  
+Aspose.Slidesはさまざまな形式をサポートしています。 [ドキュメント](https://reference。aspose.com/slides/java/).
+
+**この機能を既存の Java アプリケーションに統合するにはどうすればよいですか?**  
+Aspose.Slides を依存関係として追加し、プロジェクトのロジック内で同様のコード構造を使用します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/)

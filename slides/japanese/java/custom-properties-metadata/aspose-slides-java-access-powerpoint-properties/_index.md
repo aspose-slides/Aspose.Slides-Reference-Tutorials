@@ -148,16 +148,20 @@ Aspose.Slides を使用する場合は、パフォーマンスを最適化する
 
 ## FAQセクション
 
-1. **カスタム プロパティにもアクセスできますか?**
-   - はい、 `IDocumentProperties` カスタム プロパティの取得と設定もサポートします。
-2. **プレゼンテーション ファイルが暗号化されている場合はどうなりますか?**
-   - プレゼンテーションを読み込む際にパスワードを入力する必要があります。 `Presentation.load(...)` パスワードを受け入れるオーバーロード付き。
-3. **他の Microsoft Office 形式はサポートされていますか?**
-   - Aspose.Slides は、PPT、PPTX、ODP などさまざまな形式をサポートしています。
-4. **Aspose.Slides 操作で例外を処理するにはどうすればよいですか?**
-   - try-catchブロックを使用して潜在的な問題を管理する `IOException` またはカスタム Aspose 例外。
-5. **Aspose.Slides をクラウド プラットフォームで使用できますか?**
-   - はい、使用を検討してください [Aspose クラウド API](https://products.aspose.cloud/slides/family/) クラウドベースのアプリケーション向け。
+**カスタム プロパティにもアクセスできますか?**  
+はい、 `IDocumentProperties` カスタム プロパティの取得と設定もサポートします。
+
+**プレゼンテーション ファイルが暗号化されている場合はどうなりますか?**  
+プレゼンテーションを読み込む際にパスワードを入力する必要があります。 `Presentation.load(...)` パスワードを受け入れるオーバーロード付き。
+
+**他の Microsoft Office 形式はサポートされていますか?**  
+Aspose.Slides は、PPT、PPTX、ODP などさまざまな形式をサポートしています。
+
+**Aspose.Slides 操作で例外を処理するにはどうすればよいですか?**  
+try-catchブロックを使用して潜在的な問題を管理する `IOException` またはカスタム Aspose 例外。
+
+**Aspose.Slides をクラウド プラットフォームで使用できますか?**  
+はい、使用を検討してください [Aspose クラウド API](https://products.aspose.cloud/slides/family/) クラウドベースのアプリケーション向け。
 
 ## リソース
 

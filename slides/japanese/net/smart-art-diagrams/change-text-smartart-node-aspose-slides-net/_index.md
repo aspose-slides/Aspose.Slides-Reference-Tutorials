@@ -140,16 +140,21 @@ Aspose.Slides for .NET を使用して SmartArt ノード上のテキストを�
 次のステップは？ Aspose.Slides の他の機能を調べたり、この機能を既存のアプリケーションに統合することを検討してください。
 
 ## FAQセクション
-1. **複数の SmartArt ノード内のテキストを一度に変更できますか?**
-   - はい、繰り返します `smart.Nodes` 必要に応じて各ノードを変更します。
-2. **サポートされている SmartArt レイアウトは何ですか?**
-   - Aspose.Slides は、BasicCycle、List などのさまざまな SmartArt レイアウトをサポートしています。
-3. **ノードを変更するときにエラーを処理するにはどうすればよいですか?**
-   - 例外を適切に処理するには、コードの周囲に try-catch ブロックを実装します。
-4. **この機能は最新バージョン以外の PowerPoint でも使用できますか?**
-   - はい、Aspose.Slides はさまざまな PowerPoint ファイル形式と互換性があります。
-5. **プレゼンテーションに複数のスライドがある場合はどうなりますか?**
-   - 各スライドにアクセスするには `presentation.Slides[index]` それに応じて SmartArt ノードを変更します。
+
+**複数の SmartArt ノード内のテキストを一度に変更できますか?**  
+はい、繰り返します `smart.Nodes` 必要に応じて各ノードを変更します。
+
+**サポートされている SmartArt レイアウトは何ですか?**  
+Aspose.Slides は、BasicCycle、List などのさまざまな SmartArt レイアウトをサポートしています。
+
+**ノードを変更するときにエラーを処理するにはどうすればよいですか?**  
+例外を適切に処理するには、コードの周囲に try-catch ブロックを実装します。
+
+**この機能は最新バージョン以外の PowerPoint でも使用できますか?**  
+はい、Aspose.Slides はさまざまな PowerPoint ファイル形式と互換性があります。
+
+**プレゼンテーションに複数のスライドがある場合はどうなりますか?**  
+各スライドにアクセスするには `presentation.Slides[index]` それに応じて SmartArt ノードを変更します。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/net/)

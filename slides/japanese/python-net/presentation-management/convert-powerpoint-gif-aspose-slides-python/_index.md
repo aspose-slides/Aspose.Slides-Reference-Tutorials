@@ -118,16 +118,21 @@ Aspose.Slides for Pythonを使ってPowerPointプレゼンテーションをア�
 次のステップとしては、Aspose.Slides のさらなる機能の探求や、この機能を他のシステムと統合することなどが挙げられます。ご自身のソリューションを実装して、プレゼンテーションの運用方法がどのように変わるか、ぜひお試しください。
 
 ## FAQセクション
-1. **Aspose.Slides for Python とは何ですか?**
-   - PowerPoint プレゼンテーションをプログラムで処理するためのライブラリ。
-2. **GIF のフレーム レートをカスタマイズできますか?**
-   - はい、設定することで `gif_options。transition_fps`.
-3. **大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**
-   - 設定を最適化し、システムに十分なリソースがあることを確認します。
-4. **この変換機能の使用例にはどのようなものがありますか?**
-   - マーケティング コンテンツの作成、トレーニング マテリアル、製品デモンストレーション。
-5. **Aspose.Slides の詳細情報はどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
+
+**Aspose.Slides for Python とは何ですか?**  
+PowerPoint プレゼンテーションをプログラムで処理するためのライブラリ。
+
+**GIF のフレーム レートをカスタマイズできますか?**  
+はい、設定することで `gif_options。transition_fps`.
+
+**大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**  
+設定を最適化し、システムに十分なリソースがあることを確認します。
+
+**この変換機能の使用例にはどのようなものがありますか?**  
+マーケティング コンテンツの作成、トレーニング マテリアル、製品デモンストレーション。
+
+**Aspose.Slides の詳細情報はどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
 
 ## リソース
 - **ドキュメント:** [Aspose.Slides for Python ドキュメント](https://reference.aspose.com/slides/python-net/)

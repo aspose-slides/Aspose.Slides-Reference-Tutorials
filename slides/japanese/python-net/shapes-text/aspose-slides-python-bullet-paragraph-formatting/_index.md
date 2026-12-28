@@ -177,16 +177,20 @@ Aspose.Slides の箇条書きインデントと段落書式設定を使って、
 
 ## FAQセクション
 
-1. **Python を使用して PowerPoint でテキストをフォーマットする最適な方法は何ですか?**
-   - 段落と箇条書きの書式を正確に制御するには、Aspose.Slides を使用します。
-2. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 走る `pip install aspose.slides` ターミナルまたはコマンドプロンプトで。
-3. **Aspose.Slides で箇条書き記号をカスタマイズできますか?**
-   - はい、 `bullet.char` カスタムシンボルを定義する属性。
-4. **Aspose.Slides を使用する際、パフォーマンスに関して何を考慮する必要がありますか?**
-   - リソースの使用を最適化し、Python のメモリ管理プラクティスに従います。
-5. **Aspose.Slides に関するその他のリソースはどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドについては。
+**Python を使用して PowerPoint でテキストをフォーマットする最適な方法は何ですか?**  
+段落と箇条書きの書式を正確に制御するには、Aspose.Slides を使用します。
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+走る `pip install aspose.slides` ターミナルまたはコマンドプロンプトで。
+
+**Aspose.Slides で箇条書き記号をカスタマイズできますか?**  
+はい、 `bullet.char` カスタムシンボルを定義する属性。
+
+**Aspose.Slides を使用する際、パフォーマンスに関して何を考慮する必要がありますか?**  
+リソースの使用を最適化し、Python のメモリ管理プラクティスに従います。
+
+**Aspose.Slides に関するその他のリソースはどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドについては。
 
 ## リソース
 

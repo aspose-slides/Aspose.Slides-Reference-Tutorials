@@ -137,16 +137,21 @@ presentation.save(output_directory + "smart_art_change_color_style_out.pptx", sl
 次のステップでは、アニメーションの追加やスライドのトランジション操作など、Aspose.Slides が提供する他の機能についても調べてみましょう。次のプロジェクトにこのソリューションを導入して、そのメリットを実際に体験してみてください。
 
 ## FAQセクション
-1. **Aspose.Slides for Python とは何ですか?** 
-   これは、PowerPoint ファイルをプログラムで操作できるようにするライブラリです。
-2. **ライセンスを購入せずに Aspose.Slides を使用できますか?**
-   はい、まずは無料トライアルで機能をご確認ください。
-3. **複数のスライドのカラースタイルを変更するにはどうすればよいですか?**
-   このチュートリアルで示されているように、各スライドをループして変更を適用します。
-4. **SmartArt図形に `COLORED_FILL_ACCENT1` セット？**
-   スクリプトは、変更を試みる前に現在のカラー スタイルを確認します。
-5. **Aspose.Slides の機能に関する詳細情報はどこで入手できますか?**
-   訪問 [公式文書](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+
+**Aspose.Slides for Python とは何ですか?**  
+これは、PowerPoint ファイルをプログラムで操作できるようにするライブラリです。
+
+**ライセンスを購入せずに Aspose.Slides を使用できますか?**  
+はい、まずは無料トライアルで機能をご確認ください。
+
+**複数のスライドのカラースタイルを変更するにはどうすればよいですか?**  
+このチュートリアルで示されているように、各スライドをループして変更を適用します。
+
+**SmartArt図形に `COLORED_FILL_ACCENT1` セット？**  
+スクリプトは、変更を試みる前に現在のカラー スタイルを確認します。
+
+**Aspose.Slides の機能に関する詳細情報はどこで入手できますか?**  
+訪問 [公式文書](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** 詳細は以下をご覧ください [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).

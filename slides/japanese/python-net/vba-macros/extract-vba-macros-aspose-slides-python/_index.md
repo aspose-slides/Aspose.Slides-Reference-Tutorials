@@ -139,20 +139,20 @@ Aspose.Slides for Pythonを使ってPowerPointプレゼンテーションからV
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python とは何ですか?**
-   - PowerPoint プレゼンテーションをプログラムで操作できるようにする強力なライブラリ。
+**Aspose.Slides for Python とは何ですか?**  
+PowerPoint プレゼンテーションをプログラムで操作できるようにする強力なライブラリ。
 
-2. **Aspose.Slides をインストールするにはどうすればよいですか?**
-   - pip を使用します: `pip install aspose。slides`.
+**Aspose.Slides をインストールするにはどうすればよいですか?**  
+pip を使用します: `pip install aspose。slides`.
 
-3. **マクロが有効になっていないプレゼンテーションからマクロを抽出できますか?**
-   - いいえ、 `.pptm` VBA プロジェクトが埋め込まれたファイル。
+**マクロが有効になっていないプレゼンテーションからマクロを抽出できますか?**  
+いいえ、 `.pptm` VBA プロジェクトが埋め込まれたファイル。
 
-4. **Aspose.Slides の主な機能は何ですか?**
-   - マクロの抽出に加えて、スライドの作成と編集、マルチメディア コンテンツの追加などが可能になります。
+**Aspose.Slides の主な機能は何ですか?**  
+マクロの抽出に加えて、スライドの作成と編集、マルチメディア コンテンツの追加などが可能になります。
 
-5. **問題が発生した場合、どこでサポートを受けられますか?**
-   - 訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
+**問題が発生した場合、どこでサポートを受けられますか?**  
+訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides Python ドキュメント](https://reference.aspose.com/slides/python-net/)

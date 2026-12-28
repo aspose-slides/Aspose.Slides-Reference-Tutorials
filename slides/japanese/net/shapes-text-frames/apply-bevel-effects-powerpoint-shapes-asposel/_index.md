@@ -162,16 +162,21 @@ Aspose.Slides for .NET を使用する場合は、次のパフォーマンスの
 - さらに多くのカスタマイズ オプションについては、Aspose.Slides の追加機能を参照してください。
 
 ## FAQセクション
-1. **ベベル効果を任意の形状に適用できますか?**
-   はい、Aspose.Slides でサポートされているほとんどの図形にベベル効果を適用できます。
-2. **Aspose.Slides を使用するためのシステム要件は何ですか?**
-   .NET Framework または Core と、Visual Studio などの互換性のある IDE が必要です。
-3. **Aspose.Slides のライセンスを管理するにはどうすればよいですか?**
-   ライセンスを管理するには [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) または、そのサイトからフルバージョンを購入してください。
-4. **問題が発生した場合、サポートを受けることはできますか?**
-   はい、 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
-5. **Aspose.Slides を他のシステムと統合できますか?**
-   はい、さまざまな .NET アプリケーションやサービスと併用して機能を強化できます。
+
+**ベベル効果を任意の形状に適用できますか?**  
+はい、Aspose.Slides でサポートされているほとんどの図形にベベル効果を適用できます。
+
+**Aspose.Slides を使用するためのシステム要件は何ですか?**  
+.NET Framework または Core と、Visual Studio などの互換性のある IDE が必要です。
+
+**Aspose.Slides のライセンスを管理するにはどうすればよいですか?**  
+ライセンスを管理するには [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) または、そのサイトからフルバージョンを購入してください。
+
+**問題が発生した場合、サポートを受けることはできますか?**  
+はい、 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
+
+**Aspose.Slides を他のシステムと統合できますか?**  
+はい、さまざまな .NET アプリケーションやサービスと併用して機能を強化できます。
 
 ## リソース
 - **ドキュメント:** 詳細なガイドをご覧ください [Aspose スライドのドキュメント](https://reference。aspose.com/slides/net/).

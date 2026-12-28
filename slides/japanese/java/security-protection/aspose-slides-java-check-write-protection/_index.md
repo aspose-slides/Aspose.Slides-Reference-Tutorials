@@ -160,9 +160,12 @@ Aspose.Slides を使用する場合は、次のパフォーマンスのヒント
 Aspose.Slides for Javaを使用してプレゼンテーションの書き込み保護をチェックする方法を学びました。 `IPresentationInfo` そして `IProtectionManager` インターフェースを活用することで、PowerPointプレゼンテーションを効果的に保護できます。スキルをさらに向上させるには、Aspose.Slidesの追加機能を試したり、さまざまな設定を試したりしてみてください。
 
 ## FAQセクション
-1. **Aspose.Slides とは何ですか?**  
-   Aspose.Slides for Java は、PowerPoint プレゼンテーションをプログラムで操作するための広範な機能を提供するライブラリです。
-2. **プロジェクトで Aspose.Slides を設定するにはどうすればよいですか?**  
-   Maven または Gradle の依存関係として追加することも、リリース ページから JAR ファイルを直接ダウンロードすることもできます。
-3. **開くアクションと保存アクションでパスワード保護を個別に確認できますか?**  
-   はい、使います `IPresentationInfo` 公開パスワードと `IProtectionManager` 保存関連の書き込み保護を管理します。
+
+**Aspose.Slides とは何ですか?**  
+Aspose.Slides for Java は、PowerPoint プレゼンテーションをプログラムで操作するための広範な機能を提供するライブラリです。
+
+**プロジェクトで Aspose.Slides を設定するにはどうすればよいですか?**  
+Maven または Gradle の依存関係として追加することも、リリース ページから JAR ファイルを直接ダウンロードすることもできます。
+
+**開くアクションと保存アクションでパスワード保護を個別に確認できますか?**  
+はい、使います `IPresentationInfo` 公開パスワードと `IProtectionManager` 保存関連の書き込み保護を管理します。

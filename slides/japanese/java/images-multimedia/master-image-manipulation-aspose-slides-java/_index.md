@@ -184,20 +184,20 @@ presentation.save(outputDir + "/Adding Picture Frame with Relative Scale_out.ppt
 
 ## FAQセクション
 
-**Q1: Aspose.Slides for Java とは何ですか?**
-- **あ**Java を使用してプログラム的にプレゼンテーションを作成、変更、保存できるライブラリです。
+**Q1: Aspose.Slides for Java とは何ですか?**  
+**あ**Java を使用してプログラム的にプレゼンテーションを作成、変更、保存できるライブラリです。
 
-**Q2: Maven を使用して Aspose.Slides をインストールするにはどうすればよいですか?**
-- **あ**依存関係を `pom.xml` 上記のようにファイルを作成します。
+**Q2: Maven を使用して Aspose.Slides をインストールするにはどうすればよいですか?**  
+**あ**依存関係を `pom.xml` 上記のようにファイルを作成します。
 
-**Q3: Aspose.Slides を他のプログラミング言語で使用できますか?**
-- **あ**はい、Asposeは.NET、C++などのライブラリを提供しています。 [ドキュメント](https://reference.aspose.com/) 詳細については。
+**Q3: Aspose.Slides を他のプログラミング言語で使用できますか?**  
+**あ**はい、Asposeは.NET、C++などのライブラリを提供しています。 [ドキュメント](https://reference.aspose.com/) 詳細については。
 
-**Q4: 大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**
-- **あ**リソースを効果的に管理し、効率的なデータ構造を使用してコードを最適化します。
+**Q4: 大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**  
+**あ**リソースを効果的に管理し、効率的なデータ構造を使用してコードを最適化します。
 
-**Q5: Aspose.Slides の無料版はありますか?**
-- **あ**はい、まずは [無料トライアル](https://releases.aspose.com/slides/java/) 機能をテストします。
+**Q5: Aspose.Slides の無料版はありますか?**  
+**あ**はい、まずは [無料トライアル](https://releases.aspose.com/slides/java/) 機能をテストします。
 
 ## リソース
 

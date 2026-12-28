@@ -192,5 +192,5 @@ Aspose.Slides for .NET を使用して、PowerPoint 内で ActiveX コントロ�
 
 ## FAQセクション
 
-1. **Aspose.Slides for .NET とは何ですか?**
-   Aspose.Slides for .NET は、開発者がプログラムで PowerPoint プレゼンテーションを作成、編集、操作できるようにするライブラリです。
+**Aspose.Slides for .NET とは何ですか?**  
+Aspose.Slides for .NET は、開発者がプログラムで PowerPoint プレゼンテーションを作成、編集、操作できるようにするライブラリです。

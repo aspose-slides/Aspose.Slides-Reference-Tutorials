@@ -125,16 +125,20 @@ Aspose.Slides を他のシステムと統合したり、ライブラリで利用
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python は何に使用されますか?**
-   - これは、PowerPoint プレゼンテーションをプログラムで操作するための強力なライブラリです。
-2. **Aspose.Slides で大規模なプレゼンテーションを処理するにはどうすればよいですか?**
-   - スライドをバッチで処理し、メモリ管理のためにコードを最適化することを検討してください。
-3. **スライドのフォーマットを自動的にカスタマイズできますか?**
-   - はい、デザイン仕様に合わせて塗りつぶしと線の形式をプログラムで調整できます。
-4. **問題が発生した場合、サポートを受けることはできますか?**
-   - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) コミュニティと公式サポートのため。
-5. **Aspose.Slides を Python で使用する他の例はどこで見つかりますか?**
-   - 包括的なドキュメントをご覧ください [Aspose のリファレンスサイト](https://reference。aspose.com/slides/python-net/).
+**Aspose.Slides for Python は何に使用されますか?**  
+これは、PowerPoint プレゼンテーションをプログラムで操作するための強力なライブラリです。
+
+**Aspose.Slides で大規模なプレゼンテーションを処理するにはどうすればよいですか?**  
+スライドをバッチで処理し、メモリ管理のためにコードを最適化することを検討してください。
+
+**スライドのフォーマットを自動的にカスタマイズできますか?**  
+はい、デザイン仕様に合わせて塗りつぶしと線の形式をプログラムで調整できます。
+
+**問題が発生した場合、サポートを受けることはできますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) コミュニティと公式サポートのため。
+
+**Aspose.Slides を Python で使用する他の例はどこで見つかりますか?**  
+包括的なドキュメントをご覧ください [Aspose のリファレンスサイト](https://reference。aspose.com/slides/python-net/).
 
 ## リソース
 - **ドキュメント:** [Aspose Slides for Python ドキュメント](https://reference.aspose.com/slides/python-net/)

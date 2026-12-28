@@ -103,16 +103,21 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 さらに詳しく知りたい場合は、Aspose.Slides が提供する他の機能を試してみたり、プロジェクトで他のデータ処理システムと統合したりすることを検討してみてください。次のプロジェクトで、ぜひこのソリューションをお試しください。
 
 ## FAQセクション
-1. **Aspose.Slides for Python とは何ですか?**
-   - Python アプリケーション内で PowerPoint プレゼンテーションを操作できる強力なライブラリです。
-2. **Aspose.Slides をインストールするにはどうすればよいですか?**
-   - コマンドを使用する `pip install aspose。slides`.
-3. **非表示のスライドなしでスライドを変換できますか?**
-   - はい、設定するだけです `pdf_options。show_hidden_slides = False`.
-4. **この機能は無料で利用できますか?**
-   - 機能が制限された試用版をご利用いただけます。
-5. **変換に失敗した場合はどうすればいいですか?**
-   - ファイル パスを確認し、必要に応じて有効なライセンスがあることを確認してください。
+
+**Aspose.Slides for Python とは何ですか?**  
+Python アプリケーション内で PowerPoint プレゼンテーションを操作できる強力なライブラリです。
+
+**Aspose.Slides をインストールするにはどうすればよいですか?**  
+コマンドを使用する `pip install aspose。slides`.
+
+**非表示のスライドなしでスライドを変換できますか?**  
+はい、設定するだけです `pdf_options。show_hidden_slides = False`.
+
+**この機能は無料で利用できますか?**  
+機能が制限された試用版をご利用いただけます。
+
+**変換に失敗した場合はどうすればいいですか?**  
+ファイル パスを確認し、必要に応じて有効なライセンスがあることを確認してください。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

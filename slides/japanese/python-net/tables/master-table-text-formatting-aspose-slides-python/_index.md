@@ -230,8 +230,8 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_draw_rect_out.pptx", slides.export.SaveFor
 
 ## FAQセクション
 
-1. **Aspose.Slides Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` 環境を素早くセットアップします。
+**Aspose.Slides Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` 環境を素早くセットアップします。
 
-2. **図形内のテキストをフォーマットできますか?**
-   - はい、重要な点を強調するために、さまざまな形でテキストを追加してスタイルを設定できます。
+**図形内のテキストをフォーマットできますか?**  
+はい、重要な点を強調するために、さまざまな形でテキストを追加してスタイルを設定できます。

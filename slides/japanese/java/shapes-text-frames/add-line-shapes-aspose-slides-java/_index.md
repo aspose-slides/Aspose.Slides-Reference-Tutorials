@@ -156,16 +156,21 @@ Aspose.Slides for Java を使って、PowerPoint プレゼンテーションに�
 **次のステップ**自動レポート生成やカスタムプレゼンテーションテンプレートなど、新しいスキルをより大きなプロジェクトに統合してみましょう。ご質問がある場合は、以下のFAQセクションをご覧ください。
 
 ## FAQセクション
-1. **Aspose.Slides for Java とは何ですか?**
-   - これは、開発者が Java でプログラム的に PowerPoint プレゼンテーションを操作できるようにする包括的なライブラリです。
-2. **Aspose.Slides のライセンスの問題をどのように処理すればよいですか?**
-   - 無料トライアルから始めるか、一時ライセンスを申請してください。 [Aspose ウェブサイト](https://purchase。aspose.com/temporary-license/).
-3. **線以外の図形を追加できますか?**
-   - はい、様々な `ShapeType` 長方形、楕円などのさまざまな図形を追加するための定数。
-4. **プレゼンテーションが正しく保存されない場合はどうすればよいですか?**
-   - ディレクトリが存在するか確認するか、ファイル操作に関連する例外を処理するには、 `DirectoryManagement` アプローチ。
-5. **Aspose.Slides for Java を更新するにはどうすればよいですか?**
-   - 最新バージョンをダウンロードするには、 [リリースページ](https://releases.aspose.com/slides/java/) それに応じてプロジェクトの依存関係を更新します。
+
+**Aspose.Slides for Java とは何ですか?**  
+これは、開発者が Java でプログラム的に PowerPoint プレゼンテーションを操作できるようにする包括的なライブラリです。
+
+**Aspose.Slides のライセンスの問題をどのように処理すればよいですか?**  
+無料トライアルから始めるか、一時ライセンスを申請してください。 [Aspose ウェブサイト](https://purchase。aspose.com/temporary-license/).
+
+**線以外の図形を追加できますか?**  
+はい、様々な `ShapeType` 長方形、楕円などのさまざまな図形を追加するための定数。
+
+**プレゼンテーションが正しく保存されない場合はどうすればよいですか?**  
+ディレクトリが存在するか確認するか、ファイル操作に関連する例外を処理するには、 `DirectoryManagement` アプローチ。
+
+**Aspose.Slides for Java を更新するにはどうすればよいですか?**  
+最新バージョンをダウンロードするには、 [リリースページ](https://releases.aspose.com/slides/java/) それに応じてプロジェクトの依存関係を更新します。
 
 ## リソース
 - **ドキュメント**： [Aspose スライド Java リファレンス](https://reference.aspose.com/slides/java/)

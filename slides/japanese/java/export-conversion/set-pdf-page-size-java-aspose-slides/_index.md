@@ -90,12 +90,16 @@ presentation.save(YOUR_DOCUMENT_DIRECTORY + "/SetPDFPageSize_out.pdf", SaveForma
 このチュートリアルでは、Aspose.Slides for Javaを使用してプレゼンテーションからエクスポートしたPDFのページサイズを設定する方法を学習しました。この機能は、プレゼンテーションが様々なコンテキストで特定の書式要件に準拠していることを保証するために非常に役立ちます。Aspose.Slidesの機能についてさらに詳しく知りたい場合は、包括的なチュートリアルをご覧ください。 [ドキュメント](https://reference。aspose.com/slides/java/).
 試してみませんか？Aspose の Web サイトにアクセスして、今すぐ無料トライアルを開始してください。
 ## FAQセクション
-**Q1: Aspose.Slides for Java を使用してプレゼンテーションを PDF 以外の形式でエクスポートできますか?**
+
+**Q1: Aspose.Slides for Java を使用してプレゼンテーションを PDF 以外の形式でエクスポートできますか?**  
 A1: はい、Aspose.Slides は画像、PowerPoint ファイルなど、複数の形式へのエクスポートをサポートしています。
-**Q2: メモリの問題が発生することなく大規模なプレゼンテーションを処理するにはどうすればよいですか?**
+
+**Q2: メモリの問題が発生することなく大規模なプレゼンテーションを処理するにはどうすればよいですか?**  
 A2: JVM設定を調整し、解像度を管理して環境を最適化します。 `PdfOptions`。
-**Q3: 運用環境で Aspose.Slides for Java を使用するためのベスト プラクティスは何ですか?**
+
+**Q3: 運用環境で Aspose.Slides for Java を使用するためのベスト プラクティスは何ですか?**  
 A3: 定期的に最新バージョンに更新し、ライセンスを適切に管理し、パフォーマンス メトリックを監視します。
+
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides をダウンロード](https://releases.aspose.com/slides/java/)

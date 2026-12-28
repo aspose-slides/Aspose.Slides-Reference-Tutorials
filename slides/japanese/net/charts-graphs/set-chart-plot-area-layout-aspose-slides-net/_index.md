@@ -125,16 +125,21 @@ Aspose.Slides for .NET を使用して、PowerPoint のグラフのプロット�
 Aspose.Slides の機能をさらに活用するには、他の種類のチャートを試したり、ソリューションを大規模なプロジェクトに統合したりすることを検討してください。可能性は無限大です！
 
 ## FAQセクション
-1. **Aspose.Slides を商用ライセンスなしで使用できますか?**
-   - はい、無料トライアルで機能をテストすることができます。
-2. **Aspose.Slides はどのような形式をサポートしていますか?**
-   - PowerPoint ファイル以外にも、PDF や SVG などの他の形式もサポートしています。
-3. **Aspose.Slides では .NET Core はサポートされていますか?**
-   - はい、Aspose.Slides は .NET Framework と .NET Core の両方と互換性があります。
-4. **プレゼンテーション内のグラフの種類を調整するにはどうすればよいですか?**
-   - 使用 `ChartType` 新しいグラフを追加するときにさまざまなグラフ スタイルを指定するための列挙体。
-5. **Aspose.Slides の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   - 訪問 [公式文書](https://reference.aspose.com/slides/net/) コミュニティ フォーラムでコード サンプルを探します。
+
+**Aspose.Slides を商用ライセンスなしで使用できますか?**  
+はい、無料トライアルで機能をテストすることができます。
+
+**Aspose.Slides はどのような形式をサポートしていますか?**  
+PowerPoint ファイル以外にも、PDF や SVG などの他の形式もサポートしています。
+
+**Aspose.Slides では .NET Core はサポートされていますか?**  
+はい、Aspose.Slides は .NET Framework と .NET Core の両方と互換性があります。
+
+**プレゼンテーション内のグラフの種類を調整するにはどうすればよいですか?**  
+使用 `ChartType` 新しいグラフを追加するときにさまざまなグラフ スタイルを指定するための列挙体。
+
+**Aspose.Slides の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+訪問 [公式文書](https://reference.aspose.com/slides/net/) コミュニティ フォーラムでコード サンプルを探します。
 
 ## リソース
 - **ドキュメント**詳細なガイドをご覧ください [Aspose ドキュメント](https://reference.aspose.com/slides/net/)

@@ -169,13 +169,18 @@ Aspose.Slides for Python を使用する場合は、パフォーマンスを最�
 Aspose.Slides for Python の機能をさらに詳しく調べるには、ライブラリ内で利用可能なさまざまな図形の種類やアニメーション効果を試してみることを検討してください。
 
 ## FAQセクション
-1. **Aspose.Slides for Python とは何ですか?**  
-   Python でプレゼンテーションを管理および操作するための強力なライブラリ。
-2. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
-   使用 `pip install aspose。slides`.
-3. **Aspose.Slides でフェードズーム以外のアニメーションを使用できますか?**  
-   はい、Aspose.Slides は図形に適用できるさまざまなアニメーション効果をサポートしています。
-4. **プレゼンテーションに Aspose.Slides Python を使用する利点は何ですか?**  
-   プログラムでスライドを作成およびアニメーション化するための豊富な機能を提供します。
-5. **Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**  
-   訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと例については、こちらをご覧ください。
+
+**Aspose.Slides for Python とは何ですか?**  
+Python でプレゼンテーションを管理および操作するための強力なライブラリ。
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose。slides`.
+
+**Aspose.Slides でフェードズーム以外のアニメーションを使用できますか?**  
+はい、Aspose.Slides は図形に適用できるさまざまなアニメーション効果をサポートしています。
+
+**プレゼンテーションに Aspose.Slides Python を使用する利点は何ですか?**  
+プログラムでスライドを作成およびアニメーション化するための豊富な機能を提供します。
+
+**Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと例については、こちらをご覧ください。

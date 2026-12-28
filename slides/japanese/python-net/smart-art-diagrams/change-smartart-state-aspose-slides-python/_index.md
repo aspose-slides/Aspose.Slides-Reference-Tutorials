@@ -144,20 +144,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_change_state_out.pptx")
 
 ## FAQセクション
 
-1. **さまざまな種類の SmartArt レイアウトを追加するにはどうすればよいですか?**
-   - さまざまな `layout_type` 次のような価値観 `ORG_CHART`、 `PROCESS`など、 `add_smart_art` 方法。
+**さまざまな種類の SmartArt レイアウトを追加するにはどうすればよいですか?**  
+さまざまな `layout_type` 次のような価値観 `ORG_CHART`、 `PROCESS`など、 `add_smart_art` 方法。
 
-2. **複数の SmartArt を一度に反転できますか?**
-   - はい、スライド上のすべてのSmartArt図形を反復処理して適用します `is_reversed`。
+**複数の SmartArt を一度に反転できますか?**  
+はい、スライド上のすべてのSmartArt図形を反復処理して適用します `is_reversed`。
 
-3. **プレゼンテーションを保存できない場合はどうなりますか?**
-   - ディレクトリの権限を確認するか、十分なディスク容量があることを確認してください。
+**プレゼンテーションを保存できない場合はどうなりますか?**  
+ディレクトリの権限を確認するか、十分なディスク容量があることを確認してください。
 
-4. **pip なしで Aspose.Slides をインストールするにはどうすればよいですか?**
-   - パッケージをダウンロードするには [Aspose のリリースページ](https://releases.aspose.com/slides/python-net/) 手動のインストール手順に従ってください。
+**pip なしで Aspose.Slides をインストールするにはどうすればよいですか?**  
+パッケージをダウンロードするには [Aspose のリリースページ](https://releases.aspose.com/slides/python-net/) 手動のインストール手順に従ってください。
 
-5. **Aspose.Slides for Python の代替品はありますか?**
-   - 図書館のような `python-pptx` 同様の機能を提供しますが、Aspose.Slides の一部の高度な機能が欠けている可能性があります。
+**Aspose.Slides for Python の代替品はありますか?**  
+図書館のような `python-pptx` 同様の機能を提供しますが、Aspose.Slides の一部の高度な機能が欠けている可能性があります。
 
 ## リソース
 

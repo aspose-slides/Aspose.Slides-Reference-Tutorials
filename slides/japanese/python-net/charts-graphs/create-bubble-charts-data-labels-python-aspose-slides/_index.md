@@ -118,13 +118,18 @@ Aspose.Slides for Python を使用して、データラベル付きのバブル�
 - さらにカスタマイズオプションを詳しく見る [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
 試してみませんか？このソリューションをプロジェクトに実装して、データの視覚化機能を強化しましょう。
 ## FAQセクション
-**Q1: Aspose.Slides for Python とは何ですか?**
-A: 開発者が PowerPoint プレゼンテーションをプログラムで操作できるようにするライブラリです。
-**Q2: Aspose.Slides を他のプログラミング言語で使用できますか?**
-A: はい、.NET、Javaなどをサポートしています。 [ここ](https://reference。aspose.com/slides/).
-**Q3: 全機能にアクセスするための一時ライセンスを取得するにはどうすればよいですか?**
-A: 下記の方法でお申し込みください [購入ページ](https://purchase。aspose.com/temporary-license/).
-**Q4: Aspose.Slides ではどのような種類のグラフを作成できますか?**
-A: バブルチャート、棒グラフ、折れ線グラフなど、さまざまなチャートをサポートしています。
-**Q5: グラフ内の既存のデータ ラベルを更新するにはどうすればよいですか?**
-A: 変更する `value_from_cell` 上記に示すように、新しいセル値を指すプロパティです。
+
+**Q1: Aspose.Slides for Python とは何ですか?**  
+A1: 開発者が PowerPoint プレゼンテーションをプログラムで操作できるようにするライブラリです。
+
+**Q2: Aspose.Slides を他のプログラミング言語で使用できますか?**  
+A2: はい、.NET、Javaなどをサポートしています。 [ここ](https://reference。aspose.com/slides/).
+
+**Q3: 全機能にアクセスするための一時ライセンスを取得するにはどうすればよいですか?**  
+A3: 下記の方法でお申し込みください [購入ページ](https://purchase。aspose.com/temporary-license/).
+
+**Q4: Aspose.Slides ではどのような種類のグラフを作成できますか?**  
+A4: バブルチャート、棒グラフ、折れ線グラフなど、さまざまなチャートをサポートしています。
+
+**Q5: グラフ内の既存のデータ ラベルを更新するにはどうすればよいですか?**  
+A5: 変更する `value_from_cell` 上記に示すように、新しいセル値を指すプロパティです。

@@ -122,16 +122,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 
 ## FAQセクション
 
-1. **PowerPoint を読み取り専用に設定する目的は何ですか?**
-   - ドキュメントを編集しないことを示唆し、不正な変更に対する保護層を提供します。
-2. **拡張使用のために Aspose.Slides ライセンスを購入するにはどうすればよいですか?**
-   - 訪問 [Aspose 購入](https://purchase.aspose.com/buy) ライセンス オプションについて。
-3. **この機能は大規模なプレゼンテーションでも機能しますか?**
-   - はい。ただし、チュートリアルで説明されているように、パフォーマンスの最適化を検討してください。
-4. **読み取り専用ステータスを厳密に強制する方法はありますか?**
-   - Aspose.Slides の保護マネージャー機能を使用して、厳密な保護設定を設定できます。
-5. **Aspose.Slides for Python に関する詳細なリソースはどこで入手できますか?**
-   - ドキュメントを参照 [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
+**PowerPoint を読み取り専用に設定する目的は何ですか?**  
+ドキュメントを編集しないことを示唆し、不正な変更に対する保護層を提供します。
+
+**拡張使用のために Aspose.Slides ライセンスを購入するにはどうすればよいですか?**  
+訪問 [Aspose 購入](https://purchase.aspose.com/buy) ライセンス オプションについて。
+
+**この機能は大規模なプレゼンテーションでも機能しますか?**  
+はい。ただし、チュートリアルで説明されているように、パフォーマンスの最適化を検討してください。
+
+**読み取り専用ステータスを厳密に強制する方法はありますか?**  
+Aspose.Slides の保護マネージャー機能を使用して、厳密な保護設定を設定できます。
+
+**Aspose.Slides for Python に関する詳細なリソースはどこで入手できますか?**  
+ドキュメントを参照 [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
 
 ## リソース
 - **ドキュメント:** [Aspose Slides Python ドキュメント](https://reference.aspose.com/slides/python-net/)

@@ -125,20 +125,20 @@ Aspose.Slides for Python を使って、PowerPoint で SmartArt を操作する�
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` 環境に追加します。
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` 環境に追加します。
 
-2. **他の要素に影響を与えずに SmartArt ノードを編集できますか?**
-   - はい、SmartArt オブジェクトとその子ノードを具体的にターゲットにすることで可能です。
+**他の要素に影響を与えずに SmartArt ノードを編集できますか?**  
+はい、SmartArt オブジェクトとその子ノードを具体的にターゲットにすることで可能です。
 
-3. **ノード アクセス中にエラーが発生した場合はどうなりますか?**
-   - 図形が SmartArt オブジェクトであることを確認します。
+**ノード アクセス中にエラーが発生した場合はどうなりますか?**  
+図形が SmartArt オブジェクトであることを確認します。
 
-4. **この方法を使用してプレゼンテーションの更新を自動化することは可能ですか?**
-   - もちろんです！SmartArt 構造内でデータに基づく更新を自動化して効率化を図ります。
+**この方法を使用してプレゼンテーションの更新を自動化することは可能ですか?**  
+もちろんです！SmartArt 構造内でデータに基づく更新を自動化して効率化を図ります。
 
-5. **追加のリソースやサポートはどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) そして [サポートフォーラム](https://forum.aspose.com/c/slides/11) 詳細についてはこちらをご覧ください。
+**追加のリソースやサポートはどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) そして [サポートフォーラム](https://forum.aspose.com/c/slides/11) 詳細についてはこちらをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides リファレンス](https://reference.aspose.com/slides/python-net/)

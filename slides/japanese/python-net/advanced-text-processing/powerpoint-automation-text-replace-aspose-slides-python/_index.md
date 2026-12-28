@@ -142,20 +142,20 @@ Aspose.Slides for Pythonを使って、PowerPointのテキスト置換とスタ�
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` 環境に追加します。
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` 環境に追加します。
 
-2. **無料試用ライセンスを商用目的で使用できますか?**
-   - 無料トライアルはテスト用です。商用利用にはライセンスを購入する必要があります。
+**無料試用ライセンスを商用目的で使用できますか?**  
+無料トライアルはテスト用です。商用利用にはライセンスを購入する必要があります。
 
-3. **テキストが正しく置き換えられない場合はどうなりますか?**
-   - 大文字と小文字の区別やスペースを含め、検索文字列が完全に一致することを確認します。
+**テキストが正しく置き換えられない場合はどうなりますか?**  
+大文字と小文字の区別やスペースを含め、検索文字列が完全に一致することを確認します。
 
-4. **フォントスタイルをさらに変更するにはどうすればいいでしょうか?**
-   - その他の属性を見る `PortionFormat` のように `font_bold`、 `underline_style`。
+**フォントスタイルをさらに変更するにはどうすればいいでしょうか?**  
+その他の属性を見る `PortionFormat` のように `font_bold`、 `underline_style`。
 
-5. **Aspose.Slides の包括的なドキュメントはどこにありますか?**
-   - 訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Slides の包括的なドキュメントはどこにありますか?**  
+訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 

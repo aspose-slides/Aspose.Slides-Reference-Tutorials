@@ -100,20 +100,20 @@ Aspose.Slides for Python を使用して、カスタムスケール係数でサ�
 
 ## FAQセクション
 
-1. **Aspose.Slides Python とは何ですか?**
-   - これは、PowerPoint プレゼンテーションを Python で操作し、スライドの作成、編集、変換を可能にするライブラリです。
+**Aspose.Slides Python とは何ですか?**  
+これは、PowerPoint プレゼンテーションを Python で操作し、スライドの作成、編集、変換を可能にするライブラリです。
 
-2. **Aspose.Slides Python をインストールするにはどうすればよいですか?**
-   - pip を使用します: `pip install aspose。slides`.
+**Aspose.Slides Python をインストールするにはどうすればよいですか?**  
+pip を使用します: `pip install aspose。slides`.
 
-3. **この方法は他のファイル形式でも使用できますか?**
-   - Aspose.Slides は PPTX ファイル向けにカスタマイズされていますが、さまざまな形式をサポートしています。詳細についてはドキュメントを参照してください。
+**この方法は他のファイル形式でも使用できますか?**  
+Aspose.Slides は PPTX ファイル向けにカスタマイズされていますが、さまざまな形式をサポートしています。詳細についてはドキュメントを参照してください。
 
-4. **サムネイルを生成するときによくある問題は何ですか?**
-   - よくある問題としては、ファイル パスが正しくないことや、アクセス許可エラーなどがあります。
+**サムネイルを生成するときによくある問題は何ですか?**  
+よくある問題としては、ファイル パスが正しくないことや、アクセス許可エラーなどがあります。
 
-5. **Aspose.Slides Python に関するその他のチュートリアルはどこで見つかりますか?**
-   - 訪問 [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと例については、こちらをご覧ください。
+**Aspose.Slides Python に関するその他のチュートリアルはどこで見つかりますか?**  
+訪問 [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 

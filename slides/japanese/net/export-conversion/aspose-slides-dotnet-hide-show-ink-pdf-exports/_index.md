@@ -166,16 +166,21 @@ Aspose.Slides for .NET を使って PDF エクスポート時のインク注釈�
 これらのソリューションをプロジェクトに導入する準備はできていますか？ぜひお試しいただき、ドキュメント管理プロセスがどのように変化するかをご確認ください。
 
 ## FAQセクション
-1. **Aspose.Slides for .NET を使用して PDF にエクスポートするときにインク注釈を非表示にするにはどうすればよいですか?**
-   - セット `HideInk` 真実に `PdfOptions`。
-2. **Aspose.Slides でインク オブジェクトのラスター操作設定を構成できますか?**
-   - はい、 `InterpretMaskOpAsOpacity` 内部の財産 `InkOptions`。
-3. **Aspose.Slides を使用してプレゼンテーションをエクスポートするときによく発生する問題は何ですか?**
-   - よくある問題としては、ファイル パスが正しくないことや、リソースの使用が最適化されていないことなどが挙げられます。
-4. **Aspose.Slides for .NET を使用する際にメモリを効果的に管理するにはどうすればよいですか?**
-   - 活用する `using` 物体の適切な廃棄を保証するための声明。
-5. **Aspose.Slides のライセンスに関する詳細情報はどこで入手できますか?**
-   - 訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 詳細なライセンス オプションについては、こちらをご覧ください。
+
+**Aspose.Slides for .NET を使用して PDF にエクスポートするときにインク注釈を非表示にするにはどうすればよいですか?**  
+セット `HideInk` 真実に `PdfOptions`。
+
+**Aspose.Slides でインク オブジェクトのラスター操作設定を構成できますか?**  
+はい、 `InterpretMaskOpAsOpacity` 内部の財産 `InkOptions`。
+
+**Aspose.Slides を使用してプレゼンテーションをエクスポートするときによく発生する問題は何ですか?**  
+よくある問題としては、ファイル パスが正しくないことや、リソースの使用が最適化されていないことなどが挙げられます。
+
+**Aspose.Slides for .NET を使用する際にメモリを効果的に管理するにはどうすればよいですか?**  
+活用する `using` 物体の適切な廃棄を保証するための声明。
+
+**Aspose.Slides のライセンスに関する詳細情報はどこで入手できますか?**  
+訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 詳細なライセンス オプションについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**https://reference.aspose.com/slides/net/

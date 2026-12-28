@@ -134,16 +134,20 @@ Aspose.Slides for Python を使用する場合:
 
 ## FAQセクション
 
-1. **Aspose.Slides をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` 素早くインストールできます。
-2. **ライセンスを購入せずにこのツールを使用できますか?**
-   - はい、無料トライアルで機能を試すことができます。
-3. **Aspose.Slides はどのような形式をサポートしていますか?**
-   - PPT や PPTX を含むさまざまなプレゼンテーション ファイル形式をサポートしています。
-4. **特定のスライドのフッター テキストのみを更新するにはどうすればよいですか?**
-   - 変更する `set_all_footers_text` 特定のスライドをターゲットとするメソッド ロジック。
-5. **Aspose.Slides のより詳細なドキュメントはどこで入手できますか?**
-   - 訪問 [Asposeのドキュメントページ](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Slides をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` 素早くインストールできます。
+
+**ライセンスを購入せずにこのツールを使用できますか?**  
+はい、無料トライアルで機能を試すことができます。
+
+**Aspose.Slides はどのような形式をサポートしていますか?**  
+PPT や PPTX を含むさまざまなプレゼンテーション ファイル形式をサポートしています。
+
+**特定のスライドのフッター テキストのみを更新するにはどうすればよいですか?**  
+変更する `set_all_footers_text` 特定のスライドをターゲットとするメソッド ロジック。
+
+**Aspose.Slides のより詳細なドキュメントはどこで入手できますか?**  
+訪問 [Asposeのドキュメントページ](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** [Aspose Slides Python ドキュメント](https://reference.aspose.com/slides/python-net/)

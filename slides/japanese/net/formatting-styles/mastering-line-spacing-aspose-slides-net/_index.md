@@ -119,16 +119,22 @@ Aspose.Slides のパフォーマンスを最適化するには:
 ### 次のステップ
 テキストの書式設定、スライドのトランジション、マルチメディアの埋め込みなど、Aspose.Slides の追加機能を活用して、プレゼンテーションをさらに充実させましょう。プロジェクトでソリューションを試して、Aspose.Slides .NET の機能をフルに活用しましょう。
 ## FAQセクション
-**Q1: すべてのスライドの行間隔を一度に調整できますか?**
+
+**Q1: すべてのスライドの行間隔を一度に調整できますか?**  
 はい、各スライドを反復処理し、上記に示したのと同様の書式を適用します。
-**Q2: 保存後にテキストが表示されない場合はどうすればよいですか?**
+
+**Q2: 保存後にテキストが表示されない場合はどうすればよいですか?**  
 図形が正しく参照され、テキストが含まれていることを確認してください。コード内のパス変数も確認してください。
-**Q3: 間隔要件が異なる複数の段落をどのように処理すればよいですか?**
+
+**Q3: 間隔要件が異なる複数の段落をどのように処理すればよいですか?**  
 各段落を反復処理する `TextFrame` 特定の書式設定ルールを個別に適用します。
-**Q4: Aspose.Slides for .NET はすべてのバージョンの PowerPoint と互換性がありますか?**
+
+**Q4: Aspose.Slides for .NET はすべてのバージョンの PowerPoint と互換性がありますか?**  
 Aspose.Slidesは、PPTやPPTXを含むさまざまなPowerPoint形式をサポートしています。 [ドキュメント](https://reference.aspose.com/slides/net/) 互換性の詳細については、こちらをご覧ください。
-**Q5: Aspose.Slides .NET に関するその他のリソースはどこで入手できますか?**
+
+**Q5: Aspose.Slides .NET に関するその他のリソースはどこで入手できますか?**  
 公式サイトをご覧ください [Aspose ドキュメント](https://reference.aspose.com/slides/net/) そして [サポートフォーラム](https://forum.aspose.com/c/slides/11) 追加のガイド、例、コミュニティ サポートについては、こちらをご覧ください。
+
 ## リソース
 - **ドキュメント**詳細なAPIドキュメントについては、 [Aspose.Slides .NET リファレンス](https://reference。aspose.com/slides/net/).
 - **ダウンロード**Aspose.Slides for .NETの最新バージョンをNuGetから入手するか、 [Aspose リリース](https://releases。aspose.com/slides/net/).

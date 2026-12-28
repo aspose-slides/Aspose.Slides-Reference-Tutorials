@@ -199,5 +199,6 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 次のプレゼンテーション プロジェクトでこれらのソリューションを実装し、動的なデータ視覚化の威力を体験してください。
 
 ## FAQセクション
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` 環境に追加します。
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` 環境に追加します。

@@ -107,16 +107,22 @@ Aspose.Slides を統合することで、さまざまなドメインにわたっ
 ### 次のステップ
 グラフ スタイルをカスタマイズしたり、グラフ タイプを追加したり、Aspose.Cells などの他の Aspose コンポーネントを統合してデータ操作機能を強化したりすることで、さらに詳しく調べることができます。
 ## FAQセクション
-1. **Aspose.Slides とは何ですか?**  
-   .NET でプログラムによって PowerPoint プレゼンテーションを操作するための強力なライブラリ。
-2. **ライセンスなしで Aspose.Slides を使用できますか?**  
-   はい、ただし制限があります。無料トライアルを取得するか、フル機能のライセンスを購入することをご検討ください。
-3. **チャートデータを動的に更新するにはどうすればよいですか?**  
-   外部ワークブックを利用し、そのURLを `SetExternalWorkbook` 方法。
-4. **Aspose.Slides は複数のプラットフォームで使用できますか?**  
-   はい、Windows、macOS、Linux で .NET Framework と .NET Core/.NET 5+ をサポートしています。
-5. **他にどのような種類のグラフがサポートされていますか?**  
-   Aspose.Slides では、円グラフに加えて、棒グラフや折れ線グラフなども作成できます。
+
+**Aspose.Slides とは何ですか?**  
+.NET でプログラムによって PowerPoint プレゼンテーションを操作するための強力なライブラリ。
+
+**ライセンスなしで Aspose.Slides を使用できますか?**  
+はい、ただし制限があります。無料トライアルを取得するか、フル機能のライセンスを購入することをご検討ください。
+
+**チャートデータを動的に更新するにはどうすればよいですか?**  
+外部ワークブックを利用し、そのURLを `SetExternalWorkbook` 方法。
+
+**Aspose.Slides は複数のプラットフォームで使用できますか?**  
+はい、Windows、macOS、Linux で .NET Framework と .NET Core/.NET 5+ をサポートしています。
+
+**他にどのような種類のグラフがサポートされていますか?**  
+Aspose.Slides では、円グラフに加えて、棒グラフや折れ線グラフなども作成できます。
+
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/net/)
 - [最新バージョンをダウンロード](https://releases.aspose.com/slides/net/)

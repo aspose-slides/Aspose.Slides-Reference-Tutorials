@@ -115,16 +115,21 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 次のステップでは、Aspose.Slidesの他の機能を試したり、Pythonのデータ視覚化機能をさらに深く掘り下げたりしてみましょう。次のプロジェクトでこれらのテクニックをぜひ実践してみてください。
 
 ## FAQセクション
-1. **Aspose.Slides for Python とは何ですか?**
-   - これは、Python を使用してプログラムで PowerPoint プレゼンテーションを操作できるライブラリです。
-2. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - pip を使用します: `pip install aspose。slides`.
-3. **これを複数のチャートタイプで使用できますか?**
-   - はい、カスタマイズ手法は Aspose.Slides で使用できるさまざまなグラフ タイプに適用されます。
-4. **凡例のカスタマイズが正しく表示されない場合はどうすればよいですか?**
-   - 分数の計算を再確認し、パラメータがチャートの寸法を超えていないことを確認してください。
-5. **Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+
+**Aspose.Slides for Python とは何ですか?**  
+これは、Python を使用してプログラムで PowerPoint プレゼンテーションを操作できるライブラリです。
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+pip を使用します: `pip install aspose。slides`.
+
+**これを複数のチャートタイプで使用できますか?**  
+はい、カスタマイズ手法は Aspose.Slides で使用できるさまざまなグラフ タイプに適用されます。
+
+**凡例のカスタマイズが正しく表示されない場合はどうすればよいですか?**  
+分数の計算を再確認し、パラメータがチャートの寸法を超えていないことを確認してください。
+
+**Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides Python リファレンス](https://reference.aspose.com/slides/python-net/)

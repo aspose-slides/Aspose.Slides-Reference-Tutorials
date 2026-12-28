@@ -127,20 +127,20 @@ Aspose.Slides for Python を使い始めるには:
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` ターミナルで。
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` ターミナルで。
 
-2. **無料試用版を商用目的で使用できますか?**
-   - 無料トライアルは評価には適していますが、実稼働環境ではライセンスが必要です。
+**無料試用版を商用目的で使用できますか?**  
+無料トライアルは評価には適していますが、実稼働環境ではライセンスが必要です。
 
-3. **どのような種類のグラフがサポートされていますか?**
-   - Aspose.Slides は、集合縦棒グラフ、棒グラフ、折れ線グラフ、円グラフなど、さまざまな種類のグラフをサポートしています。
+**どのような種類のグラフがサポートされていますか?**  
+Aspose.Slides は、集合縦棒グラフ、棒グラフ、折れ線グラフ、円グラフなど、さまざまな種類のグラフをサポートしています。
 
-4. **グラフの外観をカスタマイズするにはどうすればよいですか?**
-   - 次のようなプロパティを使用します `chart.chart_title.text_frame.text` タイトルを変更したり `chart.series[i].format.fill.fore_color` 色については。
+**グラフの外観をカスタマイズするにはどうすればよいですか?**  
+次のようなプロパティを使用します `chart.chart_title.text_frame.text` タイトルを変更したり `chart.series[i].format.fill.fore_color` 色については。
 
-5. **さらに詳しいドキュメントはどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+**さらに詳しいドキュメントはどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 

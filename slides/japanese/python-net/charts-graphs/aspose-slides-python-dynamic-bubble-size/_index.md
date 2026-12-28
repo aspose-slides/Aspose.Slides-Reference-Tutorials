@@ -142,16 +142,20 @@ Aspose.Slides for Python を使用して、グラフ内の動的なバブルサ�
 
 ## FAQセクション
 
-1. **Aspose.Slides とは何ですか?**
-   Python でプログラム的に PowerPoint プレゼンテーションを管理するための強力なライブラリ。
-2. **バブルのサイズを調整して、幅ではなく高さを表すにはどうすればよいでしょうか?**
-   変化 `BubbleSizeRepresentationType.WIDTH` に `BubbleSizeRepresentationType。HEIGHT`.
-3. **Aspose.Slides を他の言語で使用できますか?**
-   はい、.NET や Java を含む複数のプログラミング環境をサポートしています。
-4. **Aspose.Slides を使用する主な利点は何ですか?**
-   プレゼンテーションの作成、変更、エクスポートをシームレスに自動化できます。
-5. **Aspose.Slides for Python を使用するには費用がかかりますか?**
-   無料トライアルは利用可能ですが、商用利用にはライセンスの購入が必要です。
+**Aspose.Slides とは何ですか?**  
+Python でプログラム的に PowerPoint プレゼンテーションを管理するための強力なライブラリ。
+
+**バブルのサイズを調整して、幅ではなく高さを表すにはどうすればよいでしょうか?**  
+変化 `BubbleSizeRepresentationType.WIDTH` に `BubbleSizeRepresentationType。HEIGHT`.
+
+**Aspose.Slides を他の言語で使用できますか?**  
+はい、.NET や Java を含む複数のプログラミング環境をサポートしています。
+
+**Aspose.Slides を使用する主な利点は何ですか?**  
+プレゼンテーションの作成、変更、エクスポートをシームレスに自動化できます。
+
+**Aspose.Slides for Python を使用するには費用がかかりますか?**  
+無料トライアルは利用可能ですが、商用利用にはライセンスの購入が必要です。
 
 ## リソース
 

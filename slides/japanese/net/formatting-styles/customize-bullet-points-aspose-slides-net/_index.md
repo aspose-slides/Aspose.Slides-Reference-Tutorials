@@ -184,20 +184,20 @@ Aspose.Slides for .NET を使用して、箇条書きの有効なデータを取
 
 ## FAQセクション
 
-1. **Aspose.Slides for .NET とは何ですか?**
-   - PowerPoint プレゼンテーションをプログラムで操作するための強力なライブラリ。
+**Aspose.Slides for .NET とは何ですか?**  
+PowerPoint プレゼンテーションをプログラムで操作するための強力なライブラリ。
 
-2. **Aspose.Slides のライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 一時的な試用ライセンスを購入または取得します。
+**Aspose.Slides のライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 一時的な試用ライセンスを購入または取得します。
 
-3. **プレゼンテーション中に箇条書きのスタイルをリアルタイムで変更できますか?**
-   - 動的な変更には特別な設定が必要ですが、この機能を使用すると、さまざまなスタイルのスライドを事前に準備できます。
+**プレゼンテーション中に箇条書きのスタイルをリアルタイムで変更できますか?**  
+動的な変更には特別な設定が必要ですが、この機能を使用すると、さまざまなスタイルのスライドを事前に準備できます。
 
-4. **Aspose.Slides はどのようなファイル形式をサポートしていますか?**
-   - PPTX、PDFなど様々なフォーマットをサポートしています。 [Aspose ドキュメント](https://reference.aspose.com/slides/net/) 詳細については。
+**Aspose.Slides はどのようなファイル形式をサポートしていますか?**  
+PPTX、PDFなど様々なフォーマットをサポートしています。 [Aspose ドキュメント](https://reference.aspose.com/slides/net/) 詳細については。
 
-5. **問題が発生した場合、どこでサポートを受けられますか?**
-   - 訪問 [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11) 他の開発者や Aspose スタッフからのサポート。
+**問題が発生した場合、どこでサポートを受けられますか?**  
+訪問 [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11) 他の開発者や Aspose スタッフからのサポート。
 
 ## リソース
 - **ドキュメント:** [Aspose.Slides .NET リファレンス](https://reference.aspose.com/slides/net/)

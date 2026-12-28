@@ -196,20 +196,20 @@ Aspose.Slides for Pythonを使って、マップチャートを使ったPowerPoi
 
 ## FAQセクション
 
-1. **Aspose.Slides をインストールするにはどうすればよいですか?**
-   - pip を使用します: `pip install aspose。slides`.
+**Aspose.Slides をインストールするにはどうすればよいですか?**  
+pip を使用します: `pip install aspose。slides`.
 
-2. **Aspose.Slides で他の種類のグラフをカスタマイズできますか?**
-   - はい、Aspose.Slides はさまざまな種類のグラフをサポートしています。
+**Aspose.Slides で他の種類のグラフをカスタマイズできますか?**  
+はい、Aspose.Slides はさまざまな種類のグラフをサポートしています。
 
-3. **実稼働環境で Aspose.Slides を使用するためのベスト プラクティスは何ですか?**
-   - 常にリソースを効率的に管理し、最新バージョンに更新します。
+**実稼働環境で Aspose.Slides を使用するためのベスト プラクティスは何ですか?**  
+常にリソースを効率的に管理し、最新バージョンに更新します。
 
-4. **Aspose.Slides で問題が発生した場合、どうすればサポートを受けることができますか?**
-   - Aspose フォーラムにアクセスするか、サポート チームに直接お問い合わせください。
+**Aspose.Slides で問題が発生した場合、どうすればサポートを受けることができますか?**  
+Aspose フォーラムにアクセスするか、サポート チームに直接お問い合わせください。
 
-5. **Python スクリプトを使用して PowerPoint プレゼンテーションの生成を自動化する方法はありますか?**
-   - はい、Aspose.Slides は自動化とワークフローへの統合を目的として設計されています。
+**Python スクリプトを使用して PowerPoint プレゼンテーションの生成を自動化する方法はありますか?**  
+はい、Aspose.Slides は自動化とワークフローへの統合を目的として設計されています。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

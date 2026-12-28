@@ -132,20 +132,20 @@ Aspose.Slides で利用できるさまざまな種類のグラフを試したり
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python とは何ですか?**
-   - Python を使用して PowerPoint ファイルを操作できるようにするライブラリ。
+**Aspose.Slides for Python とは何ですか?**  
+Python を使用して PowerPoint ファイルを操作できるようにするライブラリ。
 
-2. **Aspose.Slides をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` 環境に追加します。
+**Aspose.Slides をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` 環境に追加します。
 
-3. **ライセンスを購入せずに Aspose.Slides を使用できますか?**
-   - はい、無料トライアルまたは一時ライセンスのオプションによる制限はあります。
+**ライセンスを購入せずに Aspose.Slides を使用できますか?**  
+はい、無料トライアルまたは一時ライセンスのオプションによる制限はあります。
 
-4. **Aspose.Slides を使用してどのような種類のグラフを作成できますか?**
-   - 集合縦棒グラフ、棒グラフ、折れ線グラフ、円グラフなど、さまざまな種類のグラフ。
+**Aspose.Slides を使用してどのような種類のグラフを作成できますか?**  
+集合縦棒グラフ、棒グラフ、折れ線グラフ、円グラフなど、さまざまな種類のグラフ。
 
-5. **PowerPoint プレゼンテーションへの変更を保存するにはどうすればよいですか?**
-   - 使用 `pres.save()` 希望するファイル パスと形式を指定したメソッド。
+**PowerPoint プレゼンテーションへの変更を保存するにはどうすればよいですか?**  
+使用 `pres.save()` 希望するファイル パスと形式を指定したメソッド。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides Python ドキュメント](https://reference.aspose.com/slides/python-net/)

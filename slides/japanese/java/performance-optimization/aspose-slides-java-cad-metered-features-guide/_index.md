@@ -176,20 +176,20 @@ Aspose.Slides Java の CAD Metered 機能を実装することで、アプリケ
 
 ## FAQセクション
 
-1. **Aspose.Slides Java とは何ですか?**
-   - Java アプリケーションでプレゼンテーションを管理および変換するための強力なライブラリ。
+**Aspose.Slides Java とは何ですか?**  
+Java アプリケーションでプレゼンテーションを管理および変換するための強力なライブラリ。
 
-2. **Aspose.Slides の無料トライアルを設定するにはどうすればよいですか?**
-   - 訪問 [無料トライアルページ](https://releases.aspose.com/slides/java/) 購入前にダウンロードして試すことができます。
+**Aspose.Slides の無料トライアルを設定するにはどうすればよいですか?**  
+訪問 [無料トライアルページ](https://releases.aspose.com/slides/java/) 購入前にダウンロードして試すことができます。
 
-3. **テスト目的でライセンスなしで Aspose.Slides を使用できますか?**
-   - はい、そのサイトで入手できる無料の一時ライセンスから始めることができます。
+**テスト目的でライセンスなしで Aspose.Slides を使用できますか?**  
+はい、そのサイトで入手できる無料の一時ライセンスから始めることができます。
 
-4. **CAD Metered 機能を使用する利点は何ですか?**
-   - API の使用状況を効果的に追跡および管理し、予期しないデータ消費コストを防ぐことができます。
+**CAD Metered 機能を使用する利点は何ですか?**  
+API の使用状況を効果的に追跡および管理し、予期しないデータ消費コストを防ぐことができます。
 
-5. **Aspose.Slides Java ドキュメントの詳細情報はどこで入手できますか?**
-   - 包括的なドキュメントは以下から入手できます。 [Aspose.Slides for Java](https://reference。aspose.com/slides/java/).
+**Aspose.Slides Java ドキュメントの詳細情報はどこで入手できますか?**  
+包括的なドキュメントは以下から入手できます。 [Aspose.Slides for Java](https://reference。aspose.com/slides/java/).
 
 ## リソース
 

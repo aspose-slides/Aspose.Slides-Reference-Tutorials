@@ -140,16 +140,21 @@ Aspose.Slides for Python を使用して、集合縦棒グラフを作成およ�
 スキルを実践する準備はできましたか？次のプロジェクトでこれらのテクニックを実践してみましょう！
 
 ## FAQセクション
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` ターミナルで。
-2. **グラフの色や形をさらにカスタマイズできますか?**
-   - はい、追加の物件を探索してください [APIドキュメント](https://reference。aspose.com/slides/python-net/).
-3. **データ ラベルの位置を設定するときによくある問題は何ですか?**
-   - ラベルが重ならないように調整する `position` わかりやすくするための設定。
-4. **大規模なデータセットを効率的に処理するにはどうすればよいですか?**
-   - データ フィルタリングとチャンク処理を使用して、リソースを効率的に管理します。
-5. **実験できる他のグラフの種類はどこで見つかりますか?**
-   - 参照 [Aspose チャートガイド](https://reference。aspose.com/slides/python-net/).
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` ターミナルで。
+
+**グラフの色や形をさらにカスタマイズできますか?**  
+はい、追加の物件を探索してください [APIドキュメント](https://reference。aspose.com/slides/python-net/).
+
+**データ ラベルの位置を設定するときによくある問題は何ですか?**  
+ラベルが重ならないように調整する `position` わかりやすくするための設定。
+
+**大規模なデータセットを効率的に処理するにはどうすればよいですか?**  
+データ フィルタリングとチャンク処理を使用して、リソースを効率的に管理します。
+
+**実験できる他のグラフの種類はどこで見つかりますか?**  
+参照 [Aspose チャートガイド](https://reference。aspose.com/slides/python-net/).
 
 ## リソース
 - **ドキュメント**包括的なガイドとAPIリファレンスは以下から入手できます。 [Aspose スライドのドキュメント](https://reference。aspose.com/slides/python-net/).

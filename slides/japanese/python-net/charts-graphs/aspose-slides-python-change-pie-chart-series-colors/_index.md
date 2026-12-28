@@ -157,20 +157,20 @@ Aspose.Slides for Python を使用して、円グラフ内の特定のデータ�
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?** 
-   使用 `pip install aspose.slides` プロジェクトに簡単に追加できます。
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` プロジェクトに簡単に追加できます。
 
-2. **複数のデータポイントの色を変更できますか?**
-   はい、データ ポイントを反復処理し、同様のカスタマイズ方法を適用します。
+**複数のデータポイントの色を変更できますか?**  
+はい、データ ポイントを反復処理し、同様のカスタマイズ方法を適用します。
 
-3. **Aspose.Slides でカスタマイズできるグラフの種類は何ですか?**
-   円グラフのほか、棒グラフ、折れ線グラフなどもカスタマイズ可能です。
+**Aspose.Slides でカスタマイズできるグラフの種類は何ですか?**  
+円グラフのほか、棒グラフ、折れ線グラフなどもカスタマイズ可能です。
 
-4. **Aspose.Slides の一時ライセンスを取得するにはどうすればよいですか?**
-   リクエストしてください [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
+**Aspose.Slides の一時ライセンスを取得するにはどうすればよいですか?**  
+リクエストしてください [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 
-5. **問題が発生した場合、どこでサポートを受けられますか?**
-   訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
+**問題が発生した場合、どこでサポートを受けられますか?**  
+訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
 
 ## リソース
 

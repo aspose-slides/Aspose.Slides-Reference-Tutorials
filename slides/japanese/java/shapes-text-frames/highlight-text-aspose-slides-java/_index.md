@@ -155,16 +155,21 @@ presentation.save(outputDir + "SomePresentation-out2.pptx", SaveFormat.Pptx);
 - 自動レポート生成のために、Aspose.Slides を既存の Java アプリケーションに統合します。
 
 ## FAQセクション
-1. **Aspose.Slides とは何ですか?**
-   - 開発者が Java を含むさまざまな言語でプログラム的に PowerPoint プレゼンテーションを作成、変更、変換できるようにするライブラリ。
-2. **Aspose.Slides を他のファイル形式で使用できますか?**
-   - はい、PPTX ファイル、PPT、PDF、ODP などをサポートしています。
-3. **Aspose.Slides の無料版はありますか?**
-   - 機能制限のない評価用の一時ライセンスから始めることができます。
-4. **Aspose.Slides の一般的なエラーをトラブルシューティングするにはどうすればよいですか?**
-   - チェックしてください [Asposeフォーラム](https://forum.aspose.com/c/slides/11) 他の開発者の経験からの解決策やヒント。
-5. **Aspose.Slides は大規模なプレゼンテーションを効率的に処理できますか?**
-   - はい、パフォーマンスが最適化されています。メモリ管理には try-with-resources を使用するなどのベスト プラクティスを検討してください。
+
+**Aspose.Slides とは何ですか?**  
+開発者が Java を含むさまざまな言語でプログラム的に PowerPoint プレゼンテーションを作成、変更、変換できるようにするライブラリ。
+
+**Aspose.Slides を他のファイル形式で使用できますか?**  
+はい、PPTX ファイル、PPT、PDF、ODP などをサポートしています。
+
+**Aspose.Slides の無料版はありますか?**  
+機能制限のない評価用の一時ライセンスから始めることができます。
+
+**Aspose.Slides の一般的なエラーをトラブルシューティングするにはどうすればよいですか?**  
+チェックしてください [Asposeフォーラム](https://forum.aspose.com/c/slides/11) 他の開発者の経験からの解決策やヒント。
+
+**Aspose.Slides は大規模なプレゼンテーションを効率的に処理できますか?**  
+はい、パフォーマンスが最適化されています。メモリ管理には try-with-resources を使用するなどのベスト プラクティスを検討してください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/slides/java/)

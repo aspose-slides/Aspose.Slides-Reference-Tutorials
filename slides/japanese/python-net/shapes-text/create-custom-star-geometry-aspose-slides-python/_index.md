@@ -173,20 +173,20 @@ Aspose.Slides の機能をさらに探求するには、アニメーションや
 
 ## FAQセクション
 
-1. **Aspose.Slides の全機能を利用するための一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeの購入ページ](https://purchase.aspose.com/temporary-license/) 無料の一時ライセンスを申請します。
+**Aspose.Slides の全機能を利用するための一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeの購入ページ](https://purchase.aspose.com/temporary-license/) 無料の一時ライセンスを申請します。
 
-2. **Aspose.Slides で他の幾何学的図形を使用できますか?**
-   - はい、任意のカスタムシェイプのパスを計算し、同様に統合できます。
+**Aspose.Slides で他の幾何学的図形を使用できますか?**  
+はい、任意のカスタムシェイプのパスを計算し、同様に統合できます。
 
-3. **プレゼンテーションが正しく保存されない場合はどうすればいいですか?**
-   - ファイルの権限を確認し、出力ディレクトリのパスが正しいことを確認します。
+**プレゼンテーションが正しく保存されない場合はどうすればいいですか?**  
+ファイルの権限を確認し、出力ディレクトリのパスが正しいことを確認します。
 
-4. **Aspose.Slides でサポートされている言語は Python だけですか?**
-   - いいえ、C#、Java などさまざまな言語をサポートしています。
+**Aspose.Slides でサポートされている言語は Python だけですか?**  
+いいえ、C#、Java などさまざまな言語をサポートしています。
 
-5. **Aspose.Slides に関する詳細なリソースを見つけたり、質問したりするにはどこに行けばよいですか?**
-   - 訪問 [Asposeのドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと [サポートフォーラム](https://forum.aspose.com/c/slides/11) コミュニティの支援のため。
+**Aspose.Slides に関する詳細なリソースを見つけたり、質問したりするにはどこに行けばよいですか?**  
+訪問 [Asposeのドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと [サポートフォーラム](https://forum.aspose.com/c/slides/11) コミュニティの支援のため。
 
 ## リソース
 

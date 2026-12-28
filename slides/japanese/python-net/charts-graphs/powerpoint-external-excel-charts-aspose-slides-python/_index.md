@@ -140,16 +140,21 @@ Aspose.Slides for Pythonをワークフローに統合することで、ダイ�
 さらに一歩進んでみませんか？次のプロジェクトでこれらのテクニックを実装してみてください。
 
 ## FAQセクション
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - pip コマンドを使用します。 `pip install aspose。slides`.
-2. **Aspose.Slides を Excel 以外のデータ ソースで使用できますか?**
-   - はい、Aspose.Slides はさまざまなデータ形式をサポートしていますが、このチュートリアルでは Excel ブックに重点を置いています。
-3. **プレゼンテーションでチャートが正しく表示されない場合はどうすればよいでしょうか?**
-   - セル参照を再確認し、実行時に外部ブックにアクセスできることを確認します。
-4. **Aspose.Slides の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeのライセンスページ](https://purchase.aspose.com/temporary-license/) 一時ライセンスを申請します。
-5. **Aspose.Slides の無料試用版機能の使用には制限がありますか?**
-   - 無料トライアルには、エクスポートされたファイルに透かしを入れるなどの使用制限がいくつかある場合があります。
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+pip コマンドを使用します。 `pip install aspose。slides`.
+
+**Aspose.Slides を Excel 以外のデータ ソースで使用できますか?**  
+はい、Aspose.Slides はさまざまなデータ形式をサポートしていますが、このチュートリアルでは Excel ブックに重点を置いています。
+
+**プレゼンテーションでチャートが正しく表示されない場合はどうすればよいでしょうか?**  
+セル参照を再確認し、実行時に外部ブックにアクセスできることを確認します。
+
+**Aspose.Slides の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeのライセンスページ](https://purchase.aspose.com/temporary-license/) 一時ライセンスを申請します。
+
+**Aspose.Slides の無料試用版機能の使用には制限がありますか?**  
+無料トライアルには、エクスポートされたファイルに透かしを入れるなどの使用制限がいくつかある場合があります。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

@@ -113,16 +113,21 @@ Aspose.Slides の使用中にパフォーマンスを最適化するには:
 **行動喚起:** 次のプロジェクトでこのソリューションを実装して、PowerPoint 編集を効率化しましょう。
 
 ## FAQセクション
-1. **Aspose.Slides Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` ライブラリを環境に追加します。
-2. **複数のスライドを一度に削除できますか?**
-   - 現在、電話する必要があります `remove_at()` 各スライドをインデックスごとに個別に表示します。
-3. **存在しないスライド インデックスを削除しようとするとどうなりますか?**
-   - エラーが発生します。インデックスが既存の範囲内にあることを確認してください。
-4. **一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/) 詳細については。
-5. **Aspose.Slides の機能に関する詳細情報はどこで入手できますか?**
-   - チェックしてください [公式文書](https://reference。aspose.com/slides/python-net/).
+
+**Aspose.Slides Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` ライブラリを環境に追加します。
+
+**複数のスライドを一度に削除できますか?**  
+現在、電話する必要があります `remove_at()` 各スライドをインデックスごとに個別に表示します。
+
+**存在しないスライド インデックスを削除しようとするとどうなりますか?**  
+エラーが発生します。インデックスが既存の範囲内にあることを確認してください。
+
+**一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/) 詳細については。
+
+**Aspose.Slides の機能に関する詳細情報はどこで入手できますか?**  
+チェックしてください [公式文書](https://reference。aspose.com/slides/python-net/).
 
 ## リソース
 - ドキュメント: [公式 Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

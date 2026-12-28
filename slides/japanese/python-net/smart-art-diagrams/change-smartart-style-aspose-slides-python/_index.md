@@ -100,16 +100,21 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 次のステップとして、Aspose.Slides ライブラリの機能をさらに詳しく調べたり、大規模なプロジェクトに統合したりすることを検討してください。
 
 ## FAQセクション
-1. **Aspose.Slides とは何ですか?**
-   - プログラムで PowerPoint ファイルを管理するための強力なライブラリ。
-2. **Aspose.Slides の無料トライアルを開始するにはどうすればよいですか?**
-   - 試用版をダウンロードするには [Aspose リリース](https://releases。aspose.com/slides/python-net/).
-3. **どのような種類の SmartArt スタイルを変更できますか?**
-   - SIMPLE_FILL、CARTOON などさまざまなスタイル。
-4. **Aspose.Slides を使用して他の PowerPoint 要素を変更できますか?**
-   - はい、テキスト、画像、図形、アニメーションなどを操作できます。
-5. **大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**
-   - スライドを選択的に処理し、メモリ使用量を慎重に管理します。
+
+**Aspose.Slides とは何ですか?**  
+プログラムで PowerPoint ファイルを管理するための強力なライブラリ。
+
+**Aspose.Slides の無料トライアルを開始するにはどうすればよいですか?**  
+試用版をダウンロードするには [Aspose リリース](https://releases。aspose.com/slides/python-net/).
+
+**どのような種類の SmartArt スタイルを変更できますか?**  
+SIMPLE_FILL、CARTOON などさまざまなスタイル。
+
+**Aspose.Slides を使用して他の PowerPoint 要素を変更できますか?**  
+はい、テキスト、画像、図形、アニメーションなどを操作できます。
+
+**大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**  
+スライドを選択的に処理し、メモリ使用量を慎重に管理します。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

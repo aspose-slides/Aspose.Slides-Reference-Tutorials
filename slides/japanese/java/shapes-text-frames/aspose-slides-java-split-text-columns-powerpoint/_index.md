@@ -164,20 +164,20 @@ Aspose.Slides のさらなる機能の探求や、このソリューションを
 
 ## FAQセクション
 
-1. **Aspose.Slides for Java をインストールするにはどうすればよいですか?**
-   - Maven、Gradleを使用するか、JARを直接ダウンロードしてください。 [アポーズ](https://releases。aspose.com/slides/java/).
+**Aspose.Slides for Java をインストールするにはどうすればよいですか?**  
+Maven、Gradleを使用するか、JARを直接ダウンロードしてください。 [アポーズ](https://releases。aspose.com/slides/java/).
 
-2. **このライブラリを他のプログラミング言語でも使用できますか?**
-   - はい、Aspose は .NET、C++ などのバージョンを提供しています。
+**このライブラリを他のプログラミング言語でも使用できますか?**  
+はい、Aspose は .NET、C++ などのバージョンを提供しています。
 
-3. **テキストが列に正しく分割されない場合はどうなりますか?**
-   - 確実に `TextFrame` 分割する前にコンテンツが適切にフォーマットされている必要があります。
+**テキストが列に正しく分割されない場合はどうなりますか?**  
+確実に `TextFrame` 分割する前にコンテンツが適切にフォーマットされている必要があります。
 
-4. **フルアクセスのための一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeの購入ページ](https://purchase.aspose.com/temporary-license/) 手順についてはこちらをご覧ください。
+**フルアクセスのための一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeの購入ページ](https://purchase.aspose.com/temporary-license/) 手順についてはこちらをご覧ください。
 
-5. **さらに詳しい例やドキュメントはどこで見つかりますか?**
-   - 探索する [Aspose.Slides Java ドキュメント](https://reference。aspose.com/slides/java/).
+**さらに詳しい例やドキュメントはどこで見つかりますか?**  
+探索する [Aspose.Slides Java ドキュメント](https://reference。aspose.com/slides/java/).
 
 ## リソース
 

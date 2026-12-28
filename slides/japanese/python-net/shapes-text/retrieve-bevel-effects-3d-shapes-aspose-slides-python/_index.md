@@ -131,20 +131,20 @@ Aspose.Slides for Python を使用して、3D シェイプの上面からベベ�
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python とは何ですか?**
-   - Python を使用してプログラム的に PowerPoint ファイルを操作できるライブラリ。
+**Aspose.Slides for Python とは何ですか?**  
+Python を使用してプログラム的に PowerPoint ファイルを操作できるライブラリ。
 
-2. **Aspose.Slides をインストールするにはどうすればよいですか?**
-   - pip 経由でインストール: `pip install aspose。slides`.
+**Aspose.Slides をインストールするにはどうすればよいですか?**  
+pip 経由でインストール: `pip install aspose。slides`.
 
-3. **Aspose.Slides を購入せずにこの機能を使用できますか?**
-   - はい、まずは無料トライアルで機能をテストしてください。
+**Aspose.Slides を購入せずにこの機能を使用できますか?**  
+はい、まずは無料トライアルで機能をテストしてください。
 
-4. **PowerPoint のベベル プロパティとは何ですか?**
-   - シェイプのエッジを変更することで、深みとテクスチャを追加します。
+**PowerPoint のベベル プロパティとは何ですか?**  
+シェイプのエッジを変更することで、深みとテクスチャを追加します。
 
-5. **複数のスライドまたは図形をどのように処理しますか?**
-   - ループを使用して、プレゼンテーション ファイル内のスライドと図形を反復処理します。
+**複数のスライドまたは図形をどのように処理しますか?**  
+ループを使用して、プレゼンテーション ファイル内のスライドと図形を反復処理します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides Python ドキュメント](https://reference.aspose.com/slides/python-net/)

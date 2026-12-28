@@ -150,20 +150,20 @@ table.save(output_presentation, slides.export.SaveFormat.PPTX)
 
 ## FAQセクション（H2）
 
-1. **複数の行のセル内のテキストを同時にフォーマットできますか?**
-   - はい、ループ内で変更する行を反復処理します。
+**複数の行のセル内のテキストを同時にフォーマットできますか?**  
+はい、ループ内で変更する行を反復処理します。
 
-2. **表が最初のスライドにない場合はどうなるのでしょうか?**
-   - インデックスでアクセスします: `presentation。slides[index].shapes[0]`.
+**表が最初のスライドにない場合はどうなるのでしょうか?**  
+インデックスでアクセスします: `presentation。slides[index].shapes[0]`.
 
-3. **Aspose.Slides Python でテキストの色を変更するにはどうすればよいですか?**
-   - 使用 `PortionFormat().fill_format.fill_type` 希望の色を設定します。
+**Aspose.Slides Python でテキストの色を変更するにはどうすればよいですか?**  
+使用 `PortionFormat().fill_format.fill_type` 希望の色を設定します。
 
-4. **Aspose.Slides を使用して太字の書式を適用することは可能ですか?**
-   - はい、使います `portion_format。font_bold = slides.NullableBool.True`.
+**Aspose.Slides を使用して太字の書式を適用することは可能ですか?**  
+はい、使います `portion_format。font_bold = slides.NullableBool.True`.
 
-5. **Aspose.Slides Python でのテキスト書式設定の制限は何ですか?**
-   - 多用途ではありますが、非常にニッチなフォント効果の一部は、PowerPoint で手動で調整する必要がある場合があります。
+**Aspose.Slides Python でのテキスト書式設定の制限は何ですか?**  
+多用途ではありますが、非常にニッチなフォント効果の一部は、PowerPoint で手動で調整する必要がある場合があります。
 
 ## リソース
 

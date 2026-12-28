@@ -113,16 +113,22 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 このガイドでは、Aspose.Slides for Python を使用して PowerPoint の SmartArt グラフィックの作成と変更を自動化する方法を学習しました。このスキルにより、ワークフローが大幅に効率化され、手動での書式設定ではなくコンテンツの作成に集中できるようになります。 
 **次のステップ:** スライドの切り替えやアニメーション効果など、Aspose.Slides のその他の機能を活用して、プレゼンテーションをさらに強化しましょう。
 ## FAQセクション
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - pip を使用します: `pip install aspose.slides`
-2. **プレゼンテーション内の既存の SmartArt を変更できますか?**
-   - はい、既存の SmartArt グラフィック内のノードにアクセスして編集できます。
-3. **Python で Aspose.Slides を使用する場合のベスト プラクティスは何ですか?**
-   - 常にリソースを効率的に管理し、適切なオブジェクト廃棄手法に従ってください。
-4. **他の PowerPoint 形式はサポートされていますか?**
-   - はい、Aspose.Slides は PPTX、PDF などのさまざまな形式をサポートしています。
-5. **一時ライセンスを取得するにはどうすればいいですか?**
-   - 訪問 [Aspose 購入ページ](https://purchase.aspose.com/temporary-license/) リクエストします。
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+pip を使用します: `pip install aspose.slides`
+
+**プレゼンテーション内の既存の SmartArt を変更できますか?**  
+はい、既存の SmartArt グラフィック内のノードにアクセスして編集できます。
+
+**Python で Aspose.Slides を使用する場合のベスト プラクティスは何ですか?**  
+常にリソースを効率的に管理し、適切なオブジェクト廃棄手法に従ってください。
+
+**他の PowerPoint 形式はサポートされていますか?**  
+はい、Aspose.Slides は PPTX、PDF などのさまざまな形式をサポートしています。
+
+**一時ライセンスを取得するにはどうすればいいですか?**  
+訪問 [Aspose 購入ページ](https://purchase.aspose.com/temporary-license/) リクエストします。
+
 ## リソース
 - **ドキュメント:** [Aspose Slides for Python ドキュメント](https://reference.aspose.com/slides/python-net/)
 - **ダウンロード：** [Aspose Slides for Python のダウンロード](https://releases.aspose.com/slides/python-net/)

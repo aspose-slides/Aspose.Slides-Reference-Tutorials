@@ -169,7 +169,9 @@ Aspose.Slides for Python を使って PowerPoint のグラフを作成、カス�
 **次のステップ**さまざまなグラフ構成を試したり、Aspose.Slides 内の追加機能を調べてプレゼンテーションをさらにカスタマイズします。
 
 ## FAQセクション
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose.slides` 環境に追加します。
-2. **このライブラリを他の種類のチャートでも使用できますか?**
-   - はい、Aspose.Slides はさまざまなグラフ タイプをサポートしています。詳細については、ドキュメントを参照してください。
+
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` 環境に追加します。
+
+**このライブラリを他の種類のチャートでも使用できますか?**  
+はい、Aspose.Slides はさまざまなグラフ タイプをサポートしています。詳細については、ドキュメントを参照してください。

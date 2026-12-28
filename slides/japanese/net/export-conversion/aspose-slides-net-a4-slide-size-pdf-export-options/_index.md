@@ -140,16 +140,20 @@ Aspose.Slides .NET でプレゼンテーションのスライドサイズを設�
 
 ## FAQセクション
 
-1. **スライドが A4 にぴったり収まるようにするにはどうすればよいですか?**
-   - 使用 `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` スライドのサイズを自動的に調整します。
-2. **プレゼンテーションを高解像度の PDF としてエクスポートできますか?**
-   - はい、設定することで `SufficientResolution` 不動産の `PdfOptions`。
-3. **Aspose.Slides for .NET の無料試用版とは何ですか?**
-   - 購入前に機能を評価できます。
-4. **Aspose.Slides を使用して大きなファイルを効率的に管理するにはどうすればよいですか?**
-   - オブジェクトを適切に配置し、複数の大きなプレゼンテーションを同時に読み込まないようにして下さい。
-5. **Aspose.Slides に関する詳細なリソースはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/net/) 包括的なガイドとチュートリアルをご覧ください。
+**スライドが A4 にぴったり収まるようにするにはどうすればよいですか?**  
+使用 `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` スライドのサイズを自動的に調整します。
+
+**プレゼンテーションを高解像度の PDF としてエクスポートできますか?**  
+はい、設定することで `SufficientResolution` 不動産の `PdfOptions`。
+
+**Aspose.Slides for .NET の無料試用版とは何ですか?**  
+購入前に機能を評価できます。
+
+**Aspose.Slides を使用して大きなファイルを効率的に管理するにはどうすればよいですか?**  
+オブジェクトを適切に配置し、複数の大きなプレゼンテーションを同時に読み込まないようにして下さい。
+
+**Aspose.Slides に関する詳細なリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/net/) 包括的なガイドとチュートリアルをご覧ください。
 
 ## リソース
 - **ドキュメント:** [Aspose Slides .NET ドキュメント](https://reference.aspose.com/slides/net/)

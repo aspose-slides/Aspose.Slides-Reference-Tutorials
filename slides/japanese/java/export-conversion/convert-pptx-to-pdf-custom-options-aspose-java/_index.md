@@ -154,20 +154,21 @@ Aspose.Slides Java の変換機能は、さまざまなシナリオで活用で�
 自分で試してみませんか？まずはライブラリをダウンロードし、上記の手順に従ってプロジェクトを設定しましょう。
 
 ## FAQセクション
-1. **Aspose.Slides for Java は何に使用されますか?**
-   - Aspose.Slides for Java を使用すると、開発者は Microsoft Office を必要とせずに、Java アプリケーションで PowerPoint プレゼンテーションを作成、変更、変換、操作できます。
 
-2. **変換中に JPEG 品質をカスタマイズするにはどうすればよいですか?**
-   - 使用 `pdfOptions.setJpegQuality((byte) desiredQuality);` どこ `desiredQuality` 優先する品質レベル (0 ～ 100) を表すバイト値です。
+**Aspose.Slides for Java は何に使用されますか?**  
+Aspose.Slides for Java を使用すると、開発者は Microsoft Office を必要とせずに、Java アプリケーションで PowerPoint プレゼンテーションを作成、変更、変換、操作できます。
 
-3. **Aspose.Slides for Java を使用して他の形式を PDF に変換できますか?**
-   - Aspose.Slides は主に PowerPoint ファイルに重点を置いていますが、ODP や PPSX などの他のプレゼンテーション形式から PDF への変換もサポートしています。
+**変換中に JPEG 品質をカスタマイズするにはどうすればよいですか?**  
+使用 `pdfOptions.setJpegQuality((byte) desiredQuality);` どこ `desiredQuality` 優先する品質レベル (0 ～ 100) を表すバイト値です。
 
-4. **出力 PDF に特定のコンプライアンス レベルを設定する方法はありますか?**
-   - はい、使います `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` どこ `PDF_VERSION` は、使用可能な PdfCompliance 定数の 1 つです。
+**Aspose.Slides for Java を使用して他の形式を PDF に変換できますか?**  
+Aspose.Slides は主に PowerPoint ファイルに重点を置いていますが、ODP や PPSX などの他のプレゼンテーション形式から PDF への変換もサポートしています。
 
-5. **変換した PDF に評価透かしがある場合はどうなりますか?**
-   - Aspose のライセンス ドキュメントに従って、有効なライセンスがアプリケーションに適用されていることを確認してください。
+**出力 PDF に特定のコンプライアンス レベルを設定する方法はありますか?**  
+はい、使います `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` どこ `PDF_VERSION` は、使用可能な PdfCompliance 定数の 1 つです。
+
+**変換した PDF に評価透かしがある場合はどうなりますか?**  
+Aspose のライセンス ドキュメントに従って、有効なライセンスがアプリケーションに適用されていることを確認してください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/)

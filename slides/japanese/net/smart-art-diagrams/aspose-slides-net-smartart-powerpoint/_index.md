@@ -155,20 +155,20 @@ presentation.Save(outputDir + "/FillFormat_SmartArt_ShapeNode_out.pptx", 保存�
 
 ## FAQセクション
 
-1. **SmartArt ノードのテキストの色を変更するにはどうすればよいですか?**
-   - 使用 `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` テキストの色を調整します。
+**SmartArt ノードのテキストの色を変更するにはどうすればよいですか?**  
+使用 `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` テキストの色を調整します。
 
-2. **Aspose.Slides for .NET で使用できる一般的な SmartArt レイアウトにはどのようなものがありますか?**
-   - 一般的なレイアウトには、階層、プロセス、サイクル、マトリックス、ピラミッドなどがあります。
+**Aspose.Slides for .NET で使用できる一般的な SmartArt レイアウトにはどのようなものがありますか?**  
+一般的なレイアウトには、階層、プロセス、サイクル、マトリックス、ピラミッドなどがあります。
 
-3. **SmartArt ノードに画像を追加できますか?**
-   - はい、使います `Shapes.AddPictureFrame()` ノード内に画像を挿入します。
+**SmartArt ノードに画像を追加できますか?**  
+はい、使います `Shapes.AddPictureFrame()` ノード内に画像を挿入します。
 
-4. **プレゼンテーションを保存するときにエラーをトラブルシューティングするにはどうすればよいですか?**
-   - 保存する前に、すべてのオブジェクトが適切に初期化され、破棄されていることを確認してください。
+**プレゼンテーションを保存するときにエラーをトラブルシューティングするにはどうすればよいですか?**  
+保存する前に、すべてのオブジェクトが適切に初期化され、破棄されていることを確認してください。
 
-5. **Aspose.Slides for .NET は大規模なプレゼンテーションに適していますか?**
-   - そうです。強力な機能を備え、複雑なプレゼンテーションを効率的に処理できるように設計されています。
+**Aspose.Slides for .NET は大規模なプレゼンテーションに適していますか?**  
+そうです。強力な機能を備え、複雑なプレゼンテーションを効率的に処理できるように設計されています。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides .NET リファレンス](https://reference.aspose.com/slides/net/)

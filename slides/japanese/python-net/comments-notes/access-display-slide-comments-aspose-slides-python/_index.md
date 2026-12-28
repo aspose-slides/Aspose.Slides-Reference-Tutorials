@@ -148,20 +148,20 @@ class SlideCommentExtractor(PresentationContext):
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?** 
-   使用 `pip install aspose.slides` ターミナルまたはコマンドプロンプトで。
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose.slides` ターミナルまたはコマンドプロンプトで。
 
-2. **プレゼンテーションにコメントがない場合はどうなりますか?**
-   スクリプトは出力を生成しないため、実行する前に PowerPoint ファイルにコメントが含まれていることを確認してください。
+**プレゼンテーションにコメントがない場合はどうなりますか?**  
+スクリプトは出力を生成しないため、実行する前に PowerPoint ファイルにコメントが含まれていることを確認してください。
 
-3. **この機能は、異なるバージョンの Microsoft PowerPoint で作成されたプレゼンテーションでも使用できますか?**
-   はい、Aspose.Slidesは、以下のさまざまなPowerPoint形式をサポートしています。 `.ppt`、 `.pptx`、などなど。
+**この機能は、異なるバージョンの Microsoft PowerPoint で作成されたプレゼンテーションでも使用できますか?**  
+はい、Aspose.Slidesは、以下のさまざまなPowerPoint形式をサポートしています。 `.ppt`、 `.pptx`、などなど。
 
-4. **処理できるスライドやコメントの数に制限はありますか?**
-   Aspose.Slides は堅牢ですが、非常に大きなファイルの場合はパフォーマンスが変化する可能性があります。このような場合にはファイル処理の最適化を検討してください。
+**処理できるスライドやコメントの数に制限はありますか?**  
+Aspose.Slides は堅牢ですが、非常に大きなファイルの場合はパフォーマンスが変化する可能性があります。このような場合にはファイル処理の最適化を検討してください。
 
-5. **Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**
-   探検する [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) およびその他のリソースは以下に記載されています。
+**Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**  
+探検する [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) およびその他のリソースは以下に記載されています。
 
 ## リソース
 

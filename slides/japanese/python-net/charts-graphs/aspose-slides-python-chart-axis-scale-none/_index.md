@@ -94,16 +94,21 @@ Aspose.Slides for Python を使用してグラフの軸スケールをカスタ�
 このソリューションをプロジェクトに実装して、データのプレゼンテーションを改善しましょう。
 
 ## FAQセクション
-1. **Aspose.Slides を更新するにはどうすればよいですか?**
-   - 使用 `pip install --upgrade aspose。slides`.
-2. **水平軸と垂直軸の両方のスケールを「NONE」に設定できますか?**
-   - はい、使います `chart。axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **チャートが適切に保存されない場合はどうなりますか?**
-   - ファイル パスを確認し、出力ディレクトリが書き込み可能であることを確認します。
-4. **保存する前に変更をプレビューする方法はありますか?**
-   - Aspose.Slides では直接プレビューは提供されませんが、満足のいく結果が得られるまで小さなスクリプトを繰り返し実行します。
-5. **さまざまなグラフの種類をどのように処理すればよいですか?**
-   - 交換する `ChartType.AREA` 他のタイプと同様に `Bar`、 `Line`など、必要に応じて行います。
+
+**Aspose.Slides を更新するにはどうすればよいですか?**  
+使用 `pip install --upgrade aspose。slides`.
+
+**水平軸と垂直軸の両方のスケールを「NONE」に設定できますか?**  
+はい、使います `chart。axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**チャートが適切に保存されない場合はどうなりますか?**  
+ファイル パスを確認し、出力ディレクトリが書き込み可能であることを確認します。
+
+**保存する前に変更をプレビューする方法はありますか?**  
+Aspose.Slides では直接プレビューは提供されませんが、満足のいく結果が得られるまで小さなスクリプトを繰り返し実行します。
+
+**さまざまなグラフの種類をどのように処理すればよいですか?**  
+交換する `ChartType.AREA` 他のタイプと同様に `Bar`、 `Line`など、必要に応じて行います。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

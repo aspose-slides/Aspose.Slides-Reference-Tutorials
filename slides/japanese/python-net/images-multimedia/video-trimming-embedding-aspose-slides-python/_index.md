@@ -132,16 +132,20 @@ Aspose.Slides for Python を使用して、ビデオをトリミングして Pow
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python とは何ですか?**
-   - Python を使用してプログラムで PowerPoint プレゼンテーションを操作できるライブラリ。
-2. **Aspose.Slides でビデオのトリミングを開始するにはどうすればよいですか?**
-   - Aspose.Slides をインストールし、上記のように環境を設定し、提供されている実装手順に従います。
-3. **プレゼンテーション用にビデオの一部をトリミングできますか?**
-   - はい、調整することで `trim_from_start` そして `trim_from_end`、プレゼンテーションに含めるセクションを指定できます。
-4. **ビデオファイルのサイズや形式に制限はありますか?**
-   - Aspose.Slides はさまざまなビデオ形式をサポートしていますが、大きなファイルを処理する場合はシステム リソースに注意してください。
-5. **Aspose.Slides の機能に関する詳細情報はどこで入手できますか?**
-   - 訪問 [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Slides for Python とは何ですか?**  
+Python を使用してプログラムで PowerPoint プレゼンテーションを操作できるライブラリ。
+
+**Aspose.Slides でビデオのトリミングを開始するにはどうすればよいですか?**  
+Aspose.Slides をインストールし、上記のように環境を設定し、提供されている実装手順に従います。
+
+**プレゼンテーション用にビデオの一部をトリミングできますか?**  
+はい、調整することで `trim_from_start` そして `trim_from_end`、プレゼンテーションに含めるセクションを指定できます。
+
+**ビデオファイルのサイズや形式に制限はありますか?**  
+Aspose.Slides はさまざまなビデオ形式をサポートしていますが、大きなファイルを処理する場合はシステム リソースに注意してください。
+
+**Aspose.Slides の機能に関する詳細情報はどこで入手できますか?**  
+訪問 [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 

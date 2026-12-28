@@ -163,20 +163,21 @@ Aspose.Slides for .NET で図形の配置をマスターすれば、PowerPoint �
 プレゼンテーションスキルを次のレベルに引き上げる準備はできていますか？これらのソリューションを今すぐプロジェクトに導入しましょう。
 
 ## FAQセクション（H2）
-1. **Aspose.Slides for .NET をインストールするにはどうすればよいですか?**
-   - NuGet経由でインストールするには `Install-Package Aspose。Slides`.
 
-2. **グループ図形内の図形を選択的に整列させることはできますか?**
-   - はい、 `AlignShapes` 特定のインデックスを持つメソッド。
+**Aspose.Slides for .NET をインストールするにはどうすればよいですか?**  
+NuGet経由でインストールするには `Install-Package Aspose。Slides`.
 
-3. **Aspose.Slides を使用する際によくある問題は何ですか?**
-   - 正しいバージョンの互換性を確保し、オブジェクトの破棄を管理してメモリ リークを防止します。
+**グループ図形内の図形を選択的に整列させることはできますか?**  
+はい、 `AlignShapes` 特定のインデックスを持つメソッド。
 
-4. **全機能にアクセスするための一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) Aspose の Web サイトをご覧ください。
+**Aspose.Slides を使用する際によくある問題は何ですか?**  
+正しいバージョンの互換性を確保し、オブジェクトの破棄を管理してメモリ リークを防止します。
 
-5. **さらに詳しいリソースやドキュメントはどこで見つかりますか?**
-   - チェックアウト [Aspose.Slides ドキュメント](https://reference。aspose.com/slides/net/).
+**全機能にアクセスするための一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) Aspose の Web サイトをご覧ください。
+
+**さらに詳しいリソースやドキュメントはどこで見つかりますか?**  
+チェックアウト [Aspose.Slides ドキュメント](https://reference。aspose.com/slides/net/).
 
 ## リソース
 - **ドキュメント**詳細なガイドと参考資料については、 [Aspose.Slides .NET ドキュメント](https://reference.aspose.com/slides/net)

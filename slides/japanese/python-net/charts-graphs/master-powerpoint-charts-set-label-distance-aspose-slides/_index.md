@@ -156,20 +156,20 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python とは何ですか?**
-   - Python で PowerPoint ファイルをプログラム的に操作できるようにするライブラリ。
-   
-2. **ライセンスなしで Aspose.Slides を使用できますか?**
-   - はい、ただし制限があります。無料トライアルまたは一時ライセンスの取得をご検討ください。
+**Aspose.Slides for Python とは何ですか?**  
+Python で PowerPoint ファイルをプログラム的に操作できるようにするライブラリ。
 
-3. **大規模なプレゼンテーションをどう扱えばいいでしょうか?**
-   - チャートの使用を最適化し、上記のようにメモリ管理プラクティスを適用します。
-   
-4. **Aspose.Slides で作成できるグラフの種類は何ですか?**
-   - 集合縦棒グラフ、折れ線グラフ、円グラフなどのさまざまなグラフを作成できます。 `ChartType` 列挙。
+**ライセンスなしで Aspose.Slides を使用できますか?**  
+はい、ただし制限があります。無料トライアルまたは一時ライセンスの取得をご検討ください。
 
-5. **Aspose.Slides は他の Python ライブラリと統合できますか?**
-   - はい、動的なチャートの作成には Pandas などのデータ処理ライブラリと連携して機能します。
+**大規模なプレゼンテーションをどう扱えばいいでしょうか?**  
+チャートの使用を最適化し、上記のようにメモリ管理プラクティスを適用します。
+
+**Aspose.Slides で作成できるグラフの種類は何ですか?**  
+集合縦棒グラフ、折れ線グラフ、円グラフなどのさまざまなグラフを作成できます。 `ChartType` 列挙。
+
+**Aspose.Slides は他の Python ライブラリと統合できますか?**  
+はい、動的なチャートの作成には Pandas などのデータ処理ライブラリと連携して機能します。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

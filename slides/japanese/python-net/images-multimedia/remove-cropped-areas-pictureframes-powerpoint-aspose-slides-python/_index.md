@@ -89,16 +89,22 @@ pres.save(out_file_path, slides.export.SaveFormat.PPTX)
 ## 結論
 Aspose.Slides for Pythonを使って、PowerPointのPictureFrameから切り取られた領域を削除する方法をマスターしました。ライブラリの追加機能も試して、この機能を大規模なプロジェクトに統合してみましょう。ぜひこのソリューションを今すぐ実装してみてください！
 ## FAQセクション
-**Q1: 図形が PictureFrame ではない場合はどうなりますか?**
+
+**Q1: 図形が PictureFrame ではない場合はどうなりますか?**  
 A1: 呼び出す前に図形がPictureFramesとして正しく識別されていることを確認してください。 `delete_picture_cropped_areas`。
-**Q2: PowerPoint でさまざまな画像形式を処理するにはどうすればよいでしょうか?**
+
+**Q2: PowerPoint でさまざまな画像形式を処理するにはどうすればよいでしょうか?**  
 A2: Aspose.Slides はさまざまな画像形式をサポートしています。サポートされているタイプと変換方法については、ドキュメントを参照してください。
-**Q3: 複数のスライドに対してこのプロセスを自動化できますか?**
+
+**Q3: 複数のスライドに対してこのプロセスを自動化できますか?**  
 A3: はい、各スライドのすべての図形をループして、必要に応じて切り取り削除を適用します。
-**Q4: ネイティブの PowerPoint 機能ではなく Aspose.Slides を使用する利点は何ですか?**
+
+**Q4: ネイティブの PowerPoint 機能ではなく Aspose.Slides を使用する利点は何ですか?**  
 A4: Aspose.Slides は、PowerPoint のネイティブ オプションを超えた自動化とカスタマイズのための広範なプログラミング機能を提供します。
-**Q5: スクリプト内のエラーをトラブルシューティングするにはどうすればよいですか?**
+
+**Q5: スクリプト内のエラーをトラブルシューティングするにはどうすればよいですか?**  
 A5: エラー メッセージを効果的に解決するには、Python のデバッグ ツールを使用し、Aspose のドキュメントを参照してください。
+
 ## リソース
 - [ドキュメント](https://reference.aspose.com/slides/python-net/)
 - [ライブラリをダウンロード](https://releases.aspose.com/slides/python-net/)

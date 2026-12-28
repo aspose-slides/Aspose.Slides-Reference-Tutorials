@@ -139,20 +139,21 @@ Aspose.Slides for Javaを使ってPowerPointで表を作成し、書式設定す
 次のステップに進む準備はできましたか？このソリューションを実際のプロジェクトに実装して、ワークフローがどのように変化するかを確認してください。
 
 ## FAQセクション
-**1. Aspose.Slides for Java をインストールするにはどうすればよいですか?**
-- Maven、Gradleを使用するか、直接ダウンロードすることができます。 [Aspose ウェブサイト](https://releases。aspose.com/slides/java/).
 
-**2. セルの特定の境界線のみをフォーマットできますか?**
-- はい、各境界線を個別にカスタマイズできます。 `getCellFormat().getBorderTop()`、 `getBorderBottom()`など
+**1. Aspose.Slides for Java をインストールするにはどうすればよいですか?**  
+Maven、Gradleを使用するか、直接ダウンロードすることができます。 [Aspose ウェブサイト](https://releases。aspose.com/slides/java/).
 
-**3. 表のデータがスライドのスペースを超えた場合はどうなりますか?**
-- 読みやすさを向上させるために、列幅を調整するか、データを複数のスライドに分割することを検討してください。
+**2. セルの特定の境界線のみをフォーマットできますか?**  
+はい、各境界線を個別にカスタマイズできます。 `getCellFormat().getBorderTop()`、 `getBorderBottom()`など
 
-**4. セルの背景色を変更するにはどうすればよいですか?**
-- 使用 `cell.getFillFormat().setFillType(FillType.Solid)` そして希望の色を設定します `getSolidFillColor()。setColor()`.
+**3. 表のデータがスライドのスペースを超えた場合はどうなりますか?**  
+読みやすさを向上させるために、列幅を調整するか、データを複数のスライドに分割することを検討してください。
 
-**5. 商用プロジェクトで Aspose.Slides for Java を使用する場合、制限はありますか?**
-- 試用期間を超えて使用する場合や商用目的で使用する場合は、適切なライセンスがあることを確認してください。
+**4. セルの背景色を変更するにはどうすればよいですか?**  
+使用 `cell.getFillFormat().setFillType(FillType.Solid)` そして希望の色を設定します `getSolidFillColor()。setColor()`.
+
+**5. 商用プロジェクトで Aspose.Slides for Java を使用する場合、制限はありますか?**  
+試用期間を超えて使用する場合や商用目的で使用する場合は、適切なライセンスがあることを確認してください。
 
 ## リソース
 詳細については、次のリソースを参照してください。

@@ -133,16 +133,20 @@ Aspose.Slides for Pythonを使ってPowerPointファイルをPDFに変換する�
 
 ## FAQセクション
 
-1. **Aspose.Slides for Python をインストールするにはどうすればよいですか?**
-   - 使用 `pip install aspose。slides`.
-2. **複数のプレゼンテーションを一度に変換できますか?**
-   - はい、ファイルを反復処理して変換関数を適用します。
-3. **変換中によく発生する問題は何ですか?**
-   - ファイル パスが正しくアクセス可能であることを確認します。PDF を保存するときは権限を確認します。
-4. **Aspose.Slides でパフォーマンスを最適化するにはどうすればよいですか?**
-   - リソースを効率的に管理し、使用後はプレゼンテーションを閉じ、一括変換の並列処理を検討します。
-5. **Aspose.Slides の機能に関する詳細情報はどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Slides for Python をインストールするにはどうすればよいですか?**  
+使用 `pip install aspose。slides`.
+
+**複数のプレゼンテーションを一度に変換できますか?**  
+はい、ファイルを反復処理して変換関数を適用します。
+
+**変換中によく発生する問題は何ですか?**  
+ファイル パスが正しくアクセス可能であることを確認します。PDF を保存するときは権限を確認します。
+
+**Aspose.Slides でパフォーマンスを最適化するにはどうすればよいですか?**  
+リソースを効率的に管理し、使用後はプレゼンテーションを閉じ、一括変換の並列処理を検討します。
+
+**Aspose.Slides の機能に関する詳細情報はどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose Slides Python ドキュメント](https://reference.aspose.com/slides/python-net/)

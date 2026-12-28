@@ -177,20 +177,21 @@ Aspose.Slides for Javaを使用して、プレゼンテーションの設定、�
 さらに詳しく知るには、 [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/) または、ライブラリで新しいチャレンジに挑戦してみましょう。
 
 ## FAQセクション
-1. **Aspose.Slides for Java をインストールするにはどうすればよいですか?**
-   - 上記のようにMavenまたはGradleの依存関係を使用するか、 [Aspose ウェブサイト](https://releases。aspose.com/slides/java/).
 
-2. **1 つのプレゼンテーションで複数のグラフを変更できますか?**
-   - はい、スライドと図形を反復処理して複数のグラフにアクセスします。
+**Aspose.Slides for Java をインストールするにはどうすればよいですか?**  
+上記のようにMavenまたはGradleの依存関係を使用するか、 [Aspose ウェブサイト](https://releases。aspose.com/slides/java/).
 
-3. **引き出し線が見えない場合はどうなるのでしょうか?**
-   - データラベルが `showLeaderLines` true に設定します。
+**1 つのプレゼンテーションで複数のグラフを変更できますか?**  
+はい、スライドと図形を反復処理して複数のグラフにアクセスします。
 
-4. **インストールに関する問題をトラブルシューティングするにはどうすればよいですか?**
-   - 依存関係のバージョンがプロジェクトの設定と一致していることを確認してください。 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) サポートのため。
+**引き出し線が見えない場合はどうなるのでしょうか?**  
+データラベルが `showLeaderLines` true に設定します。
 
-5. **Aspose.Slides Java はすべての PowerPoint 形式と互換性がありますか?**
-   - PPTやPPTXなど、様々な形式をサポートしています。詳細はドキュメントをご確認ください。
+**インストールに関する問題をトラブルシューティングするにはどうすればよいですか?**  
+依存関係のバージョンがプロジェクトの設定と一致していることを確認してください。 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) サポートのため。
+
+**Aspose.Slides Java はすべての PowerPoint 形式と互換性がありますか?**  
+PPTやPPTXなど、様々な形式をサポートしています。詳細はドキュメントをご確認ください。
 
 ## リソース
 - **ドキュメント:** [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/)

@@ -139,20 +139,20 @@ Aspose.Slides を使って PowerPoint の表のテキスト書式をマスター
 
 ## FAQセクション
 
-1. **Aspose.Slides for .NET とは何ですか?**
-   - .NET 環境でプログラムによって PowerPoint プレゼンテーションを管理するための強力なライブラリ。
+**Aspose.Slides for .NET とは何ですか?**  
+.NET 環境でプログラムによって PowerPoint プレゼンテーションを管理するための強力なライブラリ。
 
-2. **同じテーブル行に複数の書式を適用できますか?**
-   - はい、さまざまなフォーマット設定を重ねることができます。 `PortionFormat`、 `ParagraphFormat`、 そして `TextFrameFormat`。
+**同じテーブル行に複数の書式を適用できますか?**  
+はい、さまざまなフォーマット設定を重ねることができます。 `PortionFormat`、 `ParagraphFormat`、 そして `TextFrameFormat`。
 
-3. **Aspose.Slides は無料で使用できますか?**
-   - 無料トライアルから始めることも、評価目的で一時ライセンスをリクエストすることもできます。
+**Aspose.Slides は無料で使用できますか?**  
+無料トライアルから始めることも、評価目的で一時ライセンスをリクエストすることもできます。
 
-4. **大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**
-   - オブジェクトをすぐに破棄し、バッチ操作を適用することで、メモリ使用量を最適化することを検討してください。
+**大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**  
+オブジェクトをすぐに破棄し、バッチ操作を適用することで、メモリ使用量を最適化することを検討してください。
 
-5. **Aspose.Slides に関するその他のリソースはどこで見つかりますか?**
-   - 訪問 [公式文書](https://reference.aspose.com/slides/net/) または、 [サポートフォーラム](https://forum。aspose.com/c/slides/11).
+**Aspose.Slides に関するその他のリソースはどこで見つかりますか?**  
+訪問 [公式文書](https://reference.aspose.com/slides/net/) または、 [サポートフォーラム](https://forum。aspose.com/c/slides/11).
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides for .NET リファレンス](https://reference.aspose.com/slides/net/)

@@ -176,20 +176,20 @@ Aspose.Slides の機能をさらに詳しくご検討いただくには、スラ
 
 ## FAQセクション
 
-1. **PDF/A 準拠とは何ですか?**
-   - PDF/A は、デジタル保存に特化した PDF (Portable Document Format) の ISO 標準化バージョンです。
+**PDF/A 準拠とは何ですか?**  
+PDF/A は、デジタル保存に特化した PDF (Portable Document Format) の ISO 標準化バージョンです。
 
-2. **Aspose.Slides を他のプログラミング言語で使用できますか?**
-   - はい、Asposeは.NET、Javaなどのライブラリを提供しています。 [ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細については。
+**Aspose.Slides を他のプログラミング言語で使用できますか?**  
+はい、Asposeは.NET、Javaなどのライブラリを提供しています。 [ドキュメント](https://reference.aspose.com/slides/python-net/) 詳細については。
 
-3. **大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**
-   - バッチ処理を活用し、エクスポート設定を最適化して、メモリ使用量を効果的に管理します。
+**大規模なプレゼンテーションを効率的に処理するにはどうすればよいですか?**  
+バッチ処理を活用し、エクスポート設定を最適化して、メモリ使用量を効果的に管理します。
 
-4. **Aspose.Slides のシステム要件は何ですか?**
-   - Python 環境 (バージョン 3.6 以上) が必要で、pip 経由でインストールできます。
+**Aspose.Slides のシステム要件は何ですか?**  
+Python 環境 (バージョン 3.6 以上) が必要で、pip 経由でインストールできます。
 
-5. **Aspose.Slides をクラウド サービスと統合できますか?**
-   - はい、Aspose はさまざまなクラウド プラットフォームとの統合を容易にする API を提供します。
+**Aspose.Slides をクラウド サービスと統合できますか?**  
+はい、Aspose はさまざまなクラウド プラットフォームとの統合を容易にする API を提供します。
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)

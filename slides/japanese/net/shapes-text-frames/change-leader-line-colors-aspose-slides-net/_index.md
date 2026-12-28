@@ -139,16 +139,20 @@ Aspose.Slides for .NET を使用して、PowerPoint グラフの引き出し線�
 
 ## FAQセクション
 
-1. **Aspose.Slides for .NET は何に使用されますか?** 
-   これは、PowerPoint プレゼンテーションをプログラムで作成および操作するためのライブラリです。
-2. **Aspose.Slides で他のグラフ要素の色を変更できますか?**
-   はい、データ ポイント、軸などのさまざまなグラフ要素をカスタマイズできます。
-3. **.NET Core はサポートされていますか?**
-   はい、Aspose.Slides は .NET Standard をサポートしており、.NET Core プロジェクトと互換性があります。
-4. **一時ライセンスを申請するにはどうすればいいですか?**
-   訪問 [Asposeのウェブサイト](https://purchase.aspose.com/temporary-license/) 申請するには。
-5. **Aspose.Slides を実行するためのシステム要件は何ですか?**
-   開発環境が必要に応じて .NET Framework または .NET Core をサポートしていることを確認します。
+**Aspose.Slides for .NET は何に使用されますか?**  
+これは、PowerPoint プレゼンテーションをプログラムで作成および操作するためのライブラリです。
+
+**Aspose.Slides で他のグラフ要素の色を変更できますか?**  
+はい、データ ポイント、軸などのさまざまなグラフ要素をカスタマイズできます。
+
+**.NET Core はサポートされていますか?**  
+はい、Aspose.Slides は .NET Standard をサポートしており、.NET Core プロジェクトと互換性があります。
+
+**一時ライセンスを申請するにはどうすればいいですか?**  
+訪問 [Asposeのウェブサイト](https://purchase.aspose.com/temporary-license/) 申請するには。
+
+**Aspose.Slides を実行するためのシステム要件は何ですか?**  
+開発環境が必要に応じて .NET Framework または .NET Core をサポートしていることを確認します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/net/)
