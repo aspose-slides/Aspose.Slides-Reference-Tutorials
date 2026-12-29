@@ -258,9 +258,9 @@ Tauchen Sie ein, experimentieren Sie mit verschiedenen Übergangstypen und lasse
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-10-18  
+**Getestet mit:** Aspose.Slides 25.4 (JDK 16)  
+**Autor:** Aspose  
 
 ---
 
