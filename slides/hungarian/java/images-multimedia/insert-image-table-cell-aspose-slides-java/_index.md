@@ -158,17 +158,18 @@ Nagyméretű prezentációk szerkesztése során érdemes megfontolni a követke
 Ez az útmutató bemutatja, hogyan szúrhatsz be képet egy táblázatcellába az Aspose.Slides for Java segítségével, hogyan javíthatod a diák vizuális megjelenését és rugalmasságát. Fedezd fel az Aspose.Slides egyéb funkcióit, vagy kísérletezz különböző módszerekkel a PowerPoint diáid további fejlesztéséhez.
 
 ## GYIK szekció
-**1. kérdés: Bármilyen képformátumot használhatok táblázatcellákhoz?**
-V1: Igen, amennyiben a képformátumot a PowerPoint támogatja (pl. JPEG, PNG).
 
-**2. kérdés: Hogyan biztosíthatom, hogy a képeim jól illeszkedjenek a táblázat celláiba?**
-A2: Módosítsa a képkitöltési mód beállításait. `PictureFillMode.Stretch` segíthet kitölteni a teljes sejtteret.
+**Bármilyen képformátumot használhatok táblázatcellákhoz?**  
+Igen, amennyiben a képformátumot a PowerPoint támogatja (pl. JPEG, PNG).
 
-**3. kérdés: Mi van, ha a képem nem jelenik meg a prezentációban a mentés után?**
-A3: Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy egy meglévő képfájlra mutat.
+**Hogyan biztosíthatom, hogy a képeim jól illeszkedjenek a táblázat celláiba?**  
+Módosítsa a képkitöltési mód beállításait. `PictureFillMode.Stretch` segíthet kitölteni a teljes sejtteret.
 
-**4. kérdés: Van-e korlátozás a táblázatcellákba beszúrható képek számára?**
+**Mi van, ha a képem nem jelenik meg a prezentációban a mentés után?**  
+Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy egy meglévő képfájlra mutat.
+
+**Van-e korlátozás a táblázatcellákba beszúrható képek számára?**  
 4. válasz: Nincsenek konkrét korlátok, de a nagyméretű prezentációk vagy számos nagy felbontású kép esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/) segítségért.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/) segítségért.

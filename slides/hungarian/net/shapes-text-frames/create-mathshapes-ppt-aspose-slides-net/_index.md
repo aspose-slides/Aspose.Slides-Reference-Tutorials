@@ -147,20 +147,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre MathShape-eket és 
 Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a következő prezentációs projektedben, és tapasztald meg a programozottan továbbfejlesztett diák erejét!
 
 ## GYIK szekció
-**1. kérdés: Hogyan integrálhatom az Aspose.Slides-t egy meglévő .NET projektbe?**
-A1: Adja hozzá az Aspose.Slides csomagot NuGet segítségével, vegye fel a szükséges using direktívákat, és inicializálja a kódjában.
 
-**2. kérdés: Hozzáadhatok több matematikai blokkot egyetlen diához?**
-V2: Igen, annyi matematikai blokkot hozhat létre és adhat hozzá, amennyire szüksége van, a 4. lépés megismétlésével minden új blokk esetében.
+**Hogyan integrálhatom az Aspose.Slides-t egy meglévő .NET projektbe?**  
+Adja hozzá az Aspose.Slides csomagot NuGet segítségével, vegye fel a szükséges using direktívákat, és inicializálja a kódjában.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
+**Hozzáadhatok több matematikai blokkot egyetlen diához?**  
+Igen, annyi matematikai blokkot hozhat létre és adhat hozzá, amennyire szüksége van, a 4. lépés megismétlésével minden új blokk esetében.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
 3. válasz: Gyakori problémák lehetnek a könyvtár helytelen beállítása vagy a licencelési problémák. Győződjön meg arról, hogy minden függőség megfelelően van telepítve és konfigurálva.
 
-**4. kérdés: Lehetséges-e meglévő diákat módosítani az Aspose.Slides használatával?**
-A4: Természetesen betölthet egy meglévő prezentációt, elérhet bizonyos diákat, és programozottan is végezhet módosításokat.
+**Lehetséges-e meglévő diákat módosítani az Aspose.Slides használatával?**  
+Természetesen betölthet egy meglévő prezentációt, elérhet bizonyos diákat, és programozottan is végezhet módosításokat.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A5: Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével, és fontolja meg az összetett feladatok kisebb műveletekre bontását.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével, és fontolja meg az összetett feladatok kisebb műveletekre bontását.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/)

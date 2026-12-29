@@ -98,19 +98,19 @@ Az Aspose.Slides használatakor az optimális teljesítmény érdekében vegye f
 Megtanultad, hogyan állíthatsz be egyéni betűtípus-tartalék szabályokat az Aspose.Slides for Java segítségével, ami javítja a prezentációid konzisztenciáját és minőségét, különösen többnyelvű környezetben. Az Aspose.Slides további felfedezéséhez érdemes lehet további funkciókat is kipróbálni, például a diakezelést vagy a diagramintegrációt. Kísérletezz különböző beállításokkal, hogy lásd, milyen hatással vannak a prezentációd megjelenésére.
 ## GYIK szekció
 
-**1. kérdés: Mi a teendő, ha nem érhető el tartalék betűtípus a rendszeremen?**  
+**Mi a teendő, ha nem érhető el tartalék betűtípus a rendszeremen?**  
 1. válasz: Győződjön meg arról, hogy a megadott betűtípusok telepítve vannak. Alternatív megoldásként válasszon több általánosan elérhető helyettesítő betűtípust.
 
-**2. kérdés: Hogyan frissíthetem az Aspose.Slides-t egy újabb verzióra?**  
+**Hogyan frissíthetem az Aspose.Slides-t egy újabb verzióra?**  
 Módosítsa a Maven vagy Gradle konfigurációját, hogy a legújabb verzióra mutasson a következő címről: [Az Aspose hivatalos weboldala](https://releases.aspose.com/slides/java/).
 
-**3. kérdés: Használhatom ezt más Java könyvtárakkal?**  
+**Használhatom ezt más Java könyvtárakkal?**  
 Igen, az Aspose.Slides jól működik más Java keretrendszerekkel együtt. A kompatibilitást a könyvtár dokumentációjának áttekintésével biztosíthatja.
 
-**4. kérdés: Vannak-e korlátozások a betűtípus-tartalék szabályokra vonatkozóan?**  
+**Vannak-e korlátozások a betűtípus-tartalék szabályokra vonatkozóan?**  
 4. válasz: A betűtípus-tartalék szabályokat a rendszerre telepített betűtípusok és azok Unicode-támogatása korlátozza.
 
-**5. kérdés: Hogyan kezeljem a kereskedelmi célú licencelést?**  
+**Hogyan kezeljem a kereskedelmi célú licencelést?**  
 Kereskedelmi alkalmazásokhoz vásároljon licencet a következő címről: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 
 ## Erőforrás

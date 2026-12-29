@@ -144,20 +144,21 @@ Az útmutató követésével megtanultad, hogyan teheted biztonságossá Aspose.
 Készen áll arra, hogy egy lépéssel tovább menjen? Érdemes lehet további biztonsági lehetőségeket is megvizsgálni, vagy más rendszerekkel integrálni a dokumentum-munkafolyamatok zökkenőmentes automatizálása érdekében.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-A1: Ez egy hatékony könyvtár, amely lehetővé teszi prezentációk programozott létrehozását, kezelését és mentését Java nyelven.
 
-**2. kérdés: Hogyan szerezhetek Aspose.Slides licencet?**
-A2: Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) licencelési lehetőségekért. Ideiglenes licencet is szerezhet tesztelési célokra.
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi prezentációk programozott létrehozását, kezelését és mentését Java nyelven.
 
-**3. kérdés: Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-V3: Igen, az Aspose hasonló könyvtárakat kínál .NET, C++, Python és más nyelvekhez.
+**Hogyan szerezhetek Aspose.Slides licencet?**  
+Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) licencelési lehetőségekért. Ideiglenes licencet is szerezhet tesztelési célokra.
 
-**4. kérdés: Hogyan állíthatok be írásvédelmi jelszót Javában az Aspose.Slides használatával?**
-A4: Használat `getProtectionManager().setWriteProtection("password")` a Presentation objektumodon.
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose hasonló könyvtárakat kínál .NET, C++, Python és más nyelvekhez.
 
-**5. kérdés: Mit tegyek, ha a prezentációs fájlom mentése nem történik meg megfelelően?**
-V5: Győződjön meg arról, hogy a könyvtár létezik, és hogy rendelkezik írási jogosultságokkal. Ellenőrizze azt is, hogy nincsenek-e kivételek a mentési művelet során.
+**Hogyan állíthatok be írásvédelmi jelszót Javában az Aspose.Slides használatával?**  
+Használat `getProtectionManager().setWriteProtection("password")` a Presentation objektumodon.
+
+**Mit tegyek, ha a prezentációs fájlom mentése nem történik meg megfelelően?**  
+Győződjön meg arról, hogy a könyvtár létezik, és hogy rendelkezik írási jogosultságokkal. Ellenőrizze azt is, hogy nincsenek-e kivételek a mentési művelet során.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)

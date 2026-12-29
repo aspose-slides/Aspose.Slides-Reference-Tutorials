@@ -86,19 +86,19 @@ Azzal, hogy elsajátítod, hogyan zárolhatod és oldhatod fel a táblázatok k�
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes áttanulmányozni a kiterjedt dokumentációját, vagy kipróbálni további funkciókat, például diaátmeneteket és animációkat.
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides for .NET programot?**  
+**Hogyan telepíthetem az Aspose.Slides for .NET programot?**  
 1. válasz: Használja a megadott telepítési módszereket a .NET CLI, a Package Manager vagy a NuGet felhasználói felületén keresztül a projektbe való integráláshoz.
 
-**2. kérdés: Zárolhatom a táblázatokon kívüli alakzatok képarányát?**  
+**Zárolhatom a táblázatokon kívüli alakzatok képarányát?**  
 2. válasz: Igen, ez a funkció a PowerPoint összes támogatott alakzattípusára vonatkozik.
 
-**3. kérdés: Mit tegyek, ha a táblázatom nem a várt módon méreteződik át?**  
+**Mit tegyek, ha a táblázatom nem a várt módon méreteződik át?**  
 Ellenőrizze, hogy a táblázat helyesen van-e azonosítva, és hogy nincsenek-e ütköző diaelemek, amelyek befolyásolják azt.
 
-**4. kérdés: Hogyan kezelhetem az Aspose.Slides licenceit?**  
+**Hogyan kezelhetem az Aspose.Slides licenceit?**  
 4. válasz: Kezdje egy ingyenes próbaverzióval, vagy szerezzen be egy ideiglenes licencet az Aspose-tól. Hosszú távú használat esetén érdemes megfontolni egy licenc megvásárlását.
 
-**5. kérdés: Vannak-e teljesítménybeli ajánlott eljárások az Aspose.Slides .NET alkalmazásokban való használatához?**  
+**Vannak-e teljesítménybeli ajánlott eljárások az Aspose.Slides .NET alkalmazásokban való használatához?**  
 Optimalizálás csak a szükséges elemek feldolgozásával, és hatékony memóriakezelés biztosítása megfelelő selejtezési mintákon keresztül.
 
 ## Erőforrás

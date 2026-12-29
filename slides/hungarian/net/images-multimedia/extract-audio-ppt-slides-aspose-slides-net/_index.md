@@ -163,20 +163,20 @@ Készen állsz, hogy ezt a következő projektedben megvalósítsd? Próbáld ki
 
 ## GYIK szekció
 
-**1. kérdés: Mi a fő felhasználási esete a hanganyag kinyerésének PowerPoint diákból?**
-A1: A hanganyagok kinyerése a multimédiás prezentációk minőségét javítja azáltal, hogy szinkronizált hangeffektusokat vagy zenét ad közvetlenül a diaátmenetekből.
+**Mi a fő felhasználási esete a hanganyag kinyerésének PowerPoint diákból?**  
+A hanganyagok kinyerése a multimédiás prezentációk minőségét javítja azáltal, hogy szinkronizált hangeffektusokat vagy zenét ad közvetlenül a diaátmenetekből.
 
-**2. kérdés: Ki tudok vonni hangot egy prezentáció összes diájából?**
-A2: A hang kinyerése csak akkor lehetséges, ha a dia beágyazott hangadatokkal rendelkező átmeneti effekteket tartalmaz.
+**Ki tudok vonni hangot egy prezentáció összes diájából?**  
+A hang kinyerése csak akkor lehetséges, ha a dia beágyazott hangadatokkal rendelkező átmeneti effekteket tartalmaz.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat az Aspose.Slides segítségével?**
-A3: Csak a szükséges tárgylemezeket töltse be, és mindig dobja ki `Presentation` tárgyak használat után a memória hatékony kezelése érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat az Aspose.Slides segítségével?**  
+Csak a szükséges tárgylemezeket töltse be, és mindig dobja ki `Presentation` tárgyak használat után a memória hatékony kezelése érdekében.
 
-**4. kérdés: Mit tegyek, ha a kivont hanganyag nem játssza le megfelelően?**
-A4: Ellenőrizze, hogy az átmeneti effektus érvényes hangadatokat tartalmaz-e, és győződjön meg arról, hogy a fájlelérési utak helyesek.
+**Mit tegyek, ha a kivont hanganyag nem játssza le megfelelően?**  
+Ellenőrizze, hogy az átmeneti effektus érvényes hangadatokat tartalmaz-e, és győződjön meg arról, hogy a fájlelérési utak helyesek.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Slides for .NET használatára különböző operációs rendszereken?**
-V5: Az Aspose.Slides for .NET platformfüggetlen, de mindig ellenőrizze a kompatibilitást az adott operációs rendszer verziójával.
+**Vannak-e korlátozások az Aspose.Slides for .NET használatára különböző operációs rendszereken?**  
+Az Aspose.Slides for .NET platformfüggetlen, de mindig ellenőrizze a kompatibilitást az adott operációs rendszer verziójával.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)

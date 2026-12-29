@@ -183,20 +183,21 @@ Most már megtanultad, hogyan hozhatsz létre és szabhatsz testre prezentáció
 Fedezzen fel további funkciókat a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/), kísérletezzen különböző formákkal és effektusokkal, vagy integrálja ezeket a képességeket nagyobb projektekbe.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides for Java programot prezentációk készítéséhez a nulláról?**
-V1: Igen! Lehetővé teszi, hogy egy üres prezentációval kezdjen, vagy meglévőket importáljon.
 
-**2. kérdés: Hogyan adhatok hozzá képeket az alakzataimhoz az Aspose.Slides for Java programban?**
-A2: Használja a `addPictureFrame` metódust, megadva a képfájlt és a kívánt keretforma-típust.
+**Használhatom az Aspose.Slides for Java programot prezentációk készítéséhez a nulláról?**  
+Igen! Lehetővé teszi, hogy egy üres prezentációval kezdjen, vagy meglévőket importáljon.
 
-**3. kérdés: Milyen formátumokban menthetek prezentációkat az Aspose.Slides for Java használatával?**
-A3: Különböző formátumokban menthet, például PPTX, PDF és egyebekben.
+**Hogyan adhatok hozzá képeket az alakzataimhoz az Aspose.Slides for Java programban?**  
+Használja a `addPictureFrame` metódust, megadva a képfájlt és a kívánt keretforma-típust.
 
-**4. kérdés: Vannak-e korlátozások a szöveg formázására az Aspose.Slides for Java használatával?**
-A4: Bár kiterjedt, egyes nagyon specifikus stílusok további megkerülő megoldásokat igényelhetnek.
+**Milyen formátumokban menthetek prezentációkat az Aspose.Slides for Java használatával?**  
+Különböző formátumokban menthet, például PPTX, PDF és egyebekben.
 
-**5. kérdés: Hogyan kezelhetem a diaátmeneteket az Aspose.Slides for Java használatával?**
-A5: Használja a `setTransitionType` módszer diákon különböző átmeneti effektusok alkalmazásához.
+**Vannak-e korlátozások a szöveg formázására az Aspose.Slides for Java használatával?**  
+Bár kiterjedt, egyes nagyon specifikus stílusok további megkerülő megoldásokat igényelhetnek.
+
+**Hogyan kezelhetem a diaátmeneteket az Aspose.Slides for Java használatával?**  
+Használja a `setTransitionType` módszer diákon különböző átmeneti effektusok alkalmazásához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)

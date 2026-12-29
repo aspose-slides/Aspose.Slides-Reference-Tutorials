@@ -129,20 +129,21 @@ Fedezze fel a további lehetőségeket a funkció nagyobb projektekbe való inte
 Próbáld ki ezt a megoldást még ma! Mindössze néhány sornyi kóddal átalakíthatod az egyenletek kezelését a prezentációkban.
 
 ## GYIK szekció
-**1. kérdés: Mi van, ha hibát tapasztalok a telepítés során?**
-V: Ellenőrizd a Python és a PIP verzióidat. Győződj meg róla, hogy megfelelnek az Aspose.Slides követelményeinek. Ha a problémák továbbra is fennállnak, fordulj a következőhöz: [dokumentáció](https://reference.aspose.com/slides/python-net/).
 
-**2. kérdés: Használható ez termelési környezetben?**
-V: Igen, de érdemes lehet teljes licencet szerezni a korlátozások megszüntetése érdekében.
+**Mi van, ha hibát tapasztalok a telepítés során?**  
+Ellenőrizd a Python és a PIP verzióidat. Győződj meg róla, hogy megfelelnek az Aspose.Slides követelményeinek. Ha a problémák továbbra is fennállnak, fordulj a következőhöz: [dokumentáció](https://reference.aspose.com/slides/python-net/).
 
-**3. kérdés: Hogyan kezeljem a bonyolultabb egyenleteket?**
-A: Bontsd le őket kisebb részekre a következő használatával: `MathematicalText` metódusokat, és kösd össze őket az ábrán látható módon.
+**Használható ez termelési környezetben?**  
+Igen, de érdemes lehet teljes licencet szerezni a korlátozások megszüntetése érdekében.
 
-**4. kérdés: Támogatott más matematikai szimbólumok is?**
-A: Az Aspose.Slides különféle LaTeX matematikai szimbólumokat támogat. Lásd a [dokumentáció](https://reference.aspose.com/slides/python-net/) a teljes listáért.
+**Hogyan kezeljem a bonyolultabb egyenleteket?**  
+Bontsd le őket kisebb részekre a következő használatával: `MathematicalText` metódusokat, és kösd össze őket az ábrán látható módon.
 
-**5. kérdés: Mi a legjobb módja a segítségkérésnek, ha elakadok?**
-V: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) vagy további támogatásért tekintse meg a közösségi forrásokat.
+**Támogatott más matematikai szimbólumok is?**  
+Az Aspose.Slides különféle LaTeX matematikai szimbólumokat támogat. Lásd a [dokumentáció](https://reference.aspose.com/slides/python-net/) a teljes listáért.
+
+**Mi a legjobb módja a segítségkérésnek, ha elakadok?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) vagy további támogatásért tekintse meg a közösségi forrásokat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

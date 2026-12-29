@@ -144,20 +144,21 @@ Az útmutató követésével megtanultad, hogyan alkalmazhatsz színátmenetes k
 Javasoljuk, hogy merüljön el mélyebben az Aspose.Slides Java-verziójában, és aknázza ki a benne rejlő összes lehetőséget. Bármilyen kérdés vagy támogatás esetén látogassa meg a következőt: [Aspose Fórumok](https://forum.aspose.com/c/slides/11).
 
 ## GYIK szekció
-**1. kérdés: Alkalmazhatok színátmeneteket más alakzattípusokra?**
-V1: Igen, hasonló módszereket használhat színátmenetes kitöltések alkalmazására az Aspose.Slides által támogatott különféle alakzatokra.
 
-**2. kérdés: Hogyan tudom megváltoztatni a színátmenet irányát?**
-A2: Használat `setGradientDirection()` olyan lehetőségekkel, mint `FromCenter`, `FromCorner1`, és `FromCorner2`.
+**Alkalmazhatok színátmeneteket más alakzattípusokra?**  
+Igen, hasonló módszereket használhat színátmenetes kitöltések alkalmazására az Aspose.Slides által támogatott különféle alakzatokra.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
+**Hogyan tudom megváltoztatni a színátmenet irányát?**  
+Használat `setGradientDirection()` olyan lehetőségekkel, mint `FromCenter`, `FromCorner1`, és `FromCorner2`.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
 3. válasz: Gyakori problémák lehetnek a helytelen fájlelérési utak, az eltérő JDK-verziók, vagy a nagyméretű prezentációkhoz nem elegendő memória.
 
-**4. kérdés: Használhatom az Aspose.Slides-t egy kereskedelmi projektben?**
-A4: Igen, miután megvásároltam a licencet a következőtől: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.Slides-t egy kereskedelmi projektben?**  
+Igen, miután megvásároltam a licencet a következőtől: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-A5: Nyújtsd ki a kezed a következőn keresztül: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Nyújtsd ki a kezed a következőn keresztül: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** Tudjon meg többet az Aspose.Slides funkcióiról itt: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).

@@ -90,19 +90,19 @@ A képkivágás eltávolításának elsajátítása számos esetben hasznos lehe
 Most már elsajátítottad, hogyan távolíthatsz el levágott területeket a PowerPoint képkereteiből az Aspose.Slides Pythonhoz segítségével. Fedezd fel a könyvtár további funkcióit, és integráld ezt a funkciót nagyobb projektekbe. Próbáld ki ezt a megoldást még ma!
 ## GYIK szekció
 
-**1. kérdés: Mi van, ha az alakzatom nem képkeret?**  
+**Mi van, ha az alakzatom nem képkeret?**  
 Hívás előtt győződjön meg arról, hogy helyesen azonosítja az alakzatokat PictureFrame-ként `delete_picture_cropped_areas`.
 
-**2. kérdés: Hogyan kezelhetem a különböző képformátumokat a PowerPointban?**  
+**Hogyan kezelhetem a különböző képformátumokat a PowerPointban?**  
 Az Aspose.Slides számos képformátumot támogat; a támogatott típusokat és konverziós módszereket a dokumentációban találja.
 
-**3. kérdés: Automatizálhatom ezt a folyamatot több diára vonatkozóan?**  
+**Automatizálhatom ezt a folyamatot több diára vonatkozóan?**  
 Igen, az egyes diákon található összes alakzaton végigmegyek a szükséges körbevágás eltávolításához.
 
-**4. kérdés: Milyen előnyei vannak az Aspose.Slides használatának a natív PowerPoint funkciókkal szemben?**  
+**Milyen előnyei vannak az Aspose.Slides használatának a natív PowerPoint funkciókkal szemben?**  
 Az Aspose.Slides a PowerPoint natív beállításain túlmutató, kiterjedt programozási lehetőségeket kínál az automatizáláshoz és a testreszabáshoz.
 
-**5. kérdés: Hogyan javíthatom ki a szkriptben előforduló hibákat?**  
+**Hogyan javíthatom ki a szkriptben előforduló hibákat?**  
 Használja a Python hibakereső eszközeit, és tekintse meg az Aspose dokumentációját a hibaüzenetek hatékony megoldásához.
 
 ## Erőforrás

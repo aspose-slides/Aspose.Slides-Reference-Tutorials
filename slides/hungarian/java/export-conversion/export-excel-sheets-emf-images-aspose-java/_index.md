@@ -157,20 +157,21 @@ Az oktatóanyag követésével megkapod azokat az eszközöket, amelyekkel Excel
 Készen állsz arra, hogy adatprezentációs készségeidet a következő szintre emeld? Próbáld ki ezt a megoldást még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi az EMF, és miért érdemes használni PowerPoint-bemutatókban?**
-A1: Az EMF (Enhanced Metafile) egy grafikus fájlformátum, amely támogatja a nagy felbontású képeket, így ideális a részletes Excel-diagramokhoz a PowerPointban.
 
-**2. kérdés: Exportálhatok egyszerre több munkalapot egy Excel-munkafüzetből?**
-A2: Igen, menjen végig az összes munkalapon, és alkalmazza ugyanazt a renderelési logikát minden egyes lapra.
+**Mi az EMF, és miért érdemes használni PowerPoint-bemutatókban?**  
+Az EMF (Enhanced Metafile) egy grafikus fájlformátum, amely támogatja a nagy felbontású képeket, így ideális a részletes Excel-diagramokhoz a PowerPointban.
 
-**3. kérdés: Hogyan oldhatom meg a könyvtárkompatibilitással kapcsolatos problémákat?**
+**Exportálhatok egyszerre több munkalapot egy Excel-munkafüzetből?**  
+Igen, menjen végig az összes munkalapon, és alkalmazza ugyanazt a renderelési logikát minden egyes lapra.
+
+**Hogyan oldhatom meg a könyvtárkompatibilitással kapcsolatos problémákat?**  
 3. válasz: Ellenőrizze az Aspose dokumentációját a verzióspecifikus irányelvekért, és győződjön meg arról, hogy a JDK kompatibilis.
 
-**4. kérdés: Lehetséges a diaelrendezések testreszabása képek hozzáadásakor?**
-A4: Igen, válasszon ki különböző diaelrendezéseket a következőből: `pres.getLayoutSlides()` szükség szerint.
+**Lehetséges a diaelrendezések testreszabása képek hozzáadásakor?**  
+Igen, válasszon ki különböző diaelrendezéseket a következőből: `pres.getLayoutSlides()` szükség szerint.
 
-**5. kérdés: Mit tegyek, ha az exportált képek torzanak a PowerPointban?**
-V5: Ellenőrizze, hogy a képfelbontási beállítások megfelelnek-e a prezentáció megjelenítési követelményeinek.
+**Mit tegyek, ha az exportált képek torzanak a PowerPointban?**  
+Ellenőrizze, hogy a képfelbontási beállítások megfelelnek-e a prezentáció megjelenítési követelményeinek.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

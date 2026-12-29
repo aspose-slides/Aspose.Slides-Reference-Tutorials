@@ -143,17 +143,17 @@ Következő lépések? Kísérletezz különböző hangbeállításokkal, és in
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan adhatok hozzá több hangfájlt egyetlen diához?
-- Hívás `AddAudioFrameEmbedded` minden beágyazni kívánt hangfájlhoz, ennek megfelelően módosítva a koordinátáikat.
+**Hogyan adhatok hozzá több hangfájlt egyetlen diához?**  
+Hívás `AddAudioFrameEmbedded` minden beágyazni kívánt hangfájlhoz, ennek megfelelően módosítva a koordinátáikat.
 
-**2. kérdés:** Használhatok különböző hangformátumokat az Aspose.Slides .NET-tel?
-- Igen, az Aspose.Slides különféle hangformátumokat támogat. A kompatibilitás ellenőrzésével ellenőrizheti a dokumentációt.
+**Használhatok különböző hangformátumokat az Aspose.Slides .NET-tel?**  
+Igen, az Aspose.Slides különféle hangformátumokat támogat. A kompatibilitás ellenőrzésével ellenőrizheti a dokumentációt.
 
-**3. kérdés:** Mi van, ha a prezentációm összeomlik hanganyag lejátszása közben?
-- Ellenőrizze, hogy a rendszer médialejátszójának beállításai kompatibilisek-e, és hogy elegendő erőforrás áll-e rendelkezésre.
+**Mi van, ha a prezentációm összeomlik hanganyag lejátszása közben?**  
+Ellenőrizze, hogy a rendszer médialejátszójának beállításai kompatibilisek-e, és hogy elegendő erőforrás áll-e rendelkezésre.
 
-**4. negyedév:** Hogyan frissíthetek egy meglévő hangkeretet egy dián?
-- Hozzáférés a konkréthoz `IAudioFrame` objektumot a diagyűjteményedben, majd szükség szerint módosítsd a tulajdonságait.
+**Hogyan frissíthetek egy meglévő hangkeretet egy dián?**  
+Hozzáférés a konkréthoz `IAudioFrame` objektumot a diagyűjteményedben, majd szükség szerint módosítsd a tulajdonságait.
 
 **5. kérdés:** Képes az Aspose.Slides kezelni a sok multimédiás elemet tartalmazó nagyméretű prezentációkat?
 - Igen, de az optimális működés érdekében vegye figyelembe a teljesítményre vonatkozó tippeket és az erőforrás-gazdálkodást.

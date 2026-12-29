@@ -108,19 +108,19 @@ Az útmutató követésével megtanultad, hogyan állíthatod be a diák méret�
 Fedezd fel az Aspose.Slides további funkcióit, például animációk hozzáadását vagy prezentációk konvertálását különböző formátumokba. Alkalmazd ezeket a megoldásokat a következő projektedben!
 ## GYIK szekció
 
-**1. kérdés: Mi a teendő, ha a dia mérete a Méretezés alkalmazása után is torzulva jelenik meg?**  
+**Mi a teendő, ha a dia mérete a Méretezés alkalmazása után is torzulva jelenik meg?**  
 Győződjön meg róla, hogy a megfelelő méretarányt és méreteket használja. Ellenőrizze a kódot az esetleges elgépelések szempontjából.
 
-**2. kérdés: Beállíthatok minden diákhoz külön-külön különböző méreteket?**  
+**Beállíthatok minden diákhoz külön-külön különböző méreteket?**  
 Igen, minden diákon végighaladva, és a méretüket egy cikluson belül külön-külön beállítva.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat az Aspose.Slides segítségével?**  
 A diák kötegelt feldolgozása és a már nem szükséges objektumok eltávolítása a memóriahasználat optimalizálása érdekében.
 
-**4. kérdés: Van mód a változtatások előnézetére a prezentáció mentése előtt?**  
+**Van mód a változtatások előnézetére a prezentáció mentése előtt?**  
 Az Aspose renderelési képességeinek használatával képeket vagy miniatűröket hozhat létre előnézetekhez.
 
-**5. kérdés: Zökkenőmentesen integrálhatom ezt a funkciót a meglévő Java alkalmazásokba?**  
+**Zökkenőmentesen integrálhatom ezt a funkciót a meglévő Java alkalmazásokba?**  
 Igen, amennyiben helyesen konfigurálta a projektet az Aspose.Slides és annak függőségeivel.
 
 ## Erőforrás

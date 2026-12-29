@@ -207,14 +207,14 @@ Készen állsz az indulásra? Vezesd be ezeket a funkciókat még ma, és nézd 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan oldhatom meg a könyvtárak létrehozásával kapcsolatos problémákat?**
+**Hogyan oldhatom meg a könyvtárak létrehozásával kapcsolatos problémákat?**  
 1. válasz: Győződjön meg arról, hogy rendelkezik a szükséges fájlrendszer-engedélyekkel. Használja a try-catch blokkokat a kivételek szabályos kezeléséhez.
 
-**2. kérdés: Mi van, ha a prezentációm nem mentődik el megfelelően?**
-A2: Ellenőrizze, hogy a könyvtár elérési útja helyes és elérhető-e, és győződjön meg arról, hogy van elegendő lemezterület.
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Ellenőrizze, hogy a könyvtár elérési útja helyes és elérhető-e, és győződjön meg arról, hogy van elegendő lemezterület.
 
-**3. kérdés: Használhatom az Aspose.Slides-t más Java-alapú alkalmazásokhoz?**
-A3: Igen, jól integrálható asztali és webes alkalmazásokkal egyaránt. Fedezze fel az API-ját a változatos funkciókért.
+**Használhatom az Aspose.Slides-t más Java-alapú alkalmazásokhoz?**  
+Igen, jól integrálható asztali és webes alkalmazásokkal egyaránt. Fedezze fel az API-ját a változatos funkciókért.
 
-**4. kérdés: Vannak alternatívái az Aspose.Slides-nek SmartArt létrehozásához Java-ban?**
-A4: Bár az Aspose.Slides széleskörű funkciói és könnyű használhatósága miatt erősen ajánlott, érdemes lehet más könyvtárakat is megvizsgálni, ha speciális igények merülnek fel.
+**Vannak alternatívái az Aspose.Slides-nek SmartArt létrehozásához Java-ban?**  
+Bár az Aspose.Slides széleskörű funkciói és könnyű használhatósága miatt erősen ajánlott, érdemes lehet más könyvtárakat is megvizsgálni, ha speciális igények merülnek fel.

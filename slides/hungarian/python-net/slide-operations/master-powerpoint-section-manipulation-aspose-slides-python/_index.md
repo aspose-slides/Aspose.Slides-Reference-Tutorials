@@ -127,20 +127,21 @@ Elsajátítottad a PowerPoint-szekciók kezelésének alapjait az Aspose.Slides 
 - Integrálja az Aspose.Slides-t más Python könyvtárakkal az átfogó dokumentumfeldolgozási megoldások érdekében.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
 1. válasz: Igen, kezdje az ingyenes próbaverzióval. A teljes funkciók eléréséhez érdemes lehet ideiglenes vagy megvásárolni egy licencet.
 
-**2. kérdés: Hogyan kezeljem a hibákat, ha a bemutatómban nincsenek szakaszok?**
-A2: Használj try-except blokkokat a fogáshoz és a kezeléshez `IndexError` kivételek kecsesen.
+**Hogyan kezeljem a hibákat, ha a bemutatómban nincsenek szakaszok?**  
+Használj try-except blokkokat a fogáshoz és a kezeléshez `IndexError` kivételek kecsesen.
 
-**3. kérdés: Lehetséges a diaátmenetek manipulálása az Aspose.Slides Python segítségével?**
-V3: Igen, az Aspose.Slides támogatja a diaátmenetek programozott kezelését.
+**Lehetséges a diaátmenetek manipulálása az Aspose.Slides Python segítségével?**  
+Igen, az Aspose.Slides támogatja a diaátmenetek programozott kezelését.
 
-**4. kérdés: Konvertálhatok prezentációkat más formátumokba az Aspose.Slides segítségével?**
-A4: Természetesen! Exportálja prezentációját különféle formátumokba, például PDF-be és képekbe.
+**Konvertálhatok prezentációkat más formátumokba az Aspose.Slides segítségével?**  
+Természetesen! Exportálja prezentációját különféle formátumokba, például PDF-be és képekbe.
 
-**5. kérdés: Mit tegyek, ha váratlan viselkedést tapasztalok a diák átrendezésekor?**
-V5: Győződjön meg arról, hogy a szakaszindexek helyesen vannak hivatkozva. A hibakereséshez nyomtassa ki a köztes lépéseket az érthetőség kedvéért.
+**Mit tegyek, ha váratlan viselkedést tapasztalok a diák átrendezésekor?**  
+Győződjön meg arról, hogy a szakaszindexek helyesen vannak hivatkozva. A hibakereséshez nyomtassa ki a köztes lépéseket az érthetőség kedvéért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

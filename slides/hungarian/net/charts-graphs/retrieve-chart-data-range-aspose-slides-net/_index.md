@@ -121,17 +121,17 @@ Ez az oktatóanyag a diagram adattartományainak lekérését mutatta be az Aspo
 
 ## GYIK szekció
 
-**1. kérdés:** Milyen rendszerkövetelmények szükségesek az Aspose.Slides .NET használatához?
-- **V:** Kompatibilis .NET környezet és alapvető C# programozási ismeretek szükségesek.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Slides .NET használatához?**  
+Kompatibilis .NET környezet és alapvető C# programozási ismeretek szükségesek.
 
-**2. kérdés:** Hogyan kezelhetek nagy adathalmazokat diagramokban a teljesítményromlás nélkül?
-- **V:** Hatékony adatszerkezeteket használ és a memóriát az objektumok gyors megsemmisítésével kezeli.
+**Hogyan kezelhetek nagy adathalmazokat diagramokban a teljesítményromlás nélkül?**  
+Hatékony adatszerkezeteket használ és a memóriát az objektumok gyors megsemmisítésével kezeli.
 
-**3. kérdés:** Az Aspose.Slides működhet több diagramtípust tartalmazó prezentációkkal?
-- **V:** Igen, különféle diagramtípusokat támogat. Győződjön meg róla, hogy a megfelelőt használja. `ChartType` diagramok hozzáadásakor.
+**Az Aspose.Slides működhet több diagramtípust tartalmazó prezentációkkal?**  
+Igen, különféle diagramtípusokat támogat. Győződjön meg róla, hogy a megfelelőt használja. `ChartType` diagramok hozzáadásakor.
 
-**4. negyedév:** Mi a teendő, ha hibákba ütközöm az adattartományok lekérése során?
-- **V:** Ellenőrizd, hogy a diagram megfelelően ki van-e töltve, és létezik-e a dián.
+**Mi a teendő, ha hibákba ütközöm az adattartományok lekérése során?**  
+Ellenőrizd, hogy a diagram megfelelően ki van-e töltve, és létezik-e a dián.
 
 **5. kérdés:** Hogyan frissíthetem a diagram adatait programozottan?
 - **V:** Az Aspose.Slides metódusok segítségével közvetlenül a kódodban manipulálhatod a diagram adatobjektumait.

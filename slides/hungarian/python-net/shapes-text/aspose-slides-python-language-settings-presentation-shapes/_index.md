@@ -111,20 +111,21 @@ Az útmutató követésével megtanultad, hogyan állíthatod be a nyelvi beáll
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Kísérletezz az Aspose.Slides-szal, és fedezz fel további funkciókat, amelyekkel egyszerűsítheted a munkafolyamatodat.
 
 ## GYIK szekció
-**1. kérdés: Hogyan módosíthatom a nyelvi azonosítót a kódomban?**
-A1: Csere `"en-GB"` a kívánt ISO 639-2 nyelvi kóddal, például `"fr-FR"` franciának.
 
-**2. kérdés: Hatékonyan tudja-e kezelni az Aspose.Slides a nagyméretű prezentációkat?**
-A2: Igen, de gondoskodjon az erőforrások megfelelő kezeléséről azáltal, hogy megszabadul a teljesítmény fenntartásához már nem szükséges objektumoktól.
+**Hogyan módosíthatom a nyelvi azonosítót a kódomban?**  
+Csere `"en-GB"` a kívánt ISO 639-2 nyelvi kóddal, például `"fr-FR"` franciának.
 
-**3. kérdés: Szükséges-e Aspose.Slides Python licenc?**
+**Hatékonyan tudja-e kezelni az Aspose.Slides a nagyméretű prezentációkat?**  
+Igen, de gondoskodjon az erőforrások megfelelő kezeléséről azáltal, hogy megszabadul a teljesítmény fenntartásához már nem szükséges objektumoktól.
+
+**Szükséges-e Aspose.Slides Python licenc?**  
 3. válasz: Az ideiglenes próbalicenc teljes hozzáférést biztosít a kiértékelés során. Folyamatos használathoz előfizetés vásárlása ajánlott.
 
-**4. kérdés: Integrálhatom az Aspose.Slides-t más alkalmazásokkal?**
-A4: Igen, az Aspose.Slides különféle integrációkat támogat, és különböző rendszerekkel együtt használható a prezentációs feladatok automatizálására.
+**Integrálhatom az Aspose.Slides-t más alkalmazásokkal?**  
+Igen, az Aspose.Slides különféle integrációkat támogat, és különböző rendszerekkel együtt használható a prezentációs feladatok automatizálására.
 
-**5. kérdés: Hol találok további dokumentációt az Aspose.Slides Pythonhoz való használatáról?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további dokumentációt az Aspose.Slides Pythonhoz való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

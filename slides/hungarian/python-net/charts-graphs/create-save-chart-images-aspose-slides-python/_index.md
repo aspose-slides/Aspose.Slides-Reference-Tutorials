@@ -151,20 +151,21 @@ Fedezzen fel további testreszabási lehetőségeket a [Az Aspose.Slides dokumen
 Készen állsz lenyűgöző prezentációk készítésére? Próbáld ki még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan szabhatom testre a diagramom megjelenését?**
-A1: Az Aspose.Slides gazdag tulajdonságkészletének használatával módosíthatja a színeket, betűtípusokat és stílusokat. Lásd: [Az Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) részletes példákért.
 
-**2. kérdés: Különböző típusú diagramokat hozhatok létre?**
-A2: Igen! Az Aspose.Slides különféle diagramtípusokat támogat, például kör-, vonal- és oszlopdiagramokat. Ellenőrizze a `ChartType` opciók felsorolása.
+**Hogyan szabhatom testre a diagramom megjelenését?**  
+Az Aspose.Slides gazdag tulajdonságkészletének használatával módosíthatja a színeket, betűtípusokat és stílusokat. Lásd: [Az Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) részletes példákért.
 
-**3. kérdés: Lehetséges ez a folyamat kötegelt módon automatizálni?**
-V3: Teljesen egyértelmű. Létrehozhat olyan szkripteket, amelyek végighaladnak az adathalmazokon vagy a prezentációs sablonokon, így hatékonyan generálva több kimenetet.
+**Különböző típusú diagramokat hozhatok létre?**  
+Igen! Az Aspose.Slides különféle diagramtípusokat támogat, például kör-, vonal- és oszlopdiagramokat. Ellenőrizze a `ChartType` opciók felsorolása.
 
-**4. kérdés: Hogyan kezelhetem az Aspose.Slides licencelési problémáit?**
+**Lehetséges ez a folyamat kötegelt módon automatizálni?**  
+Teljesen egyértelmű. Létrehozhat olyan szkripteket, amelyek végighaladnak az adathalmazokon vagy a prezentációs sablonokon, így hatékonyan generálva több kimenetet.
+
+**Hogyan kezelhetem az Aspose.Slides licencelési problémáit?**  
 4. válasz: Kezdje ingyenes próbaverzióval vagy ideiglenes licenccel fejlesztési célokra, és vásároljon teljes licencet éles használatra innen: [Az Aspose beszerzési oldala](https://purchase.aspose.com/buy).
 
-**5. kérdés: Mi van, ha a prezentációmat különböző formátumokban kell exportálni?**
-V5: Az Aspose.Slides támogatja a prezentációk exportálását különféle formátumokban, például PDF, XPS vagy képfájlokban. Használja a `SaveFormat` felsorolás a kívánt kimeneti formátum megadásához.
+**Mi van, ha a prezentációmat különböző formátumokban kell exportálni?**  
+Az Aspose.Slides támogatja a prezentációk exportálását különféle formátumokban, például PDF, XPS vagy képfájlokban. Használja a `SaveFormat` felsorolás a kívánt kimeneti formátum megadásához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz](https://reference.aspose.com/slides/python-net/)

@@ -175,19 +175,19 @@ Próbáld ki ezeket a technikákat a következő projektedben! Ha bármilyen pro
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
 Igen, az Aspose.Slides elérhető .NET, C++ és más platformokon.
 
-**2. kérdés: Van-e korlátja a hozzáadható alakzatok számának?**
+**Van-e korlátja a hozzáadható alakzatok számának?**  
 Nincs szigorú korlát, de nagyon nagy prezentációk esetén vedd figyelembe a teljesítménybeli szempontokat.
 
-**3. kérdés: Hogyan kezeljem a licencelési problémákat?**
+**Hogyan kezeljem a licencelési problémákat?**  
 Látogatás [Aspose vásárlási oldal](https://purchase.aspose.com/buy) vagy ideiglenes engedélyt kell kérnie, ha hosszabb értékelési időre van szüksége.
 
-**4. kérdés: Mi történik, ha elavult a Java verzióm?**
+**Mi történik, ha elavult a Java verzióm?**  
 A kompatibilitást a megfelelő osztályozó használatával biztosíthatja a build konfigurációjában.
 
-**5. kérdés: Exportálhatok prezentációkat PPTX-től eltérő formátumba?**
+**Exportálhatok prezentációkat PPTX-től eltérő formátumba?**  
 Igen, az Aspose.Slides különféle formátumokat támogat, beleértve a PDF-et és a képfájlokat.
 
 ## Erőforrás

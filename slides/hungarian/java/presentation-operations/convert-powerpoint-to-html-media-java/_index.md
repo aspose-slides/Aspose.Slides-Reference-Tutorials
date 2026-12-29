@@ -155,20 +155,21 @@ Fedezze fel az Aspose.Slides további funkcióit a hivatalos weboldalon. [dokume
 Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan alakítja át a prezentáció-terjesztési stratégiádat!
 
 ## GYIK szekció
-**1. kérdés: Konvertálhatok prezentációkat licenc nélkül?**
-V1: Igen, használhatja az Aspose.Slides próbaverzióját, de egyes funkciók korlátozottak lesznek.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A2: Optimalizálja a memóriahasználatot az erőforrások megfelelő kezelésével, és fontolja meg a nagy fájlok kisebb részekre osztását.
+**Konvertálhatok prezentációkat licenc nélkül?**  
+Igen, használhatja az Aspose.Slides próbaverzióját, de egyes funkciók korlátozottak lesznek.
 
-**3. kérdés: Lehetséges a HTML-kimenet további testreszabása?**
-A3: Természetesen! Használjon egyéni formázókat és vezérlőket a HTML-diák megjelenésének testreszabásához.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja a memóriahasználatot az erőforrások megfelelő kezelésével, és fontolja meg a nagy fájlok kisebb részekre osztását.
 
-**4. kérdés: Milyen médiatípusok támogatottak a konvertálás során?**
-A4: Az Aspose.Slides különféle médiaformátumokat támogat, beleértve a prezentációkba ágyazott videókat és hangfájlokat.
+**Lehetséges a HTML-kimenet további testreszabása?**  
+Természetesen! Használjon egyéni formázókat és vezérlőket a HTML-diák megjelenésének testreszabásához.
 
-**5. kérdés: Integrálhatom ezt a megoldást a felhőszolgáltatásokkal?**
-V5: Igen, a prezentációkat felhőalapú tárolási megoldásokkal, például az AWS S3-mal vagy az Azure Blob Storage-szal tárolhatja és dolgozhatja fel a fokozott skálázhatóság érdekében.
+**Milyen médiatípusok támogatottak a konvertálás során?**  
+Az Aspose.Slides különféle médiaformátumokat támogat, beleértve a prezentációkba ágyazott videókat és hangfájlokat.
+
+**Integrálhatom ezt a megoldást a felhőszolgáltatásokkal?**  
+Igen, a prezentációkat felhőalapú tárolási megoldásokkal, például az AWS S3-mal vagy az Azure Blob Storage-szal tárolhatja és dolgozhatja fel a fokozott skálázhatóság érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

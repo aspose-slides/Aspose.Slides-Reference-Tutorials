@@ -119,20 +119,21 @@ Az Aspose.Slides funkcióinak további felfedezéséhez érdemes lehet további 
 Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a következő projektedben, és tapasztald meg az előnyöket első kézből!
 
 ## GYIK szekció
-**1. kérdés: Konvertálhatok diákat egy PowerPoint sablonból az Aspose.Slides segítségével?**
-V1: Igen, az Aspose.Slides ugyanolyan hatékonyan tudja kezelni a sablonokat, mint a hagyományos prezentációkat. Ugyanazokat a módszereket használhatja a betöltéshez és a konvertáláshoz.
 
-**2. kérdés: Hogyan biztosíthatom a kompatibilitást a különböző .NET verziókkal?**
-A2: Az Aspose.Slides több .NET keretrendszert is támogat. A kompatibilitási problémák elkerülése érdekében ellenőrizze a dokumentációt a konkrét verziókövetelményekkel kapcsolatban.
+**Konvertálhatok diákat egy PowerPoint sablonból az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides ugyanolyan hatékonyan tudja kezelni a sablonokat, mint a hagyományos prezentációkat. Ugyanazokat a módszereket használhatja a betöltéshez és a konvertáláshoz.
 
-**3. kérdés: Lehetséges diákat kötegelt feldolgozással konvertálni?**
-A3: A kötegelt feldolgozás megvalósítható a prezentációk iterációjával és a konverziós logika programozott alkalmazásával.
+**Hogyan biztosíthatom a kompatibilitást a különböző .NET verziókkal?**  
+Az Aspose.Slides több .NET keretrendszert is támogat. A kompatibilitási problémák elkerülése érdekében ellenőrizze a dokumentációt a konkrét verziókövetelményekkel kapcsolatban.
 
-**4. kérdés: Mi van, ha licencelési hibákba ütközöm a megvalósítás során?**
+**Lehetséges diákat kötegelt feldolgozással konvertálni?**  
+A kötegelt feldolgozás megvalósítható a prezentációk iterációjával és a konverziós logika programozott alkalmazásával.
+
+**Mi van, ha licencelési hibákba ütközöm a megvalósítás során?**  
 4. válasz: Ellenőrizze a licencfájl elérési útját, és győződjön meg arról, hogy érvényes. Ideiglenes vagy teljes licenc tesztelési célokra beszerezhető az Aspose weboldaláról.
 
-**5. kérdés: Vannak testreszabási lehetőségek a kimeneti PDF-hez, például oldalmargók?**
-V5: Igen, a PDF beállításait, például az oldalméretet és a margókat, további paraméterek segítségével testreszabhatja a `Save` módszer.
+**Vannak testreszabási lehetőségek a kimeneti PDF-hez, például oldalmargók?**  
+Igen, a PDF beállításait, például az oldalméretet és a margókat, további paraméterek segítségével testreszabhatja a `Save` módszer.
 
 ## Erőforrás
 További információkért és támogatásért:

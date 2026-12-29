@@ -223,11 +223,11 @@ A következő lépések közé tartozik más funkciók, például az alakzattran
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-V: Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók létrehozásának, szerkesztésének és kezelésének automatizálását Python használatával.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók létrehozásának, szerkesztésének és kezelésének automatizálását Python használatával.
 
-**2. kérdés: Különböző módon igazíthatom az alakzatokat ezzel az eszközzel?**
-V: Igen, az alakzatokat függőlegesen vagy vízszintesen is igazíthatja, akár egyenként, akár csoportokon belül.
+**Különböző módon igazíthatom az alakzatokat ezzel az eszközzel?**  
+Igen, az alakzatokat függőlegesen vagy vízszintesen is igazíthatja, akár egyenként, akár csoportokon belül.
 
-**3. kérdés: Van elérhető ingyenes verzió?**
-A: Az Aspose.Slides ingyenes próbaverziót kínál a funkcióinak felfedezéséhez. Hosszú távú használathoz ajánlott licencet vásárolni.
+**Van elérhető ingyenes verzió?**  
+Az Aspose.Slides ingyenes próbaverziót kínál a funkcióinak felfedezéséhez. Hosszú távú használathoz ajánlott licencet vásárolni.

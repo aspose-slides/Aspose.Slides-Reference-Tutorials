@@ -128,20 +128,21 @@ Most már megtanultad, hogyan hozhatsz létre és menthetsz PowerPoint bemutató
 Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Kezdj el kísérletezni az Aspose.Slides-szal még ma!
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Slides-t?**
-V1: Igen, elérhető egy ingyenes próbaverzió, amellyel az összes funkciót kipróbálhatja. A folyamatos használathoz érdemes licencet vásárolnia.
 
-**2. kérdés: Hogyan adhatok hozzá szöveget a PowerPoint diáimhoz az Aspose.Slides használatával?**
-A2: Használja a `AddAutoShape` módszerrel `ShapeType.Rectangle`, majd állítsd be az alakzat szövegét.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elérhető egy ingyenes próbaverzió, amellyel az összes funkciót kipróbálhatja. A folyamatos használathoz érdemes licencet vásárolnia.
 
-**3. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Slides .NET Core-on történő futtatásához?**
+**Hogyan adhatok hozzá szöveget a PowerPoint diáimhoz az Aspose.Slides használatával?**  
+Használja a `AddAutoShape` módszerrel `ShapeType.Rectangle`, majd állítsd be az alakzat szövegét.
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Slides .NET Core-on történő futtatásához?**  
 3. válasz: Szüksége van a .NET Core SDK 3.1-es vagy újabb verziójára, valamint egy kompatibilis IDE-re, például a Visual Studio-ra.
 
-**4. kérdés: Hogyan kezelhetem az Aspose.Slides licencelési problémáit?**
-A4: Látogatás [Az Aspose licencoldala](https://purchase.aspose.com/buy) opciók vásárlásához vagy ideiglenes licenc beszerzéséhez értékelési célokra.
+**Hogyan kezelhetem az Aspose.Slides licencelési problémáit?**  
+Látogatás [Az Aspose licencoldala](https://purchase.aspose.com/buy) opciók vásárlásához vagy ideiglenes licenc beszerzéséhez értékelési célokra.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Slides használatával?**
-V5: Igen, hozzáférhet a közösségi fórumokhoz és a hivatalos támogatási csatornákhoz a következőn keresztül: [Aspose támogatási oldal](https://forum.aspose.com/c/slides/11).
+**Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Slides használatával?**  
+Igen, hozzáférhet a közösségi fórumokhoz és a hivatalos támogatási csatornákhoz a következőn keresztül: [Aspose támogatási oldal](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-hivatkozások a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

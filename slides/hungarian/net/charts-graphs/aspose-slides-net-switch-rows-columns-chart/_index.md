@@ -156,20 +156,20 @@ Az Aspose.Slides for .NET segítségével a diagramok sorainak és oszlopainak v
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan válthatok adatsorokat a diagramomban az Aspose.Slides használatával?**
-A1: Hozzáférés a `IChartSeries` tömböt, és szükség szerint módosítsa, ügyelve arra, hogy minden sorozatra helyesen hivatkozzon a módosítások előtt.
+**Hogyan válthatok adatsorokat a diagramomban az Aspose.Slides használatával?**  
+Hozzáférés a `IChartSeries` tömböt, és szükség szerint módosítsa, ügyelve arra, hogy minden sorozatra helyesen hivatkozzon a módosítások előtt.
 
-**2. kérdés: Milyen licencopciók érhetők el az Aspose.Slides-hez?**
+**Milyen licencopciók érhetők el az Aspose.Slides-hez?**  
 2. válasz: Ingyenes próbaverzióval kezdhet, ideiglenes licencet szerezhet hosszabb távú teszteléshez, vagy teljes licencet vásárolhat hosszú távú használatra. Látogassa meg a következőt: [Aspose vásárlás](https://purchase.aspose.com/buy) további részletekért.
 
-**3. kérdés: Integrálhatom az Aspose.Slides-t más adatforrásokkal?**
-A3: Igen, integrálható adatbázisokkal és táblázatokkal a prezentációk dinamikus frissítése érdekében.
+**Integrálhatom az Aspose.Slides-t más adatforrásokkal?**  
+Igen, integrálható adatbázisokkal és táblázatokkal a prezentációk dinamikus frissítése érdekében.
 
-**4. kérdés: Van-e korlátozás a diagram méretére az Aspose.Slides használatakor?**
-A4: Az Aspose.Slides nem szab meg semmilyen korlátot, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás a diagram méretére az Aspose.Slides használatakor?**  
+Az Aspose.Slides nem szab meg semmilyen korlátot, de a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-**5. kérdés: Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**
-A5: Segítséget kérhet a következőn keresztül: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+Segítséget kérhet a következőn keresztül: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás
 

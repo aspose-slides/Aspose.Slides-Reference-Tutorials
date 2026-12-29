@@ -141,20 +141,20 @@ Készen állsz alkalmazni ezeket a technikákat? Kezdd el még ma, és emeld a p
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-A1: Jelentkezzen egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) a hivatalos weboldalon.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Jelentkezzen egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) a hivatalos weboldalon.
 
-**2. kérdés: Ez a módszer a .NET bármely verziójával használható?**
-A2: Igen, amennyiben az Aspose.Slides által támogatott kompatibilis .NET Framework vagy Core verziót használja.
+**Ez a módszer a .NET bármely verziójával használható?**  
+Igen, amennyiben az Aspose.Slides által támogatott kompatibilis .NET Framework vagy Core verziót használja.
 
-**3. kérdés: Mi van, ha az alakzatomhoz nem tartozik szöveg?**
-A3: A `GetCoordinates` metódus null értéket ad vissza. Győződjön meg róla, hogy az alakzatok tartalmaznak szöveget, mielőtt megpróbálná lekérni a koordinátákat.
+**Mi van, ha az alakzatomhoz nem tartozik szöveg?**  
+A `GetCoordinates` metódus null értéket ad vissza. Győződjön meg róla, hogy az alakzatok tartalmaznak szöveget, mielőtt megpróbálná lekérni a koordinátákat.
 
-**4. kérdés: Hogyan optimalizálhatom a teljesítményt több dia feldolgozásakor?**
+**Hogyan optimalizálhatom a teljesítményt több dia feldolgozásakor?**  
 4. válasz: Fontolja meg a diafeldolgozás párhuzamosítását vagy a memóriahasználat optimalizálását az objektumok azonnali eltávolításával.
 
-**5. kérdés: Vannak-e korlátozások a módszer által támogatott prezentációk méretére vonatkozóan?**
-V5: Bár az Aspose.Slides robusztus, a nagyon nagy fájlok további optimalizálási technikákat igényelhetnek a zökkenőmentes teljesítmény biztosítása érdekében.
+**Vannak-e korlátozások a módszer által támogatott prezentációk méretére vonatkozóan?**  
+Bár az Aspose.Slides robusztus, a nagyon nagy fájlok további optimalizálási technikákat igényelhetnek a zökkenőmentes teljesítmény biztosítása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

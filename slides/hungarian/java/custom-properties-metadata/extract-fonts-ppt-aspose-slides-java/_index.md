@@ -154,20 +154,20 @@ Próbáld meg egy kisebb projektben megvalósítani a megoldást, hogy lásd, ho
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-V: Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék a PowerPoint-bemutatókat anélkül, hogy telepíteniük kellene a Microsoft Office-t.
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék a PowerPoint-bemutatókat anélkül, hogy telepíteniük kellene a Microsoft Office-t.
 
-**2. kérdés: Hogyan állítsam be a fejlesztői környezetemet az Aspose.Slides-hoz?**
-A: Telepítsd a JDK 16-ot, add hozzá az Aspose.Slides függőséget Maven vagy Gradle segítségével, és győződj meg róla, hogy rendelkezel a könyvtáraidban található fájlok eléréséhez szükséges jogosultságokkal.
+**Hogyan állítsam be a fejlesztői környezetemet az Aspose.Slides-hoz?**  
+Telepítsd a JDK 16-ot, add hozzá az Aspose.Slides függőséget Maven vagy Gradle segítségével, és győződj meg róla, hogy rendelkezel a könyvtáraidban található fájlok eléréséhez szükséges jogosultságokkal.
 
-**3. kérdés: Használhatom az Aspose.Slides-t más Java keretrendszerekkel, például a Spring Boot-tal?**
-V: Igen, jól integrálható bármilyen Java keretrendszerrel, lehetővé téve a PowerPoint fájlok zökkenőmentes kezelését a szélesebb körű alkalmazásokon belül.
+**Használhatom az Aspose.Slides-t más Java keretrendszerekkel, például a Spring Boot-tal?**  
+Igen, jól integrálható bármilyen Java keretrendszerrel, lehetővé téve a PowerPoint fájlok zökkenőmentes kezelését a szélesebb körű alkalmazásokon belül.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a prezentációk betöltésekor?**
-A: Győződjön meg a helyes elérési út specifikációiról és a megfelelő jogosultságokról. Ellenőrizze azt is, hogy az Aspose.Slides verziója kompatibilis-e a JDK-beállításával.
+**Milyen gyakori problémák merülnek fel a prezentációk betöltésekor?**  
+Győződjön meg a helyes elérési út specifikációiról és a megfelelő jogosultságokról. Ellenőrizze azt is, hogy az Aspose.Slides verziója kompatibilis-e a JDK-beállításával.
 
-**5. kérdés: Hogyan optimalizálhatom a memóriahasználatot nagyméretű prezentációk szerkesztése közben?**
-A: Ártalmatlanítsa `Presentation` az objektumokat azonnal használat után, és a feldolgozást kisebb darabokban érdemes megfontolni az erőforrás-fogyasztás hatékony kezelése érdekében.
+**Hogyan optimalizálhatom a memóriahasználatot nagyméretű prezentációk szerkesztése közben?**  
+Ártalmatlanítsa `Presentation` az objektumokat azonnal használat után, és a feldolgozást kisebb darabokban érdemes megfontolni az erőforrás-fogyasztás hatékony kezelése érdekében.
 
 ## Erőforrás
 

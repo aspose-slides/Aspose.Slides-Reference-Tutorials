@@ -183,20 +183,20 @@ Mostanra már alaposan ismernie kell a PPTX prezentációk XAML fájlokká konve
 
 ## GYIK szekció
 
-**1. kérdés: Exportálhatok animációkat tartalmazó diákat?**
-V1: Igen, a konvertálási folyamat során megőrizheti a diaanimációkat a következő beállítások használatával: `XamlOptions`.
+**Exportálhatok animációkat tartalmazó diákat?**  
+Igen, a konvertálási folyamat során megőrizheti a diaanimációkat a következő beállítások használatával: `XamlOptions`.
 
-**2. kérdés: Mi van, ha a prezentációm multimédiás elemeket tartalmaz?**
-A2: Az Aspose.Slides támogatja a multimédiás tartalmú prezentációk exportálását, de győződjön meg róla, hogy az XAML célkörnyezete képes kezelni ezeket az elemeket.
+**Mi van, ha a prezentációm multimédiás elemeket tartalmaz?**  
+Az Aspose.Slides támogatja a multimédiás tartalmú prezentációk exportálását, de győződjön meg róla, hogy az XAML célkörnyezete képes kezelni ezeket az elemeket.
 
-**3. kérdés: Hogyan oldhatom meg az exportálási hibákat?**
+**Hogyan oldhatom meg az exportálási hibákat?**  
 3. válasz: Ellenőrizze a hibaüzeneteket és a naplókat a hibaüzenetek és a naplók között. Ellenőrizze, hogy a fájlelérési utak és az engedélyek helyesek-e.
 
-**4. kérdés: Van-e korlátja a konvertálható diák számának?**
+**Van-e korlátja a konvertálható diák számának?**  
 4. válasz: Nincsenek inherens korlátok, de a teljesítmény a rendszer erőforrásaitól és a diák összetettségétől függően változhat.
 
-**5. kérdés: Testreszabhatom tovább az XAML kimenetet?**
-V5: Igen, az Aspose.Slides exportálási lehetőségein keresztül széleskörű testreszabást tesz lehetővé.
+**Testreszabhatom tovább az XAML kimenetet?**  
+Igen, az Aspose.Slides exportálási lehetőségein keresztül széleskörű testreszabást tesz lehetővé.
 
 ## Erőforrás
 

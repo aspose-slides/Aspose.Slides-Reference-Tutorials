@@ -182,20 +182,21 @@ Az Aspose.Slides for .NET segítségével az alakzatok összekapcsolása leegysz
 - Integrálja prezentációit webes alkalmazásokkal a szélesebb körű hozzáférhetőség érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kapcsolhatok össze kettőnél több alakzatot?**
-A1: Használjon több összekötőt, és haladjon végig az alakzatok gyűjteményén, hogy programozottan kapcsolatokat hozzon létre közöttük.
 
-**2. kérdés: Dinamikusan módosíthatom az összekötők stílusát?**
-A2: Igen, az Aspose.Slides lehetővé teszi a csatlakozók stílusainak, például a színnek, a szélességnek és a mintázatnak a futásidőben történő módosítását.
+**Hogyan kapcsolhatok össze kettőnél több alakzatot?**  
+A: Használjon több összekötőt, és haladjon végig az alakzatok gyűjteményén, hogy programozottan kapcsolatokat hozzon létre közöttük.
 
-**3. kérdés: Lehetséges más alakzattípusokat is használni az ellipsziseken és téglalapokon kívül?**
-A3: Teljesen biztos! Az Aspose.Slides számos alakzatot támogat. Nézd meg a [dokumentáció](https://reference.aspose.com/slides/net/) további részletekért.
+**Dinamikusan módosíthatom az összekötők stílusát?**  
+A: Igen, az Aspose.Slides lehetővé teszi a csatlakozók stílusainak, például a színnek, a szélességnek és a mintázatnak a futásidőben történő módosítását.
 
-**4. kérdés: Mi van, ha a kapcsolati webhelyem indexe érvénytelen?**
-A4: Ellenőrizze, hogy a megadott index nem haladja-e meg az elérhető csatlakozási helyek számát. `ConnectionSiteCount`.
+**Lehetséges más alakzattípusokat is használni az ellipsziseken és téglalapokon kívül?**  
+A: Teljesen biztos! Az Aspose.Slides számos alakzatot támogat. Nézd meg a [dokumentáció](https://reference.aspose.com/slides/net/) további részletekért.
 
-**5. kérdés: Hogyan oldhatom meg a hibákat az Aspose.Slides fájlban?**
-A5: Konzultáció [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) közösségi és szakértői tanácsokért a problémák megoldásához.
+**Mi van, ha a kapcsolati webhelyem indexe érvénytelen?**  
+A: Ellenőrizze, hogy a megadott index nem haladja-e meg az elérhető csatlakozási helyek számát. `ConnectionSiteCount`.
+
+**Hogyan oldhatom meg a hibákat az Aspose.Slides fájlban?**  
+A: Konzultáció [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) közösségi és szakértői tanácsokért a problémák megoldásához.
 
 ## Erőforrás
 - **Dokumentáció**: [Hozzáférés itt](https://reference.aspose.com/slides/net/)

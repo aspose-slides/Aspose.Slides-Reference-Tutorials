@@ -148,20 +148,20 @@ Fedezd fel a témát további, az Aspose.Slides által kínált funkciókkal, p�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A1: A pip használatával telepítse a könyvtárat a következővel: `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+A pip használatával telepítse a könyvtárat a következővel: `pip install aspose.slides`.
 
-**2. kérdés: Átrendezhetem az alakzatokat a tartalmuk megváltoztatása nélkül?**
-A2: Igen, az átrendezés csak az alakzatok vizuális sorrendjét változtatja meg, a tulajdonságaikat vagy a tartalmukat nem.
+**Átrendezhetem az alakzatokat a tartalmuk megváltoztatása nélkül?**  
+Igen, az átrendezés csak az alakzatok vizuális sorrendjét változtatja meg, a tulajdonságaikat vagy a tartalmukat nem.
 
-**3. kérdés: Ingyenesen használható az Aspose.Slides?**
+**Ingyenesen használható az Aspose.Slides?**  
 3. válasz: Korlátozott funkciókkal próbaverzió érhető el. A teljes funkcionalitás eléréséhez érdemes licencet vásárolni.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
-A4: A zökkenőmentes működés érdekében gondoskodjon a helyes fájlelérési utakról és kezelje a kivételeket.
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
+A zökkenőmentes működés érdekében gondoskodjon a helyes fájlelérési utakról és kezelje a kivételeket.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-A5: Használjon API-kat az Aspose.Slides funkcionalitásának a meglévő szoftverinfrastruktúrához való csatlakoztatásához, ezáltal javítva az automatizálási képességeket.
+**Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Használjon API-kat az Aspose.Slides funkcionalitásának a meglévő szoftverinfrastruktúrához való csatlakoztatásához, ezáltal javítva az automatizálási képességeket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

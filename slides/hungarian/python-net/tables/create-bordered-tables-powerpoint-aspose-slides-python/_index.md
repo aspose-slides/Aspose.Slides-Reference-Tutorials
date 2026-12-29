@@ -141,20 +141,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Sli
 A következő lépések közé tartozik a különböző szegélystílusokkal való kísérletezés és az Aspose.Slides integrálása nagyobb automatizálási szkriptekbe.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Slides Pythonhoz?**
-A1: Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, kezelését és konvertálását Python alkalmazásokban.
 
-**2. kérdés: Testreszabhatom a táblázat szegélyeit a piroson kívül más színnel is?**
-A2: Igen, megváltoztathatja a `solid_fill_color.color` tulajdonság bármely, a `aspose.pydrawing.Color`.
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, kezelését és konvertálását Python alkalmazásokban.
 
-**3. kérdés: Hogyan menthetek egy prezentációt egy adott könyvtárba?**
-A3: Használja a `pres.save()` metódust, és argumentumként adja meg a kívánt fájl elérési útját.
+**Testreszabhatom a táblázat szegélyeit a piroson kívül más színnel is?**  
+Igen, megváltoztathatja a `solid_fill_color.color` tulajdonság bármely, a `aspose.pydrawing.Color`.
 
-**4. kérdés: Vannak-e korlátozások a diák vagy táblázatok számára vonatkozóan?**
-A4: Bár az Aspose.Slides robusztus, a nagyon nagyméretű prezentációk teljesítményének optimalizálása szükséges lehet.
+**Hogyan menthetek egy prezentációt egy adott könyvtárba?**  
+Használja a `pres.save()` metódust, és argumentumként adja meg a kívánt fájl elérési útját.
 
-**5. kérdés: Alkalmazhatok különböző szegélyszélességet egy cella mindkét oldalára?**
-V5: Igen, beállíthatja az egyes szélességeket a következővel: `border_top.width`, `border_bottom.width`stb., mindkét oldalra.
+**Vannak-e korlátozások a diák vagy táblázatok számára vonatkozóan?**  
+Bár az Aspose.Slides robusztus, a nagyon nagyméretű prezentációk teljesítményének optimalizálása szükséges lehet.
+
+**Alkalmazhatok különböző szegélyszélességet egy cella mindkét oldalára?**  
+Igen, beállíthatja az egyes szélességeket a következővel: `border_top.width`, `border_bottom.width`stb., mindkét oldalra.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutató itt található: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

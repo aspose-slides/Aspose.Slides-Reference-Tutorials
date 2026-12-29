@@ -236,11 +236,11 @@ Készen állsz arra, hogy jobbá tedd a prezentációidat? Kezdd el alkalmazni e
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan módosíthatom a dátumformátumot, ha a prezentációmhoz más területi beállítás szükséges?**
-A1: Módosítás `NumberFormat.FormatCode` a kívánt dátumformátum-karakterlánccal, például `"MM/dd/yyyy"` amerikai angolhoz.
+**Hogyan módosíthatom a dátumformátumot, ha a prezentációmhoz más területi beállítás szükséges?**  
+A: Módosítás `NumberFormat.FormatCode` a kívánt dátumformátum-karakterlánccal, például `"MM/dd/yyyy"` amerikai angolhoz.
 
-**2. kérdés: Mit tegyek, ha teljesítményproblémákat tapasztalok nagy adathalmazokkal való diagrammunka során?**
-A2: Optimalizálás az erőforrások megfelelő kezelésével és hatékony adatstruktúrák használatával. Kerülje a felesleges műveleteket a ciklusokon belül.
+**Mit tegyek, ha teljesítményproblémákat tapasztalok nagy adathalmazokkal való diagrammunka során?**  
+A: Optimalizálás az erőforrások megfelelő kezelésével és hatékony adatstruktúrák használatával. Kerülje a felesleges műveleteket a ciklusokon belül.
 
-**3. kérdés: Integrálhatom az Aspose.Slides for .NET-et más alkalmazásokkal vagy adatbázisokkal a diagramok létrehozásának automatizálása érdekében?**
-A3: Igen, integrálható olyan rendszerekkel, mint az Excel vagy az SQL adatbázisok, hogy automatizálja az adatok diagramokba való betáplálásának folyamatát.
+**Integrálhatom az Aspose.Slides for .NET-et más alkalmazásokkal vagy adatbázisokkal a diagramok létrehozásának automatizálása érdekében?**  
+A: Igen, integrálható olyan rendszerekkel, mint az Excel vagy az SQL adatbázisok, hogy automatizálja az adatok diagramokba való betáplálásának folyamatát.

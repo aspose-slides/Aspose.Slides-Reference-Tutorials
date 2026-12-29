@@ -152,20 +152,20 @@ A következő lépések közé tartozik az Aspose.Slides egyéb funkcióinak fel
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a szegmensek hozzáadásakor fellépő hibákat?**
-V1: Győződjön meg arról, hogy a koordináták és a súlyok érvényes tartományokon belül vannak. Használjon try-except blokkokat Pythonban a futásidejű hibák kezeléséhez.
+**Hogyan kezeljem a szegmensek hozzáadásakor fellépő hibákat?**  
+Győződjön meg arról, hogy a koordináták és a súlyok érvényes tartományokon belül vannak. Használjon try-except blokkokat Pythonban a futásidejű hibák kezeléséhez.
 
-**2. kérdés: Hozzáadhatok ívelt szegmenseket egyenes vonalak helyett?**
-A2: Az Aspose.Slides elsősorban vonalszakaszokat támogat, de a görbéket a végpontok és a súlyok kreatív beállításával szimulálhatja.
+**Hozzáadhatok ívelt szegmenseket egyenes vonalak helyett?**  
+Az Aspose.Slides elsősorban vonalszakaszokat támogat, de a görbéket a végpontok és a súlyok kreatív beállításával szimulálhatja.
 
-**3. kérdés: Visszavonhatók az Aspose.Slides segítségével végrehajtott módosítások?**
-A3: A módosítások új fájlként lesznek mentve. A visszaállításhoz őrizze meg a verzióelőzményeket, vagy használja az eredeti fájlt a módosítások előtt.
+**Visszavonhatók az Aspose.Slides segítségével végrehajtott módosítások?**  
+A módosítások új fájlként lesznek mentve. A visszaállításhoz őrizze meg a verzióelőzményeket, vagy használja az eredeti fájlt a módosítások előtt.
 
-**4. kérdés: Hogyan kezeli az Aspose.Slides a különböző prezentációs formátumokat?**
-A4: Több formátumot is támogat, beleértve a PPTX-et, PDF-et és képeket, így sokoldalúan használható a különféle kimeneti igényekhez.
+**Hogyan kezeli az Aspose.Slides a különböző prezentációs formátumokat?**  
+Több formátumot is támogat, beleértve a PPTX-et, PDF-et és képeket, így sokoldalúan használható a különféle kimeneti igényekhez.
 
-**5. kérdés: Milyen speciális testreszabási lehetőségek érhetők el az Aspose.Slides-ban?**
-V5: A szegmensek hozzáadásán túl szövegkereteket is manipulálhat, effektusokat alkalmazhat, és multimédiás tartalmakat integrálhat a prezentációk gazdagítása érdekében.
+**Milyen speciális testreszabási lehetőségek érhetők el az Aspose.Slides-ban?**  
+A szegmensek hozzáadásán túl szövegkereteket is manipulálhat, effektusokat alkalmazhat, és multimédiás tartalmakat integrálhat a prezentációk gazdagítása érdekében.
 
 ## Erőforrás
 

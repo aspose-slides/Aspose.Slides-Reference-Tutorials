@@ -153,20 +153,20 @@ A Pythonban található Aspose.Slides segítségével mért licencelés bevezet�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan szerezhetek ideiglenes jogosítványt?**
-A1: Jelentkezési határidő [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Jelentkezési határidő [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
 
-**2. kérdés: Mi van, ha az API-fogyasztásom meghaladja a korlátot?**
-A2: Figyelje szorosan a használatot, és fontolja meg a licenc frissítését.
+**Mi van, ha az API-fogyasztásom meghaladja a korlátot?**  
+Figyelje szorosan a használatot, és fontolja meg a licenc frissítését.
 
-**3. kérdés: Használható-e a mért licencelés más Aspose termékekkel?**
-V3: Igen, hasonló elvek érvényesek a különböző Aspose API-kra.
+**Használható-e a mért licencelés más Aspose termékekkel?**  
+Igen, hasonló elvek érvényesek a különböző Aspose API-kra.
 
-**4. kérdés: Milyen gyakran kell ellenőriznem az API-fogyasztást?**
-A4: Rendszeres ellenőrzések ajánlottak, különösen nagy igénybevételű környezetben.
+**Milyen gyakran kell ellenőriznem az API-fogyasztást?**  
+Rendszeres ellenőrzések ajánlottak, különösen nagy igénybevételű környezetben.
 
-**5. kérdés: Mi van, ha érvénytelen a licenckulcsom?**
-V5: Ellenőrizze a kulcsokat, és győződjön meg arról, hogy helyesen vannak megadva; ha a problémák továbbra is fennállnak, forduljon az Aspose támogatásához.
+**Mi van, ha érvénytelen a licenckulcsom?**  
+Ellenőrizze a kulcsokat, és győződjön meg arról, hogy helyesen vannak megadva; ha a problémák továbbra is fennállnak, forduljon az Aspose támogatásához.
 
 ## Erőforrás
 

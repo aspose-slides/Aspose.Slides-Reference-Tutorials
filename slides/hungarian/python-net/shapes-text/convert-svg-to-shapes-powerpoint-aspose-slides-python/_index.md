@@ -160,20 +160,20 @@ Ez az oktatóanyag azt vizsgálta, hogyan lehet SVG képeket alakzatokká konver
 
 ## GYIK szekció
 
-**1. kérdés: Mi az az SVG kép?**
-A1: Az SVG (Scalable Vector Graphics) kép egy vektorformátum kétdimenziós grafikákhoz, amely támogatja az interaktivitást és az animációt.
+**Mi az az SVG kép?**  
+Az SVG (Scalable Vector Graphics) kép egy vektorformátum kétdimenziós grafikákhoz, amely támogatja az interaktivitást és az animációt.
 
-**2. kérdés: Konvertálhatok egyszerre több SVG képet?**
-A2: Igen, az alakzatok gyűjteményének iterációjával és az átalakítási folyamat minden releváns alakzatra történő alkalmazásával.
+**Konvertálhatok egyszerre több SVG képet?**  
+Igen, az alakzatok gyűjteményének iterációjával és az átalakítási folyamat minden releváns alakzatra történő alkalmazásával.
 
-**3. kérdés: Mi van, ha a prezentációmban nincsenek SVG képek?**
-A3: A kód kihagyja a konverziót, mivel a folytatás előtt ellenőrzi az SVG kép meglétét.
+**Mi van, ha a prezentációmban nincsenek SVG képek?**  
+A kód kihagyja a konverziót, mivel a folytatás előtt ellenőrzi az SVG kép meglétét.
 
-**4. kérdés: Ingyenes az Aspose.Slides?**
-A4: Bár nem teljesen ingyenes, ideiglenes licencet szerezhet a funkcióinak kipróbálásához.
+**Ingyenes az Aspose.Slides?**  
+Bár nem teljesen ingyenes, ideiglenes licencet szerezhet a funkcióinak kipróbálásához.
 
-**5. kérdés: Hogyan biztosíthatom az optimális teljesítményt az Aspose.Slides használata közben?**
-V5: A memóriahasználat korlátozása a diák szelektív feldolgozásával és a Python szemétgyűjtésének hatékony kihasználásával.
+**Hogyan biztosíthatom az optimális teljesítményt az Aspose.Slides használata közben?**  
+A memóriahasználat korlátozása a diák szelektív feldolgozásával és a Python szemétgyűjtésének hatékony kihasználásával.
 
 ## Erőforrás
 

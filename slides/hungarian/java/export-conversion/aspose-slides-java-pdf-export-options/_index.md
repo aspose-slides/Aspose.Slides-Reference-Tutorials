@@ -159,20 +159,20 @@ Készen áll a megvalósításra? Próbálja ki még ma a PDF exportálási beá
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan szerezhetek ingyenes próbaverziót az Aspose.Slides-hoz?**
-A1: Látogassa meg a [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/java/) oldal az ideiglenes licenc megszerzésének megkezdéséhez.
+**Hogyan szerezhetek ingyenes próbaverziót az Aspose.Slides-hoz?**  
+Látogassa meg a [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/java/) oldal az ideiglenes licenc megszerzésének megkezdéséhez.
 
-**2. kérdés: Használhatom az Aspose.Slides-t teljes licenc megvásárlása nélkül?**
+**Használhatom az Aspose.Slides-t teljes licenc megvásárlása nélkül?**  
 2. válasz: Igen, ingyenes próbaverzióval tesztelheti a funkciókat. Hosszú távú használathoz vásárlás szükséges.
 
-**3. kérdés: Hogyan kezelhetem a tintaobjektumokat az exportált PDF-ekben?**
-A3: Használja a `PdfOptions` osztály a tintaobjektumok exportálás közbeni elrejtésének vagy megjelenítésének beállításaihoz.
+**Hogyan kezelhetem a tintaobjektumokat az exportált PDF-ekben?**  
+Használja a `PdfOptions` osztály a tintaobjektumok exportálás közbeni elrejtésének vagy megjelenítésének beállításaihoz.
 
-**4. kérdés: Mik azok a ROP műveletek és miért használjuk őket?**
-A4: A raszterműveletek (ROP) lehetővé teszik az ecsetek speciális renderelését. Nagyobb kontrollt biztosítanak a grafikus elemek PDF-fájlokban való megjelenése felett.
+**Mik azok a ROP műveletek és miért használjuk őket?**  
+A raszterműveletek (ROP) lehetővé teszik az ecsetek speciális renderelését. Nagyobb kontrollt biztosítanak a grafikus elemek PDF-fájlokban való megjelenése felett.
 
-**5. kérdés: Hol találom az Aspose.Slides dokumentációját a további tanuláshoz?**
-A5: Részletes dokumentáció a következő címen érhető el: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
+**Hol találom az Aspose.Slides dokumentációját a további tanuláshoz?**  
+Részletes dokumentáció a következő címen érhető el: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides referencia](https://reference.aspose.com/slides/java/)

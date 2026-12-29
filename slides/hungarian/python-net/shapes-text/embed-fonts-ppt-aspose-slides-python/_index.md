@@ -118,20 +118,21 @@ A betűtípusok beágyazásakor a teljesítmény optimalizálásához vegye figy
 Ez az útmutató megtanította, hogyan ágyazhatsz be betűtípusokat PowerPointba az Aspose.Slides for Python használatával, biztosítva a prezentációk egységes megjelenését a platformokon átívelően. Fedezd fel a lehetőségeket további Aspose.Slides funkciókkal való kísérletezéssel vagy dokumentumkezelő megoldásokkal való integrációval.
 
 ## GYIK szekció
-**1. kérdés: Beágyazhatok egyéni betűtípusokat, amelyek nincsenek telepítve a rendszeremre?**
-V1: Igen, beágyazhatja a prezentációs könyvtárában található betűtípusfájlokat.
 
-**2. kérdés: Mi történik, ha egy betűtípus már be van ágyazva?**
-A2: A könyvtár ellenőrzi a meglévő beágyazásokat, és csak szükség esetén ad hozzá újakat.
+**Beágyazhatok egyéni betűtípusokat, amelyek nincsenek telepítve a rendszeremre?**  
+Igen, beágyazhatja a prezentációs könyvtárában található betűtípusfájlokat.
 
-**3. kérdés: Hogyan kezelhetem a sok betűtípust használó nagyméretű prezentációkat?**
-A3: Optimalizáláshoz csak a legszükségesebb betűtípusokat kell beágyazni a fájlméret csökkentése érdekében.
+**Mi történik, ha egy betűtípus már be van ágyazva?**  
+A könyvtár ellenőrzi a meglévő beágyazásokat, és csak szükség esetén ad hozzá újakat.
 
-**4. kérdés: Lehetséges betűtípusokat egyszerre több prezentációba beágyazni?**
-A4: Igen, de minden egyes prezentáción végig kell mennie, és egyenként kell alkalmaznia a betűtípus-beágyazási logikát.
+**Hogyan kezelhetem a sok betűtípust használó nagyméretű prezentációkat?**  
+Optimalizáláshoz csak a legszükségesebb betűtípusokat kell beágyazni a fájlméret csökkentése érdekében.
 
-**5. kérdés: Használhatom ezt a módszert más Aspose könyvtárakkal?**
-V5: A betűtípus-beágyazási funkció az Aspose.Slides sajátossága; azonban hasonló elvek alkalmazhatók más, releváns funkciókkal rendelkező Aspose termékekben is.
+**Lehetséges betűtípusokat egyszerre több prezentációba beágyazni?**  
+Igen, de minden egyes prezentáción végig kell mennie, és egyenként kell alkalmaznia a betűtípus-beágyazási logikát.
+
+**Használhatom ezt a módszert más Aspose könyvtárakkal?**  
+A betűtípus-beágyazási funkció az Aspose.Slides sajátossága; azonban hasonló elvek alkalmazhatók más, releváns funkciókkal rendelkező Aspose termékekben is.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz](https://reference.aspose.com/slides/python-net/)

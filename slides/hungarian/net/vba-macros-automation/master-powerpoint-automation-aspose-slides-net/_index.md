@@ -140,19 +140,19 @@ Próbáld meg még ma megvalósítani ezeket a funkciókat a projektedben!
 
 ## GYIK szekció
 
-**1. kérdés: Mi a minimális .NET keretrendszer verzió, amelyre az Aspose.Slides szüksége van?**  
+**Mi a minimális .NET keretrendszer verzió, amelyre az Aspose.Slides szüksége van?**  
 Az Aspose.Slides számos verziót támogat, de az optimális kompatibilitás érdekében a .NET Framework 4.6.1-es vagy újabb verziójának használata ajánlott.
 
-**2. kérdés: Létrehozhatok diákat téglalapokon kívül más alakzatokkal is?**  
+**Létrehozhatok diákat téglalapokon kívül más alakzatokkal is?**  
 Igen, az Aspose.Slides számos alakzattípust támogat, beleértve a köröket, vonalakat és az összetettebb grafikákat.
 
-**3. kérdés: Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
+**Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
 A mentési művelet során esetlegesen előforduló kivételek kezelésére try-catch blokkokat használjon.
 
-**4. kérdés: Van mód több PowerPoint fájl kötegelt feldolgozására az Aspose.Slides segítségével?**  
+**Van mód több PowerPoint fájl kötegelt feldolgozására az Aspose.Slides segítségével?**  
 Igen, végigmehet a könyvtárakon, és transzformációkat alkalmazhat, vagy tömegesen hozhat létre diákat.
 
-**5. kérdés: Mi van, ha képeket kell hozzáadnom az alakzataimhoz?**  
+**Mi van, ha képeket kell hozzáadnom az alakzataimhoz?**  
 Használhatja a `PictureFrame` osztály az Aspose.Slides-ban, hogy képeket tudj könnyedén beszúrni az alakzatokba.
 
 ## Erőforrás

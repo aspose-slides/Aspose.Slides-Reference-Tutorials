@@ -181,17 +181,17 @@ Javasoljuk, hogy próbálja ki ezeket a megvalósításokat a projektjeiben. Ha 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan válthatok a különböző diagramtípusok között az Aspose.Slides használatával?**
-A1: Változtassa meg a `ChartType` paraméter a `addChart` módszer a kívánt típusra (pl. `ClusteredColumn`, `Pie`, stb.).
+**Hogyan válthatok a különböző diagramtípusok között az Aspose.Slides használatával?**  
+Változtassa meg a `ChartType` paraméter a `addChart` módszer a kívánt típusra (pl. `ClusteredColumn`, `Pie`, stb.).
 
-**2. kérdés: Hozzáadhatok több diagramot egyetlen diához?**
-A2: Igen, használhatja. Használhatja a `addChart` metódust ismételten minden egyes hozzáadni kívánt diagramhoz.
+**Hozzáadhatok több diagramot egyetlen diához?**  
+Igen, használhatja. Használhatja a `addChart` metódust ismételten minden egyes hozzáadni kívánt diagramhoz.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Slides Java-ban történő használatakor?**
+**Milyen gyakori problémák merülnek fel az Aspose.Slides Java-ban történő használatakor?**  
 3. válasz: Gyakori problémák a helytelen függvénykönyvtár-verziók és a kezeletlen kivételek. Mindig győződjön meg arról, hogy a függőségek megfelelnek a projekt követelményeinek.
 
-**4. kérdés: Hogyan optimalizálhatom a memóriahasználatot nagy adathalmazokat tartalmazó prezentációkban?**
-A4: Hatékony adatszerkezetek használata, a felesleges objektumlétrehozás minimalizálása és az erőforrások haladéktalan megsemmisítése.
+**Hogyan optimalizálhatom a memóriahasználatot nagy adathalmazokat tartalmazó prezentációkban?**  
+Hatékony adatszerkezetek használata, a felesleges objektumlétrehozás minimalizálása és az erőforrások haladéktalan megsemmisítése.
 
-**5. kérdés: Hol találok további példákat az Aspose.Slides használatára Java-ban?**
-A5: A [Aspose dokumentáció](https://reference.aspose.com/slides/java) átfogó útmutatókat és példákat kínál.
+**Hol találok további példákat az Aspose.Slides használatára Java-ban?**  
+A [Aspose dokumentáció](https://reference.aspose.com/slides/java) átfogó útmutatókat és példákat kínál.

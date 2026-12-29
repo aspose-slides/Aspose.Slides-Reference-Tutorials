@@ -136,19 +136,20 @@ Ez az oktatóanyag végigvezetett azon, hogyan konvertálhatsz PowerPoint prezen
 Következő lépések: Próbálja meg megvalósítani ezt a megoldást a projektjeiben, hogy lássa, hogyan javítja a prezentációk megosztását és archiválását.
 
 ## GYIK szekció
-**1. kérdés: Hogyan válasszam ki a megfelelő pixelformátumot a TIFF konverzióhoz?**
-V1: A választás a kimeneti követelményektől függ. Webes kompatibilitás érdekében a 8bppIndexed a megfelelő. Nyomtatási minőségű képekhez használjon magasabb bitmélységeket, például Format24bppRgb-t.
 
-**2. kérdés: Átalakíthatom a beágyazott médiát tartalmazó prezentációkat TIFF formátumba az Aspose.Slides segítségével?**
+**Hogyan válasszam ki a megfelelő pixelformátumot a TIFF konverzióhoz?**  
+A választás a kimeneti követelményektől függ. Webes kompatibilitás érdekében a 8bppIndexed a megfelelő. Nyomtatási minőségű képekhez használjon magasabb bitmélységeket, például Format24bppRgb-t.
+
+**Átalakíthatom a beágyazott médiát tartalmazó prezentációkat TIFF formátumba az Aspose.Slides segítségével?**  
 2. válasz: Igen, de vegye figyelembe, hogy egyes formátumok nem feltétlenül támogatottak teljes mértékben a TIFF kimenetben. A médiakezeléssel kapcsolatos részletekért tekintse meg a dokumentációt.
 
-**3. kérdés: Milyen gyakori hibák fordulnak elő PPT TIFF-be konvertálása során, és hogyan javíthatom ki őket?**
+**Milyen gyakori hibák fordulnak elő PPT TIFF-be konvertálása során, és hogyan javíthatom ki őket?**  
 3. válasz: Gyakori problémák lehetnek a fájlútvonal-hibák vagy a nem támogatott pixelformátumok. Győződjön meg arról, hogy az elérési utak helyesek, és a formátumok kompatibilisek az Ön igényeivel.
 
-**4. kérdés: Hogyan kezeli az Aspose.Slides a nagyméretű prezentációkat a konvertálás során?**
-A4: Hatékonyan dolgoz fel, de a memóriahasználat optimalizálása érdekében érdemes megfontolni a nagyon nagy fájlok felosztását.
+**Hogyan kezeli az Aspose.Slides a nagyméretű prezentációkat a konvertálás során?**  
+Hatékonyan dolgoz fel, de a memóriahasználat optimalizálása érdekében érdemes megfontolni a nagyon nagy fájlok felosztását.
 
-**5. kérdés: Van-e korlátja az egyszerre konvertálható diák számának?**
+**Van-e korlátja az egyszerre konvertálható diák számának?**  
 5. válasz: Bár nincs explicit korlát, a teljesítmény romolhat rendkívül magas diaszám esetén. Szükség esetén optimalizáljon kötegelt feldolgozással vagy növekményes feldolgozással.
 
 ## Erőforrás

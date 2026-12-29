@@ -131,19 +131,20 @@ Kísérletezz különböző elrendezésekkel és diatípusokkal a prezentációi
 Próbáld meg megvalósítani ezt a megoldást a következő projektedben! Oszd meg tapasztalataidat vagy kérdéseidet a közösséggel, és fedezd fel az alábbi további forrásokat.
 
 ## GYIK szekció (H2)
-**1. kérdés: Hozzáadhatok diákat egy adott sablon alapján?**
+
+**Hozzáadhatok diákat egy adott sablon alapján?**  
 1. válasz: Igen, megadhat egy adott elrendezési diát, amelyet sablonként használ az új diákhoz.
 
-**2. kérdés: Hogyan kezelhetem azokat a prezentációkat, amelyekhez nem állnak rendelkezésre elrendezések?**
-A2: Diák hozzáadása előtt győződjön meg arról, hogy a prezentációjában van legalább egy fő dia, vagy hozzon létre egy alapértelmezett diát.
+**Hogyan kezelhetem azokat a prezentációkat, amelyekhez nem állnak rendelkezésre elrendezések?**  
+Diák hozzáadása előtt győződjön meg arról, hogy a prezentációjában van legalább egy fő dia, vagy hozzon létre egy alapértelmezett diát.
 
-**3. kérdés: Lehetséges automatizálni a tartalom hozzáadását ezekhez a diákhoz?**
-A3: Bár ez az oktatóanyag az üres diák hozzáadására összpontosít, szöveget és más elemeket integrálhat az Aspose.Slides metódusok segítségével.
+**Lehetséges automatizálni a tartalom hozzáadását ezekhez a diákhoz?**  
+Bár ez az oktatóanyag az üres diák hozzáadására összpontosít, szöveget és más elemeket integrálhat az Aspose.Slides metódusok segítségével.
 
-**4. kérdés: Mi van, ha a prezentációm nem szabványos diaelrendezéseket igényel?**
-A4: Egyéni elrendezéseket definiálhat a fő dia sablonjában, vagy programozottan is létrehozhat újakat.
+**Mi van, ha a prezentációm nem szabványos diaelrendezéseket igényel?**  
+Egyéni elrendezéseket definiálhat a fő dia sablonjában, vagy programozottan is létrehozhat újakat.
 
-**5. kérdés: Hogyan befolyásolja a licencelés az Aspose.Slides funkcióinak használatát?**
+**Hogyan befolyásolja a licencelés az Aspose.Slides funkcióinak használatát?**  
 5. válasz: A teljes funkcionalitás feloldásához érvényes licenc szükséges; tesztelési célokra azonban próbaverzió érhető el.
 
 ## Erőforrás

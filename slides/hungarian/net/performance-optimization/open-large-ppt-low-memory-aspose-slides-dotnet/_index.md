@@ -105,19 +105,19 @@ Az útmutató követésével olyan eszközökhöz juthatsz, amelyekkel nagyon na
 - Fontolja meg ennek a megoldásnak az integrálását nagyobb alkalmazásokba, amelyek hatékony dokumentumfeldolgozást igényelnek.
 ## GYIK szekció
 
-**1. kérdés: Miben különbözik az Aspose.Slides for .NET a nagy fájlok kezelésétől, mint más könyvtárak?**  
+**Miben különbözik az Aspose.Slides for .NET a nagy fájlok kezelésétől, mint más könyvtárak?**  
 A1. Az Aspose.Slides használata `BlobManagementOptions` és `LoadOptions` a memóriahasználat szabályozására a prezentációk zárolása nélkül, teljes egészében a memóriába való betöltésük nélkül.
 
-**2. kérdés: Használhatom ezt a megoldást felhőalapú tárolórendszerekkel?**  
+**Használhatom ezt a megoldást felhőalapú tárolórendszerekkel?**  
 A2. Igen, az Aspose.Slides integrálható olyan alkalmazásokba, amelyek felhőalapú tárolási megoldásokkal, például az Azure Blob Storage-szal vagy az AWS S3-mal kommunikálnak.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel nagyméretű prezentációk megnyitásakor?**  
+**Milyen gyakori problémák merülnek fel nagyméretű prezentációk megnyitásakor?**  
 A3. válasz. Gyakori problémák a túlzott memóriahasználat és a lassú teljesítmény, amelyeket a következő konfigurálással lehet enyhíteni: `BlobManagementOptions`.
 
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
 A4. Ideiglenes licencet kérhet az Aspose hivatalos weboldaláról, hogy korlátozások nélkül hozzáférhessen a teljes funkciókhoz.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Slides használatával?**  
+**Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Slides használatával?**  
 A5. Igen, támogatást találhat az Aspose közösségi fórumain, vagy fordulhat az ügyfélszolgálatukhoz segítségért.
 
 ## Erőforrás

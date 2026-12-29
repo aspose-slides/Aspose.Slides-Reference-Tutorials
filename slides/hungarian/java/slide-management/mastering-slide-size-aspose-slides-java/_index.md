@@ -156,20 +156,20 @@ Készen állsz mélyebbre merülni? Alkalmazd ezeket a technikákat a következ�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem automatikusan a különböző diaméreteket?**
-V1: Használja a `SlideSizeScaleType.EnsureFit` lehetőség a diák dinamikus beállítására a megadott méretekhez.
+**Hogyan kezelhetem automatikusan a különböző diaméreteket?**  
+Használja a `SlideSizeScaleType.EnsureFit` lehetőség a diák dinamikus beállítására a megadott méretekhez.
 
-**2. kérdés: Használható az Aspose.Slides több prezentáció kötegelt feldolgozására?**
+**Használható az Aspose.Slides több prezentáció kötegelt feldolgozására?**  
 2. válasz: Igen, automatizálja a folyamatot egy fájlgyűjteményen való végighaladással és ugyanazon logika alkalmazásával.
 
-**3. kérdés: Lehetséges megőrizni az animációkat a diák klónozása során?**
-A3: Az animációk megőrződnek a következő használatakor: `insertClone`, megtartva eredeti tulajdonságaikat a célprezentációban.
+**Lehetséges megőrizni az animációkat a diák klónozása során?**  
+Az animációk megőrződnek a következő használatakor: `insertClone`, megtartva eredeti tulajdonságaikat a célprezentációban.
 
-**4. kérdés: Mi van, ha a prezentációim eltérő témákkal vagy színsémákkal rendelkeznek?**
-A4: A klónozás után programozottan állítsa be a témákat és a színeket az egységesség biztosítása érdekében.
+**Mi van, ha a prezentációim eltérő témákkal vagy színsémákkal rendelkeznek?**  
+A klónozás után programozottan állítsa be a témákat és a színeket az egységesség biztosítása érdekében.
 
-**5. kérdés: Használhatom az Aspose.Slides for Java fájlt a PPTX-en kívül más fájlformátumokkal is?**
-V5: Igen, az Aspose.Slides több formátumot is támogat, beleértve a PDF-et, az ODP-t és egyebeket. A konkrét módszereket lásd a dokumentációban.
+**Használhatom az Aspose.Slides for Java fájlt a PPTX-en kívül más fájlformátumokkal is?**  
+Igen, az Aspose.Slides több formátumot is támogat, beleértve a PDF-et, az ODP-t és egyebeket. A konkrét módszereket lásd a dokumentációban.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides referencia](https://reference.aspose.com/slides/java/)

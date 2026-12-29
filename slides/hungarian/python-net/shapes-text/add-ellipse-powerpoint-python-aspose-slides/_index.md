@@ -107,19 +107,19 @@ Kísérletezz az Aspose.Slides-szal a projektjeidbe integrálva és felfedezve a
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
 Használj pip-et: `pip install aspose.slides`.
 
-**2. kérdés: Hozzáadhatok más alakzatokat is az ellipsziseken kívül?**  
+**Hozzáadhatok más alakzatokat is az ellipsziseken kívül?**  
 Igen, az Aspose.Slides különféle alakzatokat támogat, például téglalapokat és vonalakat.
 
-**3. kérdés: Mi van, ha a licencem nem működik megfelelően?**  
+**Mi van, ha a licencem nem működik megfelelően?**  
 Ellenőrizd a fájl elérési útját a szkriptben. Látogass el a következőhöz: [támogató fórum](https://forum.aspose.com/c/slides/11) segítségért.
 
-**4. kérdés: Hogyan menthetem el a prezentációkat különböző formátumokban?**  
+**Hogyan menthetem el a prezentációkat különböző formátumokban?**  
 Használat `pres.save` megfelelő `SaveFormat`, például PDF vagy XPS.
 
-**5. kérdés: Vannak-e korlátozások az ingyenes próbaverzió használatában?**  
+**Vannak-e korlátozások az ingyenes próbaverzió használatában?**  
 Az ingyenes próbaverzió vízjelet tartalmaz a diákon. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes licencet beszerezni.
 
 ## Erőforrás

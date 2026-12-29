@@ -135,17 +135,17 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben, 
 
 ## GYIK szekció
 
-**1. kérdés:** Mi a rácsköz a PowerPointban?
-- **V:** rácstávolság a dia elrendezési rácsán lévő vonalak közötti távolságra utal, ami segíti a tervezőket az elemek következetes igazításában.
+**Mi a rácsköz a PowerPointban?**  
+rácstávolság a dia elrendezési rácsán lévő vonalak közötti távolságra utal, ami segíti a tervezőket az elemek következetes igazításában.
 
-**2. kérdés:** Hogyan kezeli az Aspose.Slides a nagyméretű prezentációkat?
-- **V:** Hatékonyan kezeli az erőforrásokat; azonban a nagyon nagy fájlok memóriahasználatát mindig figyeli.
+**Hogyan kezeli az Aspose.Slides a nagyméretű prezentációkat?**  
+Hatékonyan kezeli az erőforrásokat; azonban a nagyon nagy fájlok memóriahasználatát mindig figyeli.
 
-**3. kérdés:** Beállíthatok különböző rácstávolságokat az egyes diákhoz?
-- **V:** Igen, szükség szerint minden diákhoz külön-külön konfigurálhatja a beállításokat.
+**Beállíthatok különböző rácstávolságokat az egyes diákhoz?**  
+Igen, szükség szerint minden diákhoz külön-külön konfigurálhatja a beállításokat.
 
-**4. negyedév:** Milyen formátumokat támogat az Aspose.Slides a prezentációk mentéséhez?
-- **V:** Számos formátumot támogat, beleértve a PPTX-et, PDF-et és egyebeket.
+**Milyen formátumokat támogat az Aspose.Slides a prezentációk mentéséhez?**  
+Számos formátumot támogat, beleértve a PPTX-et, PDF-et és egyebeket.
 
 **5. kérdés:** Van elérhető támogatás, ha problémákba ütközöm?
 - **V:** Igen, az Aspose átfogó dokumentációt és egy támogató közösségi fórumot kínál a hibaelhárításhoz.

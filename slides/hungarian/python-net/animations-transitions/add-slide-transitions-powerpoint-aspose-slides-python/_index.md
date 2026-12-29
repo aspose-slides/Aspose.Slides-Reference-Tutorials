@@ -111,19 +111,20 @@ Ebben az oktatóanyagban megtanultad, hogyan teheted jobbá a PowerPoint prezent
 További felfedezéshez érdemes lehet mélyebben is elmélyülni az Aspose.Slides egyéb funkcióiban, például animációk hozzáadásában vagy dinamikus diagramok generálásában. Próbáld meg alkalmazni a tanultakat a következő projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-**1. kérdés: Alkalmazhatok átmeneteket egyszerre az összes diára?**
+
+**Alkalmazhatok átmeneteket egyszerre az összes diára?**  
 Igen, egy for ciklus segítségével végigmehetsz az összes dián, és beállíthatsz egységes átmenetet.
 
-**2. kérdés: Hogyan vonhatom vissza az Aspose.Slides által végrehajtott módosításokat?**
+**Hogyan vonhatom vissza az Aspose.Slides által végrehajtott módosításokat?**  
 Egyszerűen töltse újra az eredeti prezentációs fájlt az új módosítások alkalmazása előtt.
 
-**3. kérdés: Vannak más típusú diaátmenetek is az Aspose.Slides-ban?**
+**Vannak más típusú diaátmenetek is az Aspose.Slides-ban?**  
 Igen, az Aspose.Slides különféle átmeneti effekteket támogat, például a „Törlés”, az „Eltűnés” és egyebeket. A teljes listáért tekintse meg a hivatalos dokumentációt.
 
-**4. kérdés: Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**
+**Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**  
 Az Aspose.Slides úgy lett kialakítva, hogy a Microsoft PowerPoint legtöbb modern verziójával működjön, de mindig érdemes tesztelni a kompatibilitást az adott környezetben.
 
-**5. kérdés: Hogyan kezeljem a kivételeket prezentációk készítése közben?**
+**Hogyan kezeljem a kivételeket prezentációk készítése közben?**  
 Használj try-except blokkokat a kódod körül, hogy a lehetséges hibákat szabályosan kiszűrd és kezeld.
 
 ## Erőforrás

@@ -172,19 +172,19 @@ Tedd meg a következő lépést, és próbáld ki ezeket a technikákat a saját
 
 ## GYIK szekció
 
-**1. kérdés: Módosíthatom a PowerPoint 2010-ben létrehozott PPT-fájlok tulajdonságait?**  
+**Módosíthatom a PowerPoint 2010-ben létrehozott PPT-fájlok tulajdonságait?**  
 **Egy**Igen, az Aspose.Slides a PowerPoint különböző verzióiból származó fájlformátumok széles skáláját támogatja.
 
-**2. kérdés: Mi van, ha a prezentációm jelszóval védett?**  
+**Mi van, ha a prezentációm jelszóval védett?**  
 **Egy**A prezentációt az Aspose.Slides beépített jelszóvédelmi funkciójával kell feloldani.
 
-**3. kérdés: Hogyan frissíthetem a metaadatokat a prezentáció megnyitása nélkül?**  
+**Hogyan frissíthetem a metaadatokat a prezentáció megnyitása nélkül?**  
 **Egy**Míg egyes tulajdonságok betöltést igényelnek, mások közvetlenül a fájlfolyamokból frissülhetnek specifikus Aspose metódusokkal.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy egyszerre hány tulajdonságot módosíthatok?**  
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány tulajdonságot módosíthatok?**  
 **Egy**Nincs gyakorlati korlát; azonban a teljesítmény a rendszer erőforrásaitól és a prezentáció méretétől függően változhat.
 
-**5. kérdés: Működhet az Aspose.Slides a felhőalapú tárhelyen tárolt prezentációkkal?**  
+**Működhet az Aspose.Slides a felhőalapú tárhelyen tárolt prezentációkkal?**  
 **Egy**Igen, az Aspose.Slides integrálható felhőszolgáltatásokkal az API-k használatával, így a prezentációkat közvetlenül a felhőből lehet kezelni.
 
 ## Erőforrás

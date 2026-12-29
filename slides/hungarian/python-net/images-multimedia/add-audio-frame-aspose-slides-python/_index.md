@@ -117,20 +117,20 @@ Készen állsz, hogy prezentációidat a következő szintre emeld? Próbáld ki
 
 ## GYIK szekció
 
-**1. kérdés: Hozzáadhatok több hangfájlt egyetlen prezentációban?**
-V1: Igen, ugyanazzal a módszerrel ismételheti a diákat, és mindegyikhez hozzáadhat hangfájlt.
+**Hozzáadhatok több hangfájlt egyetlen prezentációban?**  
+Igen, ugyanazzal a módszerrel ismételheti a diákat, és mindegyikhez hozzáadhat hangfájlt.
 
-**2. kérdés: Az Aspose.Slides kompatibilis az összes PowerPoint formátummal?**
-A2: Számos formátumot támogat, beleértve a PPTX-et, a PPTM-et és egyebeket.
+**Az Aspose.Slides kompatibilis az összes PowerPoint formátummal?**  
+Számos formátumot támogat, beleértve a PPTX-et, a PPTM-et és egyebeket.
 
-**3. kérdés: Milyen hangformátumokat támogat az Aspose.Slides for Python?**
-A3: Az olyan elterjedt formátumok, mint a .mp3, .wav és .m4a támogatottak.
+**Milyen hangformátumokat támogat az Aspose.Slides for Python?**  
+Az olyan elterjedt formátumok, mint a .mp3, .wav és .m4a támogatottak.
 
-**4. kérdés: Hogyan kezeljem a hibákat egy hangkeret hozzáadásakor?**
+**Hogyan kezeljem a hibákat egy hangkeret hozzáadásakor?**  
 4. válasz: Használjon try-except blokkokat a lehetséges kivételek, például a „fájl nem található” vagy a „nem támogatott formátumú” hibák észlelésére és kezelésére.
 
-**5. kérdés: Megváltoztathatom egy meglévő hangkeret pozícióját egy dián?**
-V5: Igen, a koordinátáinak módosításához a hozzáadása után hozzáférhet az alakzat tulajdonságaihoz.
+**Megváltoztathatom egy meglévő hangkeret pozícióját egy dián?**  
+Igen, a koordinátáinak módosításához a hozzáadása után hozzáférhet az alakzat tulajdonságaihoz.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -166,20 +166,21 @@ Ezen funkciók elsajátításával jelentősen javíthatja prezentációi minős
 Fedezze fel tovább az Aspose.Slides más rendszerekkel való integrálásával és a könyvtár által kínált további funkciók kipróbálásával.
 
 ## GYIK szekció
-**1. kérdés: Hogyan biztosíthatom a feliratfájlok kompatibilitását?**
-A1: A feliratokhoz szabványos VTT formátumot használjon a platformok közötti széleskörű kompatibilitás biztosítása érdekében.
 
-**2. kérdés: Hozzáadhatok több feliratot egyetlen videoképkockához?**
-V2: Igen, több zeneszámot is kezelhet a következő lépésekben: `CaptionTracks` gyűjtemény.
+**Hogyan biztosíthatom a feliratfájlok kompatibilitását?**  
+A feliratokhoz szabványos VTT formátumot használjon a platformok közötti széleskörű kompatibilitás biztosítása érdekében.
 
-**3. kérdés: Milyen gyakori hibák fordulnak elő feliratok hozzáadásakor?**
+**Hozzáadhatok több feliratot egyetlen videoképkockához?**  
+Igen, több zeneszámot is kezelhet a következő lépésekben: `CaptionTracks` gyűjtemény.
+
+**Milyen gyakori hibák fordulnak elő feliratok hozzáadásakor?**  
 3. válasz: Győződjön meg arról, hogy az elérési utak helyesen vannak beállítva, és hogy a fájlok léteznek. Ellenőrizze az engedélyekkel kapcsolatos problémákat a fájlműveletek során.
 
-**4. kérdés: Hogyan oldhatom meg a hiányzó feliratok hibáit a prezentációkban?**
-A4: Ellenőrizze, hogy a feliratsávot helyesen adta-e hozzá és mentette-e a prezentációval együtt.
+**Hogyan oldhatom meg a hiányzó feliratok hibáit a prezentációkban?**  
+Ellenőrizze, hogy a feliratsávot helyesen adta-e hozzá és mentette-e a prezentációval együtt.
 
-**5. kérdés: Vannak-e korlátozások a videó méretére vagy a felirat hosszára vonatkozóan?**
-V5: Bár az Aspose.Slides hatékonyan kezeli a nagy fájlokat, érdemes lehet a média optimalizálását is megfontolni a teljesítmény érdekében.
+**Vannak-e korlátozások a videó méretére vagy a felirat hosszára vonatkozóan?**  
+Bár az Aspose.Slides hatékonyan kezeli a nagy fájlokat, érdemes lehet a média optimalizálását is megfontolni a teljesítmény érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

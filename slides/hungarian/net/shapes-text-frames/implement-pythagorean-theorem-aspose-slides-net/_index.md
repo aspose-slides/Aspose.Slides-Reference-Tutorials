@@ -154,20 +154,20 @@ Készen állsz arra, hogy a prezentációid automatizálását a következő szi
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides for .NET-et a projektembe?**
+**Hogyan telepíthetem az Aspose.Slides for .NET-et a projektembe?**  
 1. válasz: Használja a fent megadott NuGet csomagkezelő parancsokat, vagy keresse meg és telepítse a Visual Studio felhasználói felületén keresztül.
 
-**2. kérdés: Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
 2. válasz: Igen, ingyenes próbaverzióval felfedezheti az alapvető funkciókat. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy állandó licencet vásárolni.
 
-**3. kérdés: Hogyan alkalmazhatok matematikai kifejezéseket PowerPointban az Aspose.Slides használatával?**
-A3: Használja a `MathParagraph` és `MathBlock` osztályok összetett matematikai képletek felépítéséhez.
+**Hogyan alkalmazhatok matematikai kifejezéseket PowerPointban az Aspose.Slides használatával?**  
+Használja a `MathParagraph` és `MathBlock` osztályok összetett matematikai képletek felépítéséhez.
 
-**4. kérdés: Vannak-e teljesítménykorlátozások nagyméretű prezentációk létrehozásakor?**
-A4: Bár az Aspose.Slides hatékony, az erőforrások, például a memóriahasználat optimális kezelése javíthatja a teljesítményt nagyobb fájlok esetén.
+**Vannak-e teljesítménykorlátozások nagyméretű prezentációk létrehozásakor?**  
+Bár az Aspose.Slides hatékony, az erőforrások, például a memóriahasználat optimális kezelése javíthatja a teljesítményt nagyobb fájlok esetén.
 
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) segítségért a közösségtől és a hivatalos támogató csapattól.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) segítségért a közösségtől és a hivatalos támogató csapattól.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

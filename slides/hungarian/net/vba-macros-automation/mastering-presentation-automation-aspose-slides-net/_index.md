@@ -173,14 +173,14 @@ Miért ne próbálnád ki ezeket a megoldásokat a következő projektedben is? 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides for .NET-et a PowerPoint fájlok régebbi verzióival?**
-V1: Igen, az Aspose.Slides számos formátumot támogat, beleértve a régebbi verziókat, például a PPT-t is.
+**Használhatom az Aspose.Slides for .NET-et a PowerPoint fájlok régebbi verzióival?**  
+Igen, az Aspose.Slides számos formátumot támogat, beleértve a régebbi verziókat, például a PPT-t is.
 
-**2. kérdés: Hogyan kezelhetem a kivételeket az Aspose.Slides műveletekben?**
-A2: Csomagolja be a kódját try-catch blokkokba, hogy szabályosan kezelje a futásidejű hibákat vagy a fájlhozzáféréssel kapcsolatos problémákat.
+**Hogyan kezelhetem a kivételeket az Aspose.Slides műveletekben?**  
+Csomagolja be a kódját try-catch blokkokba, hogy szabályosan kezelje a futásidejű hibákat vagy a fájlhozzáféréssel kapcsolatos problémákat.
 
-**3. kérdés: Lehetséges animációkat programozottan hozzáadni az Aspose.Slides használatával?**
-V3: Természetesen! A diákon belüli alakzatokra animációs effektusokat hozhat létre és állíthat be a könyvtár API-ján keresztül.
+**Lehetséges animációkat programozottan hozzáadni az Aspose.Slides használatával?**  
+Természetesen! A diákon belüli alakzatokra animációs effektusokat hozhat létre és állíthat be a könyvtár API-ján keresztül.
 
-**4. kérdés: Integrálhatom az Aspose.Slides-t egy webes alkalmazásba?**
-A4: Igen, az Aspose.Slides kompatibilis az ASP.NET alkalmazásokkal, így robusztus integrációt tesz lehetővé.
+**Integrálhatom az Aspose.Slides-t egy webes alkalmazásba?**  
+Igen, az Aspose.Slides kompatibilis az ASP.NET alkalmazásokkal, így robusztus integrációt tesz lehetővé.

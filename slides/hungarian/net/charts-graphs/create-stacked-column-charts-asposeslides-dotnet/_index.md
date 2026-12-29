@@ -173,11 +173,11 @@ Következő lépések? Fedezzen fel más, az Aspose.Slides-ban elérhető diagra
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Slides-t?**
-V1: Igen, ingyenes próbaverzióval tesztelheti az Aspose.Slides funkcióit.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzióval tesztelheti az Aspose.Slides funkcióit.
 
-**2. kérdés: Milyen diagramtípusokat támogat az Aspose.Slides for .NET?**
-A2: Különféle diagramokat támogat, például kör-, sáv-, oszlop-, vonal- és egyebeket.
+**Milyen diagramtípusokat támogat az Aspose.Slides for .NET?**  
+Különféle diagramokat támogat, például kör-, sáv-, oszlop-, vonal- és egyebeket.
 
-**3. kérdés: Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**
+**Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**  
 3. válasz: Telepítse a függvénykönyvtárat NuGet vagy .NET CLI használatával a fent leírtak szerint. Az első diagram létrehozásához kövesse a dokumentációnkat.

@@ -153,20 +153,20 @@ Készen állsz alkalmazni a tanultakat? Kezdd azzal, hogy a következő PowerPoi
 
 ## GYIK szekció
 
-**1. kérdés: Beállíthatok különböző rácstávolságokat az egyes diákhoz?**
-V1: Igen, a rácstávolságot minden diához külön kell beállítani a következővel: `setGridSpacing()`.
+**Beállíthatok különböző rácstávolságokat az egyes diákhoz?**  
+Igen, a rácstávolságot minden diához külön kell beállítani a következővel: `setGridSpacing()`.
 
-**2. kérdés: Milyen alternatív módokon lehet javítani a diák elrendezését az Aspose.Slides-ban?**
-A2: Fedezze fel a további testreszabáshoz szükséges funkciókat, mint például a háttérbeállítások, a szövegformázás és a képbeszúrás.
+**Milyen alternatív módokon lehet javítani a diák elrendezését az Aspose.Slides-ban?**  
+Fedezze fel a további testreszabáshoz szükséges funkciókat, mint például a háttérbeállítások, a szövegformázás és a képbeszúrás.
 
-**3. kérdés: Hogyan befolyásolja a rácstávolság a prezentációk nyomtatását vagy exportálását?**
-A3: A megfelelően beállított rácsköz biztosítja az egységes igazítást nyomtatás vagy PDF formátumú exportálás során, megőrizve a terv elrendezését.
+**Hogyan befolyásolja a rácstávolság a prezentációk nyomtatását vagy exportálását?**  
+A megfelelően beállított rácsköz biztosítja az egységes igazítást nyomtatás vagy PDF formátumú exportálás során, megőrizve a terv elrendezését.
 
-**4. kérdés: Van mód az alapértelmezett rácsbeállítások visszaállítására?**
+**Van mód az alapértelmezett rácsbeállítások visszaállítására?**  
 4. válasz: Igen, állítsa vissza a rács tulajdonságait a kezdeti értékekre való visszaállítással vagy az egyéni beállítások törlésével.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Slides használatához különböző PowerPoint verziókban?**
-V5: Bár az Aspose.Slides támogatja a főbb PowerPoint formátumokat, tesztelje a kompatibilitást az Ön által használt verzióval.
+**Vannak-e korlátozások az Aspose.Slides használatához különböző PowerPoint verziókban?**  
+Bár az Aspose.Slides támogatja a főbb PowerPoint formátumokat, tesztelje a kompatibilitást az Ön által használt verzióval.
 
 ## Erőforrás
 

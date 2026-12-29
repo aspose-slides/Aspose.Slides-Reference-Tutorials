@@ -118,20 +118,21 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan módosíthatod a diagram kateg�
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet más diagram-testreszabási lehetőségekkel kísérletezni, vagy további adatforrásokat integrálni.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A1: Használja a parancsot `pip install aspose.slides` a terminálban vagy a parancssorban.
 
-**2. kérdés: Módosíthatom egyszerre több adatpont színét?**
-A2: Igen, végigmehetsz az egyes adatpontokon, és színmódosításokat alkalmazhatsz egy cikluson belül.
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+A: Használja a parancsot `pip install aspose.slides` a terminálban vagy a parancssorban.
 
-**3. kérdés: Lehetséges színátmenetes kitöltések használata tömör színek helyett?**
-A3: Míg ez az útmutató a tömör kitöltésekre összpontosít, az Aspose.Slides támogatja a színátmenetes kitöltéseket, amelyek a következővel állíthatók be: `FillType.GRADIENT`.
+**Módosíthatom egyszerre több adatpont színét?**  
+A: Igen, végigmehetsz az egyes adatpontokon, és színmódosításokat alkalmazhatsz egy cikluson belül.
 
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-A4: Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
+**Lehetséges színátmenetes kitöltések használata tömör színek helyett?**  
+A: Míg ez az útmutató a tömör kitöltésekre összpontosít, az Aspose.Slides támogatja a színátmenetes kitöltéseket, amelyek a következővel állíthatók be: `FillType.GRADIENT`.
 
-**5. kérdés: Milyen más diagramtípusokat testreszabhatok az Aspose.Slides segítségével?**
-A5: Különböző diagramtípusokat, például vonaldiagramokat, kördiagramokat és oszlopdiagramokat módosíthat hasonló technikákkal.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+A: Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
+
+**Milyen más diagramtípusokat testreszabhatok az Aspose.Slides segítségével?**  
+A: Különböző diagramtípusokat, például vonaldiagramokat, kördiagramokat és oszlopdiagramokat módosíthat hasonló technikákkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose diák Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

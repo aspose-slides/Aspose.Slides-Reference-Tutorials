@@ -137,20 +137,20 @@ A következő lépések közé tartozik az Aspose.Slides egyéb funkcióinak fel
 
 ## GYIK szekció
 
-**1. kérdés: Exportálhatom a prezentációkat ép animációkkal?**
-A1: Az animációk nem kerülnek mentésre PDF formátumban, mivel a PDF szabvány nem támogatja őket.
+**Exportálhatom a prezentációkat ép animációkkal?**  
+Az animációk nem kerülnek mentésre PDF formátumban, mivel a PDF szabvány nem támogatja őket.
 
-**2. kérdés: Az Aspose.Slides elérhető más programozási nyelveken is?**
-A2: Igen, az Aspose hasonló könyvtárakat biztosít Java, Python és más nyelvekhez. A részletekért tekintse meg a dokumentációjukat.
+**Az Aspose.Slides elérhető más programozási nyelveken is?**  
+Igen, az Aspose hasonló könyvtárakat biztosít Java, Python és más nyelvekhez. A részletekért tekintse meg a dokumentációjukat.
 
-**3. kérdés: Hogyan illeszthetek be jegyzeteket az exportált PDF-be?**
-A3: Használat `options.NotesCommentsLayoutingOptions` a jegyzetek megjelenítésének konfigurálásához.
+**Hogyan illeszthetek be jegyzeteket az exportált PDF-be?**  
+Használat `options.NotesCommentsLayoutingOptions` a jegyzetek megjelenítésének konfigurálásához.
 
-**4. kérdés: Mi van, ha a prezentációm diagramokat vagy grafikonokat tartalmaz?**
-A4: Az Aspose.Slides jól kezeli az összetett objektumokat, például a diagramokat, és az exportálás során is megőrzi a képek pontosságát.
+**Mi van, ha a prezentációm diagramokat vagy grafikonokat tartalmaz?**  
+Az Aspose.Slides jól kezeli az összetett objektumokat, például a diagramokat, és az exportálás során is megőrzi a képek pontosságát.
 
-**5. kérdés: Alkalmazhatok vízjelet az exportált PDF-ekre?**
-V5: Igen, a PDF-kimenetet testreszabhatja vízjelekkel a további beállítások használatával. `PdfOptions`.
+**Alkalmazhatok vízjelet az exportált PDF-ekre?**  
+Igen, a PDF-kimenetet testreszabhatja vízjelekkel a további beállítások használatával. `PdfOptions`.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

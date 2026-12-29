@@ -153,20 +153,21 @@ Az útmutató követésével megtanultad, hogyan férhetsz hozzá a SmartArt gye
 Készen állsz arra, hogy a Java prezentációk kezelését a következő szintre emeld? Vezesd be ezt a megoldást, és nézd meg, hogyan alakítja át a munkafolyamatodat!
 
 ## GYIK szekció
-**1. kérdés: Mire használják az Aspose.Slides for Java programot?**
-A1: Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók programozott létrehozását, módosítását és konvertálását.
 
-**2. kérdés: Hozzáférhetek a SmartArt alakzatokhoz az első dián kívül más diákon is?**
-A2: Igen, végigmehetsz az összes diákon a következő használatával: `pres.getSlides()` és hasonló logikát alkalmazzon minden diára.
+**Mire használják az Aspose.Slides for Java programot?**  
+Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók programozott létrehozását, módosítását és konvertálását.
 
-**3. kérdés: Hogyan kezeljem a kivételeket a SmartArt-csomópontok elérésekor?**
+**Hozzáférhetek a SmartArt alakzatokhoz az első dián kívül más diákon is?**  
+Igen, végigmehetsz az összes diákon a következő használatával: `pres.getSlides()` és hasonló logikát alkalmazzon minden diára.
+
+**Hogyan kezeljem a kivételeket a SmartArt-csomópontok elérésekor?**  
 3. válasz: Használjon try-catch blokkokat a kódjában a hiányzó fájlokhoz vagy a nem támogatott alakzatokhoz hasonló hibák szabályos kezeléséhez.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány gyermekcsomóponthoz férhetek hozzá a SmartArt-ban?**
+**Van-e korlátozás arra vonatkozóan, hogy hány gyermekcsomóponthoz férhetek hozzá a SmartArt-ban?**  
 4. válasz: Nincsenek inherens korlátok, de nagyszámú csomópont feldolgozásakor vegye figyelembe a teljesítményre gyakorolt hatásokat.
 
-**5. kérdés: Működik az Aspose.Slides Java-hoz készült verziója a PowerPoint régebbi verzióival?**
-A5: Igen, a PowerPoint formátumok széles skáláját támogatja különböző verziókból, biztosítva a visszafelé kompatibilitást.
+**Működik az Aspose.Slides Java-hoz készült verziója a PowerPoint régebbi verzióival?**  
+Igen, a PowerPoint formátumok széles skáláját támogatja különböző verziókból, biztosítva a visszafelé kompatibilitást.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)

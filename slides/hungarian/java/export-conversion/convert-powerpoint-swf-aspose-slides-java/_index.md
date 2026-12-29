@@ -148,20 +148,20 @@ Próbálja ki ezeket a megoldásokat a projektjeiben még ma, és nézze meg a k
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides-t Java-hoz egy szerveren?**
-V1: Igen, az Aspose.Slides integrálható szerveroldali alkalmazásokba a prezentációk konvertálásának dinamikus kezeléséhez.
+**Használhatom az Aspose.Slides-t Java-hoz egy szerveren?**  
+Igen, az Aspose.Slides integrálható szerveroldali alkalmazásokba a prezentációk konvertálásának dinamikus kezeléséhez.
 
-**2. kérdés: Az SWF formátum minden böngészőben támogatott?**
+**Az SWF formátum minden böngészőben támogatott?**  
 2. válasz: Míg a Flash széles körben támogatott volt, a modern böngészők fokozatosan megszüntették a támogatást. A szélesebb körű kompatibilitás érdekében érdemes lehet HTML5 vagy más formátumokat használni.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
 3. válasz: Nagy fájlok esetén érdemes lehet a prezentációt kisebb részekre bontani a konvertálás előtt a memória jobb kezelése érdekében.
 
-**4. kérdés: Mennyibe kerül az Aspose.Slides licencelése?**
-A4: A licencelési költségek az igényektől és a mennyiségtől függően változnak. Látogassa meg a következőt: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy) részletes információkért.
+**Mennyibe kerül az Aspose.Slides licencelése?**  
+A licencelési költségek az igényektől és a mennyiségtől függően változnak. Látogassa meg a következőt: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy) részletes információkért.
 
-**5. kérdés: Konvertálhatom a PPTX-et más formátumokba az Aspose.Slides segítségével?**
-A5: Teljesen biztos! Az Aspose.Slides számos konverziós lehetőséget támogat, beleértve a PDF-et, képformátumokat és egyebeket.
+**Konvertálhatom a PPTX-et más formátumokba az Aspose.Slides segítségével?**  
+Teljesen biztos! Az Aspose.Slides számos konverziós lehetőséget támogat, beleértve a PDF-et, képformátumokat és egyebeket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)

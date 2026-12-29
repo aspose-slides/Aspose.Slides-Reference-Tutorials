@@ -130,19 +130,19 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben, 
 
 ## GYIK szekció
 
-**1. kérdés: Ki tudom nyerni a szövegstílust az első dián kívül más diákból is?**  
+**Ki tudom nyerni a szövegstílust az első dián kívül más diákból is?**  
 Igen, állítsa be a diaindexet a következőben: `pres.slides[0]` egy másik diára való fókuszáláshoz.
 
-**2. kérdés: Hogyan kezelhetem azokat a prezentációkat, amelyekben nincsenek alakzatok a dián?**  
+**Hogyan kezelhetem azokat a prezentációkat, amelyekben nincsenek alakzatok a dián?**  
 Az alakzatok elérése előtt végezzen ellenőrzéseket, hogy elkerülje a hibákat, ha egy dián nincsenek alakzatok.
 
-**3. kérdés: Mi a teendő, ha a prezentációs formátumom nem támogatott?**  
+**Mi a teendő, ha a prezentációs formátumom nem támogatott?**  
 Az Aspose.Slides számos formátumot támogat; győződjön meg róla, hogy a fájl megfelel ezeknek a szabványoknak.
 
-**4. kérdés: Automatizálható-e a szövegstílusok kinyerése több fájl esetén?**  
+**Automatizálható-e a szövegstílusok kinyerése több fájl esetén?**  
 Igen, kötegelt feldolgozást kell megvalósítani ciklusban a több prezentáció hatékony kezelése érdekében.
 
-**5. kérdés: Vannak-e korlátozások a feldolgozható diák vagy stílusok számára vonatkozóan?**  
+**Vannak-e korlátozások a feldolgozható diák vagy stílusok számára vonatkozóan?**  
 Nincsenek konkrét korlátok, de a teljesítmény a rendszer erőforrásaitól és a megjelenítés összetettségétől függ.
 
 ## Erőforrás

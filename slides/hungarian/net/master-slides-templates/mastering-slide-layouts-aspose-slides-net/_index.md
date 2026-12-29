@@ -219,11 +219,11 @@ További felfedezéshez érdemes lehet mélyebben belemerülni az Aspose.Slides 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides for .NET programot licenc nélkül?**
+**Használhatom az Aspose.Slides for .NET programot licenc nélkül?**  
 1. válasz: Igen, ingyenes próbaverzióval felfedezheti a funkciókat. Kereskedelmi felhasználás esetén érdemes lehet ideiglenes vagy teljes licencet vásárolni.
 
-**2. kérdés: Milyen gyakori problémák merülhetnek fel a diaelrendezésekkel való munka során?**
+**Milyen gyakori problémák merülhetnek fel a diaelrendezésekkel való munka során?**  
 2. válasz: Gyakori problémák lehetnek a hiányzó elrendezéstípusok a fő diákban és a prezentációs objektumok helytelen inicializálása. Győződjön meg arról, hogy a környezete megfelelően van beállítva, és hogy a fő diák tartalmazzák a kívánt elrendezéseket.
 
-**3. kérdés: Hogyan kezelhetem a különböző diaelrendezéseket egy prezentáció különböző szakaszaiban?**
-A3: Az Aspose.Slides segítségével programozottan választhatja ki és alkalmazhatja a megfelelő elrendezési típusokat a szakaszkövetelmények alapján, biztosítva ezzel a prezentációban az egységes formázást.
+**Hogyan kezelhetem a különböző diaelrendezéseket egy prezentáció különböző szakaszaiban?**  
+Az Aspose.Slides segítségével programozottan választhatja ki és alkalmazhatja a megfelelő elrendezési típusokat a szakaszkövetelmények alapján, biztosítva ezzel a prezentációban az egységes formázást.

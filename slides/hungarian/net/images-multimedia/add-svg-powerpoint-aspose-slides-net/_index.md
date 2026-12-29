@@ -168,14 +168,15 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Slides 
 További felfedezéshez érdemes lehet kipróbálni az Aspose.Slides más funkcióit, vagy integrálni a meglévő projekt munkafolyamataiba. Ha kérdései vannak, vagy további speciális funkciókra van szüksége, tekintse meg az alábbi GYIK részt.
 
 ## GYIK szekció
-**1. kérdés: Hozzáadhatok több SVG képet egyetlen diához?**
-V1: Igen, ismételje meg a folyamatot minden kép esetében, és ennek megfelelően állítsa be a pozíciójukat.
 
-**2. kérdés: Hogyan kezelhetem a nagyméretű SVG fájlokat teljesítményproblémák nélkül?**
-A2: Optimalizálja az SVG-ket használat előtt, és kezelje a memóriát az objektumok megfelelő megsemmisítésével.
+**Hozzáadhatok több SVG képet egyetlen diához?**  
+Igen, ismételje meg a folyamatot minden kép esetében, és ennek megfelelően állítsa be a pozíciójukat.
 
-**3. kérdés: Lehetséges-e módosítani egy meglévő PowerPoint fájlt az Aspose.Slides segítségével?**
-A3: Természetesen, töltse be a meglévő prezentációt a következővel: `Presentation()` konstruktor egy elérési út argumentummal.
+**Hogyan kezelhetem a nagyméretű SVG fájlokat teljesítményproblémák nélkül?**  
+Optimalizálja az SVG-ket használat előtt, és kezelje a memóriát az objektumok megfelelő megsemmisítésével.
 
-**4. kérdés: Integrálhatom az Aspose.Slides-t más rendszerekkel vagy API-kkal?**
-A4: Igen, az Aspose.Slides integrálható webes alkalmazásokba vagy szolgáltatásokba a háttérrendszer logikájának részeként.
+**Lehetséges-e módosítani egy meglévő PowerPoint fájlt az Aspose.Slides segítségével?**  
+Természetesen, töltse be a meglévő prezentációt a következővel: `Presentation()` konstruktor egy elérési út argumentummal.
+
+**Integrálhatom az Aspose.Slides-t más rendszerekkel vagy API-kkal?**  
+Igen, az Aspose.Slides integrálható webes alkalmazásokba vagy szolgáltatásokba a háttérrendszer logikájának részeként.

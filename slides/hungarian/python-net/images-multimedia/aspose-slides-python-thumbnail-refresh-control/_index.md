@@ -128,20 +128,21 @@ Az Aspose.Slides Pythonhoz készült bélyegkép-frissítésének vezérlése op
 Fedezd fel az Aspose.Slides további funkcióit, és integráld őket a projektjeidbe. Kísérletezz, hogy megtaláld az igényeidnek leginkább megfelelőt.
 
 ## GYIK szekció
-**1. kérdés: Mit jelent a bélyegképek frissítése?**
-A: A miniatűr frissítése a PowerPoint-dia vizuális előnézetének (miniatűrjének) frissítését jelenti a módosítások végrehajtásakor.
 
-**2. kérdés: Miért lehet fontos letiltani a miniatűrök frissítését?**
-V: Javítja a teljesítményt azáltal, hogy csökkenti a feldolgozási időt és az erőforrás-felhasználást, különösen nagyméretű prezentációk esetén.
+**Mit jelent a bélyegképek frissítése?**  
+A miniatűr frissítése a PowerPoint-dia vizuális előnézetének (miniatűrjének) frissítését jelenti a módosítások végrehajtásakor.
 
-**3. kérdés: Alkalmazhatom ezt a funkciót szelektíven, csak bizonyos diákra?**
-V: A jelenlegi módszer globálisan érvényes; azonban a diákat programozottan is kezelheti, mielőtt eldöntené, hogy `refresh_thumbnail` beállítás.
+**Miért lehet fontos letiltani a miniatűrök frissítését?**  
+Javítja a teljesítményt azáltal, hogy csökkenti a feldolgozási időt és az erőforrás-felhasználást, különösen nagyméretű prezentációk esetén.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Slides Pythonhoz való használatakor?**
-V: Gyakori problémák a helytelen fájlelérési utak és az elavult függvénytár-verziók. Győződjön meg arról, hogy a környezete megfelelően van beállítva.
+**Alkalmazhatom ezt a funkciót szelektíven, csak bizonyos diákra?**  
+A jelenlegi módszer globálisan érvényes; azonban a diákat programozottan is kezelheti, mielőtt eldöntené, hogy `refresh_thumbnail` beállítás.
 
-**K5: Hol kaphatok támogatást, ha szükségem van rá?**
-V: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) más felhasználók kérdéseiért vagy válaszaiért.
+**Milyen gyakori problémák merülnek fel az Aspose.Slides Pythonhoz való használatakor?**  
+Gyakori problémák a helytelen fájlelérési utak és az elavult függvénytár-verziók. Győződjön meg arról, hogy a környezete megfelelően van beállítva.
+
+**Hol kaphatok támogatást, ha szükségem van rá?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) más felhasználók kérdéseiért vagy válaszaiért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

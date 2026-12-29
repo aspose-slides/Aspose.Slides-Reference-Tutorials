@@ -140,20 +140,21 @@ Ebben az oktatóanyagban megtanultad, hogyan klónozhatsz diákat a végükön v
 **Következő lépések**Kísérletezz különböző diabeállításokkal, és fedezd fel az Aspose.Slides további funkcióit, hogy a prezentációkat az igényeidhez igazítsd.
 
 ## GYIK szekció (H2)
-**1. kérdés: Klónozhatok egyszerre több diát?**
-V: Igen, végigmehetsz a diákon, és szükség szerint klónozhatod őket.
 
-**2. kérdés: Lehetséges-e csak bizonyos diatartalmakat, például képeket vagy szöveget klónozni?**
-V: Míg a közvetlen tartalomklónozás részletesebb szabályozást igényel, az Aspose.Slides támogatja az elemszintű manipulációt.
+**Klónozhatok egyszerre több diát?**  
+Igen, végigmehetsz a diákon, és szükség szerint klónozhatod őket.
 
-**3. kérdés: Hogyan kezeljem a kivételeket a klónozási műveletek során?**
-A: A try-catch blokkok implementálásával szabályosan kezelheti a hibákat, és biztosíthatja az alkalmazás folyamatos zökkenőmentes működését.
+**Lehetséges-e csak bizonyos diatartalmakat, például képeket vagy szöveget klónozni?**  
+Míg a közvetlen tartalomklónozás részletesebb szabályozást igényel, az Aspose.Slides támogatja az elemszintű manipulációt.
 
-**4. kérdés: Használhatom ezt a funkciót a .NET régebbi verzióival?**
-A: Az Aspose.Slides számos .NET keretrendszerrel kompatibilis, de mindig ellenőrizd a legfrissebb dokumentációt a verzióspecifikus képességekért.
+**Hogyan kezeljem a kivételeket a klónozási műveletek során?**  
+A try-catch blokkok implementálásával szabályosan kezelheti a hibákat, és biztosíthatja az alkalmazás folyamatos zökkenőmentes működését.
 
-**5. kérdés: Melyek az Aspose.Slides használatának bevált gyakorlatai nagyméretű projektekben?**
-A: Modularizálja a kódját, lehetőség szerint aszinkron műveleteket használjon, és szorosan figyelje az erőforrás-felhasználást.
+**Használhatom ezt a funkciót a .NET régebbi verzióival?**  
+Az Aspose.Slides számos .NET keretrendszerrel kompatibilis, de mindig ellenőrizd a legfrissebb dokumentációt a verzióspecifikus képességekért.
+
+**Melyek az Aspose.Slides használatának bevált gyakorlatai nagyméretű projektekben?**  
+Modularizálja a kódját, lehetőség szerint aszinkron műveleteket használjon, és szorosan figyelje az erőforrás-felhasználást.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

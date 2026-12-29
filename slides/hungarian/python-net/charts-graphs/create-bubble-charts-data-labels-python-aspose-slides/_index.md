@@ -119,17 +119,17 @@ Most már tudja, hogyan hozhat létre adatcímkékkel ellátott buborékdiagramo
 Készen állsz kipróbálni? Implementáld ezt a megoldást a projektjeidbe, és fejleszd adatvizualizációs képességeidet!
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Pythonhoz?**  
+**Mi az Aspose.Slides Pythonhoz?**  
 Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják a PowerPoint prezentációkat.
 
-**2. kérdés: Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
 Igen, támogatja a .NET-et, a Javát és egyebeket. Ellenőrizze [itt](https://reference.aspose.com/slides/).
 
-**3. kérdés: Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitás eléréséhez?**  
+**Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitás eléréséhez?**  
 Jelentkezzen a következőn keresztül: [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
 
-**4. kérdés: Milyen típusú diagramok hozhatók létre az Aspose.Slides segítségével?**  
+**Milyen típusú diagramok hozhatók létre az Aspose.Slides segítségével?**  
 Különféle diagramokat támogat, beleértve a buborék-, sáv-, vonal- és egyéb diagramokat.
 
-**5. kérdés: Hogyan frissíthetem a diagramban található meglévő adatfeliratokat?**  
+**Hogyan frissíthetem a diagramban található meglévő adatfeliratokat?**  
 Módosítsa a `value_from_cell` tulajdonságot, hogy új cellaértékekre mutasson, a fent bemutatott módon.

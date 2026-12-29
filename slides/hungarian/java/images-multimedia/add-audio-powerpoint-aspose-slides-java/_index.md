@@ -130,19 +130,19 @@ Most már elsajátítottad a hanganyagok hozzáadását és beállítását Powe
 
 ## GYIK szekció
 
-**1. kérdés: Hozzáadhatok több hangfájlt egyetlen diához?**
+**Hozzáadhatok több hangfájlt egyetlen diához?**  
 Igen, több hangkeretet is beágyazhat ugyanabba a diába.
 
-**2. kérdés: Milyen hangformátumok támogatottak?**
+**Milyen hangformátumok támogatottak?**  
 Az Aspose.Slides számos formátumot támogat, például MP3-at és M4A-t. Mindig ellenőrizze a kompatibilitást az adott verzióval.
 
-**3. kérdés: Hogyan oldhatom meg az Aspose.Slides gyakori hibáit?**
+**Hogyan oldhatom meg az Aspose.Slides gyakori hibáit?**  
 Tekintse meg a hivatalos dokumentációt, vagy vegye fel a kapcsolatot a [Aspose fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért.
 
-**4. kérdés: Lehetséges-e módosítani a hanglejátszási beállításokat, például a kezdési és befejezési időpontokat?**
+**Lehetséges-e módosítani a hanglejátszási beállításokat, például a kezdési és befejezési időpontokat?**  
 Bár ez az oktatóanyag a hangerőre összpontosít, további funkciókat is felfedezhet az Aspose.Slides kiterjedt dokumentációjában.
 
-**5. kérdés: Hogyan biztosíthatom, hogy a prezentációm zökkenőmentesen fusson beágyazott hanggal?**
+**Hogyan biztosíthatom, hogy a prezentációm zökkenőmentesen fusson beágyazott hanggal?**  
 Optimalizálja Java környezetét a teljesítmény érdekében, különösen a memóriaelosztás tekintetében.
 
 ## Erőforrás

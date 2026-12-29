@@ -140,19 +140,20 @@ Az útmutató követésével megtanultad, hogyan ágyazhatsz be betűtípusokat 
 Fedezze fel az Aspose.Slides további funkcióit, és próbáljon ki betűtípusok beágyazását különböző formátumokba a prezentációs képességek javítása érdekében.
 
 ## GYIK szekció
-**1. kérdés: Mi az alapértelmezett betűtípusok kizárásának fő előnye?**
+
+**Mi az alapértelmezett betűtípusok kizárásának fő előnye?**  
 Az alapértelmezett betűtípusok kizárása csökkenti a HTML-fájl méretét és a betöltési időt, optimalizálva a teljesítményt.
 
-**2. kérdés: Beágyazhatok egyszerre több betűtípust?**
+**Beágyazhatok egyszerre több betűtípust?**  
 Igen, megadhat egy betűtípusnevekből álló tömböt, amelyet szükség szerint belefoglalhat vagy kizárhat.
 
-**3. kérdés: Hogyan kezelhetem a memóriahasználatot az Aspose.Slides segítségével?**
+**Hogyan kezelhetem a memóriahasználatot az Aspose.Slides segítségével?**  
 A prezentációs tárgyakat haladéktalanul ártalmatlanítsa a `dispose()` módszer az erőforrások felszabadítására.
 
-**4. kérdés: Mi van, ha a kizárt betűtípus továbbra is megjelenik a HTML-kimenetben?**
+**Mi van, ha a kizárt betűtípus továbbra is megjelenik a HTML-kimenetben?**  
 Győződjön meg arról, hogy a kizárási lista megfelelően van konfigurálva és elérhető a projekt beállításain belül.
 
-**5. kérdés: Csak webes prezentációkhoz használhatom ezt a funkciót?**
+**Csak webes prezentációkhoz használhatom ezt a funkciót?**  
 Bár elsősorban webes felületekre használják, integrálható asztali alkalmazásokba is, amelyek egységes formázást igényelnek.
 
 ## Erőforrás

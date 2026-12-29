@@ -140,20 +140,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan frissíthetők és olvashat
 Készen állsz fejleszteni prezentációkezelési készségeidet? Próbáld ki az ebben az útmutatóban tárgyalt megoldásokat!
 
 ## GYIK szekció
-**1. kérdés: Frissíthetek más tulajdonságokat is a szerző és a cím mellett az Aspose.Slides használatával?**
-V1: Igen, frissíthet különféle metaadatmezőket, például a tárgyat, a kulcsszavakat és a megjegyzéseket. Fedezze fel a `IDocumentProperties` felület további lehetőségekért.
 
-**2. kérdés: Lehetséges egyszerre több prezentációt kezelni?**
-A2: Természetesen! Az Aspose.Slides kötegelt feldolgozási képességeivel végigmehetsz egy könyvtár fájljain, és frissítéseket vagy beolvasásokat alkalmazhatsz rajtuk.
+**Frissíthetek más tulajdonságokat is a szerző és a cím mellett az Aspose.Slides használatával?**  
+Igen, frissíthet különféle metaadatmezőket, például a tárgyat, a kulcsszavakat és a megjegyzéseket. Fedezze fel a `IDocumentProperties` felület további lehetőségekért.
 
-**3. kérdés: Mi van, ha memóriaproblémákba ütközöm nagyméretű prezentációk kezelése közben?**
+**Lehetséges egyszerre több prezentációt kezelni?**  
+Természetesen! Az Aspose.Slides kötegelt feldolgozási képességeivel végigmehetsz egy könyvtár fájljain, és frissítéseket vagy beolvasásokat alkalmazhatsz rajtuk.
+
+**Mi van, ha memóriaproblémákba ütközöm nagyméretű prezentációk kezelése közben?**  
 3. válasz: Győződjön meg arról, hogy a környezet elegendő memóriával van konfigurálva. Fontolja meg a feladatok kisebb, kezelhető műveletekre bontását.
 
-**4. kérdés: Hogyan kaphatok támogatást az Aspose.Slides problémáival kapcsolatban?**
-A4: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
+**Hogyan kaphatok támogatást az Aspose.Slides problémáival kapcsolatban?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
 
-**5. kérdés: Az Aspose.Slides képes kezelni a PowerPointon kívüli más formátumú prezentációkat?**
-V5: Igen, számos formátumot támogat, beleértve a PDF-eket és a képeket. A támogatott fájltípusokat a dokumentációban találja.
+**Az Aspose.Slides képes kezelni a PowerPointon kívüli más formátumú prezentációkat?**  
+Igen, számos formátumot támogat, beleértve a PDF-eket és a képeket. A támogatott fájltípusokat a dokumentációban találja.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

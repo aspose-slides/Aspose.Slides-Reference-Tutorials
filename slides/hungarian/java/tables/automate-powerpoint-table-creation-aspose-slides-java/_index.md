@@ -157,17 +157,18 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Slides 
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet további funkciókkal, például animációval vagy diák klónozásával kísérletezni. Jó kódolást!
 
 ## GYIK szekció
-**1. kérdés: Mi a minimális JDK verzió, ami szükséges az Aspose.Slides Java-ban való használatához?**
-V1: A JDK 8 vagy újabb verziója ajánlott a kompatibilitás és az összes funkcióhoz való hozzáférés biztosítása érdekében.
 
-**2. kérdés: Használhatom az Aspose.Slides for Java-t más IDE-kkel is az Eclipse vagy az IntelliJ IDEA mellett?**
-A2: Igen, az Aspose.Slides for Java integrálható bármilyen Javát támogató fejlesztői környezettel.
+**Mi a minimális JDK verzió, ami szükséges az Aspose.Slides Java-ban való használatához?**  
+A JDK 8 vagy újabb verziója ajánlott a kompatibilitás és az összes funkcióhoz való hozzáférés biztosítása érdekében.
 
-**3. kérdés: Hogyan kezeljem a kivételeket könyvtárak létrehozásakor Java-ban?**
+**Használhatom az Aspose.Slides for Java-t más IDE-kkel is az Eclipse vagy az IntelliJ IDEA mellett?**  
+Igen, az Aspose.Slides for Java integrálható bármilyen Javát támogató fejlesztői környezettel.
+
+**Hogyan kezeljem a kivételeket könyvtárak létrehozásakor Java-ban?**  
 3. válasz: Használjon try-catch blokkokat az IOExceptions kezelésére, és biztosítsa, hogy a program szabályosan kezelje a fájlrendszerhibákat.
 
-**4. kérdés: Milyen gyakori teljesítménybeli szűk keresztmetszetek jelentkeznek az Aspose.Slides Java-ban történő használatakor?**
+**Milyen gyakori teljesítménybeli szűk keresztmetszetek jelentkeznek az Aspose.Slides Java-ban történő használatakor?**  
 4. válasz: A nagyméretű prezentációk jelentős memóriát fogyaszthatnak. Optimalizáljon az objektumok megfelelő megsemmisítésével és az erőforrások hatékony kezelésével.
 
-**5. kérdés: Hogyan alkalmazhatok feltételes formázást a PowerPoint táblázatcelláira az Aspose.Slides használatával?**
+**Hogyan alkalmazhatok feltételes formázást a PowerPoint táblázatcelláira az Aspose.Slides használatával?**  
 5. válasz: Bár a feltételes formázás közvetlen támogatása, mint az Excelben, nem érhető el, a kód logikáját felhasználva programozottan módosíthatja a stílusokat vagy színeket, így a feltételek alapján formázhatja a cellákat.

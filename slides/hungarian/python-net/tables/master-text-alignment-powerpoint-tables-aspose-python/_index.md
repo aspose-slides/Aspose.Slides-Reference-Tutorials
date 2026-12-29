@@ -131,20 +131,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan segíthet az Aspose.Slides 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatok függőleges igazítást nem angol nyelvű szövegekhez?**
-V1: Igen, az Aspose.Slides különféle szövegirányokat és nyelveket támogat.
+**Használhatok függőleges igazítást nem angol nyelvű szövegekhez?**  
+Igen, az Aspose.Slides különféle szövegirányokat és nyelveket támogat.
 
-**2. kérdés: Milyen korlátozásai vannak az ingyenes próbalicencnek?**
+**Milyen korlátozásai vannak az ingyenes próbalicencnek?**  
 2. válasz: Az ingyenes próbaverzió lehetővé teszi a könyvtár kiértékelését, de bizonyos funkciókorlátozásokkal. Látogassa meg a következőt: [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/) a részletekért.
 
-**3. kérdés: Hogyan oldhatom meg az igazítási problémákat?**
-A3: Győződjön meg róla, hogy `text_vertical_type` helyesen van beállítva, és ellenőrizze az asztal méreteit.
+**Hogyan oldhatom meg az igazítási problémákat?**  
+Győződjön meg róla, hogy `text_vertical_type` helyesen van beállítva, és ellenőrizze az asztal méreteit.
 
-**4. kérdés: Animálható-e a függőleges szöveg egy dián belül?**
-A4: Bár az Aspose.Slides támogatja az animációkat, a szöveg igazításának beállítása után külön kell kezelnie azokat.
+**Animálható-e a függőleges szöveg egy dián belül?**  
+Bár az Aspose.Slides támogatja az animációkat, a szöveg igazításának beállítása után külön kell kezelnie azokat.
 
-**5. kérdés: Melyek az Aspose.Slides használatának bevált gyakorlatai?**
-A5: Mindig hatékonyan kezelje az erőforrásokat, és használja ki a közösségi fórumokat támogatásért [Aspose Fórum](https://forum.aspose.com/c/slides/11).
+**Melyek az Aspose.Slides használatának bevált gyakorlatai?**  
+Mindig hatékonyan kezelje az erőforrásokat, és használja ki a közösségi fórumokat támogatásért [Aspose Fórum](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás
 

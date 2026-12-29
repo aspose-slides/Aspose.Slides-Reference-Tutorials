@@ -168,20 +168,21 @@ Fedezze fel az Aspose.Slides által kínált további szövegeffektusokat és fu
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő prezentációs projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-A: Átfogó könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
 
-**2. kérdés: Hogyan állíthatok be licencet az Aspose.Slides-hoz?**
-A: Szerezzen be egy ideiglenes vagy állandó licencet az Aspose weboldaláról, és alkalmazza azt a következő használatával: `License` osztály a kódodban.
+**Mi az Aspose.Slides Java-hoz?**  
+Átfogó könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
 
-**3. kérdés: Alkalmazhatok egyszerre több effektust a szövegre?**
-V: Igen, rétegezhet különböző effektusokat, például árnyékokat, körvonalakat és színeket, hogy összetett terveket érjen el.
+**Hogyan állíthatok be licencet az Aspose.Slides-hoz?**  
+Szerezzen be egy ideiglenes vagy állandó licencet az Aspose weboldaláról, és alkalmazza azt a következő használatával: `License` osztály a kódodban.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a szövegeffektusok alkalmazásakor?**
-V: Gyakori kihívások közé tartozik az effektek láthatósága a színválasztás vagy a helytelenül konfigurált tulajdonságok miatt. Győződjön meg arról, hogy a beállítások megfelelően vannak beállítva az áttekinthetőség érdekében.
+**Alkalmazhatok egyszerre több effektust a szövegre?**  
+Igen, rétegezhet különböző effektusokat, például árnyékokat, körvonalakat és színeket, hogy összetett terveket érjen el.
 
-**5. kérdés: Hol találok további példákat és dokumentációt az Aspose.Slides-ről?**
-V: Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
+**Milyen gyakori problémák merülnek fel a szövegeffektusok alkalmazásakor?**  
+Gyakori kihívások közé tartozik az effektek láthatósága a színválasztás vagy a helytelenül konfigurált tulajdonságok miatt. Győződjön meg arról, hogy a beállítások megfelelően vannak beállítva az áttekinthetőség érdekében.
+
+**Hol találok további példákat és dokumentációt az Aspose.Slides-ről?**  
+Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutató itt található: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

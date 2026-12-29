@@ -142,17 +142,17 @@ Fedezze fel az Aspose.Slides további funkcióit, például a multimédiás elem
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?
-- **V:** Használat `pip install aspose.slides` a parancssori felületen.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a parancssori felületen.
 
-**2. kérdés:** Bármelyik diához hozzá lehet fűzni megjegyzéseket?
-- **V:** Igen, megadhatja a céldiát az indexével.
+**Bármelyik diához hozzá lehet fűzni megjegyzéseket?**  
+Igen, megadhatja a céldiát az indexével.
 
-**3. kérdés:** Vannak korlátozások a hozzászólások számára vonatkozóan?
-- **V:** Nincsenek szigorú korlátok, de nagyon nagy számok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
+**Vannak korlátozások a hozzászólások számára vonatkozóan?**  
+Nincsenek szigorú korlátok, de nagyon nagy számok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
 
-**4. negyedév:** Hogyan kezeljem a hibákat a megjegyzések hozzáadásakor?
-- **V:** Győződjön meg arról, hogy minden paraméter helyesen van beállítva, és ellenőrizze az érvényes diaindexeket.
+**Hogyan kezeljem a hibákat a megjegyzések hozzáadásakor?**  
+Győződjön meg arról, hogy minden paraméter helyesen van beállítva, és ellenőrizze az érvényes diaindexeket.
 
 **5. kérdés:** Dinamikusan módosíthatom a megjegyzések pozícióját?
 - **V:** Igen, állítsa be a `PointF` paraméter a megjegyzések szükség szerinti áthelyezéséhez.

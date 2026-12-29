@@ -175,24 +175,19 @@ A következő lépések magukban foglalhatják más funkciók, például a diaá
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.Slides-t?**
+**Mire használják az Aspose.Slides-t?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók .NET-alkalmazásokban történő kezeléséhez, amely lehetővé teszi a diák programozott létrehozását, szerkesztését és klónozását.
 
-A1: Ez egy hatékony könyvtár PowerPoint-bemutatók .NET-alkalmazásokban történő kezeléséhez, amely lehetővé teszi a diák programozott létrehozását, szerkesztését és klónozását.
+**Hogyan klónozhatok egy sort egy táblázatban az Aspose.Slides használatával?**  
+Használja a `AddClone` vagy `InsertClone` módszerek a `Rows` gyűjtemény a táblázaton belüli meglévő sorok klónozásához.
 
-**2. kérdés: Hogyan klónozhatok egy sort egy táblázatban az Aspose.Slides használatával?**
+**Menthetek prezentációkat különböző formátumokban az Aspose.Slides segítségével?**  
+Igen, a prezentációkat különféle formátumokba, például PPTX, PDF és képformátumokba exportálhatja a könyvtár által biztosított különböző lehetőségek használatával.
 
-A2: Használja a `AddClone` vagy `InsertClone` módszerek a `Rows` gyűjtemény a táblázaton belüli meglévő sorok klónozásához.
-
-**3. kérdés: Menthetek prezentációkat különböző formátumokban az Aspose.Slides segítségével?**
-
-A3: Igen, a prezentációkat különféle formátumokba, például PPTX, PDF és képformátumokba exportálhatja a könyvtár által biztosított különböző lehetőségek használatával.
-
-**4. kérdés: Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**
-
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
 4. válasz: Győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze a elegendő lemezterületet, és ellenőrizze a streamek és az objektumok eltávolításának megfelelő kezelését a memóriaszivárgások megelőzése érdekében.
 
-**5. kérdés: Vannak-e korlátozások az oszlopok Aspose.Slides-ben történő klónozásakor?**
-
+**Vannak-e korlátozások az oszlopok Aspose.Slides-ben történő klónozásakor?**  
 5. válasz: Bár általában rugalmas, ügyeljen arra, hogy a tábla oszlopgyűjteményének indexhatárain belül maradjon, hogy elkerülje a kivételeket a klónozási műveletek során.
 
 ## Erőforrás

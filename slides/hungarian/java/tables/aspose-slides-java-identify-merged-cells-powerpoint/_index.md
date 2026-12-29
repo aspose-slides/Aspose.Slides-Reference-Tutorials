@@ -163,24 +163,19 @@ Következő lépésként érdemes lehet az Aspose.Slides egyéb funkcióit is fe
 
 ## GYIK szekció
 
-**1. kérdés: Mi az az egyesített cella?**
-
+**Mi az az egyesített cella?**  
 Az egyesített cella egy táblázat két vagy több celláját egyesíti egyetlen cellává, amelyet gyakran fejlécek formázására vagy több sor/oszlop átfogalmazására használnak.
 
-**2. kérdés: Azonosíthatom az egyesített cellákat Excelben az Aspose.Slides segítségével?**
-
+**Azonosíthatom az egyesített cellákat Excelben az Aspose.Slides segítségével?**  
 Nem, az Aspose.Slides kifejezetten PowerPoint fájlokhoz készült. Excelhez érdemes az Aspose.Cells-t használni.
 
-**3. kérdés: Hogyan kezeljem a kivételeket a prezentációk betöltésekor?**
-
+**Hogyan kezeljem a kivételeket a prezentációk betöltésekor?**  
 Csomagold be a kódodat egy try-catch blokkba, hogy kezelni tudd az esetleges IOException kivételeket vagy más kivételeket, amelyek a fájlműveletek során felmerülhetnek.
 
-**4. kérdés: Mi van, ha a táblázat nem az első alakzat a dián?**
-
+**Mi van, ha a táblázat nem az első alakzat a dián?**  
 Igazítsa az indexet `get_Item()` módszerek a megfelelő alakzat elérésére.
 
-**5. kérdés: Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk esetén?**
-
+**Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk esetén?**  
 Összpontosítson a hatékony memóriakezelésre, és korszerűsítse a kódlogikáját a feldolgozási idő csökkentése érdekében.
 
 ## Erőforrás

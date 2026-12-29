@@ -169,20 +169,20 @@ A következő lépések közé tartozik az Aspose.Slides által támogatott kül
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-A1: Ez egy könyvtár PowerPoint-bemutatók Java-alkalmazásokban történő kezeléséhez, amely olyan funkciókat kínál, mint a diák programozott betöltése, szerkesztése és renderelése.
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy könyvtár PowerPoint-bemutatók Java-alkalmazásokban történő kezeléséhez, amely olyan funkciókat kínál, mint a diák programozott betöltése, szerkesztése és renderelése.
 
-**2. kérdés: Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**
+**Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**  
 2. válasz: Telepítse a könyvtárat Maven vagy Gradle segítségével, és állítsa be a környezetet az ebben az oktatóanyagban leírtak szerint. Szerezzen be licencet a teljes funkcionalitás feloldásához.
 
-**3. kérdés: Mindenféle alakzatot manipulálhatok ezzel a könyvtárral?**
-A3: Igen, hozzáférhet és módosíthat különféle alakzattípusokat, beleértve az automatikus alakzatokat, összekötőket és egyebeket.
+**Mindenféle alakzatot manipulálhatok ezzel a könyvtárral?**  
+Igen, hozzáférhet és módosíthat különféle alakzattípusokat, beleértve az automatikus alakzatokat, összekötőket és egyebeket.
 
-**4. kérdés: Milyen előnyei vannak az alakzatok irányának kiszámításának?**
-A4: Az alakzatok tájolásának megértése segít az elemek pontos elhelyezésében a diákon, vagy dinamikus vizuális effektusok létrehozásában.
+**Milyen előnyei vannak az alakzatok irányának kiszámításának?**  
+Az alakzatok tájolásának megértése segít az elemek pontos elhelyezésében a diákon, vagy dinamikus vizuális effektusok létrehozásában.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A5: Egyszerre egy diát dolgozzon fel, és gondoskodjon az olyan erőforrások megfelelő kezeléséről, mint a fájlkezelők, a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Egyszerre egy diát dolgozzon fel, és gondoskodjon az olyan erőforrások megfelelő kezeléséről, mint a fájlkezelők, a teljesítmény optimalizálása érdekében.
 
 ## Erőforrás
 

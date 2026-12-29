@@ -151,19 +151,19 @@ A következő lépések közé tartozik az Aspose.Slides fejlettebb funkcióinak
 
 ## GYIK szekció
 
-**1. kérdés: Mik azok az egyéni tulajdonságok a PowerPointban?**  
+**Mik azok az egyéni tulajdonságok a PowerPointban?**  
 Az egyéni tulajdonságok lehetővé teszik további metaadatok tárolását egy prezentáción belül, amelyek különféle automatizálási és adatkezelési feladatokhoz használhatók.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**  
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**  
 Függőség hozzáadása a következőhöz: `pom.xml` ahogy az a jelen oktatóanyag beállítási részében látható.
 
-**3. kérdés: A beépített tulajdonságokat is módosíthatom?**  
+**A beépített tulajdonságokat is módosíthatom?**  
 Igen, a beépített tulajdonságokat, például a szerzőt vagy a címet, hasonló módszerekkel érheti el és módosíthatja.
 
-**4. kérdés: Mi van, ha a prezentációmnak nincsenek egyéni tulajdonságai?**  
+**Mi van, ha a prezentációmnak nincsenek egyéni tulajdonságai?**  
 Új tulajdonságokat úgy adhat hozzá, hogy értékeket ad a nem létező tulajdonságnevekhez, ami automatikusan létrehozza őket.
 
-**5. kérdés: Vannak-e korlátozások a beállítható egyéni tulajdonságok számára vonatkozóan?**  
+**Vannak-e korlátozások a beállítható egyéni tulajdonságok számára vonatkozóan?**  
 Bár az Aspose.Slides jelentős számú egyéni tulajdonságot támogat, mindig ügyeljen az erőforrások hatékony kezelésére a teljesítményproblémák megelőzése érdekében.
 
 ## Erőforrás

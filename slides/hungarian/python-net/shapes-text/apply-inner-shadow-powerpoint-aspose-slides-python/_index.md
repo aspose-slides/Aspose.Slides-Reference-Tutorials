@@ -160,20 +160,21 @@ A készségeid további bővítéséhez:
 Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a következő projektedben, és nézd meg, hogyan alakítják át a prezentációidat!
 
 ## GYIK szekció
-**1. kérdés: Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-A1: Ez egy könyvtár PowerPoint fájlok programozott létrehozásához, szerkesztéséhez és konvertálásához Python segítségével.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A2: Használat `pip install aspose.slides` parancssorban vagy a terminálban.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy könyvtár PowerPoint fájlok programozott létrehozásához, szerkesztéséhez és konvertálásához Python segítségével.
 
-**3. kérdés: Alkalmazhatok olyan effektusokat, mint a belső árnyékok, közvetlenül az Aspose.Slides segítségével?**
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+Használat `pip install aspose.slides` parancssorban vagy a terminálban.
+
+**Alkalmazhatok olyan effektusokat, mint a belső árnyékok, közvetlenül az Aspose.Slides segítségével?**  
 3. válasz: Jelenleg a közvetlen támogatás korlátozott lehet. Egyéni stílusokra vagy további könyvtárakra lehet szükség.
 
-**4. kérdés: Milyen előnyei vannak a belső árnyék effektus használatának?**
-A4: Javítja a szöveg olvashatóságát és professzionális megjelenést kölcsönöz a diáknak.
+**Milyen előnyei vannak a belső árnyék effektus használatának?**  
+Javítja a szöveg olvashatóságát és professzionális megjelenést kölcsönöz a diáknak.
 
-**5. kérdés: Hogyan menthetem el a prezentációmat az effektek alkalmazása után?**
-A5: Használat `pres.save()` metódus megfelelő fájlútvonallal és formátummal.
+**Hogyan menthetem el a prezentációmat az effektek alkalmazása után?**  
+Használat `pres.save()` metódus megfelelő fájlútvonallal és formátummal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

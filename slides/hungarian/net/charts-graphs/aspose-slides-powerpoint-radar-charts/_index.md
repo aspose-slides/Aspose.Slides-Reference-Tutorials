@@ -192,20 +192,20 @@ Fedezze fel a lehetőségeket további funkciók integrálásával, vagy kísér
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides?**
-A1: Egy hatékony függvénykönyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez .NET környezetekben.
+**Mi az Aspose.Slides?**  
+Egy hatékony függvénykönyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez .NET környezetekben.
 
-**2. kérdés: Használhatom az Aspose.Slides-t bármilyen platformon?**
-A2: Igen, támogatja a különböző platformokat, amennyiben azok képesek futtatni a .NET keretrendszert vagy annak kompatibilis verzióit.
+**Használhatom az Aspose.Slides-t bármilyen platformon?**  
+Igen, támogatja a különböző platformokat, amennyiben azok képesek futtatni a .NET keretrendszert vagy annak kompatibilis verzióit.
 
-**3. kérdés: Hogyan kezdhetem el az Aspose.Slides ingyenes próbaverzióját?**
-A3: Látogassa meg a [ingyenes próbaverzió linkje](https://releases.aspose.com/slides/net/) hogy letölthesd és azonnal elkezdhesd használni.
+**Hogyan kezdhetem el az Aspose.Slides ingyenes próbaverzióját?**  
+Látogassa meg a [ingyenes próbaverzió linkje](https://releases.aspose.com/slides/net/) hogy letölthesd és azonnal elkezdhesd használni.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel diagramok létrehozásakor?**
+**Milyen gyakori problémák merülnek fel diagramok létrehozásakor?**  
 4. válasz: Gyakori problémák közé tartoznak a helytelen adatformázás és a tengelykonfigurációs hibák. A megoldásokat lásd a hibaelhárítási szakaszokban.
 
-**5. kérdés: Hol találok támogatást, ha problémákba ütközöm?**
-A5: A [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) rendelkezésére áll, hogy segítséget nyújtson bármilyen felmerülő kihívás esetén.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+A [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) rendelkezésére áll, hogy segítséget nyújtson bármilyen felmerülő kihívás esetén.
 
 ## Erőforrás
 

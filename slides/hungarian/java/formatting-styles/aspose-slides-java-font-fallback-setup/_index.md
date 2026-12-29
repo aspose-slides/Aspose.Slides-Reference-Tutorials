@@ -144,20 +144,20 @@ Az Aspose.Slides Java betűtípus-tartalék szabályainak elsajátításával bi
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan biztosíthatom, hogy minden rendszeren elérhető legyen egy tartalék betűtípus?**
-A: A kritikus szöveges elemekhez széles körben támogatott betűtípusokat, például Arialt vagy Segoe UI-t használjon.
+**Hogyan biztosíthatom, hogy minden rendszeren elérhető legyen egy tartalék betűtípus?**  
+A kritikus szöveges elemekhez széles körben támogatott betűtípusokat, például Arialt vagy Segoe UI-t használjon.
 
-**2. kérdés: Beállíthatok több Unicode tartományt egyetlen szabályban?**
-V: Minden FontFallBackRule példány egy tartományt kezel, de több példányt is létrehozhat különböző tartományokhoz.
+**Beállíthatok több Unicode tartományt egyetlen szabályban?**  
+Minden FontFallBackRule példány egy tartományt kezel, de több példányt is létrehozhat különböző tartományokhoz.
 
-**3. kérdés: Mi van, ha az elsődleges betűtípusomból hiányoznak olyan karakterek, amelyeket a tartalék betűtípusok lefednek?**
-A: A tartalék szabályok biztosítják, hogy a szöveg látható és olvasható maradjon azáltal, hogy szükség esetén lecserélik az elérhető betűtípusokat.
+**Mi van, ha az elsődleges betűtípusomból hiányoznak olyan karakterek, amelyeket a tartalék betűtípusok lefednek?**  
+A tartalék szabályok biztosítják, hogy a szöveg látható és olvasható maradjon azáltal, hogy szükség esetén lecserélik az elérhető betűtípusokat.
 
-**4. kérdés: Hogyan oldhatom meg a betűtípus-megjelenítéssel kapcsolatos problémákat az Aspose.Slides-ban?**
-V: Ellenőrizd az Unicode tartománydefinícióit, ellenőrizd a betűtípusok elérhetőségét a rendszeren, és útmutatásért fordulj az Aspose támogatási fórumaihoz.
+**Hogyan oldhatom meg a betűtípus-megjelenítéssel kapcsolatos problémákat az Aspose.Slides-ban?**  
+Ellenőrizd az Unicode tartománydefinícióit, ellenőrizd a betűtípusok elérhetőségét a rendszeren, és útmutatásért fordulj az Aspose támogatási fórumaihoz.
 
-**5. kérdés: Lehetséges-e automatizálni a tartalék szabályok alkalmazását több prezentációban?**
-V: Igen, szkripteléssel vagy programozottan is alkalmazhatsz szabályokat az Aspose.Slides API-jával kötegelt folyamatokban.
+**Lehetséges-e automatizálni a tartalék szabályok alkalmazását több prezentációban?**  
+Igen, szkripteléssel vagy programozottan is alkalmazhatsz szabályokat az Aspose.Slides API-jával kötegelt folyamatokban.
 
 ## Erőforrás
 

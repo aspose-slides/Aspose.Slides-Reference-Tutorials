@@ -156,20 +156,21 @@ Megtanultad, hogyan hozhatsz létre és szabhatsz testre TreeMap diagramokat az 
 A további felfedezéshez érdemes lehet kísérletezni különböző diagramtípusokkal, vagy integrálni a diagramokat nagyobb alkalmazásokba. A lehetőségek hatalmasak, és ezeknek az eszközöknek az elsajátítása kétségtelenül fejleszteni fogja az adatprezentációs készségeidet.
 
 ## GYIK szekció
-**1. kérdés: Hogyan módosíthatom egy TreeMap színsémáját?**
-A1: Színek testreszabása a következővel: `fill_format` tulajdonság sorozatokon vagy kategóriákon különböző vizuális stílusok alkalmazásához.
 
-**2. kérdés: Hozzáadhatok interaktív elemeket a diagramomhoz?**
-A2: Míg az Aspose.Slides a prezentációk készítésére összpontosít, az interaktivitást jellemzően olyan környezetekben kezelik, mint maga a PowerPoint.
+**Hogyan módosíthatom egy TreeMap színsémáját?**  
+Színek testreszabása a következővel: `fill_format` tulajdonság sorozatokon vagy kategóriákon különböző vizuális stílusok alkalmazásához.
 
-**3. kérdés: Lehetséges egy TreeMap képként exportálni?**
-A3: Igen, használja a `slide_thumbnail` módszer diagramok képeinek előállítására jelentésekbe vagy dokumentumokba való beillesztéshez.
+**Hozzáadhatok interaktív elemeket a diagramomhoz?**  
+Míg az Aspose.Slides a prezentációk készítésére összpontosít, az interaktivitást jellemzően olyan környezetekben kezelik, mint maga a PowerPoint.
 
-**4. kérdés: Milyen gyakori hibák fordulnak elő a TreeMap-ek létrehozásakor?**
+**Lehetséges egy TreeMap képként exportálni?**  
+Igen, használja a `slide_thumbnail` módszer diagramok képeinek előállítására jelentésekbe vagy dokumentumokba való beillesztéshez.
+
+**Milyen gyakori hibák fordulnak elő a TreeMap-ek létrehozásakor?**  
 4. válasz: Gyakori problémák az eltérő adatpontok és kategóriák. Győződjön meg arról, hogy az összes adatsor- és kategóriahivatkozás megfelelően illeszkedik.
 
-**5. kérdés: Automatizálhatom több TreeMap diagram létrehozását egy bemutatóban?**
-V5: Természetesen! Ciklusok segítségével programozottan generálhat és konfigurálhat több diagramot dinamikus adathalmazok alapján.
+**Automatizálhatom több TreeMap diagram létrehozását egy bemutatóban?**  
+Természetesen! Ciklusok segítségével programozottan generálhat és konfigurálhat több diagramot dinamikus adathalmazok alapján.
 
 ## Erőforrás
 - **Dokumentáció:** Látogassa meg a [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/python/) részletes információkért az összes funkcióról.

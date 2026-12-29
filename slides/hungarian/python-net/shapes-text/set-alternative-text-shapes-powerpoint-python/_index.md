@@ -140,20 +140,21 @@ Most már megtanultad, hogyan állíthatsz be alternatív szöveget alakzatokhoz
 Az Aspose.Slides további felfedezéséhez érdemes lehet kísérletezni különböző alakzattípusokkal, vagy integrálni ezt a funkciót nagyobb projektekbe. Implementáld a megoldást, és nézd meg, hogyan javíthatja a prezentációs munkafolyamataidat!
 
 ## GYIK szekció
-**1. kérdés: Mi az alternatív szöveg a PowerPointban?**
-A1: Az alternatív szöveg szöveges leírást ad az akadálymentesítési eszközök alakzatairól.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A2: Használat `pip install aspose.slides` hogy könnyen hozzáadhassa a környezetéhez.
+**Mi az alternatív szöveg a PowerPointban?**  
+A: Az alternatív szöveg szöveges leírást ad az akadálymentesítési eszközök alakzatairól.
 
-**3. kérdés: Használhatom ezt a funkciót meglévő prezentációkkal?**
-A3: Igen, betölthet egy meglévő bemutatót, és szükség szerint módosíthatja az alakzatokat.
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+A: Használat `pip install aspose.slides` hogy könnyen hozzáadhassa a környezetéhez.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel az alternatív szöveg beállításakor?**
-A4: Győződjön meg arról, hogy az alakzat egy automatikus alakzat; ellenkező esetben attribútumhibákba ütközhet.
+**Használhatom ezt a funkciót meglévő prezentációkkal?**  
+A: Igen, betölthet egy meglévő bemutatót, és szükség szerint módosíthatja az alakzatokat.
 
-**5. kérdés: Hogyan javíthatom tovább a prezentációim akadálymentesítését?**
-A5: Fontolja meg feliratok hozzáadását a videókhoz, és a jobb olvashatóság érdekében biztosítsa a magas kontrasztot.
+**Milyen gyakori problémák merülnek fel az alternatív szöveg beállításakor?**  
+A: Győződjön meg arról, hogy az alakzat egy automatikus alakzat; ellenkező esetben attribútumhibákba ütközhet.
+
+**Hogyan javíthatom tovább a prezentációim akadálymentesítését?**  
+A: Fontolja meg feliratok hozzáadását a videókhoz, és a jobb olvashatóság érdekében biztosítsa a magas kontrasztot.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

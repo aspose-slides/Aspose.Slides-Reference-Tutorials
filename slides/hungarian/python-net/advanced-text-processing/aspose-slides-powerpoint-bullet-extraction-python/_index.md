@@ -152,17 +152,17 @@ Készen állsz kipróbálni? Látogass el a [Aspose dokumentáció](https://refe
 
 ## GYIK szekció
 
-**1. kérdés: Ki tudom nyerni a felsorolásjel formázást egy bemutató összes diájáról egyszerre?**
-V1: Igen, haladjon végig minden egyes dián és alakzaton a prezentációs objektumon belül.
+**Ki tudom nyerni a felsorolásjel formázást egy bemutató összes diájáról egyszerre?**  
+Igen, haladjon végig minden egyes dián és alakzaton a prezentációs objektumon belül.
 
-**2. kérdés: Hogyan kezelhetem a felsorolásjelek nélküli prezentációkat?**
-A2: Használjon feltételes ellenőrzéseket annak biztosítására, hogy a kódja szabályosan kezelje a diákat vagy az alakzatokat felsorolásjelek nélkül.
+**Hogyan kezelhetem a felsorolásjelek nélküli prezentációkat?**  
+Használjon feltételes ellenőrzéseket annak biztosítására, hogy a kódja szabályosan kezelje a diákat vagy az alakzatokat felsorolásjelek nélkül.
 
-**3. kérdés: Mi van, ha a PowerPoint-fájlom egyéni felsorolásjeleket használ?**
+**Mi van, ha a PowerPoint-fájlom egyéni felsorolásjeleket használ?**  
 3. válasz: Ez a módszer nem támogatja közvetlenül az egyéni képeket, de a szövegalapú felsorolásjel-formátumokat az itt ismertetett technikákkal azonosíthatja.
 
-**4. kérdés: Módosíthatom programozottan a felsorolásformázást?**
-A4: Teljesen egyetértek. Az Aspose.Slides lehetővé teszi a felsorolásjelek stílusának szükség szerinti beállítását és frissítését.
+**Módosíthatom programozottan a felsorolásformázást?**  
+Teljesen egyetértek. Az Aspose.Slides lehetővé teszi a felsorolásjelek stílusának szükség szerinti beállítását és frissítését.
 
-**5. kérdés: Van-e korlátja a módszerrel feldolgozható diák számára?**
-V5: A gyakorlati korlát a rendszermemóriától és a teljesítménytől függ, különösen a nagyon nagyméretű prezentációk esetében.
+**Van-e korlátja a módszerrel feldolgozható diák számára?**  
+A gyakorlati korlát a rendszermemóriától és a teljesítménytől függ, különösen a nagyon nagyméretű prezentációk esetében.

@@ -182,20 +182,20 @@ Kísérletezz különböző hangfájlokkal és diabeállításokkal, hogy új kr
 
 ## GYIK szekció
 
-**1. kérdés: Bármelyik hangfájlformátumhoz használhatom ezt a funkciót?**
-V1: Igen, de győződjön meg arról, hogy az Aspose.Slides támogatja a formátumot.
+**Bármelyik hangfájlformátumhoz használhatom ezt a funkciót?**  
+Igen, de győződjön meg arról, hogy az Aspose.Slides támogatja a formátumot.
 
-**2. kérdés: Hogyan módosíthatom dinamikusan az átmenetek időtartamát futásidőben?**
-A2: Beállítás `fade_in_duration` és `fade_out_duration` tulajdonságokat a prezentáció mentése előtt.
+**Hogyan módosíthatom dinamikusan az átmenetek időtartamát futásidőben?**  
+Beállítás `fade_in_duration` és `fade_out_duration` tulajdonságokat a prezentáció mentése előtt.
 
-**3. kérdés: Lehetséges egyszerre több diához hangkereteket hozzáadni?**
-A3: Igen, ismételje át a diagyűjteményét, és alkalmazzon hasonló logikát, mint a fentiekben látható.
+**Lehetséges egyszerre több diához hangkereteket hozzáadni?**  
+Igen, ismételje át a diagyűjteményét, és alkalmazzon hasonló logikát, mint a fentiekben látható.
 
-**4. kérdés: Mit tegyek, ha a hang nem játssza le megfelelően a PowerPointban?**
-A4: Ellenőrizze a fájlok kompatibilitását, és gondoskodjon a megfelelő beágyazási lépések betartásáról.
+**Mit tegyek, ha a hang nem játssza le megfelelően a PowerPointban?**  
+Ellenőrizze a fájlok kompatibilitását, és gondoskodjon a megfelelő beágyazási lépések betartásáról.
 
-**5. kérdés: Hogyan integrálhatom ezt más Python könyvtárakkal multimédia-feldolgozáshoz?**
-V5: Használja az Aspose.Slides-t olyan könyvtárak mellett, mint a PyDub vagy a moviepy, a beágyazás előtti fokozott hangkezeléshez.
+**Hogyan integrálhatom ezt más Python könyvtárakkal multimédia-feldolgozáshoz?**  
+Használja az Aspose.Slides-t olyan könyvtárak mellett, mint a PyDub vagy a moviepy, a beágyazás előtti fokozott hangkezeléshez.
 
 ## Erőforrás
 

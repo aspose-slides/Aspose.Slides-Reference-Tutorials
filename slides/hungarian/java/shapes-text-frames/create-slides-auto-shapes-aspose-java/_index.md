@@ -124,16 +124,22 @@ A prezentációkészítési folyamat optimalizálásához vegye figyelembe a kö
 ## Következtetés
 Most már megtanultad, hogyan használhatod az Aspose.Slides Java-verzióját PowerPoint-bemutatók programozott létrehozásához és formázásához. Ez az útmutató mindent lefed, a környezet beállításától a munka hatékony mentéséig. A következő lépés, hogy kipróbáld ezeket a technikákat a projektjeidben, vagy felfedezd az Aspose.Slides által kínált további funkciókat.
 ## GYIK szekció
-**1. kérdés:** Hogyan adhatok hozzá képeket a diáimhoz az Aspose.Slides segítségével?
-- **V:** Használat `slide.getShapes().addPictureFrame()` képek beszúrásának módja.
-**2. kérdés:** Módosíthatom a meglévő prezentációkat az Aspose.Slides segítségével?
-- **V:** Igen, betölt egy meglévő prezentációt a fájl elérési útjának a prezentáció konstruktorának átadásával.
-**3. kérdés:** Hogyan alkalmazhatok különböző betűtípusokat és színeket a dián lévő szövegre?
-- **V:** Használat `IPortionFormat` a betűtípus-beállítások és a színtulajdonságok testreszabásához.
-**4. negyedév:** Milyen előnyei vannak az Aspose.Slides használatának más könyvtárakkal szemben?
-- **V:** Kiterjedt funkciókat kínál, magas szintű kompatibilitást biztosít a PowerPoint formátumokkal, és zökkenőmentesen támogatja a Java környezeteket.
-**5. kérdés:** Vannak korlátozások az Aspose.Slides segítségével létrehozott prezentációkra vonatkozóan?
-- **V:** A fő korlátozás az, hogy bizonyos összetett animációk nem minden esetben támogatottak.
+
+**Hogyan adhatok hozzá képeket a diáimhoz az Aspose.Slides segítségével?**  
+Használat `slide.getShapes().addPictureFrame()` képek beszúrásának módja.
+
+**Módosíthatom a meglévő prezentációkat az Aspose.Slides segítségével?**  
+Igen, betölt egy meglévő prezentációt a fájl elérési útjának a prezentáció konstruktorának átadásával.
+
+**Hogyan alkalmazhatok különböző betűtípusokat és színeket a dián lévő szövegre?**  
+Használat `IPortionFormat` a betűtípus-beállítások és a színtulajdonságok testreszabásához.
+
+**Milyen előnyei vannak az Aspose.Slides használatának más könyvtárakkal szemben?**  
+Kiterjedt funkciókat kínál, magas szintű kompatibilitást biztosít a PowerPoint formátumokkal, és zökkenőmentesen támogatja a Java környezeteket.
+
+**Vannak korlátozások az Aspose.Slides segítségével létrehozott prezentációkra vonatkozóan?**  
+A fő korlátozás az, hogy bizonyos összetett animációk nem minden esetben támogatottak.
+
 ## Erőforrás
 Részletesebb információkért és támogatásért:
 - **Dokumentáció:** [Aspose diák Java-hoz](https://reference.aspose.com/slides/java/)

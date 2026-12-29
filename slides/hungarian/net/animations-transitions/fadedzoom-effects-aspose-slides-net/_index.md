@@ -153,19 +153,19 @@ Az útmutató követésével megtanultad, hogyan teheted teljessé PowerPoint-be
 
 ## GYIK szekció
 
-**1. kérdés: Alkalmazhatok több animációt egyetlen alakzatra?**  
+**Alkalmazhatok több animációt egyetlen alakzatra?**  
 Igen, több effektust is hozzáadhatsz a szekvenciához a hívás meghívásával. `AddEffect` ismételten különböző animációkhoz.
 
-**2. kérdés: Hogyan indíthatok el animációkat automatikusan a kattintásra való helyett?**  
+**Hogyan indíthatok el animációkat automatikusan a kattintásra való helyett?**  
 Változás `EffectTriggerType.OnClick` egy másik triggertípusra, például `AfterPrevious` vagy `WithPrevious`.
 
-**3. kérdés: Mi történik, ha a prezentációs fájlom nagy?**  
+**Mi történik, ha a prezentációs fájlom nagy?**  
 A nagy fájlok befolyásolhatják a teljesítményt; érdemes lehet optimalizálni a tartalom és az effektek használatát.
 
-**4. kérdés: Ezek az animációk kompatibilisek az összes PowerPoint verzióval?**  
+**Ezek az animációk kompatibilisek az összes PowerPoint verzióval?**  
 Az Aspose.Slides célja a kompatibilitás a főbb PowerPoint verziókkal, de mindig tesztelje az adott felhasználási esetet.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
 Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítséget kérni a közösség tagjaitól és a szakértőktől.
 
 ## Erőforrás

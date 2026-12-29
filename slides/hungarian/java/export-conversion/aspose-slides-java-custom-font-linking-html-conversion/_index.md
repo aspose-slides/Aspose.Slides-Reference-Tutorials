@@ -153,19 +153,19 @@ Készen állsz arra, hogy a tanultakat a gyakorlatban is alkalmazd? Látogass el
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan biztosíthatom, hogy a betűtípusaim megfelelően legyenek csatolva HTML-ben?**
-V1: Ellenőrizze, hogy az alap elérési út helyesen van-e beállítva és elérhető-e. Győződjön meg arról, hogy a betűtípusfájlok a konvertálás után erre a helyre kerülnek.
+**Hogyan biztosíthatom, hogy a betűtípusaim megfelelően legyenek csatolva HTML-ben?**  
+Ellenőrizze, hogy az alap elérési út helyesen van-e beállítva és elérhető-e. Győződjön meg arról, hogy a betűtípusfájlok a konvertálás után erre a helyre kerülnek.
 
-**2. kérdés: Kizárhatok bizonyos betűtípusokat a csatolásból?**
-A2: Igen, átadhat egy betűtípusnevek listáját, amelyeket az inicializálás során ki kell zárni.
+**Kizárhatok bizonyos betűtípusokat a csatolásból?**  
+Igen, átadhat egy betűtípusnevek listáját, amelyeket az inicializálás során ki kell zárni.
 
-**3. kérdés: Mi van, ha a bemutatóm olyan beágyazott betűtípusokat tartalmaz, amelyek nem érhetők el a rendszeren?**
-A3: Az Aspose.Slides segítségével kinyerheti ezeket a betűtípusokat, és felveheti őket az alap elérési út könyvtárába.
+**Mi van, ha a bemutatóm olyan beágyazott betűtípusokat tartalmaz, amelyek nem érhetők el a rendszeren?**  
+Az Aspose.Slides segítségével kinyerheti ezeket a betűtípusokat, és felveheti őket az alap elérési út könyvtárába.
 
-**4. kérdés: Hogyan befolyásolja a betűtípusok csatolása a fájlméretet a beágyazáshoz képest?**
+**Hogyan befolyásolja a betűtípusok csatolása a fájlméretet a beágyazáshoz képest?**  
 4. válasz: A betűtípusok összekapcsolása általában kisebb HTML-fájlokat eredményez, mivel a betűtípusadatok külön tárolódnak, nem pedig az egyes prezentációk HTML-kódjában.
 
-**5. kérdés: Vannak-e biztonsági szempontok a csatolt betűtípusok használatakor?**
+**Vannak-e biztonsági szempontok a csatolt betűtípusok használatakor?**  
 5. válasz: Győződjön meg arról, hogy a betűtípusokat tároló szerver megfelel a szervezet biztonsági szabályzatainak, különösen akkor, ha HTTPS-en keresztül szolgálja ki őket.
 
 ## Erőforrás

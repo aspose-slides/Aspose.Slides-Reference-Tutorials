@@ -114,19 +114,19 @@ Készen állsz kipróbálni? Merülj el az alábbi forrásokban, vagy kísérlet
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a 3D alakzatok nélküli prezentációkat?**  
+**Hogyan kezelhetem a 3D alakzatok nélküli prezentációkat?**  
 **Egy**: A tulajdonságaik elérése előtt ellenőrizze az alakzatok típusait; nem minden alakzat rendelkezik 3D formátummal.
 
-**2. kérdés: Módosíthatom a kamera beállításait programozottan?**  
+**Módosíthatom a kamera beállításait programozottan?**  
 **Egy**Igen, új értékeket állíthat be a `set_field` elérhető módszerek a `three_d_format` objektum.
 
-**3. kérdés: Kompatibilis-e az Aspose.Slides for Python más programozási nyelvekkel?**  
+**Kompatibilis-e az Aspose.Slides for Python más programozási nyelvekkel?**  
 **Egy**Bár ez az oktatóanyag a Pythonra összpontosít, az Aspose.Slides .NET és Java környezetekhez is elérhető.
 
-**4. kérdés: Mi van, ha licenchibába ütközöm a telepítés során?**  
+**Mi van, ha licenchibába ütközöm a telepítés során?**  
 **Egy**Győződjön meg róla, hogy a próba- vagy ideiglenes licencfájl megfelelően van elhelyezve a munkakönyvtárban, és be van töltve a szkriptbe.
 
-**5. kérdés: Vannak-e korlátozások a kamera tulajdonságainak elérésére vonatkozóan?**  
+**Vannak-e korlátozások a kamera tulajdonságainak elérésére vonatkozóan?**  
 **Egy**Ezeknek a tulajdonságoknak az elérése egyszerű, de ügyeljen arra, hogy kezelje a kivételeket, amikor az alakzatok nem rendelkeznek 3D konfigurációval.
 
 ## Erőforrás

@@ -147,14 +147,14 @@ Próbáld ki ezeket a megoldásokat a következő projektedben, hogy azonnal jav
 
 ## GYIK szekció
 
-**1. kérdés: Módosíthatom az összes SmartArt-alakzat színstílusát egy bemutatóban?**
+**Módosíthatom az összes SmartArt-alakzat színstílusát egy bemutatóban?**  
 1. válasz: Igen, bővítsd ki a ciklust, hogy az összes dián és alakzaton végighaladjon az átfogó frissítések érdekében.
 
-**2. kérdés: Milyen gyakori hibák fordulnak elő az Aspose.Slides használatakor?**
+**Milyen gyakori hibák fordulnak elő az Aspose.Slides használatakor?**  
 2. válasz: A hibák gyakran helytelen fájlútvonalakból vagy hiányzó könyvtárhivatkozásokból erednek. Győződjön meg arról, hogy ezek az összetevők megfelelően vannak beállítva a projektben.
 
-**3. kérdés: Hogyan alkalmazhatok adott színtémákat a SmartArt-ábrákra?**
-A3: Használja a `SmartArtColorType` előre definiált témák felsorolása, szükség szerinti testreszabása.
+**Hogyan alkalmazhatok adott színtémákat a SmartArt-ábrákra?**  
+Használja a `SmartArtColorType` előre definiált témák felsorolása, szükség szerinti testreszabása.
 
 ## Erőforrás
 

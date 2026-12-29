@@ -132,20 +132,21 @@ Megtanultad, hogyan integrálhatod az Aspose.Slides Java-verzióját a projekted
 Következő lépések? Próbáljon meg további funkciókat, például szövegformázást vagy színmódosításokat bevezetni a diák vizuális javítása érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**
-V1: Telepítés Maven/Gradle-n keresztül, licenc beállítása, ha van, és inicializálás `IPresentation` objektum.
 
-**2. kérdés: Hozzáadhatok más alakzatokat is a téglalapokon kívül?**
-A2: Igen! Fedezd fel! `ShapeType` különféle alakzatok, például ellipszisek vagy vonalak felsorolása.
+**Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**  
+Telepítés Maven/Gradle-n keresztül, licenc beállítása, ha van, és inicializálás `IPresentation` objektum.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel alakzatok hozzáadásakor?**
-A3: Gyakori problémák közé tartozik a helytelen pozicionálás és a memóriakezelési kihívások, amelyek a koordináták ellenőrzésével és az erőforrások optimalizálásával oldhatók meg.
+**Hozzáadhatok más alakzatokat is a téglalapokon kívül?**  
+Igen! Fedezd fel! `ShapeType` különféle alakzatok, például ellipszisek vagy vonalak felsorolása.
 
-**4. kérdés: Hogyan optimalizálhatom a teljesítményt az Aspose.Slides segítségével?**
-A4: Használjon hatékony adatszerkezeteket, kezelje gondosan a memóriahasználatot, és kövesse a Java legjobb gyakorlatait az erőforrás-igényes műveletekhez.
+**Milyen gyakori problémák merülnek fel alakzatok hozzáadásakor?**  
+Gyakori problémák közé tartozik a helytelen pozicionálás és a memóriakezelési kihívások, amelyek a koordináták ellenőrzésével és az erőforrások optimalizálásával oldhatók meg.
 
-**5. kérdés: Hol találok részletesebb dokumentációt az Aspose.Slides funkcióiról?**
-A5: Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Slides segítségével?**  
+Használjon hatékony adatszerkezeteket, kezelje gondosan a memóriahasználatot, és kövesse a Java legjobb gyakorlatait az erőforrás-igényes műveletekhez.
+
+**Hol találok részletesebb dokumentációt az Aspose.Slides funkcióiról?**  
+Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

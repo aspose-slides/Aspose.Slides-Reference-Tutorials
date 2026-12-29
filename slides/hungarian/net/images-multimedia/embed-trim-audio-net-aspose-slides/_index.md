@@ -143,19 +143,20 @@ Adja meg, hogy egy hangfájl melyik részét kell lejátszani a bemutatóban.
 Most már rendelkezik azzal a tudással, hogy hogyan adhat hozzá és vághat hangkockákat a .NET prezentációiban az Aspose.Slides segítségével. Fedezze fel a további fejlett funkciókat a ... oldalon. [dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## GYIK szekció
-**1. kérdés: Beágyazhatok hangot más platformokon készített prezentációkba?**
+
+**Beágyazhatok hangot más platformokon készített prezentációkba?**  
 Igen, az Aspose.Slides lehetővé teszi különféle formátumú prezentációk megnyitását és módosítását, beleértve a PowerPoint fájlokat is.
 
-**2. kérdés: Milyen fájltípusok támogatottak a hanganyag beágyazásához?**
+**Milyen fájltípusok támogatottak a hanganyag beágyazásához?**  
 Az Aspose.Slides támogatja az olyan elterjedt hangfájl-formátumokat, mint az MP3 és a WAV. A médiafájl hozzáadása előtt győződjön meg arról, hogy kompatibilis formátumú.
 
-**3. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány hangkeretet adhatok hozzá?**
+**Van-e korlátozás arra vonatkozóan, hogy hány hangkeretet adhatok hozzá?**  
 Az Aspose.Slides nem szab meg konkrét korlátot, de a nagyméretű prezentációknál vedd figyelembe a teljesítménybeli szempontokat.
 
-**4. kérdés: Hogyan kezeljem a licencelést éles használatra?**
+**Hogyan kezeljem a licencelést éles használatra?**  
 Vásároljon licencet innen: [Aspose](https://purchase.aspose.com/buy) teljes gyártási kapacitás érdekében. Ideiglenes licenc szerezhető be tesztelési célokra.
 
-**5. kérdés: Hol találok támogatást, ha problémákba ütközöm?**
+**Hol találok támogatást, ha problémákba ütközöm?**  
 Az Aspose közösségi fórum kiváló forrás. Látogassa meg a [támogató fórum](https://forum.aspose.com/c/slides/11) segítségért más felhasználóktól és az Aspose csapatától.
 
 ## Erőforrás

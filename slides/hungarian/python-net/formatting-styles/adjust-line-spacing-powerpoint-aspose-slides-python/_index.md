@@ -168,19 +168,19 @@ Ez az oktatóanyag felvértezte Önt a PowerPoint diák sorközének beállítá
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek több bekezdést egy dián belül?**  
+**Hogyan kezelhetek több bekezdést egy dián belül?**  
 Ismételd végig az egyes bekezdéseket egy ciklus segítségével.
 
-**2. kérdés: Beállíthatom egyszerre az összes dián a sorközt?**  
+**Beállíthatom egyszerre az összes dián a sorközt?**  
 Igen, az összes dián végighaladva a módosítások univerzális alkalmazásához.
 
-**3. kérdés: Mi van, ha a bemutatómban nincsenek szövegkeretekkel ellátott alakzatok?**  
+**Mi van, ha a bemutatómban nincsenek szövegkeretekkel ellátott alakzatok?**  
 Hibakezelést kell bevezetni az ilyen esetek ellenőrzésére és kezelésére.
 
-**4. kérdés: Hogyan vonhatom vissza a szkript által végrehajtott módosításokat?**  
+**Hogyan vonhatom vissza a szkript által végrehajtott módosításokat?**  
 Készítsen biztonsági másolatot az eredeti fájlról, vagy implementáljon egy visszavonási funkciót a munkafolyamatába.
 
-**5. kérdés: Az Aspose.Slides támogat más prezentációs formátumokat is?**  
+**Az Aspose.Slides támogat más prezentációs formátumokat is?**  
 Igen, támogatja a PPTX, PDF és egyebeket.
 
 ## Erőforrás

@@ -153,19 +153,19 @@ Elsajátítottad a Normál nézet állapot konfigurálását az Aspose.Slides-ba
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan állíthatok be ideiglenes licencet az Aspose.Slides-hoz?**  
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Slides-hoz?**  
 Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-**2. kérdés: Hatékonyan képes az Aspose.Slides nagyméretű prezentációkat kezelni?**  
+**Hatékonyan képes az Aspose.Slides nagyméretű prezentációkat kezelni?**  
 Igen, az ebben az útmutatóban leírtak szerinti erőforrás-felhasználás optimalizálásával hatékonyabban kezelheti a nagyobb fájlokat.
 
-**3. kérdés: Mi van, ha teljesítménybeli szűk keresztmetszetet tapasztalok a prezentációs alkalmazásommal?**  
+**Mi van, ha teljesítménybeli szűk keresztmetszetet tapasztalok a prezentációs alkalmazásommal?**  
 Győződjön meg arról, hogy a legújabb verziót használja, és kövesse a Java memóriakezelési ajánlott gyakorlatait.
 
-**4. kérdés: Hogyan integrálhatom az Aspose.Slides-t egy meglévő projektbe?**  
+**Hogyan integrálhatom az Aspose.Slides-t egy meglévő projektbe?**  
 Kövesse az útmutatóban található beállítási lépéseket, és igazítsa az elérési utakat és konfigurációkat a környezetéhez.
 
-**5. kérdés: Van-e közösségi támogatás az Aspose.Slides problémáinak elhárításához?**  
+**Van-e közösségi támogatás az Aspose.Slides problémáinak elhárításához?**  
 Igen, látogassa meg a [Aspose Fórumok](https://forum.aspose.com/c/slides/11) segítségért mind az Aspose munkatársaitól, mind a felhasználóktól.
 
 ## Erőforrás

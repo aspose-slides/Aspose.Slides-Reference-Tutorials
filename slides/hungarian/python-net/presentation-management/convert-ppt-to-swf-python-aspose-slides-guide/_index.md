@@ -113,19 +113,19 @@ Most már elsajátítottad, hogyan konvertálhatsz PowerPoint prezentációkat S
 További kutatás céljából érdemes lehet ezeket a konverziókat nagyobb munkafolyamatokba integrálni, vagy további Aspose.Slides funkciókkal kísérletezni. Ne felejtsd el kipróbálni ezt a megoldást a projektjeidben még ma!
 ## GYIK szekció
 
-**1. kérdés: Mire használják az SWF formátumot?**  
+**Mire használják az SWF formátumot?**  
 Az SWF (Small Web Format) egy multimédiás fájlformátum, amelyet általában vektorgrafikák, animációk és interaktív tartalmak webes megjelenítésére használnak.
 
-**2. kérdés: Konvertálhatok PPT fájlokat más formátumokba az Aspose.Slides segítségével?**  
+**Konvertálhatok PPT fájlokat más formátumokba az Aspose.Slides segítségével?**  
 Igen, az Aspose.Slides támogatja a konverziókat különféle formátumokba, például PDF, PNG, JPEG és egyebekbe.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+**Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**  
 Fontolja meg a prezentáció kisebb részekre osztását vagy a diák tartalmának optimalizálását a memóriahasználat hatékony kezelése érdekében.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy egyszerre hány dia konvertálható?**  
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány dia konvertálható?**  
 4. válasz: Nincsenek belső korlátok, de a teljesítmény a rendszer erőforrásaitól és a fájlok összetettségétől függően változhat.
 
-**5. kérdés: Hogyan javíthatom ki a konverziós hibákat?**  
+**Hogyan javíthatom ki a konverziós hibákat?**  
 Ellenőrizze a hibanaplókat az adott üzenetekhez, győződjön meg arról, hogy minden elérési út helyes, és ellenőrizze, hogy az Aspose.Slides verziója naprakész-e.
 
 ## Erőforrás

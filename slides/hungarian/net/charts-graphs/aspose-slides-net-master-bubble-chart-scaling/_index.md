@@ -136,19 +136,19 @@ Megtanultad, hogyan kezelheted hatékonyan a buborékméret-skálázást PowerPo
 
 ## GYIK szekció
 
-**1. kérdés: Mi az alapértelmezett buborékméret-skála az Aspose.Slides-ban?**
+**Mi az alapértelmezett buborékméret-skála az Aspose.Slides-ban?**  
 Az alapértelmezett érték általában 100%. Szükség szerint módosítható.
 
-**2. kérdés: Alkalmazhatok különböző skálákat több adatsorcsoportra egy diagramon belül?**
+**Alkalmazhatok különböző skálákat több adatsorcsoportra egy diagramon belül?**  
 Igen, minden csoport skálája egyedileg konfigurálható a következő használatával: `BubbleSizeScale`.
 
-**3. kérdés: Hogyan kezelhetek nagy adathalmazokat buborékdiagramokban az Aspose.Slides segítségével?**
+**Hogyan kezelhetek nagy adathalmazokat buborékdiagramokban az Aspose.Slides segítségével?**  
 Az áttekinthetőség megőrzése érdekében érdemes lehet az adatokat külön diákra vagy vizualizációkra szegmentálni.
 
-**4. kérdés: Lehetséges-e a buborékméretek animálása PowerPointban az Aspose.Slides segítségével?**
+**Lehetséges-e a buborékméretek animálása PowerPointban az Aspose.Slides segítségével?**  
 Bár a közvetlen animáció nem támogatott, statikus ábrázolásokat hozhat létre, és manuálisan is hozzáadhat animációkat a PowerPoint funkcióival az exportálás után.
 
-**5. kérdés: Milyen gyakori buktatók vannak a buborékok méretezésekor?**
+**Milyen gyakori buktatók vannak a buborékok méretezésekor?**  
 A túlzott skálázás átfedésekhez vezethet; a jobb eredmények érdekében győződjön meg arról, hogy az adatai normalizáltak a skálák alkalmazása előtt.
 
 ## Erőforrás

@@ -213,17 +213,17 @@ Próbálja ki ezeket a technikákat egy valós projektben, vagy fedezzen fel hal
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan kezeljem a kivételeket az Aspose.Slides segítségével?
-- **V:** A try-catch blokkok segítségével kezelheti a futásidejű kivételeket a prezentáció feldolgozása során.
+**Hogyan kezeljem a kivételeket az Aspose.Slides segítségével?**  
+A try-catch blokkok segítségével kezelheti a futásidejű kivételeket a prezentáció feldolgozása során.
 
-**2. kérdés:** Módosíthatok PowerPoint fájlokat Microsoft Office telepítése nélkül?
-- **V:** Igen, az Aspose.Slides a Microsoft Office telepítéseitől függetlenül működik.
+**Módosíthatok PowerPoint fájlokat Microsoft Office telepítése nélkül?**  
+Igen, az Aspose.Slides a Microsoft Office telepítéseitől függetlenül működik.
 
-**3. kérdés:** Milyen rendszerkövetelmények vannak az Aspose.Slides Java használatához?
-- **V:** Kompatibilis JDK és a projektkörnyezetben beállított Maven vagy Gradle szükséges.
+**Milyen rendszerkövetelmények vannak az Aspose.Slides Java használatához?**  
+Kompatibilis JDK és a projektkörnyezetben beállított Maven vagy Gradle szükséges.
 
-**4. negyedév:** Hogyan adhatok hozzá szöveget az alakzatokhoz a bemutatómban?
-- **V:** Használat `getTextFrame().setText()` az alakzat objektumon a szöveges tartalmának módosításához.
+**Hogyan adhatok hozzá szöveget az alakzatokhoz a bemutatómban?**  
+Használat `getTextFrame().setText()` az alakzat objektumon a szöveges tartalmának módosításához.
 
 **5. kérdés:** Lehetséges automatizálni a diaátmeneteket az Aspose.Slides Java segítségével?
 - **V:** Igen, programozottan is beállíthatja és automatizálhatja a diaátmeneteket az Aspose.Slides funkcióival.

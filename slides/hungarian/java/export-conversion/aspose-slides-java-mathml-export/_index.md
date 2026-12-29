@@ -182,19 +182,19 @@ A következő lépések magukban foglalhatják az Aspose.Slides fejlettebb funkc
 
 ## GYIK szekció
 
-**K1: Mi a MathML és miért használjuk?**
+**Mi a MathML és miért használjuk?**  
 A MathML (Mathematical Markup Language) lehetővé teszi a matematikai jelölések webes megjelenítését, biztosítva a pontosságot és a következetességet.
 
-**2. kérdés: Az Aspose.Slides képes kezelni az összetett egyenleteket?**
+**Az Aspose.Slides képes kezelni az összetett egyenleteket?**  
 Igen, az Aspose.Slides számos matematikai kifejezést támogat, amelyek alkalmasak oktatási és professzionális prezentációkhoz.
 
-**3. kérdés: Szükségem van licencre az Aspose.Slides használatához?**
+**Szükségem van licencre az Aspose.Slides használatához?**  
 Bár ingyenes próbaverzióval is elkezdheted, a hosszú távú használathoz és a prémium funkciók eléréséhez licenc beszerzése szükséges.
 
-**4. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Slides Java-ban történő használatához?**
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Slides Java-ban történő használatához?**  
 Az alapbeállítás magában foglalja a gépedre telepített JDK-t és egy IDE-t a Java alkalmazások futtatásához.
 
-**5. kérdés: Hogyan oldhatom meg a MathML exporttal kapcsolatos problémákat?**
+**Hogyan oldhatom meg a MathML exporttal kapcsolatos problémákat?**  
 Győződjön meg arról, hogy minden függőség megfelelően van beállítva, és ellenőrizze a fájlengedélyeket, ha írási hibákat tapasztal.
 
 ## Erőforrás

@@ -145,20 +145,20 @@ Készen állsz kipróbálni? Kezdd az Aspose.Slides integrálásával a követke
 
 ## GYIK szekció
 
-**1. kérdés: Lecserélhetem a betűtípusokat a PDF-ekben az Aspose.Slides segítségével?**
-V1: Nem, az Aspose.Slides kifejezetten PowerPoint fájlokhoz készült. Érdemes lehet az Aspose.PDF-et használni a PDF dokumentumok betűtípusainak cseréjéhez.
+**Lecserélhetem a betűtípusokat a PDF-ekben az Aspose.Slides segítségével?**  
+Nem, az Aspose.Slides kifejezetten PowerPoint fájlokhoz készült. Érdemes lehet az Aspose.PDF-et használni a PDF dokumentumok betűtípusainak cseréjéhez.
 
-**2. kérdés: Mi a teendő, ha a megadott betűtípus nem található a bemutatóban?**
+**Mi a teendő, ha a megadott betűtípus nem található a bemutatóban?**  
 2. válasz: A betűtípus ezekben az esetekben változatlan marad. Győződjön meg arról, hogy a kívánt betűtípusok elérhetők vagy beágyazottak.
 
-**3. kérdés: Hogyan kezeljem az Aspose.Slides licencelési problémáit?**
-A3: Kezdje egy ingyenes próbaverzióval, hogy felmérje a megfelelőséget, és fontolja meg a licenc megvásárlását, ha megfelel az igényeinek.
+**Hogyan kezeljem az Aspose.Slides licencelési problémáit?**  
+Kezdje egy ingyenes próbaverzióval, hogy felmérje a megfelelőséget, és fontolja meg a licenc megvásárlását, ha megfelel az igényeinek.
 
-**4. kérdés: Az Aspose.Slides képes kötegelt módban kezelni a betűtípus-cserét több prezentáció esetén?**
+**Az Aspose.Slides képes kötegelt módban kezelni a betűtípus-cserét több prezentáció esetén?**  
 4. válasz: Igen, több fájlon keresztül is végigmehet, és programozottan alkalmazhatja ugyanazt a betűtípus-csere logikát mindegyikre.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Slides használatával?**
-A5: Feltétlenül! Látogass el [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) kérjen segítséget a közösségtől, vagy vegye fel velük a kapcsolatot közvetlenül az ügyfélszolgálati csatornáikon keresztül.
+**Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Slides használatával?**  
+Feltétlenül! Látogass el [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) kérjen segítséget a közösségtől, vagy vegye fel velük a kapcsolatot közvetlenül az ügyfélszolgálati csatornáikon keresztül.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat talál itt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).

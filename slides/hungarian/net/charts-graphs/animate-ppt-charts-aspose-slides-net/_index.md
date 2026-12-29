@@ -146,19 +146,20 @@ A PowerPoint-bemutatókban található diagramsorozatok animálása az Aspose.Sl
 Készen állsz, hogy a következő szintre lépj? Fedezd fel, mit kínál az Aspose.Slides, ha mélyebben belemerülsz az átfogó… [dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## GYIK szekció
-**1. kérdés: Animálhatok több diagramtípust az Aspose.Slides for .NET segítségével?**
+
+**Animálhatok több diagramtípust az Aspose.Slides for .NET segítségével?**  
 Igen, animációkat alkalmazhat különféle diagramtípusokra, beleértve az oszlop-, vonal- és kördiagramokat.
 
-**2. kérdés: Lehetséges az animációs effektusok részletes testreszabása?**
+**Lehetséges az animációs effektusok részletes testreszabása?**  
 Abszolút. Az Aspose.Slides széleskörű lehetőségeket kínál az animációs effektek időzítésének, időtartamának és triggereinek testreszabására.
 
-**3. kérdés: Hogyan kezelhetek nagyméretű prezentációkat teljesítményproblémák nélkül?**
+**Hogyan kezelhetek nagyméretű prezentációkat teljesítményproblémák nélkül?**  
 Optimalizáljon az erőforrások hatékony kezelésével, és fontolja meg a nagyobb prezentációk kisebb szegmensekre bontását.
 
-**4. kérdés: Milyen támogatás érhető el, ha problémákba ütközöm?**
+**Milyen támogatás érhető el, ha problémákba ütközöm?**  
 Az Aspose egy [támogató fórum](https://forum.aspose.com/c/slides/11) ahol segítséget kérhet közösségi szakértőktől és csapatuktól.
 
-**5. kérdés: Használhatom az Aspose.Slides for .NET-et kereskedelmi projektekben?**
+**Használhatom az Aspose.Slides for .NET-et kereskedelmi projektekben?**  
 Igen, támogatja mind a személyes, mind az üzleti célú felhasználást. A licencelési részletek a következő helyen érhetők el: [vásárlási oldal](https://purchase.aspose.com/buy).
 
 ## Erőforrás

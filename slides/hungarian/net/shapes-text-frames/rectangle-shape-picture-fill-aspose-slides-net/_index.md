@@ -115,13 +115,14 @@ Most már megtanultad, hogyan teheted jobbá PowerPoint diáidat képekkel kitö
 Kísérletezz tovább más Aspose.Slides funkciók, például szövegformázás, átmenetek vagy animációk integrálásával, hogy még gazdagabb prezentációidat kapd.
 
 ## GYIK szekció
-**1. kérdés: Használhatom ezt a funkciót régebbi verziókban létrehozott PowerPoint-fájlokkal?**
+
+**Használhatom ezt a funkciót régebbi verziókban létrehozott PowerPoint-fájlokkal?**  
 Igen, az Aspose.Slides számos PowerPoint formátumot támogat, és visszafelé kompatibilitást biztosít.
 
-**2. kérdés: Hogyan tudom dinamikusan módosítani a kép kitöltését futásidőben?**
+**Hogyan tudom dinamikusan módosítani a kép kitöltését futásidőben?**  
 Frissítheted a `Picture.Image` tulajdonságot futásidejűleg a kitöltő kép szükség szerinti módosításához.
 
-**3. kérdés: Lehetséges több képet egy alakzaton belül csempézett mintázatban alkalmazni?**
+**Lehetséges több képet egy alakzaton belül csempézett mintázatban alkalmazni?**  
 Igen, a beállítással `TileOffsetX`, `TileOffsetY`és a többi csempézési tulajdonság `IPictureFillFormat`.
 
 ## Erőforrás

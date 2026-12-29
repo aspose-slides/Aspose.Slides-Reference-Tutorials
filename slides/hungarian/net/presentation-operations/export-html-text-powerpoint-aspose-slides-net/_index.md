@@ -138,19 +138,19 @@ Most, hogy elsajátítottad ezt a készséget, próbáld meg alkalmazni az egyik
 
 ## GYIK szekció
 
-**1. kérdés: Exportálhatok szöveget több diáról egyszerre?**
+**Exportálhatok szöveget több diáról egyszerre?**  
 V: Igen, haladjon végig a prezentáció minden egyes diáján, és alkalmazza ugyanazt a folyamatot a HTML exportálásához.
 
-**2. kérdés: Van-e korlátozás a bekezdések számára a következő használatakor: `ExportToHtml`?**
+**Van-e korlátozás a bekezdések számára a következő használatakor: `ExportToHtml`?**  
 V: Az Aspose.Slides nem szab meg konkrét korlátozást; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
 
-**3. kérdés: Hogyan szabhatom testre az exportált HTML formátumot?**
+**Hogyan szabhatom testre az exportált HTML formátumot?**  
 V: Míg a `ExportToHtml` módszer szabványos konverziót biztosít, a további testreszabásokhoz manuális beállításokra lehet szükség az exportálás után.
 
-**4. kérdés: Használhatom ezt a funkciót egy webes alkalmazásban?**
+**Használhatom ezt a funkciót egy webes alkalmazásban?**  
 V: Teljesen! Ez a folyamat ideális szerveroldali műveletekhez, ahol dinamikusan kell PowerPoint-tartalmat webbarát formátumba konvertálni.
 
-**5. kérdés: Mit tegyek, ha az exportált HTML-kód eltér a dia dizájnjától?**
+**Mit tegyek, ha az exportált HTML-kód eltér a dia dizájnjától?**  
 V: Ellenőrizd a szöveg formázását és stílusát az eredeti prezentációdban. Előfordulhat, hogy egyes stílusok nem teljesen támogatottak, vagy manuális finomítást igényelnek az exportálás után.
 
 ## Erőforrás

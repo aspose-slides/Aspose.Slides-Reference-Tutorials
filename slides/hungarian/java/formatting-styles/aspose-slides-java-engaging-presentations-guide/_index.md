@@ -201,5 +201,6 @@ Most már elsajátítottad a prezentációk beállítását és a diagramok hozz
 A következő lépések közé tartozik a különböző diagramtípusokkal való kísérletezés és a más rendszerekkel vagy adatbázisokkal való integrációs lehetőségek feltárása.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-A1: Ez egy robusztus függvénytár, amely lehetővé teszi a Java alkalmazások számára prezentációs dokumentumok létrehozását, kezelését és konvertálását Microsoft PowerPoint használata nélkül.
+
+**Mi az Aspose.Slides Java-hoz?**  
+A: Ez egy robusztus függvénytár, amely lehetővé teszi a Java alkalmazások számára prezentációs dokumentumok létrehozását, kezelését és konvertálását Microsoft PowerPoint használata nélkül.

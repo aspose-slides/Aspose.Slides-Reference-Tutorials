@@ -96,19 +96,19 @@ Az útmutató követésével megtanultad, hogyan renderelhetsz PowerPoint jegyze
 Készen állsz kipróbálni? Kezdd el prezentációid konvertálását még ma!
 ## GYIK szekció
 
-**1. kérdés: Ezzel a módszerrel konvertálhatom a diákat jegyzetek nélkül?**  
+**Ezzel a módszerrel konvertálhatom a diákat jegyzetek nélkül?**  
 Igen, egyszerűen állítsa be a `NotesPosition` vagy hagyja ki a jegyzetek konfigurációját a `HtmlOptions`.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
 Fontold meg a prezentáció kisebb részekre bontását, és azok egymás utáni feldolgozását.
 
-**3. kérdés: Milyen gyakori hibák fordulnak elő a konvertálás során?**  
+**Milyen gyakori hibák fordulnak elő a konvertálás során?**  
 Gyakori problémák a helytelen fájlelérési utak és a nem megfelelő jogosultságok. Ezek elkerülése érdekében győződjön meg a megfelelő beállításokról.
 
-**4. kérdés: Lehetséges a HTML kimenet további testreszabása?**  
+**Lehetséges a HTML kimenet további testreszabása?**  
 Igen, az Aspose.Slides széleskörű testreszabási lehetőségeket kínál a kapott HTML-hez.
 
-**5. kérdés: Hogyan tudhatok meg többet az Aspose.Slides funkcióiról?**  
+**Hogyan tudhatok meg többet az Aspose.Slides funkcióiról?**  
 Látogassa meg a [dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás

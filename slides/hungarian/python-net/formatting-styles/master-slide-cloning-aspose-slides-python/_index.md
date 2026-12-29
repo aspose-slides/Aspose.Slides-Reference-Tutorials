@@ -158,20 +158,20 @@ Készen állsz kipróbálni? Látogass el a [Aspose.Slides dokumentáció](https
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythont?**
-A1: Használat `pip install aspose.slides` a parancssorban.
+**Hogyan telepíthetem az Aspose.Slides Pythont?**  
+Használat `pip install aspose.slides` a parancssorban.
 
-**2. kérdés: Mi van, ha a klónozott diáim mérete nem egyezik meg az eredetivel?**
-A2: Ellenőrizze, hogy helyesen állította-e be a dia méretét a következővel: `set_size()` a megfelelő paraméterekkel.
+**Mi van, ha a klónozott diáim mérete nem egyezik meg az eredetivel?**  
+Ellenőrizze, hogy helyesen állította-e be a dia méretét a következővel: `set_size()` a megfelelő paraméterekkel.
 
-**3. kérdés: Ingyenesen használhatom az Aspose.Slides-t?**
+**Ingyenesen használhatom az Aspose.Slides-t?**  
 3. válasz: Igen, elérhető próbaverzió. Hosszabb távú használathoz érdemes lehet ideiglenes vagy teljes licencet vásárolni.
 
-**4. kérdés: Milyen gyakori hibák fordulnak elő diák klónozása során?**
+**Milyen gyakori hibák fordulnak elő diák klónozása során?**  
 4. válasz: Gyakori problémák közé tartozik a helytelen könyvtárelérési út és a dia méretének nem megfelelő beállítása.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**
-V5: Sok könyvtár jól működik együtt. Például pandák segítségével kezelheti az adatokat a diákba való beillesztés előtt.
+**Hogyan integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**  
+Sok könyvtár jól működik együtt. Például pandák segítségével kezelheti az adatokat a diákba való beillesztés előtt.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Pythonhoz](https://reference.aspose.com/slides/python-net/)

@@ -149,17 +149,17 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben
 
 ## GYIK szekció
 
-**1. kérdés: Ki tudom nyerni a miniatűröket egy bemutató összes diájából?**
-V1: Igen, ismételje meg újra `pres.getSlides()` egy ciklus használatával, és alkalmazza a miniatűr-kinyerési folyamatot minden diára.
+**Ki tudom nyerni a miniatűröket egy bemutató összes diájából?**  
+Igen, ismételje meg újra `pres.getSlides()` egy ciklus használatával, és alkalmazza a miniatűr-kinyerési folyamatot minden diára.
 
-**2. kérdés: Milyen képformátumok támogatottak a miniatűrök mentéséhez?**
-A2: Az Aspose.Slides számos formátumot támogat, például JPEG, PNG és BMP. Használja a megfelelő formátumot a `save` módszer.
+**Milyen képformátumok támogatottak a miniatűrök mentéséhez?**  
+Az Aspose.Slides számos formátumot támogat, például JPEG, PNG és BMP. Használja a megfelelő formátumot a `save` módszer.
 
-**3. kérdés: Hogyan kezelhetem a védett diákat tartalmazó prezentációkat?**
-A3: Ha egy prezentáció jelszóval védett, használja a `Presentation.load(InputStream stream, String password)` konstruktor a megnyitásához.
+**Hogyan kezelhetem a védett diákat tartalmazó prezentációkat?**  
+Ha egy prezentáció jelszóval védett, használja a `Presentation.load(InputStream stream, String password)` konstruktor a megnyitásához.
 
-**4. kérdés: Ki lehet nyerni a miniatűröket PDF-be konvertált prezentációkból?**
-A4: Az Aspose.Slides elsősorban olyan diaformátumokkal működik, mint a PPTX. PDF fájlok esetén érdemes lehet az Aspose.PDF for Java használatát használni.
+**Ki lehet nyerni a miniatűröket PDF-be konvertált prezentációkból?**  
+Az Aspose.Slides elsősorban olyan diaformátumokkal működik, mint a PPTX. PDF fájlok esetén érdemes lehet az Aspose.PDF for Java használatát használni.
 
-**5. kérdés: Mi van, ha találkozom egy `MemoryLeakException` nagy fájlok feldolgozásakor?**
+**Mi van, ha találkozom egy `MemoryLeakException` nagy fájlok feldolgozásakor?**  
 5. válasz: Győződjön meg róla, hogy minden erőforrást megfelelően kezel, és fontolja meg a JVM-hez lefoglalt heap méretének növelését.

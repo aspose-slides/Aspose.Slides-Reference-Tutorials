@@ -181,20 +181,21 @@ Fedezze fel az Aspose.Slides további funkcióit a prezentációs munkafolyamato
 - Automatizálja a több diából álló jelentések létrehozását.
 
 ## GYIK szekció
-**1. kérdés: Használhatom ezt a megközelítést a PowerPoint régebbi verzióival?**
-V1: Igen, az Aspose.Slides számos PowerPoint formátumot támogat, beleértve a régebbieket is.
 
-**2. kérdés: Hogyan kezeljem a kivételeket a fájlműveletek során?**
+**Használhatom ezt a megközelítést a PowerPoint régebbi verzióival?**  
+Igen, az Aspose.Slides számos PowerPoint formátumot támogat, beleértve a régebbieket is.
+
+**Hogyan kezeljem a kivételeket a fájlműveletek során?**  
 2. válasz: Használjon try-catch blokkokat az IOExceptions vagy a fájlhozzáféréssel kapcsolatos egyéb lehetséges hibák kezelésére.
 
-**3. kérdés: Minden alakzat esetében támogatott az átlátszóság beállítása?**
-A3: Az átlátszóság kifejezetten táblázatokra és néhány más alakzattípusra alkalmazható az Aspose.Slides-ban.
+**Minden alakzat esetében támogatott az átlátszóság beállítása?**  
+Az átlátszóság kifejezetten táblázatokra és néhány más alakzattípusra alkalmazható az Aspose.Slides-ban.
 
-**4. kérdés: Mi van, ha több diát kell módosítanom?**
-A4: Hurok végig a `getSlides()` gyűjtemény a módosítások különböző diákon történő alkalmazásához.
+**Mi van, ha több diát kell módosítanom?**  
+Hurok végig a `getSlides()` gyűjtemény a módosítások különböző diákon történő alkalmazásához.
 
-**5. kérdés: Hogyan biztosíthatom a kompatibilitást a különböző Java verziókkal?**
-V5: Mindig az Aspose.Slides könyvtár verziójával kompatibilis JDK verziót használjon, a dokumentációban leírtak szerint.
+**Hogyan biztosíthatom a kompatibilitást a különböző Java verziókkal?**  
+Mindig az Aspose.Slides könyvtár verziójával kompatibilis JDK verziót használjon, a dokumentációban leírtak szerint.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java-hoz](https://reference.aspose.com/slides/java/)

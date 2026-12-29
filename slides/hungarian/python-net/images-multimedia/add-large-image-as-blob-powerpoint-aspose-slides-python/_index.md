@@ -105,20 +105,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatsz hozzá egy nagy ké
 A következő lépések közé tartozik a különböző diaelrendezésekkel való kísérletezés, vagy összetettebb multimédiás elemek integrálása a diákba. Ne felejtsd el kipróbálni ezeket a technikákat a projektjeidben!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A1: Használat `pip install aspose.slides` a könyvtár letöltéséhez és telepítéséhez.
 
-**2. kérdés: Milyen előnyei vannak a KEEP_LOCKED viselkedés használatának?**
-A2: Optimalizálja a memóriahasználatot nagy fájlok kezelésekor, biztosítva a hatékony erőforrás-gazdálkodást.
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+Használat `pip install aspose.slides` a könyvtár letöltéséhez és telepítéséhez.
 
-**3. kérdés: Ingyenesen használhatom az Aspose.Slides-t?**
+**Milyen előnyei vannak a KEEP_LOCKED viselkedés használatának?**  
+Optimalizálja a memóriahasználatot nagy fájlok kezelésekor, biztosítva a hatékony erőforrás-gazdálkodást.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
 3. válasz: Igen, van ingyenes próbaverzió. Bővített funkciókért érdemes licencet vásárolni.
 
-**4. kérdés: Mi a kontextuskezelők szerepe ebben az oktatóanyagban?**
-A4: Automatikusan kezelik az olyan erőforrásokat, mint a fájlfolyamok és a prezentációs példányok, megakadályozva a memóriaszivárgást.
+**Mi a kontextuskezelők szerepe ebben az oktatóanyagban?**  
+Automatikusan kezelik az olyan erőforrásokat, mint a fájlfolyamok és a prezentációs példányok, megakadályozva a memóriaszivárgást.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-A5: Adatbázisokhoz vagy tartalomkezelő platformokhoz csatlakoztatható az automatikus diák frissítéséhez.
+**Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Adatbázisokhoz vagy tartalomkezelő platformokhoz csatlakoztatható az automatikus diák frissítéséhez.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

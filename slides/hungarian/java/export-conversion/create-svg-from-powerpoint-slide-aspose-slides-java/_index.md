@@ -172,17 +172,17 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.Slides Java-t?**
-A1: Az Aspose.Slides Java egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
+**Mire használják az Aspose.Slides Java-t?**  
+Az Aspose.Slides Java egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
 
-**2. kérdés: Hogyan szerezhetek Aspose licencet?**
+**Hogyan szerezhetek Aspose licencet?**  
 2. válasz: Ingyenes próbaverzióval kezdheti, vagy előfizetést vásárolhat az Aspose weboldalán keresztül. Ideiglenes licencek is elérhetők tesztelési célokra.
 
-**3. kérdés: Konvertálhatok egyszerre több diát SVG formátumba?**
+**Konvertálhatok egyszerre több diát SVG formátumba?**  
 3. válasz: Igen, a prezentáció összes diáján végighaladva, mindegyiket SVG-fájllá konvertálhatja a fent bemutatotthoz hasonló módszerekkel.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a diák konvertálásakor?**
+**Milyen gyakori problémák merülnek fel a diák konvertálásakor?**  
 4. válasz: Gyakori problémák lehetnek a helytelen elérési út meghatározása vagy a kivételek nem megfelelő kezelése. Győződjön meg arról, hogy az elérési utak pontosak, és a műveleteket try-catch blokkokba csomagolja.
 
-**5. kérdés: Hogyan biztosíthatom a nagy teljesítményt az Aspose.Slides segítségével?**
-V5: Hatékony memóriakezelési gyakorlatokat alkalmazzon, például az objektumok eltávolítását a műveletek befejezése után, és pufferelt adatfolyamok használatát a fájlműveletekhez.
+**Hogyan biztosíthatom a nagy teljesítményt az Aspose.Slides segítségével?**  
+Hatékony memóriakezelési gyakorlatokat alkalmazzon, például az objektumok eltávolítását a műveletek befejezése után, és pufferelt adatfolyamok használatát a fájlműveletekhez.

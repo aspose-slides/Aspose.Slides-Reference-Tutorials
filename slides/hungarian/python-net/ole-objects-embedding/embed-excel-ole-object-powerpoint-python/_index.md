@@ -137,19 +137,20 @@ Ebben az oktatóanyagban megtanultad, hogyan ágyazhatsz be egy Excel-fájlt OLE
 Próbáld ki ezt a módszert, és nézd meg, hogyan tudja átalakítani a prezentációidat!
 
 ## GYIK szekció
-**1. kérdés: Beágyazhatok más fájltípusokat OLE objektumként?**
-V1: Igen, az Aspose.Slides támogatja különféle fájltípusok, például PDF-ek, Word-dokumentumok stb. beágyazását OLE-objektumokként.
 
-**2. kérdés: Hogyan oldhatom meg a hibát, ha a beágyazott Excel nem jelenik meg megfelelően?**
+**Beágyazhatok más fájltípusokat OLE objektumként?**  
+Igen, az Aspose.Slides támogatja különféle fájltípusok, például PDF-ek, Word-dokumentumok stb. beágyazását OLE-objektumokként.
+
+**Hogyan oldhatom meg a hibát, ha a beágyazott Excel nem jelenik meg megfelelően?**  
 2. válasz: Győződjön meg arról, hogy az Excel-fájl nem sérült, és a szkriptben szereplő elérési utak helyesek. Ellenőrizze a licencelési hibákat is.
 
-**3. kérdés: Használható ez a metódus más, az Aspose.Slides által támogatott programozási nyelvekkel?**
-V3: Teljesen biztos! Az Aspose.Slides támogatja többek között a .NET, Java és C++ nyelveket. A megvalósítás részleteit lásd a megfelelő dokumentációkban.
+**Használható ez a metódus más, az Aspose.Slides által támogatott programozási nyelvekkel?**  
+Teljesen biztos! Az Aspose.Slides támogatja többek között a .NET, Java és C++ nyelveket. A megvalósítás részleteit lásd a megfelelő dokumentációkban.
 
-**4. kérdés: Van-e méretkorlátozás az általam beágyazható Excel-fájlokra vonatkozóan?**
+**Van-e méretkorlátozás az általam beágyazható Excel-fájlokra vonatkozóan?**  
 4. válasz: Bár nincsenek szigorú méretkorlátozások, a nagyobb fájlok befolyásolhatják a teljesítményt. Érdemes lehet optimalizálni a fájlméreteket, amikor csak lehetséges.
 
-**5. kérdés: Hogyan frissíthetem a beágyazott adatokat anélkül, hogy újra létre kellene hoznom a teljes diavetítést?**
+**Hogyan frissíthetem a beágyazott adatokat anélkül, hogy újra létre kellene hoznom a teljes diavetítést?**  
 5. válasz: Frissítse a forrás Excel-fájlt, és futtassa újra a beágyazási parancsfájlt a PowerPoint tartalmának frissítéséhez.
 
 ## Erőforrás

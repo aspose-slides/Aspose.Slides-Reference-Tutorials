@@ -140,20 +140,20 @@ Ahogy haladsz előre, fedezd fel az Aspose.Slides könyvtár további funkcióit
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan alkalmazhatok különböző vonalstílusokat az Aspose.Slides használatával?**
-V1: Különböző tulajdonságokat állíthat be a `ILineFormat` objektum, például stílus és szín, hogy a megjelenést az igényeidnek megfelelően testre szabd.
+**Hogyan alkalmazhatok különböző vonalstílusokat az Aspose.Slides használatával?**  
+Különböző tulajdonságokat állíthat be a `ILineFormat` objektum, például stílus és szín, hogy a megjelenést az igényeidnek megfelelően testre szabd.
 
-**2. kérdés: Használhatom az Aspose.Slides for .NET-et a PowerPoint fájlok régebbi verzióival?**
-A2: Igen, a formátumok széles skáláját támogatja, beleértve a régebbi verziókat is. Mindig tesztelje azokkal a fájltípusokkal, amelyeken dolgozni kíván.
+**Használhatom az Aspose.Slides for .NET-et a PowerPoint fájlok régebbi verzióival?**  
+Igen, a formátumok széles skáláját támogatja, beleértve a régebbi verziókat is. Mindig tesztelje azokkal a fájltípusokkal, amelyeken dolgozni kíván.
 
-**3. kérdés: Van-e korlátja az egyszerre feldolgozható diák számának?**
-A3: Nincs explicit korlát, de a teljesítmény a rendszer erőforrásaitól és a megjelenítés összetettségétől függően változhat.
+**Van-e korlátja az egyszerre feldolgozható diák számának?**  
+Nincs explicit korlát, de a teljesítmény a rendszer erőforrásaitól és a megjelenítés összetettségétől függően változhat.
 
-**4. kérdés: Hogyan kezeljem a kivételeket a feldolgozás során?**
+**Hogyan kezeljem a kivételeket a feldolgozás során?**  
 4. válasz: Használjon try-catch blokkokat a kódjában a potenciális hibák, például a fájlhozzáférési problémák vagy a nem támogatott formátumok szabályos kezeléséhez.
 
-**5. kérdés: Melyek a nagyméretű prezentációk kezelésének bevált gyakorlatai?**
-A5: A teljesítmény fenntartása érdekében érdemes megfontolni a diák szükség szerinti betöltését, adatfolyamok használatát és a hatékony memóriakezelés biztosítását.
+**Melyek a nagyméretű prezentációk kezelésének bevált gyakorlatai?**  
+A teljesítmény fenntartása érdekében érdemes megfontolni a diák szükség szerinti betöltését, adatfolyamok használatát és a hatékony memóriakezelés biztosítását.
 
 ## Erőforrás
 

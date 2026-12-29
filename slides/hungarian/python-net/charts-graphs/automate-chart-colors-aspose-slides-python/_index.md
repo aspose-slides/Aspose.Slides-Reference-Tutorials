@@ -175,17 +175,18 @@ Ez az oktatóanyag az Aspose.Slides Pythonhoz való beállítását ismertette a
 Készen állsz kipróbálni? Vezesd be ezt a megoldást még ma, hogy egyszerűsítsd PowerPoint diák létrehozásának folyamatát!
 
 ## GYIK szekció
-**1. kérdés: Megváltoztathatom a diagram típusát az Aspose.Slides for Python segítségével?**
-V1: Igen, a diagramok módosításával válthat a különböző diagramtípusok, például a kör-, vonal- és sávdiagramok között. `ChartType` paraméter.
 
-**2. kérdés: Hogyan kezelhetek több diát diagramokkal?**
-A2: Minden diákon végighaladva ciklust kell használni, és a fent bemutatotthoz hasonló lépéseket kell alkalmazni a diagramok hozzáadásához és konfigurálásához.
+**Megváltoztathatom a diagram típusát az Aspose.Slides for Python segítségével?**  
+Igen, a diagramok módosításával válthat a különböző diagramtípusok, például a kör-, vonal- és sávdiagramok között. `ChartType` paraméter.
 
-**3. kérdés: Lehetséges prezentációkat exportálni PPTX-től eltérő formátumban?**
-A3: Igen, az Aspose.Slides támogatja a PDF, XPS és képformátumokba történő exportálást többek között.
+**Hogyan kezelhetek több diát diagramokkal?**  
+Minden diákon végighaladva ciklust kell használni, és a fent bemutatotthoz hasonló lépéseket kell alkalmazni a diagramok hozzáadásához és konfigurálásához.
 
-**4. kérdés: Hogyan automatizálhatom több, különböző színekkel rendelkező sorozat létrehozását?**
-A4: Ciklus segítségével dinamikusan adhat hozzá sorozatokat, és színeket alkalmazhat előre definiált vagy egyéni logika használatával a ciklus iterációján belül.
+**Lehetséges prezentációkat exportálni PPTX-től eltérő formátumban?**  
+Igen, az Aspose.Slides támogatja a PDF, XPS és képformátumokba történő exportálást többek között.
 
-**5. kérdés: Mi van, ha a diagram adataim külső forrásból, például adatbázisból származnak?**
-A5: Integrálja az Aspose.Slides-t a Python adatbázis-összekötőivel (pl. SQLAlchemy, PyODBC) az adatok diagramokba való közvetlen beolvasásához és beszúrásához.
+**Hogyan automatizálhatom több, különböző színekkel rendelkező sorozat létrehozását?**  
+Ciklus segítségével dinamikusan adhat hozzá sorozatokat, és színeket alkalmazhat előre definiált vagy egyéni logika használatával a ciklus iterációján belül.
+
+**Mi van, ha a diagram adataim külső forrásból, például adatbázisból származnak?**  
+Integrálja az Aspose.Slides-t a Python adatbázis-összekötőivel (pl. SQLAlchemy, PyODBC) az adatok diagramokba való közvetlen beolvasásához és beszúrásához.

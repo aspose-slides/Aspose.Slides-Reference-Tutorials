@@ -174,20 +174,21 @@ Most már megtanultad, hogyan hozhatsz létre és formázhatsz diákat az Aspose
 Próbáld meg integrálni az Aspose.Slides-t a projektjeidbe, és nézd meg, hogyan egyszerűsítheti a prezentációk létrehozásának folyamatát. Nyugodtan merülj el mélyebben is a témában. [dokumentáció](https://reference.aspose.com/slides/java/) a fejlettebb funkciókért.
 
 ## GYIK szekció
-**1. kérdés: Hogyan állíthatom be az Aspose.Slides-t a Java projektemben?**
-A1: Használjon Maven vagy Gradle függőségeket a fent látható módon, vagy töltse le közvetlenül a kiadási oldalukról.
 
-**2. kérdés: Használhatok más alakzatokat is a téglalapokon kívül?**
-A2: Igen, hozzáadhat különféle alakzatokat, például ellipsziseket és vonalakat a következő használatával: `ShapeType`.
+**Hogyan állíthatom be az Aspose.Slides-t a Java projektemben?**  
+Használjon Maven vagy Gradle függőségeket a fent látható módon, vagy töltse le közvetlenül a kiadási oldalukról.
 
-**3. kérdés: Milyen fájlformátumokat támogat az Aspose.Slides a prezentációk mentéséhez?**
-A3: Több formátumot is támogat, beleértve a PPTX-et, PDF-et és a képeket.
+**Használhatok más alakzatokat is a téglalapokon kívül?**  
+Igen, hozzáadhat különféle alakzatokat, például ellipsziseket és vonalakat a következő használatával: `ShapeType`.
 
-**4. kérdés: Hogyan kezelhetem az Aspose.Slides licencelési problémáit?**
-A4: Szerezzen be egy licencet a megadott linkeken keresztül teszteléshez vagy teljes használathoz.
+**Milyen fájlformátumokat támogat az Aspose.Slides a prezentációk mentéséhez?**  
+Több formátumot is támogat, beleértve a PPTX-et, PDF-et és a képeket.
 
-**5. kérdés: Vannak-e teljesítménybeli szempontok nagyméretű prezentációk használatakor?**
-V5: Igen, optimalizálja a képméreteket és hatékonyan kezelje az erőforrásokat.
+**Hogyan kezelhetem az Aspose.Slides licencelési problémáit?**  
+Szerezzen be egy licencet a megadott linkeken keresztül teszteléshez vagy teljes használathoz.
+
+**Vannak-e teljesítménybeli szempontok nagyméretű prezentációk használatakor?**  
+Igen, optimalizálja a képméreteket és hatékonyan kezelje az erőforrásokat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

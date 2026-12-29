@@ -140,20 +140,20 @@ Következő lépésként fedezze fel az Aspose.Slides további funkcióit, vagy 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket hiperhivatkozások eltávolításakor?**
-A1: Csomagold a kódodat try-catch blokkokba az IOExceptions vagy adott Aspose.Slides kivételek kezeléséhez a feldolgozás során.
+**Hogyan kezeljem a kivételeket hiperhivatkozások eltávolításakor?**  
+Csomagold a kódodat try-catch blokkokba az IOExceptions vagy adott Aspose.Slides kivételek kezeléséhez a feldolgozás során.
 
-**2. kérdés: Eltávolíthatok csak bizonyos típusú hiperhivatkozásokat?**
+**Eltávolíthatok csak bizonyos típusú hiperhivatkozásokat?**  
 2. válasz: A jelenlegi módszer az összes hiperhivatkozást eltávolítja. A szelektív eltávolításhoz ismételje meg a műveletet, és feltételesen távolítsa el őket olyan kritériumok alapján, mint az URL-minták.
 
-**3. kérdés: Milyen fájlformátumokat támogat az Aspose.Slides a hiperhivatkozások eltávolításához?**
-A3: Natívan támogatja a PPTX fájlokat. Más formátumok esetén a feldolgozás előtt konvertálás szükséges lehet.
+**Milyen fájlformátumokat támogat az Aspose.Slides a hiperhivatkozások eltávolításához?**  
+Natívan támogatja a PPTX fájlokat. Más formátumok esetén a feldolgozás előtt konvertálás szükséges lehet.
 
-**4. kérdés: Van-e teljesítménybeli hatása a hiperhivatkozások eltávolításának nagyméretű bemutatókból?**
+**Van-e teljesítménybeli hatása a hiperhivatkozások eltávolításának nagyméretű bemutatókból?**  
 4. válasz: A teljesítményt befolyásolhatja a prezentáció mérete, de az erőforrás-felhasználás korábban említett optimalizálása enyhítheti ezt.
 
-**5. kérdés: Automatizálhatom a hivatkozások eltávolítását több fájlnál?**
-V5: Igen, programozottan végigmehetsz a könyvtárakon, és minden fájlra alkalmazhatod ugyanazt a logikát.
+**Automatizálhatom a hivatkozások eltávolítását több fájlnál?**  
+Igen, programozottan végigmehetsz a könyvtárakon, és minden fájlra alkalmazhatod ugyanazt a logikát.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

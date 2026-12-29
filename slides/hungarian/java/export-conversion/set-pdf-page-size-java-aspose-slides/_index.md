@@ -91,13 +91,13 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatod be egy prezentációb�
 Készen állsz kipróbálni? Látogass el az Aspose weboldalára, és kezdj el egy ingyenes próbaverziót még ma!
 ## GYIK szekció
 
-**1. kérdés: Exportálhatok prezentációkat PDF-től eltérő formátumba az Aspose.Slides for Java használatával?**  
+**Exportálhatok prezentációkat PDF-től eltérő formátumba az Aspose.Slides for Java használatával?**  
 Igen, az Aspose.Slides támogatja az exportálást több formátumba, például képekbe, PowerPoint fájlokba és egyebekbe.
 
-**2. kérdés: Hogyan kezelhetem a nagyméretű prezentációkat memóriaproblémák nélkül?**  
+**Hogyan kezelhetem a nagyméretű prezentációkat memóriaproblémák nélkül?**  
 Optimalizálja környezetét a JVM-beállítások módosításával és a felbontás kezelésével `PdfOptions`.
 
-**3. kérdés: Melyek az Aspose.Slides Java-ban történő használatának ajánlott gyakorlatai éles környezetekben?**  
+**Melyek az Aspose.Slides Java-ban történő használatának ajánlott gyakorlatai éles környezetekben?**  
 Rendszeresen frissítsen a legújabb verzióra, kezelje megfelelően a licenceket, és figyelje a teljesítménymutatókat.
 
 ## Erőforrás

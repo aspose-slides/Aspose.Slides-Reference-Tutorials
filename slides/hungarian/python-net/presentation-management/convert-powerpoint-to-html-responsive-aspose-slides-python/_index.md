@@ -92,19 +92,20 @@ Most már megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat reszpo
 Fedezze fel az Aspose.Slides további testreszabási lehetőségeit, például egyéni CSS vagy JavaScript hozzáadását az interaktívabb elemekhez. Fontolja meg ennek a megoldásnak a webes alkalmazásokkal való integrálását a dinamikus tartalomszolgáltatás érdekében.
 
 ## GYIK szekció
-**1. kérdés: Konvertálhatok egyszerre több PowerPoint fájlt?**
-V1: Igen, menjen végig a fájlelérési utak listáján, és alkalmazza az átalakítási folyamatot mindegyikre.
 
-**2. kérdés: Mi van, ha a prezentációm videókat vagy hanganyagokat tartalmaz?**
-A2: Az Aspose.Slides támogatja a multimédiás elemek HTML-be ágyazását. Győződjön meg arról, hogy a kimeneti könyvtár rendelkezik írási jogosultsággal ezekhez a fájlokhoz.
+**Konvertálhatok egyszerre több PowerPoint fájlt?**  
+Igen, menjen végig a fájlelérési utak listáján, és alkalmazza az átalakítási folyamatot mindegyikre.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A3: Fontolja meg a nagyméretű prezentációk kisebb részekre bontását és egyenkénti átalakítását a memóriahasználat hatékony kezelése érdekében.
+**Mi van, ha a prezentációm videókat vagy hanganyagokat tartalmaz?**  
+Az Aspose.Slides támogatja a multimédiás elemek HTML-be ágyazását. Győződjön meg arról, hogy a kimeneti könyvtár rendelkezik írási jogosultsággal ezekhez a fájlokhoz.
 
-**4. kérdés: Lehetséges a konvertált HTML megjelenésének testreszabása?**
-A4: Természetesen! A létrehozott HTML/CSS-t közvetlenül módosíthatod, vagy az Aspose.Slides beállításait is használhatod a kimenet megjelenésének finomhangolásához.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a nagyméretű prezentációk kisebb részekre bontását és egyenkénti átalakítását a memóriahasználat hatékony kezelése érdekében.
 
-**5. kérdés: Milyen gyakori problémák merülhetnek fel a konvertálás során, és hogyan oldhatom meg őket?**
+**Lehetséges a konvertált HTML megjelenésének testreszabása?**  
+Természetesen! A létrehozott HTML/CSS-t közvetlenül módosíthatod, vagy az Aspose.Slides beállításait is használhatod a kimenet megjelenésének finomhangolásához.
+
+**Milyen gyakori problémák merülhetnek fel a konvertálás során, és hogyan oldhatom meg őket?**  
 5. válasz: Gyakori problémák lehetnek a fájlelérési útvonalak hibái és a nem megfelelő jogosultságok. Ellenőrizze az elérési utakat, és győződjön meg arról, hogy rendelkezik a szükséges hozzáférési jogokkal.
 
 ## Erőforrás

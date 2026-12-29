@@ -163,20 +163,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre egyéni diákat és
 Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Kezdj el kísérletezni ezekkel a technikákkal a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides for .NET programot Linux környezetre?**
-A: Használja a .NET CLI csomagkezelőt a korábban bemutatott módon, ügyelve arra, hogy a megfelelő függőségek telepítve legyenek.
 
-**2. kérdés: Szerkeszthetem az Aspose.Slides-t meglévő PowerPoint fájlokhoz?**
-V:**Igen**, a meglévő prezentációkat a `Presentation` osztály.
+**Hogyan telepíthetem az Aspose.Slides for .NET programot Linux környezetre?**  
+Használja a .NET CLI csomagkezelőt a korábban bemutatott módon, ügyelve arra, hogy a megfelelő függőségek telepítve legyenek.
 
-**3. kérdés: Milyen fájlformátumokat támogat az Aspose.Slides bemenet és kimenet szempontjából?**
-A: Számos formátumot támogat, beleértve a PPT, PPTX, PDF, ODP és egyebeket.
+**Szerkeszthetem az Aspose.Slides-t meglévő PowerPoint fájlokhoz?**  
+Igen**, a meglévő prezentációkat a `Presentation` osztály.
 
-**4. kérdés: Hogyan kezelhetem az Aspose.Slides licencelési problémáit?**
-V: Kezdj egy ingyenes próbaverzióval, vagy igényelj ideiglenes licencet, ha teljes hozzáférésre van szükséged a fejlesztés során. Kereskedelmi felhasználás esetén érdemes megfontolni egy licenc megvásárlását.
+**Milyen fájlformátumokat támogat az Aspose.Slides bemenet és kimenet szempontjából?**  
+Számos formátumot támogat, beleértve a PPT, PPTX, PDF, ODP és egyebeket.
 
-**5. kérdés: Vannak-e ismert korlátozások a zoom keretek prezentációkban történő használatának során?**
-A: A kompatibilitás érdekében tesztelje a bemutatót különböző PowerPoint-verziókban, hogy ellenőrizze, hogyan jelennek meg a nagyítási keretek.
+**Hogyan kezelhetem az Aspose.Slides licencelési problémáit?**  
+Kezdj egy ingyenes próbaverzióval, vagy igényelj ideiglenes licencet, ha teljes hozzáférésre van szükséged a fejlesztés során. Kereskedelmi felhasználás esetén érdemes megfontolni egy licenc megvásárlását.
+
+**Vannak-e ismert korlátozások a zoom keretek prezentációkban történő használatának során?**  
+A kompatibilitás érdekében tesztelje a bemutatót különböző PowerPoint-verziókban, hogy ellenőrizze, hogyan jelennek meg a nagyítási keretek.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

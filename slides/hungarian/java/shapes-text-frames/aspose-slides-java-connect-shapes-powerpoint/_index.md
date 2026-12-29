@@ -129,20 +129,21 @@ Most már megtanultad, hogyan kapcsolhatsz össze alakzatokat összekötőkkel P
 Következő lépésként próbáld meg integrálni ezt a funkciót a meglévő projektjeidbe, vagy fedezd fel az Aspose.Slides által kínált egyéb funkciókat, hogy összetettebb prezentációkat készíthess.
 
 ## GYIK szekció
-**1. kérdés: Mi a csatlakozók elsődleges felhasználási módja a PowerPointban?**
-A1: Az összekötők alakzatok összekapcsolására és a bemutató különböző elemei közötti kapcsolatok vizualizálására szolgálnak.
 
-**2. kérdés: Testreszabhatom a csatlakozók stílusait az Aspose.Slides Java használatával?**
-A2: Igen, az Aspose.Slides lehetővé teszi az összekötők stílusának testreszabását, beleértve a színt és a vonaltípust is.
+**Mi a csatlakozók elsődleges felhasználási módja a PowerPointban?**  
+Az összekötők alakzatok összekapcsolására és a bemutató különböző elemei közötti kapcsolatok vizualizálására szolgálnak.
 
-**3. kérdés: Hogyan kezeljem a hibákat alakzatok programozott összekapcsolásakor?**
-A3: A csatlakozási folyamat során esetlegesen előforduló kivételek kezelésére try-catch blokkokat használjon.
+**Testreszabhatom a csatlakozók stílusait az Aspose.Slides Java használatával?**  
+Igen, az Aspose.Slides lehetővé teszi az összekötők stílusának testreszabását, beleértve a színt és a vonaltípust is.
 
-**4. kérdés: Lehetséges kettőnél több alakzatot összekapcsolni egyetlen összekötő útvonalon?**
+**Hogyan kezeljem a hibákat alakzatok programozott összekapcsolásakor?**  
+A csatlakozási folyamat során esetlegesen előforduló kivételek kezelésére try-catch blokkokat használjon.
+
+**Lehetséges kettőnél több alakzatot összekapcsolni egyetlen összekötő útvonalon?**  
 4. válasz: Bár a közvetlen többpontos összekötők nem támogatottak, összetett útvonalakhoz több összekötőt is létrehozhat.
 
-**5. kérdés: Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**
-V5: Győződjön meg arról, hogy a fájl elérési útja helyes, és a mentési művelet során ellenőrizze, hogy nincsenek-e jogosultsági problémák vagy kivételek.
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és a mentési művelet során ellenőrizze, hogy nincsenek-e jogosultsági problémák vagy kivételek.
 
 ## Erőforrás
 - **Dokumentáció**További információkért látogasson el a következő oldalra: [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/).

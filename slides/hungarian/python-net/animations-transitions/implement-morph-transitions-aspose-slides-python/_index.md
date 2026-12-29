@@ -137,20 +137,21 @@ Most már rendelkezel a morph átmenetek PowerPoint-bemutatókban való megvaló
 Cselekedj még ma, és kezdd el átalakítani a prezentációidat!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Slides Pythonhoz?**
-A1: Ez egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez, amely lehetővé teszi diák programozott létrehozását, szerkesztését és konvertálását.
 
-**2. kérdés: Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Slides-hoz?**
-A2: Látogassa meg a [Aspose ingyenes próbaverzió oldal](https://releases.aspose.com/slides/python-net/) az ideiglenes jogosítvány letöltéséhez.
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez, amely lehetővé teszi diák programozott létrehozását, szerkesztését és konvertálását.
 
-**3. kérdés: Korlátozások nélkül használhatom az Aspose.Slides-t?**
+**Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [Aspose ingyenes próbaverzió oldal](https://releases.aspose.com/slides/python-net/) az ideiglenes jogosítvány letöltéséhez.
+
+**Korlátozások nélkül használhatom az Aspose.Slides-t?**  
 3. válasz: Az ingyenes próbaverzió korlátozott hozzáférést biztosít. A teljes hozzáféréshez érdemes ideiglenes vagy megvásárolt licencet vásárolni.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a morph átmenetek beállításakor?**
+**Milyen gyakori problémák merülnek fel a morph átmenetek beállításakor?**  
 4. válasz: Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az alkalmazatlan licencek, amelyek funkciókorlátozásokhoz vezetnek.
 
-**5. kérdés: Hogyan optimalizálhatom a teljesítményt az Aspose.Slides segítségével Pythonban?**
-A5: Rendszeresen mentse a prezentációkat, hatékonyan kezelje a memóriát, és kerülje a diák animációkkal való túlterhelését.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Slides segítségével Pythonban?**  
+Rendszeresen mentse a prezentációkat, hatékonyan kezelje a memóriát, és kerülje a diák animációkkal való túlterhelését.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/)

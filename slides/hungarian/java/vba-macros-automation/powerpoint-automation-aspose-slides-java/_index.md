@@ -171,14 +171,15 @@ Most már rendelkezik a PowerPoint-bemutatók automatizálásához szükséges e
 Készen állsz arra, hogy továbbfejlesszd a képességeidet? Kísérletezz különböző módszerekkel, és fedezd fel az integrációs lehetőségeket más rendszerekkel.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides for Java programot bármilyen operációs rendszeren?**
-V: Igen, amennyiben telepítve van egy kompatibilis JDK, akkor Java alkalmazásokat futtathat az Aspose.Slides segítségével különböző operációs rendszereken.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat az Aspose.Slides segítségével?**
-A: Használjon hatékony memóriakezelési technikákat, és a diákat kötegekben dolgozza fel a teljesítmény optimalizálása érdekében.
+**Használhatom az Aspose.Slides for Java programot bármilyen operációs rendszeren?**  
+Igen, amennyiben telepítve van egy kompatibilis JDK, akkor Java alkalmazásokat futtathat az Aspose.Slides segítségével különböző operációs rendszereken.
 
-**3. kérdés: A PPTX-en kívül más fájlformátumok is támogatottak?**
-V: Igen, az Aspose.Slides számos prezentációs formátumot támogat, beleértve a PDF-et, az ODP-t és egyebeket.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Használjon hatékony memóriakezelési technikákat, és a diákat kötegekben dolgozza fel a teljesítmény optimalizálása érdekében.
 
-**4. kérdés: Hogyan kaphatok segítséget, ha problémákba ütközöm?**
-V: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/).
+**A PPTX-en kívül más fájlformátumok is támogatottak?**  
+Igen, az Aspose.Slides számos prezentációs formátumot támogat, beleértve a PDF-et, az ODP-t és egyebeket.
+
+**Hogyan kaphatok segítséget, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/).

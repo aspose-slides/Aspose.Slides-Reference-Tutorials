@@ -128,20 +128,20 @@ Fedezze fel a kiterjedt [Aspose.Slides dokumentáció](https://reference.aspose.
 
 ## GYIK szekció
 
-**1. kérdés: Beállíthatok színátmenetes hátteret az Aspose.Slides segítségével?**
-V1: Igen, beállíthat különféle kitöltési típusokat, beleértve a színátmeneteket is, a `FillType` tulajdonság. Részletes példákért tekintse meg a dokumentációt.
+**Beállíthatok színátmenetes hátteret az Aspose.Slides segítségével?**  
+Igen, beállíthat különféle kitöltési típusokat, beleértve a színátmeneteket is, a `FillType` tulajdonság. Részletes példákért tekintse meg a dokumentációt.
 
-**2. kérdés: Mi van, ha az alkalmazásomnak elfogy a memóriája a prezentációk feldolgozása közben?**
-A2: Győződjön meg róla, hogy felhívja a `dispose()` metódust a műveletek után, és érdemes lehet növelni a halom méretét a JVM beállításaiban.
+**Mi van, ha az alkalmazásomnak elfogy a memóriája a prezentációk feldolgozása közben?**  
+Győződjön meg róla, hogy felhívja a `dispose()` metódust a műveletek után, és érdemes lehet növelni a halom méretét a JVM beállításaiban.
 
-**3. kérdés: Hogyan integrálhatom az Aspose.Slides-t felhőalapú tárolási megoldásokkal, például az AWS S3-mal?**
-A3: Használjon Java könyvtárakat, például az AWS SDK-t fájlok kezelésére, majd olvassa/írja a prezentációkat az Aspose.Slides használatával.
+**Hogyan integrálhatom az Aspose.Slides-t felhőalapú tárolási megoldásokkal, például az AWS S3-mal?**  
+Használjon Java könyvtárakat, például az AWS SDK-t fájlok kezelésére, majd olvassa/írja a prezentációkat az Aspose.Slides használatával.
 
-**4. kérdés: Lehetséges háttérképeket beállítani színek helyett?**
-A4: Természetesen! Használhatod `setFillType(FillType.Picture)` és adjon meg egy képfájlt a dia hátteréhez.
+**Lehetséges háttérképeket beállítani színek helyett?**  
+Természetesen! Használhatod `setFillType(FillType.Picture)` és adjon meg egy képfájlt a dia hátteréhez.
 
-**5. kérdés: Alkalmazhatok különböző háttereket minden diákra egyetlen futtatásban?**
-V5: Igen, iterálja a diákat a következővel: `pres.getSlides().get_Item(index)` és szükség szerint egyedi beállításokat alkalmazzon.
+**Alkalmazhatok különböző háttereket minden diákra egyetlen futtatásban?**  
+Igen, iterálja a diákat a következővel: `pres.getSlides().get_Item(index)` és szükség szerint egyedi beállításokat alkalmazzon.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

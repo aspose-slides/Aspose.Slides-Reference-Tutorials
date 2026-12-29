@@ -154,20 +154,21 @@ Megtanultad, hogyan használhatod az Aspose.Slides Pythonhoz készült változat
 Próbáld ki ezeket a technikákat a következő prezentációdban, hogy lásd a különbséget!
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides for Pythont több operációs rendszeren?**
-V1: Igen, több platformon is működik, és Windows, macOS és Linux rendszereken is működik.
 
-**2. kérdés: Hogyan alkalmazhatok színátmenetes kitöltéseket tömör színek helyett?**
-A2: Használja a `fill_format.gradient_fill` tulajdonságok a SmartArt-alakzatok színátmeneteinek meghatározásához.
+**Használhatom az Aspose.Slides for Pythont több operációs rendszeren?**  
+Igen, több platformon is működik, és Windows, macOS és Linux rendszereken is működik.
 
-**3. kérdés: Van-e korlátja a SmartArt alakzatokonkénti csomópontok számának?**
-A3: Bár az Aspose.Slides számos csomópontot támogat, a teljesítmény a rendszer erőforrásaitól és a diák összetettségétől függően változhat.
+**Hogyan alkalmazhatok színátmenetes kitöltéseket tömör színek helyett?**  
+Használja a `fill_format.gradient_fill` tulajdonságok a SmartArt-alakzatok színátmeneteinek meghatározásához.
 
-**4. kérdés: Integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**
-A4: Igen, kombinálható olyan könyvtárakkal, mint például `Pandas` adatkezeléshez vagy `Matplotlib` további diagramkészítési lehetőségekért.
+**Van-e korlátja a SmartArt alakzatokonkénti csomópontok számának?**  
+Bár az Aspose.Slides számos csomópontot támogat, a teljesítmény a rendszer erőforrásaitól és a diák összetettségétől függően változhat.
 
-**5. kérdés: Hogyan kezeljem a kivételeket SmartArt alakzatok létrehozásakor?**
-V5: Használjon try-except blokkokat a kivételek elkapására és kezelésére a létrehozási folyamat során.
+**Integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**  
+Igen, kombinálható olyan könyvtárakkal, mint például `Pandas` adatkezeléshez vagy `Matplotlib` további diagramkészítési lehetőségekért.
+
+**Hogyan kezeljem a kivételeket SmartArt alakzatok létrehozásakor?**  
+Használjon try-except blokkokat a kivételek elkapására és kezelésére a létrehozási folyamat során.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

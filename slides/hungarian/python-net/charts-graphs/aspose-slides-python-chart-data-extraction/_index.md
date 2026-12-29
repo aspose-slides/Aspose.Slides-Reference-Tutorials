@@ -143,25 +143,20 @@ Fedezze fel az Aspose.Slides további funkcióit a következő weboldalon: [doku
 
 ## GYIK szekció
 
-**1. kérdés: Több diagramból is kinyerhetek adatokat egyetlen prezentációban?**
+**Több diagramból is kinyerhetek adatokat egyetlen prezentációban?**  
+Igen, úgy, hogy végigmegyünk az összes alakzaton minden dián, és ellenőrizzük, hogy diagramok-e.
 
-V1: Igen, úgy, hogy végigmegyünk az összes alakzaton minden dián, és ellenőrizzük, hogy diagramok-e.
+**Hogyan kezeljem a nem numerikus diagramértékeket?**  
+Győződjön meg arról, hogy az adatai helyesen vannak formázva, vagy alkalmazzon hibakezelést a kivételek kezelésére a kinyerés során.
 
-**2. kérdés: Hogyan kezeljem a nem numerikus diagramértékeket?**
+**Lehetséges a diagramadatok módosítása az Aspose.Slides használatával?**  
+Természetesen, programozottan is kinyerhet és módosíthat adatpontokat az átfogó diagramkezelés érdekében.
 
-A2: Győződjön meg arról, hogy az adatai helyesen vannak formázva, vagy alkalmazzon hibakezelést a kivételek kezelésére a kinyerés során.
+**Milyen előnyei vannak az Aspose.Slides használatának a manuális kinyeréssel szemben?**  
+Az automatizálás időt takarít meg, csökkenti a hibákat, és lehetővé teszi az integrációt más rendszerekkel a fejlett elemzés érdekében.
 
-**3. kérdés: Lehetséges a diagramadatok módosítása az Aspose.Slides használatával?**
-
-A3: Természetesen, programozottan is kinyerhet és módosíthat adatpontokat az átfogó diagramkezelés érdekében.
-
-**4. kérdés: Milyen előnyei vannak az Aspose.Slides használatának a manuális kinyeréssel szemben?**
-
-A4: Az automatizálás időt takarít meg, csökkenti a hibákat, és lehetővé teszi az integrációt más rendszerekkel a fejlett elemzés érdekében.
-
-**5. kérdés: Hogyan oldhatom meg a diagramadatok kinyerésével kapcsolatos problémákat?**
-
-V5: Ellenőrizd a prezentáció struktúráját, győződj meg róla, hogy minden függőség megfelelően telepítve van, és keress közösségi támogatást az Aspose fórumokon.
+**Hogyan oldhatom meg a diagramadatok kinyerésével kapcsolatos problémákat?**  
+Ellenőrizd a prezentáció struktúráját, győződj meg róla, hogy minden függőség megfelelően telepítve van, és keress közösségi támogatást az Aspose fórumokon.
 
 ## Erőforrás
 

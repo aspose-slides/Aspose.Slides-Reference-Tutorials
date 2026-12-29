@@ -126,20 +126,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre és validálhatsz t
 Készen állsz kipróbálni? Használd az alábbi forrásokat, hogy elmélyítsd az Aspose.Slides for .NET ismereteit és képességeit.
 
 ## GYIK szekció
-**1. kérdés: Testreszabhatom a PowerPoint-diagramom megjelenését az Aspose.Slides segítségével?**
-V1: Igen, az Aspose.Slides széleskörű testreszabási lehetőségeket kínál, beleértve a színeket, betűtípusokat és adatcímkéket.
 
-**2. kérdés: Lehetséges programozottan frissíteni egy meglévő diagramot új adatokkal?**
-A2: Természetesen. A diagramadatokat közvetlenül az API-n keresztül is manipulálhatja.
+**Testreszabhatom a PowerPoint-diagramom megjelenését az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides széleskörű testreszabási lehetőségeket kínál, beleértve a színeket, betűtípusokat és adatcímkéket.
 
-**3. kérdés: Hogyan kezelhetem a nagy adathalmazokat az Aspose.Slides segítségével létrehozott diagramokban?**
-A3: Optimalizálja az adatkészletét, és használjon olyan funkciókat, mint az adatcsoportosítás vagy a szűrés a jobb teljesítmény érdekében.
+**Lehetséges programozottan frissíteni egy meglévő diagramot új adatokkal?**  
+Természetesen. A diagramadatokat közvetlenül az API-n keresztül is manipulálhatja.
 
-**4. kérdés: Milyen támogatás érhető el, ha problémákba ütközöm az Aspose.Slides használatával?**
-A4: Az Aspose átfogó megoldást kínál [támogató fórum](https://forum.aspose.com/c/slides/11) ahol kérdéseket tehet fel és segítséget kaphat a közösségtől.
+**Hogyan kezelhetem a nagy adathalmazokat az Aspose.Slides segítségével létrehozott diagramokban?**  
+Optimalizálja az adatkészletét, és használjon olyan funkciókat, mint az adatcsoportosítás vagy a szűrés a jobb teljesítmény érdekében.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Slides próbaverziójának használatakor?**
-A5: A próbaverzió lehetővé teszi az összes funkció tesztelését, de a kimeneti fájlokban vízjelek is szerepelhetnek.
+**Milyen támogatás érhető el, ha problémákba ütközöm az Aspose.Slides használatával?**  
+Az Aspose átfogó megoldást kínál [támogató fórum](https://forum.aspose.com/c/slides/11) ahol kérdéseket tehet fel és segítséget kaphat a közösségtől.
+
+**Vannak-e korlátozások az Aspose.Slides próbaverziójának használatakor?**  
+A próbaverzió lehetővé teszi az összes funkció tesztelését, de a kimeneti fájlokban vízjelek is szerepelhetnek.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET API referencia](https://reference.aspose.com/slides/net/)

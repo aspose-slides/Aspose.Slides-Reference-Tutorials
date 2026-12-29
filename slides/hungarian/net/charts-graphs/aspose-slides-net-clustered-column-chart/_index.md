@@ -114,20 +114,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és validálhat
 - Fedezze fel az Aspose átfogó [dokumentáció](https://reference.aspose.com/slides/net/) a fejlettebb funkciókért.
 
 ## GYIK szekció
-**1. kérdés: Használhatom ezt a funkciót egy webes alkalmazásban?**
-V1: Igen, az Aspose.Slides for .NET zökkenőmentesen működik ASP.NET alkalmazásokkal.
 
-**2. kérdés: Hogyan kezelhetem a nagy adathalmazokat a diagramokban?**
-A2: Az adatok előfeldolgozása a méret és a bonyolultság csökkentése érdekében a diagram létrehozása előtt.
+**Használhatom ezt a funkciót egy webes alkalmazásban?**  
+Igen, az Aspose.Slides for .NET zökkenőmentesen működik ASP.NET alkalmazásokkal.
 
-**3. kérdés: Van támogatás a diagramelemek testreszabásához?**
-A3: Természetesen! Szabja testre a címeket, jelmagyarázatokat, tengelyeket és egyebeket.
+**Hogyan kezelhetem a nagy adathalmazokat a diagramokban?**  
+Az adatok előfeldolgozása a méret és a bonyolultság csökkentése érdekében a diagram létrehozása előtt.
 
-**4. kérdés: Mi van, ha a diagramom nem jelenik meg megfelelően?**
-A4: Győződjön meg arról, hogy a méretek helyesen vannak beállítva, és az útmutatóban látható módon érvényesítse az elrendezést.
+**Van támogatás a diagramelemek testreszabásához?**  
+Természetesen! Szabja testre a címeket, jelmagyarázatokat, tengelyeket és egyebeket.
 
-**5. kérdés: Hogyan bővíthetem ki a támogatást más diagramtípusokra?**
-A5: További konfigurációk megismeréséhez tekintse át az Aspose.Slides dokumentációját.
+**Mi van, ha a diagramom nem jelenik meg megfelelően?**  
+Győződjön meg arról, hogy a méretek helyesen vannak beállítva, és az útmutatóban látható módon érvényesítse az elrendezést.
+
+**Hogyan bővíthetem ki a támogatást más diagramtípusokra?**  
+További konfigurációk megismeréséhez tekintse át az Aspose.Slides dokumentációját.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

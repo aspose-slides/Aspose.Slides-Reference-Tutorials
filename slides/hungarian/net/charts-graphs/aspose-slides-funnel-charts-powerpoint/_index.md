@@ -132,19 +132,20 @@ A PowerPointban az Aspose.Slides for .NET használatával egyszerű és hatékon
 Készen állsz, hogy prezentációidat a következő szintre emeld? Próbáld ki a tölcsérdiagramok alkalmazását a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Létrehozhatok tölcsérdiagramokat több diához?**
-V1: Igen, ismételje meg az egyes diákon, és alkalmazza a láthatóhoz hasonló lépéseket.
 
-**2. kérdés: Hogyan szabhatom testre a tölcsérdiagramom megjelenését?**
-A2: Az Aspose.Slides széleskörű testreszabási lehetőségeket kínál, beleértve a színeket, címkéket és stílusokat.
+**Létrehozhatok tölcsérdiagramokat több diához?**  
+Igen, ismételje meg az egyes diákon, és alkalmazza a láthatóhoz hasonló lépéseket.
 
-**3. kérdés: Lehetséges diagramokat más formátumokba exportálni?**
-A3: Igen, a prezentációkat különféle formátumokban, például PDF-ben vagy képfájlokban mentheti.
+**Hogyan szabhatom testre a tölcsérdiagramom megjelenését?**  
+Az Aspose.Slides széleskörű testreszabási lehetőségeket kínál, beleértve a színeket, címkéket és stílusokat.
 
-**4. kérdés: Mit tegyek, ha a diagramom nem jelenik meg megfelelően?**
-A4: Ellenőrizze az adatok integritását, és győződjön meg arról, hogy minden kategória megfelel a megfelelő adatpontoknak.
+**Lehetséges diagramokat más formátumokba exportálni?**  
+Igen, a prezentációkat különféle formátumokban, például PDF-ben vagy képfájlokban mentheti.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Slides for .NET használatában?**
+**Mit tegyek, ha a diagramom nem jelenik meg megfelelően?**  
+Ellenőrizze az adatok integritását, és győződjön meg arról, hogy minden kategória megfelel a megfelelő adatpontoknak.
+
+**Vannak-e korlátozások az Aspose.Slides for .NET használatában?**  
 5. válasz: Bár robusztusak, egyes funkciók teljes körű eléréséhez teljes licencre lehet szükség.
 
 ## Erőforrás

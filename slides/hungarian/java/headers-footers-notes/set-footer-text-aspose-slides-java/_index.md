@@ -155,20 +155,20 @@ Ezután érdemes lehet az Aspose.Slides további funkcióit is felfedezni a prez
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-A1: Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak prezentációkat Java nyelven.
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak prezentációkat Java nyelven.
 
-**2. kérdés: Hogyan kezelhetek több láblécszöveget különböző diákon?**
-A2: Használhatja a `setSlideFooterText` metódus diánként az egyes láblécek testreszabásához.
+**Hogyan kezelhetek több láblécszöveget különböző diákon?**  
+Használhatja a `setSlideFooterText` metódus diánként az egyes láblécek testreszabásához.
 
-**3. kérdés: Az Aspose.Slides képes más prezentációs elemeket kezelni?**
-A3: Igen, támogatja a szövegdobozokat, alakzatokat, képeket és sok mást.
+**Az Aspose.Slides képes más prezentációs elemeket kezelni?**  
+Igen, támogatja a szövegdobozokat, alakzatokat, képeket és sok mást.
 
-**4. kérdés: Van-e korlátozás a feldolgozható diák számára?**
-V4: Általánosságban elmondható, hogy a nagyméretű prezentációk feldolgozása hatékony erőforrás-gazdálkodást igényelhet a memóriaproblémák elkerülése érdekében.
+**Van-e korlátozás a feldolgozható diák számára?**  
+Általánosságban elmondható, hogy a nagyméretű prezentációk feldolgozása hatékony erőforrás-gazdálkodást igényelhet a memóriaproblémák elkerülése érdekében.
 
-**5. kérdés: Mi a legjobb módja annak, hogy többet megtudjak az Aspose.Slides funkcióiról?**
-A5: Fedezze fel az átfogó [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
+**Mi a legjobb módja annak, hogy többet megtudjak az Aspose.Slides funkcióiról?**  
+Fedezze fel az átfogó [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java-hoz](https://reference.aspose.com/slides/java/)

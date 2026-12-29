@@ -141,19 +141,19 @@ Készen állsz arra, hogy továbbfejlesszd a képességeidet? Kísérletezz kül
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek több hangklipet egy dián belül?**
-A1: Ismételje át a következőt: `ISequence` egy ciklus segítségével, minden egyes hangklip külön-külön kiemelve.
+**Hogyan kezelhetek több hangklipet egy dián belül?**  
+Ismételje át a következőt: `ISequence` egy ciklus segítségével, minden egyes hangklip külön-külön kiemelve.
 
-**2. kérdés: Az Aspose.Slides képes videót és hangot is kinyerni?**
-A2: Igen, de a prezentáció idővonalán belül speciális módszereket kell használnia a videók kinyerésére.
+**Az Aspose.Slides képes videót és hangot is kinyerni?**  
+Igen, de a prezentáció idővonalán belül speciális módszereket kell használnia a videók kinyerésére.
 
-**3. kérdés: Mi van, ha a prezentációm jelszóval védett?**
-A3: Betölthet egy védett prezentációt a jelszó megadásával a `Presentation` konstruktőr.
+**Mi van, ha a prezentációm jelszóval védett?**  
+Betölthet egy védett prezentációt a jelszó megadásával a `Presentation` konstruktőr.
 
-**4. kérdés: Lehetséges egyszerre kinyerni a hangot az összes diáról?**
-A4: Igen, ismételje meg az egyes diákat a következővel: `pres.getSlides()` és alkalmazza a kinyerési logikát mindegyikre.
+**Lehetséges egyszerre kinyerni a hangot az összes diáról?**  
+Igen, ismételje meg az egyes diákat a következővel: `pres.getSlides()` és alkalmazza a kinyerési logikát mindegyikre.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
 5. válasz: Fontolja meg a feladatok lebontását és a diák kötegelt feldolgozását a memóriahasználat jobb kezelése érdekében.
 
 ## Erőforrás

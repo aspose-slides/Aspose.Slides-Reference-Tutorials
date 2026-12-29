@@ -150,20 +150,21 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá és szabhatsz testre
 További felfedezéshez érdemes lehet az Aspose.Slides fejlettebb funkcióit is megismerni, vagy más üzleti eszközökkel integrálni a prezentációk létrehozásának automatizálása érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hozzáadhatok több nyílvonalat egyetlen dián?**
-V1: Igen, iterálhat a következőn keresztül: `Shapes` gyűjteményt, és ismételje meg a folyamatot minden hozzáadni kívánt sorhoz.
 
-**2. kérdés: Hogyan tudom megváltoztatni a nyílhegyek tájolását?**
-A2: Használjon olyan módszereket, mint például `setBeginArrowheadStyle()` és `setEndArrowheadStyle()` a kívánt stílusokkal.
+**Hozzáadhatok több nyílvonalat egyetlen dián?**  
+Igen, iterálhat a következőn keresztül: `Shapes` gyűjteményt, és ismételje meg a folyamatot minden hozzáadni kívánt sorhoz.
 
-**3. kérdés: Lehetséges ezeket a sorokat animálni egy prezentációban?**
-A3: Igen, az Aspose.Slides támogatja az animációkat, amelyek vonalakra és alakzatokra alkalmazhatók.
+**Hogyan tudom megváltoztatni a nyílhegyek tájolását?**  
+Használjon olyan módszereket, mint például `setBeginArrowheadStyle()` és `setEndArrowheadStyle()` a kívánt stílusokkal.
 
-**4. kérdés: Mi van, ha hibákba ütközöm a fájl mentése közben?**
+**Lehetséges ezeket a sorokat animálni egy prezentációban?**  
+Igen, az Aspose.Slides támogatja az animációkat, amelyek vonalakra és alakzatokra alkalmazhatók.
+
+**Mi van, ha hibákba ütközöm a fájl mentése közben?**  
 4. válasz: Ellenőrizze a könyvtár elérési útját, és győződjön meg arról, hogy rendelkezik írási jogosultságokkal. Mentés előtt győződjön meg arról is, hogy minden erőforrás megfelelően megszabadult.
 
-**5. kérdés: Hogyan frissíthetek az Aspose.Slides for Java egy újabb verziójára?**
-A5: Töltse le a legújabb kiadást innen: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/) és ennek megfelelően frissítse a projekt függőségeit.
+**Hogyan frissíthetek az Aspose.Slides for Java egy újabb verziójára?**  
+Töltse le a legújabb kiadást innen: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/) és ennek megfelelően frissítse a projekt függőségeit.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

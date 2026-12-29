@@ -113,19 +113,19 @@ Az útmutató követésével megtanultad, hogyan jeleníthetsz meg diákat jegyz
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet kísérletezni különböző elrendezési konfigurációkkal, vagy integrálni ezeket a rendereléseket nagyobb munkafolyamatokba.
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**  
+**Mi az Aspose.Slides Java-hoz?**  
 Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását és kezelését Java nyelven.
 
-**2. kérdés: Hogyan módosíthatom a megjegyzések színét a dia renderelésekor?**  
+**Hogyan módosíthatom a megjegyzések színét a dia renderelésekor?**  
 Használat `notesOptions.setCommentsAreaColor(Color.RED);` a kívánt szín beállításához.
 
-**3. kérdés: Megjeleníthetem az összes diát egyszerre?**  
+**Megjeleníthetem az összes diát egyszerre?**  
 Igen, végigmehetsz az egyes diákon, és a fent láthatóhoz hasonló renderelési logikát alkalmazhatsz.
 
-**4. kérdés: Mi van, ha túl széles a hozzászólási területem?**  
+**Mi van, ha túl széles a hozzászólási területem?**  
 Állítsa be a szélességet a következővel: `notesOptions.setCommentsAreaWidth(200);` a kívánt méretre.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
 Gondoskodjon arról, hogy az erőforrásokat a lehető legjobban ártalmatlanítsa. `pres.dispose();` és hatékony adatkezelési gyakorlatokat alkalmazzon Java nyelven.
 
 ## Erőforrás

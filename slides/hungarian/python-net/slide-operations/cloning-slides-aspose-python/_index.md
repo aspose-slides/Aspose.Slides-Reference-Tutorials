@@ -128,20 +128,20 @@ További felfedezéshez érdemes kipróbálni az Aspose.Slides által kínált t
 
 ## GYIK szekció
 
-**1. kérdés: Klónozhatok diákat különböző prezentációk között az Aspose.Slides for Python használatával?**
-V1: Igen, nyisson meg két prezentációt, és hasonló módszereket használjon a diák átviteléhez.
+**Klónozhatok diákat különböző prezentációk között az Aspose.Slides for Python használatával?**  
+Igen, nyisson meg két prezentációt, és hasonló módszereket használjon a diák átviteléhez.
 
-**2. kérdés: Hogyan kezeljem a diák klónozása során fellépő hibákat?**
+**Hogyan kezeljem a diák klónozása során fellépő hibákat?**  
 2. válasz: Győződjön meg arról, hogy a szakaszok megfelelően inicializálva vannak. A részletes hibakeresési információkért tekintse meg a hibaüzeneteket.
 
-**3. kérdés: Vannak-e korlátozások a klónozható diák számára vonatkozóan?**
-A3: Nincsenek eredendő korlátok, de nagyon nagy prezentációk esetén ügyeljen a teljesítményre.
+**Vannak-e korlátozások a klónozható diák számára vonatkozóan?**  
+Nincsenek eredendő korlátok, de nagyon nagy prezentációk esetén ügyeljen a teljesítményre.
 
-**4. kérdés: Automatizálható ez a folyamat?**
-A4: Teljesen! Ez szkriptekbe integrálható a diakezelési feladatok automatizálása érdekében.
+**Automatizálható ez a folyamat?**  
+Teljesen! Ez szkriptekbe integrálható a diakezelési feladatok automatizálása érdekében.
 
-**5. kérdés: Milyen formátumokat támogat az Aspose.Slides a prezentációk mentéséhez?**
-A5: Több formátumot is támogat, beleértve a PPTX-et, PDF-et és a képformátumokat, például a PNG-t vagy a JPEG-et.
+**Milyen formátumokat támogat az Aspose.Slides a prezentációk mentéséhez?**  
+Több formátumot is támogat, beleértve a PPTX-et, PDF-et és a képformátumokat, például a PNG-t vagy a JPEG-et.
 
 ## Erőforrás
 

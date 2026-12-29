@@ -166,20 +166,20 @@ További felfedezéshez érdemes lehet az Aspose.Slides más funkcióit is integ
 
 ## GYIK szekció
 
-**1. kérdés: Mi a célja az egyéni RootDirectoryClsid beállításának?**
-A1: Meghatározza, hogy melyik alkalmazásnak kell alapértelmezés szerint megnyitnia a PowerPoint fájlt, ami hasznos az automatizált rendszerek és integrációk számára.
+**Mi a célja az egyéni RootDirectoryClsid beállításának?**  
+Meghatározza, hogy melyik alkalmazásnak kell alapértelmezés szerint megnyitnia a PowerPoint fájlt, ami hasznos az automatizált rendszerek és integrációk számára.
 
-**2. kérdés: Hogyan biztosíthatom a kompatibilitást más .NET keretrendszerekkel?**
-A2: Használjon az Aspose.Slides kompatibilis verzióit, és tesztelje őket különböző környezetekben az egységes működés biztosítása érdekében.
+**Hogyan biztosíthatom a kompatibilitást más .NET keretrendszerekkel?**  
+Használjon az Aspose.Slides kompatibilis verzióit, és tesztelje őket különböző környezetekben az egységes működés biztosítása érdekében.
 
-**3. kérdés: Használhatom ezt a funkciót webes alkalmazásokban?**
-A3: Igen, amennyiben a szerverkörnyezet támogatja a szükséges függőségeket és konfigurációkat.
+**Használhatom ezt a funkciót webes alkalmazásokban?**  
+Igen, amennyiben a szerverkörnyezet támogatja a szükséges függőségeket és konfigurációkat.
 
-**4. kérdés: Mi a teendő, ha az alkalmazásom nem ismeri fel a CLSID-t?**
+**Mi a teendő, ha az alkalmazásom nem ismeri fel a CLSID-t?**  
 4. válasz: Ellenőrizze, hogy érvényes GUID-t adott-e meg, és hogy az megfelel-e a rendszerére telepített alkalmazásnak.
 
-**5. kérdés: Hogyan kezeljem a kereskedelmi célú licencelést?**
-A5: Vásároljon előfizetéses licencet az Aspose-tól, biztosítva a kereskedelmi alkalmazásokra vonatkozó szolgáltatási feltételeik betartását.
+**Hogyan kezeljem a kereskedelmi célú licencelést?**  
+Vásároljon előfizetéses licencet az Aspose-tól, biztosítva a kereskedelmi alkalmazásokra vonatkozó szolgáltatási feltételeik betartását.
 
 ## Erőforrás
 

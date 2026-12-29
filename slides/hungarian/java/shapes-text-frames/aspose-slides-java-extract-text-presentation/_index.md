@@ -171,20 +171,20 @@ Következő lépések? Próbáld meg integrálni ezt a funkciót egy nagyobb pro
 
 ## GYIK szekció
 
-**1. kérdés: Ki tudok nyerni szöveget PDF prezentációkból az Aspose.Slides for Java használatával?**
-V1: Nem, az Aspose.Slides kifejezetten PowerPoint formátumokhoz, például PPT-hez és PPTX-hez készült. PDF fájlok esetén érdemes megfontolni az Aspose.PDF for Java használatát.
+**Ki tudok nyerni szöveget PDF prezentációkból az Aspose.Slides for Java használatával?**  
+Nem, az Aspose.Slides kifejezetten PowerPoint formátumokhoz, például PPT-hez és PPTX-hez készült. PDF fájlok esetén érdemes megfontolni az Aspose.PDF for Java használatát.
 
-**2. kérdés: Milyen korlátai vannak az ingyenes próbalicencnek?**
-A2: Az ingyenes próbaverzió lehetővé teszi az összes funkció tesztelését bizonyos kimeneti korlátozásokkal, például vízjelekkel vagy méretkorlátokkal a létrehozott fájlokon.
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+Az ingyenes próbaverzió lehetővé teszi az összes funkció tesztelését bizonyos kimeneti korlátozásokkal, például vízjelekkel vagy méretkorlátokkal a létrehozott fájlokon.
 
-**3. kérdés: Hogyan kezelhetem a titkosított prezentációkat?**
-A3: Az Aspose.Slides visszafejtési metódusait a szöveg kinyerése előtt használhatja, ha a prezentációja jelszóval védett.
+**Hogyan kezelhetem a titkosított prezentációkat?**  
+Az Aspose.Slides visszafejtési metódusait a szöveg kinyerése előtt használhatja, ha a prezentációja jelszóval védett.
 
-**4. kérdés: Ki tudok nyerni képeket a szöveggel együtt az Aspose.Slides for Java használatával?**
-A4: Igen, az Aspose.Slides funkciókat biztosít a diák képeinek a szöveges tartalomtól elkülönített kinyeréséhez.
+**Ki tudok nyerni képeket a szöveggel együtt az Aspose.Slides for Java használatával?**  
+Igen, az Aspose.Slides funkciókat biztosít a diák képeinek a szöveges tartalomtól elkülönített kinyeréséhez.
 
-**5. kérdés: Hogyan befolyásolja a TextExtractionArrangingMode a kimenetet?**
-A5: Ez a mód határozza meg, hogy a kivont szöveg megőrzi-e az elrendezését (`Arranged`) vagy formázatlan módon kerül lekérésre (`Unarranged`), ami befolyásolja az adatok további feldolgozásának módját.
+**Hogyan befolyásolja a TextExtractionArrangingMode a kimenetet?**  
+Ez a mód határozza meg, hogy a kivont szöveg megőrzi-e az elrendezését (`Arranged`) vagy formázatlan módon kerül lekérésre (`Unarranged`), ami befolyásolja az adatok további feldolgozásának módját.
 
 ## Erőforrás
 

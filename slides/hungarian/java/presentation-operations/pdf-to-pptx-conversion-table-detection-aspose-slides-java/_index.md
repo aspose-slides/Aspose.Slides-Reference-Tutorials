@@ -156,19 +156,19 @@ A következő lépések közé tartozik az Aspose.Slides által kínált egyéb 
 
 ## GYIK szekció
 
-**1. kérdés: Átalakíthatok nagy PDF fájlokat?**
+**Átalakíthatok nagy PDF fájlokat?**  
 Igen, de győződjön meg róla, hogy a rendszere elegendő memória-erőforrással rendelkezik a nagyméretű dokumentumkonverziók hatékony kezeléséhez.
 
-**2. kérdés: Mi történik, ha a PDF-ben lévő táblázatszerkezet bonyolult?**
+**Mi történik, ha a PDF-ben lévő táblázatszerkezet bonyolult?**  
 Az Aspose.Slides mindent megtesz az összetett struktúrák felismerése és karbantartása érdekében. A tökéletes pontosság érdekében azonban a konvertálás után manuális beállításokra lehet szükség.
 
-**3. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány diákat hozhatok létre egyetlen PDF-ből?**
+**Van-e korlátozás arra vonatkozóan, hogy hány diákat hozhatok létre egyetlen PDF-ből?**  
 Nincs explicit korlát, de a teljesítmény a rendszer képességeitől és a PDF-tartalom összetettségétől függően változhat.
 
-**4. kérdés: Hogyan háríthatom el a hibát, ha a táblázataim nem konvertálódnak megfelelően?**
+**Hogyan háríthatom el a hibát, ha a táblázataim nem konvertálódnak megfelelően?**  
 Ellenőrizd a forrás PDF-ben a jól definiált szegélyeket és az egységes formázást. Ezenkívül az Aspose dokumentációjában vagy fórumain is tájékozódhatsz a konkrét problémákról.
 
-**K5: Integrálható ez a funkció egy webes alkalmazásba?**
+**Integrálható ez a funkció egy webes alkalmazásba?**  
 Abszolút! Az Aspose.Slides Java-ban a szerveroldalon használható a felhasználók által feltöltött fájlok feldolgozására, lehetővé téve a dinamikus dokumentumkonverziókat a webes alkalmazásokon belül.
 
 ## Erőforrás

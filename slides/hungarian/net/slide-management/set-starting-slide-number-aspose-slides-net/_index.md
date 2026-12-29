@@ -142,24 +142,19 @@ Készen állsz kipróbálni? Kísérletezz különböző diabeállításokkal, �
 
 ## GYIK szekció
 
-**1. kérdés: Maximum hány diákat tudok egyetlen fájlban módosítani az Aspose.Slides használatával?**
-
+**Maximum hány diákat tudok egyetlen fájlban módosítani az Aspose.Slides használatával?**  
 Az Aspose.Slides támogatja a nagyon nagyméretű prezentációkat, de gyakorlati okokból győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik a nagy fájlok kezeléséhez.
 
-**2. kérdés: Automatizálhatom a diák beállítását több prezentációs fájlban?**
-
+**Automatizálhatom a diák beállítását több prezentációs fájlban?**  
 Igen, írhatsz szkripteket vagy alkalmazásokat, amelyek olyan beállításokat alkalmaznak, mint például a diák számozásának kezdőértéke több fájlban az Aspose.Slides API-k használatával.
 
-**3. kérdés: Vissza lehet-e állítani a kezdő diaszámot az eredeti állapotába a módosítás után?**
-
+**Vissza lehet-e állítani a kezdő diaszámot az eredeti állapotába a módosítás után?**  
 Igen, ha a módosítások elvégzése előtt biztonsági másolatot készít az eredeti első diaszámról, akkor szükség szerint visszaállíthatja azt.
 
-**4. kérdés: Hogyan oldhatom meg az Aspose.Slides licencalkalmazás gyakori hibáit?**
-
+**Hogyan oldhatom meg az Aspose.Slides licencalkalmazás gyakori hibáit?**  
 Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és inicializálva a projektben. Lásd: [a támogatási fórum](https://forum.aspose.com/c/slides/11) konkrét kérdésekre.
 
-**5. kérdés: Vannak-e korlátozások a diaszámok beállítására vonatkozóan, csak bizonyos prezentációs formátumokon belül?**
-
+**Vannak-e korlátozások a diaszámok beállítására vonatkozóan, csak bizonyos prezentációs formátumokon belül?**  
 Az Aspose.Slides számos formátumot támogat, de mindig teszteld a célformátummal a kompatibilitás biztosítása érdekében.
 
 ## Erőforrás

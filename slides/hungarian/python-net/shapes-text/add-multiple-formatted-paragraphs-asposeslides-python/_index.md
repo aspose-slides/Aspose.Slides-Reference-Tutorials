@@ -154,20 +154,21 @@ Az Aspose.Slides használatakor az optimális teljesítmény érdekében:
 Mostanra már magabiztosan tudsz több bekezdést hozzáadni és formázni egy PowerPoint dián az Aspose.Slides for Python segítségével. Ez a funkció lehetővé teszi a diák programozott, nagymértékben testreszabását. További felfedezéshez kísérletezz különböző szövegeffektusokkal, vagy integráld ezt a funkciót a projektjeidbe.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides-t licenc nélkül?**
-V1: Igen, de korlátozásokkal. A próbaverzió idejére ideiglenes licenc vásárolható a teljes funkcionalitás eléréséhez.
 
-**2. kérdés: Hogyan módosíthatom a betűtípust egy részben?**
-A2: Állítsa be a `font_name` a tulajdona `portion_format.font_data` objektumot a kívánt betűtípusra.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. A próbaverzió idejére ideiglenes licenc vásárolható a teljes funkcionalitás eléréséhez.
 
-**3. kérdés: Mi a különbség a SolidFill és a GradientFill között?**
-A3: `SolidFill` egyetlen színt használ, miközben `GradientFill` színátmenetes hatást tesz lehetővé két vagy több szín használatával.
+**Hogyan módosíthatom a betűtípust egy részben?**  
+Állítsa be a `font_name` a tulajdona `portion_format.font_data` objektumot a kívánt betűtípusra.
 
-**4. kérdés: Lehetséges-e automatizálni a PowerPoint diák létrehozását az Aspose.Slides segítségével?**
-A4: Teljesen egyetértek. Az Aspose.Slides a diák generálásának és formázásának automatizálására szolgál.
+**Mi a különbség a SolidFill és a GradientFill között?**  
+`SolidFill` egyetlen színt használ, miközben `GradientFill` színátmenetes hatást tesz lehetővé két vagy több szín használatával.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A5: Az erőforrás-gazdálkodási technikák, például a már nem szükséges objektumok selejtezésének alkalmazása a teljesítmény optimalizálása érdekében.
+**Lehetséges-e automatizálni a PowerPoint diák létrehozását az Aspose.Slides segítségével?**  
+Teljesen egyetértek. Az Aspose.Slides a diák generálásának és formázásának automatizálására szolgál.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Az erőforrás-gazdálkodási technikák, például a már nem szükséges objektumok selejtezésének alkalmazása a teljesítmény optimalizálása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/python/)

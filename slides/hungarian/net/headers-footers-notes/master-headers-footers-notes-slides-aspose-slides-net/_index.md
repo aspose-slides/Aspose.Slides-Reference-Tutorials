@@ -119,8 +119,9 @@ Az Aspose.Slides for .NET segítségével elsajátított fejléc- és láblécbe
 Fedezze fel az Aspose.Slides által kínált további funkciókat, például a diaátmeneteket vagy az animációs effekteket, hogy még gazdagabb prezentációkat készíthessen.
 
 ## GYIK szekció
-**1. kérdés:** Hogyan szabhatom testre a szöveget a prezentációm különböző részeihez?
-- **A1:** Használd a `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`és hasonló módszerek, amelyek minden szakaszhoz külön paramétereket rendelnek.
+
+**Hogyan szabhatom testre a szöveget a prezentációm különböző részeihez?**  
+Használd a `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`és hasonló módszerek, amelyek minden szakaszhoz külön paramétereket rendelnek.
 
 **2. kérdés:** Használhatom az Aspose.Slides-t licenc nélkül?
 - **A2:** Igen, de korlátokkal. Érdemes lehet ingyenes próbaverziót vagy ideiglenes licencet választani.

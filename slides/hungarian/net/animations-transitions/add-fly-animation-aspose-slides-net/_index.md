@@ -102,19 +102,19 @@ következő lépések közé tartozik a különböző animációs effektusokkal 
 Készen állsz mélyebbre merülni? Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan alakítja át a prezentációidat!
 ## GYIK szekció
 
-**1. kérdés: Alkalmazhatok több animációt egyetlen bekezdésre?**  
+**Alkalmazhatok több animációt egyetlen bekezdésre?**  
 Igen, különböző effekteket adhatsz hozzá egymás után a `AddEffect` módszer a dinamikusabb eredmények eléréséhez.
 
-**2. kérdés: Hogyan kezeljem a kivételeket a prezentációk betöltésekor?**  
+**Hogyan kezeljem a kivételeket a prezentációk betöltésekor?**  
 Győződjön meg arról, hogy a fájl elérési útja helyes, és kezelje `IOExceptions` elegánsan naplózással vagy hibaüzenetek megjelenítésével.
 
-**3. kérdés: Lehetséges animációkat licenc nélkül alkalmazni?**  
+**Lehetséges animációkat licenc nélkül alkalmazni?**  
 Az Aspose.Slides programot korlátozásokkal próbaverzióban használhatod. A fejlesztés alatti teljes hozzáféréshez ideiglenes licencet kell beszerezned.
 
-**4. kérdés: Melyek az animációk hatékony használatának legjobb gyakorlatai?**  
+**Melyek az animációk hatékony használatának legjobb gyakorlatai?**  
 Használj animációkat mértékkel és célirányosan, ügyelve arra, hogy azok inkább kiegészítsék a tartalmat, mintsem elvonják róla a figyelmet.
 
-**5. kérdés: Hogyan frissíthetem a prezentációkat az Aspose.Slides újabb verzióira?**  
+**Hogyan frissíthetem a prezentációkat az Aspose.Slides újabb verzióira?**  
 Rendszeresen ellenőrizze a [Aspose weboldal](https://releases.aspose.com/slides/net/) frissítésekhez, és kövesse a projektben a NuGet csomagok szabványos frissítési eljárásait.
 
 ## Erőforrás

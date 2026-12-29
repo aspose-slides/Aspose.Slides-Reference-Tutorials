@@ -156,20 +156,20 @@ Fedezze fel az Aspose.Slides teljes képességeit mélyebben belemerülve [dokum
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a nagy videofájlokat beágyazáskor?**
-A1: Használjon hatékony fájlkezelési technikákat, például streamelést a memóriahasználat hatékony kezeléséhez.
+**Hogyan kezeljem a nagy videofájlokat beágyazáskor?**  
+Használjon hatékony fájlkezelési technikákat, például streamelést a memóriahasználat hatékony kezeléséhez.
 
-**2. kérdés: Beágyazhatok több videót egyetlen diába?**
-A2: Igen, annyi videoképkockát adhat hozzá, amennyire szüksége van, a művelet ismétlésével. `AddVideoFrame()` módszer minden videóhoz.
+**Beágyazhatok több videót egyetlen diába?**  
+Igen, annyi videoképkockát adhat hozzá, amennyire szüksége van, a művelet ismétlésével. `AddVideoFrame()` módszer minden videóhoz.
 
-**3. kérdés: Milyen formátumok támogatottak a videók beágyazásához?**
-A3: Az Aspose.Slides számos elterjedt videoformátumot támogat, például az MP4-et és a WMV-t. A konkrét támogatási részletekért tekintse meg a legújabb dokumentációt.
+**Milyen formátumok támogatottak a videók beágyazásához?**  
+Az Aspose.Slides számos elterjedt videoformátumot támogat, például az MP4-et és a WMV-t. A konkrét támogatási részletekért tekintse meg a legújabb dokumentációt.
 
-**4. kérdés: Hogyan oldhatom meg a beágyazott videók lejátszási problémáit?**
+**Hogyan oldhatom meg a beágyazott videók lejátszási problémáit?**  
 4. válasz: Győződjön meg arról, hogy a videokodek kompatibilis a PowerPoint lejátszási képességeivel. Lehetőség szerint tesztelje különböző rendszereken.
 
-**5. kérdés: Hol találom az Aspose.Slides további fejlett funkcióit?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és példákért.
+**Hol találom az Aspose.Slides további fejlett funkcióit?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).

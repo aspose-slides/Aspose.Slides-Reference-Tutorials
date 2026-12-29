@@ -169,19 +169,19 @@ Ahogy egyre többet felfedezel az Aspose.Slides-ból, érdemes lehet kipróbáln
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides for .NET programot?**
+**Hogyan telepíthetem az Aspose.Slides for .NET programot?**  
 1. válasz: Telepítse a .NET CLI-n, a Package Manageren vagy a NuGet Package Manager felhasználói felületén keresztül az „Aspose.Slides” keresésével.
 
-**2. kérdés: Elforgathatom a szöveget 270 foktól eltérő szögben?**
-A2: Igen, használj mást `TextVerticalType` értékek a forgatási szög beállításához.
+**Elforgathatom a szöveget 270 foktól eltérő szögben?**  
+Igen, használj mást `TextVerticalType` értékek a forgatási szög beállításához.
 
-**3. kérdés: Mi van, ha a prezentációm nem mentődik el megfelelően?**
-A3: Győződjön meg arról, hogy az adatkönyvtár helyes, és ellenőrizze a fájlengedélyeket.
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy az adatkönyvtár helyes, és ellenőrizze a fájlengedélyeket.
 
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-A4: Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán lehet jelentkezni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán lehet jelentkezni.
 
-**5. kérdés: Hol találom az Aspose.Slides további fejlett funkcióit?**
+**Hol találom az Aspose.Slides további fejlett funkcióit?**  
 5. válasz: Tekintse meg az átfogó dokumentációt és a közösségi fórumokat a részletes útmutatókért és támogatásért.
 
 ## Erőforrás

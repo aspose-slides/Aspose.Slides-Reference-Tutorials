@@ -153,19 +153,19 @@ Következő lépésként érdemes lehet az Aspose.Slides egyéb funkcióit is fe
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-A1: Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat a kéréséhez.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat a kéréséhez.
 
-**2. kérdés: Hatékonyan tudja-e kezelni az Aspose.Slides a nagyméretű prezentációkat?**
-V2: Igen, megfelelő erőforrás-gazdálkodással, például a nem szükséges objektumok selejtezésével, még a méretes fájlokat is hatékonyan képes kezelni.
+**Hatékonyan tudja-e kezelni az Aspose.Slides a nagyméretű prezentációkat?**  
+Igen, megfelelő erőforrás-gazdálkodással, például a nem szükséges objektumok selejtezésével, még a méretes fájlokat is hatékonyan képes kezelni.
 
-**3. kérdés: Mi van, ha egy helyettesített betűtípus stílusban nem egyezik elég pontosan?**
+**Mi van, ha egy helyettesített betűtípus stílusban nem egyezik elég pontosan?**  
 3. válasz: Megadhatja a kívánt helyettesítéseket, vagy biztosíthatja, hogy az eredeti betűtípusok telepítve legyenek az összes célrendszeren.
 
-**4. kérdés: Hogyan integrálhatom az Aspose.Slides-t más Java keretrendszerekkel?**
-A4: Az Aspose.Slides számos keretrendszerrel kompatibilis; csak függőségként kell hozzáadni a projekt beállításaihoz.
+**Hogyan integrálhatom az Aspose.Slides-t más Java keretrendszerekkel?**  
+Az Aspose.Slides számos keretrendszerrel kompatibilis; csak függőségként kell hozzáadni a projekt beállításaihoz.
 
-**K5: Vannak-e korlátozások az ingyenes próbaverzió használatára vonatkozóan?**
+**Vannak-e korlátozások az ingyenes próbaverzió használatára vonatkozóan?**  
 5. válasz: Az ingyenes próbaverzió bizonyos funkcionalitási korlátozásokat tartalmazhat, például vízjelezést vagy fájlméret-korlátozásokat. A teljes funkcionalitás eléréséhez érdemes licencet vásárolni.
 
 ## Erőforrás

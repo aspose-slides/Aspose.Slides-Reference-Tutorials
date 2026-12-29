@@ -165,20 +165,20 @@ Készen állsz arra, hogy új tudásodat a gyakorlatba is átültesd? Próbáld 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides-t Java-ban licenc nélkül?**
-V1: Igen, kipróbálhatja az ingyenes próbaverziót. Előfordulhat azonban, hogy egyes funkciók korlátozottak lesznek.
+**Használhatom az Aspose.Slides-t Java-ban licenc nélkül?**  
+Igen, kipróbálhatja az ingyenes próbaverziót. Előfordulhat azonban, hogy egyes funkciók korlátozottak lesznek.
 
-**2. kérdés: Hogyan kezelhetek egyszerre több szövegcserét?**
-A2: Több hívás használata `replaceText` vagy módosítsa a reguláris kifejezésmintákat a különböző esetek lefedéséhez.
+**Hogyan kezelhetek egyszerre több szövegcserét?**  
+Több hívás használata `replaceText` vagy módosítsa a reguláris kifejezésmintákat a különböző esetek lefedéséhez.
 
-**3. kérdés: Lehetséges-e nyomon követni a szövegcsere során végrehajtott összes módosítást?**
-V3: Igen, a megvalósításával `FindResultCallback`, részletes feljegyzést készíthet minden egyes változásról.
+**Lehetséges-e nyomon követni a szövegcsere során végrehajtott összes módosítást?**  
+Igen, a megvalósításával `FindResultCallback`, részletes feljegyzést készíthet minden egyes változásról.
 
-**4. kérdés: Lecserélhetem a szöveget a PDF fájlokban az Aspose.Slides segítségével?**
-V4: Nem, az Aspose.Slides kifejezetten PowerPoint fájlokhoz készült. PDF-szerkesztéshez érdemes megfontolni az Aspose.PDF Java-alapú verzióját.
+**Lecserélhetem a szöveget a PDF fájlokban az Aspose.Slides segítségével?**  
+Nem, az Aspose.Slides kifejezetten PowerPoint fájlokhoz készült. PDF-szerkesztéshez érdemes megfontolni az Aspose.PDF Java-alapú verzióját.
 
-**5. kérdés: Mit tegyek, ha a prezentációm a módosítások után nem mentődik el megfelelően?**
-A5: Győződjön meg róla, hogy megszabadul a `Presentation` objektum megfelelően van-e beállítva, és hogy a fájlelérési utak helyesek-e.
+**Mit tegyek, ha a prezentációm a módosítások után nem mentődik el megfelelően?**  
+Győződjön meg róla, hogy megszabadul a `Presentation` objektum megfelelően van-e beállítva, és hogy a fájlelérési utak helyesek-e.
 
 ## Erőforrás
 

@@ -122,20 +122,21 @@ Amikor az Aspose.Slides-szal dolgozol Pythonban:
 Most már megtanultad, hogyan adhatsz hozzá hiperhivatkozásokat a PowerPoint diákon belüli szövegekhez az Aspose.Slides Pythonhoz segítségével. Ez a hatékony funkció jelentősen növelheti a prezentációid interaktivitását és lebilincselőségét. Az Aspose.Slides további felfedezéséhez érdemes lehet integrálni más rendszerekkel, vagy kísérletezni további funkciókkal, például animációkkal és multimédiával.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A1: A pip használatával telepítse a könyvtárat a következővel: `pip install aspose.slides`.
 
-**2. kérdés: Hozzáadhatok hiperhivatkozásokat képekhez PowerPointban az Aspose.Slides segítségével?**
-A2: Igen, csatolhat hivatkozásokat képeket tartalmazó alakzatokhoz.
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+A: A pip használatával telepítse a könyvtárat a következővel: `pip install aspose.slides`.
 
-**3. kérdés: Mi az az Aspose.Slides ideiglenes licence?**
-A3: Az ideiglenes licenc korlátozott ideig teljes hozzáférést biztosít a funkciókhoz, értékelési korlátozások nélkül.
+**Hozzáadhatok hiperhivatkozásokat képekhez PowerPointban az Aspose.Slides segítségével?**  
+A: Igen, csatolhat hivatkozásokat képeket tartalmazó alakzatokhoz.
 
-**4. kérdés: Hogyan módosíthatom a PowerPoint dián lévő szöveg betűméretét Python használatával?**
-A4: Használat `portion_format.font_height` a betűméret beállításához.
+**Mi az az Aspose.Slides ideiglenes licence?**  
+A: Az ideiglenes licenc korlátozott ideig teljes hozzáférést biztosít a funkciókhoz, értékelési korlátozások nélkül.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Slides-hez?**
-A5: Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és oktatóanyagokért.
+**Hogyan módosíthatom a PowerPoint dián lévő szöveg betűméretét Python használatával?**  
+A: Használat `portion_format.font_height` a betűméret beállításához.
+
+**Hol találok további forrásokat az Aspose.Slides-hez?**  
+A: Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és oktatóanyagokért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

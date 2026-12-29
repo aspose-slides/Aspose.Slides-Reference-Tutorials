@@ -112,20 +112,21 @@ A diák pozíciójának módosítása az Aspose.Slides segítségével .NET-ben 
 - Integrálja ezeket a képességeket nagyobb projektekbe a termelékenység és a hatékonyság növelése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Módosíthatok egyszerre több dia pozícióját?**
-A1: Bár ez a példa egy diát módosít, végigmehet a diákon, és módosíthatja azok `SlideNumber` tulajdonságok egymás után tömeges módosításokhoz.
 
-**2. kérdés: Mi van, ha a célpozíciót már egy másik dia foglalja el?**
-A2: Az Aspose.Slides automatikusan beállítja a következő diákat az új sorrendnek megfelelően.
+**Módosíthatok egyszerre több dia pozícióját?**  
+A: Bár ez a példa egy diát módosít, végigmehet a diákon, és módosíthatja azok `SlideNumber` tulajdonságok egymás után tömeges módosításokhoz.
 
-**3. kérdés: Van-e korlátja annak, hogy hány diát használhatok a prezentációmban?**
-A3: A gyakorlati korlát a rendszer erőforrásaitól és a teljesítménybeli megfontolásoktól függ.
+**Mi van, ha a célpozíciót már egy másik dia foglalja el?**  
+A: Az Aspose.Slides automatikusan beállítja a következő diákat az új sorrendnek megfelelően.
 
-**4. kérdés: Hogyan kezeljem a kivételeket a prezentációk betöltésekor?**
-A4: Használjon try-catch blokkokat a fájlműveletek során fellépő lehetséges hibák kezelésére.
+**Van-e korlátja annak, hogy hány diát használhatok a prezentációmban?**  
+A: A gyakorlati korlát a rendszer erőforrásaitól és a teljesítménybeli megfontolásoktól függ.
 
-**5. kérdés: Milyen egyéb funkciókat kínál az Aspose.Slides .NET alkalmazásokhoz?**
-A5: A diák manipulálásán túl animációkat is hozzáadhat, multimédiás tartalmakat integrálhat, és konvertálhat a különböző prezentációs formátumok között.
+**Hogyan kezeljem a kivételeket a prezentációk betöltésekor?**  
+A: Használjon try-catch blokkokat a fájlműveletek során fellépő lehetséges hibák kezelésére.
+
+**Milyen egyéb funkciókat kínál az Aspose.Slides .NET alkalmazásokhoz?**  
+A: A diák manipulálásán túl animációkat is hozzáadhat, multimédiás tartalmakat integrálhat, és konvertálhat a különböző prezentációs formátumok között.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

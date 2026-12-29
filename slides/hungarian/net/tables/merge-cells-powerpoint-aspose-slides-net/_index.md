@@ -155,20 +155,20 @@ Megtanultad, hogyan egyesíthetsz cellákat egy PowerPoint táblázatban az Aspo
 
 ## GYIK szekció
 
-**1. kérdés: Mi a legjobb módja a nagyméretű táblázatok kezelésének PowerPointban az Aspose.Slides használatával?**
-A1: A nagy táblázatokat bontsa kisebb részekre, és a cellákat csak ott egyesítse, ahol az áttekinthetőség érdekében feltétlenül szükséges.
+**Mi a legjobb módja a nagyméretű táblázatok kezelésének PowerPointban az Aspose.Slides használatával?**  
+A: A nagy táblázatokat bontsa kisebb részekre, és a cellákat csak ott egyesítse, ahol az áttekinthetőség érdekében feltétlenül szükséges.
 
-**2. kérdés: Használhatom az Aspose.Slides .NET-et más programozási nyelvekkel is a C#-on kívül?**
-A2: Igen, a könyvtár használható interop szolgáltatásokon keresztül olyan nyelvekről, mint a VB.NET vagy a Java, IKVM használatával.
+**Használhatom az Aspose.Slides .NET-et más programozási nyelvekkel is a C#-on kívül?**  
+A: Igen, a könyvtár használható interop szolgáltatásokon keresztül olyan nyelvekről, mint a VB.NET vagy a Java, IKVM használatával.
 
-**3. kérdés: Hogyan kezeljem a kivételeket cellák egyesítésekor egy PowerPoint-táblázatban?**
-A3: Implementáljon try-catch blokkokat a cellaegyesítési műveletek során felmerülő hibák szabályos kezeléséhez.
+**Hogyan kezeljem a kivételeket cellák egyesítésekor egy PowerPoint-táblázatban?**  
+A: Implementáljon try-catch blokkokat a cellaegyesítési műveletek során felmerülő hibák szabályos kezeléséhez.
 
-**4. kérdés: Vannak-e korlátozások az egyesíthető cellák számára vonatkozóan?**
-A4: Nincsenek inherens korlátok, de az áttekinthetőség és a karbantarthatóság érdekében érdemes logikai csoportosításokat alkalmazni.
+**Vannak-e korlátozások az egyesíthető cellák számára vonatkozóan?**  
+A: Nincsenek inherens korlátok, de az áttekinthetőség és a karbantarthatóság érdekében érdemes logikai csoportosításokat alkalmazni.
 
-**5. kérdés: Hogyan szabhatom testre az egyesített cellák megjelenését PowerPointban az Aspose.Slides használatával?**
-A5: Használat `CellFormat` tulajdonságok a kitöltési színek, szegélyek és szövegigazítás beállításához a személyre szabott tervekhez.
+**Hogyan szabhatom testre az egyesített cellák megjelenését PowerPointban az Aspose.Slides használatával?**  
+A: Használat `CellFormat` tulajdonságok a kitöltési színek, szegélyek és szövegigazítás beállításához a személyre szabott tervekhez.
 
 ## Erőforrás
 

@@ -167,20 +167,20 @@ Készen állsz, hogy továbbfejleszd a képességeidet? Próbáld ki ezeket a te
 
 ## GYIK szekció
 
-**1. kérdés: Mely Java verziók kompatibilisek az Aspose.Slides for Java 25.4 programmal?**
-V1: JDK 1.6 vagy újabb verzió szükséges.
+**Mely Java verziók kompatibilisek az Aspose.Slides for Java 25.4 programmal?**  
+JDK 1.6 vagy újabb verzió szükséges.
 
-**2. kérdés: Hogyan távolíthatom el az értékelési vízjelet a prezentációimból?**
-A2: Alkalmazzon érvényes licencfájlt az Aspose licencelési metódusaival.
+**Hogyan távolíthatom el az értékelési vízjelet a prezentációimból?**  
+Alkalmazzon érvényes licencfájlt az Aspose licencelési metódusaival.
 
-**3. kérdés: Használhatom az Aspose.Slides programot PowerPoint fájlok PDF-be konvertálásához?**
-A3: Igen, az Aspose.Slides támogatja a prezentációk exportálását különféle formátumokba, beleértve a PDF-et is.
+**Használhatom az Aspose.Slides programot PowerPoint fájlok PDF-be konvertálásához?**  
+Igen, az Aspose.Slides támogatja a prezentációk exportálását különféle formátumokba, beleértve a PDF-et is.
 
-**4. kérdés: Lehetséges képeket vagy videókat hozzáadni a diákhoz az Aspose.Slides segítségével?**
-A4: Természetesen programozottan beilleszthet multimédiás elemeket a diákba.
+**Lehetséges képeket vagy videókat hozzáadni a diákhoz az Aspose.Slides segítségével?**  
+Természetesen programozottan beilleszthet multimédiás elemeket a diákba.
 
-**5. kérdés: Mi van, ha a prezentációmban összetett formázási problémák merülnek fel a mentés után?**
-V5: Győződjön meg arról, hogy minden erőforrás megfelelően megszabadult, és ellenőrizze a kompatibilitási beállításokat a mentési metódusban.
+**Mi van, ha a prezentációmban összetett formázási problémák merülnek fel a mentés után?**  
+Győződjön meg arról, hogy minden erőforrás megfelelően megszabadult, és ellenőrizze a kompatibilitási beállításokat a mentési metódusban.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)

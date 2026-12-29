@@ -125,20 +125,20 @@ Készen áll a fájljai konvertálására? Implementálja ezt a megoldást .NET 
 
 ## GYIK szekció
 
-**1. kérdés: Mi a különbség a PPT és a PPTX formátumok között?**
-V1: A PPT a régebbi bináris formátum, míg a PPTX XML-t használ, ami jobb kompatibilitást és funkciótámogatást kínál.
+**Mi a különbség a PPT és a PPTX formátumok között?**  
+A PPT a régebbi bináris formátum, míg a PPTX XML-t használ, ami jobb kompatibilitást és funkciótámogatást kínál.
 
-**2. kérdés: Konvertálhatok egyszerre több fájlt az Aspose.Slides segítségével?**
+**Konvertálhatok egyszerre több fájlt az Aspose.Slides segítségével?**  
 2. válasz: Igen, a .ppt fájlok könyvtárán keresztül is elvégezheti a konverziók kötegelt feldolgozását hasonló kódminták használatával.
 
-**3. kérdés: Vannak-e költségek az Aspose.Slides .NET-hez való használatának?**
-A3: Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
+**Vannak-e költségek az Aspose.Slides .NET-hez való használatának?**  
+Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
 
-**4. kérdés: Mit tegyek, ha a konverzió sikertelen?**
+**Mit tegyek, ha a konverzió sikertelen?**  
 4. válasz: Győződjön meg arról, hogy minden elérési út helyes, és ellenőrizze a fájlengedélyeket. Tekintse át a konkrét problémákra vonatkozó hibaüzeneteket.
 
-**5. kérdés: Az Aspose.Slides használható-e más programozási nyelveken is a C#-on kívül?**
-V5: Igen, az Aspose.Slides több platformon is elérhető, beleértve a Java-t, a Python-t és egyebeket.
+**Az Aspose.Slides használható-e más programozási nyelveken is a C#-on kívül?**  
+Igen, az Aspose.Slides több platformon is elérhető, beleértve a Java-t, a Python-t és egyebeket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

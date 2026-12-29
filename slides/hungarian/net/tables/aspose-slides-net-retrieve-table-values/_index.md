@@ -157,20 +157,20 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides-t a .NET projektembe?**
+**Hogyan telepíthetem az Aspose.Slides-t a .NET projektembe?**  
 1. válasz: Telepítse a .NET CLI, a Package Manager vagy a NuGet Package Manager felhasználói felületének használatával a következő paranccsal: `dotnet add package Aspose.Slides.NET`.
 
-**2. kérdés: Módosíthatom a tábla tulajdonságait a lekérése után?**
-A2: Igen, miután elérte egy táblázat formázási beállításait, programozottan módosíthatja azokat szükség szerint.
+**Módosíthatom a tábla tulajdonságait a lekérése után?**  
+Igen, miután elérte egy táblázat formázási beállításait, programozottan módosíthatja azokat szükség szerint.
 
-**3. kérdés: Mi a célja a helyőrzők használatának a könyvtárakban?**
-A3: A helyőrzők javítják a kód karbantarthatóságát azáltal, hogy könnyen konfigurálhatóvá és újrafelhasználhatóvá teszik a könyvtár elérési utakat különböző környezetekben.
+**Mi a célja a helyőrzők használatának a könyvtárakban?**  
+A helyőrzők javítják a kód karbantarthatóságát azáltal, hogy könnyen konfigurálhatóvá és újrafelhasználhatóvá teszik a könyvtár elérési utakat különböző környezetekben.
 
-**4. kérdés: Vannak licencdíjak az Aspose.Slides használatához?**
+**Vannak licencdíjak az Aspose.Slides használatához?**  
 4. válasz: Bár elérhető egy ingyenes próbaverzió, a további használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges a prémium funkciókhoz való kiterjesztett hozzáférés érdekében.
 
-**5. kérdés: Milyen teljesítménybeli szempontokat kell figyelembe vennem az Aspose.Slides használatakor?**
-V5: A hatékony memóriakezelés és erőforrás-felhasználás kulcsfontosságú. A szivárgások elkerülése érdekében mindig megfelelően zárja be vagy semmisítse meg a prezentációs objektumokat.
+**Milyen teljesítménybeli szempontokat kell figyelembe vennem az Aspose.Slides használatakor?**  
+A hatékony memóriakezelés és erőforrás-felhasználás kulcsfontosságú. A szivárgások elkerülése érdekében mindig megfelelően zárja be vagy semmisítse meg a prezentációs objektumokat.
 
 ## Erőforrás
 

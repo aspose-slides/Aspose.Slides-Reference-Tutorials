@@ -160,20 +160,21 @@ betűtípus-mappák Aspose.Slides segítségével történő kezelése Java-ban 
 Az Aspose.Slides Java-beli verziójának további felfedezéséhez érdemes lehet kipróbálni más funkciókat is, például a diakezelést és a prezentációk különböző formátumokba exportálását. Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides-t kereskedelmi licenc nélkül?**
-V1: Igen, elkezdheti az ingyenes próbaverzióval, amely korlátozott funkciókat kínál.
 
-**2. kérdés: Hogyan biztosíthatom, hogy az egyéni betűtípusaim minden rendszeren elérhetők legyenek?**
-A2: Adja meg az egyéni betűtípus-könyvtárak elérési útját a `loadExternalFonts` és gondoskodjon arról, hogy azok minden olyan környezetben elérhetők legyenek, ahol az alkalmazás fut.
+**Használhatom az Aspose.Slides-t kereskedelmi licenc nélkül?**  
+Igen, elkezdheti az ingyenes próbaverzióval, amely korlátozott funkciókat kínál.
 
-**3. kérdés: Mi van, ha a könyvtár elérési útja helytelen az egyéni betűtípusok beállításakor?**
-A3: A rendszer nem fogja felismerni, ezért a végrehajtás előtt ellenőrizze az elérési utakat és az engedélyeket.
+**Hogyan biztosíthatom, hogy az egyéni betűtípusaim minden rendszeren elérhetők legyenek?**  
+Adja meg az egyéni betűtípus-könyvtárak elérési útját a `loadExternalFonts` és gondoskodjon arról, hogy azok minden olyan környezetben elérhetők legyenek, ahol az alkalmazás fut.
 
-**4. kérdés: Dinamikusan módosíthatom a betűtípus-könyvtárakat futásidőben?**
-A4: Igen, hívhat `loadExternalFonts` többször is, különböző könyvtárakkal, szükség szerint futásidőben.
+**Mi van, ha a könyvtár elérési útja helytelen az egyéni betűtípusok beállításakor?**  
+A rendszer nem fogja felismerni, ezért a végrehajtás előtt ellenőrizze az elérési utakat és az engedélyeket.
 
-**5. kérdés: Hogyan kezeli az Aspose.Slides a betűtípus-licencelési problémákat?**
-V5: Nem kezeli a betűtípusok licencszerződéseit; a megfelelőséget a használat és a betűtípus licencfeltételei alapján biztosítja.
+**Dinamikusan módosíthatom a betűtípus-könyvtárakat futásidőben?**  
+Igen, hívhat `loadExternalFonts` többször is, különböző könyvtárakkal, szükség szerint futásidőben.
+
+**Hogyan kezeli az Aspose.Slides a betűtípus-licencelési problémákat?**  
+Nem kezeli a betűtípusok licencszerződéseit; a megfelelőséget a használat és a betűtípus licencfeltételei alapján biztosítja.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

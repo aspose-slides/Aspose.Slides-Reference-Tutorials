@@ -149,20 +149,20 @@ Következő lépésként érdemes lehet az Aspose.Slides fejlettebb funkcióit i
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a prezentációkat VBA-projektek nélkül?**
-A1: Ellenőrizze, hogy `pres.getVbaProject()` null értéket ad vissza a modulok kinyerésének megkísérlése előtt.
+**Hogyan kezelhetem a prezentációkat VBA-projektek nélkül?**  
+Ellenőrizze, hogy `pres.getVbaProject()` null értéket ad vissza a modulok kinyerésének megkísérlése előtt.
 
-**2. kérdés: Módosíthatom a kinyert VBA kódot az Aspose.Slides segítségével?**
-A2: Igen, a kibontás után a forráskód karakterláncként manipulálható, és újra beilleszthető a prezentációba.
+**Módosíthatom a kinyert VBA kódot az Aspose.Slides segítségével?**  
+Igen, a kibontás után a forráskód karakterláncként manipulálható, és újra beilleszthető a prezentációba.
 
-**3. kérdés: Mit tegyek, ha a prezentációm nem töltődik be megfelelően?**
+**Mit tegyek, ha a prezentációm nem töltődik be megfelelően?**  
 3. válasz: Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a PowerPoint-fájl nem sérült. Ellenőrizze a környezet beállításait.
 
-**4. kérdés: Hogyan ártalmatlanítsam helyesen az erőforrásokat?**
-A4: Mindig használjon egy `finally` blokk híváshoz `pres.dispose()` miután a Presentation objektumon végzett műveletek befejeződtek.
+**Hogyan ártalmatlanítsam helyesen az erőforrásokat?**  
+Mindig használjon egy `finally` blokk híváshoz `pres.dispose()` miután a Presentation objektumon végzett műveletek befejeződtek.
 
-**5. kérdés: Az Aspose.Slides képes kezelni a PowerPoint régebbi verzióiból származó prezentációkat?**
-V5: Igen, az Aspose.Slides számos formátumot támogat, és zökkenőmentesen működik régebbi PowerPoint fájlokkal.
+**Az Aspose.Slides képes kezelni a PowerPoint régebbi verzióiból származó prezentációkat?**  
+Igen, az Aspose.Slides számos formátumot támogat, és zökkenőmentesen működik régebbi PowerPoint fájlokkal.
 
 ## Erőforrás
 

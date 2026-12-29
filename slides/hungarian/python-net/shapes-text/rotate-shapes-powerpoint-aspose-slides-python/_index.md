@@ -136,20 +136,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő preze
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Pythonhoz készült verziójának elsődleges funkciója?**
-A1: Lehetővé teszi a felhasználók számára PowerPoint-bemutatók programozott létrehozását, módosítását és kezelését.
+**Mi az Aspose.Slides Pythonhoz készült verziójának elsődleges funkciója?**  
+Lehetővé teszi a felhasználók számára PowerPoint-bemutatók programozott létrehozását, módosítását és kezelését.
 
-**2. kérdés: Hogyan forgathatok el téglalapoktól eltérő alakzatokat?**
-A2: Használat `shape.rotation` bármilyen alakzat hozzáadásával `add_auto_shape`.
+**Hogyan forgathatok el téglalapoktól eltérő alakzatokat?**  
+Használat `shape.rotation` bármilyen alakzat hozzáadásával `add_auto_shape`.
 
-**3. kérdés: Integrálhatom az Aspose.Slides-t webes alkalmazásokkal?**
-A3: Igen, szerveroldali alkalmazásokban használható prezentációk dinamikus létrehozására.
+**Integrálhatom az Aspose.Slides-t webes alkalmazásokkal?**  
+Igen, szerveroldali alkalmazásokban használható prezentációk dinamikus létrehozására.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel prezentációk mentésekor?**
+**Milyen gyakori problémák merülnek fel prezentációk mentésekor?**  
 4. válasz: Győződjön meg arról, hogy a fájlelérési utak helyesek és írhatók. Ellenőrizze a megfelelő jogosultságokat.
 
-**5. kérdés: Hogyan forgathatom el az alakzatokat egy adott szögben, ami eltér a 90 foktól?**
-A5: Beállítás `shape.rotation` a kívánt fokértékre, ügyelve arra, hogy az 0-360 tartományon belül legyen.
+**Hogyan forgathatom el az alakzatokat egy adott szögben, ami eltér a 90 foktól?**  
+Beállítás `shape.rotation` a kívánt fokértékre, ügyelve arra, hogy az 0-360 tartományon belül legyen.
 
 ## Erőforrás
 

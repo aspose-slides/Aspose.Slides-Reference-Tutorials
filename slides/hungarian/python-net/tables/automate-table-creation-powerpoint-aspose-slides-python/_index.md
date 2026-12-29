@@ -151,17 +151,18 @@ Az Aspose.Slides használatakor a következő tippeket érdemes figyelembe venni
 Ez az oktatóanyag azt vizsgálta, hogyan használható az Aspose.Slides Pythonhoz PowerPoint-diákon található táblázatok létrehozására és formázására. Ezen technikák kihasználásával automatizálhatja az ismétlődő feladatokat, és biztosíthatja az adatok egységes megjelenítését a projektjeiben. Ezután érdemes lehet megfontolni a fejlettebb funkciók felfedezését, vagy más alkalmazásokkal való integrációt az Aspose API-ját használva.
 
 ## GYIK szekció
-**1. kérdés: Dinamikusan módosíthatom a táblázat szegélyének színét?**
-V1: Igen, módosítsa a `cell_format` tulajdonságok futásidejű módosítása feltételek vagy felhasználói bevitel alapján.
 
-**2. kérdés: Hogyan kezelhetem a sok diából és táblázatból álló nagyméretű prezentációkat?**
-A2: A memória hatékony kezelése érdekében minden diákat külön-külön dolgozzon fel. Használja az Aspose kötegelt feldolgozási képességeit, ha elérhetők.
+**Dinamikusan módosíthatom a táblázat szegélyének színét?**  
+Igen, módosítsa a `cell_format` tulajdonságok futásidejű módosítása feltételek vagy felhasználói bevitel alapján.
 
-**3. kérdés: Vannak-e korlátozások a táblázatok testreszabására a PowerPointban az Aspose.Slides használatával?**
+**Hogyan kezelhetem a sok diából és táblázatból álló nagyméretű prezentációkat?**  
+A memória hatékony kezelése érdekében minden diákat külön-külön dolgozzon fel. Használja az Aspose kötegelt feldolgozási képességeit, ha elérhetők.
+
+**Vannak-e korlátozások a táblázatok testreszabására a PowerPointban az Aspose.Slides használatával?**  
 3. válasz: Bár terjedelmesek, egyes összetett animációk vagy átmenetek a PowerPointban rejlő korlátok miatt nem feltétlenül támogatottak teljes mértékben.
 
-**4. kérdés: Hogyan oldhatom meg a prezentációk mentésekor felmerülő gyakori problémákat?**
+**Hogyan oldhatom meg a prezentációk mentésekor felmerülő gyakori problémákat?**  
 4. válasz: Győződjön meg arról, hogy minden fájlútvonal helyes, és rendelkezik a szükséges írási jogosultságokkal. Ellenőrizze, hogy nincsenek-e kezeletlen kivételek futásidőben, amelyek hiányos mentéseket okozhatnak.
 
-**5. kérdés: Működhet az Aspose.Slides más Python könyvtárakkal egyszerre?**
-V5: Igen, integrálható más könyvtárakkal, amennyiben a függőségeket megfelelően kezelik.
+**Működhet az Aspose.Slides más Python könyvtárakkal egyszerre?**  
+Igen, integrálható más könyvtárakkal, amennyiben a függőségeket megfelelően kezelik.

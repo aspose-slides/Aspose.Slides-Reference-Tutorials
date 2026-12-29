@@ -138,19 +138,20 @@ Következő lépések:
 Készen állsz diagramok létrehozására a prezentációidban? Próbáld ki!
 
 ## GYIK szekció
-**1. kérdés: Milyen rendszerkövetelményekkel rendelkezik az Aspose.Slides .NET?**
+
+**Milyen rendszerkövetelményekkel rendelkezik az Aspose.Slides .NET?**  
 1. válasz: Szüksége van egy olyan fejlesztői környezetre, amely támogatja a .NET alkalmazásokat, például a Visual Studio-t. Győződjön meg róla, hogy telepítve van a .NET legújabb verziója.
 
-**2. kérdés: Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-A2: Igen, használhatja ingyenes próbaverzióval vagy ideiglenes licenccel kiértékelési célokra.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, használhatja ingyenes próbaverzióval vagy ideiglenes licenccel kiértékelési célokra.
 
-**3. kérdés: Hogyan adhatok hozzá több adatsort egy diagramhoz?**
-A3: Használja a `Series.Add` metódus az egyes adatsorok egyenkénti hozzáadásához a nevük és típusuk megadásával.
+**Hogyan adhatok hozzá több adatsort egy diagramhoz?**  
+Használja a `Series.Add` metódus az egyes adatsorok egyenkénti hozzáadásához a nevük és típusuk megadásával.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel diagramok létrehozásakor?**
+**Milyen gyakori problémák merülnek fel diagramok létrehozásakor?**  
 4. válasz: Gyakori problémák közé tartoznak a helytelen névtér-importálások, az elérhetetlen dokumentumútvonalak vagy a helytelenül konfigurált diagramtulajdonságok.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Slides .NET-hez való használatára vonatkozóan?**
+**Vannak-e korlátozások az Aspose.Slides .NET-hez való használatára vonatkozóan?**  
 5. válasz: Bár átfogó könyvtárról van szó, a kiértékelés során vegye figyelembe a licencelési korlátozásokat, valamint a nagyméretű prezentációk teljesítményével kapcsolatos szempontokat.
 
 ## Erőforrás

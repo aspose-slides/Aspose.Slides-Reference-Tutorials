@@ -170,20 +170,21 @@ Most már elsajátítottad a többkategóriás diagramok létrehozásának képe
 Készen állsz a következő prezentációs remekműved megalkotására? Próbáld ki ezeket a technikákat még ma!
 
 ## GYIK szekció (H2)
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides programot Mac gépre?**
-V1: Használja ugyanazt a pip parancsot a Terminálban, ügyelve arra, hogy először a Python legyen telepítve.
 
-**2. kérdés: Használhatom az Aspose.Slides-t más adatvizualizációs könyvtárakkal?**
-A2: Igen, integrálható olyan könyvtárakkal, mint a Matplotlib, a továbbfejlesztett képességek érdekében.
+**Hogyan telepíthetem az Aspose.Slides programot Mac gépre?**  
+Használja ugyanazt a pip parancsot a Terminálban, ügyelve arra, hogy először a Python legyen telepítve.
 
-**3. kérdés: Milyen gyakori hibákat követhetek el diagramok létrehozásakor?**
-A3: Adatpontok hozzáadása előtt győződjön meg arról, hogy minden sorozat és kategória megfelelően inicializált.
+**Használhatom az Aspose.Slides-t más adatvizualizációs könyvtárakkal?**  
+Igen, integrálható olyan könyvtárakkal, mint a Matplotlib, a továbbfejlesztett képességek érdekében.
 
-**4. kérdés: Hogyan frissíthetem dinamikusan a diagram adatait?**
-A4: Inicializálja újra a munkafüzetet, törölje a meglévő adatokat, és szükség szerint adjon hozzá új értékeket.
+**Milyen gyakori hibákat követhetek el diagramok létrehozásakor?**  
+Adatpontok hozzáadása előtt győződjön meg arról, hogy minden sorozat és kategória megfelelően inicializált.
 
-**5. kérdés: Vannak-e korlátozások a kategóriák vagy sorozatok számára vonatkozóan?**
-V5: A teljesítmény a rendszer erőforrásaitól függően változhat; az optimális eredmény elérése érdekében tesztelje az adott adatkészlettel.
+**Hogyan frissíthetem dinamikusan a diagram adatait?**  
+Inicializálja újra a munkafüzetet, törölje a meglévő adatokat, és szükség szerint adjon hozzá új értékeket.
+
+**Vannak-e korlátozások a kategóriák vagy sorozatok számára vonatkozóan?**  
+A teljesítmény a rendszer erőforrásaitól függően változhat; az optimális eredmény elérése érdekében tesztelje az adott adatkészlettel.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

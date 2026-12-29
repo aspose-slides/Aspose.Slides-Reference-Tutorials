@@ -133,17 +133,18 @@ Most már elsajátítottad, hogyan hozhatsz létre szöveget tartalmazó PowerPo
 - Fedezze fel a prezentációs funkciók integrálásának lehetőségeit szélesebb körű alkalmazásokba vagy munkafolyamatokba.
 Készen állsz a továbblépésre? Próbáld ki ezeket a technikákat a következő projektedben is!
 ## GYIK szekció (H2)
-**1. kérdés: Hogyan kezdhetem el az Aspose.Slides for .NET használatát, ha új vagyok?**
-A1: Kezdje a könyvtár telepítésével a NuGet segítségével, és fedezze fel a [dokumentáció](https://reference.aspose.com/slides/net/) hogy megértsük az alapvető funkciókat.
 
-**2. kérdés: Alkalmazhatok több effektust egyetlen szövegrészre?**
-A2: Igen, az Aspose.Slides lehetővé teszi különféle effektek egyetlen szövegrészre való halmozását. További részletekért tekintse meg a hivatalos példáikat.
+**Hogyan kezdhetem el az Aspose.Slides for .NET használatát, ha új vagyok?**  
+Kezdje a könyvtár telepítésével a NuGet segítségével, és fedezze fel a [dokumentáció](https://reference.aspose.com/slides/net/) hogy megértsük az alapvető funkciókat.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
+**Alkalmazhatok több effektust egyetlen szövegrészre?**  
+Igen, az Aspose.Slides lehetővé teszi különféle effektek egyetlen szövegrészre való halmozását. További részletekért tekintse meg a hivatalos példáikat.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
 3. válasz: Előfordulhatnak olyan problémák, mint a helytelen elérési út konfigurációja vagy a nem támogatott formátumok; lásd a [támogató fórum](https://forum.aspose.com/c/slides/11) megoldásokért.
 
-**4. kérdés: Lehetséges-e automatizálni a diák generálását .NET-tel?**
-A4: Teljesen egyetértek. Diák létrehozására szkripteket használhatsz, és dinamikusan alkalmazhatsz effekteket, így az Aspose.Slides hatékony eszköz az automatizált jelentéskészítéshez.
+**Lehetséges-e automatizálni a diák generálását .NET-tel?**  
+Teljesen egyetértek. Diák létrehozására szkripteket használhatsz, és dinamikusan alkalmazhatsz effekteket, így az Aspose.Slides hatékony eszköz az automatizált jelentéskészítéshez.
 
-**5. kérdés: Hogyan vásárolhatok licencet a kibővített funkciókhoz?**
-A5: Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) hogy felfedezze az Ön igényeinek megfelelő licencelési lehetőségeket.
+**Hogyan vásárolhatok licencet a kibővített funkciókhoz?**  
+Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) hogy felfedezze az Ön igényeinek megfelelő licencelési lehetőségeket.

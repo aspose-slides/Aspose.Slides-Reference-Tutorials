@@ -143,20 +143,21 @@ Az Aspose.Slides Java-alapú képességeinek további megismeréséhez tekintse 
 - Integrálja ezeket a technikákat a meglévő projektjeibe, hogy lássa, milyen hatással vannak az adatok megjelenítésére.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-V1: Add hozzá függőségként Mavenben vagy Gradle-ben, vagy töltsd le a JAR fájlt a hivatalos kiadási oldalról.
 
-**2. kérdés: Elforgathatom a szöveget a diagramokon kívül más elemekben is?**
-A2: Igen, az Aspose.Slides lehetővé teszi a szövegek elforgatását különböző alakzatokban és helyőrzőkben. A konkrét módszerekért tekintse meg a dokumentációt.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Add hozzá függőségként Mavenben vagy Gradle-ben, vagy töltsd le a JAR fájlt a hivatalos kiadási oldalról.
 
-**3. kérdés: Mi van, ha az elforgatott szövegem átfedésben van más elemekkel?**
-A3: Módosítsa a diagram elhelyezkedését vagy méretét az olvashatóság és a vizuális tisztaság biztosítása érdekében.
+**Elforgathatom a szöveget a diagramokon kívül más elemekben is?**  
+Igen, az Aspose.Slides lehetővé teszi a szövegek elforgatását különböző alakzatokban és helyőrzőkben. A konkrét módszerekért tekintse meg a dokumentációt.
 
-**4. kérdés: Vannak-e licencelési korlátozások az Aspose.Slides esetében?**
+**Mi van, ha az elforgatott szövegem átfedésben van más elemekkel?**  
+Módosítsa a diagram elhelyezkedését vagy méretét az olvashatóság és a vizuális tisztaság biztosítása érdekében.
+
+**Vannak-e licencelési korlátozások az Aspose.Slides esetében?**  
 4. válasz: A teljes hozzáféréshez licenc szükséges. Vásárlás előtt próbálja ki egy ingyenes próbaverzióval vagy ideiglenes licenccel.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A5: Ártalmatlanítás `Presentation` objektumokat megfelelően kezel, és kisebb darabokban dolgozza fel az adatokat a memóriahasználat optimalizálása érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Ártalmatlanítás `Presentation` objektumokat megfelelően kezel, és kisebb darabokban dolgozza fel az adatokat a memóriahasználat optimalizálása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/)

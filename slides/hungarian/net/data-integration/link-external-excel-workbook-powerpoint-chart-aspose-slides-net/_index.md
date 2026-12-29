@@ -154,17 +154,17 @@ Készen állsz arra, hogy még magasabb szintre emeld a prezentációidat? Kís�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan frissíthetem az adatokat egy már csatolt Excel-munkafüzetben?**
-A1: Egyszerűen módosítsa a külső Excel fájlt; a módosítások automatikusan megjelennek a csatolt diagramban a prezentáció újbóli megnyitásakor.
+**Hogyan frissíthetem az adatokat egy már csatolt Excel-munkafüzetben?**  
+Egyszerűen módosítsa a külső Excel fájlt; a módosítások automatikusan megjelennek a csatolt diagramban a prezentáció újbóli megnyitásakor.
 
-**2. kérdés: Több diagramot is csatolhatok egyetlen Excel-munkafüzethez?**
-A2: Igen, több diagramot is társíthat egyetlen Excel-fájlhoz, ha minden diagram adatforrását ugyanarra a munkafüzet-elérési útra állítja be.
+**Több diagramot is csatolhatok egyetlen Excel-munkafüzethez?**  
+Igen, több diagramot is társíthat egyetlen Excel-fájlhoz, ha minden diagram adatforrását ugyanarra a munkafüzet-elérési útra állítja be.
 
-**3. kérdés: Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**
-A3: Az Aspose.Slides támogatja a legújabb és legszélesebb körben használt PowerPoint formátumokat. A részletekért tekintse meg a dokumentációs webhelyükön az adott verziótámogatást.
+**Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**  
+Az Aspose.Slides támogatja a legújabb és legszélesebb körben használt PowerPoint formátumokat. A részletekért tekintse meg a dokumentációs webhelyükön az adott verziótámogatást.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel munkafüzetek csatolásakor, és hogyan tudom elhárítani őket?**
+**Milyen gyakori problémák merülhetnek fel munkafüzetek csatolásakor, és hogyan tudom elhárítani őket?**  
 4. válasz: Gyakori problémák lehetnek a fájlútvonal-hibák vagy az adatok nem frissülése. Ellenőrizze az elérési utak helyességét, és gondoskodjon a megfelelő csatolásról a következő használatával: `SetExternalWorkbook`.
 
-**5. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat, amelyekhez sok adathalmaz kapcsolódik egy bemutatóhoz?**
+**Hogyan kezelhetem a nagyméretű Excel-fájlokat, amelyekhez sok adathalmaz kapcsolódik egy bemutatóhoz?**  
 5. válasz: A teljesítmény optimalizálása érdekében érdemes lehet a kiterjedt adathalmazokat több munkafüzetbe felosztani, és csak a szükséges lapokat csatolni az egyes diagramokhoz.

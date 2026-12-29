@@ -151,20 +151,20 @@ Fedezze fel az Aspose.Slides további funkcióit, például a diaátmeneteket va
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides Java-t licenc nélkül?**
-V1: Igen, kezdje az ingyenes próbaverzióval az alapvető funkciók megismeréséhez.
+**Használhatom az Aspose.Slides Java-t licenc nélkül?**  
+Igen, kezdje az ingyenes próbaverzióval az alapvető funkciók megismeréséhez.
 
-**2. kérdés: Hogyan kezeljem a memóriakezelést nagyméretű prezentációkban?**
-A2: Használat `presentation.dispose()` hogy az egyes prezentációs fájlok feldolgozása után erőforrásokat szabadítson fel.
+**Hogyan kezeljem a memóriakezelést nagyméretű prezentációkban?**  
+Használat `presentation.dispose()` hogy az egyes prezentációs fájlok feldolgozása után erőforrásokat szabadítson fel.
 
-**3. kérdés: Mi van, ha a kívánt betűtípus nem érhető el a rendszeremen?**
-A3: Az Aspose.Slides beágyazott betűtípusokat használ, ezért győződjön meg arról, hogy a betűtípusok szerepelnek az alkalmazás erőforrásai között, vagy használjon szabványos tartalékokat.
+**Mi van, ha a kívánt betűtípus nem érhető el a rendszeremen?**  
+Az Aspose.Slides beágyazott betűtípusokat használ, ezért győződjön meg arról, hogy a betűtípusok szerepelnek az alkalmazás erőforrásai között, vagy használjon szabványos tartalékokat.
 
-**4. kérdés: Testreszabhatok a PowerPointban a betűtípusokon kívül másokat is Java használatával?**
-A4: Természetesen! Az Aspose.Slides segítségével programozottan is módosíthatja az alakzatokat, képeket és diaátmeneteket.
+**Testreszabhatok a PowerPointban a betűtípusokon kívül másokat is Java használatával?**  
+Természetesen! Az Aspose.Slides segítségével programozottan is módosíthatja az alakzatokat, képeket és diaátmeneteket.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm?**
-A5: Igen, kérjen segítséget a [Aspose Fórumok](https://forum.aspose.com/c/slides/11).
+**Van-e elérhető támogatás, ha problémákba ütközöm?**  
+Igen, kérjen segítséget a [Aspose Fórumok](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás
 

@@ -137,19 +137,19 @@ Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektje
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan biztosíthatom, hogy a TreeMap diagramom vizuálisan vonzó legyen?**  
+**Hogyan biztosíthatom, hogy a TreeMap diagramom vizuálisan vonzó legyen?**  
 Szabja testre a színeket és betűtípusokat az Aspose.Slides stílusbeállításaival.
 
-**2. kérdés: Hozzáadhatok több diagramot egyetlen bemutatóban?**  
+**Hozzáadhatok több diagramot egyetlen bemutatóban?**  
 Igen, annyi diagramot adhatsz hozzá, amennyire szükséged van, ha minden új diához vagy szakaszhoz megismételed a lépéseket.
 
-**3. kérdés: Mi van, ha az adataim meghaladják a diagram korlátait?**  
+**Mi van, ha az adataim meghaladják a diagram korlátait?**  
 Fontolja meg az adatok több diagramra való felosztását vagy az összetett adathalmazok összegzését.
 
-**4. kérdés: Támogatják-e az interaktív funkciókat a TreeMap diagramok?**  
+**Támogatják-e az interaktív funkciókat a TreeMap diagramok?**  
 Az Aspose.Slides a prezentációk készítésére összpontosít; az interaktivitás korlátozott, de külső eszközökkel javítható.
 
-**5. kérdés: Hogyan kezeljem a hibákat a megvalósítás során?**  
+**Hogyan kezeljem a hibákat a megvalósítás során?**  
 Hibaelhárítási tippekért tekintse meg az Aspose.Slides dokumentációját és közösségi fórumait.
 
 ## Erőforrás

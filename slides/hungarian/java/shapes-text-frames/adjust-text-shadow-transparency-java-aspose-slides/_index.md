@@ -129,20 +129,21 @@ Most már megtanultad, hogyan állíthatod be a szövegárnyék átlátszóság�
 Készen állsz kipróbálni a következő projektedben? Vezesd be a megoldást, és nézd meg, hogyan alakítja át a prezentációidat!
 
 ## GYIK szekció
-**1. kérdés: Hogyan állíthatom be az árnyék átlátszóságát több dián?**
-A1: Végigszűrés a prezentáció minden egyes diáján, ugyanazt a logikát alkalmazva, mint amit fentebb az egyes alakzatokra bemutattunk.
 
-**2. kérdés: Az Aspose.Slides megváltoztathat más effekteket, például a ragyogást vagy a tükröződést?**
-A2: Igen, a könyvtárban elérhető hasonló módszerek segítségével módosíthatja a különféle szövegeffektusokat, beleértve a ragyogást és a tükröződést.
+**Hogyan állíthatom be az árnyék átlátszóságát több dián?**  
+Végigszűrés a prezentáció minden egyes diáján, ugyanazt a logikát alkalmazva, mint amit fentebb az egyes alakzatokra bemutattunk.
 
-**3. kérdés: Lehetséges-e valós időben alkalmazni az átlátszósági változtatásokat egy prezentáció során?**
-A3: A valós idejű változtatásokhoz dinamikus diák generálása vagy külső rendszerekkel való integráció szükséges, amit az Aspose.Slides közvetlenül nem támogat.
+**Az Aspose.Slides megváltoztathat más effekteket, például a ragyogást vagy a tükröződést?**  
+Igen, a könyvtárban elérhető hasonló módszerek segítségével módosíthatja a különféle szövegeffektusokat, beleértve a ragyogást és a tükröződést.
 
-**4. kérdés: Mi a teendő, ha teljesítményproblémákba ütközöm nagyméretű prezentációk feldolgozása közben?**
-A4: Optimalizálja a kódját az erőforrások hatékony kezelésével, és fontolja meg a feladat kisebb egységekre bontását a jobb kezelhetőség érdekében.
+**Lehetséges-e valós időben alkalmazni az átlátszósági változtatásokat egy prezentáció során?**  
+A valós idejű változtatásokhoz dinamikus diák generálása vagy külső rendszerekkel való integráció szükséges, amit az Aspose.Slides közvetlenül nem támogat.
 
-**K5: Használható ez a módszer egy felhőalapú Java alkalmazásban?**
-V5: Feltétlenül, amennyiben hozzáférsz az Aspose.Slides könyvtárához a felhőalapú környezetedben.
+**Mi a teendő, ha teljesítményproblémákba ütközöm nagyméretű prezentációk feldolgozása közben?**  
+Optimalizálja a kódját az erőforrások hatékony kezelésével, és fontolja meg a feladat kisebb egységekre bontását a jobb kezelhetőség érdekében.
+
+**Használható ez a módszer egy felhőalapú Java alkalmazásban?**  
+Feltétlenül, amennyiben hozzáférsz az Aspose.Slides könyvtárához a felhőalapú környezetedben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)

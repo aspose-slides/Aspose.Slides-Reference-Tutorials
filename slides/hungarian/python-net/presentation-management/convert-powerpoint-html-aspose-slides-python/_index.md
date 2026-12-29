@@ -180,8 +180,9 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz PowerPoint prez
 Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben, és nézd meg, hogyan egyszerűsíti a munkafolyamatodat!
 
 ## GYIK szekció
-**1. kérdés: Konvertálhatok PPTX fájlokat HTML-lé Python segítségével?**
-V1: Igen, az Aspose.Slides for Python támogatja a PPTX fájlok HTML-be konvertálását különféle beállításokkal.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat konvertálás közben?**
-A2: Optimalizálja a képeket a konvertálás előtt, és ahol lehetséges, használjon kötegelt feldolgozást.
+**Konvertálhatok PPTX fájlokat HTML-lé Python segítségével?**  
+Igen, az Aspose.Slides for Python támogatja a PPTX fájlok HTML-be konvertálását különféle beállításokkal.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat konvertálás közben?**  
+Optimalizálja a képeket a konvertálás előtt, és ahol lehetséges, használjon kötegelt feldolgozást.

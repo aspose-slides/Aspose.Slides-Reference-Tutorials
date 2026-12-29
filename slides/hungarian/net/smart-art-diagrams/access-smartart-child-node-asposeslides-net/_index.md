@@ -137,20 +137,20 @@ Most már megtanultad, hogyan férhetsz hozzá egy adott gyermekcsomóponthoz eg
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides for .NET programot?**
-V1: Telepítse a NuGet csomagkezelőn keresztül a következővel: `Install-Package Aspose.Slides.NET`.
+**Hogyan telepíthetem az Aspose.Slides for .NET programot?**  
+Telepítse a NuGet csomagkezelőn keresztül a következővel: `Install-Package Aspose.Slides.NET`.
 
-**2. kérdés: Hozzáférhetek több gyermekcsomóponthoz egyszerre?**
-A2: Igen, ismételje meg a következőt: `ChildNodes` gyűjtemény az egyes csomópontok egyenkénti feldolgozásához.
+**Hozzáférhetek több gyermekcsomóponthoz egyszerre?**  
+Igen, ismételje meg a következőt: `ChildNodes` gyűjtemény az egyes csomópontok egyenkénti feldolgozásához.
 
-**3. kérdés: Van-e korlátja annak, hogy hány SmartArt-alakzatot adhatok hozzá?**
-A3: Az Aspose.Slides nem szab meg konkrét korlátozásokat, azonban nagyszámú elem esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
+**Van-e korlátja annak, hogy hány SmartArt-alakzatot adhatok hozzá?**  
+Az Aspose.Slides nem szab meg konkrét korlátozásokat, azonban nagyszámú elem esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
 
-**4. kérdés: Hogyan kezeljem a hibákat a csomópontok elérésekor?**
-A4: Implementáljon try-catch blokkokat a kód köré a kivételek gördülékeny kezelése és a hasznos hibaüzenetek megjelenítése érdekében.
+**Hogyan kezeljem a hibákat a csomópontok elérésekor?**  
+Implementáljon try-catch blokkokat a kód köré a kivételek gördülékeny kezelése és a hasznos hibaüzenetek megjelenítése érdekében.
 
-**5. kérdés: Mi van, ha a megadott pozícióindex kívül esik a tartományon?**
-V5: A méret ellenőrzésével győződjön meg arról, hogy az index a határokon belül van. `ChildNodes` gyűjtés a hozzáférés előtt.
+**Mi van, ha a megadott pozícióindex kívül esik a tartományon?**  
+A méret ellenőrzésével győződjön meg arról, hogy az index a határokon belül van. `ChildNodes` gyűjtés a hozzáférés előtt.
 
 ## Erőforrás
 

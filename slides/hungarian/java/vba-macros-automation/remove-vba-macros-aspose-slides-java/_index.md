@@ -132,20 +132,20 @@ Készen áll a következő lépésre? Alkalmazza ezeket a megoldásokat projektj
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.Slides for Java programot?**
-A1: Ez egy olyan könyvtár, amely PowerPoint-bemutatók programozott kezelésére és manipulálására szolgál, beleértve olyan funkciókat, mint a diák hozzáadása, dokumentumok egyesítése és makrók eltávolítása.
+**Mire használják az Aspose.Slides for Java programot?**  
+A: Ez egy olyan könyvtár, amely PowerPoint-bemutatók programozott kezelésére és manipulálására szolgál, beleértve olyan funkciókat, mint a diák hozzáadása, dokumentumok egyesítése és makrók eltávolítása.
 
-**2. kérdés: Eltávolíthatom az összes VBA modult egyszerre?**
-A2: Igen, ismételje meg a `vbaModules` gyűjtemény az egyes modulok egyenkénti eltávolításához.
+**Eltávolíthatom az összes VBA modult egyszerre?**  
+A: Igen, ismételje meg a `vbaModules` gyűjtemény az egyes modulok egyenkénti eltávolításához.
 
-**3. kérdés: Mi történik, ha nincsenek VBA modulok a bemutatómban?**
-A3: Az eltávolító kód egyszerűen átugorja ezt az esetet hiba nélkül, mivel az eltávolítás megkísérlése előtt ellenőrzi a modul jelenlétét.
+**Mi történik, ha nincsenek VBA modulok a bemutatómban?**  
+A: Az eltávolító kód egyszerűen átugorja ezt az esetet hiba nélkül, mivel az eltávolítás megkísérlése előtt ellenőrzi a modul jelenlétét.
 
-**4. kérdés: Hogyan kezeljem a kivételeket a folyamat során?**
-A4: Implementáljon try-catch blokkokat a kód köré a lehetséges kivételek elkapására és kezelésére, biztosítva a zökkenőmentes végrehajtást.
+**Hogyan kezeljem a kivételeket a folyamat során?**  
+A: Implementáljon try-catch blokkokat a kód köré a lehetséges kivételek elkapására és kezelésére, biztosítva a zökkenőmentes végrehajtást.
 
-**5. kérdés: Használhatom az Aspose.Slides for Java-t kereskedelmi alkalmazásban?**
-A5: Igen, de szüksége van megfelelő engedélyre. Nézze meg a [vásárlási lehetőségek](https://purchase.aspose.com/buy) további részletekért.
+**Használhatom az Aspose.Slides for Java-t kereskedelmi alkalmazásban?**  
+A: Igen, de szüksége van megfelelő engedélyre. Nézze meg a [vásárlási lehetőségek](https://purchase.aspose.com/buy) további részletekért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).

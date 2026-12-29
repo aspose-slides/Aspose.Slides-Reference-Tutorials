@@ -178,11 +178,11 @@ Következő lépésként fedezd fel az Aspose.Slides-ban elérhető egyéb diagr
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek nagy adathalmazokat diagramok létrehozásakor az Aspose.Slides for .NET segítségével?**
-A1: Nagy adathalmazok esetén optimalizálja a számításokat és használjon hatékony memóriakezelési technikákat. Bontsa le a feldolgozási feladatokat a memória túlterhelésének elkerülése érdekében.
+**Hogyan kezelhetek nagy adathalmazokat diagramok létrehozásakor az Aspose.Slides for .NET segítségével?**  
+Nagy adathalmazok esetén optimalizálja a számításokat és használjon hatékony memóriakezelési technikákat. Bontsa le a feldolgozási feladatokat a memória túlterhelésének elkerülése érdekében.
 
-**2. kérdés: Használhatom az Aspose.Slides for .NET-et egy webes alkalmazásban?**
-A2: Igen, integrálható ASP.NET alkalmazásokba. Az optimális teljesítmény érdekében gondoskodjon a megfelelő szervererőforrás-elosztásról.
+**Használhatom az Aspose.Slides for .NET-et egy webes alkalmazásban?**  
+Igen, integrálható ASP.NET alkalmazásokba. Az optimális teljesítmény érdekében gondoskodjon a megfelelő szervererőforrás-elosztásról.
 
-**3. kérdés: Lehetséges az Aspose.Slides segítségével létrehozott diagramokat más formátumokba exportálni?**
-V3: Természetesen! A testreszabott diagramokat tartalmazó prezentációkat különféle formátumokba, például PDF-be és képfájlokba exportálhatja a könyvtár képességeinek használatával.
+**Lehetséges az Aspose.Slides segítségével létrehozott diagramokat más formátumokba exportálni?**  
+Természetesen! A testreszabott diagramokat tartalmazó prezentációkat különféle formátumokba, például PDF-be és képfájlokba exportálhatja a könyvtár képességeinek használatával.

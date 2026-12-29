@@ -187,19 +187,19 @@ Készen állsz a megoldás bevezetésére? Próbáld ki még ma a projektjeidben
 
 ## GYIK szekció (H2)
 
-**1. kérdés: Átalakíthatok teljes diákat az egyes alakzatok helyett?**
+**Átalakíthatok teljes diákat az egyes alakzatok helyett?**  
 1. válasz: Igen, teljes diákat konvertálhat az összes diaobjektumon végighaladva, és hasonlóképpen alkalmazva az SVG konverziós módszereket.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A2: A prezentációk feldolgozása darabokban, vagy a memóriabeállítások optimalizálása a zökkenőmentes teljesítmény biztosítása érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+A prezentációk feldolgozása darabokban, vagy a memóriabeállítások optimalizálása a zökkenőmentes teljesítmény biztosítása érdekében.
 
-**3. kérdés: Vannak-e korlátozások az Aspose.Slides használatával a Java SVG konverziójához?**
-A3: Bár az Aspose.Slides kiterjedt funkciókat támogat, az összetett animációk és átmenetek nem feltétlenül jelennek meg teljes mértékben SVG formátumban.
+**Vannak-e korlátozások az Aspose.Slides használatával a Java SVG konverziójához?**  
+Bár az Aspose.Slides kiterjedt funkciókat támogat, az összetett animációk és átmenetek nem feltétlenül jelennek meg teljes mértékben SVG formátumban.
 
-**4. kérdés: Melyek az Aspose.Slides éles környezetben történő használatának legjobb gyakorlatai?**
+**Melyek az Aspose.Slides éles környezetben történő használatának legjobb gyakorlatai?**  
 4. válasz: Az erőforrásokat mindig hatékonyan kezelje az objektumok megfelelő eltávolításával és a kivételek megfelelő kezelésével. Győződjön meg arról, hogy a beállításai megfelelnek a nagyméretű alkalmazások teljesítménykövetelményeinek.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Slides Java használatával?**
+**Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Slides Java használatával?**  
 5. válasz: Használd az Aspose fórumokat közösségi segítségért, vagy vedd fel a kapcsolatot közvetlenül a támogató csapatukkal a következőn keresztül: [támogatási oldal](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás

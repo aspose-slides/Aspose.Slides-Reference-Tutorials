@@ -147,20 +147,21 @@ Megvizsgáltuk a PowerPoint diákból készült miniatűrök létrehozását az 
 Készen állsz mélyebbre merülni? Fedezz fel további forrásokat, vagy vedd fel a kapcsolatot az ügyfélszolgálattal további információkért!
 
 ## GYIK szekció
-**1. kérdés: Létrehozhatok miniatűröket az összes diáról egyszerre?**
-V1: Igen, ismételje meg a következőt: `Slides` gyűjtemény és hasonlóképpen generál képeket.
 
-**2. kérdés: Lehetséges a miniatűr képek átméretezése?**
-A2: Természetesen. Állítsa be a skálázási tényezőket a `GetThumbnail()` módszer a kívánt méretekhez.
+**Létrehozhatok miniatűröket az összes diáról egyszerre?**  
+Igen, ismételje meg a következőt: `Slides` gyűjtemény és hasonlóképpen generál képeket.
 
-**3. kérdés: Hogyan kezelhetem a távolról tárolt prezentációkat?**
-A3: Először töltse le a prezentációt, vagy használja az Aspose.Slides felhőalapú tárolási megoldásait.
+**Lehetséges a miniatűr képek átméretezése?**  
+Természetesen. Állítsa be a skálázási tényezőket a `GetThumbnail()` módszer a kívánt méretekhez.
 
-**4. kérdés: Milyen fájlformátumokban menthetők el a miniatűrök?**
-A4: A miniatűrök különféle képformátumokban, például JPEG, PNG és BMP formátumban menthetők.
+**Hogyan kezelhetem a távolról tárolt prezentációkat?**  
+Először töltse le a prezentációt, vagy használja az Aspose.Slides felhőalapú tárolási megoldásait.
 
-**5. kérdés: Vannak-e engedélyezési követelmények a kereskedelmi célú felhasználáshoz?**
-V5: Igen, érvényes licenc szükséges a teljes funkciók eléréséhez a próbaidőszakon túl is.
+**Milyen fájlformátumokban menthetők el a miniatűrök?**  
+A miniatűrök különféle képformátumokban, például JPEG, PNG és BMP formátumban menthetők.
+
+**Vannak-e engedélyezési követelmények a kereskedelmi célú felhasználáshoz?**  
+Igen, érvényes licenc szükséges a teljes funkciók eléréséhez a próbaidőszakon túl is.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).

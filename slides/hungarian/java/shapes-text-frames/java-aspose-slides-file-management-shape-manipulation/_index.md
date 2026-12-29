@@ -199,11 +199,12 @@ Most már elsajátítottad a könyvtárak kezelését és az alakzatok manipulá
 A készségeid fejlesztéséhez fedezd fel az Aspose.Slides egyéb funkcióit, vagy integráld ezeket a funkciókat nagyobb projektekbe.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Slides Java-ban való használatának fő előnye?**
+
+**Mi az Aspose.Slides Java-ban való használatának fő előnye?**  
 Az Aspose.Slides segítségével könnyedén hozhat létre, szerkeszthet és manipulálhat PowerPoint prezentációkat programozott módon.
 
-**2. kérdés: Hogyan biztosíthatom, hogy a könyvtár létezik, mielőtt fájlokat mentek Java-ban?**
+**Hogyan biztosíthatom, hogy a könyvtár létezik, mielőtt fájlokat mentek Java-ban?**  
 Használat `File.exists()` annak ellenőrzéséhez, hogy létezik-e könyvtár, majd használja a `mkdirs()` létrehozni, ha nem található meg.
 
-**3. kérdés: Mi történik, ha elfelejtem eltávolítani egy Presentation objektumot az Aspose.Slides-ból?**
+**Mi történik, ha elfelejtem eltávolítani egy Presentation objektumot az Aspose.Slides-ból?**  
 A megsemmisítés elfelejtése memóriaszivárgást és nem hatékony erőforrás-felhasználást okozhat, ami befolyásolhatja az alkalmazás teljesítményét.

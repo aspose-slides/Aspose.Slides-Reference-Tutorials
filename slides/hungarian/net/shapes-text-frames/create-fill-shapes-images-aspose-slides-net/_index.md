@@ -147,20 +147,20 @@ Készen állsz a további felfedezésre? Merülj el mélyebben az Aspose.Slides 
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides elsődleges felhasználási esete .NET-ben?**
-A1: PowerPoint-bemutatók automatizálására szolgál, diák és tartalmak programozott hozzáadásával.
+**Mi az Aspose.Slides elsődleges felhasználási esete .NET-ben?**  
+PowerPoint-bemutatók automatizálására szolgál, diák és tartalmak programozott hozzáadásával.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A2: Használd `using` utasítások az erőforrások hatékony kezelésére és a memória kezelésére.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Használd `using` utasítások az erőforrások hatékony kezelésére és a memória kezelésére.
 
-**3. kérdés: Kitölthetem az alakzatokat különböző típusú képekkel?**
-A3: Igen, használhat JPG, PNG vagy más támogatott formátumokat, ha képpé alakítja őket a kódjában.
+**Kitölthetem az alakzatokat különböző típusú képekkel?**  
+Igen, használhat JPG, PNG vagy más támogatott formátumokat, ha képpé alakítja őket a kódjában.
 
-**4. kérdés: Mi van, ha a könyvtár létrehozása sikertelen?**
+**Mi van, ha a könyvtár létrehozása sikertelen?**  
 4. válasz: Győződjön meg arról, hogy a célkönyvtárhoz megfelelő jogosultságok vannak beállítva, és ellenőrizze az elérési utakat.
 
-**5. kérdés: Hogyan oldhatom meg a prezentációk mentésével kapcsolatos hibákat?**
-V5: Ellenőrizze, hogy minden fájlútvonal érvényes-e, léteznek-e könyvtárak, és rendelkezik-e írási jogosultsággal.
+**Hogyan oldhatom meg a prezentációk mentésével kapcsolatos hibákat?**  
+Ellenőrizze, hogy minden fájlútvonal érvényes-e, léteznek-e könyvtárak, és rendelkezik-e írási jogosultsággal.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

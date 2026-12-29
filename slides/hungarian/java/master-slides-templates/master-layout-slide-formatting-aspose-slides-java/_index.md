@@ -115,20 +115,20 @@ Következő lépésként fontold meg az Aspose.Slides más funkcióinak kiprób�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan állíthatok be egy alakzathoz tömör kitöltőszínt az Aspose.Slides használatával?**
-A1: Használat `shape.getFillFormat().setFillType(FillType.Solid)` majd a szín beállítása.
+**Hogyan állíthatok be egy alakzathoz tömör kitöltőszínt az Aspose.Slides használatával?**  
+A: Használat `shape.getFillFormat().setFillType(FillType.Solid)` majd a szín beállítása.
 
-**2. kérdés: Alkalmazhatok színátmenetes kitöltéseket alakzatokra az elrendezési diákon?**
-A2: Igen, használom `shape.getFillFormat().setFillType(FillType.Gradient)` és határozzon meg színátmeneti megállókat.
+**Alkalmazhatok színátmenetes kitöltéseket alakzatokra az elrendezési diákon?**  
+A: Igen, használom `shape.getFillFormat().setFillType(FillType.Gradient)` és határozzon meg színátmeneti megállókat.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a vonalformátumok elérésekor?**
-A3: A tulajdonságok elérése előtt győződjön meg arról, hogy az alakzatoknak definiált vonalaik vannak. Szükség esetén használjon feltételes ellenőrzéseket.
+**Milyen gyakori problémák merülnek fel a vonalformátumok elérésekor?**  
+A: A tulajdonságok elérése előtt győződjön meg arról, hogy az alakzatoknak definiált vonalaik vannak. Szükség esetén használjon feltételes ellenőrzéseket.
 
-**4. kérdés: Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk esetén?**
-A4: Diák kötegelt feldolgozása és hatékony adatstruktúrák használata az erőforrások kezelésére.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk esetén?**  
+A: Diák kötegelt feldolgozása és hatékony adatstruktúrák használata az erőforrások kezelésére.
 
-**5. kérdés: Hol találok részletesebb dokumentációt az Aspose.Slides funkcióiról?**
-A5: Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
+**Hol találok részletesebb dokumentációt az Aspose.Slides funkcióiról?**  
+A: Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 
 ## Erőforrás
 - **Dokumentáció**: [Tudj meg többet](https://reference.aspose.com/slides/java/)

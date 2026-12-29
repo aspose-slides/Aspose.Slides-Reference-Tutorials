@@ -122,20 +122,20 @@ Sikeresen megtanultad, hogyan állíthatsz be makróhivatkozást egy alakzatra a
 
 ## GYIK szekció
 
-**1. kérdés: Beállíthatok hivatkozásokat gombokon kívüli alakzatokra?**
+**Beállíthatok hivatkozásokat gombokon kívüli alakzatokra?**  
 1. válasz: Igen, a PowerPointban elérhető legtöbb alakzattípusra alkalmazhat makróhivatkozásokat.
 
-**2. kérdés: Mi van, ha a makróm nem hajtódik végre a gombra kattintva?**
-A2: Győződjön meg arról, hogy a makró neve pontosan megegyezik, és hogy szerepel a bemutató VBA-projektjében.
+**Mi van, ha a makróm nem hajtódik végre a gombra kattintva?**  
+Győződjön meg arról, hogy a makró neve pontosan megegyezik, és hogy szerepel a bemutató VBA-projektjében.
 
-**3. kérdés: Hogyan tudok hibakeresni az Aspose.Slides makrókkal kapcsolatos problémákat?**
+**Hogyan tudok hibakeresni az Aspose.Slides makrókkal kapcsolatos problémákat?**  
 3. válasz: Ellenőrizze a konzol naplóit hibákért, vagy használja a PowerPoint beépített hibakereső eszközeit a VBA-makrók hibaelhárításához.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány alakzat tartalmazhat makróhivatkozásokat?**
-A4: Bár nincsenek szigorú korlátok, a túlzott használat befolyásolhatja a teljesítményt és az olvashatóságot.
+**Van-e korlátozás arra vonatkozóan, hogy hány alakzat tartalmazhat makróhivatkozásokat?**  
+Bár nincsenek szigorú korlátok, a túlzott használat befolyásolhatja a teljesítményt és az olvashatóságot.
 
-**5. kérdés: Frissíthetem a makró nevét a beállítása után?**
-A5: Igen, átrendelheti `SetMacroHyperlinkClick` szükség szerint egy másik makróra.
+**Frissíthetem a makró nevét a beállítása után?**  
+Igen, átrendelheti `SetMacroHyperlinkClick` szükség szerint egy másik makróra.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

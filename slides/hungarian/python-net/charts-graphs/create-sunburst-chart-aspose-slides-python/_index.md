@@ -142,20 +142,21 @@ Most már elsajátítottad a napkitöréses diagramok létrehozását és konfig
 **Következő lépések:** Fedezze fel a kiterjedt [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) a további funkciókért és testreszabási lehetőségekért.
 
 ## GYIK szekció
-**1. kérdés: Hogyan szabhatom testre a napkitöréses diagramom színeit?**
-V1: Használja a `fill_format` tulajdonság minden adatponton egyéni színek beállításához, ami fokozza a vizuális megjelenést.
 
-**2. kérdés: Exportálhatom a diagramot képként?**
-A2: Igen, az Aspose.Slides támogatja a diák és diagramok exportálását különféle formátumokba, például JPEG vagy PNG formátumba.
+**Hogyan szabhatom testre a napkitöréses diagramom színeit?**  
+Használja a `fill_format` tulajdonság minden adatponton egyéni színek beállításához, ami fokozza a vizuális megjelenést.
 
-**3. kérdés: Mi a teendő, ha a diagramom nem jelenik meg megfelelően a PowerPointban?**
-A3: Győződjön meg arról, hogy az adatsorok értékei helyesen vannak kategóriákhoz rendelve. Ellenőrizze újra a csoportosítási szintek pontosságát.
+**Exportálhatom a diagramot képként?**  
+Igen, az Aspose.Slides támogatja a diák és diagramok exportálását különféle formátumokba, például JPEG vagy PNG formátumba.
 
-**4. kérdés: Lehetséges animálni a napkitöréses diagramot?**
-A4: Bár az Aspose.Slides támogatja az animációkat, azokat manuálisan kell konfigurálni a PowerPointon belüli diagramkészítés utáni létrehozás előtt.
+**Mi a teendő, ha a diagramom nem jelenik meg megfelelően a PowerPointban?**  
+Győződjön meg arról, hogy az adatsorok értékei helyesen vannak kategóriákhoz rendelve. Ellenőrizze újra a csoportosítási szintek pontosságát.
 
-**5. kérdés: Hogyan kezelhetek nagy adathalmazokat az Aspose.Slides segítségével?**
-A5: Optimalizálás az adatok kezelhető darabokra bontásával és a Python hatékony memóriakezelésének kihasználásával.
+**Lehetséges animálni a napkitöréses diagramot?**  
+Bár az Aspose.Slides támogatja az animációkat, azokat manuálisan kell konfigurálni a PowerPointon belüli diagramkészítés utáni létrehozás előtt.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Slides segítségével?**  
+Optimalizálás az adatok kezelhető darabokra bontásával és a Python hatékony memóriakezelésének kihasználásával.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

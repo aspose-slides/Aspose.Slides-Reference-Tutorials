@@ -116,19 +116,19 @@ A következő lépések között szerepelhet az Aspose.Slides fejlettebb funkci�
 
 ## GYIK szekció
 
-**1. kérdés: Létrehozhatok bélyegképeket egy prezentáció összes diájához?**  
+**Létrehozhatok bélyegképeket egy prezentáció összes diájához?**  
 Igen, hurok `pres.slides` és alkalmazza ugyanazt a folyamatot minden diára.
 
-**2. kérdés: Hogyan kezelhetem a nagyméretű prezentációkat anélkül, hogy elfogyna a memória?**  
+**Hogyan kezelhetem a nagyméretű prezentációkat anélkül, hogy elfogyna a memória?**  
 A diákat egyenként dolgozza fel, és a befejezés után explicit módon szabadítsa fel az erőforrásokat.
 
-**3. kérdés: Lehetséges a miniatűrök méretének testreszabása?**  
+**Lehetséges a miniatűrök méretének testreszabása?**  
 Feltétlenül! Módosítsa a paramétereket a `get_image()` a kívánt méret beállításához.
 
-**4. kérdés: Lehet bélyegképeket létrehozni jelszóval védett fájlokból?**  
+**Lehet bélyegképeket létrehozni jelszóval védett fájlokból?**  
 Igen, adja meg a jelszót a prezentáció betöltésekor a következő használatával: `slides.Presentation(filePath, slides.LoadOptions(password))`.
 
-**5. kérdés: Vannak-e korlátozások a képformátumokra vonatkozóan a miniatűrök mentésekor?**  
+**Vannak-e korlátozások a képformátumokra vonatkozóan a miniatűrök mentésekor?**  
 Bár a JPEG formátumot gyakran használják, más formátumokat, például a PNG-t is felfedezhet a method paraméter módosításával.
 
 ## Erőforrás

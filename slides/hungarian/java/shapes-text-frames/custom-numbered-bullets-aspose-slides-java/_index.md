@@ -171,20 +171,20 @@ Most már megtanultad, hogyan valósíthatsz meg egyéni számozott felsorolásj
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-V: Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre és kezeljenek programozottan Java-alkalmazásokban.
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre és kezeljenek programozottan Java-alkalmazásokban.
 
-**2. kérdés: A számozáson kívül testreszabhatom a felsorolásjelek stílusát is?**
-V: Igen, a következővel módosíthatja a felsorolásjelek más stílusait is, például betűket vagy szimbólumokat. `getBullet()` mód.
+**A számozáson kívül testreszabhatom a felsorolásjelek stílusát is?**  
+Igen, a következővel módosíthatja a felsorolásjelek más stílusait is, például betűket vagy szimbólumokat. `getBullet()` mód.
 
-**3. kérdés: Hogyan kezeljem a kivételeket az Aspose.Slides használatakor?**
-A: A try-catch blokkokkal elkaphatja és kezelheti a prezentáció manipulálása során esetlegesen előforduló kivételeket.
+**Hogyan kezeljem a kivételeket az Aspose.Slides használatakor?**  
+A try-catch blokkokkal elkaphatja és kezelheti a prezentáció manipulálása során esetlegesen előforduló kivételeket.
 
-**4. kérdés: Lehetséges a golyók nulláról való elindítás?**
-V: Igen, a kezdőszámot bármilyen érvényes egész számra állíthatja, beleértve a nullát is.
+**Lehetséges a golyók nulláról való elindítás?**  
+Igen, a kezdőszámot bármilyen érvényes egész számra állíthatja, beleértve a nullát is.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel a felsorolásszámok beállításakor?**
-A: Gyakori problémák közé tartozik a helytelen bekezdésformázás vagy a szövegkeret-hozzáférési hibák. A számozott felsorolásjelek alkalmazása előtt győződjön meg arról, hogy ezek az elemek megfelelően vannak konfigurálva.
+**Milyen gyakori problémák merülnek fel a felsorolásszámok beállításakor?**  
+Gyakori problémák közé tartozik a helytelen bekezdésformázás vagy a szövegkeret-hozzáférési hibák. A számozott felsorolásjelek alkalmazása előtt győződjön meg arról, hogy ezek az elemek megfelelően vannak konfigurálva.
 
 ## Erőforrás
 

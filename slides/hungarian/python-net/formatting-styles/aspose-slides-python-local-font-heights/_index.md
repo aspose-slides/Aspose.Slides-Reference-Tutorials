@@ -113,20 +113,21 @@ Gratulálunk! Elsajátítottad a helyi betűmagasságok beállítását az Aspos
 Készen állsz kipróbálni? Kezdd el alkalmazni ezeket a technikákat a következő prezentációs projektedben!
 
 ## GYIK szekció
-**1. kérdés: Megváltoztathatom a betűszínt a magassággal együtt az Aspose.Slides for Python segítségével?**
-V1: Igen, módosíthatja a betűszínt és a magasságot is a következő eléréssel: `portion_format` tulajdonságok.
 
-**2. kérdés: Hogyan igényelhetek ideiglenes licencet az Aspose.Slides-hoz?**
-A2: Az ideiglenes jogosítványát a képernyőn található utasításoknak megfelelően kell igényelni. [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
+**Megváltoztathatom a betűszínt a magassággal együtt az Aspose.Slides for Python segítségével?**  
+Igen, módosíthatja a betűszínt és a magasságot is a következő eléréssel: `portion_format` tulajdonságok.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a betűmagasságok beállításakor?**
-A3: Győződjön meg arról, hogy a részek érvényes bekezdéseken belül vannak, és ellenőrizze a koordinátaértékek helyességét.
+**Hogyan igényelhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Az ideiglenes jogosítványát a képernyőn található utasításoknak megfelelően kell igényelni. [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
 
-**4. kérdés: Az Aspose.Slides kompatibilis az összes Python verzióval?**
-V4: A kompatibilitás érdekében a Python 3.6-os vagy újabb verziójának használata ajánlott.
+**Milyen gyakori problémák merülnek fel a betűmagasságok beállításakor?**  
+Győződjön meg arról, hogy a részek érvényes bekezdéseken belül vannak, és ellenőrizze a koordinátaértékek helyességét.
 
-**5. kérdés: Hogyan automatizálhatom a szövegkeret létrehozását több dián?**
-A5: Ciklusok használatával haladjon végig a diagyűjteményeken, és alkalmazza a szövegkeret testreszabási kódját.
+**Az Aspose.Slides kompatibilis az összes Python verzióval?**  
+A kompatibilitás érdekében a Python 3.6-os vagy újabb verziójának használata ajánlott.
+
+**Hogyan automatizálhatom a szövegkeret létrehozását több dián?**  
+Ciklusok használatával haladjon végig a diagyűjteményeken, és alkalmazza a szövegkeret testreszabási kódját.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

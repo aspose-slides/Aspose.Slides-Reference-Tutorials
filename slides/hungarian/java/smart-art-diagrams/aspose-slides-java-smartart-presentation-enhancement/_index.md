@@ -164,20 +164,21 @@ Az útmutató követésével megtanultad, hogyan adhatsz hozzá SmartArt elemeke
 Készen állsz arra, hogy még jobbá tedd a prezentációidat? Próbáld ki ezeket a megoldásokat még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
+
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
 1. válasz: Használhatja a Mavent, a Gradle-t vagy közvetlen letöltést. Kövesse a fenti telepítési utasításokat.
 
-**2. kérdés: Milyen típusú SmartArt-elrendezések érhetők el?**
-A2: Különböző elrendezések, például képalapú szervezeti ábra, folyamat, ciklus és egyebek. Részletekért lásd az Aspose.Slides dokumentációját.
+**Milyen típusú SmartArt-elrendezések érhetők el?**  
+Különböző elrendezések, például képalapú szervezeti ábra, folyamat, ciklus és egyebek. Részletekért lásd az Aspose.Slides dokumentációját.
 
-**3. kérdés: Használhatom az Aspose.Slides for Java-t egy kereskedelmi projektben?**
-A3: Igen, de szükséged lesz licencre. Ingyenes próbaverzióval kezdheted, vagy vásárolhatsz teljes licencet.
+**Használhatom az Aspose.Slides for Java-t egy kereskedelmi projektben?**  
+Igen, de szükséged lesz licencre. Ingyenes próbaverzióval kezdheted, vagy vásárolhatsz teljes licencet.
 
-**4. kérdés: Hogyan tudom megfelelően megsemmisíteni az erőforrásokat az Aspose.Slides használatakor?**
-A4: Mindig győződjön meg róla, `dispose()` metódust a Presentation objektumon hívják meg egy finally blokkban az erőforrások felszabadításához.
+**Hogyan tudom megfelelően megsemmisíteni az erőforrásokat az Aspose.Slides használatakor?**  
+Mindig győződjön meg róla, `dispose()` metódust a Presentation objektumon hívják meg egy finally blokkban az erőforrások felszabadításához.
 
-**5. kérdés: Melyek az Aspose.Slides memóriakezelésének bevált gyakorlatai?**
-V5: Az objektumokat haladéktalanul selejtezze, és kerülje a hivatkozások szükségesnél hosszabb ideig történő megőrzését. Emellett figyelje az erőforrás-felhasználást a fejlesztés során.
+**Melyek az Aspose.Slides memóriakezelésének bevált gyakorlatai?**  
+Az objektumokat haladéktalanul selejtezze, és kerülje a hivatkozások szükségesnél hosszabb ideig történő megőrzését. Emellett figyelje az erőforrás-felhasználást a fejlesztés során.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/)

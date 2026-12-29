@@ -150,8 +150,9 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be és kezelhetsz haték
 - Integrálja ezeket a technikákat a meglévő projektjeibe a hatékonyság növelése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Az Aspose.Slides képes kezelni a 2 GB-nál nagyobb prezentációkat?**
-V1: Igen, a megfelelő Blob-kezelési beállítások konfigurálásával az Aspose.Slides hatékonyan képes kezelni a nagyon nagy fájlokat a memóriahasználat optimalizálásával.
 
-**2. kérdés: Szükségem van fizetős licencre ezen funkciók használatához?**
-A2: Az ingyenes próbaverzió teljes funkcionalitást biztosít. Hosszabb távú használathoz érdemes megvásárolni.
+**Az Aspose.Slides képes kezelni a 2 GB-nál nagyobb prezentációkat?**  
+Igen, a megfelelő Blob-kezelési beállítások konfigurálásával az Aspose.Slides hatékonyan képes kezelni a nagyon nagy fájlokat a memóriahasználat optimalizálásával.
+
+**Szükségem van fizetős licencre ezen funkciók használatához?**  
+Az ingyenes próbaverzió teljes funkcionalitást biztosít. Hosszabb távú használathoz érdemes megvásárolni.

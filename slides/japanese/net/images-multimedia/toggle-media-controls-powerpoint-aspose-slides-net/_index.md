@@ -135,20 +135,21 @@ PowerPointスライドのメディアコントロールを切り替える機能�
 プレゼンテーションを次のレベルに引き上げる準備はできましたか？これらのソリューションを今すぐ実装してみましょう。
 
 ## FAQセクション
-1. **Aspose.Slides for .NET は何に使用されますか?**
-   - Aspose.Slides for .NET は、PowerPoint ファイルをプログラムで管理するための包括的なライブラリであり、開発者はスライドを作成および操作できます。
 
-2. **Aspose.Slides を使用してプレゼンテーションでメディア コントロールを有効にする方法を教えてください。**
-   - 設定する `ShowMediaControls` の所有物 `SlideShowSettings` に `true`。
+**Aspose.Slides for .NET は何に使用されますか?**  
+Aspose.Slides for .NET は、PowerPoint ファイルをプログラムで管理するための包括的なライブラリであり、開発者はスライドを作成および操作できます。
 
-3. **メディア コントロールを有効にした後で無効にすることはできますか?**
-   - はい、設定するだけです `ShowMediaControls` に `false` 非表示にしたいとき。
+**Aspose.Slides を使用してプレゼンテーションでメディア コントロールを有効にする方法を教えてください。**  
+設定する `ShowMediaControls` の所有物 `SlideShowSettings` に `true`。
 
-4. **Aspose.Slides を使用する際のパフォーマンスに関する考慮事項は何ですか?**
-   - プレゼンテーションのサイズを最適化し、.NET アプリケーション内でリソースを効率的に管理します。
+**メディア コントロールを有効にした後で無効にすることはできますか?**  
+はい、設定するだけです `ShowMediaControls` に `false` 非表示にしたいとき。
 
-5. **Aspose.Slides for .NET の詳細情報はどこで入手できますか?**
-   - 公式サイトをご覧ください [Aspose.Slides ドキュメント](https://reference。aspose.com/slides/net/).
+**Aspose.Slides を使用する際のパフォーマンスに関する考慮事項は何ですか?**  
+プレゼンテーションのサイズを最適化し、.NET アプリケーション内でリソースを効率的に管理します。
+
+**Aspose.Slides for .NET の詳細情報はどこで入手できますか?**  
+公式サイトをご覧ください [Aspose.Slides ドキュメント](https://reference。aspose.com/slides/net/).
 
 ## リソース
 - **ドキュメント:** [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/net/)

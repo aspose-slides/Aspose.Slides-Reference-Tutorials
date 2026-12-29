@@ -181,8 +181,9 @@ Most már átfogó ismeretekkel rendelkezel arról, hogyan valósíthatsz meg k�
 Kísérletezz ezekkel a funkciókkal a projektjeidben, fedezd fel az Aspose.Slides egyéb képességeit, és fontold meg a nagyobb munkafolyamatokba való integrálását a benne rejlő lehetőségek teljes kihasználása érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A1: Telepítés pip-en keresztül a következővel: `pip install aspose.slides`.
 
-**2. kérdés: Módosíthatom az animációs effektusokat egyszerre az összes dián?**
-A2: Igen, több dián is alkalmazhat módosításokat a prezentáció egyes diáin való végighaladással.
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+A: Telepítés pip-en keresztül a következővel: `pip install aspose.slides`.
+
+**Módosíthatom az animációs effektusokat egyszerre az összes dián?**  
+A: Igen, több dián is alkalmazhat módosításokat a prezentáció egyes diáin való végighaladással.

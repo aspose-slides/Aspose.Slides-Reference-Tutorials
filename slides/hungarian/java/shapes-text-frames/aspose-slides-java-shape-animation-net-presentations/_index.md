@@ -161,20 +161,21 @@ Most már elsajátítottad az alakzatok létrehozásának és animálásának al
 Tedd meg a lépést, és próbáld meg ezeket a megoldásokat megvalósítani a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides for Java programot bármilyen operációs rendszeren?**
-V1: Igen, platformfüggetlen. Csak győződjön meg róla, hogy telepítve van a Java.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-A2: Használjon memóriaoptimalizálási technikákat, és megfelelően szabaduljon meg az objektumoktól.
+**Használhatom az Aspose.Slides for Java programot bármilyen operációs rendszeren?**  
+Igen, platformfüggetlen. Csak győződjön meg róla, hogy telepítve van a Java.
 
-**3. kérdés: Vannak alternatívái a Maven vagy a Gradle használatának függőségek esetén?**
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Használjon memóriaoptimalizálási technikákat, és megfelelően szabaduljon meg az objektumoktól.
+
+**Vannak alternatívái a Maven vagy a Gradle használatának függőségek esetén?**  
 3. válasz: Szükség esetén közvetlen letöltések is elérhetők, de a függőségkezelők leegyszerűsítik a frissítéseket.
 
-**4. kérdés: Mi a legjobb módja annak, hogy többet megtudjak az Aspose.Slides funkcióiról?**
-A4: Fedezd fel a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és kísérletezzen mintakóddal.
+**Mi a legjobb módja annak, hogy többet megtudjak az Aspose.Slides funkcióiról?**  
+Fedezd fel a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és kísérletezzen mintakóddal.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-A5: Csatlakozz a [Aspose fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért, vagy közvetlenül az Aspose ügyfélszolgálatával való kapcsolatfelvételhez.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Csatlakozz a [Aspose fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért, vagy közvetlenül az Aspose ügyfélszolgálatával való kapcsolatfelvételhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

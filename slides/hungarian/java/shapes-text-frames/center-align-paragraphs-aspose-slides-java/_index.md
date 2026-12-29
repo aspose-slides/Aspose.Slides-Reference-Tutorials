@@ -167,25 +167,20 @@ Következő lépések? Merülj el mélyebben az Aspose.Slides dokumentációjáb
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek több bekezdést egy szövegkeretben?**
+**Hogyan kezelhetek több bekezdést egy szövegkeretben?**  
+Ismételje át az egyes bekezdéseket a következővel: `getParagraphs().forEach()` és alkalmazza az igazítást egyenként.
 
-A1: Ismételje át az egyes bekezdéseket a következővel: `getParagraphs().forEach()` és alkalmazza az igazítást egyenként.
+**Módosíthatom a szöveg igazítását balra vagy jobbra a középre igazítás helyett?**  
+Igen, használom `TextAlignment.Left` vagy `TextAlignment.Right` belül a `setAlignment` módszer.
 
-**2. kérdés: Módosíthatom a szöveg igazítását balra vagy jobbra a középre igazítás helyett?**
+**Mi van, ha a diámon kettőnél több szöveges alakzat van?**  
+További alakzatok elérése az indexük használatával a `getShapes()` gyűjtemény, és mindegyikre hasonló logikát alkalmazzon.
 
-A2: Igen, használom `TextAlignment.Left` vagy `TextAlignment.Right` belül a `setAlignment` módszer.
-
-**3. kérdés: Mi van, ha a diámon kettőnél több szöveges alakzat van?**
-
-A3: További alakzatok elérése az indexük használatával a `getShapes()` gyűjtemény, és mindegyikre hasonló logikát alkalmazzon.
-
-**4. kérdés: Van mód arra, hogy ezt a folyamatot automatizálják több prezentáció esetében?**
-
+**Van mód arra, hogy ezt a folyamatot automatizálják több prezentáció esetében?**  
 4. válasz: Igen, végigmehetsz a prezentációs fájlok könyvtárán, és programozottan alkalmazhatod ezeket a módosításokat.
 
-**5. kérdés: Mi van, ha kivételbe ütközöm a feldolgozás során?**
-
-A5: Robusztus hibakezelés megvalósítása try-catch blokkok használatával bizonyos kivételek elkapására, mint például `FileNotFoundException` vagy `IOException`.
+**Mi van, ha kivételbe ütközöm a feldolgozás során?**  
+Robusztus hibakezelés megvalósítása try-catch blokkok használatával bizonyos kivételek elkapására, mint például `FileNotFoundException` vagy `IOException`.
 
 ## Erőforrás
 

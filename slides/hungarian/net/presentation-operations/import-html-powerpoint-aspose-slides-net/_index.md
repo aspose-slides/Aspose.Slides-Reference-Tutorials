@@ -137,20 +137,21 @@ Kísérletezz tovább az Aspose.Slides egyéb funkcióinak felfedezésével, pé
 Próbáld ki ezt a megoldást a következő projektedben, hogy lásd, hogyan alakíthatja át a prezentációkészítési folyamatodat!
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Slides-t?**
-V1: Igen, ingyenes próbalicenccel kezdheti, és a vásárlás előtt kiértékelheti a funkciókat.
 
-**2. kérdés: Hogyan kezelhetem a nagy HTML-tartalmakat a prezentációkban?**
-A2: Bontsa le a HTML-tartalmát kezelhető részekre, és importálja azokat fokozatosan a teljesítményproblémák elkerülése érdekében.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbalicenccel kezdheti, és a vásárlás előtt kiértékelheti a funkciókat.
 
-**3. kérdés: Van támogatás az összetett HTML struktúrákhoz?**
-A3: Az Aspose.Slides számos HTML-címkét támogat, de előfordulhat, hogy egyes haladó CSS-stílusok nem jelennek meg teljesen.
+**Hogyan kezelhetem a nagy HTML-tartalmakat a prezentációkban?**  
+Bontsa le a HTML-tartalmát kezelhető részekre, és importálja azokat fokozatosan a teljesítményproblémák elkerülése érdekében.
 
-**4. kérdés: Testreszabhatom az importált HTML megjelenését?**
+**Van támogatás az összetett HTML struktúrákhoz?**  
+Az Aspose.Slides számos HTML-címkét támogat, de előfordulhat, hogy egyes haladó CSS-stílusok nem jelennek meg teljesen.
+
+**Testreszabhatom az importált HTML megjelenését?**  
 4. válasz: Igen, módosíthatja az alakzat tulajdonságait és a szövegkeret beállításait a tartalom megjelenésének testreszabásához.
 
-**5. kérdés: Mit tegyek, ha a HTML-kódom nem jelenik meg helyesen?**
-V5: Ellenőrizze, hogy a HTML-kód megfelelően formázott-e, és keressen nem támogatott címkéket vagy stílusokat. A támogatott funkciókat az Aspose dokumentációjában találja.
+**Mit tegyek, ha a HTML-kódom nem jelenik meg helyesen?**  
+Ellenőrizze, hogy a HTML-kód megfelelően formázott-e, és keressen nem támogatott címkéket vagy stílusokat. A támogatott funkciókat az Aspose dokumentációjában találja.
 
 ## Erőforrás
 További segítségért tekintse meg ezeket a forrásokat:

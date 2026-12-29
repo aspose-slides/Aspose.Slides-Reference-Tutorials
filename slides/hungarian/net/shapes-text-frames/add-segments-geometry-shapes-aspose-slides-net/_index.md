@@ -126,20 +126,21 @@ Fontolja meg az Aspose.Slides integrálását adatelemző eszközökkel az adath
 Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá új szegmenseket geometriai alakzatokhoz az Aspose.Slides for .NET használatával. Ez a funkció számos lehetőséget nyit meg a PowerPoint-bemutatóid programozott módon történő fejlesztésére. Az Aspose.Slides kínálta lehetőségek további felfedezéséhez érdemes lehet más funkciókkal is kísérletezni, például diák egyesítésével vagy animációk létrehozásával.
 
 ## GYIK szekció
-**1. kérdés: Hogyan adhatok hozzá ideiglenes licencet a projektemhez?**
-A1: Ideiglenes engedély kérése és alkalmazása a következőtől: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
 
-**2. kérdés: Hatékonyan tudja-e kezelni az Aspose.Slides a nagyméretű prezentációkat?**
-A2: Igen, az erőforrás-felhasználás optimalizálásával és a memória hatékony kezelésével.
+**Hogyan adhatok hozzá ideiglenes licencet a projektemhez?**  
+A: Ideiglenes engedély kérése és alkalmazása a következőtől: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a geometriai alakzatok módosításakor?**
-A3: Győződjön meg arról, hogy a megfelelő alakzattípussal és indexekkel dolgozik az útvonalszegmensekhez.
+**Hatékonyan tudja-e kezelni az Aspose.Slides a nagyméretű prezentációkat?**  
+A: Igen, az erőforrás-felhasználás optimalizálásával és a memória hatékony kezelésével.
 
-**4. kérdés: Lehetséges automatizálni a diák generálását az Aspose.Slides használatával?**
-A4: Feltétlenül! Integrálja az Aspose.Slides-t adatelemző eszközökkel az automatizált prezentációkhoz.
+**Milyen gyakori problémák merülnek fel a geometriai alakzatok módosításakor?**  
+A: Győződjön meg arról, hogy a megfelelő alakzattípussal és indexekkel dolgozik az útvonalszegmensekhez.
 
-**5. kérdés: Hogyan indíthatom el az Aspose.Slides for .NET ingyenes próbaverzióját?**
-A5: Látogatás [Az Aspose kiadási oldala](https://releases.aspose.com/slides/net/) a letöltéshez és a próbaverzió megkezdéséhez.
+**Lehetséges automatizálni a diák generálását az Aspose.Slides használatával?**  
+A: Feltétlenül! Integrálja az Aspose.Slides-t adatelemző eszközökkel az automatizált prezentációkhoz.
+
+**Hogyan indíthatom el az Aspose.Slides for .NET ingyenes próbaverzióját?**  
+A: Látogatás [Az Aspose kiadási oldala](https://releases.aspose.com/slides/net/) a letöltéshez és a próbaverzió megkezdéséhez.
 
 ## Erőforrás
 - **Dokumentáció**További funkciókat itt fedezhet fel: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/net/).

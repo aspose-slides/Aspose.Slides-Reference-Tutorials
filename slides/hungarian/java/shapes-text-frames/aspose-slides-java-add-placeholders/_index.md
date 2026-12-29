@@ -167,17 +167,18 @@ Most már elsajátítottad, hogyan adhatsz hozzá különböző helyőrzőket a 
 - Csatlakozz a [Aspose fórum](https://forum.aspose.com/c/slides/11) hogy más felhasználókkal és szakértőkkel is kapcsolatba léphessen.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem a kivételeket az Aspose.Slides használatakor?**
-V1: Használj try-catch blokkokat a kódod körül a kivételek kezelésére. Naplózd a hibákat hibakeresési célokra.
 
-**2. kérdés: Testreszabhatom a helyőrzők megjelenését?**
-A2: Igen, a diákhoz való hozzáadás után módosíthatja az olyan tulajdonságokat, mint a méret és a pozíció.
+**Hogyan kezeljem a kivételeket az Aspose.Slides használatakor?**  
+Használj try-catch blokkokat a kódod körül a kivételek kezelésére. Naplózd a hibákat hibakeresési célokra.
 
-**3. kérdés: Mi van, ha olyan helykitöltőre van szükségem, amelyről ebben az oktatóanyagban nem esik szó?**
-A4: További helyőrző típusokért és testreszabási lehetőségekért tekintse meg az Aspose.Slides dokumentációját vagy fórumait.
+**Testreszabhatom a helyőrzők megjelenését?**  
+Igen, a diákhoz való hozzáadás után módosíthatja az olyan tulajdonságokat, mint a méret és a pozíció.
 
-**5. kérdés: Hogyan biztosíthatom, hogy a prezentációm sok diával jól működjön?**
-A5: Optimalizálás a nem használt objektumok eltávolításával és a memória hatékony kezelésével. Rendszeresen tesztelje a teljesítményt nagyobb prezentációkkal.
+**Mi van, ha olyan helykitöltőre van szükségem, amelyről ebben az oktatóanyagban nem esik szó?**  
+További helyőrző típusokért és testreszabási lehetőségekért tekintse meg az Aspose.Slides dokumentációját vagy fórumait.
+
+**Hogyan biztosíthatom, hogy a prezentációm sok diával jól működjön?**  
+Optimalizálás a nem használt objektumok eltávolításával és a memória hatékony kezelésével. Rendszeresen tesztelje a teljesítményt nagyobb prezentációkkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/)

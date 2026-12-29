@@ -145,19 +145,19 @@ Készen állsz kipróbálni? Merülj el a dokumentációban a következő címen
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides programot Linux rendszerre?**  
+**Hogyan telepíthetem az Aspose.Slides programot Linux rendszerre?**  
 Használj .NET Core-t, amely platformfüggetlen. A csomag hozzáadásához kövesd a fentiekhez hasonló lépéseket.
 
-**2. kérdés: Formázhatok más alakzatokat az Aspose.Slides segítségével?**  
+**Formázhatok más alakzatokat az Aspose.Slides segítségével?**  
 Igen, az Aspose.Slides metódusok segítségével a képkereteken kívül más alakzatokra is formázhatsz.
 
-**3. kérdés: Van mód a diák tömeges létrehozásának automatizálására?**  
+**Van mód a diák tömeges létrehozásának automatizálására?**  
 Feltétlenül. Használj ciklusokat, és programozottan definiálj tulajdonságokat minden diákhoz a folyamat automatizálásához.
 
-**4. kérdés: Mi van, ha a képfájlom nem töltődik be megfelelően?**  
+**Mi van, ha a képfájlom nem töltődik be megfelelően?**  
 Győződjön meg arról, hogy a kép elérési útja helyes, és hogy a PowerPoint támogatja a fájlformátumot.
 
-**5. kérdés: Alkalmazhatok dinamikusan különböző elforgatási szögeket a tartalom alapján?**  
+**Alkalmazhatok dinamikusan különböző elforgatási szögeket a tartalom alapján?**  
 Igen, beállíthatsz feltételes logikát a kódodban, hogy a forgatási szöget meghatározott kritériumok szerint állítsd be.
 
 ## Erőforrás

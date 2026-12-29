@@ -171,17 +171,18 @@ A teljesítmény optimalizálása az Aspose.Slides használatakor:
 Az Aspose.Slides Java-ban történő prezentációk készítése egyszerre hatékony és rugalmas. A prezentációk inicializálásának, alakzatok hozzáadásának, szövegformázásának és a munka mentésének alapjainak megértésével automatizálhatja a diák létrehozásának számos aspektusát. Kísérletezzen tovább a speciális funkciók felfedezésével a ... oldalon. [Aspose dokumentáció](https://reference.aspose.com/slides/java/)Mit fogsz legközelebb létrehozni?
 
 ## GYIK szekció
-**1. kérdés:** Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?
-- **V:** Kezd azzal, hogy hozzáadod a könyvtárat a projektedhez, és beszerzel egy próbalicencet a [letöltési oldal](https://releases.aspose.com/slides/java/).
 
-**2. kérdés:** Formázhatok szöveget különböző betűtípusokkal ugyanazon a bekezdésen belül?
-- **V:** Igen, a bekezdéseken belüli egyes részekre egyedi formázási beállításokat is alkalmazhat.
+**Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**  
+Kezd azzal, hogy hozzáadod a könyvtárat a projektedhez, és beszerzel egy próbalicencet a [letöltési oldal](https://releases.aspose.com/slides/java/).
 
-**3. kérdés:** Hogyan kezelhetem a képeket az Aspose.Slides-ban?
-- **V:** Képeket a segítségével adhatsz hozzá `addPictureFrame()` metódus egy dia alakzatgyűjteményén.
+**Formázhatok szöveget különböző betűtípusokkal ugyanazon a bekezdésen belül?**  
+Igen, a bekezdéseken belüli egyes részekre egyedi formázási beállításokat is alkalmazhat.
 
-**4. negyedév:** Lehetséges prezentációkat konvertálni különböző formátumok között?
-- **V:** Feltétlenül! Használd a `save()` megfelelő módszerrel `SaveFormat` opciók.
+**Hogyan kezelhetem a képeket az Aspose.Slides-ban?**  
+Képeket a segítségével adhatsz hozzá `addPictureFrame()` metódus egy dia alakzatgyűjteményén.
+
+**Lehetséges prezentációkat konvertálni különböző formátumok között?**  
+Feltétlenül! Használd a `save()` megfelelő módszerrel `SaveFormat` opciók.
 
 **5. kérdés:** Milyen gyakori problémák merülhetnek fel az Aspose.Slides használatakor, és hogyan oldhatom meg őket?
 - **V:** Győződjön meg arról, hogy a könyvtár verziója naprakész, és ellenőrizze a hiányzó függőségeket. Tekintse meg a következőt: [Aspose fórumok](https://forum.aspose.com/c/slides/11) közösségi támogatásért.

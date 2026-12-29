@@ -122,20 +122,21 @@ Most már megtanultad, hogyan állíthatsz be és szabhatsz testre diaátmenetek
 Fedezze fel az Aspose.Slides által kínált további funkciókat, amelyekkel tovább automatizálhatja és javíthatja PowerPoint-feladatait. Kísérletezzen különböző átmeneti effektusokkal, hogy megtalálja az igényeinek leginkább megfelelőt.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides-t licenc nélkül?**
-V: Igen, az ingyenes próbaverzióval korlátozásokkal használhatod.
 
-**2. kérdés: Hogyan kezelhetek több átmenettel rendelkező diát?**
-A: Végigmegy minden diákon, és egyenként beállítja az átmenet tulajdonságait.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, az ingyenes próbaverzióval korlátozásokkal használhatod.
 
-**3. kérdés: Támogatott a videóátmenetek?**
-A: Az Aspose.Slides támogatja a multimédiás elemek hozzáadását, de nem a közvetlen videóátmeneteket.
+**Hogyan kezelhetek több átmenettel rendelkező diát?**  
+Végigmegy minden diákon, és egyenként beállítja az átmenet tulajdonságait.
 
-**4. kérdés: Milyen egyéb effektusok alkalmazhatók a diákra?**
-A: Az átmenetek mellett animációkat, hiperhivatkozásokat és egyebeket is hozzáadhat.
+**Támogatott a videóátmenetek?**  
+Az Aspose.Slides támogatja a multimédiás elemek hozzáadását, de nem a közvetlen videóátmeneteket.
 
-**5. kérdés: Hogyan oldhatom meg a szkripttel kapcsolatos problémákat?**
-V: Győződjön meg arról, hogy a környezete megfelelően van beállítva, és a részletes hibaelhárítási tippekért tekintse meg az Aspose dokumentációját.
+**Milyen egyéb effektusok alkalmazhatók a diákra?**  
+Az átmenetek mellett animációkat, hiperhivatkozásokat és egyebeket is hozzáadhat.
+
+**Hogyan oldhatom meg a szkripttel kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a környezete megfelelően van beállítva, és a részletes hibaelhárítási tippekért tekintse meg az Aspose dokumentációját.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

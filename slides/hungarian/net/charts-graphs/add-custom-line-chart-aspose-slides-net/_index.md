@@ -158,20 +158,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a következő projek
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides for .NET-et más programozási nyelvekkel?**
-V1: Igen, bár a példák C#-ban vannak megadva, az Aspose.Slides minden olyan nyelvvel kompatibilis, amely támogatja a .NET-et.
+**Használhatom az Aspose.Slides for .NET-et más programozási nyelvekkel?**  
+Igen, bár a példák C#-ban vannak megadva, az Aspose.Slides minden olyan nyelvvel kompatibilis, amely támogatja a .NET-et.
 
-**2. kérdés: Van-e korlátozás a hozzáadható diák vagy diagramok számára?**
-A2: Az Aspose.Slides nem szab szigorú korlátokat; a teljesítmény azonban a rendszer erőforrásaitól és a prezentáció összetettségétől függően változhat.
+**Van-e korlátozás a hozzáadható diák vagy diagramok számára?**  
+Az Aspose.Slides nem szab szigorú korlátokat; a teljesítmény azonban a rendszer erőforrásaitól és a prezentáció összetettségétől függően változhat.
 
-**3. kérdés: Hogyan módosíthatom a vonal színét a hozzáadás után?**
-A3: Módosíthatja a `SolidFillColor.Color` a vonal alakjának tulajdonságát bármikor módosíthatja a megjelenésének frissítéséhez.
+**Hogyan módosíthatom a vonal színét a hozzáadás után?**  
+Módosíthatja a `SolidFillColor.Color` a vonal alakjának tulajdonságát bármikor módosíthatja a megjelenésének frissítéséhez.
 
-**4. kérdés: Hozzáadhatok több vonalat vagy alakzatot egyetlen diagramhoz?**
-A4: Természetesen annyi egyéni elemet adhatsz hozzá, amennyire szükséged van, ha megismételed az alakzatok hozzáadásának lépéseit különböző paraméterekkel.
+**Hozzáadhatok több vonalat vagy alakzatot egyetlen diagramhoz?**  
+Természetesen annyi egyéni elemet adhatsz hozzá, amennyire szükséged van, ha megismételed az alakzatok hozzáadásának lépéseit különböző paraméterekkel.
 
-**5. kérdés: Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**
-A5: Segítséget találhatsz az Aspose-ban [támogató fórum](https://forum.aspose.com/c/slides/11) vagy útmutatásért tekintse meg a kiterjedt dokumentációjukat.
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+Segítséget találhatsz az Aspose-ban [támogató fórum](https://forum.aspose.com/c/slides/11) vagy útmutatásért tekintse meg a kiterjedt dokumentációjukat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

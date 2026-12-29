@@ -123,19 +123,19 @@ Fedezd fel az Aspose.Slides további funkcióit, például animációk hozzáad�
 Próbáld ki ezeket a technikákat a következő projektedben, és tapasztald meg a különbséget!
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**  
+**Mi az Aspose.Slides Java-hoz?**  
 Ez egy átfogó könyvtár, amely lehetővé teszi a Java-fejlesztők számára PowerPoint-bemutatók programozott létrehozását, kezelését és konvertálását.
 
-**2. kérdés: Hogyan kezelhetem a különböző szövegkeret-alakzatokat a bemutatómban?**  
+**Hogyan kezelhetem a különböző szövegkeret-alakzatokat a bemutatómban?**  
 Ellenőrizze az alakzat típusát, mielőtt hozzáférne hozzá `TextFrame` a hibák elkerülése érdekében. Használja `if (shape instanceof AutoShape)` érvényesítéshez.
 
-**3. kérdés: Beállíthatom egyszerre több bekezdés sorközét?**  
+**Beállíthatom egyszerre több bekezdés sorközét?**  
 Igen, a szövegkeret összes bekezdésén végighaladva szükség szerint alkalmazza a formázási beállításokat.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel a sorköz beállításával kapcsolatban?**  
+**Milyen gyakori problémák merülhetnek fel a sorköz beállításával kapcsolatban?**  
 4. válasz: Gyakori problémák lehetnek a helytelen alakzattípusok vagy a helytelenül konfigurált fájlelérési utak. A hibák elkerülése érdekében gondoskodjon a helyes importálásról és elérési út konfigurációról.
 
-**5. kérdés: Hogyan oldhatom meg a teljesítményproblémákat az Aspose.Slides Java-ban történő használatakor?**  
+**Hogyan oldhatom meg a teljesítményproblémákat az Aspose.Slides Java-ban történő használatakor?**  
 Figyelje a memóriahasználatot, optimalizálja az egyszerre betöltött diák számát, és győződjön meg arról, hogy kompatibilis JDK-verziót használ.
 
 ## Erőforrás

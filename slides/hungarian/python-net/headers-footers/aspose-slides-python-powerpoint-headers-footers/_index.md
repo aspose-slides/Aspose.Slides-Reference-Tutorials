@@ -151,20 +151,20 @@ Következő lépések? Próbáld ki ezt a megoldást a következő projektedben,
 
 ## GYIK szekció
 
-**1. kérdés: Mi van, ha hibákba ütközöm a telepítés során?**
-V1: Győződjön meg arról, hogy a Python megfelelően van telepítve, és próbáljon meg virtuális környezetet használni a függőségek kezeléséhez.
+**Mi van, ha hibákba ütközöm a telepítés során?**  
+Győződjön meg arról, hogy a Python megfelelően van telepítve, és próbáljon meg virtuális környezetet használni a függőségek kezeléséhez.
 
-**2. kérdés: Hogyan kezelhetem az Aspose.Slides különböző verzióit?**
+**Hogyan kezelhetem az Aspose.Slides különböző verzióit?**  
 2. válasz: A verzióspecifikus funkciókat vagy korlátozásokat a dokumentációban találja.
 
-**3. kérdés: Alkalmazhatom ezt az elsőn kívül más diákra is?**
-A3: Igen, iteráljam végig `presentation.slides` és szükség szerint alkalmazza a módosításokat.
+**Alkalmazhatom ezt az elsőn kívül más diákra is?**  
+Igen, iteráljam végig `presentation.slides` és szükség szerint alkalmazza a módosításokat.
 
-**4. kérdés: Milyen gyakori problémák vannak a fejléc/lábléc láthatóságával kapcsolatban?**
-A4: Győződjön meg arról, hogy a prezentáció formátuma támogatja ezeket az elemeket; szükség esetén ellenőrizze a diák elrendezését a PowerPointban.
+**Milyen gyakori problémák vannak a fejléc/lábléc láthatóságával kapcsolatban?**  
+Győződjön meg arról, hogy a prezentáció formátuma támogatja ezeket az elemeket; szükség esetén ellenőrizze a diák elrendezését a PowerPointban.
 
-**5. kérdés: Hogyan automatizálhatom a diák frissítéseit az Aspose.Slides használatával?**
-A5: Python szkriptek használata prezentációk programozott módosításához, szükség szerint külső forrásokból származó adatok integrálásával.
+**Hogyan automatizálhatom a diák frissítéseit az Aspose.Slides használatával?**  
+Python szkriptek használata prezentációk programozott módosításához, szükség szerint külső forrásokból származó adatok integrálásával.
 
 ## Erőforrás
 

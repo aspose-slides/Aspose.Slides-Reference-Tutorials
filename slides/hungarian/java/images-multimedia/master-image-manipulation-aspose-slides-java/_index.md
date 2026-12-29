@@ -184,19 +184,19 @@ Készen állsz, hogy új készségeidet a gyakorlatban is alkalmazd? Merülj el 
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**  
+**Mi az Aspose.Slides Java-hoz?**  
 **Egy**Ez egy olyan könyvtár, amely lehetővé teszi prezentációk programozott létrehozását, módosítását és mentését Java használatával.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Slides-t Maven használatával?**  
+**Hogyan telepíthetem az Aspose.Slides-t Maven használatával?**  
 **Egy**: Adja hozzá a függőséget a `pom.xml` fájlt, ahogy fentebb látható.
 
-**3. kérdés: Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
 **Egy**Igen, az Aspose kínál könyvtárakat .NET-hez, C++-hoz és egyebekhez. Nézd meg a [dokumentáció](https://reference.aspose.com/) a részletekért.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
 **Egy**Optimalizálja kódját hatékony erőforrás-kezeléssel és hatékony adatstruktúrák használatával.
 
-**5. kérdés: Van ingyenes verziója az Aspose.Slides-nak?**  
+**Van ingyenes verziója az Aspose.Slides-nak?**  
 **Egy**Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/slides/java/) hogy tesztelje a tulajdonságait.
 
 ## Erőforrás

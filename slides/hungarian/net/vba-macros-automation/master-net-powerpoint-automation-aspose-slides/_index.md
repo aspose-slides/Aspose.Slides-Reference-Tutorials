@@ -189,11 +189,11 @@ Most már átfogó ismeretekkel rendelkezel arról, hogyan használható az Aspo
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a prezentációmban lévő nagyszámú diát?**
+**Hogyan kezeljem a prezentációmban lévő nagyszámú diát?**  
 1. válasz: A teljesítmény fenntartása érdekében érdemes lehet kötegelt diákat feldolgozni és aszinkron módszereket használni. Ezenkívül a hatékony memóriakezelést is biztosítani kell az objektumok eltávolításával, amikor már nincs rájuk szükség.
 
-**2. kérdés: Az Aspose.Slides for .NET működik mind a PPT, mind a PPTX formátumokkal?**
-A2: Igen, az Aspose.Slides számos PowerPoint fájlformátumot támogat, beleértve a PPT és a PPTX formátumokat is. Könnyen betölthet, szerkeszthet és menthet prezentációkat ezekben a formátumokban.
+**Az Aspose.Slides for .NET működik mind a PPT, mind a PPTX formátumokkal?**  
+Igen, az Aspose.Slides számos PowerPoint fájlformátumot támogat, beleértve a PPT és a PPTX formátumokat is. Könnyen betölthet, szerkeszthet és menthet prezentációkat ezekben a formátumokban.
 
-**3. kérdés: Milyen gyakori felhasználási esetei vannak az Aspose.Slides-nak .NET-ben?**
-A3: A gyakori használati esetek közé tartozik a jelentéskészítés automatizálása, prezentációs sablonok létrehozása, diák frissítése adatbázisokból származó adatokkal, valamint prezentációk javítása SmartArt és más vizuális elemekkel.
+**Milyen gyakori felhasználási esetei vannak az Aspose.Slides-nak .NET-ben?**  
+A gyakori használati esetek közé tartozik a jelentéskészítés automatizálása, prezentációs sablonok létrehozása, diák frissítése adatbázisokból származó adatokkal, valamint prezentációk javítása SmartArt és más vizuális elemekkel.

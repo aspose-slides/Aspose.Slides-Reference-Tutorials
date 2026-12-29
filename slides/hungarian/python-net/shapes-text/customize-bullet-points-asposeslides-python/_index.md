@@ -189,17 +189,17 @@ Próbáld ki a fenti módszerek megvalósítását egy minta prezentációban, h
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A1: Használat `pip install aspose.slides` a könyvtár letöltéséhez és telepítéséhez.
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+Használat `pip install aspose.slides` a könyvtár letöltéséhez és telepítéséhez.
 
-**2. kérdés: A számozott felsorolásjelek színeit is testreszabhatom?**
-V2: Igen, a szimbólumfelsorolásokhoz hasonlóan beállíthat egyéni RGB-értékeket a színes számozáshoz.
+**A számozott felsorolásjelek színeit is testreszabhatom?**  
+Igen, a szimbólumfelsorolásokhoz hasonlóan beállíthat egyéni RGB-értékeket a színes számozáshoz.
 
-**3. kérdés: Mi van, ha a prezentációm nem mentődik el megfelelően?**
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
 3. válasz: Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes és elérhető. Szükség esetén ellenőrizze a fájlengedélyeket.
 
-**4. kérdés: Hogyan kezeljem az inicializálás során fellépő hibákat?**
+**Hogyan kezeljem az inicializálás során fellépő hibákat?**  
 4. válasz: Ellenőrizze a Python környezet beállításait, győződjön meg arról, hogy minden függőség telepítve van, és ellenőrizze a licencelési problémákat.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Slides ingyenes próbaverziójának használatához?**
+**Vannak-e korlátozások az Aspose.Slides ingyenes próbaverziójának használatához?**  
 5. válasz: Az ingyenes próbaverzió bizonyos funkciókat korlátozhat; a teljes funkcionalitás érdekében érdemes lehet ideiglenes licencet vásárolni.

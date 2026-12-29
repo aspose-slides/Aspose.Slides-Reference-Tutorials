@@ -164,20 +164,21 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be, érhetsz el, ani
 Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbáld ki ezeket a technikákat még ma!
 
 ## GYIK szekció
-**1. kérdés: Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-A1: Ez egy könyvtár PowerPoint fájlok programozott létrehozásához és kezeléséhez.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-A2: Használat `pip install aspose.slides` hogy könnyen hozzáadhassa a környezetéhez.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy könyvtár PowerPoint fájlok programozott létrehozásához és kezeléséhez.
 
-**3. kérdés: Mindenféle diagramot animálhatok ezzel a módszerrel?**
-A3: Igen, de győződjön meg arról, hogy a diagramot helyesen azonosítják és támogatják a könyvtár funkciói.
+**Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+Használat `pip install aspose.slides` hogy könnyen hozzáadhassa a környezetéhez.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel diagramok animálásakor?**
+**Mindenféle diagramot animálhatok ezzel a módszerrel?**  
+Igen, de győződjön meg arról, hogy a diagramot helyesen azonosítják és támogatják a könyvtár funkciói.
+
+**Milyen gyakori problémák merülnek fel diagramok animálásakor?**  
 4. válasz: Az alakzatok téves azonosítása vagy a helytelen idővonal-beállítások animációs hibákhoz vezethetnek. Ellenőrizze az indexeket és a paramétereket.
 
-**5. kérdés: Vannak-e költségek az Aspose.Slides Pythonhoz való használatának?**
-V5: Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása szükséges lehet.
+**Vannak-e költségek az Aspose.Slides Pythonhoz való használatának?**  
+Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása szükséges lehet.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/)

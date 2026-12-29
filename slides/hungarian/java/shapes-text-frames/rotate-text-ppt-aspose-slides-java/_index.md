@@ -144,20 +144,21 @@ Megtanultad, hogyan forgathatod el a szöveget PowerPoint diákon az Aspose.Slid
 Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld ki ezeket a technikákat a következő prezentációs projektedben!
 
 ## GYIK szekció
-**1. kérdés: Hogyan módosíthatom a szöveg elforgatási szögét 270 foktól eltérő értékre?**
-A1: Használat `setTextVerticalType(TextVerticalType.Vertical90)` 90 fokos forgatáshoz, vagy a szögek programozott beállításához egyéni módszerekkel.
 
-**2. kérdés: Képes az Aspose.Slides kezelni a sok diából álló nagyméretű prezentációkat?**
-A2: Igen, de a teljesítmény fenntartása érdekében gondoskodjon hatékony erőforrás-gazdálkodásról és optimalizálja a diák tartalmát.
+**Hogyan módosíthatom a szöveg elforgatási szögét 270 foktól eltérő értékre?**  
+Használat `setTextVerticalType(TextVerticalType.Vertical90)` 90 fokos forgatáshoz, vagy a szögek programozott beállításához egyéni módszerekkel.
 
-**3. kérdés: Lehetséges-e a szöveg elforgatása diagramokon vagy táblázatokon belül PowerPointban Java használatával?**
+**Képes az Aspose.Slides kezelni a sok diából álló nagyméretű prezentációkat?**  
+Igen, de a teljesítmény fenntartása érdekében gondoskodjon hatékony erőforrás-gazdálkodásról és optimalizálja a diák tartalmát.
+
+**Lehetséges-e a szöveg elforgatása diagramokon vagy táblázatokon belül PowerPointban Java használatával?**  
 3. válasz: Bár a közvetlen forgatás nem érhető el, a diagram vagy táblázat elemeit alakzatokként manipulálhatja hasonló hatások eléréséhez.
 
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-A4: Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy a fejlesztés során teljes funkcionalitási hozzáférést kérjen.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy a fejlesztés során teljes funkcionalitási hozzáférést kérjen.
 
-**5. kérdés: Mely platformok támogatják az Aspose.Slides integrációval rendelkező Java alkalmazásokat?**
-A5: Az alkalmazások bármilyen, Java-t támogató platformon futtathatók, beleértve a Windowst, a macOS-t és a Linuxot.
+**Mely platformok támogatják az Aspose.Slides integrációval rendelkező Java alkalmazásokat?**  
+Az alkalmazások bármilyen, Java-t támogató platformon futtathatók, beleértve a Windowst, a macOS-t és a Linuxot.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java-hoz](https://reference.aspose.com/slides/java/)

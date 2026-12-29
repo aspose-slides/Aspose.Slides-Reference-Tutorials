@@ -122,19 +122,19 @@ Fedezze fel a további funkciókat a következő helyen: [Aspose dokumentáció]
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides .NET-et Linux környezetben?**
+**Használhatom az Aspose.Slides .NET-et Linux környezetben?**  
 Igen, az Aspose.Slides kompatibilis a .NET Core-ral, így többplatformos környezetekben is futtatható, beleértve a Linuxot is.
 
-**2. kérdés: Milyen fájlformátumokat támogat az Aspose.Slides a prezentációk betöltéséhez és mentéséhez?**
+**Milyen fájlformátumokat támogat az Aspose.Slides a prezentációk betöltéséhez és mentéséhez?**  
 Az Aspose.Slides támogatja a PPT, PPTX, PDF és más fájlokat. Ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/net/) támogatott formátumok teljes listájáért.
 
-**3. kérdés: Vannak-e költségek az Aspose.Slides .NET használatának a projektjeimben?**
+**Vannak-e költségek az Aspose.Slides .NET használatának a projektjeimben?**  
 Bár használhatsz egy ingyenes próbaverziót, érdemes lehet kereskedelmi célú licencet beszerezni a teljes funkcionalitás feloldásához és a korlátozások megszüntetéséhez.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
 Optimalizálja a teljesítményt a diák egyenkénti feldolgozásával és az Aspose aszinkron funkcióinak kihasználásával.
 
-**5. kérdés: Módosíthatom a diák tartalmát az Aspose.Slides .NET segítségével?**
+**Módosíthatom a diák tartalmát az Aspose.Slides .NET segítségével?**  
 Igen, programozottan könnyedén manipulálhatsz szöveget, képeket, alakzatokat és egyéb elemeket a diákon belül.
 
 ## Erőforrás

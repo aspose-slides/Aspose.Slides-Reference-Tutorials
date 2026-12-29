@@ -133,20 +133,20 @@ Következő lépésként fedezd fel az Aspose.Slides további funkcióit, hogy m
 
 ## GYIK szekció
 
-**1. kérdés: Milyen előfeltételei vannak az Aspose.Slides Pythonnal való használatának?**
-V1: Telepítenie kell a Python 3.x-et, a pip-et és egy szövegszerkesztőt vagy IDE-t.
+**Milyen előfeltételei vannak az Aspose.Slides Pythonnal való használatának?**  
+Telepítenie kell a Python 3.x-et, a pip-et és egy szövegszerkesztőt vagy IDE-t.
 
-**2. kérdés: Hogyan kezelhetem a makróhivatkozások beállításakor fellépő hibákat?**
+**Hogyan kezelhetem a makróhivatkozások beállításakor fellépő hibákat?**  
 2. válasz: Használjon try-except blokkokat a fájlhozzáféréssel vagy a használt verzióban nem támogatott funkciókkal kapcsolatos kivételek észlelésére.
 
-**3. kérdés: Ingyenesen használhatom az Aspose.Slides-t?**
+**Ingyenesen használhatom az Aspose.Slides-t?**  
 3. válasz: Igen, elérhető egy próbalicenc, amely ideiglenesen lehetővé teszi a teljes funkcionalitás használatát. Látogassa meg a következőt: [Aspose weboldala](https://releases.aspose.com/slides/python-net/) hogy letölthesd.
 
-**4. kérdés: Mi a teendő, ha a makró nem fut le kattintásra?**
+**Mi a teendő, ha a makró nem fut le kattintásra?**  
 4. válasz: Győződjön meg arról, hogy a makró neve pontosan megegyezik a bemutatóban definiált nevével, és ellenőrizze a makrókódban található szintaktikai hibákat.
 
-**5. kérdés: Az Aspose.Slides kompatibilis az összes PowerPoint verzióval?**
-A5: Az Aspose.Slides számos PowerPoint formátumot támogat, de mindig ellenőrizze a kompatibilitást, ha régebbi vagy újabb verziókkal dolgozik.
+**Az Aspose.Slides kompatibilis az összes PowerPoint verzióval?**  
+Az Aspose.Slides számos PowerPoint formátumot támogat, de mindig ellenőrizze a kompatibilitást, ha régebbi vagy újabb verziókkal dolgozik.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatásért tekintse meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/).

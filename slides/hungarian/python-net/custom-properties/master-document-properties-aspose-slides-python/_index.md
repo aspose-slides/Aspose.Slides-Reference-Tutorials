@@ -132,20 +132,20 @@ Alkalmazd a tanultakat egy valós projektben! Kísérletezz különböző titkos
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides Pythonhoz?**
-A1: Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-bemutatókkal való munkát Python használatával.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-bemutatókkal való munkát Python használatával.
 
-**2. kérdés: Használhatom az Aspose.Slides-t licenc nélkül?**
-V2: Igen, de korlátozásokkal. Fontolja meg próbaverzió vagy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg próbaverzió vagy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
 
-**3. kérdés: Hogyan kezelhetem a titkosított dokumentum tulajdonságait?**
-A3: Használja a `protection_manager.encrypt()` módszer a titkosítási jelszavak beállítására és kezelésére.
+**Hogyan kezelhetem a titkosított dokumentum tulajdonságait?**  
+Használja a `protection_manager.encrypt()` módszer a titkosítási jelszavak beállítására és kezelésére.
 
-**4. kérdés: Melyek a legjobb gyakorlatok a memóriakezeléshez Pythonban az Aspose.Slides használatakor?**
-A4: Mindig zárva `Presentation` használat után azonnal távolítsa el a tárgyakat az erőforrások hatékony felszabadítása érdekében.
+**Melyek a legjobb gyakorlatok a memóriakezeléshez Pythonban az Aspose.Slides használatakor?**  
+Mindig zárva `Presentation` használat után azonnal távolítsa el a tárgyakat az erőforrások hatékony felszabadítása érdekében.
 
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) közösségi és szakmai támogatásért.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) közösségi és szakmai támogatásért.
 
 ## Erőforrás
 

@@ -161,19 +161,19 @@ Készen állsz az indulásra? Próbáld ki ezt a megoldást a következő .NET p
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
 Igen, az Aspose.Slides elérhető Java, Python és más nyelveken.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
 Fontolja meg a diák darabokban történő feldolgozását és aszinkron metódusok használatát az erőforrások jobb kezelése érdekében.
 
-**3. kérdés: Van mód képek hozzáadására a prezentációhoz?**  
+**Van mód képek hozzáadására a prezentációhoz?**  
 Feltétlenül! Használd `presentation.Slides[0].Shapes.AddPictureFrame()` a képfájl-folyamoddal.
 
-**4. kérdés: Milyen formátumokba menthetem a prezentációkat a PPTX mellett?**  
+**Milyen formátumokba menthetem a prezentációkat a PPTX mellett?**  
 Az Aspose.Slides több formátumban, például PDF-ben és ODP-ben is támogatja a mentést.
 
-**5. kérdés: Hogyan oldhatom meg a streamekkel kapcsolatos gyakori problémákat?**  
+**Hogyan oldhatom meg a streamekkel kapcsolatos gyakori problémákat?**  
 Biztosítsa a patakok megfelelő ártalmatlanítását a következők használatával: `using` utasítások a memóriaszivárgások vagy hozzáférés-megsértések megelőzése érdekében.
 
 ## Erőforrás

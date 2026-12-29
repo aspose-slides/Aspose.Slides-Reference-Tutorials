@@ -193,25 +193,20 @@ A következő lépések közé tartozik az Aspose.Slides további funkcióinak f
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides-t anélkül, hogy azonnal licencet vásárolnék?**
+**Használhatom az Aspose.Slides-t anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, ingyenes próbaverzióval kezdheti, majd szükség esetén ideiglenes licencet is választhat.
 
-V1: Igen, ingyenes próbaverzióval kezdheti, majd szükség esetén ideiglenes licencet is választhat.
+**Melyek a fő különbségek a PDF/A-1a és az A1b megfelelőség között?**  
+A PDF/A-1a biztosítja az összes tartalom beágyazását, míg az A1b a vizuális megjelenésre összpontosít betűtípusok beágyazása nélkül.
 
-**2. kérdés: Melyek a fő különbségek a PDF/A-1a és az A1b megfelelőség között?**
+**Hogyan biztosíthatom, hogy a dokumentumaim PDF/UA használatával hozzáférhetőek legyenek?**  
+A PdfUa megfelelőségi beállításával a `PdfOptions`, gondoskodsz arról, hogy a dokumentumod megfeleljen az akadálymentesítési szabványoknak.
 
-A2: A PDF/A-1a biztosítja az összes tartalom beágyazását, míg az A1b a vizuális megjelenésre összpontosít betűtípusok beágyazása nélkül.
+**Mit tegyek, ha lassú a konverziós folyamat?**  
+Optimalizálás a memória hatékony kezelésével és a fájlok kötegelt feldolgozásával.
 
-**3. kérdés: Hogyan biztosíthatom, hogy a dokumentumaim PDF/UA használatával hozzáférhetőek legyenek?**
-
-V3: A PdfUa megfelelőségi beállításával a `PdfOptions`, gondoskodsz arról, hogy a dokumentumod megfeleljen az akadálymentesítési szabványoknak.
-
-**4. kérdés: Mit tegyek, ha lassú a konverziós folyamat?**
-
-A4: Optimalizálás a memória hatékony kezelésével és a fájlok kötegelt feldolgozásával.
-
-**5. kérdés: Hol találok további információt az Aspose.Slides Java-hoz készült verziójáról?**
-
-A5: Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további információt az Aspose.Slides Java-hoz készült verziójáról?**  
+Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 
