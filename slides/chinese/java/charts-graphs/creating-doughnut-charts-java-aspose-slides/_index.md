@@ -76,7 +76,7 @@ weight: 1
 
 让我们开始设置环境吧！
 
-## 常见问题快速解答
+## 快速答案
 - **哪个库可以创建 doughnut chart java？** Aspose.Slides for Java.
 - **创建基本环形图需要多少行代码？** 大约 8–10 行（在实例化 Presentation 之后）。
 - **我可以更改环孔大小吗？** 可以，`setHoleSize(double)` 方法接受 0 % 到 100 % 的值。

@@ -19,7 +19,7 @@ Java を使って PowerPoint プレゼンテーションに地理データを視
 
 さあ、始めましょう！
 
-## よくある質問
+## クイック回答
 - **What can I visualize?** 国別売上、GDP、環境指標など、あらゆる地理データ。  
 - **Which library is required?** Aspose.Slides for Java（最新バージョン）。  
 - **Do I need a license?** 開発には無料トライアルで十分です。製品版では永続ライセンスが必要です。  
