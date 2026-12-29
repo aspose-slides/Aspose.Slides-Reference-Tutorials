@@ -344,9 +344,9 @@ Ezzel az útmutatóval megtanulta, hogyan **hozzon létre halmozott oszlopdiagra
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-22  
+**Tesztelve:** Aspose.Slides 25.4 (jdk16 classifier)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

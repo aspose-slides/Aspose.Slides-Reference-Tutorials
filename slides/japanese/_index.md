@@ -225,6 +225,6 @@ A: ストリーミング API と `PresentationOptimizer` クラスを使用し�
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.Slides 24.12 for .NET, Java, and Python  
-**Author:** Aspose
+**最終更新日:** 2025-12-22  
+**テスト環境:** Aspose.Slides 24.12 for .NET, Java, and Python  
+**作者:** Aspose

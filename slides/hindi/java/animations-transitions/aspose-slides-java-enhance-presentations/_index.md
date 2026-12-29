@@ -305,9 +305,9 @@ A: API डेटा को स्ट्रीम करता है और `pre
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-11-16  
+**परीक्षित संस्करण:** Aspose.Slides for Java 25.4 (jdk16)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

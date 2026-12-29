@@ -245,7 +245,7 @@ A: Ett diagram kan ha upp till 256 legendposter, begränsat endast av antalet da
 
 **Senast uppdaterad:** 2026-08-06  
 **Testat med:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

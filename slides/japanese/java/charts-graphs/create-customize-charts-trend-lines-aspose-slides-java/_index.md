@@ -260,9 +260,9 @@ A: はい、購入した Aspose.Slides ライセンスは評価制限を解除�
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**最終更新日:** 2026-08-21  
+**テスト環境:** Aspose.Slides for Java 25.4  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -327,9 +327,9 @@ IShape shape = slide.getShapes().get_Item(0);
 - **Ücretsiz Deneme:** Lisans olmadan tüm özellikleri değerlendirmek için deneme sürümünü başlatın.  
 - **Geçici Lisans:** Kısa vadeli anahtar için [Aspose web sitesini](https://purchase.aspose.com/temporary-license/) ziyaret edin.  
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-23  
+**Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

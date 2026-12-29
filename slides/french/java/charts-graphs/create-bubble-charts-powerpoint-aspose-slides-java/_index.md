@@ -239,9 +239,9 @@ R : Absolument. Vous pouvez personnaliser les couleurs, polices, bordures et �
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-17  
+**Testé avec :** Aspose.Slides for Java 25.4 (jdk16)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -252,9 +252,9 @@ A: 可以 — 您可使用標準 Java I/O 串流直接從 AWS S3、Azure Blob �
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**最後更新：** 2026-05-18  
+**測試環境：** Aspose.Slides for Java 25.4  
+**作者：** Aspose  
 
 ## 相關教學
 

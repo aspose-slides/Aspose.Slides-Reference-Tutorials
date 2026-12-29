@@ -255,9 +255,9 @@ Nyní máte kompletní, end‑to‑end návod pro **přidání seskupeného slou
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Slides 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-02  
+**Testováno s:** Aspose.Slides 25.4 for Java (JDK 16)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

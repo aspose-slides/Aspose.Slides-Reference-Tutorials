@@ -253,9 +253,9 @@ A: はい、標準的な Java I/O ストリームを使用して AWS S3、Azure 
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**最終更新日:** 2026-05-18  
+**テスト環境:** Aspose.Slides for Java 25.4  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

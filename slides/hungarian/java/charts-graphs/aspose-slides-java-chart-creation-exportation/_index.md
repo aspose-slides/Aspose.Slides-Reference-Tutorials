@@ -188,9 +188,9 @@ A: Használd a `chart.getChartData().setExternalWorkbook(null)` metódust a munk
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-03  
+**Tesztelve:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.slides.Presentation;

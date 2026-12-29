@@ -244,9 +244,9 @@ A: 공식 Aspose.Slides 문서에 풍부한 샘플과 API 레퍼런스가 제공
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-22  
+**테스트 환경:** Aspose.Slides for Java 24.5 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -299,9 +299,9 @@ Pronto para dar vida aos seus dados? Mergulhe e veja o impacto que gráficos ani
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Última atualização:** 2026-12-12  
+**Testado com:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

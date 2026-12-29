@@ -168,9 +168,9 @@ A: Aspose предлагает лицензии **per‑core** или **per‑se
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-23  
+**Тестировано с:** Aspose.Slides for Java 25.4  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -239,9 +239,9 @@ R : La version Java est multiplateforme et fonctionne sous Windows, Linux et m
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-22  
+**Testé avec :** Aspose.Slides for Java 25.4  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

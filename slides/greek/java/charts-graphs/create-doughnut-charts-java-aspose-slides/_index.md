@@ -220,9 +220,9 @@ A: Το Aspose.Slides 25.4 υποστηρίζει JDK 16 και νεότερ
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-16  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Συγγραφέας:** Aspose
 
 ```xml
 <dependency>

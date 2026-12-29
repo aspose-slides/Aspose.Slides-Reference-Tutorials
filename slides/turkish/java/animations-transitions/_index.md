@@ -244,8 +244,8 @@ A: Her `Portion` için `Effect.getTiming().setDelay(seconds)` özelliğini ayarl
 A: `Presentation.save("output", SaveFormat.Png)` kullanarak animasyonlu slaytı bir dizi görüntüye render edebilir ve bunları sırasıyla görüntüleyerek canlı animasyonu taklit edebilirsiniz.
 
 **Son Güncelleme:** 2026-10-13  
-**Tested With:** Aspose.Slides for Java 24.11  
-**Author:** Aspose
+**Test Edilen Versiyon:** Aspose.Slides for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

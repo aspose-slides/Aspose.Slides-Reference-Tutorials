@@ -308,9 +308,9 @@ W tym przewodniku nauczyłeś się, jak **java create area chart** oraz odczytyw
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-08  
+**Testowano z:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

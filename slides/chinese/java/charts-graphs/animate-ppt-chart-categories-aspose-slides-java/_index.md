@@ -236,9 +236,9 @@ presentation.save(outputDir + "/AnimatingCategoriesElements_out.pptx", SaveForma
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**最后更新：** 2026-05-29  
+**测试环境：** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**作者：** Aspose
 
 ## 相关教程
 

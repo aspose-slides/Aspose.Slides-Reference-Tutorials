@@ -248,9 +248,9 @@ Du har nu bemästrat kärnstegen för att **automate pptx manipulation java** me
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-29  
+**Testad med:** Aspose.Slides for Java 24.10  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

@@ -236,9 +236,9 @@ A: `new Presentation("existing.pptx")`로 파일을 로드하고, 동일한 API 
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-08  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

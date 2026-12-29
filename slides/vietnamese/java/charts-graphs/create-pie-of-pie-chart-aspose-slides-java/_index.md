@@ -237,9 +237,9 @@ Bạn giờ đã có một công thức hoàn chỉnh, sẵn sàng cho môi trư
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-17  
+**Kiểm tra với:** Aspose.Slides for Java 24.12  
+**Tác giả:** Aspose
 
 ## Các Hướng Dẫn Liên Quan
 

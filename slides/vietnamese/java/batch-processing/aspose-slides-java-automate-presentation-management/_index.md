@@ -266,9 +266,9 @@ Dưới đây là một vài kịch bản thực tế mà **tạo PPTX Java** t�
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Đã kiểm tra với: Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-01  
+**Kiểm tra với:** Đã kiểm tra với: Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

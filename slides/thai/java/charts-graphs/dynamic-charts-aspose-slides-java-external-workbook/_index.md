@@ -218,9 +218,9 @@ A5: แน่นอน. API ทำงานแบบ head‑less, ดังน�
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-06  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

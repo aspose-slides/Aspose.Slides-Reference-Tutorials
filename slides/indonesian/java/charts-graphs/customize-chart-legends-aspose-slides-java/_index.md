@@ -245,9 +245,9 @@ A: Sebuah diagram dapat memiliki hingga 256 entri legenda, terbatas hanya oleh j
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-06  
+**Diuji Dengan:** Aspose.Slides for Java 25.4  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

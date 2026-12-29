@@ -353,9 +353,9 @@ C: Hayır, Aspose.Slides for Java .NET sarmalayıcısı tip dönüşümünü oto
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-03  
+**Test Edilen Versiyon:** Aspose.Slides for Java 25.4  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

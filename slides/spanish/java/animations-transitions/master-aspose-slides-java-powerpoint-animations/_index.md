@@ -317,9 +317,9 @@ Con Aspose.Slides para Java, puedes:
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Última actualización:** 2026-06-13  
+**Probado con:** Aspose.Slides for Java 25.4 (jdk16)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

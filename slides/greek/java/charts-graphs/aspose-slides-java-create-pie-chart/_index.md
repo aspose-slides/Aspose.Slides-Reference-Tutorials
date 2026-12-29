@@ -236,9 +236,9 @@ A: Δείτε την επίσημη [Aspose.Slides Documentation](https://refere
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-08  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

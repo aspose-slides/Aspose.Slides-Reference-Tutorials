@@ -168,9 +168,9 @@ A: Aspose **per‑core** या **per‑server** लाइसेंस प्र
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-23  
+**परीक्षित संस्करण:** Aspose.Slides for Java 25.4  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

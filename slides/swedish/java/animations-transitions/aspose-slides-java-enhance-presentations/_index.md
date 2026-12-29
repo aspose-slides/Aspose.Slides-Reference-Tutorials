@@ -303,9 +303,9 @@ A: Iterera genom `cell.getTextFrame().getParagraphs()`, lokalisera den del som i
 **Q: Hanterar Aspose.Slides stora presentationer effektivt?**  
 A: API:et strömmar data och frigör resurser när `pres.dispose()` anropas, vilket hjälper med minneshantering för stora filer.
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-11-16  
+**Testad med:** Aspose.Slides for Java 25.4 (jdk16)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

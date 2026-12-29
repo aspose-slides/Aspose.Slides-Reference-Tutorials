@@ -147,9 +147,9 @@ Artık Aspose.Slides kullanarak Java'da **güneş patlaması** grafiklerini nas�
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-03  
+**Test Edilen Versiyon:** Aspose.Slides for Java 24.12  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

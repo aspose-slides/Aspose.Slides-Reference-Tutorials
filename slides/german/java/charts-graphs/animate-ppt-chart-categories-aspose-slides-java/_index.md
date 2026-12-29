@@ -238,9 +238,9 @@ A: Animationen werden im PPTX‑Format gespeichert und werden von modernen Deskt
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-05-29  
+**Getestet mit:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

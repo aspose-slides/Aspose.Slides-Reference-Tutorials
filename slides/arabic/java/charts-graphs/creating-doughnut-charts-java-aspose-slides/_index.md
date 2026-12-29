@@ -219,9 +219,9 @@ A: نعم. استخرج البيانات من قاعدة بيانات أو وا�
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-27  
+**تم الاختبار مع:** Aspose.Slides for Java 24.12  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

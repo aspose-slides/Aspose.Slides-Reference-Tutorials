@@ -401,9 +401,9 @@ A: A legújabb verzió mindig elérhető a `com.aspose:aspose-slides:25.4` (vagy
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-12  
+**Tesztelve:** Aspose.Slides for Java 25.4  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

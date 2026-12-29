@@ -255,9 +255,9 @@ A: ライブラリのバージョンを確認し、プレゼンテーション�
 
 ---
 
-**Last updated:** 2026-10-03  
-**Tested with:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**最終更新日:** 2026-10-03  
+**テスト環境:** Aspose.Slides for Java 25.4 (jdk16)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

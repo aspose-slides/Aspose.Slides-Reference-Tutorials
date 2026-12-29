@@ -218,6 +218,6 @@ A: Użyj `presentation.getProtectionManager().setPassword("yourPassword");` prze
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-26  
+**Testowano z:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose

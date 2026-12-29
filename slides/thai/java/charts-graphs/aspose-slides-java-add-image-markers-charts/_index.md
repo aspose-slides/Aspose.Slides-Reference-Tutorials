@@ -310,9 +310,9 @@ By following this guide you now know **how to use the Aspose Slides Maven Depend
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-03  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4 (jdk16)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

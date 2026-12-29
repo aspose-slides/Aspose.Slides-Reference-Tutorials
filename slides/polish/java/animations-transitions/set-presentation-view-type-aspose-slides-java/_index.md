@@ -196,6 +196,6 @@ O: Sprawdź, czy stała typu widoku odpowiada żądanemu trybowi i czy żaden in
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-12  
+**Testowano z:** Aspose.Slides 25.4 for Java  
+**Autor:** Aspose  

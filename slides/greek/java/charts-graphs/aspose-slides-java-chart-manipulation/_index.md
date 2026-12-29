@@ -203,9 +203,9 @@ presentation.save(YOUR_OUTPUT_DIRECTORY + "SetLayoutMode_outer.pptx", SaveFormat
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-08  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose
 
 ```xml
 <dependency>

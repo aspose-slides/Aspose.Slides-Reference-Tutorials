@@ -251,9 +251,9 @@ Teraz, gdy opanowałeś podstawy, możesz rozpocząć automatyzację prezentacji
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-18  
+**Testowano z:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose  
 
 ## Powiązane tutoriale
 

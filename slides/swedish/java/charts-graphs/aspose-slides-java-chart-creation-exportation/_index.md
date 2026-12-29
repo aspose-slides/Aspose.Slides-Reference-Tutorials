@@ -191,9 +191,9 @@ A: Använd `chart.getChartData().setExternalWorkbook(null)` för att bädda in a
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-03  
+**Testad med:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Författare:** Aspose  
 
 ```java
 import com.aspose.slides.Presentation;

@@ -235,9 +235,9 @@ A: Μια άδεια δωρεάν δοκιμής είναι επαρκής γι�
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-08  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

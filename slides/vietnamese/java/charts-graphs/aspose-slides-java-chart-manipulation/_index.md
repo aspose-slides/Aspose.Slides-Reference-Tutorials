@@ -201,9 +201,9 @@ Bắt đầu tạo các bản trình chiếu đẹp mắt với Aspose.Slides ch
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-08  
+**Kiểm tra với:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Tác giả:** Aspose
 
 ```xml
 <dependency>

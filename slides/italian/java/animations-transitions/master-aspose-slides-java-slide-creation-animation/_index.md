@@ -198,9 +198,9 @@ A: È disponibile una prova completamente funzionale; una licenza acquistata rim
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-18  
+**Testato con:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

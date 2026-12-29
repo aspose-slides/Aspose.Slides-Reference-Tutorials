@@ -238,9 +238,9 @@ R: Le animazioni sono memorizzate nel formato PPTX e sono supportate da PowerPoi
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-29  
+**Testato con:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

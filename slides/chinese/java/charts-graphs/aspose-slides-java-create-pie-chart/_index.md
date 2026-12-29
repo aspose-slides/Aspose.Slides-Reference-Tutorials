@@ -229,9 +229,9 @@ if (pres != null) pres.dispose();
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**最后更新：** 2026-07-08  
+**测试环境：** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**作者：** Aspose  
 
 ## Related Tutorials
 

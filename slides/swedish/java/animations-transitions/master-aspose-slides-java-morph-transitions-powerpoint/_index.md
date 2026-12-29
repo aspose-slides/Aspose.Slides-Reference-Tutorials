@@ -243,9 +243,9 @@ A: Utforska ytterligare `IMorphTransition`‑egenskaper som `MorphType.ByCharact
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-10-23  
+**Testad med:** Aspose.Slides 25.4 for Java  
+**Författare:** Aspose  
 
 ```xml
 <dependency>

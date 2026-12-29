@@ -227,9 +227,9 @@ Abbiamo illustrato come **aspose slides maven** ti consenta di **add chart to sl
 
 ---  
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides 25.4 for Java (jdk16)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-29  
+**Testato con:** Aspose.Slides 25.4 for Java (jdk16)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

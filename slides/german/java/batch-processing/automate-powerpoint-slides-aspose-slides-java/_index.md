@@ -292,9 +292,9 @@ A: Nein. Aspose.Slides ist eine reine Java‑Bibliothek und benötigt keine Offi
 **Q: Gibt es eine Möglichkeit, Folien in Bilder zu konvertieren?**  
 A: Ja, verwenden Sie die Methode `Slide.getThumbnail()`, um jede Folie als PNG, JPEG oder BMP zu rendern.
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java v25.4  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-05-23  
+**Getestet mit:** Aspose.Slides for Java v25.4  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

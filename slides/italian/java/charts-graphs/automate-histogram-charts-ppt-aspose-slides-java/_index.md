@@ -286,7 +286,7 @@ A: Aspose.Slides può leggere e scrivere sia `.ppt` che `.pptx`. Basta cambiare 
 
 ---
 
-**Last Updated:** 2026-06-28  
+**Ultimo aggiornamento:** 2026-06-28  
 **Testato con:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autore:** Aspose  
 

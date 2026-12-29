@@ -226,9 +226,9 @@ pres.save("DoughnutChartDemo.pptx", SaveFormat.Pptx);
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-16  
+**Тестировано с:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Автор:** Aspose
 
 ```xml
 <dependency>

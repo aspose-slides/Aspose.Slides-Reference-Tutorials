@@ -172,9 +172,9 @@ Artık Aspose.Slides for Java kullanarak PowerPoint'te **how to set transitions*
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides 24.9 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-18  
+**Test Edilen Versiyon:** Aspose.Slides 24.9 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

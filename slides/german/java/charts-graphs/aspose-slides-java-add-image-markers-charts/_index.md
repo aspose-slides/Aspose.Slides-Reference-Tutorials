@@ -311,9 +311,9 @@ Durch die Befolgung dieses Leitfadens wissen Sie jetzt **wie man die Aspose Slid
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-03  
+**Getestet mit:** Aspose.Slides for Java 25.4 (jdk16)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

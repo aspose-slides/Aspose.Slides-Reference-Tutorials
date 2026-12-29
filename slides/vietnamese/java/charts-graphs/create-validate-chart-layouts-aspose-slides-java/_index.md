@@ -239,9 +239,9 @@ A: Tài liệu chính thức của Aspose.Slides cung cấp nhiều mẫu và th
 - **Purchase and Trial**: Links to purchase or start a free trial are available on [Aspose's Purchase Page](https://purchase.aspose.com/buy) and [Free Trial Page](https://releases.aspose.com/slides/java/)  
 - **Support Forum**: For queries, visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-22  
+**Kiểm tra với:** Aspose.Slides for Java 24.5 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

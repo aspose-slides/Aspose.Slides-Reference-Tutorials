@@ -294,9 +294,9 @@ A: Ja, gebruik de `Slide.getThumbnail()`‑methode om elke dia te renderen als e
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java v25.4  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-23  
+**Getest met:** Aspose.Slides for Java v25.4  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

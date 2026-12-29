@@ -147,9 +147,9 @@ Je hebt nu een volledige, stap‑voor‑stap‑gids voor **how to create sunburs
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-03  
+**Getest met:** Aspose.Slides for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

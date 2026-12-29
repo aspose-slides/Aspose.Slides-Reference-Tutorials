@@ -269,9 +269,9 @@ A: Следите за потреблением памяти; переиспол
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Slides for Java latest version  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-06  
+**Тестировано с:** Aspose.Slides for Java latest version  
+**Автор:** Aspose
 
 ## Связанные учебники
 

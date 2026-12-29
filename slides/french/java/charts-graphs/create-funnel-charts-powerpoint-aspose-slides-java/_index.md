@@ -358,7 +358,7 @@ R : Une licence temporaire suffit pour l’évaluation ; une licence commerc
 
 ---
 
-**Last updated:** 2026-09-02  
+**Dernière mise à jour :** 2026-09-02  
 **Testé avec:** Aspose.Slides for Java 25.4 (jdk16)  
 **Auteur :** Aspose
 

@@ -301,9 +301,9 @@ A: Lặp qua `cell.getTextFrame().getParagraphs()`, tìm phần chứa “Total�
 **Q: Does Aspose.Slides handle large presentations efficiently?**  
 A: API truyền dữ liệu theo luồng và giải phóng tài nguyên khi gọi `pres.dispose()`, giúp quản lý bộ nhớ hiệu quả cho các tệp lớn.
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-11-16  
+**Kiểm tra với:** Aspose.Slides for Java 25.4 (jdk16)  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

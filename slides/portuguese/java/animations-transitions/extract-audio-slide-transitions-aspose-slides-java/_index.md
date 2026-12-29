@@ -194,9 +194,9 @@ Agora você tem um método completo e pronto para produção para **extrair áud
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-06-23  
+**Testado com:** Aspose.Slides 25.4 for Java  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

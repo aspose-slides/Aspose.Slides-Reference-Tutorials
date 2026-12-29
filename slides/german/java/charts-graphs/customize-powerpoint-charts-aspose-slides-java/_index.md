@@ -239,9 +239,9 @@ A5: Die Testlizenz kann Wasserzeichen hinzufügen und bestimmte Premium‑Funkti
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-07  
+**Getestet mit:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

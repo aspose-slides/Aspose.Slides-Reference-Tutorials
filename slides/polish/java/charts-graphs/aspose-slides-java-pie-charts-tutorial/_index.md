@@ -272,9 +272,9 @@ A: Absolutnie — Aspose.Slides dla Javy jest niezależny od platformy i działa
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-17  
+**Testowano z:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

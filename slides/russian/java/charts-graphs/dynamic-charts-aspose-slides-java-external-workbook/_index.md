@@ -220,9 +220,9 @@ A5: Absolutely. The API works head‑less, so you can generate or update present
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-06  
+**Тестировано с:** Aspose.Slides for Java 25.4  
+**Автор:** Aspose
 
 ## Связанные учебные материалы
 

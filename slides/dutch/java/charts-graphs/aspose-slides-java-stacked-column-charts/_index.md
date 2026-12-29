@@ -344,9 +344,9 @@ Door deze gids te volgen heeft u geleerd hoe u een **gestapelde kolomgrafiek** i
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.Slides 25.4 (jdk16 classifier)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

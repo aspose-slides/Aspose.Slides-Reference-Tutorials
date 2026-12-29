@@ -269,9 +269,9 @@ Cuando usa Aspose.Slides for Java, nunca está solo en su camino de desarrollo. 
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Slides for Java latest version  
-**Author:** Aspose
+**Última actualización:** 2026-12-06  
+**Probado con:** Aspose.Slides for Java latest version  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -320,9 +320,9 @@ A: The examples target Aspose.Slides 25.4 (jdk16) but earlier 24.x versions al
 
 ---
 
-**Last updated:** 2026-12-06  
-**Tested with:** Aspose.Slides 25.4 (jdk16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-06  
+**Testováno s:** Aspose.Slides 25.4 (jdk16)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

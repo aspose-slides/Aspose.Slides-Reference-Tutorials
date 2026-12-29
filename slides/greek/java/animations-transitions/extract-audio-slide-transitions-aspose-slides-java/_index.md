@@ -190,9 +190,9 @@ byte[] audio = transition.getSound().getBinaryData();
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-23  
+**Δοκιμάστηκε με:** Aspose.Slides 25.4 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

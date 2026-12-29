@@ -215,9 +215,9 @@ A7: Ano – Aspose.Slides zpracovává starší `.ppt` i moderní `.pptx` soubor
 - **Free Trial & Temporary License:** Začněte s bezplatnými zdroji nebo získáte dočasnou licenci na [Temporary Licenses](https://purchase.aspose.com/temporary-license/).  
 - **Support:** Připojte se k diskuzím a hledejte pomoc na [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
-**Last Updated:** 2026-05-13  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-13  
+**Testováno s:** Aspose.Slides 25.4 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

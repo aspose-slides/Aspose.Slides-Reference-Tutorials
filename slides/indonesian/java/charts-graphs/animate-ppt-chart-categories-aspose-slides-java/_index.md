@@ -239,9 +239,9 @@ A: Animasi disimpan dalam format PPTX dan didukung oleh PowerPoint desktop moder
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-29  
+**Diuji Dengan:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

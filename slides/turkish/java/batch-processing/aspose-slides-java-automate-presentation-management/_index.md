@@ -268,9 +268,9 @@ tpptxPresentation.save(
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-01  
+**Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

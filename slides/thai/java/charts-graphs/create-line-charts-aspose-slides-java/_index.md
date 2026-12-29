@@ -206,6 +206,6 @@ try {
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-23  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4 (jdk16)  
+**ผู้เขียน:** Aspose  

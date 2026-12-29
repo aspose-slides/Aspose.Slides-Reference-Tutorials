@@ -268,9 +268,9 @@ A: Reuse `EffectType` instances, dispose of presentations promptly, and consider
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested with:** Aspose.Slides for Java v25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Última actualización:** 2026-10-13  
+**Probado con:** Aspose.Slides for Java v25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

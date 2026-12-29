@@ -217,6 +217,6 @@ A: ใช้ `presentation.getProtectionManager().setPassword("yourPassword");` 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-26  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4  
+**ผู้เขียน:** Aspose

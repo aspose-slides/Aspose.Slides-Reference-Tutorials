@@ -243,9 +243,9 @@ Fedezze fel ezeket az erőforrásokat, hogy mélyítse tudását és fejlessze P
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-08  
+**Tesztelve:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

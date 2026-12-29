@@ -278,9 +278,9 @@ A: Visit the [Aspose forum](https://forum.aspose.com/c/slides/11) or consult the
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-17  
+**Testad med:** Aspose.Slides for Java 24.12  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

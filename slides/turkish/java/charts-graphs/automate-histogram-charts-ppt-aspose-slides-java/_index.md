@@ -286,7 +286,7 @@ A: Use the `Presentation(String fileName, LoadOptions options)` constructor and 
 **Q: Bu .ppt dosyaları (eski format) ile çalışır mı?**  
 A: Aspose.Slides both `.ppt` and `.pptx` dosyalarını okuyup yazabilir. `save` metodundaki dosya uzantısını değiştirmeniz yeterlidir.
 
-**Last Updated:** 2026-06-28  
+**Son Güncelleme:** 2026-06-28  
 **Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Yazar:** Aspose  
 

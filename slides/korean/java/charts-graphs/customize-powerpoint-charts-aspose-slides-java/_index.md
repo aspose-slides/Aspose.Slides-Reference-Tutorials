@@ -236,9 +236,9 @@ A5: 평가판은 워터마크를 추가하고 일부 프리미엄 기능을 제�
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-07  
+**테스트 환경:** Aspose.Slides for Java 25.4  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

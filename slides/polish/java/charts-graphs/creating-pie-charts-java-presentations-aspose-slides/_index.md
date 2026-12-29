@@ -245,9 +245,9 @@ O: Zintegruj Aspose.Slides ze źródłem danych (np. zapytaniem SQL) i odtwarzaj
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-01  
+**Testowano z:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

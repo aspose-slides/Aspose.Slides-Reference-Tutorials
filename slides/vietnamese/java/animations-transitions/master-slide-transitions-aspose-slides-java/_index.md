@@ -170,9 +170,9 @@ Bạn bây giờ đã biết **how to set transitions** trong PowerPoint bằng 
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides 24.9 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-18  
+**Kiểm tra với:** Aspose.Slides 24.9 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

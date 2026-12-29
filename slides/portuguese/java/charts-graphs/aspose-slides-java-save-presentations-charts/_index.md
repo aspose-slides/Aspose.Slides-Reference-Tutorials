@@ -170,9 +170,9 @@ Agora você tem um roteiro completo e pronto para produção de projetos **creat
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Última atualização:** 2026-06-23  
+**Testado com:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

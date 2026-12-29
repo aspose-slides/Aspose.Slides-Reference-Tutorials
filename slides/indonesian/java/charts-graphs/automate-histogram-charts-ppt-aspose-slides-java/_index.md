@@ -288,9 +288,9 @@ A: Aspose.Slides dapat membaca dan menulis baik `.ppt` maupun `.pptx`. Cukup uba
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Slides untuk Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-28  
+**Diuji Dengan:** Aspose.Slides untuk Java 25.4 (JDK 16)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

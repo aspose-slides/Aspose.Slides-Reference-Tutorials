@@ -243,9 +243,9 @@ R: La versione Java è cross‑platform e gira su Windows, Linux e macOS.
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-22  
+**Testato con:** Aspose.Slides for Java 25.4  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

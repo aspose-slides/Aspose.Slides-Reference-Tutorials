@@ -294,9 +294,9 @@ A: Sí, use el método `Slide.getThumbnail()` para renderizar cada diapositiva c
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java v25.4  
-**Author:** Aspose
+**Última actualización:** 2026-05-23  
+**Probado con:** Aspose.Slides for Java v25.4  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

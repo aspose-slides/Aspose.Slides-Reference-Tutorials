@@ -200,6 +200,6 @@ presentation.save(outputPath, SaveFormat.Pptx);
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-12  
+**Δοκιμάστηκε με:** Aspose.Slides 25.4 for Java  
+**Συγγραφέας:** Aspose  

@@ -261,9 +261,9 @@ A: 예, 구매한 Aspose.Slides 라이선스를 사용하면 평가 제한이 �
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-21  
+**테스트 환경:** Aspose.Slides for Java 25.4  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

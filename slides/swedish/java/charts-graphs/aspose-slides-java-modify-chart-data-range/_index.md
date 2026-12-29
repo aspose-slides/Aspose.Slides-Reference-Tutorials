@@ -233,9 +233,9 @@ A: En gratis provlicens räcker för utveckling och testning. En full licens beh
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-08  
+**Testad med:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

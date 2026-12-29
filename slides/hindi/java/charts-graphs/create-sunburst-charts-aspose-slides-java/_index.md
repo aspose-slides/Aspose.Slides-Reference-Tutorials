@@ -147,9 +147,9 @@ Aspose.Slides **30+ चार्ट टाइप्स** को सपोर्�
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-03  
+**परीक्षित संस्करण:** Aspose.Slides for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -296,9 +296,9 @@ Explorez davantage de ressources via les liens ci‑dessous :
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides 25.4 (JDK 16)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-21  
+**Testé avec :** Aspose.Slides 25.4 (JDK 16)  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

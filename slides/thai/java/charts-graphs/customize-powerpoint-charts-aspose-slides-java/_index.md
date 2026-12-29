@@ -233,9 +233,9 @@ A5: รุ่นทดลองอาจเพิ่มลายน้ำแล�
 - **Temporary license**: [Obtain Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-07  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

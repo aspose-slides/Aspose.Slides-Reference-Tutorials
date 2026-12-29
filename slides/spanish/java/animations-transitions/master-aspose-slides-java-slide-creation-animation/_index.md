@@ -198,9 +198,9 @@ A: Hay una prueba totalmente funcional disponible; una licencia comprada elimina
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Última actualización:** 2026-06-18  
+**Probado con:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Tutoriales Relacionados
 

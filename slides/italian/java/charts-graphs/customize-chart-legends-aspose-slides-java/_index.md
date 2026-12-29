@@ -247,9 +247,9 @@ R: Un grafico può avere fino a 256 voci della legenda, limitato solo dal numero
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-06  
+**Testato con:** Aspose.Slides for Java 25.4  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

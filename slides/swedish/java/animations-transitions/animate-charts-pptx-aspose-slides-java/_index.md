@@ -299,9 +299,9 @@ Redo att ge dina data liv? Dyka ner och se vilken inverkan animerade diagram i P
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-12  
+**Testad med:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -294,9 +294,9 @@ Az útmutató követésével most már képes vagy programozottan generálni át
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-21  
+**Tesztelve:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

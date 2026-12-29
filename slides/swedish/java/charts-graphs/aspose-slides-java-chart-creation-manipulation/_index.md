@@ -303,9 +303,9 @@ I den här guiden vet du nu hur du **java skapar områdesdiagram**‑objekt, lä
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-08  
+**Testad med:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

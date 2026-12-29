@@ -315,8 +315,8 @@ A: इच्छित `IEffect` प्राप्त करें और `effec
 ---
 
 **अंतिम अपडेट:** 2026-06-13  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**परीक्षित संस्करण:** Aspose.Slides for Java 25.4 (jdk16)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

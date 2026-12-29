@@ -299,9 +299,9 @@ PPTX लोड करें, चार्ट को locate करें, प्�
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-12  
+**परीक्षित संस्करण:** Aspose.Slides for Java 25.4 (JDK 16)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

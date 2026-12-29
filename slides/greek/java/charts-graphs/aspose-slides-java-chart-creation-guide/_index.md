@@ -247,9 +247,9 @@ A: Load the presentation again with `new Presentation("file.pptx")`, modify the 
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-03  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Σεμινάρια
 

@@ -293,9 +293,9 @@ C: Evet – seriyi aldıktan sonra `series.getDataPoints().get_Item(i).getFormat
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-13  
+**Test Edilen Versiyon:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

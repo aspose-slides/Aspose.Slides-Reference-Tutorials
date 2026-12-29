@@ -308,9 +308,9 @@ In diesem Tutorial haben Sie gelernt, wie man **initialize presentation aspose s
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-18  
+**Getestet mit:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

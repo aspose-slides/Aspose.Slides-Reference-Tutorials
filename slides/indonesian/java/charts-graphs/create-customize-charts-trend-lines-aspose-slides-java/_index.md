@@ -263,9 +263,9 @@ A: Tentu. Loop melalui setiap `IChart` dalam koleksi slide dan panggil metode `a
 **Q: Apakah saya membutuhkan lisensi berbayar untuk penggunaan produksi?**  
 A: Ya, lisensi Aspose.Slides yang dibeli menghapus batas evaluasi dan membuka semua optimasi kinerja penuh.
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-21  
+**Diuji Dengan:** Aspose.Slides for Java 25.4  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

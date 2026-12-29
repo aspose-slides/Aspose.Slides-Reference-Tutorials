@@ -250,9 +250,9 @@ A: 將檔案存取與動畫程式碼包在 try‑catch 區塊中，並在 finall
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**最後更新：** 2026-12-12  
+**測試環境：** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**作者：** Aspose
 
 ## 相關教學
 

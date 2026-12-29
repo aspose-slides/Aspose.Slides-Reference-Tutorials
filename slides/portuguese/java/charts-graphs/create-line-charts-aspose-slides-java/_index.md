@@ -207,6 +207,6 @@ Para aprofundar, explore a [official documentation](https://docs.aspose.com/slid
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-23  
+**Testado com:** Aspose.Slides for Java 25.4 (jdk16)  
+**Autor:** Aspose  

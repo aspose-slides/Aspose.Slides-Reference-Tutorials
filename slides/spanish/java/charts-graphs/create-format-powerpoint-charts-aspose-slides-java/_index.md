@@ -257,9 +257,9 @@ Ahora tienes una receta completa, de extremo a extremo, para **add clustered col
 
 ---
 
-**Last Updated:** 2026-09-02  
+**Última actualización:** 2026-09-02  
 **Probado con:** Aspose.Slides 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

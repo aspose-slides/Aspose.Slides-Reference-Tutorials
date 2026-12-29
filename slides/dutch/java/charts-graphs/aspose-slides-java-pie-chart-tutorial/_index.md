@@ -291,9 +291,9 @@ A: Ja – na het ophalen van de serie kunt u `series.getDataPoints().get_Item(i)
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-13  
+**Getest met:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -227,9 +227,9 @@ A: Ja, het `aspose-slides` Maven‑artifact bevat de volledige grafiekengine.
 
 ---  
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides 25.4 for Java (jdk16)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-29  
+**Getest met:** Aspose.Slides 25.4 for Java (jdk16)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

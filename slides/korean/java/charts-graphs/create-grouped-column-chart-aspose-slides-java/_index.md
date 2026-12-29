@@ -231,9 +231,9 @@ A5: 이 라이브러리는 **50개 이상의 차트 유형**을 지원하며 지
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-17  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

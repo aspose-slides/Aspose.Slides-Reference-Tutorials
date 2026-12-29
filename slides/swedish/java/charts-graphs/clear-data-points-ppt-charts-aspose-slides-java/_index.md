@@ -257,9 +257,9 @@ Med dessa resurser är du redo att börja rensa diagramdatapunkter i dina Java�
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-27  
+**Testad med:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

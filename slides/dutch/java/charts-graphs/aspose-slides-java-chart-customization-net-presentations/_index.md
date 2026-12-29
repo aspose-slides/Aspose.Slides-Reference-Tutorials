@@ -236,9 +236,9 @@ Je hebt nu een volledige, end‑to‑end gids over hoe je **series aan een grafi
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-08  
+**Getest met:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Auteur:** Aspose  
 
 ## Gerelateerde Tutorials
 

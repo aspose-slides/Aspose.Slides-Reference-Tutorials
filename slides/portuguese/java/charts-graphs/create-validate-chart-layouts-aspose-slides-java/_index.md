@@ -244,7 +244,7 @@ A: A documentação oficial do Aspose.Slides fornece extensos exemplos e referê
 
 ---
 
-**Last Updated:** 2026-07-22  
+**Última atualização:** 2026-07-22  
 **Testado com:** Aspose.Slides for Java 24.5 (latest at time of writing)  
 **Autor:** Aspose
 

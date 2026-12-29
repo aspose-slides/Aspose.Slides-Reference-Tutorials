@@ -278,7 +278,7 @@ Miłego tworzenia wykresów z Aspose.Slides for Java!
 
 ---
 
-**Last Updated:** 2026-09-12  
+**Ostatnia aktualizacja:** 2026-09-12  
 **Testowano z:** Aspose.Slides for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
 

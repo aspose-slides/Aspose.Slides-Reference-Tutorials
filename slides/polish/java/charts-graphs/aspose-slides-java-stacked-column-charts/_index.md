@@ -344,9 +344,9 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się **tworzyć wykres sł
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-22  
+**Testowano z:** Aspose.Slides 25.4 (jdk16 classifier)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

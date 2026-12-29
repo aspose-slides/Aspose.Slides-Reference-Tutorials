@@ -295,7 +295,7 @@ A: Ano, použijte metodu `Slide.getThumbnail()` k vykreslení každého snímku 
 
 ---
 
-**Last Updated:** 2026-05-23  
+**Poslední aktualizace:** 2026-05-23  
 **Testováno s:** Aspose.Slides for Java v25.4  
 **Autor:** Aspose
 

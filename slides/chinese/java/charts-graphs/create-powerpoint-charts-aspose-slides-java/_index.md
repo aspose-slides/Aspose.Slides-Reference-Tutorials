@@ -273,9 +273,9 @@ A: 访问 [Aspose's support forum](https://forum.aspose.com/c/slides/11) 获取�
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-09-12  
+**测试环境：** Aspose.Slides for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ## 相关教程
 

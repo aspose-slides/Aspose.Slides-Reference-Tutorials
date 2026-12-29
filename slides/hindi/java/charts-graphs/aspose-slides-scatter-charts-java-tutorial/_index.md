@@ -218,8 +218,8 @@ pres.save("YOUR_OUTPUT_DIRECTORY/AsposeChart_out.pptx", SaveFormat.Pptx);
 ---
 
 **अंतिम अपडेट:** 2026-07-27  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**परीक्षित संस्करण:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

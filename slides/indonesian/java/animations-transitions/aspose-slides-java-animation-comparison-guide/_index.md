@@ -268,9 +268,9 @@ A: Gunakan kembali instance `EffectType`, segera dispose presentasi, dan pertimb
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested with:** Aspose.Slides for Java v25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-13  
+**Diuji Dengan:** Aspose.Slides for Java v25.4 (JDK 16 classifier)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

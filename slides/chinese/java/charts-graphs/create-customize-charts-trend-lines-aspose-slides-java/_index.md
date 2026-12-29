@@ -259,9 +259,9 @@ Aspose.Slides 支持 **50+ 图表类型**，可在典型 2 GHz CPU 上 **30 �
 **问：生产环境是否需要付费许可证？**  
 答：是的，购买的 Aspose.Slides 许可证可消除评估限制并解锁全部性能优化。
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**最后更新：** 2026-08-21  
+**测试环境：** Aspose.Slides for Java 25.4  
+**作者：** Aspose
 
 ## 相关教程
 

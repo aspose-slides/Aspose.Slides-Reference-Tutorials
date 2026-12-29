@@ -216,9 +216,9 @@ Természetesen – az Aspose.Slides kezeli a régi `.ppt` és a modern `.pptx` f
 - **Free Trial & Temporary License:** Kezdd ingyenes erőforrásokkal vagy szerezz ideiglenes licencet a [Temporary Licenses](https://purchase.aspose.com/temporary-license/) oldalon.  
 - **Support:** Csatlakozz a beszélgetésekhez és kérj segítséget a [Aspose Forum](https://forum.aspose.com/c/slides/11) oldalon.
 
-**Last Updated:** 2026-05-13  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-13  
+**Tesztelve:** Aspose.Slides 25.4 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

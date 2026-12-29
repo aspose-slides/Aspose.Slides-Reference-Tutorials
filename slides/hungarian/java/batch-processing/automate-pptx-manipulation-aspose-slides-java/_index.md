@@ -248,9 +248,9 @@ You've now mastered the core steps to **automate pptx manipulation java** using 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-29  
+**Tesztelve:** Aspose.Slides for Java 24.10  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

@@ -246,9 +246,9 @@ A: Verken extra `IMorphTransition`‑eigenschappen zoals `MorphType.ByCharacter`
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-23  
+**Getest met:** Aspose.Slides 25.4 for Java  
+**Auteur:** Aspose  
 
 ```xml
 <dependency>

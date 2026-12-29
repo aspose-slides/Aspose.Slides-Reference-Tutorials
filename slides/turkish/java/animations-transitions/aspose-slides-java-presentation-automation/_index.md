@@ -256,9 +256,9 @@ C: Yüksek hacimli otomasyon için bir **temporary license** değerlendirme ama�
 
 Deneyin, farklı geçiş tipleriyle oynayın ve sunularınızın profesyonel‑düzey otomasyonla parlamasını sağlayın!
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-10-18  
+**Test Edilen Versiyon:** Aspose.Slides 25.4 (JDK 16)  
+**Yazar:** Aspose  
 
 ## İlgili öğreticiler
 

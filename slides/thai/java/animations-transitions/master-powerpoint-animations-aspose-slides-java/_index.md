@@ -279,9 +279,9 @@ Aspose.Slides รองรับ **เอฟเฟกต์การเคลื
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-03  
+**ทดสอบด้วย:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

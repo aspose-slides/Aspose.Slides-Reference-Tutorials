@@ -245,9 +245,9 @@ A: PPTX, PPT, ODP, PDF, XPS, HTML, và thậm chí các định dạng ảnh nh�
 You now have a complete, end‑to‑end guide for using the **aspose slides maven dependency** to add, configure, and persist charts in Java presentations. By following the steps above you can automate chart creation, bind data labels to live cell values, and generate professional‑grade decks at scale. Experiment with other chart types, explore animation APIs, and integrate this workflow into your reporting pipelines for maximum impact.
 
 ---  
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-03  
+**Kiểm tra với:** Aspose.Slides for Java 25.4  
+**Tác giả:** Aspose
 
 ```java
 import com.aspose.slides.SaveFormat;

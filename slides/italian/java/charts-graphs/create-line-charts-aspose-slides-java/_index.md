@@ -208,6 +208,6 @@ Per approfondimenti, esplora la [official documentation](https://docs.aspose.com
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-23  
+**Testato con:** Aspose.Slides for Java 25.4 (jdk16)  
+**Autore:** Aspose  

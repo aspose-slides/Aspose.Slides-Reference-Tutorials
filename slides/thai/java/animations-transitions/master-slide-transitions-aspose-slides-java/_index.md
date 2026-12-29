@@ -169,9 +169,9 @@ A: Aspose.Slides for Java ทำงานกับ Java 8 ถึง Java 21.
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides 24.9 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-18  
+**ทดสอบด้วย:** Aspose.Slides 24.9 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

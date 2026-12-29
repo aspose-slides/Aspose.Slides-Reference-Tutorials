@@ -229,9 +229,9 @@ Nyní máte kompletní, připravenou metodu pro **vytvoření prstencového graf
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-08  
+**Testováno s:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ```java
 import com.aspose.slides.*;

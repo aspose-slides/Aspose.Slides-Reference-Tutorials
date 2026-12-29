@@ -229,7 +229,7 @@ A: Igen, a `aspose-slides` Maven artefaktus a teljes diagrammotorral rendelkezik
 
 **Legutóbb frissítve:** 2026-05-29  
 **Tesztelve a következővel:** Aspose.Slides 25.4 for Java (jdk16)  
-**Author:** Aspose
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

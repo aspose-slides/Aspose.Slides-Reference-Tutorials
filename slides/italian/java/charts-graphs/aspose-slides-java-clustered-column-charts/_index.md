@@ -234,9 +234,9 @@ A: Visita la documentazione ufficiale e il repository di esempi: [Aspose.Slides 
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Slides 25.4 (JDK 16)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-27  
+**Testato con:** Aspose.Slides 25.4 (JDK 16)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

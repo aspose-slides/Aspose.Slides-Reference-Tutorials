@@ -303,9 +303,9 @@ A: L'API trasmette i dati in streaming e rilascia le risorse quando viene chiama
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-11-16  
+**Testato con:** Aspose.Slides for Java 25.4 (jdk16)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

@@ -198,9 +198,9 @@ A : Une version d’essai entièrement fonctionnelle est disponible ; une li
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-18  
+**Testé avec :** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

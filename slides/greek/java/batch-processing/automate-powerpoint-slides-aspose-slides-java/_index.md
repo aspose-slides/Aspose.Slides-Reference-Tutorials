@@ -293,9 +293,9 @@ A: Ναι, χρησιμοποιήστε τη μέθοδο `Slide.getThumbnail()`
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java v25.4  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-23  
+**Δοκιμάστηκε με:** Aspose.Slides for Java v25.4  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

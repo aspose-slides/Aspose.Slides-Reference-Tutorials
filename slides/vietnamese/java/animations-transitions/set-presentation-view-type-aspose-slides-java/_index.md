@@ -200,6 +200,6 @@ A: Kiểm tra xem hằng số loại chế độ xem có khớp với chế đ�
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-12  
+**Kiểm tra với:** Aspose.Slides 25.4 for Java  
+**Tác giả:** Aspose  

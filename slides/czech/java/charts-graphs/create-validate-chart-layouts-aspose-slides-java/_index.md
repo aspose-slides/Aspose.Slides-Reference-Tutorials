@@ -245,9 +245,9 @@ A: Oficiální dokumentace Aspose.Slides poskytuje rozsáhlé ukázky a referenc
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-22  
+**Testováno s:** Aspose.Slides for Java 24.5 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

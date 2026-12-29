@@ -299,9 +299,9 @@ Prêt à donner vie à vos données ? Plongez‑vous et voyez l’impact que l
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-12  
+**Testé avec :** Aspose.Slides for Java 25.4 (JDK 16)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

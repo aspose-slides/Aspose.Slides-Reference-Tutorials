@@ -254,9 +254,9 @@ A: 作業を複数の `Presentation` インスタンスに分割し、チャー�
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Slides 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**最終更新日:** 2026-09-02  
+**テスト環境:** Aspose.Slides 25.4 for Java (JDK 16)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

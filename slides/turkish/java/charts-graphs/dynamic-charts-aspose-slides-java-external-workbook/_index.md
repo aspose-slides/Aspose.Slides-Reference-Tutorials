@@ -220,9 +220,9 @@ A5: Kesinlikle. API, başsız (head‑less) çalışır; böylece sunumları bir
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-06  
+**Test Edilen Versiyon:** Aspose.Slides for Java 25.4  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

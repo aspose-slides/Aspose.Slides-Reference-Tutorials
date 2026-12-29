@@ -268,9 +268,9 @@ Here are a few real‑world scenarios where **creating PPTX Java** files shines:
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-01  
+**Getest met:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -291,9 +291,9 @@ Seguindo este guia, você está agora apto a gerar programaticamente gráficos b
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Última atualização:** 2026-08-21  
+**Testado com:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

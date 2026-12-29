@@ -254,9 +254,9 @@ A: 디렉터리의 PPTX 파일을 순회하는 루프에 지우기 코드를 넣
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-27  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

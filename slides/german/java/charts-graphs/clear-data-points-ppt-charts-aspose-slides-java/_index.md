@@ -255,9 +255,9 @@ Mit diesen Ressourcen sind Sie bereit, Diagrammdatenpunkte in Ihren Java‑Anwen
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-27  
+**Getestet mit:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

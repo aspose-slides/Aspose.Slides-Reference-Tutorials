@@ -170,9 +170,9 @@ Sie wissen jetzt, **wie man Übergänge** in PowerPoint mit Aspose.Slides für J
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides 24.9 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-05-18  
+**Getestet mit:** Aspose.Slides 24.9 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -245,9 +245,9 @@ A: PPTX, PPT, ODP, PDF, XPS, HTML, valamint képfájlformátumok, mint a PNG és
 Most már rendelkezik egy teljes, vég‑től‑végig útmutatóval a **aspose slides maven dependency** használatához diagramok hozzáadásához, konfigurálásához és mentéséhez Java‑prezentációkban. A fenti lépések követésével automatizálhatja a diagramkészítést, élő cellaértékekhez kötheti az adatcímkéket, és professzionális szintű prezentációkat generálhat nagy léptékben. Kísérletezzen más diagramtípusokkal, fedezze fel az animációs API‑kat, és integrálja ezt a munkafolyamatot jelentéskészítő csővezetékeibe a maximális hatás érdekében.
 
 ---  
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-03  
+**Tesztelve:** Aspose.Slides for Java 25.4  
+**Szerző:** Aspose
 
 ```java
 import com.aspose.slides.SaveFormat;

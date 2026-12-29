@@ -222,9 +222,9 @@ Du har nu ett komplett **java linjediagramexempel** som formaterar diagramdatapu
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-08  
+**Testad med:** Aspose.Slides for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

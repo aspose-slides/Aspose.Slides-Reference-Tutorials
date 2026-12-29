@@ -233,9 +233,9 @@ A: Navštivte oficiální dokumentaci a repozitář vzorků: [Aspose.Slides Docu
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Slides 25.4 (JDK 16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-27  
+**Testováno s:** Aspose.Slides 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

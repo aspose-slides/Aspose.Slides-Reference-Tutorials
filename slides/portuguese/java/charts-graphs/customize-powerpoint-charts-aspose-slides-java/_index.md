@@ -238,9 +238,9 @@ A versão de teste pode adicionar marcas d'água e limitar certos recursos premi
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Última atualização:** 2026-09-07  
+**Testado com:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

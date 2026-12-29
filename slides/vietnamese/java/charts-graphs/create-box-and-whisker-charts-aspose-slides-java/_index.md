@@ -292,9 +292,9 @@ Bằng cách làm theo hướng dẫn này, bạn đã sẵn sàng để tạo c
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-21  
+**Kiểm tra với:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

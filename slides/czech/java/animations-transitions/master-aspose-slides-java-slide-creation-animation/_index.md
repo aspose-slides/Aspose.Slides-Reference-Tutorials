@@ -198,9 +198,9 @@ A: K dispozici je plně funkční zkušební verze; zakoupená licence odstraní
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-18  
+**Testováno s:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

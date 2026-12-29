@@ -294,7 +294,7 @@ Postępując zgodnie z tym przewodnikiem, jesteś gotowy do programowego generow
 
 ---
 
-**Last Updated:** 2026-08-21  
+**Ostatnia aktualizacja:** 2026-08-21  
 **Testowano z:** Aspose.Slides 25.4 (JDK 16 classifier)  
 **Autor:** Aspose
 

@@ -234,9 +234,9 @@ R5: La biblioteca soporta más de **50 tipos de gráficos** y continuamente aña
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Última actualización:** 2026-09-17  
+**Probado con:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

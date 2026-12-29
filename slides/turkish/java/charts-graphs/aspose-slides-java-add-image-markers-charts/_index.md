@@ -308,9 +308,9 @@ Bu kılavuzu izleyerek **Aspose Slides Maven Bağımlılığını** grafiklere �
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-03  
+**Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (jdk16)  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

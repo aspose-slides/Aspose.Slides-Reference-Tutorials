@@ -322,9 +322,9 @@ A: A példák az Aspose.Slides 25.4 (jdk16) verziót célozzák, de a korábbi
 
 ---
 
-**Last updated:** 2026-12-06  
-**Tested with:** Aspose.Slides 25.4 (jdk16)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-12-06  
+**Tesztelve:** Aspose.Slides 25.4 (jdk16)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

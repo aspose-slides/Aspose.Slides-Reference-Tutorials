@@ -166,9 +166,9 @@ A: Aspose는 **per‑core** 또는 **per‑server** 라이선스를 제공하며
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-23  
+**테스트 환경:** Aspose.Slides for Java 25.4  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -239,9 +239,9 @@ eString outputDir = "YOUR_OUTPUT_DIRECTORY";
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**最后更新：** 2026-07-17  
+**测试环境：** Aspose.Slides for Java 24.12  
+**作者：** Aspose
 
 ## 相关教程
 

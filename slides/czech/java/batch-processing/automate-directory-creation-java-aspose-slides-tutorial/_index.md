@@ -237,7 +237,7 @@ A: Navštivte [Aspose Documentation](https://reference.aspose.com/slides/java/) 
 
 ---
 
-**Last Updated:** 2026-05-18  
+**Poslední aktualizace:** 2026-05-18  
 **Testováno s:** Aspose.Slides for Java 23.9 (latest at time of writing)  
 **Autor:** Aspose
 

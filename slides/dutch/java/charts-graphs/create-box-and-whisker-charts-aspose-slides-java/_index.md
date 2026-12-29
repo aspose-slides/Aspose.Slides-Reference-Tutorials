@@ -294,9 +294,9 @@ Door deze gids te volgen, ben je nu in staat om programmatisch inzichtelijke box
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-21  
+**Getest met:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

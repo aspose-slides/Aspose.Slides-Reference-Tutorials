@@ -244,9 +244,9 @@ R: Integra Aspose.Slides con una fonte dati (ad esempio una query SQL) e ricostr
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-01  
+**Testato con:** Aspose.Slides for Java 25.4  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

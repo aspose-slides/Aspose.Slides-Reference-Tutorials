@@ -301,9 +301,9 @@ A: Ναι, είναι ανεξάρτητο από πλατφόρμα και λε
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-18  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

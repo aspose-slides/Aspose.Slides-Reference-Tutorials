@@ -168,9 +168,9 @@ Nyní máte kompletní, připravenou roadmapu pro projekty **create PowerPoint c
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-23  
+**Testováno s:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose
 
 ## Související tutoriály
 

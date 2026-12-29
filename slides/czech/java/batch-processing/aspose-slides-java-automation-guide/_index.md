@@ -254,9 +254,9 @@ Nyní, když ovládáte základy, můžete začít automatizovat své prezentace
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-18  
+**Testováno s:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

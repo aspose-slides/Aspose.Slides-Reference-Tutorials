@@ -294,9 +294,9 @@ A: Check the official [Aspose.Slides for Java documentation](https://docs.aspose
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.Slides 25.12 (JDK 17 classifier)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-23  
+**Δοκιμάστηκε με:** Aspose.Slides 25.12 (JDK 17 classifier)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά μαθήματα
 

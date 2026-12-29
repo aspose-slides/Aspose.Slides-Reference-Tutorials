@@ -241,9 +241,9 @@ Khám phá các tài nguyên này để nâng cao hiểu biết và cải thiệ
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-08  
+**Kiểm tra với:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

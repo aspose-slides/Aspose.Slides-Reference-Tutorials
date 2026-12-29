@@ -234,9 +234,9 @@ public class CreateDirectory {
 
 ---
 
-**Last Updated:** 2026-05-18  
+**อัปเดตล่าสุด:** 2026-05-18  
 **ทดสอบกับ:** Aspose.Slides for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

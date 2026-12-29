@@ -277,9 +277,9 @@ A: Biblioteka działa z JDK 8 do JDK 22; wybierz odpowiedni klasyfikator (np
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-27  
+**Testowano z:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

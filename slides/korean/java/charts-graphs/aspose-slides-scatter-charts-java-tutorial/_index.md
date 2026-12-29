@@ -219,9 +219,9 @@ A: Aspose.Slides는 애니메이션 효과를 지원합니다. `chart.getTimelin
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-27  
+**테스트 환경:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

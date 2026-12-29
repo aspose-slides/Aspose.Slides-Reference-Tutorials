@@ -288,9 +288,9 @@ public class FinalizeAndSave {
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-28  
+**Тестировано с:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

@@ -220,9 +220,9 @@ A5: Teljes mértékben. Az API fej‑fej nélküli módon működik, így gener�
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-06  
+**Tesztelve:** Aspose.Slides for Java 25.4  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

@@ -147,9 +147,9 @@ A: A single commercial license covers all environments (development, staging, pr
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-03  
+**تم الاختبار مع:** Aspose.Slides for Java 24.12  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

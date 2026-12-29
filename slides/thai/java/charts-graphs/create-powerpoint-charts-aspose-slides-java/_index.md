@@ -261,9 +261,9 @@ Happy charting with Aspose.Slides for Java!
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-09-12  
+**ทดสอบด้วย:** Aspose.Slides for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 - [Master PowerPoint Manipulation with Aspose.Slides Java: Comprehensive Guide for Presentation Operations](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)

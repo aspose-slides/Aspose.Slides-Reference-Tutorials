@@ -206,6 +206,6 @@ A: 各データポイントの `Marker` プロパティを使用して、形状�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.Slides for Java 25.4 (jdk16)  
+**作者:** Aspose  

@@ -345,9 +345,9 @@ En suivant ce guide, vous avez appris à **créer un diagramme à colonnes empil
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-22  
+**Testé avec :** Aspose.Slides 25.4 (jdk16 classifier)  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

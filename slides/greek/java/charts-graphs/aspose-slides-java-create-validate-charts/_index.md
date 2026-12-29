@@ -241,9 +241,9 @@ A: The Java version is cross‑platform and runs on Windows, Linux, and macOS.
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-22  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

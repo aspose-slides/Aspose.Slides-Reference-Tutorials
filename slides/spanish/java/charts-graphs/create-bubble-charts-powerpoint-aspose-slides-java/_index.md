@@ -239,9 +239,9 @@ A: Absolutamente. Puede personalizar colores, fuentes, bordes y etiquetas de dat
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Última actualización:** 2026-09-17  
+**Probado con:** Aspose.Slides for Java 25.4 (jdk16)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

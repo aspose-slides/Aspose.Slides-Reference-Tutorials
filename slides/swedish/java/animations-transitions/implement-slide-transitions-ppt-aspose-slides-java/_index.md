@@ -217,9 +217,9 @@ A7: Absolut – Aspose.Slides hanterar både äldre `.ppt`‑ och moderna `.pptx
 
 ---
 
-**Last Updated:** 2026-05-13  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-13  
+**Testad med:** Aspose.Slides 25.4 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

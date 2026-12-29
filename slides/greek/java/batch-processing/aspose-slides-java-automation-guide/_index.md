@@ -249,9 +249,9 @@ format.getFillFormat().getSolidFillColor().setColor(Color.RED); // Set text colo
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-18  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

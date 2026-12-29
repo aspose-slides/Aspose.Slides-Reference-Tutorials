@@ -356,9 +356,9 @@ A: 평가용 임시 라이선스로 충분하지만, 프로덕션 배포에는 �
 
 ---
 
-**Last updated:** 2026-09-02  
-**Tested with:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-02  
+**테스트 환경:** Aspose.Slides for Java 25.4 (jdk16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -303,9 +303,9 @@ Trong hướng dẫn này, bạn đã biết cách **java tạo biểu đồ khu
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-08  
+**Kiểm tra với:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

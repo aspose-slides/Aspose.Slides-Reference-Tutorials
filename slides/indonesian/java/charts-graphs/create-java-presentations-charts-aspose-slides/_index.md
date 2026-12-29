@@ -265,6 +265,6 @@ Untuk fitur lanjutan dan opsi kustomisasi, lihat [dokumentasi Aspose.Slides untu
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-20  
+**Diuji Dengan:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Penulis:** Aspose

@@ -258,9 +258,9 @@ Dengan sumber daya ini Anda siap mulai menghapus titik data diagram dalam aplika
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-27  
+**Diuji Dengan:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

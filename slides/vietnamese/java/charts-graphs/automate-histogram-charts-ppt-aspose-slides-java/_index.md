@@ -285,9 +285,9 @@ A: Sử dụng hàm khởi tạo `Presentation(String fileName, LoadOptions opti
 **Q: Điều này có hoạt động với các tệp .ppt (định dạng cũ) không?**  
 A: Aspose.Slides có thể đọc và ghi cả `.ppt` và `.pptx`. Chỉ cần thay đổi phần mở rộng tệp trong phương thức `save`.
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-28  
+**Kiểm tra với:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

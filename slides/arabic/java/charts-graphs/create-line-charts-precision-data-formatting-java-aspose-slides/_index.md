@@ -226,9 +226,9 @@ pres.save("YOUR_OUTPUT_DIRECTORY/PrecisionOfDatalabels_out.pptx", SaveFormat.Ppt
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-08  
+**تم الاختبار مع:** Aspose.Slides for Java 24.12 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

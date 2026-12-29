@@ -239,9 +239,9 @@ A: เวอร์ชัน Java เป็นแบบข้ามแพลต�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-22  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

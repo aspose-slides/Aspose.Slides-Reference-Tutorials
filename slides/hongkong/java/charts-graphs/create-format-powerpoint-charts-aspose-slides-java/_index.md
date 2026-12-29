@@ -254,9 +254,9 @@ A: 將工作分割為多個 `Presentation` 實例，重複使用圖表範本，�
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Slides 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**最後更新：** 2026-09-02  
+**測試環境：** Aspose.Slides 25.4 for Java (JDK 16)  
+**作者：** Aspose
 
 ## 相關教學
 

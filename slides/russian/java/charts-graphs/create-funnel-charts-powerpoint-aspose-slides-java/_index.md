@@ -359,9 +359,9 @@ A: Временная лицензия достаточна для оценки;
 
 ---
 
-**Last updated:** 2026-09-02  
-**Tested with:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-02  
+**Тестировано с:** Aspose.Slides for Java 25.4 (jdk16)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

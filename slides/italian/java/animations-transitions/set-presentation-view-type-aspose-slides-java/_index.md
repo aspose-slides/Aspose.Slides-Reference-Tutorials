@@ -184,6 +184,6 @@ R: Verifica che la costante del tipo di visualizzazione corrisponda alla modalit
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-12  
+**Testato con:** Aspose.Slides 25.4 for Java  
+**Autore:** Aspose  

@@ -236,9 +236,9 @@ A5: トライアルはウォーターマークが付加され、一部のプレ�
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**最終更新日:** 2026-09-07  
+**テスト環境:** Aspose.Slides for Java 25.4  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -254,9 +254,9 @@ Commencez à automatiser vos présentations dès aujourd’hui et profitez du ga
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-12  
+**Testé avec :** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

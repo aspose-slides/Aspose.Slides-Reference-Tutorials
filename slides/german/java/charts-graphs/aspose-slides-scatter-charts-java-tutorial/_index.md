@@ -221,9 +221,9 @@ A: Aspose.Slides unterstützt Animationseffekte. Verwenden Sie `chart.getTimelin
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-27  
+**Getestet mit:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

@@ -233,9 +233,9 @@ presentation.dispose();
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**最后更新：** 2026-12-12  
+**测试环境：** Aspose.Slides 25.4 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

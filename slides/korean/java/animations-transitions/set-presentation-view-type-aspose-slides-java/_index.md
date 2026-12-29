@@ -198,6 +198,6 @@ A: 보기 유형 상수가 원하는 모드와 일치하는지 확인하고, 저
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-12  
+**테스트 환경:** Aspose.Slides 25.4 for Java  
+**작성자:** Aspose  

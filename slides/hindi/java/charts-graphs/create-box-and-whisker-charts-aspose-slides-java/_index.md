@@ -295,9 +295,9 @@ Aspose.Slides **500+ स्लाइड्स** वाले प्रेजे�
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-21  
+**परीक्षित संस्करण:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

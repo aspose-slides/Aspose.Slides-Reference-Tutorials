@@ -264,6 +264,6 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**最后更新：** 2026-03-20  
+**测试环境：** Aspose.Slides for Java 25.4 (JDK 16)  
+**作者：** Aspose

@@ -281,9 +281,9 @@ Aspose.Slides поддерживает **более 150 типов анимац�
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-03  
+**Тестировано с:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

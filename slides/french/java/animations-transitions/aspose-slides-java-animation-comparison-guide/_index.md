@@ -269,9 +269,9 @@ R : Réutilisez les instances `EffectType`, libérez rapidement les présentatio
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested with:** Aspose.Slides for Java v25.4 (classificateur JDK 16)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-13  
+**Testé avec :** Aspose.Slides for Java v25.4 (classificateur JDK 16)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

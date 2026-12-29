@@ -299,7 +299,7 @@ Ahora ha dominado **cómo animar gráficos de PowerPoint** usando Aspose.Slides 
 
 ---
 
-**Last Updated:** 2026-12-12  
+**Última actualización:** 2026-12-12  
 **Probado con:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose
 

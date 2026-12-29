@@ -199,9 +199,9 @@ A: Teljes funkcionalitású próbaverzió elérhető; a megvásárolt licenc elt
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-18  
+**Tesztelve:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

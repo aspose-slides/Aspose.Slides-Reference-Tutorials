@@ -202,9 +202,9 @@ Begin vandaag nog met het maken van visueel verbluffende presentaties met Aspose
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides voor Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-08  
+**Getest met:** Aspose.Slides voor Java 25.4 (JDK 16)  
+**Auteur:** Aspose
 
 ```xml
 <dependency>

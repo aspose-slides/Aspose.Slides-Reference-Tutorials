@@ -188,9 +188,9 @@ A: 使用 `chart.getChartData().setExternalWorkbook(null)` 以嵌入活頁簿，
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**最後更新：** 2026-06-03  
+**測試環境：** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**作者：** Aspose  
 
 ```java
 import com.aspose.slides.Presentation;

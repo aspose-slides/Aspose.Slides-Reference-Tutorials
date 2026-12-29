@@ -234,9 +234,9 @@ Explore personalizações avançadas como rótulos de dados, formatação de eix
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Slides 25.4 (JDK 16)  
-**Author:** Aspose
+**Última atualização:** 2026-08-27  
+**Testado com:** Aspose.Slides 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

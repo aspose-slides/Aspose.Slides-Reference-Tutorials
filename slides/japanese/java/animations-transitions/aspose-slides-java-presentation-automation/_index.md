@@ -254,9 +254,9 @@ A: 高ボリュームの自動化には、評価用の **temporary license** ま
 
 さまざまなトランジションタイプを試し、プレゼンテーションをプロフェッショナルレベルの自動化で輝かせてください！
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16)  
-**Author:** Aspose  
+**最終更新日:** 2026-10-18  
+**テスト環境:** Aspose.Slides 25.4 (JDK 16)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

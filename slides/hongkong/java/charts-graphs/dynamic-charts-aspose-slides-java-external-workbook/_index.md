@@ -215,9 +215,9 @@ A5: 絕對可以。此 API 支援無頭模式，您可以在伺服器上產生�
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**最後更新：** 2026-08-06  
+**測試環境：** Aspose.Slides for Java 25.4  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -234,9 +234,9 @@ A: Egy ingyenes próba‑licenc elegendő fejlesztéshez és teszteléshez. A te
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-08  
+**Tesztelve:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

@@ -192,9 +192,9 @@ Aspose Slides for Java kullanarak slayt geçişlerinden **PowerPoint sesini çı
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-23  
+**Test Edilen Versiyon:** Aspose.Slides 25.4 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

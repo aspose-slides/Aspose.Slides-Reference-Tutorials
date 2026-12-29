@@ -305,9 +305,9 @@ A: Az API adatfolyamokat használ és felszabadítja az erőforrásokat a `pres.
 
 ---
 
-**Last Updated:** 2026-11-16  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-11-16  
+**Tesztelve:** Aspose.Slides for Java 25.4 (jdk16)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

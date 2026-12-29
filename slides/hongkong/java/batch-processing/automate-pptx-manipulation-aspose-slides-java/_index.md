@@ -247,9 +247,9 @@ A: 有。於載入或儲存簡報前，使用 `FontSettings.getDefaultInstance()
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**最後更新：** 2026-05-29  
+**測試環境：** Aspose.Slides for Java 24.10  
+**作者：** Aspose  
 
 ## 相關教學
 

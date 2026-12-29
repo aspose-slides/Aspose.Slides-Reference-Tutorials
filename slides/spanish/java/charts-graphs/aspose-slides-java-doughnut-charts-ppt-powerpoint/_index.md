@@ -229,9 +229,9 @@ Ahora dispone de un método completo y listo para producción para **crear archi
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Última actualización:** 2026-07-08  
+**Probado con:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ```java
 import com.aspose.slides.*;

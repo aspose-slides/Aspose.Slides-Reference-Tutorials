@@ -147,9 +147,9 @@ Agora você tem um guia completo, passo a passo, de **como criar sunburst** em J
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-07-03  
+**Testado com:** Aspose.Slides for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

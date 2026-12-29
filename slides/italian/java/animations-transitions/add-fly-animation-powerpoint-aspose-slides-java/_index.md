@@ -254,9 +254,9 @@ Inizia ad automatizzare i tuoi deck di diapositive oggi e goditi il boost di pro
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-12  
+**Testato con:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

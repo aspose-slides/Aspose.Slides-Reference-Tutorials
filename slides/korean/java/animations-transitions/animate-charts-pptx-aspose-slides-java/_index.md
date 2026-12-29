@@ -297,9 +297,9 @@ A: 반환된 `IEffect` 객체의 `Timing` 속성을 설정합니다. 예: `effec
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-12  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

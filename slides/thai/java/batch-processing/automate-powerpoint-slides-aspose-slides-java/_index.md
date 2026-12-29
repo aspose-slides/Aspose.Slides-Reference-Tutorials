@@ -292,9 +292,9 @@ Aspose.Slides for Java มีประโยชน์ในหลายสถา
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java v25.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-23  
+**ทดสอบด้วย:** Aspose.Slides for Java v25.4  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

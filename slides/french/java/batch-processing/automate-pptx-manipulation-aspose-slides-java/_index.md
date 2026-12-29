@@ -249,9 +249,9 @@ Vous avez maintenant maîtrisé les étapes essentielles pour **automate pptx ma
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-29  
+**Testé avec :** Aspose.Slides for Java 24.10  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

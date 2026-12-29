@@ -354,9 +354,9 @@ A: No, il wrapper .NET di Aspose.Slides per Java gestisce automaticamente la con
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-03  
+**Testato con:** Aspose.Slides for Java 25.4  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

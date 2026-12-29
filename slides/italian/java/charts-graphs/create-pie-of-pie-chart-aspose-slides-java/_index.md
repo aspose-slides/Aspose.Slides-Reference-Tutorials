@@ -241,9 +241,9 @@ Ora disponi di una ricetta completa e pronta per la produzione per **aggiungere 
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-17  
+**Testato con:** Aspose.Slides for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

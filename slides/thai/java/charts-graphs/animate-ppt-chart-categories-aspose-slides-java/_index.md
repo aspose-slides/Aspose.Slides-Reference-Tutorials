@@ -238,9 +238,9 @@ A: Animations are stored in the PPTX format and are supported by modern desktop 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-29  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -269,9 +269,9 @@ A: 파이 차트는 단일 데이터 시리즈에 최적화되어 있습니다. 
 **Q: Aspose.Slides가 Linux 서버에서 실행되나요?**  
 A: 물론입니다—Aspose.Slides for Java는 플랫폼에 독립적이며 호환 가능한 JDK가 설치된 모든 OS에서 작동합니다.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-17  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

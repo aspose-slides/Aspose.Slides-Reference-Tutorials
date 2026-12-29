@@ -221,9 +221,9 @@ A: Sì. Recupera i dati da un database o da un'API REST, aggiorna la collezione 
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-27  
+**Testato con:** Aspose.Slides for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

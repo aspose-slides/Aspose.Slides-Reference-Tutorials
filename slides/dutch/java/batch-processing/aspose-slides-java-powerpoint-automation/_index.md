@@ -261,9 +261,9 @@ A: Roep de `dispose()`‑methode aan op je `Presentation`‑instantie zodra de v
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-18  
+**Getest met:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -236,8 +236,8 @@ A: API 레퍼런스, 코드 샘플 및 모범 사례 가이드는 [Aspose Docume
 ---
 
 **마지막 업데이트:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**테스트 환경:** Aspose.Slides for Java 23.9 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

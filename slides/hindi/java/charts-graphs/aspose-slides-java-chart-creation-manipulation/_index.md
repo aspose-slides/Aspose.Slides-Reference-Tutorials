@@ -302,9 +302,9 @@ Aspose.Slides for Java **JDK 8** और उसके बाद के सं�
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-08  
+**परीक्षित संस्करण:** Aspose.Slides for Java 25.4 (JDK 16)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

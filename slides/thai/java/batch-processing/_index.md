@@ -189,9 +189,9 @@ A: Process files one at a time, call `presentation.dispose()` after each convers
 **Q: Does the library support extracting hidden text or notes from slides?**  
 A: Yes. You can access slide notes and hidden shapes through the API and extract their text for indexing or search.
 
-**Last updated:** 2026-10-08  
-**Tested with:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-08  
+**ทดสอบด้วย:** Aspose.Slides for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

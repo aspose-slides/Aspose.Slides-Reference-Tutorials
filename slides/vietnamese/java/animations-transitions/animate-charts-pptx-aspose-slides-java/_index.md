@@ -299,9 +299,9 @@ Bạn đã sẵn sàng mang dữ liệu của mình đến cuộc sống? Hãy b
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-12  
+**Kiểm tra với:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

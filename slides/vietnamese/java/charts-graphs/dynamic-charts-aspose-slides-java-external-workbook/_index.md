@@ -219,9 +219,9 @@ A5: Chắc chắn. API hoạt động không giao diện người dùng, vì v�
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-06  
+**Kiểm tra với:** Aspose.Slides for Java 25.4  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

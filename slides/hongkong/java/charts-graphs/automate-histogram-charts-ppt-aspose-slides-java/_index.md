@@ -287,9 +287,9 @@ A: Aspose.Slides 能讀寫 `.ppt` 與 `.pptx` 兩種格式。只要在 `save` �
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**最後更新：** 2026-06-28  
+**測試環境：** Aspose.Slides for Java 25.4 (JDK 16)  
+**作者：** Aspose  
 
 ## 相關教學
 

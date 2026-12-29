@@ -311,9 +311,9 @@ A: Aspose.Slides for Java поддерживает JDK 8‑21. Пример и
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-03  
+**Тестировано с:** Aspose.Slides for Java 25.4 (jdk16)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

@@ -200,9 +200,9 @@ C: Değerlendirme için ücretsiz bir deneme mevcuttur, ancak ticari dağıtım 
 
 Bugün Aspose.Slides for Java ile görsel olarak çarpıcı sunumlar oluşturmaya başlayın!
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-08  
+**Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Yazar:** Aspose
 
 ```xml
 <dependency>

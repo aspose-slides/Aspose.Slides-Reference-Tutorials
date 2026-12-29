@@ -239,9 +239,9 @@ A: Természetesen. A diagram `ChartSeries` és `ChartTitle` objektumain kereszt�
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-17  
+**Tesztelve:** Aspose.Slides for Java 25.4 (jdk16)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

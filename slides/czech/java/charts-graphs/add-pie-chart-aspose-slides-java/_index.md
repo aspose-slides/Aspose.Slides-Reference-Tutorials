@@ -224,9 +224,9 @@ A: Ano, Maven artefakt `aspose-slides` obsahuje kompletní grafický engine.
 
 ---  
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides 25.4 for Java (jdk16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-29  
+**Testováno s:** Aspose.Slides 25.4 for Java (jdk16)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

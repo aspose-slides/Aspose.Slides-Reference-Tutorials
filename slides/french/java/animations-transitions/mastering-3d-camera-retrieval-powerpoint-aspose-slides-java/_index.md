@@ -196,9 +196,9 @@ R : Utilisez une version sous licence, maintenez la bibliothèque à jour, lib
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-28  
+**Testé avec :** Aspose.Slides 25.4 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

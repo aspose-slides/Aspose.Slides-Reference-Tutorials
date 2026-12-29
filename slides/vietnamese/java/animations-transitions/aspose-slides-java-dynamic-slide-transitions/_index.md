@@ -294,9 +294,9 @@ Bây giờ bạn đã biết cách **thêm phụ thuộc Aspose Slides Maven**, 
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.Slides 25.12 (JDK 17 classifier)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-23  
+**Kiểm tra với:** Aspose.Slides 25.12 (JDK 17 classifier)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

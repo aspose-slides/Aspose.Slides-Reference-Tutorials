@@ -239,9 +239,9 @@ A: फ़ाइल सहेजने के बाद, इसे सीधे �
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-17  
+**परीक्षित संस्करण:** Aspose.Slides for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

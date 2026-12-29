@@ -147,9 +147,9 @@ Ahora tienes una guía completa, paso a paso, para **cómo crear sunburst** grá
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-07-03  
+**Probado con:** Aspose.Slides for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

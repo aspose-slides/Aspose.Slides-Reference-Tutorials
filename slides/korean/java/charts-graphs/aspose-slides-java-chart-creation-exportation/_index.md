@@ -190,9 +190,9 @@ A: `chart.getChartData().setExternalWorkbook(null)`을 사용해 워크북을 �
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-03  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**작성자:** Aspose  
 
 ```java
 import com.aspose.slides.Presentation;

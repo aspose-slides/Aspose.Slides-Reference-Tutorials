@@ -240,9 +240,9 @@ Most már rendelkezik egy teljes, termelés‑kész recepttel a **diagram hozzá
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-17  
+**Tesztelve:** Aspose.Slides for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -229,9 +229,9 @@ A: ดูที่ [Aspose.Slides Documentation](https://reference.aspose.com/sl
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-08  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

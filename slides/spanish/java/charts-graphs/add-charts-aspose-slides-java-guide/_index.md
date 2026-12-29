@@ -245,9 +245,9 @@ Ejecute `presentation.save("output.pptx", SaveFormat.Pptx)`; la biblioteca trans
 Ahora dispone de una guía completa, de extremo a extremo, para usar la **aspose slides maven dependency** y añadir, configurar y guardar gráficos en presentaciones Java. Siguiendo los pasos anteriores podrá automatizar la creación de gráficos, enlazar etiquetas a valores de celdas en tiempo real y generar presentaciones de calidad profesional a gran escala. Experimente con otros tipos de gráficos, explore las APIs de animación e integre este flujo de trabajo en sus pipelines de informes para obtener el máximo impacto.
 
 ---  
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Última actualización:** 2026-06-03  
+**Probado con:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose
 
 ```java
 import com.aspose.slides.SaveFormat;

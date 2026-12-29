@@ -171,9 +171,9 @@ Ahora sabe **cómo establecer transiciones** en PowerPoint usando Aspose.Slides 
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides 24.9 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-05-18  
+**Probado con:** Aspose.Slides 24.9 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

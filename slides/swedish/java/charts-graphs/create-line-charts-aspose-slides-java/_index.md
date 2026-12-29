@@ -206,6 +206,6 @@ För djupare kunskap, utforska den [official documentation](https://docs.aspose.
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Slides för Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-23  
+**Testad med:** Aspose.Slides för Java 25.4 (jdk16)  
+**Författare:** Aspose  

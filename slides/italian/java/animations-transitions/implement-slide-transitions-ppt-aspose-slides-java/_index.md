@@ -218,9 +218,9 @@ A7: Assolutamente – Aspose.Slides gestisce file `.ppt` legacy e file moderni `
 
 ---
 
-**Last Updated:** 2026-05-13  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-13  
+**Testato con:** Aspose.Slides 25.4 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

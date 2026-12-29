@@ -303,9 +303,9 @@ Ebben az útmutatóban most már tudja, hogyan **java create area chart** objekt
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-08  
+**Tesztelve:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó tutorialok
 

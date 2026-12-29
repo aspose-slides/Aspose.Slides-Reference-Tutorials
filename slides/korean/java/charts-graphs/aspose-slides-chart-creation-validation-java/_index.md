@@ -260,9 +260,9 @@ A: 슬라이드 인덱스가 존재하는지(`pres.getSlides().get_Item(0)`) 확
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-29  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

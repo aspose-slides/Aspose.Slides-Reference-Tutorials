@@ -373,9 +373,9 @@ for (IChartSeries series : chart.getChartData().getSeries()) {
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-22  
+**ทดสอบด้วย:** Aspose.Slides 25.4 (jdk16 classifier)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

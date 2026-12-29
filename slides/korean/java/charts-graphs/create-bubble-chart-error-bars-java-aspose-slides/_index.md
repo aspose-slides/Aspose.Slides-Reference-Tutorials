@@ -307,9 +307,9 @@ A: 네, 플랫폼에 구애받지 않으며 지원되는 JRE가 설치된 모든
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-18  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

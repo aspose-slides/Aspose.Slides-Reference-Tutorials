@@ -200,6 +200,6 @@ A: Ověřte, že konstantu typu zobrazení odpovídá požadovanému režimu a �
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-12  
+**Testováno s:** Aspose.Slides 25.4 for Java  
+**Autor:** Aspose  

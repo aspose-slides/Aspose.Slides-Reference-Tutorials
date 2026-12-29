@@ -165,9 +165,9 @@ A: Aspose 提供 **每核心** 或 **每伺服器** 授權；請聯絡業務以�
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**最後更新：** 2026-06-23  
+**測試環境：** Aspose.Slides for Java 25.4  
+**作者：** Aspose
 
 ## 相關教學
 

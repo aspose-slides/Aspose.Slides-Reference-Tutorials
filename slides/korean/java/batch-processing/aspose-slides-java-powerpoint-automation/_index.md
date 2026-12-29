@@ -259,7 +259,7 @@ A: 처리 완료 후 `Presentation` 인스턴스에서 `dispose()` 메서드를 
 
 ---
 
-**Last Updated:** 2026-05-18  
+**마지막 업데이트:** 2026-05-18  
 **테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
 **작성자:** Aspose
 

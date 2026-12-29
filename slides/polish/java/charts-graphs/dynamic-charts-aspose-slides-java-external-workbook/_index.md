@@ -219,9 +219,9 @@ A5: Zdecydowanie. API działa w trybie head‑less, więc możesz generować lub
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-06  
+**Testowano z:** Aspose.Slides for Java 25.4  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -249,9 +249,9 @@ För ytterligare information och support:
 
 Nu när du behärskar grunderna kan du börja automatisera dina presentationer, integrera bildkloning, animationskontroll eller till och med bädda in diagram programatiskt. Lycka till med kodningen!
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-18  
+**Testad med:** Aspose.Slides for Java 25.4  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

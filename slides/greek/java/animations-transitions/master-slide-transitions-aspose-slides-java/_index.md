@@ -171,9 +171,9 @@ A: Το Aspose.Slides for Java λειτουργεί με Java 8 έως Java 
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides 24.9 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-18  
+**Δοκιμάστηκε με:** Aspose.Slides 24.9 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

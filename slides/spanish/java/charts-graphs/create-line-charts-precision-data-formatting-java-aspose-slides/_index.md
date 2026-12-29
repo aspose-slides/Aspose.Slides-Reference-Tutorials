@@ -227,7 +227,7 @@ Ahora tiene un **ejemplo completo de gráfico de líneas en java** que formatea 
 
 ---
 
-**Last Updated:** 2026-06-08  
+**Última actualización:** 2026-06-08  
 **Probado con:** Aspose.Slides for Java 24.12 (última versión al momento de escribir)  
 **Autor:** Aspose
 

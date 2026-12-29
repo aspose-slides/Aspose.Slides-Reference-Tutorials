@@ -248,9 +248,9 @@ A: Ναι. Καταχωρίστε γραμματοσειρές με `FontSetting
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-29  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 24.10  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

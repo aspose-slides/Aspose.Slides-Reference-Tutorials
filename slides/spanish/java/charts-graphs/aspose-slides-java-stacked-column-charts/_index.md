@@ -344,9 +344,9 @@ Siguiendo esta guía ha aprendido a **crear un gráfico de columnas apiladas** e
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Última actualización:** 2026-07-22  
+**Probado con:** Aspose.Slides 25.4 (jdk16 classifier)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

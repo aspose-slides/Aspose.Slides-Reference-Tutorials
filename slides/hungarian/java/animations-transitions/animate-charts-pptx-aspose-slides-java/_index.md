@@ -300,9 +300,9 @@ Készen áll, hogy életre keltse adatait? Merüljön el, és lássa, milyen hat
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-12-12  
+**Tesztelve:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

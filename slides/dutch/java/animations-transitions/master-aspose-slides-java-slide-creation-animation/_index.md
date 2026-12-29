@@ -196,9 +196,9 @@ A: Optimaliseer het geheugen door `Presentation`‑objecten vroegtijdig te dispo
 **Q: Is er een gratis versie die ik kan gebruiken voor testen?**  
 A: Een volledig functionele proefversie is beschikbaar; een aangekochte licentie verwijdert evaluatielimieten en ontgrendelt premium‑functies.
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-18  
+**Getest met:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

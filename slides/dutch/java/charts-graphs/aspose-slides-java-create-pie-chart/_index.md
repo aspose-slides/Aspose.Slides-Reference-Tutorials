@@ -231,9 +231,9 @@ A: Bekijk de officiële [Aspose.Slides Documentation](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-08  
+**Getest met:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

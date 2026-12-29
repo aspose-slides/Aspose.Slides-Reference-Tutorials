@@ -267,9 +267,9 @@ R: Riutilizza le istanze `EffectType`, rilascia le presentazioni prontamente e c
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested with:** Aspose.Slides for Java v25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-13  
+**Testato con:** Aspose.Slides for Java v25.4 (JDK 16 classifier)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

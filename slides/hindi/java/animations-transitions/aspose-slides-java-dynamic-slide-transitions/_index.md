@@ -291,9 +291,9 @@ A: एक व्यापक सूची के लिए आधिकारि
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.Slides 25.12 (JDK 17 classifier)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-23  
+**परीक्षित संस्करण:** Aspose.Slides 25.12 (JDK 17 classifier)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

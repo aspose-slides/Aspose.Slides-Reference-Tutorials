@@ -245,9 +245,9 @@ Bạn đã nắm vững các bước cốt lõi để **automate pptx manipulati
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-29  
+**Kiểm tra với:** Aspose.Slides for Java 24.10  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

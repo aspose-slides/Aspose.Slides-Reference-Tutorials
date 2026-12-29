@@ -232,9 +232,9 @@ A: Consulte a documentação oficial [Aspose.Slides Documentation](https://refer
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**Última atualização:** 2026-07-08  
+**Testado com:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

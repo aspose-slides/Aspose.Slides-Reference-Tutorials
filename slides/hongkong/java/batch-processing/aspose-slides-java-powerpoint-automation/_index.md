@@ -258,9 +258,9 @@ A: 在處理完成後，對 `Presentation` 實例呼叫 `dispose()` 方法。
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**最後更新：** 2026-05-18  
+**測試環境：** Aspose.Slides for Java 25.4 (JDK 16)  
+**作者：** Aspose
 
 ## 相關教學
 

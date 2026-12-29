@@ -193,9 +193,9 @@ You now have a complete, production‑ready method for **extracting audio PowerP
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-06-23  
+**テスト環境:** Aspose.Slides 25.4 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

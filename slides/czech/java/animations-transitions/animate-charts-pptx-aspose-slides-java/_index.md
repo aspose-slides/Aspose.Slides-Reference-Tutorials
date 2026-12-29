@@ -299,9 +299,9 @@ Jste připraveni oživit svá data? Ponořte se do toho a uvidíte, jaký dopad 
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-12  
+**Testováno s:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

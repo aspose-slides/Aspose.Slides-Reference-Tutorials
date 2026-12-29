@@ -167,9 +167,9 @@ Bây giờ bạn đã có một lộ trình hoàn chỉnh, sẵn sàng cho sản
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-23  
+**Kiểm tra với:** Aspose.Slides for Java 25.4  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

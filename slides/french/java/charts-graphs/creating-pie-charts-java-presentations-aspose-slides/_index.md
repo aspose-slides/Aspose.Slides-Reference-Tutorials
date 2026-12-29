@@ -243,9 +243,9 @@ R : Intégrez Aspose.Slides à une source de données (par ex., une requête S
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-01  
+**Testé avec :** Aspose.Slides for Java 25.4  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -299,9 +299,9 @@ Gotowy, aby ożywić swoje dane? Zanurz się i zobacz, jaki wpływ mogą mieć a
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-12  
+**Testowano z:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

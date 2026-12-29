@@ -217,9 +217,9 @@ A5: A könyvtár több mint **50 diagramtípust** támogat, és folyamatosan új
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-17  
+**Tesztelve:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 - [Diagramkészítési útmutató Java-ban az Aspose.Slides használatával](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)

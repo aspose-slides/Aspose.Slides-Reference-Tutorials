@@ -243,9 +243,9 @@ A: Batasi jumlah poin data per diagram, gunakan kembali objek `Presentation` bil
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-23  
+**Diuji Dengan:** Aspose.Slides for Java 24.11  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -277,9 +277,9 @@ Lycka till med diagrammen med Aspose.Slides för Java!
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-12  
+**Testad med:** Aspose.Slides for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

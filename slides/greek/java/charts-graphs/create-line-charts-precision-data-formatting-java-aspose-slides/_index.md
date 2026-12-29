@@ -228,9 +228,9 @@ A: Απόλυτα – η βιβλιοθήκη επεξεργάζεται τυπ�
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-08  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

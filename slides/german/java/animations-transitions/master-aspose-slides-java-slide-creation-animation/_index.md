@@ -198,9 +198,9 @@ A: Eine voll funktionsfähige Testversion ist verfügbar; eine gekaufte Lizenz e
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-18  
+**Getestet mit:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

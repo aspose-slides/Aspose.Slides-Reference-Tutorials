@@ -308,9 +308,9 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết **cách sử dụn
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-03  
+**Kiểm tra với:** Aspose.Slides for Java 25.4 (jdk16)  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

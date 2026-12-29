@@ -353,9 +353,9 @@ A: ไม่, wrapper .NET ของ Aspose.Slides for Java จะจัดก�
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-03  
+**ทดสอบด้วย:** Aspose.Slides for Java 25.4  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

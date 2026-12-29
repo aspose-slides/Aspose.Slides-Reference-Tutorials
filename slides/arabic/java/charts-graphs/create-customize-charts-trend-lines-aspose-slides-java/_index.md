@@ -259,9 +259,9 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 **س: هل أحتاج إلى ترخيص مدفوع للاستخدام في الإنتاج؟**  
 ج: نعم، ترخيص Aspose.Slides المشتَرَى يزيل حدود التقييم ويفتح تحسينات الأداء الكاملة.
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**آخر تحديث:** 2026-08-21  
+**تم الاختبار مع:** Aspose.Slides for Java 25.4  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

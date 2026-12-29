@@ -242,9 +242,9 @@ A: มี ใช้ `FontSettings.getDefaultInstance().setFontsFolder("path/to/f
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-29  
+**ทดสอบด้วย:** Aspose.Slides for Java 24.10  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -217,9 +217,9 @@ if (pres != null) pres.dispose();
 
 ---
 
-**Last Updated:** 2026-05-13  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-05-13  
+**تم الاختبار مع:** Aspose.Slides 25.4 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

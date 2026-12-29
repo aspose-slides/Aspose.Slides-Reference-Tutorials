@@ -194,9 +194,9 @@ Nyní máte kompletní, připravenou metodu pro **extrahování zvuku PowerPoint
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-23  
+**Testováno s:** Aspose.Slides 25.4 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -293,9 +293,9 @@ A: Sì – dopo aver recuperato la serie, puoi impostare `series.getDataPoints()
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-13  
+**Testato con:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

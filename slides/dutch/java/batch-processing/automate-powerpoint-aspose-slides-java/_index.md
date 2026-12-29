@@ -329,9 +329,9 @@ IShape shape = slide.getShapes().get_Item(0);
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-23  
+**Getest met:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

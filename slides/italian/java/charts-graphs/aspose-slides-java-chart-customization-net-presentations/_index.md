@@ -236,9 +236,9 @@ Ora disponi di una guida completa, end‑to‑end, su come **add series to chart
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-08  
+**Testato con:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

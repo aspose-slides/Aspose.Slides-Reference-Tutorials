@@ -244,9 +244,9 @@ Je hebt nu de kernstappen beheerst om **automate pptx manipulation java** te geb
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-29  
+**Getest met:** Aspose.Slides for Java 24.10  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

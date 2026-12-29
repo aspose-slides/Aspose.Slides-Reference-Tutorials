@@ -226,9 +226,9 @@ Anda kini memiliki contoh **java line chart** lengkap yang memformat label data 
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-08  
+**Diuji Dengan:** Aspose.Slides for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

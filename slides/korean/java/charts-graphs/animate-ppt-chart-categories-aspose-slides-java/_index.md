@@ -237,9 +237,9 @@ A: 애니메이션은 PPTX 형식에 저장되며 최신 데스크톱 PowerPoint
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-29  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -229,9 +229,9 @@ Du har nu en komplett, produktionsklar metod för att **skapa doughnut-diagram i
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-08  
+**Testad med:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Författare:** Aspose
 
 ```java
 import com.aspose.slides.*;

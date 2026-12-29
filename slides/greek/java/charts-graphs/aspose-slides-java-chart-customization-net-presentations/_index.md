@@ -234,9 +234,9 @@ A: Φορτώστε το αρχείο με `new Presentation("existing.pptx")`, 
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-08  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

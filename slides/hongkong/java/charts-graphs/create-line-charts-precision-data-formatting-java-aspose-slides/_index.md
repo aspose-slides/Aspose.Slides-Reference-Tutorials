@@ -224,9 +224,9 @@ A：完全可以 – 函式庫在處理一般 100 筆資料時，耗時低於 20
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-06-08  
+**測試環境：** Aspose.Slides for Java 24.12 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 

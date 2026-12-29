@@ -260,9 +260,9 @@ A: Igen—kövesse a legjobb gyakorlatokat, például az objektumok azonnali fel
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.Slides 25.4 (jdk16)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-03  
+**Tesztelve:** Aspose.Slides 25.4 (jdk16)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

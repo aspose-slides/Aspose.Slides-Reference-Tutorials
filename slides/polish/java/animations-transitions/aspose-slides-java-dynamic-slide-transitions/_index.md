@@ -294,9 +294,9 @@ Teraz wiesz, jak **dodać zależność Aspose Slides Maven**, **tworzyć przejś
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.Slides 25.12 (JDK 17 classifier)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-23  
+**Testowano z:** Aspose.Slides 25.12 (JDK 17 classifier)  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

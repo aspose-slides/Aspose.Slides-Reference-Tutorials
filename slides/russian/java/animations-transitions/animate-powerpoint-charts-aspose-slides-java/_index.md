@@ -238,9 +238,9 @@ presentation.dispose();
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-12  
+**Тестировано с:** Aspose.Slides 25.4 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

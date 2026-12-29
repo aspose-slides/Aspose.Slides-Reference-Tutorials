@@ -202,9 +202,9 @@ A: Renderelheti az animált diát képsorozatként a `Presentation.save("output"
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested With:** Aspose.Slides for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-13  
+**Tesztelve:** Aspose.Slides for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -342,9 +342,9 @@ A: 能。此函式庫純 Java，能在任何安裝相容 JRE 的作業系統上�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**最後更新：** 2026-07-22  
+**測試環境：** Aspose.Slides 25.4 (jdk16 classifier)  
+**作者：** Aspose  
 
 ## 相關教學
 

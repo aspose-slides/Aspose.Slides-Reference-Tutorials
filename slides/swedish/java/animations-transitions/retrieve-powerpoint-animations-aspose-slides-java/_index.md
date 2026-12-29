@@ -257,9 +257,9 @@ A: Verifiera biblioteksversioner, säkerställ att presentationssökvägen är k
 
 ---
 
-**Last updated:** 2026-10-03  
-**Tested with:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-03  
+**Testad med:** Aspose.Slides for Java 25.4 (jdk16)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

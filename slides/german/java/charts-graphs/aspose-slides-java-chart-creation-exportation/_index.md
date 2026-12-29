@@ -191,9 +191,9 @@ A: Verwenden Sie `chart.getChartData().setExternalWorkbook(null)`, um die Arbeit
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-03  
+**Getestet mit:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.slides.Presentation;

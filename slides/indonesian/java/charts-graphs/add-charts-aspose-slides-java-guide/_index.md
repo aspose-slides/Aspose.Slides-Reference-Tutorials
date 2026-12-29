@@ -245,9 +245,9 @@ Panggil `presentation.save("output.pptx", SaveFormat.Pptx)`; perpustakaan mengal
 Anda kini memiliki panduan lengkap end‑to‑end untuk menggunakan **aspose slides maven dependency** dalam menambahkan, mengonfigurasi, dan menyimpan diagram pada presentasi Java. Dengan mengikuti langkah‑langkah di atas, Anda dapat mengotomatisasi pembuatan diagram, mengaitkan label data ke nilai sel langsung, dan menghasilkan deck profesional dalam skala besar. Bereksperimenlah dengan tipe diagram lain, jelajahi API animasi, dan integrasikan alur kerja ini ke dalam pipeline pelaporan Anda untuk dampak maksimal.
 
 ---  
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-03  
+**Diuji Dengan:** Aspose.Slides for Java 25.4  
+**Penulis:** Aspose
 
 ```java
 import com.aspose.slides.SaveFormat;

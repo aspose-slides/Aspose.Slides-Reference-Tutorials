@@ -260,9 +260,9 @@ A: Zavolejte metodu `dispose()` na vaší instanci `Presentation`, jakmile je zp
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-18  
+**Testováno s:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

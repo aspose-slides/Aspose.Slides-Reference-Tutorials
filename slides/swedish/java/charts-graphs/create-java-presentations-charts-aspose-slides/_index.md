@@ -265,6 +265,6 @@ För mer avancerade funktioner och anpassningsalternativ, se [Aspose.Slides for 
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-20  
+**Testad med:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Författare:** Aspose

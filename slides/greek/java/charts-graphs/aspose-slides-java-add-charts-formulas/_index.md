@@ -296,9 +296,9 @@ presentation.save(outpptxFile, SaveFormat.Pptx);
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Slides 25.4 (JDK 16)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-21  
+**Δοκιμάστηκε με:** Aspose.Slides 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

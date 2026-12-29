@@ -345,9 +345,9 @@ A: हाँ। लाइब्रेरी शुद्ध Java है और �
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-22  
+**परीक्षित संस्करण:** Aspose.Slides 25.4 (jdk16 classifier)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

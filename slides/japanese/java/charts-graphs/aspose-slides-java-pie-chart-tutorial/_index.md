@@ -292,9 +292,9 @@ A: Yes – after retrieving the series, you can set `series.getDataPoints().get_
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
-**Author:** Aspose  
+**最終更新日:** 2026-06-13  
+**テスト環境:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
+**作者:** Aspose  
 
 ## Related Tutorials
 

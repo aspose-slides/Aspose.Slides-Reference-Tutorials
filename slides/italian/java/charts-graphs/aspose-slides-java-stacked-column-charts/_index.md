@@ -345,9 +345,9 @@ Seguendo questa guida hai imparato a **creare un grafico a colonne impilate** in
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-22  
+**Testato con:** Aspose.Slides 25.4 (jdk16 classifier)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

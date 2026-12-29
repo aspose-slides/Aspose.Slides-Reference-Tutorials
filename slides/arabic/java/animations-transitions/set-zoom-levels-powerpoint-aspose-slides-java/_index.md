@@ -241,7 +241,7 @@ presentation.getViewProperties().getNotesViewProperties().setScale(100);
 
 ---
 
-**Last Updated:** 2026-10-08  
+**آخر تحديث:** 2026-10-08  
 **تم الاختبار مع:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **المؤلف:** Aspose
 

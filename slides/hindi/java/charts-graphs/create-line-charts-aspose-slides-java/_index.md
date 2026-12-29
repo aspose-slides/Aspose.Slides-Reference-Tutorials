@@ -206,6 +206,6 @@ try {
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-23  
+**परीक्षित संस्करण:** Aspose.Slides for Java 25.4 (jdk16)  
+**लेखक:** Aspose  

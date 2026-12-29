@@ -239,9 +239,9 @@ Agora você tem uma receita completa e pronta para produção para **adicionar g
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Slides for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-07-17  
+**Testado com:** Aspose.Slides for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -256,7 +256,7 @@ Starta automatiseringen av dina bildspel idag och njut av produktivitetsökninge
 
 **Senast uppdaterad:** 2026-12-12  
 **Testat med:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

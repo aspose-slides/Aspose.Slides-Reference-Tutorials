@@ -354,9 +354,9 @@ A: No, the Aspose.Slides for Java .NET wrapper handles type conversion automatic
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-03  
+**Kiểm tra với:** Aspose.Slides for Java 25.4  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

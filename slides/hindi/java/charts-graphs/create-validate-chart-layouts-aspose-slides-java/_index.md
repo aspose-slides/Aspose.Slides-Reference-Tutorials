@@ -245,9 +245,9 @@ double h = chart.getPlotArea().getActualHeight();
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-22  
+**परीक्षित संस्करण:** Aspose.Slides for Java 24.5 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

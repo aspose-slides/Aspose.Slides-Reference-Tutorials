@@ -241,9 +241,9 @@ A: Dokumentasi resmi Aspose.Slides menyediakan contoh yang luas dan referensi AP
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Slides for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-22  
+**Diuji Dengan:** Aspose.Slides for Java 24.5 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

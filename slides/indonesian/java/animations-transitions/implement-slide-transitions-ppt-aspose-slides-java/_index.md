@@ -218,9 +218,9 @@ J7: Tentu – Aspose.Slides menangani file legacy `.ppt` serta file modern `.ppt
 
 ---
 
-**Last Updated:** 2026-05-13  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-13  
+**Diuji Dengan:** Aspose.Slides 25.4 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

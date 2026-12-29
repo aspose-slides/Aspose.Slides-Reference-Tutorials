@@ -215,8 +215,8 @@ Aspose.Slides for Java kullanarak PowerPoint'te bir harita grafiği oluşturmak,
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-26  
+**Test Edilen Versiyon:** Aspose.Slides for Java 25.4  
+**Yazar:** Aspose  
 
 ---

@@ -255,9 +255,9 @@ A: เรียก `presentation.save("output.pptx", SaveFormat.Pptx);` ตา�
 - [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)  
 - [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)  
 
-**Last updated:** 2026-12-18  
-**Tested with:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-12-18  
+**ทดสอบด้วย:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

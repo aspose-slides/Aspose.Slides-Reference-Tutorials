@@ -262,9 +262,9 @@ A: Aspose erbjuder en gratis provperiod, tillfälliga utvärderingslicenser och 
 **Q: Hur felsöker jag en `NullPointerException` när jag lägger till ett diagram?**  
 A: Säkerställ att bildindexet finns (`pres.getSlides().get_Item(0)`) och att diagramobjektet är korrekt kastat från `IShape`.
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-29  
+**Testad med:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

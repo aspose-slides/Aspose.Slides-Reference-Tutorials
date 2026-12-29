@@ -224,9 +224,9 @@ A: 是的，`aspose-slides` Maven 套件內含完整的圖表引擎。
 
 ---  
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides 25.4 for Java (jdk16)  
-**Author:** Aspose
+**最後更新：** 2026-05-29  
+**測試環境：** Aspose.Slides 25.4 for Java (jdk16)  
+**作者：** Aspose
 
 ## 相關教學
 

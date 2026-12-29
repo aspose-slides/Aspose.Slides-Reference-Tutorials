@@ -216,8 +216,8 @@ A: 在保存之前使用 `presentation.getProtectionManager().setPassword("yourP
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.Slides for Java 25.4  
+**作者：** Aspose  
 
 ---

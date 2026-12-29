@@ -243,9 +243,9 @@ A: `IMorphTransition`의 `MorphType.ByCharacter`, `Duration`, `Smoothness`와 �
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Slides 25.4 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-23  
+**테스트 환경:** Aspose.Slides 25.4 for Java  
+**작성자:** Aspose  
 
 ```xml
 <dependency>

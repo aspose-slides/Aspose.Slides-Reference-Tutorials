@@ -207,6 +207,6 @@ A: You can modify marker format via the `Marker` property on each data point.
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-23  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (jdk16)  
+**Συγγραφέας:** Aspose  

@@ -258,9 +258,9 @@ A: Call `presentation.save("output.pptx", SaveFormat.Pptx);` as shown in the cod
 
 ---
 
-**Last updated:** 2026-12-18  
-**Tested with:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-12-18  
+**Test Edilen Versiyon:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Yazar:** Aspose  
 
 ## İlgili öğreticiler
 

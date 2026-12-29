@@ -311,9 +311,9 @@ Ezzel az útmutatóval most már tudod, **hogyan használjuk az Aspose Slides Ma
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-03  
+**Tesztelve:** Aspose.Slides for Java 25.4 (jdk16)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

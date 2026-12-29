@@ -292,9 +292,9 @@ A: Có, sử dụng phương thức `Slide.getThumbnail()` để render mỗi sl
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Slides for Java v25.4  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-23  
+**Kiểm tra với:** Aspose.Slides for Java v25.4  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

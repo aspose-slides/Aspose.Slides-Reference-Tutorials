@@ -260,9 +260,9 @@ tpptxPresentation.save(
 **Q:** *如果需要嵌入自訂字型該怎麼辦？*  
 **A:** 使用 `presentation.getFontsManager().setDefaultRegularFont("YourFont.ttf");` 註冊字型。
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**最後更新：** 2026-08-01  
+**測試環境：** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**作者：** Aspose  
 
 ## 相關教學
 

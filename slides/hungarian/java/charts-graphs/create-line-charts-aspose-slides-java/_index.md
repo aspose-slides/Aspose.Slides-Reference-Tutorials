@@ -207,6 +207,6 @@ A mélyebb ismeretekhez tekintsd meg a [hivatalos dokumentációt](https://docs.
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-23  
+**Tesztelve:** Aspose.Slides for Java 25.4 (jdk16)  
+**Szerző:** Aspose  

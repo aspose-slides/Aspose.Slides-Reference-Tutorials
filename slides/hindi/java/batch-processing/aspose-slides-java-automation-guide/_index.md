@@ -254,9 +254,9 @@ Aspose.Slides के साथ काम करते समय इन टिप
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Slides for Java 25.4  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-18  
+**परीक्षित संस्करण:** Aspose.Slides for Java 25.4  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

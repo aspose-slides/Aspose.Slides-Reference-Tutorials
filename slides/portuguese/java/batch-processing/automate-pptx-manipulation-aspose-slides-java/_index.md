@@ -249,9 +249,9 @@ Agora você dominou os passos principais para **automate pptx manipulation java*
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Slides for Java 24.10  
-**Author:** Aspose  
+**Última atualização:** 2026-05-29  
+**Testado com:** Aspose.Slides for Java 24.10  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

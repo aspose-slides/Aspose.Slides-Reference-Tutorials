@@ -256,9 +256,9 @@ Bugün slayt destelerinizi otomatikleştirmeye başlayın ve programatik olarak 
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-12  
+**Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

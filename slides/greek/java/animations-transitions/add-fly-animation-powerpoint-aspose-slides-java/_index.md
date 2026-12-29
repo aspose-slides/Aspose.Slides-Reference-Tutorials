@@ -256,9 +256,9 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationEffectinParagraph.pptx", SaveF
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-12  
+**Δοκιμάστηκε με:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

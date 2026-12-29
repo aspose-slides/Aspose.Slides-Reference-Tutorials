@@ -189,9 +189,9 @@ A: Use `chart.getChartData().setExternalWorkbook(null)` to embed the workbook, o
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-03  
+**Testováno s:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.slides.Presentation;

@@ -358,7 +358,7 @@ A: Een tijdelijke licentie is voldoende voor evaluatie; een volledige commercië
 
 ---
 
-**Last updated:** 2026-09-02  
+**Laatst bijgewerkt:** 2026-09-02  
 **Getest met:** Aspose.Slides for Java 25.4 (jdk16)  
 **Auteur:** Aspose
 

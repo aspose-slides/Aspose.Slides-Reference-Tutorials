@@ -226,9 +226,9 @@ A: `ISlide.getTimeline()` API를 통해 애니메이션을 추가할 수 있지�
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-08  
+**테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
+**작성자:** Aspose
 
 ```java
 import com.aspose.slides.*;

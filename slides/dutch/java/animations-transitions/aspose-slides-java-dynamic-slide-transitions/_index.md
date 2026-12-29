@@ -294,9 +294,9 @@ Je weet nu hoe je **de Aspose Slides Maven‑dependency toevoegt**, **presentati
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.Slides 25.12 (JDK 17 classifier)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-23  
+**Getest met:** Aspose.Slides 25.12 (JDK 17 classifier)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

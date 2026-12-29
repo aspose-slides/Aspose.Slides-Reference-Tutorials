@@ -257,9 +257,9 @@ Anda kini memiliki resep lengkap, end‑to‑end untuk **adding a clustered colu
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.Slides 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-02  
+**Diuji Dengan:** Aspose.Slides 25.4 for Java (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
