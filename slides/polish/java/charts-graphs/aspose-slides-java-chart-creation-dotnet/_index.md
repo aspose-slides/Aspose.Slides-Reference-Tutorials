@@ -360,6 +360,6 @@ A: Nie, nakładka .NET Aspose.Slides for Java automatycznie obsługuje konwersj�
 
 ## Powiązane samouczki
 
-- [Jak osadzić wykresy w prezentacjach .NET przy użyciu Aspose.Slides dla efektywnej wizualizacji danych](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Jak pobrać typ źródła danych wykresu przy użyciu Aspose.Slides dla .NET – wykresy i grafy](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Jak osadzić wykresy w prezentacjach .NET przy użyciu Aspose.Slides dla efektywnej wizualizacji danych
+- Jak pobrać typ źródła danych wykresu przy użyciu Aspose.Slides dla .NET – wykresy i grafy
 - [Mistrzowskie tworzenie i manipulacja seriami wykresów z Aspose.Slides .NET dla efektywnej wizualizacji danych](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

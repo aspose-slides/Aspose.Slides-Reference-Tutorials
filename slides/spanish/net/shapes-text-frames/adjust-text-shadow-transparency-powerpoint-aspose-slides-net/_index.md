@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a ajustar la transparencia de la sombra del texto en PowerPoint con Aspose.Slides para .NET. Mejore el impacto visual de sus diapositivas con ejemplos de código C# paso a paso y aplicaciones prácticas."
 "title": "Cómo ajustar la transparencia de la sombra del texto en PowerPoint con Aspose.Slides para .NET"

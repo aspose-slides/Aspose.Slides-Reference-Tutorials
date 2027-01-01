@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 특정 PowerPoint 슬라이드를 PDF로 변환하는 방법을 알아보세요. 단계별 가이드를 따라 프레젠테이션 관리를 간소화하세요."
 "title": "Aspose.Slides for Python을 사용하여 특정 PowerPoint 슬라이드를 PDF로 변환하는 단계별 가이드"

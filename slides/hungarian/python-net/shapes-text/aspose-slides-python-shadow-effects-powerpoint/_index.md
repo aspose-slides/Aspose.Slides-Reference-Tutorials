@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Ismerd meg, hogyan teheted jobbá PowerPoint-bemutatóidat árnyékeffektusok alakzatokhoz adásával az Aspose.Slides Pythonhoz segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a diák jobbá tételéhez."
 "title": "Árnyékeffektusok hozzáadása alakzatokhoz PowerPointban az Aspose.Slides Python használatával"

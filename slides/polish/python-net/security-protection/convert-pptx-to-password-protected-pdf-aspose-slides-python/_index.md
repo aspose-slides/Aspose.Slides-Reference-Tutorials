@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak bezpiecznie konwertować prezentacje programu PowerPoint do chronionych hasłem plików PDF przy użyciu Aspose.Slides dla języka Python."
 "title": "Konwersja PPTX do pliku PDF chronionego hasłem za pomocą Aspose.Slides w Pythonie"

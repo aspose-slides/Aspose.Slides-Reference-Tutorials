@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak bez problémů vytvářet a vkládat grafy do prezentací v .NET pomocí Aspose.Slides. Tento tutoriál poskytuje podrobné pokyny k nastavení, kódování a přizpůsobení vizualizací dat."
 "title": "Jak vkládat grafy do prezentací .NET pomocí Aspose.Slides pro efektivní vizualizaci dat"

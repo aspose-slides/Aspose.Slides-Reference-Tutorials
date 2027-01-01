@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Apprenez à automatiser la création et la mise en forme de formes rectangulaires dans PowerPoint avec Aspose.Slides pour Python. Améliorez vos compétences en présentation sans effort."
 "title": "Automatiser les formes rectangulaires dans PowerPoint avec Aspose.Slides pour Python"

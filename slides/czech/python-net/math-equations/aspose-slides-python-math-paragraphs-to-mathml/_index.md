@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak používat Aspose.Slides pro Python k vytváření matematických odstavců a jejich efektivnímu exportu do formátu MathML. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
 "title": "Export matematických odstavců do MathML pomocí Aspose.Slides v Pythonu – Komplexní průvodce"

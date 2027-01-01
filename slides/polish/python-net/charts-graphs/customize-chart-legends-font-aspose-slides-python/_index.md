@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Dowiedz się, jak dostosować właściwości czcionki legend wykresów za pomocą Aspose.Slides dla Pythona. Ulepsz swoje prezentacje za pomocą pogrubionych, kursywnych i kolorowych czcionek dla poszczególnych wpisów legendy."
 "title": "Dostosuj czcionkę legend wykresów za pomocą Aspose.Slides dla języka Python – kompleksowy przewodnik"

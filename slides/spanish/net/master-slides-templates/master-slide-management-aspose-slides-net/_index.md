@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a gestionar diapositivas programáticamente en presentaciones de PowerPoint con Aspose.Slides para .NET. Automatice la creación de diapositivas y acceda a ellas por índice con esta guía completa."
 "title": "Gestión de diapositivas maestras en presentaciones de PowerPoint con Aspose.Slides para .NET"

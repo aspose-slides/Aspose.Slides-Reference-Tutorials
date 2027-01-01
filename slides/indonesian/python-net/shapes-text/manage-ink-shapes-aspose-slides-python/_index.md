@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara mengotomatiskan kustomisasi bentuk tinta dalam presentasi PowerPoint dengan Aspose.Slides untuk Python. Tingkatkan daya tarik visual dan interaksi slide Anda."
 "title": "Mengelola Bentuk Tinta di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"

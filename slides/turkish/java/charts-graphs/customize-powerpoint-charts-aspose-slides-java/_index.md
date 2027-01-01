@@ -243,5 +243,5 @@ C5: Deneme sürümü filigran ekleyebilir ve bazı premium özellikleri sınırl
 ## İlgili Öğreticiler
 
 - [Grafik Trend Çizgileri Oluşturma ve Özelleştirme Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Aspose.Slides for Java ile PowerPoint Grafik Verilerini Düzenleme: Kapsamlı Kılavuz](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java ile PowerPoint Grafik Verilerini Düzenleme: Kapsamlı Kılavuz
 - [Aspose.Slides for Java ile PowerPoint'te Grafik Eksen Başlıklarını Döndürme: Adım Adım Kılavuz](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

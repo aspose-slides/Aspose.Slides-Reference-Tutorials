@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python，通过幻灯片 ID 高效地访问和修改 PowerPoint 演示文稿中的幻灯片。立即阅读这份全面的指南。"
 "title": "使用 Python 中的 Aspose.Slides 通过 ID 访问和修改 PowerPoint 幻灯片"

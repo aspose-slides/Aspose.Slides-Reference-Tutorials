@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 将 PowerPoint 演示文稿转换为带注释的高质量 TIFF 图像。请按照本分步指南获取最佳转换设置和故障排除技巧。"
 "title": "使用 Aspose.Slides for Java 将 PowerPoint 转换为 TIFF 格式并附带 Notes 指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie Diagrammschriftarten in PowerPoint-Präsentationen mit Aspose.Slides und Python anpassen. Folgen Sie dieser Anleitung für detaillierte Schritte und praktische Anwendungen."
 "title": "So passen Sie Diagrammschriftarten in PowerPoint mit Aspose.Slides für Python an"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Pythonを使って、図形に影効果を追加し、PowerPointプレゼンテーションをより魅力的に見せる方法を学びましょう。このステップバイステップガイドに従って、スライドをさらに魅力的なものにしましょう。"
 "title": "Aspose.Slides Python を使用して PowerPoint の図形に影の効果を追加する"

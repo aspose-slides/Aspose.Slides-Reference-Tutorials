@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション内のハイパーリンクから埋め込まれたオーディオファイルを簡単に抽出する方法を学びましょう。このステップバイステップのガイドに従って、シームレスなマルチメディア抽出を実現しましょう。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint のハイパーリンクからオーディオを抽出する方法"

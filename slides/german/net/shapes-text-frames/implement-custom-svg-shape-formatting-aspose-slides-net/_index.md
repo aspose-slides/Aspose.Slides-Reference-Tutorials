@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie SVG-Formen in Ihren Präsentationsfolien mit Aspose.Slides für .NET formatieren und eindeutig kennzeichnen. Diese Anleitung behandelt die Einrichtung und Implementierung eines benutzerdefinierten SVG-Formformatierungs-Controllers sowie praktische Anwendungen."
 "title": "So implementieren Sie benutzerdefinierte SVG-Formformatierungen in Aspose.Slides für .NET"

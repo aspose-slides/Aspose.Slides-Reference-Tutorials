@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에 슬라이드 주석을 추가하고 표시하는 방법을 알아보세요. 슬라이드 내에서 직접 협업을 강화하고 피드백을 간소화하세요."
 "title": "Aspose.Slides for Python을 사용하여 PowerPoint 슬라이드에 주석을 추가하고 표시하는 방법 - 단계별 가이드"

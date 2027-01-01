@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Découvrez comment ajouter des cadres d'image avec une mise à l'échelle relative avec Aspose.Slides pour .NET. Ce guide couvre la configuration, la gestion des images et les techniques de mise à l'échelle."
 "title": "Comment ajouter des cadres d'image avec une mise à l'échelle relative dans Aspose.Slides .NET ? Guide étape par étape"

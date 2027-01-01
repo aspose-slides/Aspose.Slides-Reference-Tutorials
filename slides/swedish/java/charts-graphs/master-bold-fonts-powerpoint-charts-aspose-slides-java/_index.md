@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Lär dig hur du förbättrar dina PowerPoint-presentationer genom att använda fetstil i diagramtext med Aspose.Slides för Java. Följ den här steg-för-steg-guiden för att förbättra visuell effekt och tydlighet."
 "title": "Bemästra fetstil i PowerPoint-diagram med Aspose.Slides Java: En omfattande guide"

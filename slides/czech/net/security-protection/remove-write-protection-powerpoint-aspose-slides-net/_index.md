@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak snadno odstranit ochranu proti zápisu z prezentací v PowerPointu pomocí Aspose.Slides pro .NET. Vylepšete si své editační schopnosti s naším podrobným návodem."
 "title": "Odemkněte své prezentace v PowerPointu a odstraňte ochranu proti zápisu pomocí Aspose.Slides pro .NET"

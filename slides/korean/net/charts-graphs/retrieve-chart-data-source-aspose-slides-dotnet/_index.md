@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 차트 데이터 소스 유형을 효율적으로 가져오는 방법을 알아보세요. 프레젠테이션을 손쉽게 자동화하고 통합하세요."
 "title": "Aspose.Slides for .NET을 사용하여 차트 데이터 소스 유형을 검색하는 방법 - 차트 및 그래프"

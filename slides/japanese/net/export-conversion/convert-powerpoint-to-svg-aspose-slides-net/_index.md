@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションをスケーラブル ベクター グラフィックス (SVG) に変換する方法を学びます。ステップバイステップの手順とベストプラクティスをご確認ください。"
 "title": "Aspose.Slides .NET を使用して PowerPoint を SVG に変換する包括的なガイド"

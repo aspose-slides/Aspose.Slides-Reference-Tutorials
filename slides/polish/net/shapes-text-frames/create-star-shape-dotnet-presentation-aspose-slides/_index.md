@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Dowiedz się, jak ulepszyć swoje prezentacje za pomocą niestandardowych kształtów gwiazdek przy użyciu Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby tworzyć angażujące wizualizacje."
 "title": "Jak tworzyć i zapisywać niestandardowe kształty gwiazd w prezentacjach .NET przy użyciu Aspose.Slides"

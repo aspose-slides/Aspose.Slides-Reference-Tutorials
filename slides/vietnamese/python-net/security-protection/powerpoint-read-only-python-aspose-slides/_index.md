@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách thiết lập bản trình bày PowerPoint ở chế độ chỉ đọc và đếm số trang chiếu theo chương trình bằng Aspose.Slides for Python. Hoàn hảo để chia sẻ tài liệu an toàn và báo cáo tự động."
 "title": "Thiết lập PowerPoint chỉ đọc và đếm số trang chiếu bằng Python sử dụng Aspose.Slides"

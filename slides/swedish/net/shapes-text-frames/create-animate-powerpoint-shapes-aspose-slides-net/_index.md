@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du programmatiskt skapar och animerar former i PowerPoint med Aspose.Slides för .NET. Den här guiden beskriver hur du skapar autoformer, använder morfövergångar och sparar presentationer."
 "title": "Skapa och animera PowerPoint-former med Aspose.Slides för .NET – en omfattande guide"

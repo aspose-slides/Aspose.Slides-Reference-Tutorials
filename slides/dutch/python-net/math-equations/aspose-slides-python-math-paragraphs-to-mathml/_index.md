@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je Aspose.Slides voor Python gebruikt om wiskundige alinea's te maken en deze efficiënt te exporteren als MathML. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
 "title": "Wiskundige alinea's exporteren naar MathML met Aspose.Slides in Python: een uitgebreide handleiding"

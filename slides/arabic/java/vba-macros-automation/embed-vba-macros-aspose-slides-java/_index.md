@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "تعرّف على كيفية إضافة وتكوين وحدات ماكرو VBA في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Java. بسّط مهام عملك مع إنشاء الشرائح تلقائيًا."
 "title": "تضمين وحدات الماكرو VBA في PowerPoint باستخدام Aspose.Slides لـ Java"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Ismerje meg, hogyan automatizálhatja a sorozatkitöltő szín használatát .NET-diagramokban az Aspose.Slides segítségével a prezentációk vizuális megjelenítésének javítása és a munkafolyamatok hatékonyságának növelése érdekében."
 "title": "Master Automatic Series Color .NET diagramokban az Aspose.Slides használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Học cách cải thiện bảng PowerPoint bằng Aspose.Slides cho Python. Nắm vững chiều cao phông chữ, căn chỉnh văn bản và kiểu văn bản dọc."
 "title": "Làm chủ định dạng văn bản bảng PPTX với Aspose.Slides Python: Hướng dẫn toàn diện"

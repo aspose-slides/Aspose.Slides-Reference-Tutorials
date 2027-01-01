@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Lär dig hur du anpassar teckensnittsegenskaper för diagramförklaringar med Aspose.Slides för Python. Förbättra dina presentationer med fetstil, kursiv stil och färgade teckensnitt för enskilda förklaringsposter."
 "title": "Anpassa teckensnittet för diagramförklaringar med hjälp av Aspose.Slides för Python - en omfattande guide"

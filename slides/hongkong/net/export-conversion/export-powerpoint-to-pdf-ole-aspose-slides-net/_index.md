@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報匯出為 PDF，同時保留嵌入的 OLE 數據，確保完整的功能和互動性。"
 "title": "如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報匯出為具有嵌入式 OLE 的 PDF"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Impara a migliorare le tabelle di PowerPoint usando Aspose.Slides per Python. Padroneggia l'altezza del carattere, l'allineamento del testo e i tipi di testo verticali."
 "title": "Formattazione del testo delle tabelle PPTX con Aspose.Slides Python: una guida completa"

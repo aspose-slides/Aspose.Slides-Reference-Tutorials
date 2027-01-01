@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Leer hoe u uw presentaties kunt verbeteren door SmartArt-opsommingstekens met afbeeldingen aan te passen met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding voor een professionele uitstraling."
 "title": "SmartArt-opsommingstekens met afbeeldingen aanpassen met Aspose.Slides voor Java | Stapsgewijze handleiding"

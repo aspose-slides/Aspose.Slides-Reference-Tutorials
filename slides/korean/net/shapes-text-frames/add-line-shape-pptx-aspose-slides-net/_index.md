@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 선 모양을 자동으로 추가하는 방법을 알아보세요. 단계별 지침과 팁을 보려면 이 가이드를 따르세요."
 "title": "Aspose.Slides .NET을 사용하여 PowerPoint 슬라이드에 선 모양을 추가하는 방법 - 단계별 가이드"

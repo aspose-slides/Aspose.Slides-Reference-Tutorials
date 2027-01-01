@@ -245,5 +245,5 @@ A5: De proefversie kan watermerken toevoegen en bepaalde premium‑functies bepe
 ## Gerelateerde tutorials
 
 - [Maak aangepaste grafiektrendlijnen Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Hoe PowerPoint-grafiekgegevens bewerken met Aspose.Slides voor Java: Een uitgebreide gids](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Hoe PowerPoint-grafiekgegevens bewerken met Aspose.Slides voor Java: Een uitgebreide gids
 - [Hoe grafiektitelas rotaties in PowerPoint met Aspose.Slides voor Java: Een stapsgewijze handleiding](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

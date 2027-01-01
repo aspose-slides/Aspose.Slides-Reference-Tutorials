@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python benutzerdefinierte nummerierte Aufzählungslisten in PowerPoint erstellen. Optimieren Sie Ihre Präsentationen mit individueller Formatierung."
 "title": "Benutzerdefinierte nummerierte Aufzählungslisten in PowerPoint mit Aspose.Slides für Python"

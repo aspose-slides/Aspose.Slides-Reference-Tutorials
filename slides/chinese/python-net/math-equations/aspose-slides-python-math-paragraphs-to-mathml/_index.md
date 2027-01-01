@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 创建数学段落并高效地将其导出为 MathML。本指南涵盖设置、实施和实际应用。"
 "title": "使用 Python 中的 Aspose.Slides 将数学段落导出为 MathML —— 综合指南"

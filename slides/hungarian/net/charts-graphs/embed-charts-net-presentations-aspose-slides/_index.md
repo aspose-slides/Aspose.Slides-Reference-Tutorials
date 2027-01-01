@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Ismerd meg, hogyan hozhatsz létre és ágyazhatsz be zökkenőmentesen diagramokat .NET prezentációidba az Aspose.Slides segítségével. Ez az oktatóanyag lépésről lépésre bemutatja az adatvizualizációk beállítását, kódolását és testreszabását."
 "title": "Diagramok beágyazása .NET prezentációkba az Aspose.Slides használatával a hatékony adatvizualizáció érdekében"

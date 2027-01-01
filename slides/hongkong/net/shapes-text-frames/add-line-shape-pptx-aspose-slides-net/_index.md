@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 自動在 PowerPoint 投影片中新增線條形狀。請按照本指南取得逐步說明和提示。"
 "title": "如何使用 Aspose.Slides .NET 為 PowerPoint 投影片新增線條形狀逐步指南"

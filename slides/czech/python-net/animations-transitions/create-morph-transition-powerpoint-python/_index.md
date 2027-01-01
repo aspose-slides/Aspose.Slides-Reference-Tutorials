@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak vytvářet dynamické přechody morfingu v prezentacích PowerPointu pomocí Pythonu s využitím výkonné knihovny Aspose.Slides. Tento podrobný návod vám pomůže bez námahy vylepšit vaše snímky."
 "title": "Vytvoření morfingového přechodu v PowerPointu pomocí Pythonu a Aspose.Slides"

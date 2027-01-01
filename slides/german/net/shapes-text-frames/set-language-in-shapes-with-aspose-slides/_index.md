@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Sprachattribute für Text in Formen festlegen. Diese Anleitung behandelt das Hinzufügen automatischer Formen, das Festlegen von Sprach-IDs und das Speichern von Präsentationen."
 "title": "So legen Sie die Sprache in PowerPoint-Formen mit Aspose.Slides für .NET fest"

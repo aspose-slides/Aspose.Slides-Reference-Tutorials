@@ -237,6 +237,6 @@ A: 免费试用许可证足以用于开发和测试。生产部署需要完整�
 
 ## 相关教程
 
-- [如何使用 Aspose.Slides for Java 编辑 PowerPoint 图表数据：综合指南](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- 如何使用 Aspose.Slides for Java 编辑 PowerPoint 图表数据：综合指南
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [使用 Aspose.Slides for Java 为 PowerPoint 动画图表 – 分步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

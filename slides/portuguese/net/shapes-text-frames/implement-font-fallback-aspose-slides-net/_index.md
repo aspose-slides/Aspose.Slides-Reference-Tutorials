@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a implementar regras de fallback de fontes no Aspose.Slides para .NET para garantir que suas apresentações exibam o texto corretamente em diferentes idiomas e scripts."
 "title": "Como definir regras de fallback de fonte no Aspose.Slides para .NET - Um guia completo"

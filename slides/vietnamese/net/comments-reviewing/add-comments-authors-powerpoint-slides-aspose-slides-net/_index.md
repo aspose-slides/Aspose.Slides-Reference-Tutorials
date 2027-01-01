@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thêm bình luận và tác giả vào slide PowerPoint của bạn bằng Aspose.Slides cho .NET với hướng dẫn toàn diện này. Tăng cường sự cộng tác và phản hồi trong bài thuyết trình của bạn."
 "title": "Cách thêm bình luận và tác giả vào slide PowerPoint bằng Aspose.Slides cho .NET | Hướng dẫn từng bước"

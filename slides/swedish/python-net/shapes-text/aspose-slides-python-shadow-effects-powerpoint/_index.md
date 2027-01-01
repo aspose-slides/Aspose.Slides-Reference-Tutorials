@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Lär dig hur du förbättrar dina PowerPoint-presentationer genom att lägga till skuggeffekter på former med Aspose.Slides för Python. Följ den här steg-för-steg-guiden för att höja höjden på dina bilder."
 "title": "Lägga till skuggeffekter till former i PowerPoint med hjälp av Aspose.Slides Python"

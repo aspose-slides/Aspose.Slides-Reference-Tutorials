@@ -258,5 +258,5 @@ A: ใช่ – สามารถสตรีมการนำเสนอโ
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Automate Text Replacement in PowerPoint Using Aspose.Slides for Java | Tutorial](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Automate Presentation Saving in Java with Aspose.Slides: A Step-by-Step Guide](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Automate Presentation Saving in Java with Aspose.Slides: A Step-by-Step Guide
 - [Optimize PPTX Files Using Aspose.Slides for Java: A Complete Guide to Performance Optimization](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何通过直接嵌入字体，确保在使用 Aspose.Slides for .NET 将演示文稿转换为 HTML 时字体渲染的一致性。"
 "title": "如何使用 Aspose.Slides for .NET 在 HTML 中链接字体——分步指南"

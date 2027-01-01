@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak bezproblemowo renderować komentarze do prezentacji jako obrazy za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje wszystko, od konfiguracji po dostosowywanie, ulepszając przepływ pracy prezentacji."
 "title": "Renderuj komentarze do prezentacji jako obrazy za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"

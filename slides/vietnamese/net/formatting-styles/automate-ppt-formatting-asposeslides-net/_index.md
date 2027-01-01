@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động định dạng PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm việc tạo thư mục, định dạng văn bản và các ứng dụng thực tế."
 "title": "Tự động định dạng PowerPoint bằng Aspose.Slides .NET: Hướng dẫn từng bước"

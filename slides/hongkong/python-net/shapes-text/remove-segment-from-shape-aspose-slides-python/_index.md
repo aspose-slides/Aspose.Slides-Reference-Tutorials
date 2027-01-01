@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 從幾何形狀中刪除線段，並透過自訂視覺效果增強您的簡報設計。"
 "title": "如何在 Python 中使用 Aspose.Slides 從形狀中刪除片段"

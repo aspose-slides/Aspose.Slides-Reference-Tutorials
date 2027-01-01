@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 PowerPoint 簡報設定為唯讀並以程式設計方式計算投影片數量。非常適合安全文件共用和自動報告。"
 "title": "使用 Aspose.Slides 將 PowerPoint 設定為唯讀並統計投影片數量"

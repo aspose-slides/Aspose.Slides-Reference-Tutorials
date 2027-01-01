@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara menyempurnakan presentasi Anda dengan bentuk bintang khusus menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini untuk membuat visual yang menarik."
 "title": "Cara Membuat dan Menyimpan Bentuk Bintang Kustom dalam Presentasi .NET Menggunakan Aspose.Slides"

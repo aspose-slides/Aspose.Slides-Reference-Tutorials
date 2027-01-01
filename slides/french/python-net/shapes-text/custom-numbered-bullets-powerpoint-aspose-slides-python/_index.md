@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Apprenez à créer des listes à puces numérotées personnalisées dans PowerPoint avec Aspose.Slides pour Python. Améliorez vos présentations grâce à une mise en forme unique."
 "title": "Listes à puces numérotées personnalisées dans PowerPoint avec Aspose.Slides pour Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Embed VBA Macros in PowerPoint Using Aspose.Slides for Java"
 description: "Learn how to add and configure VBA macros in PowerPoint presentations using Aspose.Slides for Java. Streamline your business tasks with automated slide generation."
 date: "2025-04-18"

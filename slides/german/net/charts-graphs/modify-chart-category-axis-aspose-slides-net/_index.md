@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Diagrammkategorieachsen in PowerPoint ändern und so die Lesbarkeit und visuelle Attraktivität Ihrer Präsentation verbessern."
 "title": "So ändern Sie die Diagrammkategorieachse in PowerPoint mit Aspose.Slides .NET"

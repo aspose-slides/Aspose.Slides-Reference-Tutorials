@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides 和 Java 來實現簡報管理的自動化。輕鬆載入、操作和儲存 PowerPoint 文件。"
 "title": "掌握 Aspose.Slides Java 的 PowerPoint 管理:輕鬆載入、編輯和儲存簡報"

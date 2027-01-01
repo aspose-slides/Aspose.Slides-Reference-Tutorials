@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Sunum yönetimini otomatikleştirmek için Aspose.Slides'ı Java ile nasıl kullanacağınızı öğrenin. PowerPoint dosyalarını kolayca yükleyin, düzenleyin ve kaydedin."
 "title": "Master Aspose.Slides Java for PowerPoint Management: Sunumları Zahmetsizce Yükleyin, Düzenleyin ve Kaydedin"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u de reekskleur in .NET-diagrammen kunt automatiseren met Aspose.Slides voor verbeterde presentatiebeelden en een efficiëntere workflow."
 "title": "Automatische reekskleuring in .NET-grafieken met Aspose.Slides"

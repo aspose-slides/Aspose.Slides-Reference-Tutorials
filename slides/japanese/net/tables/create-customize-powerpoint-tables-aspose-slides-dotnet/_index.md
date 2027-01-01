@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して PowerPoint テーブルの作成とカスタマイズを自動化し、時間を節約して一貫した書式設定を確保する方法を学習します。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint テーブルを作成およびカスタマイズする"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u opmerkingen en auteurs aan uw PowerPoint-dia's kunt toevoegen met Aspose.Slides voor .NET met deze uitgebreide handleiding. Verbeter de samenwerking en feedback in uw presentaties."
 "title": "Opmerkingen en auteurs toevoegen aan PowerPoint-dia's met Aspose.Slides voor .NET | Stapsgewijze handleiding"

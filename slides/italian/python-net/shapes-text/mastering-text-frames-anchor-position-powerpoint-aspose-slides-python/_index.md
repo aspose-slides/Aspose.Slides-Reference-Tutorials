@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Scopri come impostare la posizione di ancoraggio delle cornici di testo nelle diapositive di PowerPoint utilizzando Aspose.Slides con Python. Padroneggia l'allineamento del testo e il design delle presentazioni per risultati professionali."
 "title": "Come impostare la posizione di ancoraggio delle cornici di testo in PowerPoint utilizzando Aspose.Slides per Python"

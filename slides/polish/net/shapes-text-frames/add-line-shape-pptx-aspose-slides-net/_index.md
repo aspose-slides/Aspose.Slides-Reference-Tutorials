@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak zautomatyzować dodawanie kształtów linii do slajdów programu PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem, aby uzyskać instrukcje krok po kroku i wskazówki."
 "title": "Jak dodać kształt linii do slajdów programu PowerPoint za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"

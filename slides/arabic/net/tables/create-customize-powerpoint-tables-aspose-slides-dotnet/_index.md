@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "تعرف على كيفية أتمتة إنشاء جدول PowerPoint وتخصيصه باستخدام Aspose.Slides لـ .NET، مما يوفر الوقت ويضمن التنسيق المتسق."
 "title": "إنشاء جداول PowerPoint وتخصيصها باستخدام Aspose.Slides لـ .NET"

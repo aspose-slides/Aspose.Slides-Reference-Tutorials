@@ -261,5 +261,5 @@ Para obtener más información y soporte:
 ## Tutoriales relacionados
 
 - [Automatizar reemplazo de texto en PowerPoint usando Aspose.Slides para Java | Tutorial](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Automatizar guardado de presentaciones en Java con Aspose.Slides: Guía paso a paso](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Automatizar guardado de presentaciones en Java con Aspose.Slides: Guía paso a paso
 - [Optimizar archivos PPTX usando Aspose.Slides para Java: Guía completa de optimización de rendimiento](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

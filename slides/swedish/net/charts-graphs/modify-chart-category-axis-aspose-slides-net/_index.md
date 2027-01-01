@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du ändrar diagramkategoriaxlar i PowerPoint med Aspose.Slides för .NET, vilket förbättrar din presentations läsbarhet och visuella attraktionskraft."
 "title": "Hur man ändrar diagramkategoriaxeln i PowerPoint med hjälp av Aspose.Slides .NET"

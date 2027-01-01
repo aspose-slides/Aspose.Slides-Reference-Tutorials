@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan állíthatod be a diagramcímek elforgatási szögét a prezentációkban az Aspose.Slides Pythonhoz használatával, javítva az olvashatóságot és az esztétikát."
 "title": "Hogyan állítsuk be egy diagram függőleges tengelyének címforgatását az Aspose.Slides Pythonban"

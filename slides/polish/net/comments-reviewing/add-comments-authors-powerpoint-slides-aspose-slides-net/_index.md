@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Dowiedz się, jak dodawać komentarze i autorów do slajdów programu PowerPoint za pomocą Aspose.Slides dla .NET dzięki temu kompleksowemu przewodnikowi. Ulepsz współpracę i opinie w swoich prezentacjach."
 "title": "Jak dodawać komentarze i autorów do slajdów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET | Przewodnik krok po kroku"

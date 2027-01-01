@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aprenda a adicionar, formatar e personalizar gráficos em suas apresentações usando o Aspose.Slides para Python. Este guia aborda tudo, desde títulos de gráficos até a formatação de eixos."
 "title": "Aprimore apresentações com Aspose.Slides para Python - Dominando a criação e formatação de gráficos"

@@ -250,7 +250,7 @@ A: มี ใช้ `FontSettings.getDefaultInstance().setFontsFolder("path/to/f
 
 - [อัตโนมัติการทำงาน PowerPoint ด้วย Aspose.Slides สำหรับ Java: คู่มือครบถ้วนสำหรับการประมวลผลชุดไฟล์ PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [อัตโนมัติการประมวลผลข้อความในสไลด์โดยใช้ Aspose.Slides Java เพื่อการจัดการงานนำเสนอที่มีประสิทธิภาพ](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [เชี่ยวชาญการจัดการ PowerPoint ด้วย Aspose.Slides Java: คู่มือเชิงลึกสำหรับการดำเนินงานงานนำเสนอ](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- เชี่ยวชาญการจัดการ PowerPoint ด้วย Aspose.Slides Java: คู่มือเชิงลึกสำหรับการดำเนินงานงานนำเสนอ
 
 ```java
 import com.aspose.slides.IAutoShape;

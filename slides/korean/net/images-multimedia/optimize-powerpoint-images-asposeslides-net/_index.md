@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 이미지 크기를 줄이는 방법을 알아보세요. 단계별 가이드를 통해 프레젠테이션을 최적화하여 공유 속도를 높이고 성능을 향상시키세요."
 "title": "Aspose.Slides .NET을 사용하여 PowerPoint 이미지를 효율적으로 최적화하기"

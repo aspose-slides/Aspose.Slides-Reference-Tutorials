@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan pengisian warna seri pada bagan .NET dengan Aspose.Slides untuk visual presentasi yang lebih baik dan efisiensi alur kerja."
 "title": "Kuasai Warna Seri Otomatis dalam Bagan .NET Menggunakan Aspose.Slides"

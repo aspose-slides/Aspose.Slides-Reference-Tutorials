@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides với Java để tự động hóa việc quản lý bài thuyết trình. Dễ dàng tải, thao tác và lưu tệp PowerPoint."
 "title": "Làm chủ Aspose.Slides Java cho PowerPoint Quản lý & Tải, Chỉnh sửa và Lưu Bài thuyết trình Dễ dàng"

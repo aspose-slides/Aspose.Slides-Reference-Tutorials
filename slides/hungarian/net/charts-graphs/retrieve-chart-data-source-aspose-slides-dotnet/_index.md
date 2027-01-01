@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tanulja meg, hogyan kérhet le hatékonyan diagram adatforrás-típusokat PowerPoint-bemutatókban az Aspose.Slides for .NET használatával. Automatizálja és integrálja a prezentációkat könnyedén."
 "title": "Diagram adatforrás típusának lekérése az Aspose.Slides for .NET használatával - Diagramok és grafikonok"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak włączyć funkcję przewijania animacji w slajdach programu PowerPoint za pomocą Aspose.Slides dla języka Python. Ulepsz swoje prezentacje, umożliwiając płynne odtwarzanie animacji."
 "title": "Jak włączyć przewijanie animacji w programie PowerPoint za pomocą Aspose.Slides dla języka Python"

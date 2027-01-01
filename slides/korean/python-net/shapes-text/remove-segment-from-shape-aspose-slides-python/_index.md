@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 기하 도형에서 세그먼트를 제거하는 방법을 알아보고, 맞춤형 시각적 효과로 프레젠테이션 디자인을 향상시켜 보세요."
 "title": "Python에서 Aspose.Slides를 사용하여 도형에서 세그먼트를 제거하는 방법"

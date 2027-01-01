@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Pelajari cara mengatur posisi jangkar bingkai teks di slide PowerPoint menggunakan Aspose.Slides dengan Python. Kuasai penyelarasan teks dan desain presentasi untuk hasil yang profesional."
 "title": "Cara Mengatur Posisi Jangkar Bingkai Teks di PowerPoint Menggunakan Aspose.Slides untuk Python"

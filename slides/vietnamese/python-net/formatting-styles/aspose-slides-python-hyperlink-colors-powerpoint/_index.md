@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tùy chỉnh màu siêu liên kết trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Cải thiện slide của bạn bằng các kiểu liên kết được cá nhân hóa một cách hiệu quả."
 "title": "Cách thiết lập màu siêu liên kết trong PowerPoint bằng Aspose.Slides cho Python"

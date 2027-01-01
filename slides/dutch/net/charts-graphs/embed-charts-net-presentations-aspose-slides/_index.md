@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u naadloos grafieken kunt maken en insluiten in uw .NET-presentaties met Aspose.Slides. Deze tutorial biedt stapsgewijze instructies voor het instellen, coderen en aanpassen van datavisualisaties."
 "title": "Grafieken in .NET-presentaties insluiten met Aspose.Slides voor effectieve datavisualisatie"

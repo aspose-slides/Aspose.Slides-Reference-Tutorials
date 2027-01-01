@@ -359,6 +359,6 @@ try {
 
 ## دروس ذات صلة
 
-- [كيفية تضمين المخططات في عروض .NET باستخدام Aspose.Slides لتصور البيانات الفعال](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [كيفية استرجاع نوع مصدر بيانات المخطط باستخدام Aspose.Slides لـ .NET - المخططات والرسوم البيانية](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- كيفية تضمين المخططات في عروض .NET باستخدام Aspose.Slides لتصور البيانات الفعال
+- كيفية استرجاع نوع مصدر بيانات المخطط باستخدام Aspose.Slides لـ .NET - المخططات والرسوم البيانية
 - [إتقان إنشاء وتعديل سلاسل المخططات مع Aspose.Slides .NET لتصور البيانات الفعال](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

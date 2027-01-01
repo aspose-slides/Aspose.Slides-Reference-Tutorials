@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides를 Python과 함께 사용하여 PowerPoint 프레젠테이션의 차트 글꼴을 사용자 지정하는 방법을 알아보세요. 자세한 단계와 실제 적용 사례는 이 가이드를 참조하세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 글꼴을 사용자 지정하는 방법"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 표를 만들고 사용자 지정하는 방법을 알아보고, 시간을 절약하고 일관된 서식을 유지하세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint 표 만들기 및 사용자 지정"

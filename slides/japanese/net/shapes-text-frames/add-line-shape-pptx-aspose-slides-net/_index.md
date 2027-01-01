@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint スライドへの線図形の追加を自動化する方法を学びましょう。このガイドでは、ステップバイステップの手順とヒントをご覧いただけます。"
 "title": "Aspose.Slides .NET を使用して PowerPoint スライドに線図形を追加する方法 - ステップバイステップガイド"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Ismerd meg, hogyan teheted jobbá PowerPoint-bemutatóidat félkövér betűtípus beállításával a diagramok szövegében az Aspose.Slides for Java segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a vizuális hatás és az érthetőség javítása érdekében."
 "title": "Félkövér betűtípusok elsajátítása PowerPoint-diagramokban az Aspose.Slides Java segítségével: Átfogó útmutató"

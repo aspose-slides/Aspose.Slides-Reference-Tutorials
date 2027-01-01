@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Dowiedz się, jak bez wysiłku wyświetlać etykiety procentowe na wykresach w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Idealne do ulepszania wizualizacji danych."
 "title": "Jak wyświetlać etykiety procentowe na wykresach za pomocą Aspose.Slides dla Pythona? Kompleksowy przewodnik"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du använder och anpassar bildövergångar i PowerPoint-presentationer med Aspose.Slides för Python. Perfekt för utvecklare som vill förbättra presentationsdynamiken."
 "title": "Övergångar till huvudbild med Aspose.Slides för Python – en komplett guide"

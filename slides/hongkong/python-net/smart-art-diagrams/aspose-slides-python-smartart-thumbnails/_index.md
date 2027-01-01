@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自動在 PowerPoint 簡報中建立 SmartArt 圖形，包括有效提取和儲存縮圖。"
 "title": "如何使用 Aspose.Slides for Python 建立和檢索 SmartArt 縮圖"

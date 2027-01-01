@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Manage Ink Shapes in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to automate the customization of ink shapes in PowerPoint presentations with Aspose.Slides for Python. Enhance your slides' visual appeal and engagement."
 date: "2025-04-23"

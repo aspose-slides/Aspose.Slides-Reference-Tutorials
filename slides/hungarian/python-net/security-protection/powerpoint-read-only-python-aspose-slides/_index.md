@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan állíthatsz be PowerPoint-bemutatókat írásvédettként, és hogyan számlálhatod a diákat programozottan az Aspose.Slides Pythonhoz segítségével. Tökéletes a biztonságos dokumentummegosztáshoz és az automatizált jelentéskészítéshez."
 "title": "PowerPoint írásvédettség beállítása és diák számlálása Pythonban az Aspose.Slides használatával"

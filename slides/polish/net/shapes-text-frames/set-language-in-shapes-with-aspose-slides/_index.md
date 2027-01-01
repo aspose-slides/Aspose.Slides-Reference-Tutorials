@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Dowiedz się, jak ustawić atrybuty języka dla tekstu w kształtach za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje dodawanie automatycznych kształtów, ustawianie identyfikatorów języka i zapisywanie prezentacji."
 "title": "Jak ustawić język w kształtach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET"

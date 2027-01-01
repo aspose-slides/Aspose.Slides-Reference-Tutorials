@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將簡報註解無縫呈現為圖像。本指南涵蓋了從設定到客製化的所有內容，增強了您的簡報工作流程。"
 "title": "使用 Aspose.Slides .NET 將簡報註解渲染為影像綜合指南"

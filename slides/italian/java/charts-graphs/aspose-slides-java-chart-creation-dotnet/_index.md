@@ -360,6 +360,6 @@ A: No, il wrapper .NET di Aspose.Slides per Java gestisce automaticamente la con
 
 ## Tutorial correlati
 
-- [Come incorporare grafici in presentazioni .NET usando Aspose.Slides per una visualizzazione efficace dei dati](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Come recuperare il tipo di origine dati del grafico usando Aspose.Slides per .NET - Grafici & Diagrammi](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Come incorporare grafici in presentazioni .NET usando Aspose.Slides per una visualizzazione efficace dei dati
+- Come recuperare il tipo di origine dati del grafico usando Aspose.Slides per .NET - Grafici & Diagrammi
 - [Creare e manipolare serie di grafici con Aspose.Slides .NET per una visualizzazione efficace dei dati](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Ismerd meg, hogyan konvertálhatsz PowerPoint prezentációkat reszponzív HTML formátumba az Aspose.Slides for .NET segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót az akadálymentesítés és az interakció javításához az eszközökön keresztül."
 "title": "PowerPoint konvertálása reszponzív HTML-lé az Aspose.Slides .NET használatával – lépésről lépésre útmutató"

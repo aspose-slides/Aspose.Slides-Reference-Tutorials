@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides 自動填入 .NET 圖表中的系列顏色，以增強示範視覺效果和工作流程效率。"
 "title": "使用 Aspose.Slides 掌握 .NET 圖表中的自動系列顏色"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aprenda a criar tabelas do PowerPoint usando o Aspose.Slides para Python. Este guia passo a passo simplifica o processo, garantindo consistência em suas apresentações."
 "title": "Crie tabelas do PowerPoint usando Aspose.Slides e Python - Um guia passo a passo"

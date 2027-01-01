@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Dowiedz się, jak łatwo wyodrębnić osadzone pliki audio z hiperłączy w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby bezproblemowo wyodrębnić multimedia."
 "title": "Jak wyodrębnić dźwięk z hiperłączy w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET"

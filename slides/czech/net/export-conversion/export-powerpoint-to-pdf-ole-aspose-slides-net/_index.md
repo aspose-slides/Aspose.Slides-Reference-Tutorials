@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak exportovat prezentace PowerPointu do PDF a zároveň zachovat vložená data OLE pomocí Aspose.Slides pro .NET a zajistit tak plnou funkčnost a interaktivitu."
 "title": "Jak exportovat prezentace PowerPointu do PDF s vloženým OLE pomocí Aspose.Slides pro .NET"

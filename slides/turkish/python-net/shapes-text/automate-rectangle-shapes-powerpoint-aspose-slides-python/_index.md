@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile PowerPoint'te dikdörtgen şekillerin nasıl oluşturulup biçimlendirileceğini otomatikleştirmeyi öğrenin. Sunum becerilerinizi zahmetsizce geliştirin."
 "title": "Aspose.Slides for Python Kullanarak PowerPoint'te Dikdörtgen Şekillerini Otomatikleştirin"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションの表のアスペクト比を固定または固定解除する方法を学びます。このガイドでは、セットアップ、コードの実装、そして実践的な応用例について説明します。"
 "title": "Aspose.Slides for Java を使用して PowerPoint の表の縦横比をロックおよびロック解除する方法"

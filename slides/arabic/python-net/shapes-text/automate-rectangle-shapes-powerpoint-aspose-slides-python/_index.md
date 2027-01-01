@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعلّم كيفية أتمتة إنشاء وتنسيق أشكال المستطيلات في PowerPoint باستخدام Aspose.Slides للغة بايثون. طوّر مهاراتك في العروض التقديمية بسهولة."
 "title": "أتمتة أشكال المستطيل في PowerPoint باستخدام Aspose.Slides لـ Python"

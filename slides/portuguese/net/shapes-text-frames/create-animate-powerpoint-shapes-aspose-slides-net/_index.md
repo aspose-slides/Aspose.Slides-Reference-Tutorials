@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a criar e animar formas programadamente no PowerPoint usando o Aspose.Slides para .NET. Este guia aborda a criação de AutoFormas, a aplicação de transições de Transformação e o salvamento de apresentações."
 "title": "Crie e anime formas do PowerPoint com Aspose.Slides para .NET - Um guia completo"

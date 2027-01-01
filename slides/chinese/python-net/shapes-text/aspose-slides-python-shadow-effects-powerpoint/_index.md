@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "学习如何使用 Aspose.Slides for Python 为形状添加阴影效果，从而增强您的 PowerPoint 演示文稿。按照本分步指南，提升您的幻灯片效果。"
 "title": "使用 Aspose.Slides Python 在 PowerPoint 中为形状添加阴影效果"

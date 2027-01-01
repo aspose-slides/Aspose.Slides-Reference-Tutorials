@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak sunumları HTML'e dönüştürürken tutarlı yazı tipi oluşturmayı nasıl sağlayacağınızı öğrenin."
 "title": "Aspose.Slides for .NET Kullanarak HTML'deki Fontları Nasıl Bağlarsınız? Adım Adım Kılavuz"

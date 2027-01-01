@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Dowiedz się, jak programowo zarządzać slajdami w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Zautomatyzuj tworzenie slajdów i uzyskaj dostęp do slajdów według indeksu dzięki temu kompleksowemu przewodnikowi."
 "title": "Zarządzanie slajdami w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET"

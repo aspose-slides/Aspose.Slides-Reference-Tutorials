@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Tìm hiểu cách hiển thị nhãn phần trăm dễ dàng trên biểu đồ trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Hoàn hảo để nâng cao khả năng trực quan hóa dữ liệu."
 "title": "Cách hiển thị nhãn phần trăm trên biểu đồ bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"

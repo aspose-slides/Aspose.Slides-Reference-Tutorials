@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du automatiserar skapandet och formateringen av rektanglar i PowerPoint med Aspose.Slides för Python. Förbättra dina presentationsfärdigheter utan ansträngning."
 "title": "Automatisera rektangelformer i PowerPoint med hjälp av Aspose.Slides för Python"

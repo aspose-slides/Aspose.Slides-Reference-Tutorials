@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides Pythonhoz készült változatát matematikai bekezdések létrehozásához és hatékony MathML formátumban történő exportálásához. Ez az útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
 "title": "Matematikai bekezdések exportálása MathML-be az Aspose.Slides használatával Pythonban – Átfogó útmutató"

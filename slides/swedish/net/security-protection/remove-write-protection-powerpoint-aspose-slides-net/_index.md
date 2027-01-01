@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du enkelt tar bort skrivskydd från PowerPoint-presentationer med Aspose.Slides för .NET. Förbättra dina redigeringsmöjligheter med vår steg-för-steg-guide."
 "title": "Lås upp dina PowerPoint-presentationer & Ta bort skrivskydd med Aspose.Slides för .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Naučte se, jak přidávat, formátovat a upravovat grafy ve vašich prezentacích pomocí Aspose.Slides pro Python. Tato příručka zahrnuje vše od názvů grafů až po formátování os."
 "title": "Vylepšete prezentace pomocí Aspose.Slides pro Python – zvládnutí tvorby a formátování grafů"

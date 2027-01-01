@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Retrieve Chart Data Source Type Using Aspose.Slides for .NET - Charts & Graphs"
 description: "Learn how to efficiently retrieve chart data source types in PowerPoint presentations using Aspose.Slides for .NET. Automate and integrate presentations with ease."
 date: "2025-04-15"

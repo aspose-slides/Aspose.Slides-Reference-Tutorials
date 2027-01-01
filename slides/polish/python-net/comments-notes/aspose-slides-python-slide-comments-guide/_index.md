@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak dodawać i wyświetlać komentarze do slajdów w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Ulepsz współpracę i usprawnij opinie bezpośrednio w slajdach."
 "title": "Jak dodawać i wyświetlać komentarze na slajdach programu PowerPoint za pomocą Aspose.Slides dla języka Python? Przewodnik krok po kroku"

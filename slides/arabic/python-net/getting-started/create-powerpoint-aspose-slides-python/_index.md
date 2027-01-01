@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعرّف على كيفية أتمتة عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Python. يغطي هذا الدليل الإعداد، وإنشاء الشرائح، وإضافة الأشكال، وحفظ عرضك التقديمي بسهولة."
 "title": "إنشاء عروض تقديمية على PowerPoint باستخدام Aspose.Slides لـ Python - دليل كامل"

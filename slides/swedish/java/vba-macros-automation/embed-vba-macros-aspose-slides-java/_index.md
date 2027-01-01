@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Lär dig hur du lägger till och konfigurerar VBA-makron i PowerPoint-presentationer med Aspose.Slides för Java. Effektivisera dina affärsuppgifter med automatiserad bildgenerering."
 "title": "Bädda in VBA-makron i PowerPoint med hjälp av Aspose.Slides för Java"

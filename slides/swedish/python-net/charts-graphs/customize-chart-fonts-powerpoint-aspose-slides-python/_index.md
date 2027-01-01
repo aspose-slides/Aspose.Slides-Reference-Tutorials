@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Lär dig hur du anpassar diagramteckensnitt i PowerPoint-presentationer med Aspose.Slides och Python. Följ den här guiden för detaljerade steg och praktiska tillämpningar."
 "title": "Hur man anpassar diagramteckensnitt i PowerPoint med hjälp av Aspose.Slides för Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Dowiedz się, jak tworzyć i zarządzać regułami zapasowymi czcionek za pomocą Aspose.Slides dla języka Python, aby mieć pewność, że Twoje prezentacje będą spójne w różnych systemach."
 "title": "Opanowanie funkcji Font Fallback w Aspose.Slides dla języka Python – kompleksowy przewodnik"

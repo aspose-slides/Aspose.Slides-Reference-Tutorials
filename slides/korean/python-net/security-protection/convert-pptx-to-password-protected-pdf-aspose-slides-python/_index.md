@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 암호로 보호된 PDF로 안전하게 변환하는 방법을 알아보세요."
 "title": "Python에서 Aspose.Slides를 사용하여 PPTX를 암호로 보호된 PDF로 변환"

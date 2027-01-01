@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak vkládat soubory, jako jsou ZIP archivy, do slidů PowerPointu jako objekty OLE pomocí Pythonu s Aspose.Slides. Vylepšete interaktivitu svých prezentací ještě dnes."
 "title": "Jak vkládat soubory jako objekty OLE v PowerPointu pomocí Pythonu a Aspose.Slides"

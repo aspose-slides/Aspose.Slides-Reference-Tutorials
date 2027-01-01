@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides with Python kullanarak PowerPoint slaytlarındaki metin çerçevelerinin bağlantı konumunu nasıl ayarlayacağınızı öğrenin. Profesyonel sonuçlar için metin hizalaması ve sunum tasarımında ustalaşın."
 "title": "Aspose.Slides for Python Kullanılarak PowerPoint'te Metin Çerçevelerinin Bağlantı Konumu Nasıl Ayarlanır"

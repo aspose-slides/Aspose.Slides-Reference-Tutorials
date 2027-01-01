@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak zmenšit velikost obrázků v PowerPointu pomocí Aspose.Slides pro .NET. Optimalizujte své prezentace pro rychlejší sdílení a lepší výkon s naším podrobným návodem."
 "title": "Efektivní optimalizace obrázků v PowerPointu pomocí Aspose.Slides .NET"

@@ -243,5 +243,5 @@ A5: قد يضيف النسخة التجريبية علامات مائية ويق
 ## دروس ذات صلة
 
 - [إنشاء وتخصيص خطوط الاتجاه للمخططات Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [كيفية تعديل بيانات مخطط PowerPoint باستخدام Aspose.Slides for Java: دليل شامل](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- كيفية تعديل بيانات مخطط PowerPoint باستخدام Aspose.Slides for Java: دليل شامل
 - [كيفية تدوير عناوين محاور المخطط في PowerPoint باستخدام Aspose.Slides for Java: دليل خطوة بخطوة](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

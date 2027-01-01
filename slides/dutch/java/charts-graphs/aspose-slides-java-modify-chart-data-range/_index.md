@@ -234,6 +234,6 @@ A: Een gratis proeflicentie is voldoende voor ontwikkeling en testen. Een volled
 
 ## Gerelateerde Tutorials
 
-- [Hoe PowerPoint‑grafiekgegevens bewerken met Aspose.Slides voor Java: Een uitgebreide gids](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Hoe PowerPoint‑grafiekgegevens bewerken met Aspose.Slides voor Java: Een uitgebreide gids
 - [Hoe grafieken toevoegen aan PowerPoint met Aspose.Slides voor Java: Een stap‑voor‑stap gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Grafieken animeren in PowerPoint met Aspose.Slides voor Java – Een stap‑voor‑stap gids](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

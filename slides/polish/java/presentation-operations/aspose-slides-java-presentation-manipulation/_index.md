@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Dowiedz się, jak używać Aspose.Slides z Javą do automatyzacji zarządzania prezentacjami. Łatwo ładuj, manipuluj i zapisuj pliki PowerPoint."
 "title": "Opanuj Aspose.Slides Java do zarządzania programem PowerPoint — ładuj, edytuj i zapisuj prezentacje bez wysiłku"

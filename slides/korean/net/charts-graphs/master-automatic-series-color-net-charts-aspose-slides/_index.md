@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides를 사용하여 .NET 차트에서 시리즈 채우기 색상을 자동화하여 프레젠테이션 비주얼과 워크플로 효율성을 향상시키는 방법을 알아보세요."
 "title": "Aspose.Slides를 사용하여 .NET 차트에서 자동 시리즈 색상 마스터하기"

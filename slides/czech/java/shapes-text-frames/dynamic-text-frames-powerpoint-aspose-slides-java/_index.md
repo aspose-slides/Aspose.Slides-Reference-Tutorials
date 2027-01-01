@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Naučte se, jak automatizovat vytváření textových rámečků v PowerPointu pomocí Aspose.Slides pro Javu. Tato příručka se zabývá nastavením, příklady kódování a praktickými aplikacemi."
 "title": "Jak vytvořit dynamické textové rámečky v PowerPointu pomocí Aspose.Slides pro Javu"

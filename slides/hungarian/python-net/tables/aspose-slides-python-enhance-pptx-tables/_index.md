@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan javíthatod a PowerPoint táblázatokat az Aspose.Slides Pythonhoz való használatával. Sajátítsd el a betűmagasságot, a szöveg igazítását és a függőleges szövegtípusokat."
 "title": "PPTX táblázat szövegformázásának elsajátítása Aspose.Slides Pythonnal – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan hozhatsz létre dinamikus táblázatokat és alakzatokat PowerPoint-bemutatókban az Aspose.Slides for .NET segítségével. Kövesd lépésről lépésre szóló útmutatónkat a fokozott vizuális megjelenésért."
 "title": "Táblázatok és alakzatok létrehozása PowerPointban az Aspose.Slides for .NET segítségével – lépésről lépésre útmutató"

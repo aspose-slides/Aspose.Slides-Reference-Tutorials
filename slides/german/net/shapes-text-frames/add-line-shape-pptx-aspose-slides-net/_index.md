@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Linienformen automatisch in PowerPoint-Folien einfügen. Diese Anleitung enthält Schritt-für-Schritt-Anleitungen und Tipps."
 "title": "So fügen Sie PowerPoint-Folien mit Aspose.Slides .NET eine Linienform hinzu – Eine Schritt-für-Schritt-Anleitung"

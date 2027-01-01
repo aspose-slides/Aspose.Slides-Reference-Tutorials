@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Apprenez à verrouiller ou déverrouiller les proportions des tableaux dans les présentations PowerPoint avec Aspose.Slides pour Java. Ce guide couvre la configuration, l'implémentation du code et les applications pratiques."
 "title": "Comment verrouiller et déverrouiller les proportions des tableaux dans PowerPoint avec Aspose.Slides pour Java"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a automatizar a personalização de formas de tinta em apresentações do PowerPoint com o Aspose.Slides para Python. Aumente o apelo visual e o engajamento dos seus slides."
 "title": "Gerenciar formas de tinta no PowerPoint usando Aspose.Slides para Python - Um guia completo"

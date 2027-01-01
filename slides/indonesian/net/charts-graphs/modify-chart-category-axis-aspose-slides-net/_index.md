@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara memodifikasi sumbu kategori bagan di PowerPoint dengan Aspose.Slides untuk .NET, meningkatkan keterbacaan data dan daya tarik visual presentasi Anda."
 "title": "Cara Memodifikasi Sumbu Kategori Bagan di PowerPoint Menggunakan Aspose.Slides .NET"

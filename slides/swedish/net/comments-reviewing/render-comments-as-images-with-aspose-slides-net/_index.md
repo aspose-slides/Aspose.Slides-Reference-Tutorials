@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du smidigt kan återge presentationskommentarer som bilder med Aspose.Slides för .NET. Den här guiden täcker allt från installation till anpassning, och förbättrar ditt presentationsarbetsflöde."
 "title": "Rendera presentationskommentarer som bilder med Aspose.Slides .NET: En omfattande guide"

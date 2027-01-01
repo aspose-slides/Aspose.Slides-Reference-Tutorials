@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara membuat transisi morph yang dinamis dalam presentasi PowerPoint dengan Python menggunakan pustaka Aspose.Slides yang canggih. Panduan langkah demi langkah ini akan membantu Anda menyempurnakan slide dengan mudah."
 "title": "Membuat Transisi Morf di PowerPoint menggunakan Python dan Aspose.Slides"

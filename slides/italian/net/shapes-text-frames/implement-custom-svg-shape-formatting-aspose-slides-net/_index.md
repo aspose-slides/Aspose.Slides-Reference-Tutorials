@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Scopri come formattare e identificare in modo univoco le forme SVG nelle diapositive delle tue presentazioni utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione e l'implementazione di un controller personalizzato per la formattazione delle forme SVG e le relative applicazioni pratiche."
 "title": "Come implementare la formattazione personalizzata delle forme SVG in Aspose.Slides per .NET"

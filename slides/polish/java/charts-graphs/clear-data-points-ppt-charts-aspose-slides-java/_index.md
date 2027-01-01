@@ -264,6 +264,6 @@ Z tymi zasobami jesteś gotowy, aby rozpocząć czyszczenie punktów danych wykr
 
 ## Powiązane samouczki
 
-- [Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides for Java: Kompletny przewodnik](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides for Java: Kompletny przewodnik
 - [Jak dodać wykres do PowerPoint przy użyciu Aspose.Slides for Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Wyczyść konkretne punkty danych serii wykresu w Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

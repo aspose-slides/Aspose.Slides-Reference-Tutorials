@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xuất bản trình bày PowerPoint sang PDF trong khi vẫn bảo toàn dữ liệu OLE nhúng bằng Aspose.Slides cho .NET, đảm bảo đầy đủ chức năng và tính tương tác."
 "title": "Cách xuất bản trình bày PowerPoint sang PDF với OLE nhúng bằng Aspose.Slides cho .NET"

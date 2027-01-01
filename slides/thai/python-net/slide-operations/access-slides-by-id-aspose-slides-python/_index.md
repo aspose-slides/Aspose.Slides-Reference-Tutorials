@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "เรียนรู้วิธีการเข้าถึงและแก้ไขสไลด์ในงานนำเสนอ PowerPoint อย่างมีประสิทธิภาพโดยใช้ ID สไลด์ด้วย Aspose.Slides สำหรับ Python เริ่มต้นด้วยคู่มือฉบับสมบูรณ์นี้"
 "title": "เข้าถึงและแก้ไขสไลด์ PowerPoint ตาม ID โดยใช้ Aspose.Slides ใน Python"

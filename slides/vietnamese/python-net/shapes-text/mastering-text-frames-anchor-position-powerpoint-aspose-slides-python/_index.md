@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tìm hiểu cách thiết lập vị trí neo của khung văn bản trong slide PowerPoint bằng Aspose.Slides với Python. Làm chủ căn chỉnh văn bản và thiết kế bản trình bày để có kết quả chuyên nghiệp."
 "title": "Cách thiết lập vị trí neo của khung văn bản trong PowerPoint bằng Aspose.Slides cho Python"

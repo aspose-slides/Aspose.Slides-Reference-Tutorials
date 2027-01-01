@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a criar transições dinâmicas de transformação em apresentações do PowerPoint com Python usando a poderosa biblioteca Aspose.Slides. Este guia passo a passo ajudará você a aprimorar seus slides sem esforço."
 "title": "Crie uma transição de transformação no PowerPoint usando Python e Aspose.Slides"

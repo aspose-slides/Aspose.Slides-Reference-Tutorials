@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Découvrez comment modifier les axes des catégories de graphiques dans PowerPoint avec Aspose.Slides pour .NET, améliorant ainsi la lisibilité des données et l'attrait visuel de votre présentation."
 "title": "Comment modifier l'axe des catégories d'un graphique dans PowerPoint avec Aspose.Slides .NET"

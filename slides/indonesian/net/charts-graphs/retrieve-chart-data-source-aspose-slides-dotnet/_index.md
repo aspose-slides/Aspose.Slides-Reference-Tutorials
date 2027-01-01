@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara mengambil tipe sumber data bagan secara efisien dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Otomatiskan dan integrasikan presentasi dengan mudah."
 "title": "Cara Mendapatkan Jenis Sumber Data Bagan Menggunakan Aspose.Slides untuk .NET - Bagan & Grafik"

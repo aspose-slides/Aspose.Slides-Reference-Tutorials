@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Python için Aspose.Slides'ı kullanarak grafik efsaneleri yazı tipi özelliklerini nasıl özelleştireceğinizi öğrenin. Bireysel efsane girişleri için kalın, italik ve renkli yazı tipleriyle sunumlarınızı geliştirin."
 "title": "Aspose.Slides for Python Kullanarak Grafik Efsaneleri Yazı Tipini Özelleştirin: Kapsamlı Bir Kılavuz"

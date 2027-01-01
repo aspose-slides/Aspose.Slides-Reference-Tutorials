@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerje meg, hogyan kinyerhet egyszerűen beágyazott hangfájlokat PowerPoint-bemutatók hiperhivatkozásaiból az Aspose.Slides for .NET segítségével. Kövesse ezt a lépésről lépésre szóló útmutatót a multimédia zökkenőmentes kinyeréséhez."
 "title": "Hogyan lehet hangot kinyerni a PowerPoint hiperhivatkozásaiból az Aspose.Slides for .NET használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak automatizovat formátování PowerPointu pomocí Aspose.Slides pro .NET. Tato příručka se zabývá vytvářením adresářů, formátováním textu a praktickými aplikacemi."
 "title": "Automatizace formátování PowerPointu pomocí Aspose.Slides .NET – Podrobný návod"

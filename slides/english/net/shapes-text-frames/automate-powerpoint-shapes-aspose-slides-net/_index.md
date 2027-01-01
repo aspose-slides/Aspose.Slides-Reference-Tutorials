@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Automate PowerPoint Shapes Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to automate and modify PowerPoint shapes with Aspose.Slides for .NET. Master the art of presentation automation with this in-depth guide."
 date: "2025-04-15"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 XML 형식의 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고 내보내는 방법을 알아보세요. 코드 예제와 함께 단계별 가이드를 따라 해 보세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 XML로 만들고 내보내는 방법"

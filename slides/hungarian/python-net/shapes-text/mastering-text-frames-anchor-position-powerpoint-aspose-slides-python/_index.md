@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan állíthatod be a szövegkeretek horgonypozícióját PowerPoint diákon az Aspose.Slides Pythonnal való használatával. Sajátítsd el a szövegigazítást és a prezentációtervezést a professzionális eredmények érdekében."
 "title": "Hogyan állítsuk be a szövegkeretek horgonypozícióját PowerPointban az Aspose.Slides for Python használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python을 사용하여 차트 범례의 글꼴 속성을 사용자 지정하는 방법을 알아보세요. 각 범례 항목에 굵게, 기울임꼴, 색상 글꼴을 적용하여 프레젠테이션을 더욱 돋보이게 하세요."
 "title": "Python용 Aspose.Slides를 사용하여 차트 범례 글꼴을 사용자 정의하는 포괄적인 가이드"

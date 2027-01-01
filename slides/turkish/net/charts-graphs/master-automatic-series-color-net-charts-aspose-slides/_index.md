@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Gelişmiş sunum görselleri ve iş akışı verimliliği için Aspose.Slides ile .NET grafiklerinde seri doldurma renginin nasıl otomatikleştirileceğini öğrenin."
 "title": "Aspose.Slides Kullanarak .NET Grafiklerinde Otomatik Seri Rengini Belirleme"

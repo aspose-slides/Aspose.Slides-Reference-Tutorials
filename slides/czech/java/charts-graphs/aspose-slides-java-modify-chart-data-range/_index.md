@@ -237,6 +237,6 @@ A: Bezplatná zkušební licence stačí pro vývoj a testování. Pro produkčn
 
 ## Související tutoriály
 
-- [Jak upravit data grafu v PowerPointu pomocí Aspose.Slides pro Java: Kompletní průvodce](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Jak upravit data grafu v PowerPointu pomocí Aspose.Slides pro Java: Kompletní průvodce
 - [Jak přidat grafy do PowerPointu pomocí Aspose.Slides pro Java: Průvodce krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animace grafů v PowerPointu pomocí Aspose.Slides pro Java – Průvodce krok za krokem](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

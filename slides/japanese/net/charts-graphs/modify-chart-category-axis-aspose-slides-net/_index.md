@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して PowerPoint のグラフ カテゴリ軸を変更し、プレゼンテーションのデータの読みやすさと視覚的な魅力を高める方法を学習します。"
 "title": "Aspose.Slides .NET を使用して PowerPoint のグラフのカテゴリ軸を変更する方法"

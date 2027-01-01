@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "学习如何使用 Aspose.Slides for .NET 在演示文稿幻灯片中格式化并唯一标识 SVG 形状。本指南涵盖设置、实现自定义 SVG 形状格式化控制器以及实际应用。"
 "title": "如何在 Aspose.Slides for .NET 中实现自定义 SVG 形状格式"

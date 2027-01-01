@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 修改 PowerPoint 中的图表类别轴，增强演示文稿的数据可读性和视觉吸引力。"
 "title": "如何使用 Aspose.Slides .NET 修改 PowerPoint 中的图表分类轴"

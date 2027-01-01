@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "تعرف على كيفية تصدير عروض PowerPoint إلى PDF مع الحفاظ على بيانات OLE المضمنة باستخدام Aspose.Slides لـ .NET، مما يضمن الأداء الكامل والتفاعلية."
 "title": "كيفية تصدير عروض PowerPoint إلى PDF باستخدام Embedded OLE باستخدام Aspose.Slides لـ .NET"

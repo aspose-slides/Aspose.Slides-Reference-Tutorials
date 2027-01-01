@@ -259,5 +259,5 @@ format.getFillFormat().getSolidFillColor().setColor(Color.RED); // Set text colo
 ## دروس ذات صلة
 
 - [أتمتة استبدال النص في PowerPoint باستخدام Aspose.Slides للغة Java | درس](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [أتمتة حفظ العروض في Java باستخدام Aspose.Slides: دليل خطوة بخطوة](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- أتمتة حفظ العروض في Java باستخدام Aspose.Slides: دليل خطوة بخطوة
 - [تحسين ملفات PPTX باستخدام Aspose.Slides للغة Java: دليل كامل لتحسين الأداء](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

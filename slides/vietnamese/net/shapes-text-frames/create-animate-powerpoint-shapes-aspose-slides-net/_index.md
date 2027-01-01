@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách lập trình tạo và hoạt hình hóa hình dạng trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cách tạo AutoShape, áp dụng chuyển tiếp Morph và lưu bản trình bày."
 "title": "Tạo & Hoạt hình hóa Hình dạng PowerPoint với Aspose.Slides cho .NET: Hướng dẫn Toàn diện"

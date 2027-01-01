@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعرف على كيفية أتمتة إنشاء رسومات SmartArt في عروض PowerPoint باستخدام Aspose.Slides لـ Python، بما في ذلك استخراج الصور المصغرة وحفظها بكفاءة."
 "title": "كيفية إنشاء واسترجاع الصور المصغرة SmartArt باستخدام Aspose.Slides لـ Python"

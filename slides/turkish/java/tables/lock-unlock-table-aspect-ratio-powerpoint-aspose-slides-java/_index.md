@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarında tablo en boy oranlarını nasıl kilitleyeceğinizi veya kilidini nasıl açacağınızı öğrenin. Bu kılavuz kurulumu, kod uygulamasını ve pratik uygulamaları kapsar."
 "title": "Aspose.Slides for Java Kullanarak PowerPoint'te Tablo En Boy Oranlarını Kilitleme ve Kilidini Açma"

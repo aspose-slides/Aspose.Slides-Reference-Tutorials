@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Naučte se vylepšovat tabulky v PowerPointu pomocí Aspose.Slides pro Python. Zvládněte výšku písma, zarovnání textu a svislé typy textu."
 "title": "Zvládněte formátování textu v tabulkách PPTX s Aspose.Slides v Pythonu – komplexní průvodce"

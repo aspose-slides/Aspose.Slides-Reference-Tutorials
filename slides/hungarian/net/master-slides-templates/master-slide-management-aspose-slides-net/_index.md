@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerje meg, hogyan kezelheti programozottan a diákat PowerPoint-bemutatókban az Aspose.Slides for .NET használatával. Automatizálja a diák létrehozását és a diák elérését index alapján ezzel az átfogó útmutatóval."
 "title": "Diakezelés mesterfokon PowerPoint prezentációkban az Aspose.Slides for .NET használatával"

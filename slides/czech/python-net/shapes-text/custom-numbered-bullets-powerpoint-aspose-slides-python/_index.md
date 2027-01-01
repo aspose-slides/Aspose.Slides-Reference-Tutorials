@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Naučte se, jak vytvářet vlastní číslované seznamy s odrážkami v PowerPointu pomocí Aspose.Slides pro Python. Vylepšete své prezentace jedinečným formátováním."
 "title": "Vlastní číslované seznamy s odrážkami v PowerPointu pomocí Aspose.Slides pro Python"

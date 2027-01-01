@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du ställer in PowerPoint-presentationer som skrivskyddade och räknar bilder programmatiskt med Aspose.Slides för Python. Perfekt för säker dokumentdelning och automatiserad rapportering."
 "title": "Ställ in PowerPoint skrivskyddad och räkna bilder med Python med Aspose.Slides"

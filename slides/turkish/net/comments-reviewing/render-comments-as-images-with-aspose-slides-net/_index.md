@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak sunum yorumlarını sorunsuz bir şekilde resim olarak nasıl oluşturacağınızı öğrenin. Bu kılavuz, kurulumdan özelleştirmeye kadar her şeyi kapsar ve sunum iş akışınızı geliştirir."
 "title": "Aspose.Slides .NET ile Sunum Yorumlarını Resim Olarak Oluşturun Kapsamlı Bir Kılavuz"

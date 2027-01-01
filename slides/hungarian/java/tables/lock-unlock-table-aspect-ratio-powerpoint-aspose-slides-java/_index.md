@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Ismerje meg, hogyan zárolhatja vagy oldhatja fel a táblázatok képarányait PowerPoint-bemutatókban az Aspose.Slides for Java használatával. Ez az útmutató a beállítást, a kód megvalósítását és a gyakorlati alkalmazásokat ismerteti."
 "title": "Hogyan lehet zárolni és feloldani a táblázat képarányait PowerPointban az Aspose.Slides for Java használatával"

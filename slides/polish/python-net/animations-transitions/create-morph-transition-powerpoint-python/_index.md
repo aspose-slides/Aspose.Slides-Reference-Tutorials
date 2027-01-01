@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak tworzyć dynamiczne przejścia morph w prezentacjach PowerPoint za pomocą Pythona, korzystając z potężnej biblioteki Aspose.Slides. Ten przewodnik krok po kroku pomoże Ci bez wysiłku ulepszyć slajdy."
 "title": "Tworzenie przejścia Morph w programie PowerPoint przy użyciu języka Python i programu Aspose.Slides"

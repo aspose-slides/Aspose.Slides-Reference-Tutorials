@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Scopri come creare elenchi puntati numerati personalizzati in PowerPoint con Aspose.Slides per Python. Migliora le tue presentazioni con una formattazione unica."
 "title": "Elenchi puntati numerati personalizzati in PowerPoint utilizzando Aspose.Slides per Python"

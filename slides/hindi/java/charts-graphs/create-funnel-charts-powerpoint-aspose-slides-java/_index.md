@@ -365,5 +365,5 @@ try {
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा कैसे संपादित करें: व्यापक गाइड](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा कैसे संपादित करें: व्यापक गाइड
 - [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट में एनीमेशन जोड़ें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

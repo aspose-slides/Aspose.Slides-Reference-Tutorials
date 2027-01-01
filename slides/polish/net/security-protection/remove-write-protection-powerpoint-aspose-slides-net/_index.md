@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak łatwo usunąć ochronę przed zapisem z prezentacji PowerPoint za pomocą Aspose.Slides dla .NET. Zwiększ swoje możliwości edycji dzięki naszemu przewodnikowi krok po kroku."
 "title": "Odblokuj swoje prezentacje PowerPoint i usuń ochronę przed zapisem za pomocą Aspose.Slides dla .NET"

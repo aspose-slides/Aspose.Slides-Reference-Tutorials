@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Customize Chart Legends Font Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to customize chart legends font properties using Aspose.Slides for Python. Enhance your presentations with bold, italic, and colored fonts for individual legend entries."
 date: "2025-04-22"

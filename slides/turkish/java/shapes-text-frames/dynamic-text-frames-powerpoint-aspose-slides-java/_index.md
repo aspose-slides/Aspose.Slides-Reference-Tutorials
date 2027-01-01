@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "PowerPoint'te Aspose.Slides for Java ile metin çerçevesi oluşturmayı nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz kurulumu, kodlama örneklerini ve pratik uygulamaları kapsar."
 "title": "Aspose.Slides for Java Kullanarak PowerPoint'te Dinamik Metin Çerçeveleri Nasıl Oluşturulur"

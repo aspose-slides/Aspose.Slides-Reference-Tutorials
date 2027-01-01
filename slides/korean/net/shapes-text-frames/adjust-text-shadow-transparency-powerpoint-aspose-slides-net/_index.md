@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 그림자 투명도를 조정하는 방법을 알아보세요. 단계별 C# 코드 예제와 실용적인 응용 프로그램을 통해 슬라이드의 시각적 효과를 향상시켜 보세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 그림자 투명도를 조정하는 방법"

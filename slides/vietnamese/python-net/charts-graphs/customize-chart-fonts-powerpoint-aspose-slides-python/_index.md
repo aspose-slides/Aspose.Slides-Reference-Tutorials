@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tùy chỉnh phông chữ biểu đồ trong bản trình bày PowerPoint bằng Aspose.Slides với Python. Làm theo hướng dẫn này để biết các bước chi tiết và ứng dụng thực tế."
 "title": "Cách tùy chỉnh phông chữ biểu đồ trong PowerPoint bằng Aspose.Slides cho Python"

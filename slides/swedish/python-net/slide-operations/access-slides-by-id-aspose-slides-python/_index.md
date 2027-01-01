@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du effektivt kommer åt och ändrar bilder i PowerPoint-presentationer med hjälp av bild-ID:n med Aspose.Slides för Python. Kom igång med den här omfattande guiden."
 "title": "Åtkomst till och redigering av PowerPoint-bilder efter ID med hjälp av Aspose.Slides i Python"

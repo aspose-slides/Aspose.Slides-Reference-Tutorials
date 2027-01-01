@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara menyesuaikan sudut rotasi judul bagan dalam presentasi menggunakan Aspose.Slides untuk Python, meningkatkan keterbacaan dan estetika."
 "title": "Cara Mengatur Rotasi Judul Sumbu Vertikal Bagan di Aspose.Slides untuk Python"

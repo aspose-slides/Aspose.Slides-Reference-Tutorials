@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara mengatur presentasi PowerPoint sebagai read-only dan menghitung slide secara terprogram menggunakan Aspose.Slides untuk Python. Sempurna untuk berbagi dokumen yang aman dan pelaporan otomatis."
 "title": "Mengatur PowerPoint Hanya Baca dan Menghitung Slide dengan Python menggunakan Aspose.Slides"

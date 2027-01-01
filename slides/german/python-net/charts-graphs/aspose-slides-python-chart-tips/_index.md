@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python Diagramme in Ihre Präsentationen einfügen, formatieren und anpassen. Diese Anleitung behandelt alles von Diagrammtiteln bis zur Achsenformatierung."
 "title": "Verbessern Sie Präsentationen mit Aspose.Slides für Python – Diagrammerstellung und -formatierung meistern"

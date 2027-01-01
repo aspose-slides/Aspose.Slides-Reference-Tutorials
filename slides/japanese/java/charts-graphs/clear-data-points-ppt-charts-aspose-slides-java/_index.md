@@ -262,6 +262,6 @@ A: クリア処理をディレクトリ内の PPTX ファイルを走査する�
 
 ## 関連チュートリアル
 
-- [Aspose.Slides for Java を使用した PowerPoint チャート データの編集方法：包括的ガイド](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java を使用した PowerPoint チャート データの編集方法：包括的ガイド
 - [Aspose.Slides for Java を使用した PowerPoint へのチャート追加方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java Slides で特定のチャートシリーズ データ ポイントをクリアする](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

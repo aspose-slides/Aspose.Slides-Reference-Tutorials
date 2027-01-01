@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo hiệu ứng chuyển tiếp hình thái động trong bài thuyết trình PowerPoint bằng Python bằng thư viện Aspose.Slides mạnh mẽ. Hướng dẫn từng bước này sẽ giúp bạn cải thiện slide của mình một cách dễ dàng."
 "title": "Tạo hiệu ứng chuyển tiếp Morph trong PowerPoint bằng Python và Aspose.Slides"

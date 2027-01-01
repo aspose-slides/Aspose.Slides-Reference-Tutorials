@@ -312,5 +312,5 @@ R: La API transmite datos y libera recursos cuando se llama a `pres.dispose()`, 
 ## Tutoriales relacionados
 
 - [Aspose.Slides para Java: Dominio de la manipulación de tablas y texto PPTX en presentaciones de PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Cómo crear marcos de texto dinámicos en PowerPoint usando Aspose.Slides para Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Cómo crear marcos de texto dinámicos en PowerPoint usando Aspose.Slides para Java
 - [Agregar columnas en el marco de texto usando Aspose.Slides para Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

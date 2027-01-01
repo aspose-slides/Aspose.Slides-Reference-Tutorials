@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "تعلّم كيفية إنشاء وإدارة الجداول ديناميكيًا في عروض PowerPoint التقديمية باستخدام Aspose.Slides باستخدام Python. مثالي لأتمتة التقارير وتحسين عرض البيانات."
 "title": "إتقان التعامل مع الجداول في PowerPoint باستخدام Aspose.Slides وPython"

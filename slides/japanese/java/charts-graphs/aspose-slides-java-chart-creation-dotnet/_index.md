@@ -358,6 +358,6 @@ A: いいえ、Aspose.Slides for Java の .NET ラッパーが型変換を自動
 
 ## 関連チュートリアル
 
-- [Aspose.Slides を使用した .NET プレゼンテーションへのチャート埋め込みによる効果的なデータ可視化方法](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Aspose.Slides for .NET を使用したチャートデータソースタイプの取得方法 - チャートとグラフ](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Aspose.Slides を使用した .NET プレゼンテーションへのチャート埋め込みによる効果的なデータ可視化方法
+- Aspose.Slides for .NET を使用したチャートデータソースタイプの取得方法 - チャートとグラフ
 - [Aspose.Slides .NET でのチャートシリーズ作成と操作のマスター - 効果的なデータ可視化](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

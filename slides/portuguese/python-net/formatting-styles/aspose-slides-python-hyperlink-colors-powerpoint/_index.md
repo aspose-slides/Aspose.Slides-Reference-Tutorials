@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a personalizar as cores dos hiperlinks em apresentações do PowerPoint usando o Aspose.Slides para Python. Aprimore seus slides com estilos de links personalizados de forma eficiente."
 "title": "Como definir cores de hiperlinks no PowerPoint usando Aspose.Slides para Python"

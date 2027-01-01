@@ -273,5 +273,5 @@ Oto kilka rzeczywistych scenariuszy, w których **creating PPTX Java** pliki bł
 ## Powiązane samouczki
 
 - [Aspose.Slides for Java: Opanowanie tworzenia prezentacji i zarządzania slajdami w aplikacjach Java](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
-- [Automatyzacja zapisywania prezentacji w Javie z Aspose.Slides: Przewodnik krok po kroku](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Automatyzacja zapisywania prezentacji w Javie z Aspose.Slides: Przewodnik krok po kroku
 - [Automatyzacja zadań PowerPoint przy użyciu Aspose.Slides dla Java: Kompletny przewodnik po przetwarzaniu wsadowym plików PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)

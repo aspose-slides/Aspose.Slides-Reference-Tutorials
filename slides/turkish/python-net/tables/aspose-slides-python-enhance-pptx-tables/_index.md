@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint tablolarını geliştirmeyi öğrenin. Yazı tipi yüksekliğini, metin hizalamasını ve dikey metin türlerini öğrenin."
 "title": "Aspose.Slides Python ile PPTX Tablo Metin Biçimlendirmede Ustalaşın Kapsamlı Bir Kılavuz"

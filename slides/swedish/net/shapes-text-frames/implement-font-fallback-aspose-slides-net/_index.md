@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du implementerar alternativa teckensnittsregler i Aspose.Slides för .NET för att säkerställa att dina presentationer visar text korrekt på olika språk och skript."
 "title": "Så här ställer du in alternativa teckensnittsregler i Aspose.Slides för .NET - En omfattande guide"

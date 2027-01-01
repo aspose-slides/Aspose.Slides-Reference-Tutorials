@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET ile PowerPoint biçimlendirmesini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz dizin oluşturma, metin biçimlendirme ve pratik uygulamaları kapsar."
 "title": "Aspose.Slides .NET:i Kullanarak PowerPoint Biçimlendirmesini Otomatikleştirin Adım Adım Kılavuz"

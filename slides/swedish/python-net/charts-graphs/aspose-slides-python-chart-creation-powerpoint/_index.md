@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du skapar och manipulerar diagram i PowerPoint med Aspose.Slides för Python. Förbättra dina presentationer med dynamiska datavisualiseringar."
 "title": "Bemästra diagramskapande i PowerPoint med Aspose.Slides för Python"

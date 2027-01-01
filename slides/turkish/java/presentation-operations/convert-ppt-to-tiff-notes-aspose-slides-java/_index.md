@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarını notlarla birlikte yüksek kaliteli TIFF görüntülerine nasıl dönüştüreceğinizi öğrenin. Sunum içeriğini arşivlemek ve paylaşmak için idealdir."
 "title": "Aspose.Slides for Java ile PPT'yi Notlar Dahil TIFF'e Dönüştürme"

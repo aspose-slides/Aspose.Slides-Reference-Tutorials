@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Pelajari cara menyempurnakan presentasi Anda dengan menyesuaikan poin-poin SmartArt dengan gambar menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk mendapatkan tampilan yang profesional."
 "title": "Cara Menyesuaikan Bullet SmartArt dengan Gambar Menggunakan Aspose.Slides untuk Java | Panduan Langkah demi Langkah"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe u de rotatiehoek van grafiektitels in presentaties kunt aanpassen met Aspose.Slides voor Python, waardoor de leesbaarheid en esthetiek worden verbeterd."
 "title": "De rotatie van de verticale as van een grafiektitel instellen in Aspose.Slides voor Python"

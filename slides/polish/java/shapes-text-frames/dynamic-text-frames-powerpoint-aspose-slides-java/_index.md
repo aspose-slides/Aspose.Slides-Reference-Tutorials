@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zautomatyzować tworzenie ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides dla Java. Ten przewodnik obejmuje konfigurację, przykłady kodowania i praktyczne zastosowania."
 "title": "Jak tworzyć dynamiczne ramki tekstowe w programie PowerPoint za pomocą Aspose.Slides dla języka Java"

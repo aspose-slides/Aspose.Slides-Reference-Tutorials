@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Leer hoe je grafieklettertypen in PowerPoint-presentaties kunt aanpassen met Aspose.Slides in Python. Volg deze handleiding voor gedetailleerde stappen en praktische toepassingen."
 "title": "Hoe u grafieklettertypen in PowerPoint kunt aanpassen met Aspose.Slides voor Python"

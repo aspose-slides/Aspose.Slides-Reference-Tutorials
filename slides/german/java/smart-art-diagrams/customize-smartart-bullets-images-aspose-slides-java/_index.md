@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie Ihre Präsentationen verbessern, indem Sie SmartArt-Aufzählungszeichen mit Bildern mithilfe von Aspose.Slides für Java anpassen. Folgen Sie dieser Schritt-für-Schritt-Anleitung für einen professionellen Look."
 "title": "So passen Sie SmartArt-Aufzählungszeichen mit Bildern mithilfe von Aspose.Slides für Java an | Schritt-für-Schritt-Anleitung"

@@ -239,6 +239,6 @@ A: En gratis provlicens räcker för utveckling och testning. En full licens beh
 
 ## Relaterade handledningar
 
-- [Hur du redigerar PowerPoint-diagramdata med Aspose.Slides för Java: En omfattande guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Hur du redigerar PowerPoint-diagramdata med Aspose.Slides för Java: En omfattande guide
 - [Hur du lägger till diagram i PowerPoint med Aspose.Slides för Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animera diagram i PowerPoint med Aspose.Slides för Java – En steg‑för‑steg‑guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

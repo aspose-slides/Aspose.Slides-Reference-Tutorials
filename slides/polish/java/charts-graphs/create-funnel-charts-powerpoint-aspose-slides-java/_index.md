@@ -368,5 +368,5 @@ A: A temporary license is sufficient for evaluation; a full commercial license i
 ## Powiązane samouczki
 
 - [Jak dodać wykres do PowerPoint przy użyciu Aspose.Slides for Java: przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides for Java: kompleksowy przewodnik](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides for Java: kompleksowy przewodnik
 - [Dodaj animację do wykresu PowerPoint przy użyciu Aspose.Slides for Java – przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo và thao tác biểu đồ trong PowerPoint bằng Aspose.Slides for Python. Nâng cao bài thuyết trình của bạn bằng hình ảnh dữ liệu động."
 "title": "Làm chủ việc tạo biểu đồ trong PowerPoint với Aspose.Slides cho Python"

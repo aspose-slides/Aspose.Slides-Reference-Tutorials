@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Automate Rectangle Shapes in PowerPoint Using Aspose.Slides for Python"
 description: "Learn how to automate creating and formatting rectangle shapes in PowerPoint with Aspose.Slides for Python. Enhance your presentation skills effortlessly."
 date: "2025-04-23"

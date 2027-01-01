@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint'te grafiklerin nasıl oluşturulacağını ve düzenleneceğini öğrenin. Sunumlarınızı dinamik veri görselleştirmeleriyle geliştirin."
 "title": "Aspose.Slides for Python ile PowerPoint'te Grafik Oluşturmada Ustalaşma"

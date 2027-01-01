@@ -242,5 +242,5 @@ A5：试用版可能会添加水印并限制某些高级功能；临时或完整
 ## 相关教程
 
 - [Create Customize Charts Trend Lines Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide
 - [How to Rotate Chart Axis Titles in PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

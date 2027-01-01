@@ -256,5 +256,5 @@ Nu när du behärskar grunderna kan du börja automatisera dina presentationer, 
 ## Relaterade handledningar
 
 - [Automatisera textersättning i PowerPoint med Aspose.Slides för Java | Tutorial](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Automatisera sparande av presentationer i Java med Aspose.Slides: En steg‑för‑steg‑guide](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Automatisera sparande av presentationer i Java med Aspose.Slides: En steg‑för‑steg‑guide
 - [Optimera PPTX‑filer med Aspose.Slides för Java: En komplett guide till prestandaoptimering](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

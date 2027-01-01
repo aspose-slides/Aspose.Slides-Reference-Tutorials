@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tạo danh sách dấu đầu dòng được đánh số tùy chỉnh trong PowerPoint với Aspose.Slides for Python. Nâng cao bài thuyết trình của bạn với định dạng độc đáo."
 "title": "Danh sách Bullet được đánh số tùy chỉnh trong PowerPoint bằng Aspose.Slides cho Python"

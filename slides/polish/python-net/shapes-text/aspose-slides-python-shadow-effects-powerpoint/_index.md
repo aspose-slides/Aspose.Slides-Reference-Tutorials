@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Dowiedz się, jak ulepszyć swoje prezentacje PowerPoint, dodając efekty cienia do kształtów za pomocą Aspose.Slides dla Pythona. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć swoje slajdy."
 "title": "Dodawanie efektów cienia do kształtów w programie PowerPoint za pomocą Aspose.Slides Python"

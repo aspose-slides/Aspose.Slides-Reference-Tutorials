@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides cho .NET để tạo và xuất bản trình bày PowerPoint theo định dạng XML theo chương trình. Thực hiện theo hướng dẫn từng bước này với các ví dụ về mã."
 "title": "Cách tạo và xuất bản trình bày PowerPoint dưới dạng XML bằng Aspose.Slides cho .NET"

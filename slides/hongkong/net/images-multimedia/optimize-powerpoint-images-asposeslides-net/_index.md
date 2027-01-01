@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 來縮小 PowerPoint 影像大小。透過我們的逐步指南優化您的簡報，以實現更快的共享和更好的效能。"
 "title": "使用 Aspose.Slides .NET 高效優化 PowerPoint 影像"

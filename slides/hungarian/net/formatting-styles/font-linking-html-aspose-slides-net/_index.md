@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Ismerje meg, hogyan biztosítható a betűtípusok konzisztens megjelenítése prezentációk HTML-be konvertálásakor az Aspose.Slides for .NET használatával a betűtípusok közvetlen beágyazásával."
 "title": "Betűtípusok összekapcsolása HTML-ben az Aspose.Slides for .NET használatával – lépésről lépésre útmutató"

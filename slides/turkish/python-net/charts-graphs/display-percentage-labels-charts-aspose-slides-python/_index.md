@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki grafiklerde yüzde etiketlerini zahmetsizce nasıl görüntüleyeceğinizi öğrenin. Veri görselleştirmesini geliştirmek için mükemmeldir."
 "title": "Aspose.Slides for Python Kullanarak Grafiklerde Yüzde Etiketleri Nasıl Görüntülenir? Kapsamlı Bir Kılavuz"

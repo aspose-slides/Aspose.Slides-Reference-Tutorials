@@ -310,5 +310,5 @@ A: L'API trasmette i dati in streaming e rilascia le risorse quando viene chiama
 ## Tutorial correlati
 
 - [Aspose.Slides per Java: Master PPTX Table & Text Manipulation in PowerPoint Presentations](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Come creare frame di testo dinamici in PowerPoint usando Aspose.Slides per Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Come creare frame di testo dinamici in PowerPoint usando Aspose.Slides per Java
 - [Aggiungere colonne in Text Frame usando Aspose.Slides per Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách truy cập và sửa đổi hiệu quả các slide trong bản trình bày PowerPoint bằng cách sử dụng ID slide với Aspose.Slides for Python. Bắt đầu với hướng dẫn toàn diện này."
 "title": "Truy cập và sửa đổi các slide PowerPoint theo ID bằng Aspose.Slides trong Python"

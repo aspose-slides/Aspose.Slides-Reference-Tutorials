@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Remove a Segment from Shapes Using Aspose.Slides in Python"
 description: "Learn how to remove segments from geometry shapes using Aspose.Slides for Python, enhancing your presentation designs with customized visuals."
 date: "2025-04-23"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 新增具有相對縮放比例的圖片方塊。本指南涵蓋設定、影像處理和縮放技術。"
 "title": "如何在 Aspose.Slides .NET 中新增具有相對縮放的圖片框:逐步指南"

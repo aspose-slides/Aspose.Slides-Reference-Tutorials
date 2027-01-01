@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak převádět prezentace v PowerPointu do škálovatelné vektorové grafiky (SVG) pomocí Aspose.Slides pro .NET. Objevte podrobné pokyny a osvědčené postupy."
 "title": "Převod PowerPointu do SVG pomocí Aspose.Slides .NET – Komplexní průvodce"

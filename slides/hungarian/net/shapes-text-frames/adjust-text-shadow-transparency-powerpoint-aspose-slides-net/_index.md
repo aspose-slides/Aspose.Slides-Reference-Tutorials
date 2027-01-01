@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan állíthatod be a szövegárnyék átlátszóságát PowerPointban az Aspose.Slides for .NET segítségével. Fokozd diák vizuális hatását lépésről lépésre bemutatott C# kódpéldákkal és gyakorlati alkalmazásokkal."
 "title": "Hogyan állítsuk be a szövegárnyék átlátszóságát PowerPointban az Aspose.Slides for .NET használatával"

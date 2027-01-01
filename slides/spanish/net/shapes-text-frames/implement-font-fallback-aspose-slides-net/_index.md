@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a implementar reglas de reserva de fuentes en Aspose.Slides para .NET para garantizar que sus presentaciones muestren el texto correctamente en diferentes idiomas y escrituras."
 "title": "Cómo configurar reglas de reserva de fuentes en Aspose.Slides para .NET: una guía completa"

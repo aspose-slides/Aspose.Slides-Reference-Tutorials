@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak převádět prezentace PowerPointu do HTML5 s animacemi pomocí Aspose.Slides pro .NET. Tato příručka se zabývá nastavením, technikami převodu a praktickými aplikacemi."
 "title": "Převod PowerPointu do HTML5 pomocí Aspose.Slides pro .NET – Průvodce pro vývojáře"

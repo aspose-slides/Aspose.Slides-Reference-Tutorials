@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "PythonとAspose.Slidesを使って、ZIPアーカイブなどのファイルをOLEオブジェクトとしてPowerPointスライドに埋め込む方法を学びましょう。今すぐプレゼンテーションのインタラクティブ性を高めましょう。"
 "title": "Python と Aspose.Slides を使用して PowerPoint に OLE オブジェクトとしてファイルを埋め込む方法"

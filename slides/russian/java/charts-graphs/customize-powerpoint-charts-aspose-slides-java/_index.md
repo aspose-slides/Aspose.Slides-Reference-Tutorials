@@ -245,5 +245,5 @@ A5: Пробная версия может добавлять водяные з�
 ## Связанные руководства
 
 - [Создать пользовательские линии тренда на диаграммах Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Как редактировать данные диаграммы PowerPoint с помощью Aspose.Slides for Java: Полное руководство](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Как редактировать данные диаграммы PowerPoint с помощью Aspose.Slides for Java: Полное руководство
 - [Как повернуть названия осей диаграммы в PowerPoint с помощью Aspose.Slides for Java: Пошаговое руководство](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

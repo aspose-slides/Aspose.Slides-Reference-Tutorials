@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 演示文稿中创建动态表格和形状。按照我们的分步指南，增强视觉吸引力。"
 "title": "使用 Aspose.Slides for .NET 在 PowerPoint 中创建表格和形状——分步指南"

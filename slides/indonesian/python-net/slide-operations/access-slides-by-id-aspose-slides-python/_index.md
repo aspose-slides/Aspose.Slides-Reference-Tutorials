@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara mengakses dan memodifikasi slide secara efisien dalam presentasi PowerPoint menggunakan ID slide dengan Aspose.Slides untuk Python. Mulailah dengan panduan lengkap ini."
 "title": "Mengakses dan Memodifikasi Slide PowerPoint berdasarkan ID Menggunakan Aspose.Slides di Python"

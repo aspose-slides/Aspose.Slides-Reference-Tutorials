@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Ismerje meg, hogyan adhat hozzá és konfigurálhat VBA-makrókat PowerPoint-bemutatókban az Aspose.Slides for Java használatával. Egyszerűsítse üzleti feladatait az automatizált diagenerálással."
 "title": "VBA makrók beágyazása PowerPointba az Aspose.Slides for Java használatával"

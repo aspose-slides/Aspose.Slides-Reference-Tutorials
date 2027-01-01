@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Apprenez à automatiser la création de blocs de texte dans PowerPoint avec Aspose.Slides pour Java. Ce guide couvre la configuration, des exemples de codage et des applications pratiques."
 "title": "Comment créer des cadres de texte dynamiques dans PowerPoint avec Aspose.Slides pour Java"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Scopri come personalizzare i colori dei collegamenti ipertestuali nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Migliora le tue diapositive con stili di collegamento personalizzati in modo efficiente."
 "title": "Come impostare i colori dei collegamenti ipertestuali in PowerPoint utilizzando Aspose.Slides per Python"

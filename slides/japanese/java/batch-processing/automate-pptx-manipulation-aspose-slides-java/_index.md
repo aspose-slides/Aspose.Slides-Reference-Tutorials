@@ -256,7 +256,7 @@ A: はい。プレゼンテーションのロードまたは保存前に `FontSe
 
 - [Aspose.Slides for Java を使用した PowerPoint タスクの自動化：PPTX ファイルのバッチ処理完全ガイド](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [Aspose.Slides Java を使用したスライドのテキスト処理自動化：効率的なプレゼンテーション管理](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [Aspose.Slides Java で PowerPoint 操作をマスター：プレゼンテーション操作の包括的ガイド](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- Aspose.Slides Java で PowerPoint 操作をマスター：プレゼンテーション操作の包括的ガイド
 
 ```java
 import com.aspose.slides.IAutoShape;

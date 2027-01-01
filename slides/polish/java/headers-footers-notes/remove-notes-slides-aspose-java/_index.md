@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zautomatyzować usuwanie notatek ze wszystkich slajdów w prezentacjach, korzystając z Aspose.Slides for Java. Usprawnij swój przepływ pracy i oszczędzaj czas dzięki naszemu przewodnikowi krok po kroku."
 "title": "Skuteczne usuwanie notatek ze slajdów przy użyciu Aspose.Slides dla Java"

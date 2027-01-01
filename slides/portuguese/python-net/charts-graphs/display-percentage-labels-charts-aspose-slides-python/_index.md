@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aprenda a exibir rótulos de porcentagem em gráficos de apresentações do PowerPoint sem esforço usando o Aspose.Slides para Python. Perfeito para aprimorar a visualização de dados."
 "title": "Como exibir rótulos de porcentagem em gráficos usando Aspose.Slides para Python - Um guia completo"

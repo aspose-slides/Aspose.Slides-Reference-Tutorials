@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie Ihre PowerPoint-Präsentationen verbessern, indem Sie mit Aspose.Slides für Java fette Schriftarten im Diagrammtext verwenden. Folgen Sie dieser Schritt-für-Schritt-Anleitung, um die visuelle Wirkung und Übersichtlichkeit zu verbessern."
 "title": "Fette Schriftarten in PowerPoint-Diagrammen mit Aspose.Slides Java meistern – Ein umfassender Leitfaden"

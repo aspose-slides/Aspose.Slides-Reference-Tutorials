@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Ismerje meg, hogyan konvertálhat PowerPoint-bemutatókat skálázható vektorgrafikává (SVG) az Aspose.Slides for .NET segítségével. Ismerje meg a lépésenkénti utasításokat és a bevált gyakorlatokat."
 "title": "PowerPoint konvertálása SVG-be az Aspose.Slides .NET használatával – Átfogó útmutató"

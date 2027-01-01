@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Dowiedz się, jak tworzyć niestandardowe numerowane listy punktowane w programie PowerPoint za pomocą Aspose.Slides dla języka Python. Ulepsz swoje prezentacje dzięki unikalnemu formatowaniu."
 "title": "Niestandardowe numerowane listy punktowane w programie PowerPoint przy użyciu Aspose.Slides dla języka Python"

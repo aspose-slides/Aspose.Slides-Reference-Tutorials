@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a habilitar o recurso de retrocesso de animação em slides do PowerPoint usando o Aspose.Slides para Python. Aprimore suas apresentações permitindo que as animações sejam reproduzidas perfeitamente."
 "title": "Como habilitar o retrocesso de animação no PowerPoint com Aspose.Slides para Python"

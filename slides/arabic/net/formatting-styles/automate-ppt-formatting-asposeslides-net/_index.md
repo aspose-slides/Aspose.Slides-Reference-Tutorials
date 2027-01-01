@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "تعرّف على كيفية أتمتة تنسيق PowerPoint باستخدام Aspose.Slides لـ .NET. يغطي هذا الدليل إنشاء المجلدات، وتنسيق النصوص، وتطبيقات عملية."
 "title": "أتمتة تنسيق PowerPoint باستخدام Aspose.Slides .NET - دليل خطوة بخطوة"

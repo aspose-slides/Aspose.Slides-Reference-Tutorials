@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Create and Customize PowerPoint Tables Using Aspose.Slides for .NET"
 description: "Learn how to automate PowerPoint table creation and customization using Aspose.Slides for .NET, saving time and ensuring consistent formatting."
 date: "2025-04-16"

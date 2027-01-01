@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Display Percentage Labels on Charts Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to effortlessly display percentage labels on charts in PowerPoint presentations using Aspose.Slides for Python. Perfect for enhancing data visualization."
 date: "2025-04-22"

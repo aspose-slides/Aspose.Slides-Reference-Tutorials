@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan hozhatsz létre egyéni számozott felsorolásjeleket PowerPointban az Aspose.Slides Pythonhoz segítségével. Dobd fel prezentációidat egyedi formázással."
 "title": "Egyéni számozott felsorolásjelek PowerPointban az Aspose.Slides for Python használatával"

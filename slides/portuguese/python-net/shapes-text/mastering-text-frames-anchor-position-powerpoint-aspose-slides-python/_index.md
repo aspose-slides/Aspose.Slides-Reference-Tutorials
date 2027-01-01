@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aprenda a definir a posição de ancoragem de quadros de texto em slides do PowerPoint usando o Aspose.Slides com Python. Domine o alinhamento de texto e o design de apresentações para obter resultados profissionais."
 "title": "Como definir a posição de âncora de quadros de texto no PowerPoint usando Aspose.Slides para Python"

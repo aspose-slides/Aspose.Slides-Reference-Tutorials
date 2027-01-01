@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Apprenez à personnaliser les couleurs des hyperliens dans vos présentations PowerPoint avec Aspose.Slides pour Python. Améliorez efficacement vos diapositives avec des styles de liens personnalisés."
 "title": "Comment définir les couleurs des hyperliens dans PowerPoint avec Aspose.Slides pour Python"

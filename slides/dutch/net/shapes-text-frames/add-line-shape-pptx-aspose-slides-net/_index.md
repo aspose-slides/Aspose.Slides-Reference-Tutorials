@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe je automatisch lijnvormen aan PowerPoint-dia's kunt toevoegen met Aspose.Slides voor .NET. Volg deze handleiding voor stapsgewijze instructies en tips."
 "title": "Een lijnvorm toevoegen aan PowerPoint-dia's met Aspose.Slides .NET: een stapsgewijze handleiding"

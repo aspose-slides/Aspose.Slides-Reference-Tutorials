@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Ismerje meg, hogyan szerkesztheti hatékonyan a PowerPoint-bemutatók diagramadatait az Aspose.Slides for Java segítségével. Ez az útmutató a beállítást, a kódpéldákat és a bevált gyakorlatokat ismerteti."
 "title": "PowerPoint diagramadatok szerkesztése az Aspose.Slides for Java használatával – Átfogó útmutató"

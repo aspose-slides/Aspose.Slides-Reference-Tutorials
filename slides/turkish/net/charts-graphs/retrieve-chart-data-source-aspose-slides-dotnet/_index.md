@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki grafik veri kaynağı türlerini nasıl etkili bir şekilde alacağınızı öğrenin. Sunumları kolaylıkla otomatikleştirin ve entegre edin."
 "title": "Aspose.Slides for .NET Kullanılarak Grafik Veri Kaynağı Türü Nasıl Alınır - Grafikler ve Şemalar"

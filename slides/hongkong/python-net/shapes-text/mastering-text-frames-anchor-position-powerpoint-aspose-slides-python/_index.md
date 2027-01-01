@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "了解如何使用 Python 的 Aspose.Slides 設定 PowerPoint 投影片中文字方塊的錨點位置。掌握文字對齊和簡報設計以獲得專業效果。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中設定文字方塊的錨點位置"

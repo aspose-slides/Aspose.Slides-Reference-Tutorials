@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki şekilleri resimlerle nasıl dolduracağınızı öğrenin. Slaytlarınızı bu adım adım eğitimle geliştirin."
 "title": "Aspose.Slides for Python Kullanarak PowerPoint'te Şekilleri Resimlerle Nasıl Doldurursunuz? Adım Adım Kılavuz"

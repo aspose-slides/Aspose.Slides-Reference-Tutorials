@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Découvrez comment ajuster l'angle de rotation des titres de graphiques dans les présentations à l'aide d'Aspose.Slides pour Python, améliorant ainsi la lisibilité et l'esthétique."
 "title": "Comment définir la rotation du titre de l'axe vertical d'un graphique dans Aspose.Slides pour Python"

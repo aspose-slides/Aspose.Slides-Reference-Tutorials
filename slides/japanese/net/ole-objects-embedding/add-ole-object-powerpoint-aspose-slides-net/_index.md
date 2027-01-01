@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint スライドに OLE オブジェクトを埋め込む方法を学びます。このガイドでは、統合、保存形式、そして実用的なアプリケーションについて説明します。"
 "title": "Aspose.Slides .NET を使用して PowerPoint に OLE オブジェクトを埋め込む方法 開発者ガイド"

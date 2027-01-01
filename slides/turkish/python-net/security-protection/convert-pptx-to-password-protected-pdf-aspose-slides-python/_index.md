@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python'ı kullanarak PowerPoint sunumlarını güvenli bir şekilde parola korumalı PDF'lere nasıl dönüştüreceğinizi öğrenin."
 "title": "PPTX'i Python'da Aspose.Slides Kullanarak Parola Korumalı PDF'ye Dönüştürme"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aprenda a convertir presentaciones de PowerPoint en imágenes TIFF de alta calidad con notas usando Aspose.Slides para Java. Ideal para archivar y compartir el contenido de sus presentaciones."
 "title": "Convierte PPT a TIFF (incluidas notas) con Aspose.Slides para Java"

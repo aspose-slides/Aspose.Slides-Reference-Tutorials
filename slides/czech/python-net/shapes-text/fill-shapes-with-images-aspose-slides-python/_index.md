@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak vyplňovat tvary obrázky v prezentacích v PowerPointu pomocí Aspose.Slides pro Python. Vylepšete své snímky pomocí tohoto podrobného tutoriálu."
 "title": "Jak vyplnit tvary obrázky v PowerPointu pomocí Aspose.Slides pro Python – podrobný návod"

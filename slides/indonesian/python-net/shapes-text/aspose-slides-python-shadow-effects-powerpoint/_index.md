@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan menambahkan efek bayangan ke bentuk dengan Aspose.Slides untuk Python. Ikuti panduan langkah demi langkah ini untuk menyempurnakan slide Anda."
 "title": "Menambahkan Efek Bayangan ke Bentuk di PowerPoint menggunakan Aspose.Slides Python"

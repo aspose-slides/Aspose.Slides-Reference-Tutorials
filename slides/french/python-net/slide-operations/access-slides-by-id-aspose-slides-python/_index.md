@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Découvrez comment accéder et modifier efficacement les diapositives de vos présentations PowerPoint grâce aux identifiants de diapositives avec Aspose.Slides pour Python. Commencez avec ce guide complet."
 "title": "Accéder et modifier des diapositives PowerPoint par identifiant à l'aide d'Aspose.Slides en Python"

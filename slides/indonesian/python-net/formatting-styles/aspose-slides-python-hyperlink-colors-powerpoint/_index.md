@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara menyesuaikan warna hyperlink dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Sempurnakan slide Anda dengan gaya tautan yang dipersonalisasi secara efisien."
 "title": "Cara Mengatur Warna Hyperlink di PowerPoint Menggunakan Aspose.Slides untuk Python"

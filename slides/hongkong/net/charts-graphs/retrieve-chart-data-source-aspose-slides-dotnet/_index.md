@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中有效地擷取圖表資料來源類型。輕鬆實現簡報的自動化和整合。"
 "title": "如何使用 Aspose.Slides for .NET 擷取圖表資料來源類型 - 圖表和圖形"

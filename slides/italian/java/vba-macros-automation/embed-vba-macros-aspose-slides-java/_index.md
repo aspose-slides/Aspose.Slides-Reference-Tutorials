@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Scopri come aggiungere e configurare macro VBA nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Semplifica le tue attività aziendali con la generazione automatica di slide."
 "title": "Incorporare macro VBA in PowerPoint utilizzando Aspose.Slides per Java"

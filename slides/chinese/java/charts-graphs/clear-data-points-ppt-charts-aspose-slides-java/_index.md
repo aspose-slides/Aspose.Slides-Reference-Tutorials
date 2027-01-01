@@ -261,6 +261,6 @@ A: 将清除代码包装在循环中，遍历 PPTX 文件目录，对每个文�
 
 ## 相关教程
 
-- [如何使用 Aspose.Slides for Java 编辑 PowerPoint 图表数据：综合指南](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- 如何使用 Aspose.Slides for Java 编辑 PowerPoint 图表数据：综合指南
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [在 Java Slides 中清除特定图表系列数据点](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

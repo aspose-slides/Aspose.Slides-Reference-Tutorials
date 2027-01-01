@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerje meg, hogyan állíthat be nyelvi attribútumokat az alakzatokon belüli szöveghez az Aspose.Slides for .NET használatával. Ez az útmutató az automatikus alakzatok hozzáadását, a nyelvi azonosítók beállítását és a prezentációk mentését ismerteti."
 "title": "Hogyan állítsunk be nyelvet PowerPoint alakzatokban az Aspose.Slides for .NET használatával"

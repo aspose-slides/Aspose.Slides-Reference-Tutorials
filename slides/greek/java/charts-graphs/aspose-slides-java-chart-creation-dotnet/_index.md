@@ -360,6 +360,6 @@ A: Όχι, το .NET wrapper του Aspose.Slides for Java διαχειρίζε�
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Ενσωματώσετε Διαγράμματα σε Παρουσιάσεις .NET Χρησιμοποιώντας το Aspose.Slides για Αποτελεσματική Οπτικοποίηση Δεδομένων](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Πώς να Ανακτήσετε τον Τύπο Πηγής Δεδομένων Διαγράμματος Χρησιμοποιώντας το Aspose.Slides για .NET - Διαγράμματα & Γραφήματα](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Πώς να Ενσωματώσετε Διαγράμματα σε Παρουσιάσεις .NET Χρησιμοποιώντας το Aspose.Slides για Αποτελεσματική Οπτικοποίηση Δεδομένων
+- Πώς να Ανακτήσετε τον Τύπο Πηγής Δεδομένων Διαγράμματος Χρησιμοποιώντας το Aspose.Slides για .NET - Διαγράμματα & Γραφήματα
 - [Κατακτήστε τη Δημιουργία και Διαχείριση Σειρών Διαγράμματος με το Aspose.Slides .NET για Αποτελεσματική Οπτικοποίηση Δεδομένων](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

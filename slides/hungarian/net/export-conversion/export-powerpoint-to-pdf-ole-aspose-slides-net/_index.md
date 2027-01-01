@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Ismerje meg, hogyan exportálhat PowerPoint-bemutatókat PDF formátumba a beágyazott OLE-adatok megőrzése mellett az Aspose.Slides for .NET segítségével, biztosítva a teljes funkcionalitást és interaktivitást."
 "title": "PowerPoint prezentációk exportálása PDF-be beágyazott OLE-val az Aspose.Slides for .NET használatával"

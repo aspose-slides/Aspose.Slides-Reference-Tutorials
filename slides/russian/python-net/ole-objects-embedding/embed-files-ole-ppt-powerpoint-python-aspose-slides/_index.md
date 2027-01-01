@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Узнайте, как встраивать файлы, такие как архивы ZIP, в слайды PowerPoint как объекты OLE с помощью Python с Aspose.Slides. Повысьте интерактивность своей презентации сегодня."
 "title": "Как встроить файлы как объекты OLE в PowerPoint с помощью Python и Aspose.Slides"

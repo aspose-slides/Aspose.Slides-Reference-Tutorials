@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Convert PowerPoint to TIFF with Custom Dimensions in Python Using Aspose.Slides"
 description: "Learn how to convert PowerPoint presentations into high-quality TIFF images using Python and Aspose.Slides. Customize dimensions, optimize quality, and manage comments."
 date: "2025-04-23"

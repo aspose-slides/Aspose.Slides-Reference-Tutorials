@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Naučte se, jak vytvářet tabulky v PowerPointu pomocí Aspose.Slides pro Python. Tato podrobná příručka zjednodušuje proces a zajišťuje konzistenci ve vašich prezentacích."
 "title": "Vytváření tabulek v PowerPointu pomocí Aspose.Slides a Pythonu – podrobný návod"

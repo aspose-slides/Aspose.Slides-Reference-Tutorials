@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak vytvářet dynamické tabulky a tvary v prezentacích v PowerPointu pomocí Aspose.Slides pro .NET. Postupujte podle našeho podrobného návodu pro vylepšenou vizuální atraktivitu."
 "title": "Vytváření tabulek a tvarů v PowerPointu s Aspose.Slides pro .NET – Podrobný návod"

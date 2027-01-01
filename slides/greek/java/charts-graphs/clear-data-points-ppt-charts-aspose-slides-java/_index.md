@@ -261,6 +261,6 @@ public class ChartManipulation {
 
 ## Σχετικά μαθήματα
 
-- [Πώς να Επεξεργαστείτε Δεδομένα Διαγράμματος PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Ένας Πλήρης Οδηγός](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Πώς να Επεξεργαστείτε Δεδομένα Διαγράμματος PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Ένας Πλήρης Οδηγός
 - [Πώς να Προσθέσετε Διάγραμμα σε PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Οδηγός Βήμα‑Βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Διαγραφή Συγκεκριμένων Σημείων Δεδομένων Σειράς Διαγράμματος σε Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

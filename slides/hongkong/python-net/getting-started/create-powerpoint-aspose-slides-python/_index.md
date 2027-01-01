@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自動化 PowerPoint 簡報。本指南涵蓋設定、建立投影片、新增形狀以及輕鬆儲存簡報。"
 "title": "使用 Aspose.Slides for Python 建立 PowerPoint 簡報 - 完整指南"

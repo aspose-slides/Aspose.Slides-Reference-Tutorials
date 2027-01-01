@@ -273,5 +273,5 @@ tpptxPresentation.save(
 ## دروس ذات صلة
 
 - [Aspose.Slides for Java: إتقان إنشاء العروض التقديمية وإدارة الشرائح في تطبيقات Java](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
-- [أتمتة حفظ العروض التقديمية في Java باستخدام Aspose.Slides: دليل خطوة بخطوة](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- أتمتة حفظ العروض التقديمية في Java باستخدام Aspose.Slides: دليل خطوة بخطوة
 - [أتمتة مهام PowerPoint باستخدام Aspose.Slides for Java: دليل كامل لمعالجة دفعات ملفات PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)

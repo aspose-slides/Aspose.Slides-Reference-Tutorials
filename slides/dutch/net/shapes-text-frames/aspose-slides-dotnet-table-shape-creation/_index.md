@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u dynamische tabellen en vormen in PowerPoint-presentaties maakt met Aspose.Slides voor .NET. Volg onze stapsgewijze handleiding voor een verbeterde visuele aantrekkingskracht."
 "title": "Tabellen en vormen maken in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"

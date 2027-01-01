@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Dowiedz się, jak dodawać, formatować i dostosowywać wykresy w prezentacjach za pomocą Aspose.Slides dla Pythona. Ten przewodnik obejmuje wszystko, od tytułów wykresów po formatowanie osi."
 "title": "Ulepsz prezentacje dzięki Aspose.Slides dla języka Python i opanuj tworzenie i formatowanie wykresów"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 為形狀內的文字設定語言屬性。本指南涵蓋新增自動形狀、設定語言 ID 和儲存簡報。"
 "title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 形狀中設定語言"

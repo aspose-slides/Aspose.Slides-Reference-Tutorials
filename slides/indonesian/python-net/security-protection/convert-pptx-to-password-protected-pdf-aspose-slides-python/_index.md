@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke PDF yang dilindungi kata sandi dengan aman menggunakan Aspose.Slides untuk Python."
 "title": "Konversi PPTX ke PDF yang Dilindungi Kata Sandi Menggunakan Aspose.Slides dengan Python"

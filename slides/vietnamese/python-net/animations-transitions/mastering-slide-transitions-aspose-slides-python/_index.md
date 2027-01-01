@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách áp dụng và tùy chỉnh hiệu ứng chuyển tiếp slide trong bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Hoàn hảo cho các nhà phát triển muốn nâng cao tính năng động của bài thuyết trình."
 "title": "Chuyển đổi Slide chính bằng Aspose.Slides cho Python: Hướng dẫn đầy đủ"

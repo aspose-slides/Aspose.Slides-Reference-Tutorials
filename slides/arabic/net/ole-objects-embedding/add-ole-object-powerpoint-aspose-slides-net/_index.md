@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "تعرّف على كيفية تضمين كائنات OLE في شرائح PowerPoint باستخدام Aspose.Slides لـ .NET. يغطي هذا الدليل التكامل، وحفظ التنسيقات، والتطبيقات العملية."
 "title": "كيفية تضمين كائنات OLE في PowerPoint باستخدام Aspose.Slides .NET - دليل المطور"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 프레젠테이션의 차트 제목 회전 각도를 조정하는 방법을 알아보고 가독성과 미적 감각을 향상시켜 보세요."
 "title": "Python용 Aspose.Slides에서 차트의 세로 축 제목 회전을 설정하는 방법"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan hozhatsz létre dinamikus SmartArt grafikákat PowerPointban az Aspose.Slides for .NET segítségével. Dobd fel prezentációidat ezzel az átfogó útmutatóval."
 "title": "SmartArt alakzatok létrehozása PowerPointban az Aspose.Slides for .NET használatával – lépésről lépésre útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python を使用して、グラフの凡例のフォントプロパティをカスタマイズする方法を学びます。個々の凡例項目に太字、斜体、色付きフォントを適用して、プレゼンテーションをより魅力的に演出します。"
 "title": "Aspose.Slides for Python を使用してチャートの凡例フォントをカスタマイズする包括的なガイド"

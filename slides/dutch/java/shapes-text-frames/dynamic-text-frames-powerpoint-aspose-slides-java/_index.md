@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Leer hoe je het maken van tekstkaders in PowerPoint kunt automatiseren met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
 "title": "Dynamische tekstkaders maken in PowerPoint met Aspose.Slides voor Java"

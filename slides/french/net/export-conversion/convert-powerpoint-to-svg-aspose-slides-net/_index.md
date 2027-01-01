@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Apprenez à convertir des présentations PowerPoint en images vectorielles évolutives (SVG) avec Aspose.Slides pour .NET. Découvrez des instructions étape par étape et les meilleures pratiques."
 "title": "Convertir PowerPoint en SVG avec Aspose.Slides .NET - Un guide complet"

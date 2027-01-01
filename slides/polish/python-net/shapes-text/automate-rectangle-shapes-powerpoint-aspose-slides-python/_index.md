@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak zautomatyzować tworzenie i formatowanie kształtów prostokątnych w programie PowerPoint za pomocą Aspose.Slides dla języka Python. Bez wysiłku udoskonalaj swoje umiejętności prezentacyjne."
 "title": "Automatyzacja kształtów prostokątnych w programie PowerPoint za pomocą Aspose.Slides dla języka Python"

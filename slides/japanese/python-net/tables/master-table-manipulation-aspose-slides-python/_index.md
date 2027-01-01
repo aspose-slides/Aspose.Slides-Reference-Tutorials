@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Pythonを使ってAspose.SlidesでPowerPointプレゼンテーション内の表を動的に作成・管理する方法を学びましょう。レポートの自動化やデータの視覚化の強化に最適です。"
 "title": "Aspose.Slides と Python を使用した PowerPoint の表操作の習得"

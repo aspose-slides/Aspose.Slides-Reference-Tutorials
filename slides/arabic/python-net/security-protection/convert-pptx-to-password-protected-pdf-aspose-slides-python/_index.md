@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعرف على كيفية تحويل عروض PowerPoint بشكل آمن إلى ملفات PDF محمية بكلمة مرور باستخدام Aspose.Slides for Python."
 "title": "تحويل PPTX إلى PDF محمي بكلمة مرور باستخدام Aspose.Slides في Python"

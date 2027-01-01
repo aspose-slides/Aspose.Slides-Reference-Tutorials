@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Leer hoe u de lettertype-eigenschappen van grafieklegenda's kunt aanpassen met Aspose.Slides voor Python. Verbeter uw presentaties met vetgedrukte, cursieve en gekleurde lettertypen voor afzonderlijke legenda-items."
 "title": "Pas het lettertype van grafieklegenda's aan met Aspose.Slides voor Python: een uitgebreide handleiding"

@@ -240,6 +240,6 @@ A: Lisensi percobaan gratis sudah cukup untuk pengembangan dan pengujian. Lisens
 
 ## Tutorial Terkait
 
-- [Cara Mengedit Data Grafik PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Cara Mengedit Data Grafik PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif
 - [Cara Menambahkan Grafik ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑per‑Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animasi Grafik PowerPoint Menggunakan Aspose.Slides untuk Java – Panduan Langkah‑per‑Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

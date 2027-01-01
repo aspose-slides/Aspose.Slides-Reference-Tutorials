@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式管理 PowerPoint 簡報中的投影片。使用此綜合指南自動建立幻燈片並透過索引存取幻燈片。"
 "title": "使用 Aspose.Slides for .NET 掌握 PowerPoint 簡報中的投影片管理"

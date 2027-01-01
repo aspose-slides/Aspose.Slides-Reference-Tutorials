@@ -261,5 +261,5 @@ Aspose.Slides के साथ काम करते समय इन टिप
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में टेक्स्ट रिप्लेसमेंट को स्वचालित करें | ट्यूटोरियल](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Aspose.Slides के साथ Java में प्रेजेंटेशन सेविंग को स्वचालित करें: चरण‑दर‑चरण गाइड](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Aspose.Slides के साथ Java में प्रेजेंटेशन सेविंग को स्वचालित करें: चरण‑दर‑चरण गाइड
 - [Aspose.Slides for Java का उपयोग करके PPTX फ़ाइलों को ऑप्टिमाइज़ करें: प्रदर्शन ऑप्टिमाइज़ेशन के लिए पूर्ण गाइड](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

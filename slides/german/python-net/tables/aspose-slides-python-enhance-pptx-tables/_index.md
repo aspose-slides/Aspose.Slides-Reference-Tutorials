@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie PowerPoint-Tabellen mit Aspose.Slides für Python optimieren. Beherrschen Sie Schrifthöhe, Textausrichtung und vertikale Texttypen."
 "title": "Beherrschen Sie die Textformatierung von PPTX-Tabellen mit Aspose.Slides Python – Ein umfassender Leitfaden"

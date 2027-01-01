@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Scopri come automatizzare la personalizzazione delle forme di inchiostro nelle presentazioni PowerPoint con Aspose.Slides per Python. Migliora l'aspetto e il coinvolgimento delle tue diapositive."
 "title": "Gestire le forme di input penna in PowerPoint utilizzando Aspose.Slides per Python: una guida completa"

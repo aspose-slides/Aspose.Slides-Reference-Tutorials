@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Custom Numbered Bullet Lists in PowerPoint Using Aspose.Slides for Python"
 description: "Learn how to create custom numbered bullet lists in PowerPoint with Aspose.Slides for Python. Enhance your presentations with unique formatting."
 date: "2025-04-24"

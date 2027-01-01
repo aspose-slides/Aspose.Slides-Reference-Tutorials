@@ -365,5 +365,5 @@ A: Een tijdelijke licentie is voldoende voor evaluatie; een volledige commercië
 ## Gerelateerde tutorials
 
 - [Hoe een diagram toe te voegen aan PowerPoint met Aspose.Slides voor Java: Een stapsgewijze gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Hoe PowerPoint‑diagramgegevens te bewerken met Aspose.Slides voor Java: Een uitgebreide gids](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Hoe PowerPoint‑diagramgegevens te bewerken met Aspose.Slides voor Java: Een uitgebreide gids
 - [Animatie toevoegen aan PowerPoint‑diagram met Aspose.Slides voor Java – Een stapsgewijze gids](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

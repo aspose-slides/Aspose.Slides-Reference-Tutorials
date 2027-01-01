@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te metin gölgesi şeffaflığını nasıl ayarlayacağınızı öğrenin. Slaytlarınızın görsel etkisini adım adım C# kod örnekleri ve pratik uygulamalarla artırın."
 "title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Metin Gölge Saydamlığı Nasıl Ayarlanır"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python を使用してフォント フォールバック ルールを作成および管理し、さまざまなシステム間でプレゼンテーションの一貫性を保つ方法を学習します。"
 "title": "Aspose.Slides for Python のフォントフォールバックをマスターする包括的なガイド"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعرّف على كيفية تحويل شرائح PowerPoint مُحددة إلى ملف PDF باستخدام Aspose.Slides للغة بايثون. اتبع دليلنا المُفصّل لتبسيط إدارة عروضك التقديمية."
 "title": "تحويل شرائح PowerPoint محددة إلى PDF باستخدام Aspose.Slides لـ Python - دليل خطوة بخطوة"

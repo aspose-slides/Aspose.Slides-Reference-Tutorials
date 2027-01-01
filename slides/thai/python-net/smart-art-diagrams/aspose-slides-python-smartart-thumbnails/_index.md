@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "เรียนรู้วิธีการสร้างกราฟิก SmartArt ในงานนำเสนอ PowerPoint แบบอัตโนมัติโดยใช้ Aspose.Slides สำหรับ Python รวมถึงการแยกและบันทึกภาพขนาดย่ออย่างมีประสิทธิภาพ"
 "title": "วิธีการสร้างและดึงภาพขนาดย่อ SmartArt โดยใช้ Aspose.Slides สำหรับ Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a agregar marcos de imagen con escala relativa usando Aspose.Slides para .NET. Esta guía abarca la configuración, el manejo de imágenes y las técnicas de escalado."
 "title": "Cómo agregar marcos de imagen con escala relativa en Aspose.Slides .NET: guía paso a paso"

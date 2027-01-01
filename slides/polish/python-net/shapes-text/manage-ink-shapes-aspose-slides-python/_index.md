@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak zautomatyzować dostosowywanie kształtów atramentu w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Popraw atrakcyjność wizualną i zaangażowanie swoich slajdów."
 "title": "Zarządzanie kształtami atramentu w programie PowerPoint za pomocą Aspose.Slides dla języka Python — kompleksowy przewodnik"

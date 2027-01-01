@@ -258,5 +258,5 @@ Teraz, gdy opanowałeś podstawy, możesz rozpocząć automatyzację prezentacji
 ## Powiązane tutoriale
 
 - [Automatyzacja zamiany tekstu w PowerPoint przy użyciu Aspose.Slides for Java | Tutorial](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Automatyzacja zapisywania prezentacji w Javie z Aspose.Slides: Przewodnik krok po kroku](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Automatyzacja zapisywania prezentacji w Javie z Aspose.Slides: Przewodnik krok po kroku
 - [Optymalizacja plików PPTX przy użyciu Aspose.Slides for Java: Kompletny przewodnik po optymalizacji wydajności](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

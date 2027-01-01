@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션을 읽기 전용으로 설정하고 슬라이드 개수를 프로그래밍 방식으로 계산하는 방법을 알아보세요. 안전한 문서 공유 및 자동 보고에 적합합니다."
 "title": "Aspose.Slides를 사용하여 Python으로 PowerPoint를 읽기 전용으로 설정하고 슬라이드 수 계산"

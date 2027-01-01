@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động tạo đồ họa SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides cho Python, bao gồm trích xuất và lưu hình thu nhỏ hiệu quả."
 "title": "Cách tạo và lấy hình thu nhỏ SmartArt bằng Aspose.Slides cho Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Scopri come migliorare le tue presentazioni PowerPoint aggiungendo effetti ombra alle forme con Aspose.Slides per Python. Segui questa guida passo passo per valorizzare le tue diapositive."
 "title": "Aggiungere effetti ombra alle forme in PowerPoint utilizzando Aspose.Slides Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションのスライドトランジションを適用およびカスタマイズする方法を学びます。プレゼンテーションのダイナミクスを強化したい開発者に最適です。"
 "title": "Aspose.Slides for Python を使用したスライド遷移のマスター 完全ガイド"

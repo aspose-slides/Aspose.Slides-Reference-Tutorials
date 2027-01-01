@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan pembuatan dan penyesuaian tabel PowerPoint menggunakan Aspose.Slides untuk .NET, menghemat waktu dan memastikan pemformatan yang konsisten."
 "title": "Membuat dan Menyesuaikan Tabel PowerPoint Menggunakan Aspose.Slides untuk .NET"

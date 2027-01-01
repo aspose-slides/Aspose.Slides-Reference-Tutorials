@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile PowerPoint'te grafik kategori eksenlerini nasıl değiştireceğinizi öğrenin, böylece sunumunuzun veri okunabilirliğini ve görsel çekiciliğini artırın."
 "title": "Aspose.Slides .NET Kullanarak PowerPoint'te Grafik Kategori Eksenini Nasıl Değiştirirsiniz"

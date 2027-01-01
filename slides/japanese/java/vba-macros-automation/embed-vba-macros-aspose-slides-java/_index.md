@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Javaを使用して、PowerPointプレゼンテーションにVBAマクロを追加および設定する方法を学びます。スライドの自動生成でビジネスタスクを効率化します。"
 "title": "Aspose.Slides for Java を使用して PowerPoint に VBA マクロを埋め込む"

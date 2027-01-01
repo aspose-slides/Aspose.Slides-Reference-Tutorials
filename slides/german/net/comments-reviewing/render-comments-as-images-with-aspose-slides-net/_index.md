@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie Präsentationskommentare mit Aspose.Slides für .NET nahtlos als Bilder darstellen. Diese Anleitung deckt alles von der Einrichtung bis zur Anpassung ab und verbessert so Ihren Präsentations-Workflow."
 "title": "Rendern Sie Präsentationskommentare als Bilder mit Aspose.Slides .NET – Ein umfassender Leitfaden"

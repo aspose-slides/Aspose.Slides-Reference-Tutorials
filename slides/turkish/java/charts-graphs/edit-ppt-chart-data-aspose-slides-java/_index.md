@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki grafik verilerini nasıl etkili bir şekilde düzenleyeceğinizi öğrenin. Bu kılavuz kurulumu, kod örneklerini ve en iyi uygulamaları kapsar."
 "title": "Aspose.Slides for Java Kullanarak PowerPoint Tablo Verilerini Nasıl Düzenlersiniz? Kapsamlı Bir Kılavuz"

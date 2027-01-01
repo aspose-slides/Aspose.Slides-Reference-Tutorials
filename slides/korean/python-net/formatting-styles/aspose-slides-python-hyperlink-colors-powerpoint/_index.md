@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션의 하이퍼링크 색상을 사용자 지정하는 방법을 알아보세요. 개인화된 링크 스타일로 슬라이드를 효율적으로 꾸며보세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 하이퍼링크 색상을 설정하는 방법"

@@ -365,5 +365,5 @@ C: Değerlendirme için geçici bir lisans yeterlidir; üretim dağıtımları i
 ## İlgili Eğitimler
 
 - [Aspose.Slides for Java Kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Aspose.Slides for Java ile PowerPoint Chart Verilerini Düzenleme: Kapsamlı Kılavuz](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java ile PowerPoint Chart Verilerini Düzenleme: Kapsamlı Kılavuz
 - [Aspose.Slides for Java ile PowerPoint chart'ına animasyon ekleme – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u lettertype-fallbackregels implementeert in Aspose.Slides voor .NET om ervoor te zorgen dat uw presentaties tekst correct weergeven in verschillende talen en scripts."
 "title": "Hoe u lettertype-fallbackregels instelt in Aspose.Slides voor .NET: een uitgebreide handleiding"

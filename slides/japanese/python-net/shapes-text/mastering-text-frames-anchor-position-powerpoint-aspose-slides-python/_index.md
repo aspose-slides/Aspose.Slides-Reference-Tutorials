@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.SlidesとPythonを使って、PowerPointスライドのテキストフレームのアンカー位置を設定する方法を学びましょう。テキストの配置とプレゼンテーションデザインをマスターし、プロフェッショナルな結果を実現しましょう。"
 "title": "Aspose.Slides for Python を使用して PowerPoint のテキストフレームのアンカー位置を設定する方法"

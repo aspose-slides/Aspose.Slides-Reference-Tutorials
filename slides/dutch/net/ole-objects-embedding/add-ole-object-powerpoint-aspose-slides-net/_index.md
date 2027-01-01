@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u OLE-objecten in PowerPoint-dia's kunt insluiten met Aspose.Slides voor .NET. Deze handleiding behandelt integratie, het opslaan van formaten en praktische toepassingen."
 "title": "OLE-objecten in PowerPoint insluiten met Aspose.Slides .NET: een handleiding voor ontwikkelaars"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aprenda a automatizar a criação de quadros de texto no PowerPoint com o Aspose.Slides para Java. Este guia aborda configuração, exemplos de codificação e aplicações práticas."
 "title": "Como criar quadros de texto dinâmicos no PowerPoint usando Aspose.Slides para Java"

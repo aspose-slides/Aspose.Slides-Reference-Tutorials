@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Lär dig hur du ställer in ankarpositionen för textramar i PowerPoint-bilder med hjälp av Aspose.Slides med Python. Bemästra textjustering och presentationsdesign för professionella resultat."
 "title": "Hur man ställer in ankarposition för textramar i PowerPoint med hjälp av Aspose.Slides för Python"

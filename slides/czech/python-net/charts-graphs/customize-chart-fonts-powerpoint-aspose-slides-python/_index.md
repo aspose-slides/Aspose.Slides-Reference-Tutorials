@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Naučte se, jak přizpůsobit písma grafů v prezentacích PowerPointu pomocí Aspose.Slides s Pythonem. Postupujte podle tohoto návodu, kde najdete podrobné kroky a praktické aplikace."
 "title": "Jak přizpůsobit písma grafů v PowerPointu pomocí Aspose.Slides pro Python"

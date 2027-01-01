@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python を使用して PowerPoint でテキストをアニメーション化し、動的な効果でプレゼンテーションを強化する方法を学習します。"
 "title": "Aspose.Slides for Python を使用して PowerPoint でテキストをアニメーション化する - ステップバイステップガイド"

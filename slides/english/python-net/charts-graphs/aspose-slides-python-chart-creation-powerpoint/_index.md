@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mastering Chart Creation in PowerPoint with Aspose.Slides for Python"
 description: "Learn how to create and manipulate charts in PowerPoint using Aspose.Slides for Python. Enhance your presentations with dynamic data visualizations."
 date: "2025-04-23"

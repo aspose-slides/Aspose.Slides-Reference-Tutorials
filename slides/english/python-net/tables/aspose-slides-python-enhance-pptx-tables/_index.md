@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master PPTX Table Text Formatting with Aspose.Slides Python: A Comprehensive Guide"
 description: "Learn to enhance PowerPoint tables using Aspose.Slides for Python. Master font height, text alignment, and vertical text types."
 date: "2025-04-24"

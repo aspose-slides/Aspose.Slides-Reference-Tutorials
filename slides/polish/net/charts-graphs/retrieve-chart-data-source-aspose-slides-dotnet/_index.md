@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak wydajnie pobierać typy źródeł danych wykresów w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Z łatwością automatyzuj i integruj prezentacje."
 "title": "Jak pobrać typ źródła danych wykresu za pomocą Aspose.Slides dla .NET - Wykresy i grafy"

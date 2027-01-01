@@ -309,5 +309,5 @@ A: API streamuje data a uvolňuje zdroje při volání `pres.dispose()`, což po
 ## Související tutoriály
 
 - [Aspose.Slides pro Java: Ovládání tabulek PPTX a manipulace s textem v prezentacích PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Jak vytvořit dynamické textové rámečky v PowerPointu pomocí Aspose.Slides pro Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Jak vytvořit dynamické textové rámečky v PowerPointu pomocí Aspose.Slides pro Java
 - [Přidání sloupců do textového rámce pomocí Aspose.Slides pro Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

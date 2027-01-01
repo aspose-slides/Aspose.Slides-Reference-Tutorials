@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe u SmartArt-afbeeldingen in PowerPoint kunt maken en aanpassen met Aspose.Slides voor Python. Zo kunt u uw presentaties verbeteren met dynamische organisatieschema's."
 "title": "SmartArt maken en aanpassen in PowerPoint met Aspose.Slides voor Python"

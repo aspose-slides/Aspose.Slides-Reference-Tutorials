@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Tanuld meg, hogyan adhatsz hozzá, formázhatsz és testreszabhatsz diagramokat a prezentációidban az Aspose.Slides for Python segítségével. Ez az útmutató mindent lefed a diagramcímektől a tengelyek formázásáig."
 "title": "Javítsa prezentációinak minőségét az Aspose.Slides Pythonhoz segítségével! Diagramok készítésének és formázásának elsajátítása"

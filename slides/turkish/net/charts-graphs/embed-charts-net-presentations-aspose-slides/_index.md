@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides kullanarak .NET sunularınıza sorunsuz bir şekilde grafik oluşturmayı ve yerleştirmeyi öğrenin. Bu eğitim, veri görselleştirmelerini kurma, kodlama ve özelleştirme konusunda adım adım rehberlik sağlar."
 "title": "Etkili Veri Görselleştirmesi için Aspose.Slides Kullanarak .NET Sunumlarına Grafikler Nasıl Gömülür"

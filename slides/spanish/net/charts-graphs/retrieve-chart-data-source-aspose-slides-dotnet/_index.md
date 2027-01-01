@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a recuperar eficientemente los tipos de fuentes de datos de gráficos en presentaciones de PowerPoint con Aspose.Slides para .NET. Automatice e integre presentaciones fácilmente."
 "title": "Cómo recuperar el tipo de origen de datos de un gráfico con Aspose.Slides para .NET - Gráficos y diagramas"

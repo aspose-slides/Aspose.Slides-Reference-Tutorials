@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Leer hoe je diagrammen in je presentaties kunt toevoegen, opmaken en aanpassen met Aspose.Slides voor Python. Deze handleiding behandelt alles, van diagramtitels tot asopmaak."
 "title": "Verbeter presentaties met Aspose.Slides voor Python: het maken en opmaken van grafieken onder de knie krijgen"

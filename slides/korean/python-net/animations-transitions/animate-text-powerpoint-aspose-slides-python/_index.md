@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트에 애니메이션을 적용하고, 동적인 효과로 프레젠테이션을 향상시키는 방법을 알아보세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트에 애니메이션 적용하기 - 단계별 가이드"

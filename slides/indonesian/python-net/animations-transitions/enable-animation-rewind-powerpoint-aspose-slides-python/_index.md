@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara mengaktifkan fitur pemutaran ulang animasi di slide PowerPoint menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan memungkinkan animasi diputar ulang dengan lancar."
 "title": "Cara Mengaktifkan Animasi Rewind di PowerPoint dengan Aspose.Slides untuk Python"

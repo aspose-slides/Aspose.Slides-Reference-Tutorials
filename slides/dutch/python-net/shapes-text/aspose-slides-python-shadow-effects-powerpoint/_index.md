@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Leer hoe je je PowerPoint-presentaties kunt verbeteren door schaduweffecten toe te voegen aan vormen met Aspose.Slides voor Python. Volg deze stapsgewijze handleiding om je dia's te verbeteren."
 "title": "Schaduweffecten toevoegen aan vormen in PowerPoint met Aspose.Slides Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 슬라이드를 프로그래밍 방식으로 관리하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 슬라이드 생성을 자동화하고 인덱스별로 슬라이드에 액세스하세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 마스터 슬라이드 관리"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션을 고품질 TIFF 이미지로 변환하는 방법을 알아보세요. 이 단계별 가이드를 따라 원활하게 변환하세요."
 "title": "Python용 Aspose.Slides를 사용하여 PPTX를 TIFF로 변환하는 포괄적인 가이드"

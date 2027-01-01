@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Stroomlijn je presentatieworkflow met Aspose.Slides voor Java. Leer hoe je automatisch mappen aanmaakt en presentaties efficiënt opslaat."
 "title": "Automatisch opslaan van presentaties in Java met Aspose.Slides: een stapsgewijze handleiding"

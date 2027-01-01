@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "学习如何使用 Aspose.Slides 和 Java 实现演示文稿管理自动化。轻松加载、操作和保存 PowerPoint 文件。"
 "title": "掌握 Aspose.Slides Java for PowerPoint 管理 - 轻松加载、编辑和保存演示文稿"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "تعلم كيفية تحسين جداول PowerPoint باستخدام Aspose.Slides لـ Python. أتقن ارتفاع الخط، ومحاذاة النص، وأنواع النصوص العمودية."
 "title": "إتقان تنسيق نصوص جدول PPTX باستخدام Aspose.Slides Python - دليل شامل"

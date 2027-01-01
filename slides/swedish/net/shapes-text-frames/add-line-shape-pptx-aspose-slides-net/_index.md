@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du automatiserar att lägga till linjeformer i PowerPoint-bilder med Aspose.Slides för .NET. Följ den här guiden för steg-för-steg-instruktioner och tips."
 "title": "Så här lägger du till en linjeform i PowerPoint-bilder med hjälp av Aspose.Slides .NET - En steg-för-steg-guide"

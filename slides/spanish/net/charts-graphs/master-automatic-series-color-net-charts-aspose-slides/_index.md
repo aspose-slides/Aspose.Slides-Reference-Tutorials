@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a automatizar el color de relleno de series en gráficos .NET con Aspose.Slides para mejorar las imágenes de las presentaciones y la eficiencia del flujo de trabajo."
 "title": "Domine el color automático de series en gráficos .NET con Aspose.Slides"

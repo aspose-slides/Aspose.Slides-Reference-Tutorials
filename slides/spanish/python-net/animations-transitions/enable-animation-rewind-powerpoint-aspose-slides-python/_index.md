@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a habilitar la función de rebobinado de animaciones en diapositivas de PowerPoint con Aspose.Slides para Python. Mejore sus presentaciones permitiendo que las animaciones se reproduzcan sin interrupciones."
 "title": "Cómo habilitar el rebobinado de animación en PowerPoint con Aspose.Slides para Python"

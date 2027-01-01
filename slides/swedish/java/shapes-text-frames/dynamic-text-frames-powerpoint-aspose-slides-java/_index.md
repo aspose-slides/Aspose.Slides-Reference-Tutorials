@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Lär dig hur du automatiserar skapandet av textramar i PowerPoint med Aspose.Slides för Java. Den här guiden täcker installation, kodningsexempel och praktiska tillämpningar."
 "title": "Hur man skapar dynamiska textramar i PowerPoint med hjälp av Aspose.Slides för Java"

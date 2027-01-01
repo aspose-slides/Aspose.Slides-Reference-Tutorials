@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du säkerställer konsekvent teckensnittsrendering när du konverterar presentationer till HTML med Aspose.Slides för .NET genom att bädda in teckensnitt direkt."
 "title": "Hur man länkar teckensnitt i HTML med Aspose.Slides för .NET – en steg-för-steg-guide"

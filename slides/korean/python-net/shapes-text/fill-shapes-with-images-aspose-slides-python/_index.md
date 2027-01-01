@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 도형에 이미지를 채우는 방법을 알아보세요. 이 단계별 튜토리얼을 통해 슬라이드를 더욱 돋보이게 만들어 보세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 도형에 이미지 채우기 단계별 가이드"

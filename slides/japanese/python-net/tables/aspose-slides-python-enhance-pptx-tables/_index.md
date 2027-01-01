@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Pythonを使ってPowerPointの表を強化する方法を学びましょう。フォントの高さ、テキストの配置、縦書きテキストの種類をマスターしましょう。"
 "title": "Aspose.Slides Python で PPTX 表のテキスト書式設定をマスターする包括的なガイド"

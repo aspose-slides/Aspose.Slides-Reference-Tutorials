@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python を使って、PowerPoint プレゼンテーションのグラフにパーセンテージラベルを簡単に表示する方法を学びましょう。データの視覚化を強化するのに最適です。"
 "title": "Aspose.Slides for Python を使用してチャートにパーセンテージラベルを表示する方法 - 包括的なガイド"

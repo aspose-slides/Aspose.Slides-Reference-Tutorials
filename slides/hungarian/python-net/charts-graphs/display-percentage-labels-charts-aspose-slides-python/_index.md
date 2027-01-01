@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Tanuld meg, hogyan jeleníthetsz meg könnyedén százalékos feliratokat a PowerPoint-bemutatók diagramjain az Aspose.Slides Pythonhoz segítségével. Tökéletes az adatvizualizáció fejlesztéséhez."
 "title": "Százalékos címkék megjelenítése diagramokon az Aspose.Slides for Python használatával – Átfogó útmutató"

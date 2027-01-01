@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a incrustar archivos como archivos ZIP en diapositivas de PowerPoint como objetos OLE usando Python con Aspose.Slides. Mejore la interactividad de sus presentaciones hoy mismo."
 "title": "Cómo incrustar archivos como objetos OLE en PowerPoint usando Python y Aspose.Slides"

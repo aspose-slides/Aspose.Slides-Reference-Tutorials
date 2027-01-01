@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Create Dynamic Text Frames in PowerPoint Using Aspose.Slides for Java"
 description: "Learn how to automate text frame creation in PowerPoint with Aspose.Slides for Java. This guide covers setup, coding examples, and practical applications."
 date: "2025-04-18"

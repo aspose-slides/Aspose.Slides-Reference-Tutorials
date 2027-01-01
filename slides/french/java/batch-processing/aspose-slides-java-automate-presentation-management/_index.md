@@ -273,5 +273,5 @@ Voici quelques scénarios réels où **créer des fichiers PPTX Java** est avant
 ## Tutoriels associés
 
 - [Aspose.Slides for Java : Maîtriser la création de présentations et la gestion des diapositives dans les applications Java](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
-- [Automatiser l’enregistrement de présentations en Java avec Aspose.Slides : guide étape par étape](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Automatiser l’enregistrement de présentations en Java avec Aspose.Slides : guide étape par étape
 - [Automatiser les tâches PowerPoint avec Aspose.Slides pour Java : guide complet du traitement par lots de fichiers PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)

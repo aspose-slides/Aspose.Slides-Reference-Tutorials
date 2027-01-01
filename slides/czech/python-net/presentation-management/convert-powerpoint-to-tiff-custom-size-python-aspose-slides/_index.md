@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak převádět prezentace v PowerPointu do vysoce kvalitních obrázků TIFF pomocí Pythonu a Aspose.Slides. Upravte rozměry, optimalizujte kvalitu a spravujte komentáře."
 "title": "Převod PowerPointu do TIFF s vlastními rozměry v Pythonu pomocí Aspose.Slides"

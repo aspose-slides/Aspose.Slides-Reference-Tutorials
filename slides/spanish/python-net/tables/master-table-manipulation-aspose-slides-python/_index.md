@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aprenda a crear y gestionar tablas dinámicamente en presentaciones de PowerPoint con Aspose.Slides y Python. Ideal para automatizar informes y optimizar la visualización de datos."
 "title": "Dominando la manipulación de tablas en PowerPoint con Aspose.Slides y Python"

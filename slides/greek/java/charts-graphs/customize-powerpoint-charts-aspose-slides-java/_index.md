@@ -245,5 +245,5 @@ A5: Η δοκιμαστική άδεια μπορεί να προσθέσει υ
 ## Σχετικά σεμινάρια
 
 - [Δημιουργία προσαρμοσμένων γραμμών τάσης σε γραφήματα Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Πώς να επεξεργαστείτε δεδομένα γραφήματος PowerPoint χρησιμοποιώντας Aspose.Slides για Java: Ένας ολοκληρωμένος οδηγός](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Πώς να επεξεργαστείτε δεδομένα γραφήματος PowerPoint χρησιμοποιώντας Aspose.Slides για Java: Ένας ολοκληρωμένος οδηγός
 - [Πώς να περιστρέψετε τους τίτλους αξόνων γραφήματος στο PowerPoint χρησιμοποιώντας Aspose.Slides για Java: Οδηγός βήμα-βήμα](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Scopri come impostare gli attributi di lingua per il testo all'interno delle forme utilizzando Aspose.Slides per .NET. Questa guida illustra come aggiungere forme automatiche, impostare gli ID di lingua e salvare le presentazioni."
 "title": "Come impostare la lingua nelle forme di PowerPoint utilizzando Aspose.Slides per .NET"

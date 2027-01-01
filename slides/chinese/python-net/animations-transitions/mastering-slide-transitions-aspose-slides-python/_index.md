@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 在 PowerPoint 演示文稿中应用和自定义幻灯片切换效果。非常适合希望增强演示文稿动态效果的开发人员。"
 "title": "使用 Aspose.Slides for Python 掌握幻灯片切换——完整指南"

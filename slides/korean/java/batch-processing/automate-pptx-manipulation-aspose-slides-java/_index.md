@@ -256,7 +256,7 @@ A: Yes. Register fonts with `FontSettings.getDefaultInstance().setFontsFolder("p
 
 - [Aspose.Slides for Java를 사용한 PowerPoint 작업 자동화: PPTX 파일 배치 처리 완전 가이드](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [Aspose.Slides Java로 슬라이드 텍스트 처리 자동화하여 효율적인 프레젠테이션 관리](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [Aspose.Slides Java와 함께 PowerPoint 조작 마스터하기: 프레젠테이션 작업 종합 가이드](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- Aspose.Slides Java와 함께 PowerPoint 조작 마스터하기: 프레젠테이션 작업 종합 가이드
 
 ```java
 import com.aspose.slides.IAutoShape;

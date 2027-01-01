@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak přidávat obrazové rámečky s relativním měřítkem pomocí Aspose.Slides pro .NET. Tato příručka se zabývá nastavením, zpracováním obrázků a technikami škálování."
 "title": "Jak přidat obrazové rámečky s relativním měřítkem v Aspose.Slides .NET – podrobný návod"

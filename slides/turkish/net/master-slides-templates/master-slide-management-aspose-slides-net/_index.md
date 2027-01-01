@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki slaytları programlı olarak nasıl yöneteceğinizi öğrenin. Bu kapsamlı kılavuzla slayt oluşturmayı otomatikleştirin ve slaytlara dizine göre erişin."
 "title": "Aspose.Slides for .NET Kullanarak PowerPoint Sunumlarında Ana Slayt Yönetimi"

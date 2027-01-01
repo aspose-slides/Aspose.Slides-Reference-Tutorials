@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a modificar los ejes de categorías de gráficos en PowerPoint con Aspose.Slides para .NET, mejorando la legibilidad de los datos y el atractivo visual de su presentación."
 "title": "Cómo modificar el eje de categorías de un gráfico en PowerPoint con Aspose.Slides .NET"

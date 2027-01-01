@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 幻灯片中启用动画回放功能。通过无缝回放动画来增强您的演示文稿。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中启用动画回放"

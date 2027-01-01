@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Tìm hiểu cách truy cập siêu dữ liệu trình bày mà không cần mật khẩu bằng Aspose.Slides for Java. Hợp lý hóa quy trình làm việc của bạn và mở khóa thông tin chi tiết quan trọng một cách hiệu quả."
 "title": "Truy cập siêu dữ liệu trình bày mà không cần mật khẩu bằng Aspose.Slides cho Java"

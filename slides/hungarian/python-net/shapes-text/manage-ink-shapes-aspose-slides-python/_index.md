@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Ismerje meg, hogyan automatizálhatja a szabadkézi alakzatok testreszabását PowerPoint-bemutatókban az Aspose.Slides Pythonhoz segítségével. Fokozza diák vizuális vonzerejét és lebilincselőségét."
 "title": "Tinta alakú alakzatok kezelése PowerPointban az Aspose.Slides for Python használatával – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng cách đặt phông chữ đậm trong văn bản biểu đồ bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước này để cải thiện tác động trực quan và độ rõ nét."
 "title": "Làm chủ phông chữ đậm trong biểu đồ PowerPoint với Aspose.Slides Java: Hướng dẫn toàn diện"

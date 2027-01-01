@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du automatiserar anpassningen av bläckformer i PowerPoint-presentationer med Aspose.Slides för Python. Förbättra dina bilders visuella attraktionskraft och engagemang."
 "title": "Hantera bläckformer i PowerPoint med hjälp av Aspose.Slides för Python – en omfattande guide"

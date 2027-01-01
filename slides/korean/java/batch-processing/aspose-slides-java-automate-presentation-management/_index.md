@@ -271,5 +271,5 @@ tpptxPresentation.save(
 ## 관련 튜토리얼
 
 - [Aspose.Slides for Java: Java 애플리케이션에서 프레젠테이션 생성 및 슬라이드 관리 마스터](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
-- [Aspose.Slides를 사용한 Java에서 프레젠테이션 저장 자동화: 단계별 가이드](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Aspose.Slides를 사용한 Java에서 프레젠테이션 저장 자동화: 단계별 가이드
 - [Aspose.Slides for Java로 PowerPoint 작업 자동화: PPTX 파일 배치 처리 완전 가이드](/slides/java/batch-processing/aspose-slides-java-automation-guide/)

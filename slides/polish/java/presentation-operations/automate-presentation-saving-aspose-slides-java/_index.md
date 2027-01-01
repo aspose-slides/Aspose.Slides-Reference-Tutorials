@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Usprawnij swój przepływ pracy nad prezentacją, korzystając z Aspose.Slides dla Java. Naucz się automatyzować tworzenie katalogów i wydajnie zapisywać prezentacje."
 "title": "Automatyzacja zapisywania prezentacji w Javie za pomocą Aspose.Slides: Przewodnik krok po kroku"

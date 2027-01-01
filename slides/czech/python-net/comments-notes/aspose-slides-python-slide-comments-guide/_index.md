@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak přidávat a zobrazovat komentáře ke snímkům v prezentacích v PowerPointu pomocí Aspose.Slides pro Python. Vylepšete spolupráci a zefektivnite zpětnou vazbu přímo ve vašich snímcích."
 "title": "Jak přidávat a zobrazovat komentáře k PowerPointovým snímkům pomocí Aspose.Slides pro Python – Podrobný návod"

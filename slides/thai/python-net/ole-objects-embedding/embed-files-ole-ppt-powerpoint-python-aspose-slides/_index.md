@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "เรียนรู้วิธีฝังไฟล์ เช่น ไฟล์เก็บถาวร ZIP ลงในสไลด์ PowerPoint ในรูปแบบอ็อบเจ็กต์ OLE โดยใช้ Python กับ Aspose.Slides เพิ่มประสิทธิภาพการโต้ตอบในการนำเสนอของคุณวันนี้"
 "title": "วิธีฝังไฟล์เป็นวัตถุ OLE ใน PowerPoint โดยใช้ Python และ Aspose.Slides"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du tar bort segment från geometriska former med Aspose.Slides för Python och förbättrar dina presentationsdesigner med anpassade visuella element."
 "title": "Hur man tar bort ett segment från former med hjälp av Aspose.Slides i Python"

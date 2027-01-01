@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a formatar e identificar exclusivamente formas SVG nos slides da sua apresentação usando o Aspose.Slides para .NET. Este guia aborda a configuração, a implementação de um controlador de formatação de formas SVG personalizado e aplicações práticas."
 "title": "Como implementar formatação SVG personalizada no Aspose.Slides para .NET"

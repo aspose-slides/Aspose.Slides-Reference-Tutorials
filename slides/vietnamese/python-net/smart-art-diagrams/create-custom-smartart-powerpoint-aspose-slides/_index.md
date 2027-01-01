@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo và tùy chỉnh đồ họa SmartArt trong PowerPoint bằng Aspose.Slides cho Python, nâng cao bài thuyết trình của bạn bằng biểu đồ tổ chức động."
 "title": "Cách tạo và tùy chỉnh SmartArt trong PowerPoint bằng Aspose.Slides cho Python"

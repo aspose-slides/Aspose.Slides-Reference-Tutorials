@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động tạo và tùy chỉnh bảng PowerPoint bằng Aspose.Slides cho .NET, tiết kiệm thời gian và đảm bảo định dạng nhất quán."
 "title": "Tạo và tùy chỉnh bảng PowerPoint bằng Aspose.Slides cho .NET"

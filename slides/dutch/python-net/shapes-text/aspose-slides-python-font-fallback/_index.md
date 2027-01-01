@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Leer hoe u met Aspose.Slides voor Python regels voor lettertype-fallback kunt maken en beheren. Zo zorgt u ervoor dat uw presentaties consistent zijn op verschillende systemen."
 "title": "Het beheersen van lettertype-fallback in Aspose.Slides voor Python: een uitgebreide handleiding"

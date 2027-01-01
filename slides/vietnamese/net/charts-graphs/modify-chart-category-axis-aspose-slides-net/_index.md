@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tìm hiểu cách sửa đổi trục danh mục biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET, giúp tăng khả năng đọc dữ liệu và tính hấp dẫn trực quan cho bản trình bày của bạn."
 "title": "Cách sửa đổi trục danh mục biểu đồ trong PowerPoint bằng Aspose.Slides .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Embed Charts in .NET Presentations Using Aspose.Slides for Effective Data Visualization"
 description: "Learn how to seamlessly create and embed charts in your .NET presentations using Aspose.Slides. This tutorial provides step-by-step guidance on setting up, coding, and customizing data visualizations."
 date: "2025-04-15"

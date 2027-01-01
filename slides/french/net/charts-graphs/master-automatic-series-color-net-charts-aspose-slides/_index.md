@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Découvrez comment automatiser le remplissage des couleurs des séries dans les graphiques .NET avec Aspose.Slides pour des visuels de présentation améliorés et une efficacité du flux de travail."
 "title": "Maîtriser la couleur automatique des séries dans les graphiques .NET avec Aspose.Slides"

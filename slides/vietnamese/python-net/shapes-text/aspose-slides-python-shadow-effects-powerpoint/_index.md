@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tìm hiểu cách nâng cao bài thuyết trình PowerPoint của bạn bằng cách thêm hiệu ứng đổ bóng vào hình dạng với Aspose.Slides for Python. Làm theo hướng dẫn từng bước này để nâng cao slide của bạn."
 "title": "Thêm hiệu ứng đổ bóng vào hình dạng trong PowerPoint bằng Aspose.Slides Python"

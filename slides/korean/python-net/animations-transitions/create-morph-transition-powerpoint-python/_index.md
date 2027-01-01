@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "강력한 Aspose.Slides 라이브러리를 사용하여 Python으로 PowerPoint 프레젠테이션에 역동적인 모핑 전환 효과를 만드는 방법을 알아보세요. 이 단계별 가이드를 통해 슬라이드를 손쉽게 개선할 수 있습니다."
 "title": "Python과 Aspose.Slides를 사용하여 PowerPoint에서 모프 전환 만들기"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a crear e incrustar gráficos sin problemas en sus presentaciones .NET con Aspose.Slides. Este tutorial proporciona instrucciones paso a paso para configurar, codificar y personalizar visualizaciones de datos."
 "title": "Cómo integrar gráficos en presentaciones .NET con Aspose.Slides para una visualización de datos eficaz"

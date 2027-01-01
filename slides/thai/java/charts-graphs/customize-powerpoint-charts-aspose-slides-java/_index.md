@@ -240,5 +240,5 @@ A5: รุ่นทดลองอาจเพิ่มลายน้ำแล�
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างแผนภูมิที่กำหนดเองและเส้นแนวโน้ม Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [วิธีแก้ไขข้อมูลแผนภูมิ PowerPoint ด้วย Aspose.Slides for Java: คู่มือฉบับสมบูรณ์](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- วิธีแก้ไขข้อมูลแผนภูมิ PowerPoint ด้วย Aspose.Slides for Java: คู่มือฉบับสมบูรณ์
 - [วิธีหมุนชื่อแกนแผนภูมิใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอนโดยละเอียด](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

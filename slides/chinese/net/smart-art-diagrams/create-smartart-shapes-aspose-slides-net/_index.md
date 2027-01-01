@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建动态 SmartArt 图形。这份全面的指南将助您提升演示文稿的品质。"
 "title": "使用 Aspose.Slides for .NET 在 PowerPoint 中创建 SmartArt 形状 — 分步指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Add Shadow Effects to Shapes in PowerPoint using Aspose.Slides Python"
 description: "Learn how to enhance your PowerPoint presentations by adding shadow effects to shapes with Aspose.Slides for Python. Follow this step-by-step guide to elevate your slides."
 date: "2025-04-24"

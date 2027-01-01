@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a modificar os eixos das categorias de gráficos no PowerPoint com o Aspose.Slides para .NET, melhorando a legibilidade dos dados e o apelo visual da sua apresentação."
 "title": "Como modificar o eixo da categoria do gráfico no PowerPoint usando Aspose.Slides .NET"

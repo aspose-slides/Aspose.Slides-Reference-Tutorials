@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak skutecznie uzyskiwać dostęp i modyfikować slajdy w prezentacjach PowerPoint za pomocą identyfikatorów slajdów z Aspose.Slides dla Pythona. Zacznij od tego kompleksowego przewodnika."
 "title": "Dostęp i modyfikacja slajdów programu PowerPoint według identyfikatora za pomocą Aspose.Slides w Pythonie"

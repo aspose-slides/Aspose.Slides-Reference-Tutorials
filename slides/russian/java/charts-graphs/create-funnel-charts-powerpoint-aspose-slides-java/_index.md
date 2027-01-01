@@ -366,5 +366,5 @@ A: Временная лицензия достаточна для оценки;
 ## Связанные руководства
 
 - [Как добавить диаграмму в PowerPoint с помощью Aspose.Slides for Java: пошаговое руководство](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Как редактировать данные диаграммы PowerPoint с помощью Aspose.Slides for Java: полное руководство](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Как редактировать данные диаграммы PowerPoint с помощью Aspose.Slides for Java: полное руководство
 - [Добавление анимации к диаграмме PowerPoint с помощью Aspose.Slides for Java — пошаговое руководство](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

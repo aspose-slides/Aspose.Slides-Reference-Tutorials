@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara membuat dan menganimasikan bentuk secara terprogram di PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup pembuatan BentukOtomatis, penerapan transisi Morf, dan penyimpanan presentasi."
 "title": "Membuat & Menganimasikan Bentuk PowerPoint dengan Aspose.Slides untuk .NET: Panduan Lengkap"

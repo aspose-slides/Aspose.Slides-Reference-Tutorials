@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動刪除簡報中所有投影片的註解。透過我們的逐步指南簡化您的工作流程並節省時間。"
 "title": "使用 Aspose.Slides for Java 有效刪除投影片中的註釋"

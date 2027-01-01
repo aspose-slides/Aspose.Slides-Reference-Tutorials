@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python den Drehwinkel von Diagrammtiteln in Präsentationen anpassen und so die Lesbarkeit und Ästhetik verbessern."
 "title": "So legen Sie die Titelrotation der vertikalen Achse eines Diagramms in Aspose.Slides für Python fest"

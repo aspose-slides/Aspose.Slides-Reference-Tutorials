@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中自動建立和格式化矩形形狀。輕鬆提升您的演講技巧。"
 "title": "使用 Aspose.Slides for Python 在 PowerPoint 中自動產生矩形形狀"

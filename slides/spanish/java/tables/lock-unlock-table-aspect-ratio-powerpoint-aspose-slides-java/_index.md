@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aprenda a bloquear o desbloquear las relaciones de aspecto de las tablas en presentaciones de PowerPoint con Aspose.Slides para Java. Esta guía abarca la configuración, la implementación de código y aplicaciones prácticas."
 "title": "Cómo bloquear y desbloquear relaciones de aspecto de tablas en PowerPoint con Aspose.Slides para Java"

@@ -241,5 +241,5 @@ A5：試用版可能會加入浮水印並限制部分高級功能；臨時或完
 ## 相關教學
 
 - [建立自訂圖表趨勢線 Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [使用 Aspose.Slides for Java 編輯 PowerPoint 圖表資料：完整指南](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- 使用 Aspose.Slides for Java 編輯 PowerPoint 圖表資料：完整指南
 - [使用 Aspose.Slides for Java 旋轉圖表軸標題：逐步指南](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

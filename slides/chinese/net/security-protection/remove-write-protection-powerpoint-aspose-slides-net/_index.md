@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 轻松移除 PowerPoint 演示文稿的写保护。遵循我们的分步指南，提升您的编辑能力。"
 "title": "使用 Aspose.Slides for .NET 解锁您的 PowerPoint 演示文稿并移除写保护"

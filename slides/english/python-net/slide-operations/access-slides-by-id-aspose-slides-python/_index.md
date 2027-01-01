@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Access and Modify PowerPoint Slides by ID Using Aspose.Slides in Python"
 description: "Learn how to efficiently access and modify slides in PowerPoint presentations using slide IDs with Aspose.Slides for Python. Get started with this comprehensive guide."
 date: "2025-04-23"

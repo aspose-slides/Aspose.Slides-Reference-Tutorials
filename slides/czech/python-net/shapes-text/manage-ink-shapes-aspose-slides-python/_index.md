@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak automatizovat úpravy tvarů rukopisu v prezentacích PowerPointu pomocí Aspose.Slides pro Python. Vylepšete vizuální atraktivitu a poutavost svých snímků."
 "title": "Správa tvarů rukopisu v PowerPointu pomocí Aspose.Slides pro Python – Komplexní průvodce"

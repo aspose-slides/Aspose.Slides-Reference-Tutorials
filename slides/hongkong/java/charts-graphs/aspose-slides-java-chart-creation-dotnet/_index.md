@@ -358,6 +358,6 @@ A: 不需要，Aspose.Slides for Java 的 .NET 包裝器會自動處理型別轉
 
 ## 相關教學
 
-- [如何在 .NET 簡報中嵌入圖表以提升資料視覺化](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [如何使用 Aspose.Slides for .NET 取得圖表資料來源類型](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- 如何在 .NET 簡報中嵌入圖表以提升資料視覺化
+- 如何使用 Aspose.Slides for .NET 取得圖表資料來源類型
 - [使用 Aspose.Slides .NET 精通圖表系列的建立與操作](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

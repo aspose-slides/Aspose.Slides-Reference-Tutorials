@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使って、PowerPoint プレゼンテーションのインク図形のカスタマイズを自動化する方法を学びましょう。スライドの視覚的な魅力とエンゲージメントを高めましょう。"
 "title": "Aspose.Slides for Python を使用して PowerPoint のインク図形を管理する包括的なガイド"

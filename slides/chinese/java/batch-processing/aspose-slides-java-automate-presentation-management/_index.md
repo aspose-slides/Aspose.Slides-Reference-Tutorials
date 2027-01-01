@@ -269,5 +269,5 @@ tpptxPresentation.save(
 ## 相关教程
 
 - [Aspose.Slides for Java：精通 Java 应用中的演示文稿创建与幻灯片管理](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
-- [使用 Aspose.Slides 自动化 Java 中的演示文稿保存：一步步指南](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- 使用 Aspose.Slides 自动化 Java 中的演示文稿保存：一步步指南
 - [使用 Aspose.Slides for Java 自动化 PowerPoint 任务：批量处理 PPTX 文件的完整指南](/slides/java/batch-processing/aspose-slides-java-automation-guide/)

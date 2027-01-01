@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python'ı kullanarak PowerPoint'te SmartArt grafiklerinin nasıl oluşturulacağını ve özelleştirileceğini öğrenin; dinamik organizasyon şemalarıyla sunumlarınızı zenginleştirin."
 "title": "Aspose.Slides for Python Kullanarak PowerPoint'te SmartArt Nasıl Oluşturulur ve Özelleştirilir"

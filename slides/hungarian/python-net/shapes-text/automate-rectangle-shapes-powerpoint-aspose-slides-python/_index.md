@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan automatizálhatod a téglalap alakú alakzatok létrehozását és formázását PowerPointban az Aspose.Slides Pythonhoz segítségével. Fejleszd prezentációs készségeidet könnyedén."
 "title": "Téglalap alakú alakzatok automatizálása PowerPointban az Aspose.Slides for Python használatával"

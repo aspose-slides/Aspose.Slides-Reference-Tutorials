@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Leer hoe u de beeldverhouding van tabellen in PowerPoint-presentaties kunt vergrendelen of ontgrendelen met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
 "title": "Tabelverhoudingen in PowerPoint vergrendelen en ontgrendelen met Aspose.Slides voor Java"

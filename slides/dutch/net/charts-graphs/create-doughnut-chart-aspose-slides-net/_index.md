@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u dynamische ringdiagrammen maakt met Aspose.Slides voor .NET. Volg deze handleiding voor stapsgewijze instructies, inclusief installatie en geavanceerde functies."
 "title": "Stapsgewijze handleiding: maak een donutdiagram met Aspose.Slides .NET | Grafieken en diagrammen"

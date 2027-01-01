@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan adhatsz hozzá és jeleníthetsz meg diákhoz fűzött megjegyzéseket PowerPoint-bemutatókban az Aspose.Slides Pythonhoz használatával. Javítsd az együttműködést és egyszerűsítsd a visszajelzést közvetlenül a diákon belül."
 "title": "Hogyan adhatunk hozzá és jeleníthetünk meg megjegyzéseket PowerPoint diákon az Aspose.Slides for Python használatával? Lépésről lépésre útmutató"

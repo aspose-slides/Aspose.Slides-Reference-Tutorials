@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách điều chỉnh độ trong suốt của bóng đổ văn bản trong PowerPoint bằng Aspose.Slides cho .NET. Tăng cường tác động trực quan của slide với các ví dụ mã C# từng bước và các ứng dụng thực tế."
 "title": "Cách điều chỉnh độ trong suốt của bóng đổ văn bản trong PowerPoint bằng Aspose.Slides cho .NET"

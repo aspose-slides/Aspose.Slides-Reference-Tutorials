@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Enable Animation Rewind in PowerPoint with Aspose.Slides for Python"
 description: "Learn how to enable the animation rewind feature in PowerPoint slides using Aspose.Slides for Python. Enhance your presentations by allowing animations to replay seamlessly."
 date: "2025-04-23"

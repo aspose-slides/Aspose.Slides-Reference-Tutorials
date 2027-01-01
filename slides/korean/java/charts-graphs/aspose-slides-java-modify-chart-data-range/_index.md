@@ -237,6 +237,6 @@ A: 개발 및 테스트 단계에서는 무료 체험 라이선스로 충분합�
 
 ## 관련 튜토리얼
 
-- [How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑By‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animate Charts PowerPoint Using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

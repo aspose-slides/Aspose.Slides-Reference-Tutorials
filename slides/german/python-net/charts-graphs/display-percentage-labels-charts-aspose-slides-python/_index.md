@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python mühelos Prozentbeschriftungen in Diagrammen in PowerPoint-Präsentationen anzeigen. Perfekt zur Verbesserung der Datenvisualisierung."
 "title": "So zeigen Sie Prozentbeschriftungen in Diagrammen mit Aspose.Slides für Python an – Ein umfassender Leitfaden"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mithilfe von Folien-IDs mit Aspose.Slides für Python effizient auf Folien in PowerPoint-Präsentationen zugreifen und diese ändern können. Dieser umfassende Leitfaden hilft Ihnen, loszulegen."
 "title": "Zugriff auf und Änderung von PowerPoint-Folien nach ID mit Aspose.Slides in Python"

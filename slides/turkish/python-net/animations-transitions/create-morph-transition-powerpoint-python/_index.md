@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Güçlü Aspose.Slides kütüphanesini kullanarak Python ile PowerPoint sunumlarında dinamik biçim geçişleri oluşturmayı öğrenin. Bu adım adım kılavuz slaytlarınızı zahmetsizce geliştirmenize yardımcı olacaktır."
 "title": "Python ve Aspose.Slides kullanarak PowerPoint'te Morph Geçişi Oluşturun"

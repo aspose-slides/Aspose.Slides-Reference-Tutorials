@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Ismerd meg, hogyan automatizálhatod a szövegkeretek létrehozását PowerPointban az Aspose.Slides for Java segítségével. Ez az útmutató bemutatja a beállítást, a kódolási példákat és a gyakorlati alkalmazásokat."
 "title": "Dinamikus szövegkeretek létrehozása PowerPointban az Aspose.Slides for Java használatával"

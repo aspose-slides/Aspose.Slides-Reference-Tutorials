@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du sömlöst skapar och bäddar in diagram i dina .NET-presentationer med Aspose.Slides. Den här handledningen ger steg-för-steg-vägledning om hur du konfigurerar, kodar och anpassar datavisualiseringar."
 "title": "Hur man bäddar in diagram i .NET-presentationer med hjälp av Aspose.Slides för effektiv datavisualisering"

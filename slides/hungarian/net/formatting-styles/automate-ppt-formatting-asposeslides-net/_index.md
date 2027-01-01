@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerje meg, hogyan automatizálhatja a PowerPoint formázását az Aspose.Slides for .NET segítségével. Ez az útmutató a könyvtárak létrehozását, a szövegformázást és a gyakorlati alkalmazásokat ismerteti."
 "title": "PowerPoint formázás automatizálása az Aspose.Slides .NET használatával – lépésről lépésre útmutató"

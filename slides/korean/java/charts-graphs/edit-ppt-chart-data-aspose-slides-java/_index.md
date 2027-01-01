@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 차트 데이터를 효율적으로 편집하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제, 그리고 모범 사례를 다룹니다."
 "title": "Aspose.Slides for Java를 사용하여 PowerPoint 차트 데이터를 편집하는 방법: 종합 가이드"

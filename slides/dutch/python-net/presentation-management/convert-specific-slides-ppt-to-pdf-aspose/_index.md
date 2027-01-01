@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je specifieke PowerPoint-dia's naar een PDF converteert met Aspose.Slides voor Python. Volg onze stapsgewijze handleiding om je presentatiebeheer te stroomlijnen."
 "title": "Converteer specifieke PowerPoint-dia's naar PDF met Aspose.Slides voor Python: een stapsgewijze handleiding"

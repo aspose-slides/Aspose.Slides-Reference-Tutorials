@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Python ile Aspose.Slides'ı kullanarak ZIP arşivleri gibi dosyaların OLE nesneleri olarak PowerPoint slaytlarına nasıl yerleştirileceğini öğrenin. Sunum etkileşiminizi bugün artırın."
 "title": "Python ve Aspose.Slides Kullanarak PowerPoint'te Dosyaları OLE Nesneleri Olarak Nasıl Gömebilirsiniz"

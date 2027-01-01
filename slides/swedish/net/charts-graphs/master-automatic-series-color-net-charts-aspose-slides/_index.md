@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du automatiserar seriefyllningsfärg i .NET-diagram med Aspose.Slides för förbättrade presentationsgrafik och effektivare arbetsflöden."
 "title": "Bemästra automatisk seriefärgning i .NET-diagram med hjälp av Aspose.Slides"

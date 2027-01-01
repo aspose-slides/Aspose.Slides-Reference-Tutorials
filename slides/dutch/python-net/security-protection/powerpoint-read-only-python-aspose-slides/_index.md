@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe u PowerPoint-presentaties als alleen-lezen kunt instellen en dia's programmatisch kunt tellen met Aspose.Slides voor Python. Perfect voor het veilig delen van documenten en geautomatiseerde rapportage."
 "title": "PowerPoint-dia's alleen-lezen maken en dia's tellen met Python met Aspose.Slides"

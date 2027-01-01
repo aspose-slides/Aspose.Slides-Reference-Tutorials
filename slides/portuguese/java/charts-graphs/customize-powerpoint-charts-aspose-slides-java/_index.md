@@ -245,5 +245,5 @@ A versão de teste pode adicionar marcas d'água e limitar certos recursos premi
 ## Tutoriais Relacionados
 
 - [Criar Linhas de Tendência Personalizadas em Gráficos Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Como Editar Dados de Gráficos PowerPoint Usando Aspose.Slides para Java: Um Guia Abrangente](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Como Editar Dados de Gráficos PowerPoint Usando Aspose.Slides para Java: Um Guia Abrangente
 - [Como Rotacionar Títulos de Eixos de Gráficos no PowerPoint Usando Aspose.Slides para Java: Um Guia Passo a Passo](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

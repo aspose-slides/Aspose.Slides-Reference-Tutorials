@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách xóa các phân đoạn khỏi hình dạng hình học bằng Aspose.Slides cho Python, nâng cao thiết kế bài thuyết trình của bạn bằng hình ảnh tùy chỉnh."
 "title": "Cách xóa một phân đoạn khỏi hình dạng bằng Aspose.Slides trong Python"

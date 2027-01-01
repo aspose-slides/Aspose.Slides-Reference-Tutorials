@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan formázhatod és azonosíthatod egyedileg az SVG alakzatokat a prezentációs diáidban az Aspose.Slides for .NET segítségével. Ez az útmutató az egyéni SVG alakzatformázási vezérlő beállítását, megvalósítását és gyakorlati alkalmazásait ismerteti."
 "title": "Hogyan valósítsunk meg egyéni SVG alakzatformázást az Aspose.Slides for .NET programban?"

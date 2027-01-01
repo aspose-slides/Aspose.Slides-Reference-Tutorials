@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak dostosować kolory hiperłączy w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Ulepszaj swoje slajdy za pomocą spersonalizowanych stylów łączy."
 "title": "Jak ustawić kolory hiperłączy w programie PowerPoint za pomocą Aspose.Slides dla języka Python"

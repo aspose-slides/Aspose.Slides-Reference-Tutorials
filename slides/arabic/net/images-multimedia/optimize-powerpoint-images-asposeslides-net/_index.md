@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "تعرّف على كيفية تقليل حجم صور PowerPoint باستخدام Aspose.Slides لـ .NET. حسّن عروضك التقديمية لمشاركة أسرع وأداء أفضل من خلال دليلنا المفصل."
 "title": "تحسين صور PowerPoint بكفاءة باستخدام Aspose.Slides .NET"

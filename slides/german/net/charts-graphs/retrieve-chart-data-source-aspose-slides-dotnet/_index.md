@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Diagrammdatenquellentypen in PowerPoint-Präsentationen effizient abrufen. Automatisieren und integrieren Sie Präsentationen mühelos."
 "title": "So rufen Sie den Diagrammdatenquellentyp mit Aspose.Slides für .NET ab – Diagramme und Grafiken"

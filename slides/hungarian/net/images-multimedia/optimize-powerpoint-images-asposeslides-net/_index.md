@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan csökkentheted a PowerPoint képek méretét az Aspose.Slides for .NET segítségével. Optimalizáld prezentációidat a gyorsabb megosztás és a jobb teljesítmény érdekében lépésről lépésre szóló útmutatónkkal."
 "title": "PowerPoint képek hatékony optimalizálása az Aspose.Slides .NET használatával"

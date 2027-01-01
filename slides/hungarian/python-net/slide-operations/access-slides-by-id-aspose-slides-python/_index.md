@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan érheted el és módosíthatod hatékonyan a PowerPoint-bemutatók diáit diaazonosítók használatával az Aspose.Slides for Python segítségével. Kezdd el ezzel az átfogó útmutatóval."
 "title": "PowerPoint diák elérése és módosítása azonosító alapján az Aspose.Slides használatával Pythonban"

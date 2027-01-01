@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用してジオメトリ シェイプからセグメントを削除し、カスタマイズされたビジュアルでプレゼンテーション デザインを強化する方法を学習します。"
 "title": "Python で Aspose.Slides を使用して図形からセグメントを削除する方法"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak zajistit konzistentní vykreslování písem při převodu prezentací do HTML pomocí Aspose.Slides pro .NET přímým vložením písem."
 "title": "Jak propojit fonty v HTML pomocí Aspose.Slides pro .NET – podrobný návod"

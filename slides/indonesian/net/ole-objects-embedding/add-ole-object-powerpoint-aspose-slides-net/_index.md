@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara menyematkan objek OLE di slide PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup integrasi, penyimpanan format, dan aplikasi praktis."
 "title": "Cara Menanamkan Objek OLE di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Pengembang"

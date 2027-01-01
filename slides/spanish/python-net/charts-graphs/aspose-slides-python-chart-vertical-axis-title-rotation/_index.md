@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a ajustar el ángulo de rotación de los títulos de los gráficos en presentaciones usando Aspose.Slides para Python, mejorando la legibilidad y la estética."
 "title": "Cómo configurar la rotación del título del eje vertical de un gráfico en Aspose.Slides para Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションのグラフデータを効率的に編集する方法を学びます。このガイドでは、セットアップ、コード例、ベストプラクティスについて説明します。"
 "title": "Aspose.Slides for Java を使用して PowerPoint のグラフデータを編集する方法 - 包括的なガイド"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Dowiedz się, jak ustawić pozycję zakotwiczenia ramek tekstowych w slajdach programu PowerPoint za pomocą Aspose.Slides z Pythonem. Opanuj wyrównywanie tekstu i projektowanie prezentacji, aby uzyskać profesjonalne rezultaty."
 "title": "Jak ustawić pozycję zakotwiczenia ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides dla języka Python"

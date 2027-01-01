@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Découvrez comment garantir un rendu cohérent des polices lors de la conversion de présentations en HTML à l’aide d’Aspose.Slides pour .NET en incorporant directement les polices."
 "title": "Comment lier des polices en HTML à l'aide d'Aspose.Slides pour .NET ? Guide étape par étape"

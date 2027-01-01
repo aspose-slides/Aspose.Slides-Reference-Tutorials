@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Pelajari cara mengakses metadata presentasi tanpa kata sandi menggunakan Aspose.Slides untuk Java. Sederhanakan alur kerja Anda dan dapatkan wawasan penting secara efisien."
 "title": "Mengakses Metadata Presentasi Tanpa Kata Sandi Menggunakan Aspose.Slides untuk Java"

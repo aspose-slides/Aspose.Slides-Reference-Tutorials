@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak přizpůsobit barvy hypertextových odkazů v prezentacích PowerPointu pomocí Aspose.Slides pro Python. Efektivně vylepšete své snímky pomocí personalizovaných stylů odkazů."
 "title": "Jak nastavit barvy hypertextových odkazů v PowerPointu pomocí Aspose.Slides pro Python"

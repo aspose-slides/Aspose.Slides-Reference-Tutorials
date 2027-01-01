@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Découvrez comment convertir en toute sécurité des présentations PowerPoint en fichiers PDF protégés par mot de passe à l'aide d'Aspose.Slides pour Python."
 "title": "Convertir un fichier PPTX en PDF protégé par mot de passe avec Aspose.Slides en Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Naučte se, jak převést prezentace v PowerPointu do vysoce kvalitních obrázků TIFF s poznámkami pomocí Aspose.Slides pro Javu. Ideální pro archivaci a sdílení obsahu prezentací."
 "title": "Převod PPT do TIFF včetně poznámek pomocí Aspose.Slides pro Javu"

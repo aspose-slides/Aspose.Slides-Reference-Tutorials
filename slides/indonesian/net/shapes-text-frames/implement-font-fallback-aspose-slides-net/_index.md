@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara menerapkan aturan fallback font di Aspose.Slides untuk .NET untuk memastikan presentasi Anda menampilkan teks dengan benar di berbagai bahasa dan skrip."
 "title": "Cara Menetapkan Aturan Penggantian Font di Aspose.Slides untuk .NET: Panduan Lengkap"

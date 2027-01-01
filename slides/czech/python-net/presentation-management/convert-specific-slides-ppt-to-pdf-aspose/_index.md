@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak převést konkrétní snímky PowerPointu do PDF pomocí Aspose.Slides pro Python. Postupujte podle našeho podrobného návodu a zefektivníte správu prezentací."
 "title": "Převod konkrétních slajdů PowerPointu do PDF pomocí Aspose.Slides pro Python – podrobný návod"

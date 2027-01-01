@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarında SmartArt grafiklerinin oluşturulmasını otomatikleştirmeyi, küçük resimleri etkili bir şekilde çıkarmayı ve kaydetmeyi öğrenin."
 "title": "Python için Aspose.Slides Kullanarak SmartArt Küçük Resimleri Nasıl Oluşturulur ve Alınır"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak grafik metninde kalın yazı tipleri ayarlayarak PowerPoint sunumlarınızı nasıl geliştireceğinizi öğrenin. Görsel etkiyi ve netliği iyileştirmek için bu adım adım kılavuzu izleyin."
 "title": "Aspose.Slides Java ile PowerPoint Grafiklerinde Kalın Yazı Tiplerini Ustalaştırma Kapsamlı Bir Kılavuz"

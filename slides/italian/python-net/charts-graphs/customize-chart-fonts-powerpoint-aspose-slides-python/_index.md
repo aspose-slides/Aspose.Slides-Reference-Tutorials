@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Scopri come personalizzare i font dei grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides con Python. Segui questa guida per passaggi dettagliati e applicazioni pratiche."
 "title": "Come personalizzare i caratteri dei grafici in PowerPoint utilizzando Aspose.Slides per Python"

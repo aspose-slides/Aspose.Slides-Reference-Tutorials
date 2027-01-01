@@ -263,6 +263,6 @@ Com esses recursos você está pronto para começar a limpar pontos de dados de 
 
 ## Tutoriais Relacionados
 
-- [Como editar dados de gráfico do PowerPoint usando Aspose.Slides para Java: Um Guia Abrangente](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Como editar dados de gráfico do PowerPoint usando Aspose.Slides para Java: Um Guia Abrangente
 - [Como adicionar gráfico ao PowerPoint usando Aspose.Slides para Java: Um Guia Passo a Passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Limpar dados de pontos de série de gráfico específicos em Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

@@ -308,5 +308,5 @@ A: Die API streamt Daten und gibt Ressourcen frei, wenn `pres.dispose()` aufgeru
 ## Verwandte Tutorials
 
 - [Aspose.Slides für Java: Master PPTX‑Tabellen‑ & Textmanipulation in PowerPoint‑Präsentationen](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Wie man dynamische Textfelder in PowerPoint mit Aspose.Slides für Java erstellt](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Wie man dynamische Textfelder in PowerPoint mit Aspose.Slides für Java erstellt
 - [Spalten im Textfeld mit Aspose.Slides für Java hinzufügen](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

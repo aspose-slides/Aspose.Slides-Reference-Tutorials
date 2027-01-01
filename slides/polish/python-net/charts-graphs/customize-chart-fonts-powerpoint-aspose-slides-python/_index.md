@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Dowiedz się, jak dostosować czcionki wykresów w prezentacjach PowerPoint za pomocą Aspose.Slides z Pythonem. Postępuj zgodnie z tym przewodnikiem, aby uzyskać szczegółowe instrukcje i praktyczne zastosowania."
 "title": "Jak dostosować czcionki wykresów w programie PowerPoint za pomocą Aspose.Slides dla języka Python"

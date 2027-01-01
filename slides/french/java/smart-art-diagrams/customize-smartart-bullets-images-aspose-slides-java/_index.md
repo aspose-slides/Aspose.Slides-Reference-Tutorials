@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Apprenez à améliorer vos présentations en personnalisant les puces SmartArt avec des images grâce à Aspose.Slides pour Java. Suivez ce guide étape par étape pour un rendu professionnel."
 "title": "Comment personnaliser les puces SmartArt avec des images avec Aspose.Slides pour Java | Guide étape par étape"

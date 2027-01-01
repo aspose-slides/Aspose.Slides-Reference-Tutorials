@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarını duyarlı HTML'ye nasıl dönüştüreceğinizi öğrenin. Cihazlar arasında erişilebilirliği ve etkileşimi artırmak için bu adım adım kılavuzu izleyin."
 "title": "Aspose.Slides .NET:i Kullanarak PowerPoint'i Duyarlı HTML'ye Dönüştürme Adım Adım Kılavuz"

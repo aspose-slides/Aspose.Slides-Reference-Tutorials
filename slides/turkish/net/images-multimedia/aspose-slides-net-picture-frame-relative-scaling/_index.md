@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak göreceli ölçeklemeyle resim çerçeveleri eklemeyi öğrenin. Bu kılavuz kurulum, görüntü işleme ve ölçekleme tekniklerini kapsar."
 "title": "Aspose.Slides .NET:te Göreceli Ölçekleme ile Resim Çerçeveleri Nasıl Eklenir Adım Adım Kılavuz"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie die Transparenz von Textschatten in PowerPoint mit Aspose.Slides für .NET anpassen. Verbessern Sie die visuelle Wirkung Ihrer Folien mit schrittweisen C#-Codebeispielen und praktischen Anwendungen."
 "title": "So passen Sie die Textschattentransparenz in PowerPoint mit Aspose.Slides für .NET an"

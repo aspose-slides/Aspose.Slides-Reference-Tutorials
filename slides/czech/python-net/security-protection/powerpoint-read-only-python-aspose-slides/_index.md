@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak nastavit prezentace v PowerPointu jako pouze pro čtení a programově počítat snímky pomocí Aspose.Slides pro Python. Ideální pro bezpečné sdílení dokumentů a automatizované reportování."
 "title": "Nastavení PowerPointu pouze pro čtení a počítání snímků v Pythonu pomocí Aspose.Slides"

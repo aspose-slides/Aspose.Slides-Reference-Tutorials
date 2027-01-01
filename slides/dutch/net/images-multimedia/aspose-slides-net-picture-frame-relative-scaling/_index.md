@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe je fotolijsten met relatieve schaal toevoegt met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, het verwerken van afbeeldingen en de schaaltechnieken."
 "title": "Hoe u fotolijsten met relatieve schaal toevoegt in Aspose.Slides .NET: een stapsgewijze handleiding"

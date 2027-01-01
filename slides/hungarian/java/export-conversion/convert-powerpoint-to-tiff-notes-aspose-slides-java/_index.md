@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Ismerd meg, hogyan konvertálhatsz PowerPoint prezentációkat kiváló minőségű, jegyzeteket is tartalmazó TIFF képekké az Aspose.Slides for Java segítségével. Kövesd ezt a lépésenkénti útmutatót az optimális konverziós beállításokért és a hibaelhárítási tippekért."
 "title": "PowerPoint konvertálása TIFF formátumba Jegyzetekkel az Aspose.Slides for Java használatával – Átfogó útmutató"

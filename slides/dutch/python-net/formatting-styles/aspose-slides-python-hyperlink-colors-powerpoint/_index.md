@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe u hyperlinkkleuren in PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor Python. Verbeter uw dia's efficiënt met gepersonaliseerde linkstijlen."
 "title": "Hyperlinkkleuren instellen in PowerPoint met Aspose.Slides voor Python"

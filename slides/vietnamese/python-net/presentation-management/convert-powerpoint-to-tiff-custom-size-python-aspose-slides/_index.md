@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint thành hình ảnh TIFF chất lượng cao bằng Python và Aspose.Slides. Tùy chỉnh kích thước, tối ưu hóa chất lượng và quản lý bình luận."
 "title": "Chuyển đổi PowerPoint sang TIFF với Kích thước tùy chỉnh trong Python bằng Aspose.Slides"

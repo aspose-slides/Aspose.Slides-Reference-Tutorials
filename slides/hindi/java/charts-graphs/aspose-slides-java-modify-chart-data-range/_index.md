@@ -241,6 +241,6 @@ Aspose.Slides for Java कई संभावनाएँ खोलता है
 
 ## संबंधित ट्यूटोरियल्स
 
-- [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को कैसे संपादित करें: एक व्यापक गाइड](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को कैसे संपादित करें: एक व्यापक गाइड
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java – PowerPoint में चार्ट एनीमेट करें: चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

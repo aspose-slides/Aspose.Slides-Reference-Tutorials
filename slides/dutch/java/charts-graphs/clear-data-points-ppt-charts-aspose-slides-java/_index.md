@@ -264,6 +264,6 @@ Met deze bronnen ben je klaar om grafiek‑gegevenspunten in je Java‑applicati
 
 ## Gerelateerde tutorials
 
-- [Hoe PowerPoint‑grafiekgegevens te bewerken met Aspose.Slides voor Java: Een uitgebreide gids](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Hoe PowerPoint‑grafiekgegevens te bewerken met Aspose.Slides voor Java: Een uitgebreide gids
 - [Hoe een grafiek toe te voegen aan PowerPoint met Aspose.Slides voor Java: Een stap‑voor‑stap‑gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Specifieke grafiek‑seriedata‑punten wissen in Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

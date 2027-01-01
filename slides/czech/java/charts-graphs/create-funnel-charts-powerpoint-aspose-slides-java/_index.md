@@ -363,5 +363,5 @@ A: Dočasná licence stačí pro hodnocení; plná komerční licence je vyžado
 ## Související tutoriály
 
 - [Jak přidat graf do PowerPointu pomocí Aspose.Slides pro Java: Průvodce krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Jak upravit data grafu v PowerPointu pomocí Aspose.Slides pro Java: Kompletní průvodce](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Jak upravit data grafu v PowerPointu pomocí Aspose.Slides pro Java: Kompletní průvodce
 - [Přidání animace do grafu v PowerPointu pomocí Aspose.Slides pro Java – Průvodce krok za krokem](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

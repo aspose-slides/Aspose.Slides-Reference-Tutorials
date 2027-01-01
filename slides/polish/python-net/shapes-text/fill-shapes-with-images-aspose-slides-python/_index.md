@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak wypełniać kształty obrazami w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Ulepsz swoje slajdy dzięki temu samouczkowi krok po kroku."
 "title": "Jak wypełniać kształty obrazami w programie PowerPoint za pomocą Aspose.Slides dla języka Python? Przewodnik krok po kroku"

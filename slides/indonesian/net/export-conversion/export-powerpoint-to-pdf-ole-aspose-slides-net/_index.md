@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara mengekspor presentasi PowerPoint ke PDF sambil mempertahankan data OLE yang tertanam menggunakan Aspose.Slides untuk .NET, memastikan fungsionalitas dan interaktivitas penuh."
 "title": "Cara Mengekspor Presentasi PowerPoint ke PDF dengan Embedded OLE menggunakan Aspose.Slides untuk .NET"

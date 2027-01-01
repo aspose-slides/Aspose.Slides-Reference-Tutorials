@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Pythonを使ってPowerPointプレゼンテーションを自動化する方法を学びましょう。このガイドでは、セットアップ、スライドの作成、図形の追加、そしてプレゼンテーションの簡単な保存方法を解説します。"
 "title": "Aspose.Slides for Python を使って PowerPoint プレゼンテーションを作成する - 完全ガイド"

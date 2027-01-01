@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du justerar textskuggans transparens i PowerPoint med Aspose.Slides för .NET. Förbättra dina bilders visuella effekt med steg-för-steg-exempel på C#-kod och praktiska tillämpningar."
 "title": "Hur man justerar textskuggtransparens i PowerPoint med hjälp av Aspose.Slides för .NET"

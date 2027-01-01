@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Optimieren Sie Ihren Präsentations-Workflow mit Aspose.Slides für Java. Lernen Sie, die Verzeichniserstellung zu automatisieren und Präsentationen effizient zu speichern."
 "title": "Automatisieren Sie das Speichern von Präsentationen in Java mit Aspose.Slides – Eine Schritt-für-Schritt-Anleitung"

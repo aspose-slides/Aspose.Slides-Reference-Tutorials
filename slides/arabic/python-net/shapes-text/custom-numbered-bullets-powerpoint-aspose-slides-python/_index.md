@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "تعرّف على كيفية إنشاء قوائم نقطية مرقمة مخصصة في PowerPoint باستخدام Aspose.Slides لـ Python. حسّن عروضك التقديمية بتنسيق فريد."
 "title": "قوائم نقطية مرقمة مخصصة في PowerPoint باستخدام Aspose.Slides لـ Python"

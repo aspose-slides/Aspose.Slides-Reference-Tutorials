@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je grafieken in PowerPoint maakt en bewerkt met Aspose.Slides voor Python. Verbeter je presentaties met dynamische datavisualisaties."
 "title": "Het maken van diagrammen in PowerPoint onder de knie krijgen met Aspose.Slides voor Python"

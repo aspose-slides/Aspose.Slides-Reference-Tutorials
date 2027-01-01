@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Ismerd meg, hogyan teheted még jobbá prezentációidat a SmartArt felsorolásjelek képekkel való testreszabásával az Aspose.Slides for Java segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a professzionális megjelenésért."
 "title": "Hogyan testreszabhatjuk a SmartArt felsorolásjeleket képekkel az Aspose.Slides for Java használatával | Lépésről lépésre útmutató"

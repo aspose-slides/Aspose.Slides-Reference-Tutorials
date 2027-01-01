@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Découvrez comment implémenter des règles de secours de police dans Aspose.Slides pour .NET pour garantir que vos présentations affichent correctement le texte dans différentes langues et scripts."
 "title": "Comment définir des règles de secours pour les polices dans Aspose.Slides pour .NET ? Un guide complet"

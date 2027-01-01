@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python das Erstellen und Formatieren von Rechteckformen in PowerPoint automatisieren. Verbessern Sie mühelos Ihre Präsentationsfähigkeiten."
 "title": "Automatisieren Sie rechteckige Formen in PowerPoint mit Aspose.Slides für Python"

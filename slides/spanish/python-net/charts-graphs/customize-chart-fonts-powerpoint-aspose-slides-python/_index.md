@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aprenda a personalizar las fuentes de gráficos en presentaciones de PowerPoint con Aspose.Slides y Python. Siga esta guía para obtener pasos detallados y aplicaciones prácticas."
 "title": "Cómo personalizar las fuentes de gráficos en PowerPoint con Aspose.Slides para Python"

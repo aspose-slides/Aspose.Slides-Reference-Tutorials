@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tìm hiểu cách truy xuất hiệu quả các loại nguồn dữ liệu biểu đồ trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Tự động hóa và tích hợp các bản trình bày một cách dễ dàng."
 "title": "Cách lấy lại loại nguồn dữ liệu biểu đồ bằng Aspose.Slides cho .NET - Biểu đồ & Đồ thị"

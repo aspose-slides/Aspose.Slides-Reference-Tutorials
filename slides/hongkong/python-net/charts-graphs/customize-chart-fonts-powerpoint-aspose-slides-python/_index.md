@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides 和 Python 自訂 PowerPoint 簡報中的圖表字體。請依照本指南了解詳細步驟和實際應用。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中自訂圖表字體"

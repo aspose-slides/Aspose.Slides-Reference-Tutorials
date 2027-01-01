@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "เรียนรู้วิธีการเพิ่มและกำหนดค่าแมโคร VBA ในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ปรับปรุงงานทางธุรกิจของคุณด้วยการสร้างสไลด์อัตโนมัติ"
 "title": "ฝัง VBA Macro ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java"

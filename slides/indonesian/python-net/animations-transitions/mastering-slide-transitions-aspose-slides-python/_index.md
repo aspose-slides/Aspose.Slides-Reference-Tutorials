@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara menerapkan dan menyesuaikan transisi slide dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Sempurna bagi pengembang yang ingin meningkatkan dinamika presentasi."
 "title": "Menguasai Transisi Slide Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"

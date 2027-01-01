@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan távolíthatsz el szegmenseket a geometriai alakzatokból az Aspose.Slides Pythonhoz használatával, és hogyan gazdagíthatod prezentációidat testreszabott vizuális elemekkel."
 "title": "Hogyan távolítsunk el egy szegmenst alakzatokból az Aspose.Slides használatával Pythonban"

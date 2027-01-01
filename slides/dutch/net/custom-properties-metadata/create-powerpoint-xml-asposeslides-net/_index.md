@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u Aspose.Slides voor .NET gebruikt om programmatisch PowerPoint-presentaties in XML-formaat te maken en te exporteren. Volg deze stapsgewijze handleiding met codevoorbeelden."
 "title": "PowerPoint-presentaties maken en exporteren als XML met Aspose.Slides voor .NET"

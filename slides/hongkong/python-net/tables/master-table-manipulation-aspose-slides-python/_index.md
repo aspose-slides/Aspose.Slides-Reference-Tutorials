@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "了解如何使用 Python 透過 Aspose.Slides 在 PowerPoint 簡報中動態建立和管理表格。非常適合自動化報告和增強數據視覺化。"
 "title": "使用 Aspose.Slides 和 Python 掌握 PowerPoint 中的表格操作"

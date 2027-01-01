@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自动删除演示文稿中所有幻灯片的注释。遵循我们的分步指南，简化您的工作流程并节省时间。"
 "title": "使用 Aspose.Slides for Java 高效删除幻灯片中的注释"

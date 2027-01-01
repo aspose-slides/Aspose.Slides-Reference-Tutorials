@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a automatizar a adição de formas de linha a slides do PowerPoint usando o Aspose.Slides para .NET. Siga este guia para obter instruções e dicas passo a passo."
 "title": "Como adicionar uma forma de linha a slides do PowerPoint usando Aspose.Slides .NET - Um guia passo a passo"

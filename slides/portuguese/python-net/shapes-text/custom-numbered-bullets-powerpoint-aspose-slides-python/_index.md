@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aprenda a criar listas com marcadores numerados personalizados no PowerPoint com o Aspose.Slides para Python. Aprimore suas apresentações com formatação exclusiva."
 "title": "Listas com marcadores numerados personalizados no PowerPoint usando Aspose.Slides para Python"

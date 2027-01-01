@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 調整 PowerPoint 中的文字陰影透明度。透過逐步的 C# 程式碼範例和實際應用增強幻燈片的視覺衝擊力。"
 "title": "如何使用 Aspose.Slides for .NET 調整 PowerPoint 中的文字陰影透明度"

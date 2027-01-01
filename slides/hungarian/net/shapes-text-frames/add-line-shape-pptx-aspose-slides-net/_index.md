@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Ismerd meg, hogyan automatizálhatod a vonalalakzatok hozzáadását PowerPoint diákhoz az Aspose.Slides for .NET segítségével. Kövesd ezt az útmutatót a lépésenkénti utasításokért és tippekért."
 "title": "Hogyan adhatunk vonalat PowerPoint diákhoz az Aspose.Slides .NET használatával – lépésről lépésre útmutató"

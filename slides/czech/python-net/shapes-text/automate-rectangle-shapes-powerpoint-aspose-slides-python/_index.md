@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak automatizovat vytváření a formátování obdélníkových tvarů v PowerPointu pomocí Aspose.Slides pro Python. Vylepšete si své prezentační dovednosti bez námahy."
 "title": "Automatizace obdélníkových tvarů v PowerPointu pomocí Aspose.Slides pro Python"

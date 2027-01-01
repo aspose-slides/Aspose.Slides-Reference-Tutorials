@@ -264,6 +264,6 @@ Với những tài nguyên này, bạn đã sẵn sàng bắt đầu xóa các �
 
 ## Hướng dẫn liên quan
 
-- [Cách chỉnh sửa dữ liệu biểu đồ PowerPoint bằng Aspose.Slides for Java: Hướng dẫn toàn diện](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Cách chỉnh sửa dữ liệu biểu đồ PowerPoint bằng Aspose.Slides for Java: Hướng dẫn toàn diện
 - [Cách thêm biểu đồ vào PowerPoint bằng Aspose.Slides for Java: Hướng dẫn từng bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Xóa dữ liệu các điểm của series biểu đồ cụ thể trong Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

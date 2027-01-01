@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarına slayt yorumları eklemeyi ve görüntülemeyi öğrenin. İşbirliğini geliştirin ve doğrudan slaytlarınızın içinden geri bildirimleri kolaylaştırın."
 "title": "Aspose.Slides for Python kullanarak PowerPoint Slaytlarına Yorumlar Nasıl Eklenir ve Görüntülenir? Adım Adım Kılavuz"

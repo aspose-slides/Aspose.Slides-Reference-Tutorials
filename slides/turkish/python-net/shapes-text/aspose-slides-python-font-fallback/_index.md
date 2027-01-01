@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Sunumlarınızın farklı sistemlerde tutarlı olmasını sağlamak için Aspose.Slides for Python ile yazı tipi yedek kurallarının nasıl oluşturulacağını ve yönetileceğini öğrenin."
 "title": "Aspose.Slides for Python'da Font Fallback'i Ustalaştırma - Kapsamlı Bir Kılavuz"

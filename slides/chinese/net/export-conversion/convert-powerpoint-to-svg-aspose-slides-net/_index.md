@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 将 PowerPoint 演示文稿转换为可缩放矢量图形 (SVG)。 了解分步说明和最佳实践。"
 "title": "使用 Aspose.Slides .NET 将 PowerPoint 转换为 SVG 综合指南"

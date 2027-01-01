@@ -256,7 +256,7 @@ IPortionFormat pFmt = portion.getEffective();
 
 - [Автоматизация задач PowerPoint с Aspose.Slides for Java: Полное руководство по пакетной обработке PPTX‑файлов](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [Автоматическая обработка текста в слайдах с использованием Aspose.Slides Java для эффективного управления презентациями](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [Мастерство манипуляций PowerPoint с Aspose.Slides Java: Полное руководство по операциям с презентациями](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- Мастерство манипуляций PowerPoint с Aspose.Slides Java: Полное руководство по операциям с презентациями
 
 ```java
 import com.aspose.slides.IAutoShape;

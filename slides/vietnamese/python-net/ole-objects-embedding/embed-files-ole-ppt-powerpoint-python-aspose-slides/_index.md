@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách nhúng các tệp như tệp ZIP vào slide PowerPoint dưới dạng đối tượng OLE bằng Python với Aspose.Slides. Nâng cao tính tương tác của bài thuyết trình của bạn ngay hôm nay."
 "title": "Cách nhúng tệp dưới dạng đối tượng OLE trong PowerPoint bằng Python và Aspose.Slides"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Tanulja meg, hogyan szabhatja testre a diagramjelmagyarázatok betűtípus-tulajdonságait az Aspose.Slides for Python segítségével. Dobja fel prezentációit félkövér, dőlt és színes betűtípusokkal az egyes jelmagyarázat-bejegyzésekhez."
 "title": "Diagramjelmagyarázatok betűtípusának testreszabása az Aspose.Slides for Python használatával – Átfogó útmutató"

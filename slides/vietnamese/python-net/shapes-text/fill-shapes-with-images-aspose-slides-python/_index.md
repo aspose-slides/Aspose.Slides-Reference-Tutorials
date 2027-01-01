@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tô hình dạng bằng hình ảnh trong bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Cải thiện slide của bạn bằng hướng dẫn từng bước này."
 "title": "Cách Điền Hình Dạng Bằng Hình Ảnh Trong PowerPoint Sử Dụng Aspose.Slides Cho Python: Hướng Dẫn Từng Bước"

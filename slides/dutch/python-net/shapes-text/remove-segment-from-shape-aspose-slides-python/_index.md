@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe u segmenten uit geometrische vormen verwijdert met Aspose.Slides voor Python. Zo verrijkt u uw presentatieontwerpen met aangepaste visuele elementen."
 "title": "Een segment uit vormen verwijderen met Aspose.Slides in Python"

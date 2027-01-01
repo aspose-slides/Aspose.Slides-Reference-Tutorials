@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint에서 텍스트 프레임을 자동으로 생성하는 방법을 알아보세요. 이 가이드에서는 설정, 코딩 예제, 그리고 실제 활용 사례를 다룹니다."
 "title": "Java용 Aspose.Slides를 사용하여 PowerPoint에서 동적 텍스트 프레임을 만드는 방법"

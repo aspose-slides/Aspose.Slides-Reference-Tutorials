@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Python을 사용하여 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 표를 동적으로 생성하고 관리하는 방법을 알아보세요. 보고서 자동화 및 데이터 시각화 향상에 적합합니다."
 "title": "Aspose.Slides와 Python을 사용하여 PowerPoint에서 테이블 조작 마스터하기"

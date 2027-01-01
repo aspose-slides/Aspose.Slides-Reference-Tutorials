@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie Diagrammdaten in PowerPoint-Präsentationen mit Aspose.Slides für Java effizient bearbeiten. Diese Anleitung behandelt die Einrichtung, Codebeispiele und Best Practices."
 "title": "So bearbeiten Sie PowerPoint-Diagrammdaten mit Aspose.Slides für Java – Eine umfassende Anleitung"

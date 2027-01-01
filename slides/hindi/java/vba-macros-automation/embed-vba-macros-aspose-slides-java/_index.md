@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में VBA मैक्रोज़ को जोड़ना और कॉन्फ़िगर करना सीखें। स्वचालित स्लाइड निर्माण के साथ अपने व्यावसायिक कार्यों को सरल बनाएँ।"
 "title": "Java के लिए Aspose.Slides का उपयोग करके PowerPoint में VBA मैक्रोज़ एम्बेड करें"

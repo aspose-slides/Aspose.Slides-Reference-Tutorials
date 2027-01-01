@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak automatizovat vytváření a úpravy tabulek v PowerPointu pomocí Aspose.Slides pro .NET, ušetřit čas a zajistit konzistentní formátování."
 "title": "Vytvářejte a upravujte tabulky v PowerPointu pomocí Aspose.Slides pro .NET"

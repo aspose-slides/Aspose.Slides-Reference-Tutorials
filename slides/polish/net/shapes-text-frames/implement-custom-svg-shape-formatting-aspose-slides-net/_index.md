@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak formatować i jednoznacznie identyfikować kształty SVG w slajdach prezentacji, korzystając z Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację niestandardowego kontrolera formatowania kształtów SVG i praktyczne zastosowania."
 "title": "Jak wdrożyć niestandardowe formatowanie kształtów SVG w Aspose.Slides dla .NET"

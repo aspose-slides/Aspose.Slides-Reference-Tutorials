@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Create SmartArt Shapes in PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to create dynamic SmartArt graphics in PowerPoint using Aspose.Slides for .NET. Enhance your presentations with this comprehensive guide."
 date: "2025-04-16"

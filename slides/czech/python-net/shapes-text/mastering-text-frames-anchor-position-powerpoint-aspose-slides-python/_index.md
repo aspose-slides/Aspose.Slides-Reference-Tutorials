@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Naučte se, jak nastavit kotevní pozici textových rámečků v PowerPointových slidech pomocí Aspose.Slides s Pythonem. Zvládněte zarovnání textu a návrh prezentací pro profesionální výsledky."
 "title": "Jak nastavit kotevní pozici textových rámců v PowerPointu pomocí Aspose.Slides pro Python"

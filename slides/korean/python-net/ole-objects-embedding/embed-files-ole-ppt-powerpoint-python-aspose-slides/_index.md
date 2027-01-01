@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Python과 Aspose.Slides를 사용하여 ZIP 아카이브와 같은 파일을 PowerPoint 슬라이드에 OLE 객체로 임베드하는 방법을 알아보세요. 지금 바로 프레젠테이션의 상호 작용성을 향상시켜 보세요."
 "title": "Python과 Aspose.Slides를 사용하여 PowerPoint에 파일을 OLE 개체로 포함하는 방법"

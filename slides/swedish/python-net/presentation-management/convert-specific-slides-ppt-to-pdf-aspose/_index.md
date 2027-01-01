@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du konverterar specifika PowerPoint-bilder till en PDF med Aspose.Slides för Python. Följ vår steg-för-steg-guide för att effektivisera din presentationshantering."
 "title": "Konvertera specifika PowerPoint-bilder till PDF med hjälp av Aspose.Slides för Python - en steg-för-steg-guide"

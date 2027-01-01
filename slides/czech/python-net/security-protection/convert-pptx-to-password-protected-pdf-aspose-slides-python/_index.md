@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak bezpečně převádět prezentace v PowerPointu do PDF souborů chráněných heslem pomocí Aspose.Slides pro Python."
 "title": "Převod PPTX do PDF chráněného heslem pomocí Aspose.Slides v Pythonu"

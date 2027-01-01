@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何在 Aspose.Slides for .NET 中实现字体回退规则，以确保您的演示文稿能够正确显示不同语言和脚本的文本。"
 "title": "如何在 Aspose.Slides for .NET 中设置字体回退规则——综合指南"

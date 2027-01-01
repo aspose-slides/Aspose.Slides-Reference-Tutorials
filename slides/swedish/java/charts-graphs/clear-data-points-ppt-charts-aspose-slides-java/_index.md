@@ -263,6 +263,6 @@ Med dessa resurser är du redo att börja rensa diagramdatapunkter i dina Java�
 
 ## Relaterade handledningar
 
-- [Hur man redigerar PowerPoint‑diagramdata med Aspose.Slides for Java: En omfattande guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Hur man redigerar PowerPoint‑diagramdata med Aspose.Slides for Java: En omfattande guide
 - [Hur man lägger till diagram i PowerPoint med Aspose.Slides for Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Rensa specifika diagramserier datapunkter i Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

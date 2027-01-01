@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 동적 도넛형 차트를 만드는 방법을 알아보세요. 설정 및 고급 기능을 포함한 단계별 지침은 이 가이드를 참조하세요."
 "title": "Aspose.Slides .NET을 사용하여 도넛형 차트 만들기 단계별 가이드 | 차트 및 그래프"

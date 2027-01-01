@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Python용 Aspose.Slides를 사용하여 글꼴 대체 규칙을 만들고 관리하는 방법을 알아보고, 다양한 시스템에서 프레젠테이션의 일관성을 유지하세요."
 "title": "Python용 Aspose.Slides에서 글꼴 대체 기능 마스터하기 - 종합 가이드"

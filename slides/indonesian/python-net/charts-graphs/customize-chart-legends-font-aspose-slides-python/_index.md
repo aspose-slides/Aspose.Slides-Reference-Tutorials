@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Pelajari cara menyesuaikan properti font legenda bagan menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan font tebal, miring, dan berwarna untuk entri legenda individual."
 "title": "Menyesuaikan Font Legenda Bagan Menggunakan Aspose.Slides untuk Python; Panduan Lengkap"

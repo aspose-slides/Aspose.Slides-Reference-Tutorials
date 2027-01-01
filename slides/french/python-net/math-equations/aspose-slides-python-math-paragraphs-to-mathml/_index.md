@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Apprenez à utiliser Aspose.Slides pour Python pour créer des paragraphes mathématiques et les exporter efficacement au format MathML. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
 "title": "Exporter des paragraphes mathématiques vers MathML à l'aide d'Aspose.Slides en Python: un guide complet"

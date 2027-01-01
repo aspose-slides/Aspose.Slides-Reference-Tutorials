@@ -363,5 +363,5 @@ A: En tillfällig licens räcker för utvärdering; en fullständig kommersiell 
 ## Relaterade handledningar
 
 - [Hur man lägger till diagram i PowerPoint med Aspose.Slides för Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Hur man redigerar PowerPoint‑diagramdata med Aspose.Slides för Java: En omfattande guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Hur man redigerar PowerPoint‑diagramdata med Aspose.Slides för Java: En omfattande guide
 - [Lägg till animation i PowerPoint‑diagram med Aspose.Slides för Java – En steg‑för‑steg‑guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

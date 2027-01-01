@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java を使って、SmartArt の箇条書きを画像でカスタマイズし、プレゼンテーションをより魅力的に仕上げる方法を学びましょう。このステップバイステップのガイドに従って、プロフェッショナルなプレゼンテーションを作成しましょう。"
 "title": "Aspose.Slides for Java を使用して画像付きの SmartArt 箇条書きをカスタマイズする方法 | ステップバイステップガイド"

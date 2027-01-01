@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak přidávat komentáře a autory do snímků v PowerPointu pomocí Aspose.Slides pro .NET v tomto komplexním průvodci. Vylepšete spolupráci a zpětnou vazbu ve svých prezentacích."
 "title": "Jak přidat komentáře a autory do snímků PowerPointu pomocí Aspose.Slides pro .NET | Podrobný návod"

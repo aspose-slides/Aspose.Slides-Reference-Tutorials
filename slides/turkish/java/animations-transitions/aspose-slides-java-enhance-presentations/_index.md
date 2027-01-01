@@ -308,5 +308,5 @@ C: API veri akışı sağlar ve `pres.dispose()` çağrıldığında kaynakları
 ## İlgili öğreticiler
 
 - [Aspose.Slides for Java: PowerPoint Sunumlarında PPTX Tablo ve Metin Manipülasyonunda Uzmanlaşma](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Aspose.Slides for Java Kullanarak PowerPoint'te Dinamik Metin Çerçeveleri Oluşturma](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Aspose.Slides for Java Kullanarak PowerPoint'te Dinamik Metin Çerçeveleri Oluşturma
 - [Aspose.Slides for Java ile Metin Çerçevesine Sütun Ekleme](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

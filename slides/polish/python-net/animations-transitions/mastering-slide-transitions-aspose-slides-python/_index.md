@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak stosować i dostosowywać przejścia slajdów w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Idealne dla programistów, którzy chcą ulepszyć dynamikę prezentacji."
 "title": "Przewodnik po przejściach slajdów głównych przy użyciu Aspose.Slides dla języka Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara membuat dan menyesuaikan grafik SmartArt di PowerPoint menggunakan Aspose.Slides untuk Python, menyempurnakan presentasi Anda dengan bagan organisasi yang dinamis."
 "title": "Cara Membuat dan Menyesuaikan SmartArt di PowerPoint Menggunakan Aspose.Slides untuk Python"

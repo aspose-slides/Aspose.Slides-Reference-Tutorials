@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 내장된 OLE 데이터를 보존하면서 PowerPoint 프레젠테이션을 PDF로 내보내는 방법을 알아보고, 완전한 기능과 상호 작용성을 확보하세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 내장된 OLE가 포함된 PDF로 내보내는 방법"

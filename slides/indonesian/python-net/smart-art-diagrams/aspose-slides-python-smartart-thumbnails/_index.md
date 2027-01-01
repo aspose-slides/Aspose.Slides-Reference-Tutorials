@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara mengotomatiskan pembuatan grafik SmartArt dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python, termasuk mengekstrak dan menyimpan gambar mini secara efisien."
 "title": "Cara Membuat dan Mengambil Thumbnail SmartArt Menggunakan Aspose.Slides untuk Python"

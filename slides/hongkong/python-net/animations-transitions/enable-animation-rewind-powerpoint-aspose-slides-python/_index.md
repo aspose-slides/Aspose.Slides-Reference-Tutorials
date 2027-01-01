@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 投影片中啟用動畫倒帶功能。透過允許動畫無縫重播來增強您的簡報效果。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中啟用動畫回放"

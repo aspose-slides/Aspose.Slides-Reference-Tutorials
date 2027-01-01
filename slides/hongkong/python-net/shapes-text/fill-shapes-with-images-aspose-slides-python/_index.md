@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中以圖片填滿形狀。透過本逐步教學增強您的投影片。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中用圖片填滿形狀:逐步指南"

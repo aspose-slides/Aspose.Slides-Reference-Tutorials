@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Pelajari cara menyesuaikan font bagan dalam presentasi PowerPoint menggunakan Aspose.Slides dengan Python. Ikuti panduan ini untuk langkah-langkah terperinci dan aplikasi praktis."
 "title": "Cara Menyesuaikan Font Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python"

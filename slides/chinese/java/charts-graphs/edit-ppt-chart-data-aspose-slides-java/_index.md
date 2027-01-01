@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "学习如何使用 Aspose.Slides for Java 高效编辑 PowerPoint 演示文稿中的图表数据。本指南涵盖设置、代码示例和最佳实践。"
 "title": "如何使用 Aspose.Slides for Java 编辑 PowerPoint 图表数据——综合指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 주석과 작성자를 추가하는 방법을 이 종합 가이드를 통해 알아보세요. 프레젠테이션에서 협업과 피드백을 강화하세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 주석 및 작성자를 추가하는 방법 | 단계별 가이드"

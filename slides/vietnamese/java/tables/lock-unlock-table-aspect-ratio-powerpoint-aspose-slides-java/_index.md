@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Tìm hiểu cách khóa hoặc mở khóa tỷ lệ khung hình bảng trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
 "title": "Cách khóa và mở khóa tỷ lệ khung hình của bảng trong PowerPoint bằng Aspose.Slides cho Java"

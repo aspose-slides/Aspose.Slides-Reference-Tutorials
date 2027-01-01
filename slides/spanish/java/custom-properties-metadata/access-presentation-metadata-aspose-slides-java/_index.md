@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aprenda a acceder a los metadatos de una presentación sin contraseña con Aspose.Slides para Java. Optimice su flujo de trabajo y acceda a información clave de forma eficiente."
 "title": "Acceda a los metadatos de una presentación sin contraseña mediante Aspose.Slides para Java"

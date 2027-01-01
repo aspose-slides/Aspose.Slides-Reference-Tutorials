@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 透過自訂星形增強您的簡報。請按照本逐步指南創造引人入勝的視覺效果。"
 "title": "如何使用 Aspose.Slides 在 .NET 簡報中建立和儲存自訂星形"
