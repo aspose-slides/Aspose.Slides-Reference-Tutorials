@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "تعرّف على كيفية إنشاء جداول PowerPoint باستخدام Aspose.Slides للغة بايثون. يُبسّط هذا الدليل المُفصّل العملية، ويضمن اتساق عروضك التقديمية."
 "title": "إنشاء جداول PowerPoint باستخدام Aspose.Slides وPython - دليل خطوة بخطوة"

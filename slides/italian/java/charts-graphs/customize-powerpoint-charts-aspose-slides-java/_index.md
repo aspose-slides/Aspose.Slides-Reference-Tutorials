@@ -245,5 +245,5 @@ A5: La versione di prova può aggiungere filigrane e limitare alcune funzionalit
 ## Tutorial correlati
 
 - [Crea linee di tendenza personalizzate per i grafici Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Come modificare i dati del grafico PowerPoint usando Aspose.Slides per Java: Guida completa](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Come modificare i dati del grafico PowerPoint usando Aspose.Slides per Java: Guida completa
 - [Come ruotare i titoli degli assi del grafico in PowerPoint usando Aspose.Slides per Java: Guida passo passo](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

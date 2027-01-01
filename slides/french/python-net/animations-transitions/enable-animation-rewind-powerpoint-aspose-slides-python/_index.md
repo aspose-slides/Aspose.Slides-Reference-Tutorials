@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Découvrez comment activer la fonction de rembobinage des animations dans les diapositives PowerPoint avec Aspose.Slides pour Python. Améliorez vos présentations en permettant aux animations de se rejouer facilement."
 "title": "Comment activer le retour arrière de l'animation dans PowerPoint avec Aspose.Slides pour Python"

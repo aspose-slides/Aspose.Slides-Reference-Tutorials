@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u taalkenmerken instelt voor tekst in vormen met Aspose.Slides voor .NET. Deze handleiding behandelt het toevoegen van automatische vormen, het instellen van taal-ID's en het opslaan van presentaties."
 "title": "Taal instellen in PowerPoint-vormen met Aspose.Slides voor .NET"

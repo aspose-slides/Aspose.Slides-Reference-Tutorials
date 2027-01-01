@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-afbeeldingen kunt verkleinen met Aspose.Slides voor .NET. Optimaliseer uw presentaties voor sneller delen en betere prestaties met onze stapsgewijze handleiding."
 "title": "Optimaliseer PowerPoint-afbeeldingen efficiënt met Aspose.Slides .NET"

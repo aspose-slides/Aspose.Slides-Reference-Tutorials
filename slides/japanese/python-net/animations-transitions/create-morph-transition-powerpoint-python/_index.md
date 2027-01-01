@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pythonの強力なAspose.Slidesライブラリを使って、PowerPointプレゼンテーションに動的なモーフィングトランジションを作成する方法を学びましょう。このステップバイステップガイドは、スライドを簡単に魅力的に見せるのに役立ちます。"
 "title": "Python と Aspose.Slides を使用して PowerPoint でモーフトランジションを作成する"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python を使用して、プレゼンテーションにグラフを追加、書式設定、カスタマイズする方法を学びましょう。このガイドでは、グラフのタイトルから軸の書式設定まで、あらゆる内容を網羅しています。"
 "title": "Aspose.Slides for Pythonでプレゼンテーションを強化 - グラフ作成と書式設定をマスター"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションの書き込み保護を簡単に解除する方法を学びましょう。ステップバイステップのガイドで編集機能を強化しましょう。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションの書き込み保護を解除する"

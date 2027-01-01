@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a automatizar a formatação do PowerPoint com o Aspose.Slides para .NET. Este guia aborda a criação de diretórios, formatação de texto e aplicações práticas."
 "title": "Automatize a formatação do PowerPoint usando Aspose.Slides .NET - Um guia passo a passo"

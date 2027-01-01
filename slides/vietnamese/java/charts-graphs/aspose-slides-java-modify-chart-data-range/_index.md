@@ -236,6 +236,6 @@ A: Giấy phép dùng thử miễn phí đủ cho phát triển và kiểm tra. 
 
 ## Hướng dẫn liên quan
 
-- [Cách chỉnh sửa dữ liệu biểu đồ PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Cách chỉnh sửa dữ liệu biểu đồ PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện
 - [Cách thêm biểu đồ vào PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hoạt hình biểu đồ PowerPoint bằng Aspose.Slides cho Java – Hướng dẫn từng bước](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Bu kapsamlı kılavuzla Aspose.Slides for .NET kullanarak PowerPoint slaytlarınıza yorum ve yazar eklemeyi öğrenin. Sunumlarınızdaki iş birliğini ve geri bildirimi geliştirin."
 "title": "Aspose.Slides for .NET Kullanarak PowerPoint Slaytlarına Yorumlar ve Yazarlar Nasıl Eklenir | Adım Adım Kılavuz"

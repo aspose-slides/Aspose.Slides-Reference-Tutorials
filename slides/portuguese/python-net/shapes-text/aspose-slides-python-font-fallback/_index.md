@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aprenda a criar e gerenciar regras de fallback de fontes com o Aspose.Slides para Python para garantir que suas apresentações sejam consistentes em diferentes sistemas."
 "title": "Dominando o fallback de fontes no Aspose.Slides para Python - Um guia completo"

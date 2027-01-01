@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Scopri come abilitare la funzione di riavvolgimento delle animazioni nelle diapositive di PowerPoint utilizzando Aspose.Slides per Python. Migliora le tue presentazioni consentendo la riproduzione fluida delle animazioni."
 "title": "Come abilitare il riavvolgimento dell'animazione in PowerPoint con Aspose.Slides per Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, het maken van dia's, het toevoegen van vormen en het moeiteloos opslaan van je presentatie."
 "title": "PowerPoint-presentaties maken met Aspose.Slides voor Python - Een complete gids"

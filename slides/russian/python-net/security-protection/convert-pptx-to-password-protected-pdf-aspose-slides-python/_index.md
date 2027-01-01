@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Узнайте, как безопасно конвертировать презентации PowerPoint в защищенные паролем PDF-файлы с помощью Aspose.Slides для Python."
 "title": "Конвертируйте PPTX в защищенный паролем PDF с помощью Aspose.Slides на Python"

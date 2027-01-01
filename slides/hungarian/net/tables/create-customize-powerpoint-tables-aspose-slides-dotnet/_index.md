@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerje meg, hogyan automatizálhatja a PowerPoint-táblázatok létrehozását és testreszabását az Aspose.Slides for .NET segítségével, időt takarítva meg és biztosítva az egységes formázást."
 "title": "PowerPoint-táblázatok létrehozása és testreszabása az Aspose.Slides for .NET használatával"

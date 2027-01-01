@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Apprenez à automatiser la personnalisation des formes d'encre dans vos présentations PowerPoint avec Aspose.Slides pour Python. Améliorez l'attrait visuel et l'engagement de vos diapositives."
 "title": "Gérer les formes d'encre dans PowerPoint à l'aide d'Aspose.Slides pour Python: un guide complet"

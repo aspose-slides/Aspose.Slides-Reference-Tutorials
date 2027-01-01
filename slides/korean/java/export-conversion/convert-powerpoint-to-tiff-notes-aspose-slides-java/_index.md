@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 노트가 포함된 고품질 TIFF 이미지로 변환하는 방법을 알아보세요. 최적의 변환 설정과 문제 해결 팁을 보려면 이 단계별 가이드를 따르세요."
 "title": "Aspose.Slides for Java를 사용하여 PowerPoint를 노트와 함께 TIFF로 변환하는 포괄적인 가이드"

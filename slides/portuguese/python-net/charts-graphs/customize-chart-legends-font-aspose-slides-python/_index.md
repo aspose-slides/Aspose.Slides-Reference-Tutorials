@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aprenda a personalizar as propriedades de fonte das legendas dos gráficos usando o Aspose.Slides para Python. Aprimore suas apresentações com fontes em negrito, itálico e coloridas para entradas de legenda individuais."
 "title": "Personalize a fonte das legendas dos gráficos usando Aspose.Slides para Python - Um guia completo"

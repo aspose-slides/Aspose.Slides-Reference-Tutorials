@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master Slide Management in PowerPoint Presentations Using Aspose.Slides for .NET"
 description: "Learn how to programmatically manage slides in PowerPoint presentations using Aspose.Slides for .NET. Automate slide creation and access slides by index with this comprehensive guide."
 date: "2025-04-16"

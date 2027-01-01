@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Create and Retrieve SmartArt Thumbnails Using Aspose.Slides for Python"
 description: "Learn how to automate the creation of SmartArt graphics in PowerPoint presentations using Aspose.Slides for Python, including extracting and saving thumbnails efficiently."
 date: "2025-04-23"

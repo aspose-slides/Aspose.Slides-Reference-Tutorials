@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.SlidesとPythonを使って、PowerPointプレゼンテーションのグラフフォントをカスタマイズする方法を学びましょう。詳細な手順と実践的な応用については、このガイドをご覧ください。"
 "title": "Aspose.Slides for Python を使用して PowerPoint のグラフフォントをカスタマイズする方法"

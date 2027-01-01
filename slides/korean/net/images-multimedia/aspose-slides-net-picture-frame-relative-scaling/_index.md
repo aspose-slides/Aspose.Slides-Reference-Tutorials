@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 상대적 크기 조절이 적용된 사진 프레임을 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 이미지 처리 및 크기 조절 기법을 다룹니다."
 "title": "Aspose.Slides .NET에서 상대적 크기 조절을 적용한 사진 프레임을 추가하는 방법 - 단계별 가이드"

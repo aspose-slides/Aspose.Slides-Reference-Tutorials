@@ -241,6 +241,6 @@ A: Licencja trial jest wystarczająca do rozwoju i testów. Pełna licencja jest
 
 ## Powiązane samouczki
 
-- [Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides for Java: Kompletny przewodnik](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides for Java: Kompletny przewodnik
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides for Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animowanie wykresów w PowerPoint przy użyciu Aspose.Slides for Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

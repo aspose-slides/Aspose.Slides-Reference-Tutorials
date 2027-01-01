@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aprenda a mostrar fácilmente etiquetas de porcentaje en gráficos de presentaciones de PowerPoint con Aspose.Slides para Python. Ideal para mejorar la visualización de datos."
 "title": "Cómo mostrar etiquetas de porcentaje en gráficos con Aspose.Slides para Python: una guía completa"

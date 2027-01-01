@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie Folien in PowerPoint-Präsentationen mit Aspose.Slides für .NET programmgesteuert verwalten. Automatisieren Sie die Folienerstellung und greifen Sie mit diesem umfassenden Leitfaden per Index auf Folien zu."
 "title": "Master-Folienverwaltung in PowerPoint-Präsentationen mit Aspose.Slides für .NET"

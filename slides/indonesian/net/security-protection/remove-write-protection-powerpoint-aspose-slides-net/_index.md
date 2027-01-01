@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara mudah menghapus proteksi penulisan dari presentasi PowerPoint menggunakan Aspose.Slides for .NET. Tingkatkan kemampuan mengedit Anda dengan panduan langkah demi langkah kami."
 "title": "Buka Kunci Proteksi Penulisan Presentasi PowerPoint Anda Menggunakan Aspose.Slides untuk .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python Folienkommentare in PowerPoint-Präsentationen hinzufügen und anzeigen. Verbessern Sie die Zusammenarbeit und optimieren Sie Feedback direkt in Ihren Folien."
 "title": "So fügen Sie Kommentare zu PowerPoint-Folien hinzu und zeigen sie mit Aspose.Slides für Python an – eine Schritt-für-Schritt-Anleitung"

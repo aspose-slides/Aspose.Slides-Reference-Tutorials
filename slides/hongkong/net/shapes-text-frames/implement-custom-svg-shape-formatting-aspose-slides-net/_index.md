@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在簡報投影片中格式化並唯一標識 SVG 形狀。本指南涵蓋設定、實作自訂 SVG 形狀格式控制器以及實際應用。"
 "title": "如何在 Aspose.Slides for .NET 中實作自訂 SVG 形狀格式"

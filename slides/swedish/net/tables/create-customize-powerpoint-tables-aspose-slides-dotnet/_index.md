@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du automatiserar skapande och anpassning av PowerPoint-tabeller med Aspose.Slides för .NET, vilket sparar tid och säkerställer konsekvent formatering."
 "title": "Skapa och anpassa PowerPoint-tabeller med Aspose.Slides för .NET"

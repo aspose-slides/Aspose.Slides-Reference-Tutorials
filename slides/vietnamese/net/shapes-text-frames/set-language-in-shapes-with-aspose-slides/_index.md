@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thiết lập thuộc tính ngôn ngữ cho văn bản trong hình dạng bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cách thêm hình dạng tự động, thiết lập ID ngôn ngữ và lưu bản trình bày."
 "title": "Cách thiết lập ngôn ngữ trong PowerPoint Shapes bằng Aspose.Slides cho .NET"

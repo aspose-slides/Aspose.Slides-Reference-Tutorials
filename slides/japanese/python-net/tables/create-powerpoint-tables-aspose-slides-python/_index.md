@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Pythonを使ってPowerPointの表を作成する方法を学びましょう。このステップバイステップガイドはプロセスを簡素化し、プレゼンテーションの一貫性を保ちます。"
 "title": "Aspose.SlidesとPythonを使用してPowerPointの表を作成する - ステップバイステップガイド"

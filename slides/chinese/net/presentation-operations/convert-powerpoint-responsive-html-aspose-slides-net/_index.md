@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 将 PowerPoint 演示文稿转换为响应式 HTML。按照本分步指南操作，增强跨设备的可访问性和参与度。"
 "title": "使用 Aspose.Slides .NET 将 PowerPoint 转换为响应式 HTML — 分步指南"

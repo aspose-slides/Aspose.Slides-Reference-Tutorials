@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak usuwać segmenty z figur geometrycznych za pomocą Aspose.Slides dla języka Python, wzbogacając projekty prezentacji o niestandardowe elementy wizualne."
 "title": "Jak usunąć segment z kształtów za pomocą Aspose.Slides w Pythonie"

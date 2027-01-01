@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Pythonを使って、PowerPointでカスタムの番号付き箇条書きリストを作成する方法を学びましょう。独自の書式設定でプレゼンテーションを魅力的に演出できます。"
 "title": "Aspose.Slides for Python を使用して PowerPoint で番号付き箇条書きリストをカスタマイズする"

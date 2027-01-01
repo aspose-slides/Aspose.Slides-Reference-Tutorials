@@ -243,5 +243,5 @@ A5: 평가판은 워터마크를 추가하고 일부 프리미엄 기능을 제�
 ## 관련 튜토리얼
 
 - [Create Customize Charts Trend Lines Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide
 - [How to Rotate Chart Axis Titles in PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

@@ -358,6 +358,6 @@ A: No, the Aspose.Slides for Java .NET wrapper handles type conversion automatic
 
 ## Related Tutorials
 
-- [How to Embed Charts in .NET Presentations Using Aspose.Slides for Effective Data Visualization](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [How to Retrieve Chart Data Source Type Using Aspose.Slides for .NET - Charts & Graphs](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- How to Embed Charts in .NET Presentations Using Aspose.Slides for Effective Data Visualization
+- How to Retrieve Chart Data Source Type Using Aspose.Slides for .NET - Charts & Graphs
 - [Master Chart Series Creation and Manipulation with Aspose.Slides .NET for Effective Data Visualization](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

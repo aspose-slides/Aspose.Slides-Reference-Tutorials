@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Python 和 Aspose.Slides 將 PowerPoint 簡報轉換為高品質的 TIFF 影像。自訂尺寸、優化品質並管理評論。"
 "title": "使用 Aspose.Slides 在 Python 中將 PowerPoint 轉換為自訂尺寸的 TIFF"

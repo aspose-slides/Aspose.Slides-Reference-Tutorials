@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak sunumlarınızdaki tüm slaytlardan notların otomatik olarak nasıl kaldırılacağını öğrenin. Adım adım kılavuzumuzla iş akışınızı kolaylaştırın ve zamandan tasarruf edin."
 "title": "Aspose.Slides for Java Kullanarak Slaytlardan Notları Verimli Şekilde Kaldırın"

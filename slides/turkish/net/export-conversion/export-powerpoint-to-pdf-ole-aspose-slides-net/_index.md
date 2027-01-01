@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak gömülü OLE verilerini koruyarak PowerPoint sunumlarını PDF'ye nasıl aktaracağınızı öğrenin; böylece tam işlevsellik ve etkileşim sağlanmış olur."
 "title": "Aspose.Slides for .NET kullanarak gömülü OLE ile PowerPoint sunumlarını PDF'ye nasıl aktarabilirim?"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Découvrez comment définir les attributs de langue du texte dans les formes avec Aspose.Slides pour .NET. Ce guide explique comment ajouter des formes automatiques, définir des identifiants de langue et enregistrer des présentations."
 "title": "Comment définir la langue des formes PowerPoint avec Aspose.Slides pour .NET"

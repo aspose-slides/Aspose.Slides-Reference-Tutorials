@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Add and Display Comments on PowerPoint Slides using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to add and display slide comments in PowerPoint presentations using Aspose.Slides for Python. Enhance collaboration and streamline feedback directly within your slides."
 date: "2025-04-23"

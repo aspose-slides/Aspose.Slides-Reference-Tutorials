@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Customize Chart Fonts in PowerPoint Using Aspose.Slides for Python"
 description: "Learn how to customize chart fonts in PowerPoint presentations using Aspose.Slides with Python. Follow this guide for detailed steps and practical applications."
 date: "2025-04-22"

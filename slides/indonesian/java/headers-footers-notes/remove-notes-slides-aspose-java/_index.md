@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Pelajari cara mengotomatiskan penghapusan catatan dari semua slide dalam presentasi Anda menggunakan Aspose.Slides untuk Java. Sederhanakan alur kerja Anda dan hemat waktu dengan panduan langkah demi langkah kami."
 "title": "Hapus Catatan dari Slide Secara Efisien Menggunakan Aspose.Slides untuk Java"

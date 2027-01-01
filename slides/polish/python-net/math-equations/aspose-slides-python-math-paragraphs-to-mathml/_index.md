@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak używać Aspose.Slides dla Pythona, aby tworzyć akapity matematyczne i eksportować je jako MathML w sposób wydajny. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
 "title": "Eksportuj akapity matematyczne do MathML za pomocą Aspose.Slides w Pythonie — kompleksowy przewodnik"

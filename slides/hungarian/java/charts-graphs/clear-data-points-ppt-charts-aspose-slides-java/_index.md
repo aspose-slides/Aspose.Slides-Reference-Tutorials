@@ -265,6 +265,6 @@ Ezekkel a forrásokkal készen áll arra, hogy elkezdje a diagram adatpontjainak
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan szerkesszük a PowerPoint diagram adatokat az Aspose.Slides for Java használatával: Átfogó útmutató](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Hogyan szerkesszük a PowerPoint diagram adatokat az Aspose.Slides for Java használatával: Átfogó útmutató
 - [Hogyan adjunk hozzá diagramot a PowerPointhoz az Aspose.Slides for Java használatával: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Specifikus diagram sorozat adatpontjainak törlése Java Slides-ben](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

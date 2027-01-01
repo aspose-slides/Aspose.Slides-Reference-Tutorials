@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Render Presentation Comments as Images with Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly render presentation comments as images using Aspose.Slides for .NET. This guide covers everything from setup to customization, enhancing your presentation workflow."
 date: "2025-04-15"

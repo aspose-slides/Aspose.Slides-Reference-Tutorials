@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak programově vytvářet a animovat tvary v PowerPointu pomocí Aspose.Slides pro .NET. Tato příručka se zabývá vytvářením automatických tvarů, používáním přechodů Morph a ukládáním prezentací."
 "title": "Vytvářejte a animujte tvary v PowerPointu pomocí Aspose.Slides pro .NET – Komplexní průvodce"

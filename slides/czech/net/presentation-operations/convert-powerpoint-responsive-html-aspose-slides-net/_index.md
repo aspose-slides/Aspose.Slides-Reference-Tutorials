@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak převést prezentace v PowerPointu do responzivního HTML pomocí Aspose.Slides pro .NET. Postupujte podle tohoto podrobného návodu a vylepšete přístupnost a zapojení napříč zařízeními."
 "title": "Převod PowerPointu do responzivního HTML pomocí Aspose.Slides .NET – Podrobný návod"

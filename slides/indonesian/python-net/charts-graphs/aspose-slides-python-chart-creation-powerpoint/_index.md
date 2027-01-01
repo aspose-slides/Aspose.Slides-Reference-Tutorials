@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara membuat dan memanipulasi diagram di PowerPoint menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan visualisasi data yang dinamis."
 "title": "Menguasai Pembuatan Bagan di PowerPoint dengan Aspose.Slides untuk Python"

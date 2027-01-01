@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python ile PowerPoint'te özel numaralı madde işaretli listelerin nasıl oluşturulacağını öğrenin. Sunumlarınızı benzersiz biçimlendirmeyle geliştirin."
 "title": "Aspose.Slides for Python Kullanılarak PowerPoint'te Özel Numaralandırılmış Madde İşaretli Listeler"

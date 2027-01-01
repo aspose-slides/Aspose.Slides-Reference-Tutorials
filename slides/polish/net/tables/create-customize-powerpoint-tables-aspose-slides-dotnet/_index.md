@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zautomatyzować tworzenie i dostosowywanie tabel programu PowerPoint za pomocą Aspose.Slides dla platformy .NET, oszczędzając czas i zapewniając spójność formatowania."
 "title": "Tworzenie i dostosowywanie tabel programu PowerPoint za pomocą Aspose.Slides dla platformy .NET"

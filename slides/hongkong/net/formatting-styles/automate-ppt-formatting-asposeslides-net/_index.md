@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自動化 PowerPoint 格式化。本指南涵蓋目錄建立、文字格式和實際應用。"
 "title": "使用 Aspose.Slides .NET: 自動化 PowerPoint 格式化逐步指南"

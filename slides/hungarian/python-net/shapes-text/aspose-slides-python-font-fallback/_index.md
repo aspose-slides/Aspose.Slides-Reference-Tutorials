@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan hozhatsz létre és kezelhetsz betűtípus-tartalék szabályokat az Aspose.Slides Pythonhoz segítségével, hogy prezentációid konzisztensek legyenek a különböző rendszerek között."
 "title": "Betűtípus-tartalék elsajátítása az Aspose.Slides Pythonhoz programban – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีฝังวัตถุ OLE ในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงการผสานรวม การบันทึกรูปแบบ และการใช้งานจริง"
 "title": "วิธีการฝังวัตถุ OLE ใน PowerPoint โดยใช้ Aspose.Slides .NET: คู่มือสำหรับนักพัฒนา"

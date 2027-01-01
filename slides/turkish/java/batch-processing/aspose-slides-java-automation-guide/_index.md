@@ -262,5 +262,5 @@ Artık temelleri öğrendiğinize göre, sunumlarınızı otomatikleştirmeye, s
 ## İlgili Öğreticiler
 
 - [Aspose.Slides for Java Kullanarak PowerPoint'te Metin Değiştirmeyi Otomatikleştirin | Öğretici](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Aspose.Slides ile Java'da Sunum Kaydetmeyi Otomatikleştirin: Adım Adım Kılavuz](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Aspose.Slides ile Java'da Sunum Kaydetmeyi Otomatikleştirin: Adım Adım Kılavuz
 - [Aspose.Slides for Java ile PPTX Dosyalarını Optimize Edin: Performans Optimizasyonu İçin Tam Kılavuz](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

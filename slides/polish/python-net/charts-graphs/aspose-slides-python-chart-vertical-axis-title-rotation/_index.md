@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak dostosować kąt obrotu tytułów wykresów w prezentacjach za pomocą Aspose.Slides dla języka Python, zwiększając czytelność i estetykę."
 "title": "Jak ustawić obrót tytułu osi pionowej wykresu w Aspose.Slides dla języka Python"

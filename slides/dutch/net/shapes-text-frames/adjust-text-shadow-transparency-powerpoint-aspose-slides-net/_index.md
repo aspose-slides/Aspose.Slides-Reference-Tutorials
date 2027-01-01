@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u de transparantie van tekstschaduw in PowerPoint kunt aanpassen met Aspose.Slides voor .NET. Verbeter de visuele impact van uw dia's met stapsgewijze C#-codevoorbeelden en praktische toepassingen."
 "title": "Hoe u de transparantie van tekstschaduw in PowerPoint kunt aanpassen met Aspose.Slides voor .NET"

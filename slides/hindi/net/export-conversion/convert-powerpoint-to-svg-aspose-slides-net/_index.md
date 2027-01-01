@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों को स्केलेबल वेक्टर ग्राफ़िक्स (SVG) में परिवर्तित करना सीखें। चरण-दर-चरण निर्देश और सर्वोत्तम अभ्यास जानें।"
 "title": "Aspose.Slides .NET का उपयोग करके PowerPoint को SVG में बदलें एक व्यापक गाइड"

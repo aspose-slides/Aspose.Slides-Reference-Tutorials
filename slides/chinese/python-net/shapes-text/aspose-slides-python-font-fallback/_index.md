@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 创建和管理字体回退规则，以确保您的演示文稿在不同系统上保持一致。"
 "title": "掌握 Aspose.Slides for Python 中的字体回退——综合指南"

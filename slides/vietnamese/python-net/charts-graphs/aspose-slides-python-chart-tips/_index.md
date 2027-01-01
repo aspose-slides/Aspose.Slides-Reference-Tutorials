@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Tìm hiểu cách thêm, định dạng và tùy chỉnh biểu đồ trong bài thuyết trình của bạn bằng Aspose.Slides for Python. Hướng dẫn này bao gồm mọi thứ từ tiêu đề biểu đồ đến định dạng trục."
 "title": "Nâng cao bài thuyết trình với Aspose.Slides for Python: Làm chủ việc tạo và định dạng biểu đồ"

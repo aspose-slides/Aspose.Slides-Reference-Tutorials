@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint slaytlarına çizgi şekilleri eklemeyi otomatikleştirmeyi öğrenin. Adım adım talimatlar ve ipuçları için bu kılavuzu izleyin."
 "title": "Aspose.Slides .NET:i Kullanarak PowerPoint Slaytlarına Çizgi Şekli Nasıl Eklenir Adım Adım Kılavuz"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python mathematische Absätze erstellen und effizient als MathML exportieren. Diese Anleitung behandelt Einrichtung, Implementierung und praktische Anwendungen."
 "title": "Exportieren Sie mathematische Absätze mit Aspose.Slides in Python nach MathML – Ein umfassender Leitfaden"

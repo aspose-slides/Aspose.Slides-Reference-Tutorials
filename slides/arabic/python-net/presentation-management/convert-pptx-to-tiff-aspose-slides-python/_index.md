@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعرّف على كيفية تحويل عروض PowerPoint التقديمية إلى صور TIFF عالية الجودة باستخدام Aspose.Slides للغة بايثون. اتبع هذا الدليل خطوة بخطوة لتحويل سلس."
 "title": "تحويل PPTX إلى TIFF باستخدام Aspose.Slides لـ Python - دليل شامل"

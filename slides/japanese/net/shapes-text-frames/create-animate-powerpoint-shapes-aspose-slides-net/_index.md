@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint でプログラム的に図形を作成し、アニメーション化する方法を学びます。このガイドでは、オートシェイプの作成、モーフトランジションの適用、プレゼンテーションの保存について説明します。"
 "title": "Aspose.Slides for .NET で PowerPoint 図形を作成およびアニメーション化する包括的なガイド"

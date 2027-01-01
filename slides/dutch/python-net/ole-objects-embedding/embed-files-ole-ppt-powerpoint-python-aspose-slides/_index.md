@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe u bestanden zoals ZIP-bestanden als OLE-objecten in PowerPoint-dia's kunt insluiten met behulp van Python en Aspose.Slides. Verbeter vandaag nog de interactiviteit van uw presentatie."
 "title": "Bestanden insluiten als OLE-objecten in PowerPoint met behulp van Python en Aspose.Slides"

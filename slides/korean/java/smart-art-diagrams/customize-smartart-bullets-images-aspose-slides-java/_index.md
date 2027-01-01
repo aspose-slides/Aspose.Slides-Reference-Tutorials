@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 SmartArt 글머리 기호를 이미지로 맞춤 설정하여 프레젠테이션을 더욱 돋보이게 하는 방법을 알아보세요. 전문가 수준의 프레젠테이션을 위한 단계별 가이드를 따라해 보세요."
 "title": "Aspose.Slides for Java를 사용하여 이미지로 SmartArt 글머리 기호를 사용자 지정하는 방법 | 단계별 가이드"

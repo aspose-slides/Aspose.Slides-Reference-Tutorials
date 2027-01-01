@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides die Füllfarbe von Serien in .NET-Diagrammen automatisieren, um die Präsentationsdarstellung zu verbessern und die Arbeitsabläufe effizienter zu gestalten."
 "title": "Automatische Serienfarbe in .NET-Diagrammen mit Aspose.Slides meistern"

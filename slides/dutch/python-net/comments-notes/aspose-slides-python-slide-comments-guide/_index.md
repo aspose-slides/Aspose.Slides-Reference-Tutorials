@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je dia-opmerkingen toevoegt en weergeeft in PowerPoint-presentaties met Aspose.Slides voor Python. Verbeter de samenwerking en stroomlijn feedback rechtstreeks in je dia's."
 "title": "Hoe u opmerkingen aan PowerPoint-dia's kunt toevoegen en weergeven met Aspose.Slides voor Python: een stapsgewijze handleiding"

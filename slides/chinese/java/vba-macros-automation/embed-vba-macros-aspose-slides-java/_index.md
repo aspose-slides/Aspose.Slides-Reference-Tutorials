@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中添加和配置 VBA 宏。通过自动幻灯片生成简化您的业务任务。"
 "title": "使用 Aspose.Slides for Java 在 PowerPoint 中嵌入 VBA 宏"

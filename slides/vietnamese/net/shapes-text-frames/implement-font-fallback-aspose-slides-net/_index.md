@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách triển khai các quy tắc dự phòng phông chữ trong Aspose.Slides cho .NET để đảm bảo bản trình bày của bạn hiển thị văn bản chính xác trên nhiều ngôn ngữ và tập lệnh khác nhau."
 "title": "Cách thiết lập quy tắc dự phòng phông chữ trong Aspose.Slides cho .NET: Hướng dẫn toàn diện"

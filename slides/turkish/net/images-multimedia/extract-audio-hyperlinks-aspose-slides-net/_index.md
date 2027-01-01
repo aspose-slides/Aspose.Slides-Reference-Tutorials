@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki köprülerden gömülü ses dosyalarını kolayca nasıl çıkaracağınızı öğrenin. Sorunsuz multimedya çıkarma için bu adım adım kılavuzu izleyin."
 "title": "Aspose.Slides for .NET Kullanarak PowerPoint'teki Köprülerden Ses Nasıl Çıkarılır"

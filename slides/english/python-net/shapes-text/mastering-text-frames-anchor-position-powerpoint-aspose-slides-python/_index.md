@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Set Anchor Position of Text Frames in PowerPoint Using Aspose.Slides for Python"
 description: "Learn how to set the anchor position of text frames in PowerPoint slides using Aspose.Slides with Python. Master text alignment and presentation design for professional results."
 date: "2025-04-24"

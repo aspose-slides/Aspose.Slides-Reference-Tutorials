@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint スライドのアニメーション巻き戻し機能を有効にする方法を学びます。アニメーションをシームレスに再生することで、プレゼンテーションの質を高めます。"
 "title": "Aspose.Slides for Python を使って PowerPoint でアニメーションの巻き戻しを有効にする方法"

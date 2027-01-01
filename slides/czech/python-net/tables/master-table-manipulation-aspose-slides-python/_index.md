@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Naučte se, jak dynamicky vytvářet a spravovat tabulky v prezentacích PowerPointu pomocí Aspose.Slides v Pythonu. Ideální pro automatizaci sestav a vylepšení vizualizace dat."
 "title": "Zvládnutí manipulace s tabulkami v PowerPointu pomocí Aspose.Slides a Pythonu"

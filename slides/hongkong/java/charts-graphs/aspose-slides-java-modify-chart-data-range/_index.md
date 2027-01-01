@@ -236,6 +236,6 @@ A: 免費試用授權足以支援開發與測試。正式上線則需完整授�
 
 ## 相關教學
 
-- [如何使用 Aspose.Slides for Java 編輯 PowerPoint 圖表資料：完整指南](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- 如何使用 Aspose.Slides for Java 編輯 PowerPoint 圖表資料：完整指南
 - [如何使用 Aspose.Slides for Java 為 PowerPoint 新增圖表：逐步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表加入動畫 – 逐步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

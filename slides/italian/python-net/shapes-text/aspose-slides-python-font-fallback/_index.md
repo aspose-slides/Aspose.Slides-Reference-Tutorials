@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Scopri come creare e gestire regole di fallback dei font con Aspose.Slides per Python per garantire che le tue presentazioni siano coerenti su sistemi diversi."
 "title": "Padroneggiare il fallback dei font in Aspose.Slides per Python: una guida completa"

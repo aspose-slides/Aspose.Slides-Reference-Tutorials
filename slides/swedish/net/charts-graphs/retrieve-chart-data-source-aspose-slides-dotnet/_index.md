@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du effektivt hämtar datakälltyper för diagram i PowerPoint-presentationer med Aspose.Slides för .NET. Automatisera och integrera presentationer med lätthet."
 "title": "Hur man hämtar diagramdatakälltyp med Aspose.Slides för .NET - Diagram och grafer"

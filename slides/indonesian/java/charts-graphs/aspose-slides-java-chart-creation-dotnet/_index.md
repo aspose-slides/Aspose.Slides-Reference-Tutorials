@@ -358,6 +358,6 @@ A: Tidak, wrapper .NET Aspose.Slides untuk Java menangani konversi tipe secara o
 
 ## Tutorial Terkait
 
-- [Cara Menyematkan Diagram dalam Presentasi .NET Menggunakan Aspose.Slides untuk Visualisasi Data yang Efektif](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Cara Mengambil Tipe Sumber Data Diagram Menggunakan Aspose.Slides untuk .NET - Diagram & Grafik](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Cara Menyematkan Diagram dalam Presentasi .NET Menggunakan Aspose.Slides untuk Visualisasi Data yang Efektif
+- Cara Mengambil Tipe Sumber Data Diagram Menggunakan Aspose.Slides untuk .NET - Diagram & Grafik
 - [Menguasai Pembuatan dan Manipulasi Seri Diagram dengan Aspose.Slides .NET untuk Visualisasi Data yang Efektif](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

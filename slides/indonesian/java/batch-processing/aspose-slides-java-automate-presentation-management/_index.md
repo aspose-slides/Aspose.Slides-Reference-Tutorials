@@ -273,5 +273,5 @@ Berikut beberapa skenario dunia nyata di mana **create PPTX Java** file bersinar
 ## Tutorial Terkait
 
 - [Aspose.Slides untuk Java: Menguasai Pembuatan Presentasi dan Manajemen Slide dalam Aplikasi Java](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
-- [Otomatisasi Penyimpanan Presentasi di Java dengan Aspose.Slides: Panduan Langkah demi Langkah](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Otomatisasi Penyimpanan Presentasi di Java dengan Aspose.Slides: Panduan Langkah demi Langkah
 - [Otomatisasi Tugas PowerPoint dengan Aspose.Slides untuk Java: Panduan Lengkap untuk Pemrosesan Batch File PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)

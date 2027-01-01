@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Scopri come migliorare le tue presentazioni personalizzando i punti elenco SmartArt con immagini utilizzando Aspose.Slides per Java. Segui questa guida passo passo per ottenere un aspetto professionale."
 "title": "Come personalizzare i punti elenco SmartArt con immagini utilizzando Aspose.Slides per Java | Guida passo passo"

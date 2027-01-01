@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションにスライドコメントを追加および表示する方法を学びます。スライド内で直接、共同作業を強化し、フィードバックを効率化します。"
 "title": "Aspose.Slides for Python を使用して PowerPoint スライドにコメントを追加および表示する方法 - ステップバイステップガイド"

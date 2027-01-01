@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Lock and Unlock Table Aspect Ratios in PowerPoint Using Aspose.Slides for Java"
 description: "Learn how to lock or unlock table aspect ratios in PowerPoint presentations using Aspose.Slides for Java. This guide covers setup, code implementation, and practical applications."
 date: "2025-04-18"

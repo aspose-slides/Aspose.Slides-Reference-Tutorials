@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Modify Chart Category Axis in PowerPoint Using Aspose.Slides .NET"
 description: "Learn how to modify chart category axes in PowerPoint with Aspose.Slides for .NET, enhancing your presentation's data readability and visual appeal."
 date: "2025-04-15"

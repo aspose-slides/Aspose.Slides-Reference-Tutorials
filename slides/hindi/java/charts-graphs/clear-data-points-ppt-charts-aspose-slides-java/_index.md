@@ -265,6 +265,6 @@ Aspose.Slides को उसकी ट्रायल सीमाओं से �
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को कैसे एडिट करें: एक व्यापक गाइड](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को कैसे एडिट करें: एक व्यापक गाइड
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java Slides में विशिष्ट चार्ट सीरीज़ डेटा पॉइंट्स को कैसे साफ़ करें](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

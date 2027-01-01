@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Dowiedz się, jak wydajnie edytować dane wykresu w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java. Ten przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki."
 "title": "Jak edytować dane wykresu PowerPoint za pomocą Aspose.Slides dla Java? Kompleksowy przewodnik"

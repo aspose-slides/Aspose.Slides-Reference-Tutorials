@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Scopri come incorporare oggetti OLE nelle diapositive di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra l'integrazione, i formati di salvataggio e le applicazioni pratiche."
 "title": "Come incorporare oggetti OLE in PowerPoint utilizzando Aspose.Slides .NET - Guida per sviluppatori"

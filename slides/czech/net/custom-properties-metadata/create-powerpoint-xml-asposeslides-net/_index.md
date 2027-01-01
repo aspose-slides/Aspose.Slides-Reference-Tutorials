@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak používat Aspose.Slides pro .NET k programovému vytváření a exportu prezentací v PowerPointu ve formátu XML. Postupujte podle tohoto podrobného návodu s příklady kódu."
 "title": "Jak vytvářet a exportovat prezentace v PowerPointu jako XML pomocí Aspose.Slides pro .NET"

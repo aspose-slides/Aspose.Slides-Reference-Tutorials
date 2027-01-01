@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie Ihre Präsentationen mit Aspose.Slides für .NET mit benutzerdefinierten Sternformen optimieren. Folgen Sie dieser Schritt-für-Schritt-Anleitung, um ansprechende Visualisierungen zu erstellen."
 "title": "So erstellen und speichern Sie benutzerdefinierte Sternformen in .NET-Präsentationen mit Aspose.Slides"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Scopri come convertire le presentazioni di PowerPoint in grafica vettoriale scalabile (SVG) utilizzando Aspose.Slides per .NET. Scopri istruzioni dettagliate e best practice."
 "title": "Convertire PowerPoint in SVG utilizzando Aspose.Slides .NET: una guida completa"

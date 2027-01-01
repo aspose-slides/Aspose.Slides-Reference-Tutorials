@@ -261,6 +261,6 @@ Bu kaynaklarla, Java uygulamalarınızda grafik veri noktalarını temizlemeye h
 
 ## İlgili Öğreticiler
 
-- [Aspose.Slides for Java kullanarak PowerPoint Grafik Verilerini Düzenleme: Kapsamlı Rehber](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java kullanarak PowerPoint Grafik Verilerini Düzenleme: Kapsamlı Rehber
 - [Aspose.Slides for Java kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java Slides'ta Belirli Grafik Serisi Veri Noktalarını Temizleme](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

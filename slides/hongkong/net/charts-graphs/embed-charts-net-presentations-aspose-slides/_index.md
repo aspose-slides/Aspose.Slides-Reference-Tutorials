@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides 在 .NET 簡報中無縫建立和嵌入圖表。本教程提供了有關設定、編碼和自訂資料視覺化的逐步指導。"
 "title": "如何使用 Aspose.Slides 在 .NET 簡報中嵌入圖表以實現有效的資料視覺化"

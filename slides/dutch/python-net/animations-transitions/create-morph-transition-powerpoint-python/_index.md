@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je dynamische morph-overgangen in PowerPoint-presentaties creëert met Python met behulp van de krachtige Aspose.Slides-bibliotheek. Deze stapsgewijze handleiding helpt je om je dia's moeiteloos te verbeteren."
 "title": "Morphing-overgangen maken in PowerPoint met Python en Aspose.Slides"

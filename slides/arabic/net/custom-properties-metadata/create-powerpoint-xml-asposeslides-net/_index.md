@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "تعرّف على كيفية استخدام Aspose.Slides لـ .NET لإنشاء وتصدير عروض PowerPoint التقديمية برمجيًا بتنسيق XML. اتبع هذا الدليل خطوة بخطوة مع أمثلة برمجية."
 "title": "كيفية إنشاء عروض تقديمية بتنسيق PowerPoint وتصديرها بتنسيق XML باستخدام Aspose.Slides لـ .NET"

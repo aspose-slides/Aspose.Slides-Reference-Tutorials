@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara mengurangi ukuran gambar PowerPoint menggunakan Aspose.Slides for .NET. Optimalkan presentasi Anda agar dapat dibagikan lebih cepat dan berkinerja lebih baik dengan panduan langkah demi langkah kami."
 "title": "Mengoptimalkan Gambar PowerPoint Secara Efisien Menggunakan Aspose.Slides .NET"

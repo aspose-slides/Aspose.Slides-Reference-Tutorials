@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo và nhúng biểu đồ liền mạch vào bài thuyết trình .NET của bạn bằng Aspose.Slides. Hướng dẫn này cung cấp hướng dẫn từng bước về cách thiết lập, mã hóa và tùy chỉnh hình ảnh hóa dữ liệu."
 "title": "Cách nhúng biểu đồ vào bài thuyết trình .NET bằng Aspose.Slides để trực quan hóa dữ liệu hiệu quả"

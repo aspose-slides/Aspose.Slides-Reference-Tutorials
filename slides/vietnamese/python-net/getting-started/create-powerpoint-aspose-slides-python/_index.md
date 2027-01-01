@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint với Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, tạo slide, thêm hình dạng và lưu bài thuyết trình của bạn một cách dễ dàng."
 "title": "Tạo bài thuyết trình PowerPoint bằng Aspose.Slides cho Python - Hướng dẫn đầy đủ"

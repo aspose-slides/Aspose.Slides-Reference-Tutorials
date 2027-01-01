@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tạo hiệu ứng động cho văn bản trong PowerPoint bằng Aspose.Slides for Python, nâng cao bài thuyết trình của bạn bằng các hiệu ứng động."
 "title": "Làm động văn bản trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước"

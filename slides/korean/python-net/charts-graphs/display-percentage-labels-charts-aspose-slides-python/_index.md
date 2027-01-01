@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션의 차트에 백분율 레이블을 손쉽게 표시하는 방법을 알아보세요. 데이터 시각화 향상에 매우 유용합니다."
 "title": "Aspose.Slides for Python을 사용하여 차트에 백분율 레이블을 표시하는 방법 - 종합 가이드"

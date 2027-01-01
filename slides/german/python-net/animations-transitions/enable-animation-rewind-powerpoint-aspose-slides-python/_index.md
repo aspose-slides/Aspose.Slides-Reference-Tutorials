@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie die Animationsrücklauffunktion in PowerPoint-Folien mit Aspose.Slides für Python aktivieren. Verbessern Sie Ihre Präsentationen durch die nahtlose Wiedergabe von Animationen."
 "title": "So aktivieren Sie das Zurückspulen von Animationen in PowerPoint mit Aspose.Slides für Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 도형에 그림자 효과를 추가하여 PowerPoint 프레젠테이션을 더욱 돋보이게 하는 방법을 알아보세요. 단계별 가이드를 따라 슬라이드를 더욱 돋보이게 만들어 보세요."
 "title": "Aspose.Slides Python을 사용하여 PowerPoint에서 도형에 그림자 효과 추가"

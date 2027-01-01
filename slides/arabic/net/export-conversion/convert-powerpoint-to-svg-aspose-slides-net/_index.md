@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "تعرّف على كيفية تحويل عروض PowerPoint التقديمية إلى رسومات متجهية قابلة للتطوير (SVG) باستخدام Aspose.Slides لـ .NET. اكتشف التعليمات خطوة بخطوة وأفضل الممارسات."
 "title": "تحويل PowerPoint إلى SVG باستخدام Aspose.Slides .NET - دليل شامل"

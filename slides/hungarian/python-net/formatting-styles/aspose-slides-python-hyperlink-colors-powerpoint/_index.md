@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan szabhatod testre a hivatkozások színeit PowerPoint-bemutatókban az Aspose.Slides for Python segítségével. Javítsd diákat személyre szabott hivatkozásstílusokkal hatékonyan."
 "title": "Hogyan állítsunk be hiperhivatkozás színeit PowerPointban az Aspose.Slides for Python használatával"

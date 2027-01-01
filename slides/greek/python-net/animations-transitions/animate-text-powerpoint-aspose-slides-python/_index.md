@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Μάθετε πώς να δημιουργείτε κίνηση σε κείμενο στο PowerPoint με το Aspose.Slides για Python, βελτιώνοντας τις παρουσιάσεις σας με δυναμικά εφέ."
 "title": "Κίνηση κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python - Ένας οδηγός βήμα προς βήμα"

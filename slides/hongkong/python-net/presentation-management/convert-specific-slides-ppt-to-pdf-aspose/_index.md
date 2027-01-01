@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將特定的 PowerPoint 投影片轉換為 PDF。請按照我們的逐步指南來簡化您的簡報管理。"
 "title": "使用 Aspose.Slides for Python 將特定的 PowerPoint 投影片轉換為 PDF:逐步指南"

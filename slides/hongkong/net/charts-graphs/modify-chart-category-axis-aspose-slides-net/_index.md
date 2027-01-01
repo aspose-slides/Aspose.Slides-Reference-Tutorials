@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 修改 PowerPoint 中的圖表類別軸，增強簡報的資料可讀性和視覺吸引力。"
 "title": "如何使用 Aspose.Slides .NET 修改 PowerPoint 中的圖表分類軸"

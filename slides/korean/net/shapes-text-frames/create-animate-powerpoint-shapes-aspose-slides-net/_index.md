@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 도형을 프로그래밍 방식으로 만들고 애니메이션을 적용하는 방법을 알아보세요. 이 가이드에서는 자동 도형 만들기, 모핑 전환 적용, 프레젠테이션 저장 방법을 다룹니다."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint 도형을 만들고 애니메이션을 적용하는 포괄적인 가이드"

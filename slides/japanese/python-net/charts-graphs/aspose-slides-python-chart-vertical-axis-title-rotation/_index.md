@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用してプレゼンテーション内のグラフ タイトルの回転角度を調整し、読みやすさと美しさを向上させる方法を学習します。"
 "title": "Aspose.Slides for Python でグラフの縦軸タイトルの回転を設定する方法"

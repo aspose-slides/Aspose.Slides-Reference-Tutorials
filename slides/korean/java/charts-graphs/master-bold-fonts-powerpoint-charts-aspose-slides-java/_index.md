@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 차트 텍스트에 굵은 글꼴을 설정하여 PowerPoint 프레젠테이션을 더욱 돋보이게 하는 방법을 알아보세요. 이 단계별 가이드를 따라 시각적 효과와 명확성을 향상시켜 보세요."
 "title": "Aspose.Slides Java를 사용하여 PowerPoint 차트에서 굵은 글꼴 마스터하기: 종합 가이드"

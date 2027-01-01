@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u een consistente lettertypeweergave kunt garanderen bij het converteren van presentaties naar HTML met Aspose.Slides voor .NET door lettertypen rechtstreeks in te sluiten."
 "title": "Hoe u lettertypen in HTML koppelt met Aspose.Slides voor .NET: een stapsgewijze handleiding"

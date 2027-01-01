@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du ställer in språkattribut för text i former med Aspose.Slides för .NET. Den här guiden beskriver hur du lägger till automatiska former, anger språk-ID:n och sparar presentationer."
 "title": "Så här ställer du in språk i PowerPoint-former med hjälp av Aspose.Slides för .NET"

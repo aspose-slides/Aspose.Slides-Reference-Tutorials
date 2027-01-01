@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Lär dig förbättra PowerPoint-tabeller med Aspose.Slides för Python. Bemästra teckensnittshöjd, textjustering och vertikala texttyper."
 "title": "Bemästra PPTX-tabelltextformatering med Aspose.Slides Python: En omfattande guide"

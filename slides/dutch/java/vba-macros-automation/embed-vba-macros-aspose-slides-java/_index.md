@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Leer hoe u VBA-macro's toevoegt en configureert in PowerPoint-presentaties met Aspose.Slides voor Java. Stroomlijn uw dagelijkse taken met automatische diageneratie."
 "title": "VBA-macro's in PowerPoint insluiten met Aspose.Slides voor Java"

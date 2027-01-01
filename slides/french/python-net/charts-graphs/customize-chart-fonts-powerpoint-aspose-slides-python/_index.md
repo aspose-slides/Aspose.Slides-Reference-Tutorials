@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Apprenez à personnaliser les polices des graphiques dans vos présentations PowerPoint avec Aspose.Slides et Python. Suivez ce guide pour des étapes détaillées et des applications pratiques."
 "title": "Comment personnaliser les polices des graphiques dans PowerPoint avec Aspose.Slides pour Python"

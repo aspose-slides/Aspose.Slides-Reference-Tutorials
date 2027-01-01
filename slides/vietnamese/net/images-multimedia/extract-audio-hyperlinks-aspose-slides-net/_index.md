@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách dễ dàng trích xuất các tệp âm thanh nhúng từ siêu liên kết trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Làm theo hướng dẫn từng bước này để trích xuất đa phương tiện liền mạch."
 "title": "Cách trích xuất âm thanh từ siêu liên kết trong PowerPoint bằng Aspose.Slides cho .NET"

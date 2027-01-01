@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Unlock Your PowerPoint Presentations: Remove Write Protection Using Aspose.Slides for .NET"
 description: "Learn how to easily remove write protection from PowerPoint presentations using Aspose.Slides for .NET. Enhance your editing capabilities with our step-by-step guide."
 date: "2025-04-15"

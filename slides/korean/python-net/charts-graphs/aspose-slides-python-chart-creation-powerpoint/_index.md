@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint에서 차트를 만들고 조작하는 방법을 알아보세요. 역동적인 데이터 시각화로 프레젠테이션을 더욱 풍성하게 만들어 보세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 만들기 마스터하기"

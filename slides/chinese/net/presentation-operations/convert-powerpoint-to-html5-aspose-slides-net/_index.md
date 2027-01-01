@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "学习如何使用 Aspose.Slides for .NET 将 PowerPoint 演示文稿转换为带有动画的 HTML5 格式。本指南涵盖设置、转换技巧和实际应用。"
 "title": "使用 Aspose.Slides for .NET 将 PowerPoint 转换为 HTML5 — 开发人员指南"

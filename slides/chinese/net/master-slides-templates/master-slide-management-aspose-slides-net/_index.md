@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "学习如何使用 Aspose.Slides for .NET 以编程方式管理 PowerPoint 演示文稿中的幻灯片。本指南将帮助您自动创建幻灯片并通过索引访问幻灯片。"
 "title": "使用 Aspose.Slides for .NET 掌握 PowerPoint 演示文稿中的幻灯片管理"

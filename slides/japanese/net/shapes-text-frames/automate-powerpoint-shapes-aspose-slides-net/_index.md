@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使って PowerPoint の図形を自動化および変更する方法を学びましょう。この詳細なガイドで、プレゼンテーションの自動化の技術を習得しましょう。"
 "title": "Aspose.Slides for .NET を使用した PowerPoint 図形の自動化 - 総合ガイド"

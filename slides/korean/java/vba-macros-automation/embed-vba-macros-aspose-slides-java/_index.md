@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 VBA 매크로를 추가하고 구성하는 방법을 알아보세요. 자동 슬라이드 생성 기능으로 비즈니스 업무를 간소화하세요."
 "title": "Java용 Aspose.Slides를 사용하여 PowerPoint에 VBA 매크로 포함"

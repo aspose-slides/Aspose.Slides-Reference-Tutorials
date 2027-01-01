@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自定义星形效果，提升您的演示文稿效果。按照本分步指南，创建引人入胜的视觉效果。"
 "title": "如何使用 Aspose.Slides 在 .NET 演示文稿中创建和保存自定义星形"

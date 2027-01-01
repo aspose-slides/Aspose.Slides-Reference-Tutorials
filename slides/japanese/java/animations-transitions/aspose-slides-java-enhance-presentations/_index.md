@@ -305,5 +305,5 @@ A: API はデータをストリーミングし、`pres.dispose()` が呼び出�
 ## 関連チュートリアル
 
 - [Aspose.Slides for Java：PowerPoint プレゼンテーションにおける PPTX テーブルとテキスト操作のマスター](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Aspose.Slides for Java を使用して PowerPoint で動的テキストフレームを作成する方法](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Aspose.Slides for Java を使用して PowerPoint で動的テキストフレームを作成する方法
 - [Aspose.Slides for Java でテキストフレームに列を追加する](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

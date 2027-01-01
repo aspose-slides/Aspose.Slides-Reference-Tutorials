@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python을 사용하여 프레젠테이션에 차트를 추가하고, 서식을 지정하고, 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 차트 제목부터 축 서식까지 모든 것을 다룹니다."
 "title": "Python용 Aspose.Slides를 사용하여 프레젠테이션을 향상시키세요. 차트 생성 및 서식 지정 마스터하기"

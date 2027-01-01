@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Pythonを使って、PowerPointで四角形の作成と書式設定を自動化する方法を学びましょう。プレゼンテーションスキルを簡単に向上させましょう。"
 "title": "Aspose.Slides for Python を使用して PowerPoint で四角形を自動化する"

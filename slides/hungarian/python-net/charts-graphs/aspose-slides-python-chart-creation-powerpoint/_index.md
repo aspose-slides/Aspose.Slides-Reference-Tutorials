@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan hozhatsz létre és manipulálhatsz diagramokat PowerPointban az Aspose.Slides Pythonhoz segítségével. Dobd fel prezentációidat dinamikus adatvizualizációkkal."
 "title": "Diagramkészítés elsajátítása PowerPointban az Aspose.Slides Pythonhoz segítségével"

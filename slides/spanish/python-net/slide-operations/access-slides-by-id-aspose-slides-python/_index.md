@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a acceder y modificar diapositivas de PowerPoint de forma eficiente mediante identificadores de diapositiva con Aspose.Slides para Python. Comience con esta guía completa."
 "title": "Acceder y modificar diapositivas de PowerPoint por ID usando Aspose.Slides en Python"

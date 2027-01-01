@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak sunum slaytlarınızdaki SVG şekillerini nasıl biçimlendireceğinizi ve benzersiz şekilde nasıl tanımlayacağınızı öğrenin. Bu kılavuz, özel bir SVG şekil biçimlendirme denetleyicisinin kurulumunu, uygulanmasını ve pratik uygulamaları kapsar."
 "title": "Aspose.Slides for .NET'te Özel SVG Şekil Biçimlendirmesi Nasıl Uygulanır"

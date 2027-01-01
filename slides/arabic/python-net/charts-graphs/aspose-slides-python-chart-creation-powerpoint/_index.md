@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعلّم كيفية إنشاء الرسوم البيانية ومعالجتها في PowerPoint باستخدام Aspose.Slides للغة بايثون. حسّن عروضك التقديمية بتصورات بيانات ديناميكية."
 "title": "إتقان إنشاء المخططات البيانية في PowerPoint باستخدام Aspose.Slides لـ Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET에서 글꼴 대체 규칙을 구현하여 다양한 언어와 스크립트에서 프레젠테이션의 텍스트가 올바르게 표시되는지 확인하는 방법을 알아보세요."
 "title": "Aspose.Slides for .NET에서 글꼴 대체 규칙을 설정하는 방법 - 포괄적인 가이드"

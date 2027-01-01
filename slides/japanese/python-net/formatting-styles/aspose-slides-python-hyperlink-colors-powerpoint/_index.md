@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションのハイパーリンクの色をカスタマイズする方法を学びましょう。パーソナライズされたリンクスタイルでスライドを効果的に強化しましょう。"
 "title": "Aspose.Slides for Python を使用して PowerPoint でハイパーリンクの色を設定する方法"

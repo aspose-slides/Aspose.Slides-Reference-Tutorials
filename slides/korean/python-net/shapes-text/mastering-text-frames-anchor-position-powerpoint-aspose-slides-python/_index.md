@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides와 Python을 사용하여 PowerPoint 슬라이드에서 텍스트 프레임의 앵커 위치를 설정하는 방법을 알아보세요. 전문적인 결과를 얻으려면 텍스트 정렬과 프레젠테이션 디자인을 마스터하세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트 프레임의 앵커 위치를 설정하는 방법"

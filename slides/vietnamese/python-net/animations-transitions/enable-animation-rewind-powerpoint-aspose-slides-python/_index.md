@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách bật tính năng tua lại hoạt ảnh trong slide PowerPoint bằng Aspose.Slides for Python. Cải thiện bài thuyết trình của bạn bằng cách cho phép hoạt ảnh phát lại liền mạch."
 "title": "Cách bật tua lại hoạt ảnh trong PowerPoint bằng Aspose.Slides cho Python"

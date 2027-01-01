@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je vormen in PowerPoint-presentaties kunt vullen met afbeeldingen met Aspose.Slides voor Python. Verbeter je dia's met deze stapsgewijze tutorial."
 "title": "Vormen vullen met afbeeldingen in PowerPoint met Aspose.Slides voor Python: een stapsgewijze handleiding"

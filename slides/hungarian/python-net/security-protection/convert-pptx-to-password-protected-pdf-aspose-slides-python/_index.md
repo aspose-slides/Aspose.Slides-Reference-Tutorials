@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Ismerje meg, hogyan konvertálhat biztonságosan PowerPoint-bemutatókat jelszóval védett PDF-fájlokká az Aspose.Slides for Python segítségével."
 "title": "PPTX fájlok konvertálása jelszóval védett PDF-be az Aspose.Slides használatával Pythonban"

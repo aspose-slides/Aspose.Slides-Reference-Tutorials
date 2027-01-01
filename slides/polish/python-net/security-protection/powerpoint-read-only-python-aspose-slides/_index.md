@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak ustawić prezentacje PowerPoint jako tylko do odczytu i programowo zliczać slajdy za pomocą Aspose.Slides dla Pythona. Idealne do bezpiecznego udostępniania dokumentów i automatycznego raportowania."
 "title": "Ustaw PowerPoint jako tylko do odczytu i zlicz slajdy za pomocą Pythona używając Aspose.Slides"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 슬라이드 ID를 사용하여 PowerPoint 프레젠테이션의 슬라이드에 효율적으로 액세스하고 수정하는 방법을 알아보세요. 이 포괄적인 가이드로 시작해 보세요."
 "title": "Python에서 Aspose.Slides를 사용하여 ID로 PowerPoint 슬라이드에 액세스하고 수정하기"

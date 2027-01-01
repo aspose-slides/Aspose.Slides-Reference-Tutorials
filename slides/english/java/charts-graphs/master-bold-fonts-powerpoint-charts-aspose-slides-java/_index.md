@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mastering Bold Fonts in PowerPoint Charts with Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to enhance your PowerPoint presentations by setting bold fonts in chart text using Aspose.Slides for Java. Follow this step-by-step guide to improve visual impact and clarity."
 date: "2025-04-17"

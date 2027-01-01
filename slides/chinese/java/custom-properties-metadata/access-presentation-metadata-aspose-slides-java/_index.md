@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 无需密码即可访问演示文稿元数据。简化您的工作流程并高效获取关键见解。"
 "title": "使用 Aspose.Slides for Java 无需密码即可访问演示文稿元数据"

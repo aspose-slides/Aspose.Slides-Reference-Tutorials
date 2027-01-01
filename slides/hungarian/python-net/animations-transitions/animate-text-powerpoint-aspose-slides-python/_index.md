@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan animálhatsz szöveget PowerPointban az Aspose.Slides Pythonhoz segítségével, és hogyan teheted még teljesebbé prezentációidat dinamikus effektusokkal."
 "title": "Szöveg animálása PowerPointban az Aspose.Slides for Python használatával – lépésről lépésre útmutató"

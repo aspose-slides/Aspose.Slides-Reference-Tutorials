@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Aspose.Slides with Python kullanarak PowerPoint sunumlarındaki grafik yazı tiplerini nasıl özelleştireceğinizi öğrenin. Ayrıntılı adımlar ve pratik uygulamalar için bu kılavuzu izleyin."
 "title": "Aspose.Slides for Python Kullanılarak PowerPoint'te Grafik Yazı Tipleri Nasıl Özelleştirilir"

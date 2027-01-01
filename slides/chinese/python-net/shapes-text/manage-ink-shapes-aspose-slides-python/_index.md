@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 自动自定义 PowerPoint 演示文稿中的墨水形状。提升幻灯片的视觉吸引力和参与度。"
 "title": "使用 Aspose.Slides for Python 管理 PowerPoint 中的墨水形状——综合指南"

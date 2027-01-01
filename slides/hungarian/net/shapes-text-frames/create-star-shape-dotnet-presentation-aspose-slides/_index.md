@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerd meg, hogyan teheted egyedi csillagalakzatokkal gazdagabbá prezentációidat az Aspose.Slides for .NET segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a lebilincselő vizuális elemek létrehozásához."
 "title": "Hogyan hozhatunk létre és menthetünk egyéni csillagalakzatokat .NET prezentációkban az Aspose.Slides használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 将演示文稿注释无缝渲染为图像。本指南涵盖从设置到自定义的所有内容，旨在增强您的演示文稿工作流程。"
 "title": "使用 Aspose.Slides .NET 将演示文稿注释渲染为图像——综合指南"

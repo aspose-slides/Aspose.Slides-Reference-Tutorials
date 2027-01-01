@@ -359,6 +359,6 @@ A: Nej, Aspose.Slides for Java .NET‑wrappern hanterar typkonvertering automati
 
 ## Relaterade handledningar
 
-- [Hur man bäddar in diagram i .NET-presentationer med Aspose.Slides för effektiv datavisualisering](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Hur man hämtar diagrammets datakälltyp med Aspose.Slides för .NET – Diagram & grafer](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Hur man bäddar in diagram i .NET-presentationer med Aspose.Slides för effektiv datavisualisering
+- Hur man hämtar diagrammets datakälltyp med Aspose.Slides för .NET – Diagram & grafer
 - [Behärska skapande och manipulering av diagramserier med Aspose.Slides .NET för effektiv datavisualisering](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

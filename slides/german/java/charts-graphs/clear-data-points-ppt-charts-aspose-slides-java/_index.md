@@ -261,6 +261,6 @@ Mit diesen Ressourcen sind Sie bereit, Diagrammdatenpunkte in Ihren Java‑Anwen
 
 ## Verwandte Tutorials
 
-- [Wie man PowerPoint‑Diagrammdaten mit Aspose.Slides für Java bearbeitet: Ein umfassender Leitfaden](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Wie man PowerPoint‑Diagrammdaten mit Aspose.Slides für Java bearbeitet: Ein umfassender Leitfaden
 - [Wie man ein Diagramm zu PowerPoint mit Aspose.Slides für Java hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Spezifische Diagramm‑Serien‑Datenpunkte in Java Slides löschen](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

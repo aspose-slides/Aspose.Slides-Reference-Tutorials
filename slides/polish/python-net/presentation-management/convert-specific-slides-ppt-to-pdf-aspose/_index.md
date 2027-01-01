@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak konwertować określone slajdy programu PowerPoint do pliku PDF za pomocą Aspose.Slides for Python. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby usprawnić zarządzanie prezentacjami."
 "title": "Konwertuj określone slajdy programu PowerPoint do formatu PDF za pomocą Aspose.Slides dla języka Python — przewodnik krok po kroku"

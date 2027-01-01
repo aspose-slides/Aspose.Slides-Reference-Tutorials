@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "学习如何使用 Aspose.Slides for .NET 添加具有相对缩放比例的图片框架。本指南涵盖设置、图像处理和缩放技术。"
 "title": "如何在 Aspose.Slides .NET 中添加具有相对缩放比例的图片框架——分步指南"

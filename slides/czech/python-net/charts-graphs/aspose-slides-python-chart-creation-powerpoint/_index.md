@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak vytvářet a manipulovat s grafy v PowerPointu pomocí Aspose.Slides pro Python. Vylepšete své prezentace dynamickými vizualizacemi dat."
 "title": "Zvládnutí tvorby grafů v PowerPointu s Aspose.Slides pro Python"

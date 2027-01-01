@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động thêm hình dạng đường thẳng vào slide PowerPoint bằng Aspose.Slides for .NET. Làm theo hướng dẫn này để biết hướng dẫn từng bước và mẹo."
 "title": "Cách Thêm Hình Dạng Đường Vào Slide PowerPoint Sử Dụng Aspose.Slides .NET: Hướng Dẫn Từng Bước"

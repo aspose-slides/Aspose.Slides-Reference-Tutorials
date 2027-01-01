@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Effektivisera ditt presentationsarbetsflöde med Aspose.Slides för Java. Lär dig automatisera skapandet av kataloger och spara presentationer effektivt."
 "title": "Automatisera sparning av presentationer i Java med Aspose.Slides – en steg-för-steg-guide"

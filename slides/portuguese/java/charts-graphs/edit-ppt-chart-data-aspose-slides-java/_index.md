@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aprenda a editar dados de gráficos com eficiência em apresentações do PowerPoint usando o Aspose.Slides para Java. Este guia aborda configuração, exemplos de código e práticas recomendadas."
 "title": "Como editar dados de gráficos do PowerPoint usando Aspose.Slides para Java - Um guia completo"

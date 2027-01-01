@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint 표를 만드는 방법을 알아보세요. 이 단계별 가이드는 과정을 간소화하여 프레젠테이션의 일관성을 보장합니다."
 "title": "Aspose.Slides와 Python을 사용하여 PowerPoint 표 만들기 - 단계별 가이드"

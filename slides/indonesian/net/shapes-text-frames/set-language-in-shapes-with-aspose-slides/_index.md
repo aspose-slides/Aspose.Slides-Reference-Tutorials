@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara mengatur atribut bahasa untuk teks dalam bentuk menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup penambahan bentuk otomatis, pengaturan ID bahasa, dan penyimpanan presentasi."
 "title": "Cara Mengatur Bahasa dalam Bentuk PowerPoint Menggunakan Aspose.Slides untuk .NET"

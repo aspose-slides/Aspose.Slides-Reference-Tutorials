@@ -365,5 +365,5 @@ A: Eine temporäre Lizenz reicht für Evaluierungen; für Produktions‑Deployme
 ## Verwandte Tutorials
 
 - [How to Add Chart to PowerPoint Using Aspose.Slides for Java: A Step‑By‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

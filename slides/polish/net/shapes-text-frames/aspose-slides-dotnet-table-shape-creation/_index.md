@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Dowiedz się, jak tworzyć dynamiczne tabele i kształty w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby zwiększyć atrakcyjność wizualną."
 "title": "Tworzenie tabel i kształtów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"

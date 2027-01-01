@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Scopri come regolare la trasparenza delle ombreggiature del testo in PowerPoint utilizzando Aspose.Slides per .NET. Migliora l'impatto visivo delle tue diapositive con esempi di codice C# passo passo e applicazioni pratiche."
 "title": "Come regolare la trasparenza dell'ombreggiatura del testo in PowerPoint utilizzando Aspose.Slides per .NET"

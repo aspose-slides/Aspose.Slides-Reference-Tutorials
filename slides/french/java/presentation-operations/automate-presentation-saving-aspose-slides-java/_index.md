@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Optimisez vos présentations avec Aspose.Slides pour Java. Apprenez à automatiser la création de répertoires et à enregistrer efficacement vos présentations."
 "title": "Automatiser l'enregistrement des présentations en Java avec Aspose.Slides: un guide étape par étape"

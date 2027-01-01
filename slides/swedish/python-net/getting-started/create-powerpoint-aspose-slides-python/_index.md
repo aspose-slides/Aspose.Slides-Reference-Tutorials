@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du automatiserar PowerPoint-presentationer med Aspose.Slides för Python. Den här guiden beskriver hur du enkelt konfigurerar, skapar bilder, lägger till former och sparar din presentation."
 "title": "Skapa PowerPoint-presentationer med Aspose.Slides för Python - En komplett guide"

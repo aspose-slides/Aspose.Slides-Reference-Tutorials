@@ -312,5 +312,5 @@ A: A API transmite dados e libera recursos quando `pres.dispose()` é chamado, o
 ## Tutoriais relacionados
 
 - [Aspose.Slides for Java: Domine a Manipulação de Tabelas e Texto PPTX em Apresentações PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Como Criar Quadros de Texto Dinâmicos no PowerPoint Usando Aspose.Slides for Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Como Criar Quadros de Texto Dinâmicos no PowerPoint Usando Aspose.Slides for Java
 - [Adicionar Colunas em Quadros de Texto usando Aspose.Slides for Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

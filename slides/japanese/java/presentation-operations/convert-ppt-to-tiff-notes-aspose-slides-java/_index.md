@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションをメモ付きの高品質な TIFF 画像に変換する方法を学びます。プレゼンテーションのコンテンツをアーカイブして共有するのに最適です。"
 "title": "Aspose.Slides for Java で PPT をメモ付き TIFF に変換する"

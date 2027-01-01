@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "使用 Aspose.Slides for Java 簡化您的簡報工作流程。學習自動建立目錄並有效地保存簡報。"
 "title": "使用 Aspose.Slides 自動儲存 Java 中的簡報逐步指南"

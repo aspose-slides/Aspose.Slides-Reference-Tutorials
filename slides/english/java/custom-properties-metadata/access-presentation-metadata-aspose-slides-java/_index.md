@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Access Presentation Metadata Without a Password Using Aspose.Slides for Java"
 description: "Learn how to access presentation metadata without a password using Aspose.Slides for Java. Streamline your workflow and unlock critical insights efficiently."
 date: "2025-04-17"

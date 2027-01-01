@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du programmatiskt hanterar bilder i PowerPoint-presentationer med Aspose.Slides för .NET. Automatisera skapandet av bilder och få åtkomst till bilder via index med den här omfattande guiden."
 "title": "Hantering av huvudbilder i PowerPoint-presentationer med Aspose.Slides för .NET"

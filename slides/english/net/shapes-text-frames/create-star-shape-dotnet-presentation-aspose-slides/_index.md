@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Create and Save Custom Star Shapes in .NET Presentations Using Aspose.Slides"
 description: "Learn how to enhance your presentations with custom star shapes using Aspose.Slides for .NET. Follow this step-by-step guide to create engaging visuals."
 date: "2025-04-16"

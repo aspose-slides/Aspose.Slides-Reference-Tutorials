@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara menghapus segmen dari bentuk geometri menggunakan Aspose.Slides untuk Python, menyempurnakan desain presentasi Anda dengan visual yang disesuaikan."
 "title": "Cara Menghapus Segmen dari Bentuk Menggunakan Aspose.Slides di Python"

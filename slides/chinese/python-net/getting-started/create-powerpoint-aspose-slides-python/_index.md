@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 自动化 PowerPoint 演示文稿。本指南涵盖设置、创建幻灯片、添加形状以及轻松保存演示文稿。"
 "title": "使用 Aspose.Slides for Python 创建 PowerPoint 演示文稿 - 完整指南"

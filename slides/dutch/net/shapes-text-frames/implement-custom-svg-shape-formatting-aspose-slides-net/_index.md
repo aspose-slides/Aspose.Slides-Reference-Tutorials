@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u SVG-vormen in uw presentatieslides kunt opmaken en uniek kunt identificeren met Aspose.Slides voor .NET. Deze handleiding behandelt het instellen en implementeren van een aangepaste controller voor SVG-vormopmaak en praktische toepassingen."
 "title": "Aangepaste SVG-vormopmaak implementeren in Aspose.Slides voor .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Apprenez à supprimer des segments de formes géométriques à l'aide d'Aspose.Slides pour Python, en améliorant vos conceptions de présentation avec des visuels personnalisés."
 "title": "Comment supprimer un segment de formes avec Aspose.Slides en Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "学习使用 Aspose.Slides for Python 增强 PowerPoint 表格。掌握字体高度、文本对齐方式和垂直文本类型。"
 "title": "掌握使用 Aspose.Slides Python 进行 PPTX 表格文本格式化的综合指南"

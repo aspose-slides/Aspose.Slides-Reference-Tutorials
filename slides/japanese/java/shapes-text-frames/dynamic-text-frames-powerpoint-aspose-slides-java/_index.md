@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Javaを使ってPowerPointのテキストフレーム作成を自動化する方法を学びましょう。このガイドでは、セットアップ、コーディング例、そして実践的な応用例を解説します。"
 "title": "Aspose.Slides for Java を使用して PowerPoint で動的なテキストフレームを作成する方法"

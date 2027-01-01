@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan tölthetsz ki alakzatokat képekkel PowerPoint-bemutatókban az Aspose.Slides for Python segítségével. Dobd fel a diáidat ezzel a lépésről lépésre szóló oktatóanyaggal."
 "title": "Alakzatok kitöltése képekkel PowerPointban az Aspose.Slides for Python használatával – lépésről lépésre útmutató"

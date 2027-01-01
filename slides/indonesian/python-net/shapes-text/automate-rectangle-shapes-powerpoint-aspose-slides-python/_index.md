@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara mengotomatiskan pembuatan dan pemformatan bentuk persegi panjang di PowerPoint dengan Aspose.Slides untuk Python. Tingkatkan keterampilan presentasi Anda dengan mudah."
 "title": "Mengotomatiskan Bentuk Persegi Panjang di PowerPoint Menggunakan Aspose.Slides untuk Python"

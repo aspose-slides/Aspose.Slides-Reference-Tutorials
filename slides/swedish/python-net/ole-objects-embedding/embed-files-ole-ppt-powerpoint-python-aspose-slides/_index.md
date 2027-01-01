@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du bäddar in filer som ZIP-arkiv i PowerPoint-bilder som OLE-objekt med hjälp av Python och Aspose.Slides. Förbättra din presentationsinteraktivitet idag."
 "title": "Hur man bäddar in filer som OLE-objekt i PowerPoint med hjälp av Python och Aspose.Slides"

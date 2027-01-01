@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Lär dig hur du automatiserar borttagningen av anteckningar från alla bilder i dina presentationer med Aspose.Slides för Java. Effektivisera ditt arbetsflöde och spara tid med vår steg-för-steg-guide."
 "title": "Ta effektivt bort anteckningar från bilder med Aspose.Slides för Java"

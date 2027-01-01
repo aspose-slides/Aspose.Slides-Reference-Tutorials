@@ -312,5 +312,5 @@ A: API mem-stream data dan melepaskan sumber daya saat `pres.dispose()` dipanggi
 ## Tutorial terkait
 
 - [Aspose.Slides untuk Java: Menguasai Manipulasi Tabel & Teks PPTX dalam Presentasi PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Cara Membuat Text Frame Dinamis di PowerPoint Menggunakan Aspose.Slides untuk Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Cara Membuat Text Frame Dinamis di PowerPoint Menggunakan Aspose.Slides untuk Java
 - [Menambahkan Kolom dalam Text Frame menggunakan Aspose.Slides untuk Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

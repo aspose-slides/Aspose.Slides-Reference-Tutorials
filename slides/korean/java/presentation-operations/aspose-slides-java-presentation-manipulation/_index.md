@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides를 Java와 함께 사용하여 프레젠테이션 관리를 자동화하는 방법을 알아보세요. PowerPoint 파일을 쉽게 로드, 조작 및 저장할 수 있습니다."
 "title": "PowerPoint 관리를 위한 Aspose.Slides Java 마스터하기: 프레젠테이션을 손쉽게 로드, 편집 및 저장"

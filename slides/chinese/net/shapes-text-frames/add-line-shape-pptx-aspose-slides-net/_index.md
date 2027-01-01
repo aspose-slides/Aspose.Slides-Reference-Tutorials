@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 自动向 PowerPoint 幻灯片添加线条形状。请按照本指南获取分步说明和技巧。"
 "title": "如何使用 Aspose.Slides .NET 在 PowerPoint 幻灯片中添加线条形状——分步指南"

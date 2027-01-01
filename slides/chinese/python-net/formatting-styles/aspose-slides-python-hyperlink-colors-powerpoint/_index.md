@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 自定义 PowerPoint 演示文稿中的超链接颜色。使用个性化链接样式高效地增强您的幻灯片效果。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中设置超链接颜色"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java を使用して、プレゼンテーションのすべてのスライドからメモを自動削除する方法を学びましょう。ステップバイステップのガイドでワークフローを効率化し、時間を節約しましょう。"
 "title": "Aspose.Slides for Java を使用してスライドからメモを効率的に削除する"

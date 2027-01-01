@@ -363,5 +363,5 @@ A: 평가용 임시 라이선스로 충분하지만, 프로덕션 배포에는 �
 ## 관련 튜토리얼
 
 - [Aspose.Slides for Java를 사용해 PowerPoint에 차트 추가하기: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Aspose.Slides for Java로 PowerPoint 차트 데이터 편집하기: 종합 가이드](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java로 PowerPoint 차트 데이터 편집하기: 종합 가이드
 - [Aspose.Slides for Java를 사용해 PowerPoint 차트에 애니메이션 추가하기 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

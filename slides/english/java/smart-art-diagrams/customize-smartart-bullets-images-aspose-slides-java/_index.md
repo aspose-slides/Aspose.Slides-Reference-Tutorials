@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Customize SmartArt Bullets with Images Using Aspose.Slides for Java | Step-by-Step Guide"
 description: "Learn how to enhance your presentations by customizing SmartArt bullets with images using Aspose.Slides for Java. Follow this step-by-step guide for a professional look."
 date: "2025-04-18"

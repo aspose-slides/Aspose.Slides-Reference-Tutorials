@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan távolíthatod el egyszerűen az írásvédelmet a PowerPoint-bemutatókból az Aspose.Slides for .NET segítségével. Bővítsd szerkesztési képességeidet lépésről lépésre bemutató útmutatónkkal."
 "title": "PowerPoint-bemutatók feloldása és írásvédelem eltávolítása az Aspose.Slides for .NET segítségével"

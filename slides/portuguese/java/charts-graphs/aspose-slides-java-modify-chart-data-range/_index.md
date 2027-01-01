@@ -238,6 +238,6 @@ A: Uma licença de avaliação gratuita é suficiente para desenvolvimento e tes
 
 ## Tutoriais Relacionados
 
-- [Como Editar Dados de Gráficos PowerPoint Usando Aspose.Slides para Java: Um Guia Abrangente](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Como Editar Dados de Gráficos PowerPoint Usando Aspose.Slides para Java: Um Guia Abrangente
 - [Como Adicionar Gráficos ao PowerPoint Usando Aspose.Slides para Java: Um Guia Passo a Passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animar Gráficos PowerPoint Usando Aspose.Slides para Java – Um Guia Passo a Passo](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

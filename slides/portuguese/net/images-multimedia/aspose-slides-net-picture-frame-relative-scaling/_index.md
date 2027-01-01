@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a adicionar molduras com escala relativa usando o Aspose.Slides para .NET. Este guia aborda configuração, tratamento de imagens e técnicas de escala."
 "title": "Como adicionar molduras com escala relativa no Aspose.Slides .NET - Um guia passo a passo"

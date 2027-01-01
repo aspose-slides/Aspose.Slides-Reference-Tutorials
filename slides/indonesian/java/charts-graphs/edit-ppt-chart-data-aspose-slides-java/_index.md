@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Pelajari cara mengedit data bagan secara efisien dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, contoh kode, dan praktik terbaik."
 "title": "Cara Mengedit Data Bagan PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"

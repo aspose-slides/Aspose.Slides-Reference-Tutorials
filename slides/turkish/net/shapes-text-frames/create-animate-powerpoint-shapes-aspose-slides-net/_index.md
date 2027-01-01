@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te şekilleri programlı olarak nasıl oluşturacağınızı ve canlandıracağınızı öğrenin. Bu kılavuz, Otomatik Şekiller oluşturmayı, Morph geçişlerini uygulamayı ve sunumları kaydetmeyi kapsar."
 "title": "Aspose.Slides for .NET ile PowerPoint Şekilleri Oluşturun ve Hareketlendirin Kapsamlı Bir Kılavuz"

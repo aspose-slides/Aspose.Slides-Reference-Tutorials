@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie die Ankerposition von Textrahmen in PowerPoint-Folien mit Aspose.Slides und Python festlegen. Meistern Sie Textausrichtung und Präsentationsdesign für professionelle Ergebnisse."
 "title": "So legen Sie die Ankerposition von Textrahmen in PowerPoint mit Aspose.Slides für Python fest"

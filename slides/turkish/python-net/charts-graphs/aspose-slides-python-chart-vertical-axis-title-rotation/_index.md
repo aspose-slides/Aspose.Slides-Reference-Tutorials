@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python'ı kullanarak sunumlardaki grafik başlıklarının dönüş açısını nasıl ayarlayacağınızı öğrenin, böylece okunabilirliği ve estetiği artırın."
 "title": "Python için Aspose.Slides'ta Bir Grafiğin Dikey Eksen Başlığı Dönmesi Nasıl Ayarlanır"

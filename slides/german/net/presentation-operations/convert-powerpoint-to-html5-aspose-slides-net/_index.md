@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für .NET in HTML5 mit Animationen konvertieren. Diese Anleitung behandelt Einrichtung, Konvertierungstechniken und praktische Anwendungen."
 "title": "Konvertieren Sie PowerPoint in HTML5 mit Aspose.Slides für .NET – Ein Entwicklerhandbuch"

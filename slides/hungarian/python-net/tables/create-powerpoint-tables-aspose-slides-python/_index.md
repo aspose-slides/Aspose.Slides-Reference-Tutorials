@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan hozhatsz létre PowerPoint-táblázatokat az Aspose.Slides Pythonhoz segítségével. Ez a lépésről lépésre haladó útmutató leegyszerűsíti a folyamatot, biztosítva a prezentációid egységességét."
 "title": "PowerPoint-táblázatok létrehozása Aspose.Slides és Python használatával – lépésről lépésre útmutató"

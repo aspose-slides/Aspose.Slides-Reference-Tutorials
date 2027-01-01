@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe je programmatisch vormen in PowerPoint kunt maken en animeren met Aspose.Slides voor .NET. Deze handleiding behandelt het maken van AutoVormen, het toepassen van Morphing-overgangen en het opslaan van presentaties."
 "title": "Maak en animeer PowerPoint-vormen met Aspose.Slides voor .NET: een uitgebreide handleiding"

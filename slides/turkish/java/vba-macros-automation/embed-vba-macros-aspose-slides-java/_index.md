@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarına VBA makrolarını nasıl ekleyeceğinizi ve yapılandıracağınızı öğrenin. Otomatik slayt oluşturma ile iş görevlerinizi kolaylaştırın."
 "title": "Aspose.Slides for Java Kullanarak PowerPoint'e VBA Makrolarını Gömün"

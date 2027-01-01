@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Python için Aspose.Slides'ı kullanarak geometrik şekillerden segmentleri nasıl kaldıracağınızı öğrenin ve sunum tasarımlarınızı özelleştirilmiş görsellerle zenginleştirin."
 "title": "Python'da Aspose.Slides Kullanarak Şekillerden Bir Segment Nasıl Kaldırılır"

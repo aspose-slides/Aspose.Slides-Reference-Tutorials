@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Dowiedz się, jak dodawać i konfigurować makra VBA w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java. Usprawnij zadania biznesowe dzięki automatycznemu generowaniu slajdów."
 "title": "Osadzanie makr VBA w programie PowerPoint za pomocą Aspose.Slides dla języka Java"

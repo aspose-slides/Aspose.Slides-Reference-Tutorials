@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak upravovat osy kategorií grafů v PowerPointu pomocí Aspose.Slides pro .NET, a vylepšit tak čitelnost dat a vizuální atraktivitu vaší prezentace."
 "title": "Jak upravit osu kategorií grafu v PowerPointu pomocí Aspose.Slides .NET"

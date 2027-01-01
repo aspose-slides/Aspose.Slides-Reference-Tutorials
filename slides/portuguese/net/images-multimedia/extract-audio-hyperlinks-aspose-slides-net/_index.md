@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a extrair facilmente arquivos de áudio incorporados de hiperlinks em apresentações do PowerPoint usando o Aspose.Slides para .NET. Siga este guia passo a passo para uma extração de multimídia sem complicações."
 "title": "Como extrair áudio de hiperlinks no PowerPoint usando Aspose.Slides para .NET"

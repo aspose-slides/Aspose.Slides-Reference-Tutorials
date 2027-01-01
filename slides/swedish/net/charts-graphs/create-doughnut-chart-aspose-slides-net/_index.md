@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du skapar dynamiska ringdiagram med Aspose.Slides för .NET. Följ den här guiden för steg-för-steg-instruktioner, inklusive installation och avancerade funktioner."
 "title": "Steg-för-steg-guide Skapa ett ringdiagram med Aspose.Slides .NET | Diagram och grafer"

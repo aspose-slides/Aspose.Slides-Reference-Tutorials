@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Naučte se, jak snadno zobrazit procentuální popisky v grafech v prezentacích PowerPointu pomocí Aspose.Slides pro Python. Ideální pro vylepšení vizualizace dat."
 "title": "Jak zobrazit procentuální popisky v grafech pomocí Aspose.Slides pro Python – Komplexní průvodce"

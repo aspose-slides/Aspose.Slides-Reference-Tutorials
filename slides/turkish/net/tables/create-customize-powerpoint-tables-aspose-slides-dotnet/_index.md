@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint tablo oluşturma ve özelleştirme işlemlerini nasıl otomatikleştireceğinizi öğrenin; böylece zamandan tasarruf edin ve tutarlı biçimlendirme sağlayın."
 "title": "Aspose.Slides for .NET Kullanarak PowerPoint Tabloları Oluşturun ve Özelleştirin"

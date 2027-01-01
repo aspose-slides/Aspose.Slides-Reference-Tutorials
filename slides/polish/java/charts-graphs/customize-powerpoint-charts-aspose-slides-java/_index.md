@@ -245,5 +245,5 @@ A5: Wersja trial może dodawać znaki wodne i ograniczać niektóre funkcje prem
 ## Powiązane samouczki
 
 - [Utwórz i dostosuj linie trendu wykresów Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides dla Javy: Kompletny przewodnik](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides dla Javy: Kompletny przewodnik
 - [Jak obrócić tytuły osi wykresu w PowerPoint przy użyciu Aspose.Slides dla Javy: Przewodnik krok po kroku](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

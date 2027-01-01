@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "تعرّف على كيفية تحويل عروض PowerPoint التقديمية إلى HTML5 مع الرسوم المتحركة باستخدام Aspose.Slides لـ .NET. يغطي هذا الدليل الإعداد وتقنيات التحويل والتطبيقات العملية."
 "title": "تحويل PowerPoint إلى HTML5 باستخدام Aspose.Slides لـ .NET - دليل المطور"

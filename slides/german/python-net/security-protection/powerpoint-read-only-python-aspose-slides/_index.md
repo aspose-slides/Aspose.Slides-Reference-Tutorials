@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie PowerPoint-Präsentationen schreibgeschützt machen und Folien mit Aspose.Slides für Python programmgesteuert zählen. Perfekt für sicheren Dokumentenaustausch und automatisierte Berichterstattung."
 "title": "Setzen Sie PowerPoint auf schreibgeschützt und zählen Sie Folien mit Python mithilfe von Aspose.Slides"

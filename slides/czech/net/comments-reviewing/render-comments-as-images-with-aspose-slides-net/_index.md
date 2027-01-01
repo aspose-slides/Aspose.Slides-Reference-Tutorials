@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak bezproblémově vykreslit komentáře k prezentacím jako obrázky pomocí Aspose.Slides pro .NET. Tato příručka pokrývá vše od nastavení až po přizpůsobení a vylepšuje tak váš pracovní postup při prezentacích."
 "title": "Vykreslení komentářů k prezentacím jako obrázků pomocí Aspose.Slides .NET – Komplexní průvodce"

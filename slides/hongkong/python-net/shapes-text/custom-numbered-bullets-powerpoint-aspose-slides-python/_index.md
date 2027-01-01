@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中建立自訂編號項目符號清單。使用獨特的格式增強您的簡報。"
 "title": "使用 Aspose.Slides for Python 在 PowerPoint 中自訂編號項目符號列表"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 슬라이드에서 애니메이션 되감기 기능을 활성화하는 방법을 알아보세요. 애니메이션을 매끄럽게 재생하여 프레젠테이션을 더욱 풍성하게 만들어 보세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 애니메이션 되감기를 활성화하는 방법"

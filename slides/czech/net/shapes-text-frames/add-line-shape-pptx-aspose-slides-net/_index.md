@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak automatizovat přidávání čárových tvarů do slajdů PowerPointu pomocí Aspose.Slides pro .NET. Postupujte podle této příručky, která obsahuje podrobné pokyny a tipy."
 "title": "Jak přidat tvar čáry do snímků PowerPointu pomocí Aspose.Slides .NET – Podrobný návod"

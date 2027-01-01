@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a automatizar a criação e a personalização de tabelas do PowerPoint usando o Aspose.Slides para .NET, economizando tempo e garantindo uma formatação consistente."
 "title": "Crie e personalize tabelas do PowerPoint usando Aspose.Slides para .NET"

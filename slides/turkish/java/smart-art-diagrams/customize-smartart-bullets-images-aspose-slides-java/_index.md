@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak SmartArt madde işaretlerini görsellerle özelleştirerek sunumlarınızı nasıl geliştireceğinizi öğrenin. Profesyonel bir görünüm için bu adım adım kılavuzu izleyin."
 "title": "Aspose.Slides for Java Kullanarak SmartArt Madde İşaretlerini Resimlerle Özelleştirme | Adım Adım Kılavuz"

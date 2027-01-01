@@ -241,6 +241,6 @@ A: Μια άδεια δωρεάν δοκιμής είναι επαρκής γι�
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να επεξεργαστείτε δεδομένα γραφήματος PowerPoint χρησιμοποιώντας Aspose.Slides για Java: Ένας ολοκληρωμένος οδηγός](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Πώς να επεξεργαστείτε δεδομένα γραφήματος PowerPoint χρησιμοποιώντας Aspose.Slides για Java: Ένας ολοκληρωμένος οδηγός
 - [Πώς να προσθέσετε γραφήματα σε PowerPoint χρησιμοποιώντας Aspose.Slides για Java: Οδηγός βήμα‑βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Κινούμενα γραφήματα PowerPoint χρησιμοποιώντας Aspose.Slides για Java – Οδηγός βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

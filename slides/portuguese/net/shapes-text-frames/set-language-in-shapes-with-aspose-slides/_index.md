@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a definir atributos de idioma para texto em formas usando o Aspose.Slides para .NET. Este guia aborda como adicionar formas automáticas, definir IDs de idioma e salvar apresentações."
 "title": "Como definir o idioma em formas do PowerPoint usando Aspose.Slides para .NET"

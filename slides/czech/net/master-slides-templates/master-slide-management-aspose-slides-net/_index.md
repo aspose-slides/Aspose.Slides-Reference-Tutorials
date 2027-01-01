@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak programově spravovat snímky v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Automatizujte vytváření snímků a zpřístupněte snímky podle indexu s touto komplexní příručkou."
 "title": "Zvládněte správu snímků v prezentacích PowerPointu pomocí Aspose.Slides pro .NET"

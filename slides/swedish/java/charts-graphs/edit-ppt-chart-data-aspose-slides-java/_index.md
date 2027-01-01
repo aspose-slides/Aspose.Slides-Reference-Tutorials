@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Lär dig hur du effektivt redigerar diagramdata i PowerPoint-presentationer med Aspose.Slides för Java. Den här guiden behandlar installation, kodexempel och bästa praxis."
 "title": "Så här redigerar du PowerPoint-diagramdata med Aspose.Slides för Java - En omfattande guide"

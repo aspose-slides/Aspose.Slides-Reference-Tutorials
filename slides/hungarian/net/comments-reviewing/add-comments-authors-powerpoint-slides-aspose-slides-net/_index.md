@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan adhatsz hozzá megjegyzéseket és szerzőket PowerPoint diáidhoz az Aspose.Slides for .NET segítségével ebből az átfogó útmutatóból. Fokozd az együttműködést és a visszajelzést a prezentációidban."
 "title": "Hogyan adhatunk megjegyzéseket és szerzőket PowerPoint diákhoz az Aspose.Slides for .NET használatával | Lépésről lépésre útmutató"

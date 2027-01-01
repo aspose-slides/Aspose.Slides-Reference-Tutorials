@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 표 종횡비를 잠금 또는 잠금 해제하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 구현 및 실제 적용 방법을 다룹니다."
 "title": "Java용 Aspose.Slides를 사용하여 PowerPoint에서 표 종횡비를 잠그고 잠금 해제하는 방법"

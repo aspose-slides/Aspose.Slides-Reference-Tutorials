@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách điều chỉnh góc xoay của tiêu đề biểu đồ trong bài thuyết trình bằng Aspose.Slides cho Python, giúp tăng khả năng đọc và tính thẩm mỹ."
 "title": "Cách thiết lập xoay tiêu đề trục dọc của biểu đồ trong Aspose.Slides cho Python"

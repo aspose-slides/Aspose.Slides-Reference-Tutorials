@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Pelajari cara membuat daftar poin bernomor khusus di PowerPoint dengan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan format yang unik."
 "title": "Daftar Poin Bernomor Kustom di PowerPoint Menggunakan Aspose.Slides untuk Python"

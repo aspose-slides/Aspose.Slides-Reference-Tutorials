@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "PowerPoint sunumlarını XML formatında programatik olarak oluşturmak ve dışa aktarmak için Aspose.Slides for .NET'i nasıl kullanacağınızı öğrenin. Kod örnekleriyle bu adım adım kılavuzu izleyin."
 "title": "Aspose.Slides for .NET Kullanarak PowerPoint Sunumları Nasıl Oluşturulur ve XML Olarak Dışa Aktarılır"

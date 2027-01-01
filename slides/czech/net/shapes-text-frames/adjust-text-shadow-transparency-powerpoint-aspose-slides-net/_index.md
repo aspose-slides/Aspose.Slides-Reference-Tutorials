@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak upravit průhlednost stínu textu v PowerPointu pomocí Aspose.Slides pro .NET. Vylepšete vizuální dojem svých snímků pomocí podrobných příkladů kódu C# a praktických aplikací."
 "title": "Jak upravit průhlednost stínu textu v PowerPointu pomocí Aspose.Slides pro .NET"

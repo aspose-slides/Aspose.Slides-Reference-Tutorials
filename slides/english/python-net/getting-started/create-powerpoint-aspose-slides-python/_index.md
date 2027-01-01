@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Create PowerPoint Presentations Using Aspose.Slides for Python - A Complete Guide"
 description: "Learn how to automate PowerPoint presentations with Aspose.Slides for Python. This guide covers setup, creating slides, adding shapes, and saving your presentation effortlessly."
 date: "2025-04-23"

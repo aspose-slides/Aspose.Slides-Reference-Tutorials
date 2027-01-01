@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションを読み取り専用に設定し、スライド数をプログラムでカウントする方法を学びます。安全なドキュメント共有と自動レポート作成に最適です。"
 "title": "Aspose.Slides を使用して Python で PowerPoint を読み取り専用に設定し、スライド数をカウントする"

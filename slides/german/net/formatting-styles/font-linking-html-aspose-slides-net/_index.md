@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie beim Konvertieren von Präsentationen in HTML mit Aspose.Slides für .NET durch direktes Einbetten von Schriftarten eine konsistente Schriftartwiedergabe sicherstellen."
 "title": "So verknüpfen Sie Schriftarten in HTML mit Aspose.Slides für .NET – Eine Schritt-für-Schritt-Anleitung"

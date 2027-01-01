@@ -361,6 +361,6 @@ A: Ne, .NET wrapper Aspose.Slides for Java automaticky provádí konverzi typů.
 
 ## Související tutoriály
 
-- [Jak vložit grafy do .NET prezentací pomocí Aspose.Slides pro efektivní vizualizaci dat](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Jak získat typ zdroje dat grafu pomocí Aspose.Slides pro .NET – Grafy a diagramy](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Jak vložit grafy do .NET prezentací pomocí Aspose.Slides pro efektivní vizualizaci dat
+- Jak získat typ zdroje dat grafu pomocí Aspose.Slides pro .NET – Grafy a diagramy
 - [Mistrovské vytvoření a manipulace sérií grafu s Aspose.Slides .NET pro efektivní vizualizaci dat](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

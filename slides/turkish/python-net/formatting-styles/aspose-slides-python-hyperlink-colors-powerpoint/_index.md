@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki köprü renklerini nasıl özelleştireceğinizi öğrenin. Slaytlarınızı kişiselleştirilmiş bağlantı stilleriyle etkili bir şekilde geliştirin."
 "title": "Aspose.Slides for Python Kullanılarak PowerPoint'te Köprü Renkleri Nasıl Ayarlanır"

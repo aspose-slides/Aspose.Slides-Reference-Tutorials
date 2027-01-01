@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為響應式 HTML。請按照本逐步指南來增強跨裝置的可存取性和參與度。"
 "title": "使用 Aspose.Slides .NET 將 PowerPoint 轉換為響應式 HTML:逐步指南"

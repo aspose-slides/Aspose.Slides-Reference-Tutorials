@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan konvertálhatsz PowerPoint prezentációkat HTML5 formátumba animációkkal az Aspose.Slides for .NET segítségével. Ez az útmutató a beállítást, a konvertálási technikákat és a gyakorlati alkalmazásokat ismerteti."
 "title": "PowerPoint konvertálása HTML5-re az Aspose.Slides for .NET használatával – Fejlesztői útmutató"

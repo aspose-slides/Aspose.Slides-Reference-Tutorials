@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Naučte se, jak přizpůsobit vlastnosti písma legend grafů pomocí Aspose.Slides pro Python. Vylepšete své prezentace tučným písmem, kurzívou a barevnými písmy pro jednotlivé položky legendy."
 "title": "Úprava písma legend grafů pomocí Aspose.Slides pro Python – Komplexní průvodce"

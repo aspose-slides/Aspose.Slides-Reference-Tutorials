@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Efficiently Remove Notes from Slides Using Aspose.Slides for Java"
 description: "Learn how to automate the removal of notes from all slides in your presentations using Aspose.Slides for Java. Streamline your workflow and save time with our step-by-step guide."
 date: "2025-04-18"

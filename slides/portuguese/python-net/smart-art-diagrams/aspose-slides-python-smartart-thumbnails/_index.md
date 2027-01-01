@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a automatizar a criação de gráficos SmartArt em apresentações do PowerPoint usando o Aspose.Slides para Python, incluindo como extrair e salvar miniaturas com eficiência."
 "title": "Como criar e recuperar miniaturas SmartArt usando Aspose.Slides para Python"

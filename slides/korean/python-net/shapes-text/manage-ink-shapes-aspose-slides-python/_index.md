@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션의 잉크 모양을 자동으로 사용자 지정하는 방법을 알아보세요. 슬라이드의 시각적 매력과 참여도를 높여 보세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 잉크 모양 관리하기 - 포괄적인 가이드"

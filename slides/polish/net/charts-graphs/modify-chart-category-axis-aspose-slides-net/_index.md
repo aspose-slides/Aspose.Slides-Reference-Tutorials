@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak modyfikować osie kategorii wykresu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET, zwiększając czytelność danych i atrakcyjność wizualną prezentacji."
 "title": "Jak modyfikować oś kategorii wykresu w programie PowerPoint za pomocą Aspose.Slides .NET"

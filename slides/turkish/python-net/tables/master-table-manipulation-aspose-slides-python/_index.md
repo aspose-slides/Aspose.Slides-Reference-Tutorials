@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Python kullanarak Aspose.Slides ile PowerPoint sunumlarında tabloları dinamik olarak nasıl oluşturacağınızı ve yöneteceğinizi öğrenin. Raporları otomatikleştirmek ve veri görselleştirmesini geliştirmek için mükemmeldir."
 "title": "Aspose.Slides ve Python Kullanarak PowerPoint'te Tablo Düzenlemede Ustalaşma"

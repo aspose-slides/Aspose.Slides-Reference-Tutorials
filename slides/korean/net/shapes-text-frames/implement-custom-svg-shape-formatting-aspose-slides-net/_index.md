@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드에서 SVG 도형의 서식을 지정하고 고유하게 식별하는 방법을 알아보세요. 이 가이드에서는 사용자 지정 SVG 도형 서식 컨트롤러의 설정, 구현 및 실제 적용 방법을 다룹니다."
 "title": "Aspose.Slides for .NET에서 사용자 지정 SVG 모양 서식을 구현하는 방법"

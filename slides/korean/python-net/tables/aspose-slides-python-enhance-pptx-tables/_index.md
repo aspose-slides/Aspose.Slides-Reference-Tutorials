@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint 표를 개선하는 방법을 알아보세요. 글꼴 높이, 텍스트 정렬, 세로 텍스트 유형을 완벽하게 익혀보세요."
 "title": "Aspose.Slides Python을 활용한 PPTX 테이블 텍스트 서식 마스터하기 - 종합 가이드"

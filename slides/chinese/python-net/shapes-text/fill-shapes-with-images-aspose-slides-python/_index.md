@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 在 PowerPoint 演示文稿中用图像填充形状。通过本分步教程增强您的幻灯片效果。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中用图像填充形状——分步指南"

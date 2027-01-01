@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Pelajari cara membuat dan mengelola tabel secara dinamis dalam presentasi PowerPoint dengan Aspose.Slides menggunakan Python. Sempurna untuk mengotomatiskan laporan dan meningkatkan visualisasi data."
 "title": "Menguasai Manipulasi Tabel di PowerPoint Menggunakan Aspose.Slides dan Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعلّم كيفية تضمين ملفات مثل أرشيفات ZIP في شرائح PowerPoint ككائنات OLE باستخدام بايثون مع Aspose.Slides. حسّن تفاعلية عرضك التقديمي اليوم."
 "title": "كيفية تضمين الملفات ككائنات OLE في PowerPoint باستخدام Python و Aspose.Slides"

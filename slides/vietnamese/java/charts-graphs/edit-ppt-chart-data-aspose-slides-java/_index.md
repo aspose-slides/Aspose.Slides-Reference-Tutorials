@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chỉnh sửa dữ liệu biểu đồ hiệu quả trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
 "title": "Cách chỉnh sửa dữ liệu biểu đồ PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"

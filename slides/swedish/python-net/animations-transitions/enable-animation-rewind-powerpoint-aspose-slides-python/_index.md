@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du aktiverar funktionen för att spola tillbaka animationer i PowerPoint-bilder med Aspose.Slides för Python. Förbättra dina presentationer genom att låta animationer spelas upp sömlöst."
 "title": "Hur man aktiverar animeringsåterspolning i PowerPoint med Aspose.Slides för Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 쓰기 금지를 쉽게 해제하는 방법을 알아보세요. 단계별 가이드를 통해 편집 기능을 향상시켜 보세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션 잠금 해제 및 쓰기 보호 해제"

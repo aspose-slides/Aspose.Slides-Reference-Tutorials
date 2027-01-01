@@ -246,5 +246,5 @@ A5: Die Testlizenz kann Wasserzeichen hinzufügen und bestimmte Premium‑Funkti
 ## Verwandte Tutorials
 
 - [Diagramm‑Trendlinien in Aspose Slides Java erstellen und anpassen](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Wie man PowerPoint‑Diagrammdaten mit Aspose.Slides für Java bearbeitet: Ein umfassender Leitfaden](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Wie man PowerPoint‑Diagrammdaten mit Aspose.Slides für Java bearbeitet: Ein umfassender Leitfaden
 - [Wie man Diagrammachsentitel in PowerPoint mit Aspose.Slides für Java dreht: Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

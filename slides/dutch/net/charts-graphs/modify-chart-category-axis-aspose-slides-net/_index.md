@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u categorieassen van grafieken in PowerPoint kunt aanpassen met Aspose.Slides voor .NET. Zo verbetert u de leesbaarheid van de gegevens in uw presentatie en de visuele aantrekkingskracht ervan."
 "title": "Hoe u de categorie-as van een grafiek in PowerPoint kunt wijzigen met Aspose.Slides .NET"

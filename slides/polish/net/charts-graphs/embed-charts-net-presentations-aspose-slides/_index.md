@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak płynnie tworzyć i osadzać wykresy w prezentacjach .NET za pomocą Aspose.Slides. Ten samouczek zawiera wskazówki krok po kroku dotyczące konfigurowania, kodowania i dostosowywania wizualizacji danych."
 "title": "Jak osadzać wykresy w prezentacjach .NET za pomocą Aspose.Slides w celu efektywnej wizualizacji danych"

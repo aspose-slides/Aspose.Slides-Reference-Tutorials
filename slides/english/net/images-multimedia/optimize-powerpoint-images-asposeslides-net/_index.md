@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Optimize PowerPoint Images Efficiently Using Aspose.Slides .NET"
 description: "Learn how to reduce PowerPoint image sizes using Aspose.Slides for .NET. Optimize your presentations for faster sharing and better performance with our step-by-step guide."
 date: "2025-04-15"

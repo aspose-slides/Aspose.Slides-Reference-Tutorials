@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides-t Java-val a prezentációk kezelésének automatizálásához. Könnyedén betölthetsz, kezelhetsz és menthetsz PowerPoint fájlokat."
 "title": "Aspose.Slides Java mesterképzés PowerPoint kezeléshez – prezentációk betöltése, szerkesztése és mentése könnyedén"

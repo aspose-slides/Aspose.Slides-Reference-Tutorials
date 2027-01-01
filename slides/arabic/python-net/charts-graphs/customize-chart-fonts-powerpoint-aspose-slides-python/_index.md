@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "تعرّف على كيفية تخصيص خطوط المخططات في عروض PowerPoint التقديمية باستخدام Aspose.Slides مع Python. اتبع هذا الدليل للاطلاع على الخطوات التفصيلية والتطبيقات العملية."
 "title": "كيفية تخصيص خطوط المخططات في PowerPoint باستخدام Aspose.Slides لـ Python"

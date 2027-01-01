@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 도형 내 텍스트의 언어 속성을 설정하는 방법을 알아보세요. 이 가이드에서는 자동 도형 추가, 언어 ID 설정, 프레젠테이션 저장 방법을 다룹니다."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint 도형에 언어를 설정하는 방법"

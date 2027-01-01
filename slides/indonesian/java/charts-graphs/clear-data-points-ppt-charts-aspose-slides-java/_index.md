@@ -264,6 +264,6 @@ Dengan sumber daya ini Anda siap mulai menghapus titik data diagram dalam aplika
 
 ## Tutorial Terkait
 
-- [Cara Mengedit Data Diagram PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Cara Mengedit Data Diagram PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif
 - [Cara Menambahkan Diagram ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑per‑Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Menghapus Titik Data Seri Diagram Spesifik dalam Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)

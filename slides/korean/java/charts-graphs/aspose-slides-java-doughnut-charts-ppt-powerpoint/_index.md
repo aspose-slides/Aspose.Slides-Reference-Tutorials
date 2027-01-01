@@ -282,5 +282,5 @@ pres.save(dataDir + "/chart.pptx", SaveFormat.Pptx);
 ## 관련 튜토리얼
 
 - [Aspose.Slides for Java를 사용해 PowerPoint에 차트 추가하기: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Aspose.Slides for Java를 사용해 PowerPoint 차트 데이터 편집하기: 종합 가이드](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java를 사용해 PowerPoint 차트 데이터 편집하기: 종합 가이드
 - [Aspose.Slides for Java를 사용해 PowerPoint 차트 애니메이션 만들기 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aprende a establecer la posición de anclaje de los marcos de texto en diapositivas de PowerPoint con Aspose.Slides y Python. Domina la alineación de texto y el diseño de presentaciones para obtener resultados profesionales."
 "title": "Cómo establecer la posición de anclaje de marcos de texto en PowerPoint con Aspose.Slides para Python"

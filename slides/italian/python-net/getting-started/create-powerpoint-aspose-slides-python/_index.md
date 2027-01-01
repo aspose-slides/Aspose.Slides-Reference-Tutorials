@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Scopri come automatizzare le presentazioni PowerPoint con Aspose.Slides per Python. Questa guida illustra la configurazione, la creazione di diapositive, l'aggiunta di forme e il salvataggio della presentazione senza sforzo."
 "title": "Crea presentazioni PowerPoint usando Aspose.Slides per Python - Una guida completa"

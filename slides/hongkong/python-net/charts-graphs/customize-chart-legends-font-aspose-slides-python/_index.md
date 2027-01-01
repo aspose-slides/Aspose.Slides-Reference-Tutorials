@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 自訂圖表圖例字體屬性。使用粗體、斜體和彩色字型來增強各個圖例條目的示範效果。"
 "title": "使用 Aspose.Slides for Python 自訂圖表圖例字體:綜合指南"

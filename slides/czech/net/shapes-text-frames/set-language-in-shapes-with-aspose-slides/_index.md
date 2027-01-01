@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak nastavit atributy jazyka pro text v obrazcích pomocí Aspose.Slides pro .NET. Tato příručka se zabývá přidáváním automatických obrazců, nastavením ID jazyků a ukládáním prezentací."
 "title": "Jak nastavit jazyk v obrazcích PowerPointu pomocí Aspose.Slides pro .NET"

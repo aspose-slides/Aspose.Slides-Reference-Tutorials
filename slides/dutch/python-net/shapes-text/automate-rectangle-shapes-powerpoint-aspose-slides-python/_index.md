@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je het maken en opmaken van rechthoekige vormen in PowerPoint automatiseert met Aspose.Slides voor Python. Verbeter je presentatievaardigheden moeiteloos."
 "title": "Rechthoekige vormen automatiseren in PowerPoint met Aspose.Slides voor Python"

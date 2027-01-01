@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Apprenez à remplir des formes avec des images dans vos présentations PowerPoint avec Aspose.Slides pour Python. Améliorez vos diapositives grâce à ce tutoriel étape par étape."
 "title": "Comment remplir des formes avec des images dans PowerPoint à l'aide d'Aspose.Slides pour Python – Guide étape par étape"

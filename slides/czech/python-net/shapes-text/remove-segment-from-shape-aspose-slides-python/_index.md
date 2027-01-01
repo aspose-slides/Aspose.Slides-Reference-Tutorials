@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak odstraňovat segmenty z geometrických tvarů pomocí Aspose.Slides pro Python a vylepšit tak návrhy prezentací o přizpůsobené vizuály."
 "title": "Jak odstranit segment z tvarů pomocí Aspose.Slides v Pythonu"

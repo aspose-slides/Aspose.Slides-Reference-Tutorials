@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、サムネイルを効率的に抽出して保存するなど、PowerPoint プレゼンテーションでの SmartArt グラフィックの作成を自動化する方法を学習します。"
 "title": "Aspose.Slides for Python を使用して SmartArt サムネイルを作成および取得する方法"

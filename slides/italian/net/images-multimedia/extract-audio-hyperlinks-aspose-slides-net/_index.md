@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Scopri come estrarre facilmente file audio incorporati dai collegamenti ipertestuali nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Segui questa guida passo passo per un'estrazione multimediale impeccabile."
 "title": "Come estrarre l'audio dai collegamenti ipertestuali in PowerPoint utilizzando Aspose.Slides per .NET"

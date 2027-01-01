@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u PowerPoint-opmaak kunt automatiseren met Aspose.Slides voor .NET. Deze handleiding behandelt het aanmaken van mappen, tekstopmaak en praktische toepassingen."
 "title": "PowerPoint-opmaak automatiseren met Aspose.Slides .NET: een stapsgewijze handleiding"

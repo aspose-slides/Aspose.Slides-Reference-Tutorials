@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "学习如何使用 Aspose.Slides for .NET 自动化和修改 PowerPoint 形状。通过这份深入的指南，掌握演示自动化的艺术。"
 "title": "使用 Aspose.Slides for .NET 自动化 PowerPoint 形状——综合指南"

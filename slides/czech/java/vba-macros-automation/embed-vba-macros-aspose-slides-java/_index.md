@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Naučte se, jak přidávat a konfigurovat makra VBA v prezentacích PowerPointu pomocí Aspose.Slides pro Javu. Zjednodušte si své obchodní úkoly pomocí automatického generování snímků."
 "title": "Vložení maker VBA do PowerPointu pomocí Aspose.Slides pro Javu"

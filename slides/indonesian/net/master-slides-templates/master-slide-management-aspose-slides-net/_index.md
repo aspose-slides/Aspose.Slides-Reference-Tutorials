@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara mengelola slide secara terprogram dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Otomatiskan pembuatan slide dan akses slide berdasarkan indeks dengan panduan lengkap ini."
 "title": "Menguasai Manajemen Slide dalam Presentasi PowerPoint Menggunakan Aspose.Slides untuk .NET"

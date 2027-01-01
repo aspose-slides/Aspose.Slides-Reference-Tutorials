@@ -256,7 +256,7 @@ A: Ναι. Καταχωρίστε γραμματοσειρές με `FontSetting
 
 - [Αυτοματοποιήστε τις εργασίες PowerPoint με Aspose.Slides για Java: Ολοκληρωμένος Οδηγός για Μαζική Επεξεργασία Αρχείων PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [Αυτοματοποιήστε την Επεξεργασία Κειμένου σε Διαφάνειες Χρησιμοποιώντας Aspose.Slides Java για Αποτελεσματική Διαχείριση Παρουσιάσεων](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [Κατακτήστε τη Διαχείριση PowerPoint με Aspose.Slides Java: Πλήρης Οδηγός για Λειτουργίες Παρουσίασης](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- Κατακτήστε τη Διαχείριση PowerPoint με Aspose.Slides Java: Πλήρης Οδηγός για Λειτουργίες Παρουσίασης
 
 ```java
 import com.aspose.slides.IAutoShape;

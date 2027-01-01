@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan férhetsz hozzá a prezentációk metaadataihoz jelszó nélkül az Aspose.Slides for Java segítségével. Egyszerűsítsd a munkafolyamatodat, és hatékonyan tárd fel a fontos információkat."
 "title": "Prezentáció metaadatainak elérése jelszó nélkül az Aspose.Slides for Java használatával"

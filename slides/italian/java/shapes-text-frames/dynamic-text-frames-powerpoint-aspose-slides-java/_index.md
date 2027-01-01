@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Scopri come automatizzare la creazione di cornici di testo in PowerPoint con Aspose.Slides per Java. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche."
 "title": "Come creare cornici di testo dinamiche in PowerPoint utilizzando Aspose.Slides per Java"

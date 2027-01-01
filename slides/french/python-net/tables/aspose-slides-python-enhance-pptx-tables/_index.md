@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Apprenez à améliorer les tableaux PowerPoint avec Aspose.Slides pour Python. Maîtrisez la hauteur de police, l'alignement du texte et les types de texte verticaux."
 "title": "Maîtriser la mise en forme de texte de tableau PPTX avec Aspose.Slides Python: un guide complet"

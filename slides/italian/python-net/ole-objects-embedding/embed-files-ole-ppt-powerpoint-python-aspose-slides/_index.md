@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Scopri come incorporare file come gli archivi ZIP nelle diapositive di PowerPoint come oggetti OLE usando Python con Aspose.Slides. Migliora l'interattività delle tue presentazioni oggi stesso."
 "title": "Come incorporare file come oggetti OLE in PowerPoint utilizzando Python e Aspose.Slides"

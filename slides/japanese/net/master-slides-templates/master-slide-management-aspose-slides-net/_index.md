@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションのスライドをプログラムで管理する方法を学びましょう。この包括的なガイドでは、スライドの作成を自動化し、インデックスによるスライドへのアクセス方法を学びます。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションのスライド管理をマスターする"

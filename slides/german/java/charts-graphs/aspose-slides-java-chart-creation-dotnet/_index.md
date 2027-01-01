@@ -358,6 +358,6 @@ A: Nein, der Aspose.Slides für Java .NET‑Wrapper übernimmt die Typkonvertier
 
 ## Verwandte Tutorials
 
-- [Wie man Diagramme in .NET‑Präsentationen mit Aspose.Slides für effektive Datenvisualisierung einbettet](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Wie man den Diagrammdatenquellentyp mit Aspose.Slides für .NET abruft – Diagramme & Grafiken](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Wie man Diagramme in .NET‑Präsentationen mit Aspose.Slides für effektive Datenvisualisierung einbettet
+- Wie man den Diagrammdatenquellentyp mit Aspose.Slides für .NET abruft – Diagramme & Grafiken
 - [Meisterhafte Erstellung und Manipulation von Diagrammserien mit Aspose.Slides .NET für effektive Datenvisualisierung](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Apprenez à définir la position d'ancrage des blocs de texte dans vos diapositives PowerPoint avec Aspose.Slides et Python. Maîtrisez l'alignement du texte et la conception de vos présentations pour des résultats professionnels."
 "title": "Comment définir la position d'ancrage des cadres de texte dans PowerPoint avec Aspose.Slides pour Python"

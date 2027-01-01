@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Dowiedz się, jak animować tekst w programie PowerPoint za pomocą narzędzia Aspose.Slides dla języka Python i wzbogacić prezentacje o dynamiczne efekty."
 "title": "Animuj tekst w programie PowerPoint za pomocą Aspose.Slides dla języka Python — przewodnik krok po kroku"

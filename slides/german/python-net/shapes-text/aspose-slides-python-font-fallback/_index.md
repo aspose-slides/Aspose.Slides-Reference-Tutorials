@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python Schriftart-Fallbackregeln erstellen und verwalten, um sicherzustellen, dass Ihre Präsentationen auf verschiedenen Systemen konsistent sind."
 "title": "Font Fallback in Aspose.Slides für Python meistern – Ein umfassender Leitfaden"

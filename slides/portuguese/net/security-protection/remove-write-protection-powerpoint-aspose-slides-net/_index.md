@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda a remover facilmente a proteção contra gravação de apresentações do PowerPoint usando o Aspose.Slides para .NET. Aprimore seus recursos de edição com nosso guia passo a passo."
 "title": "Desbloqueie suas apresentações do PowerPoint e remova a proteção contra gravação usando o Aspose.Slides para .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak tworzyć i manipulować wykresami w programie PowerPoint za pomocą Aspose.Slides dla języka Python. Ulepsz swoje prezentacje dzięki dynamicznym wizualizacjom danych."
 "title": "Opanowanie tworzenia wykresów w programie PowerPoint za pomocą Aspose.Slides dla języka Python"

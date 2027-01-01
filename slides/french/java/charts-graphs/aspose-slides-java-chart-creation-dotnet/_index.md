@@ -360,6 +360,6 @@ R : Non, le wrapper .NET d’Aspose.Slides pour Java gère automatiquement la 
 
 ## Tutoriels associés
 
-- [Comment intégrer des graphiques dans des présentations .NET avec Aspose.Slides pour une visualisation efficace des données](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Comment récupérer le type de source de données d’un graphique avec Aspose.Slides pour .NET - Graphiques & Diagrammes](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Comment intégrer des graphiques dans des présentations .NET avec Aspose.Slides pour une visualisation efficace des données
+- Comment récupérer le type de source de données d’un graphique avec Aspose.Slides pour .NET - Graphiques & Diagrammes
 - [Maîtriser la création et la manipulation de séries de graphiques avec Aspose.Slides .NET pour une visualisation efficace des données](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

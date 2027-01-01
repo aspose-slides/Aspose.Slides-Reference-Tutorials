@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan automatizálhatod a jegyzetek eltávolítását a prezentációid összes diájáról az Aspose.Slides for Java segítségével. Egyszerűsítsd a munkafolyamatodat és takaríts meg időt lépésről lépésre bemutató útmutatónkkal."
 "title": "Jegyzetek hatékony eltávolítása diákról az Aspose.Slides for Java használatával"

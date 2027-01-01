@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 将 PowerPoint 演示文稿设置为只读，并通过编程方式统计幻灯片数量。非常适合安全文档共享和自动生成报告。"
 "title": "使用 Aspose.Slides 将 PowerPoint 设置为只读并计算幻灯片数量"

@@ -312,5 +312,5 @@ try {
 ## الدروس ذات الصلة
 
 - [Aspose.Slides for Java: إتقان جداول PPTX ومعالجة النص في عروض PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [كيفية إنشاء إطارات نص ديناميكية في PowerPoint باستخدام Aspose.Slides for Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- كيفية إنشاء إطارات نص ديناميكية في PowerPoint باستخدام Aspose.Slides for Java
 - [إضافة أعمدة في إطار النص باستخدام Aspose.Slides for Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

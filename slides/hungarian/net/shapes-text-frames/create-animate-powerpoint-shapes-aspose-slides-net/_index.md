@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerje meg, hogyan hozhat létre és animálhat programozottan alakzatokat PowerPointban az Aspose.Slides for .NET használatával. Ez az útmutató az automatikus alakzatok létrehozását, a Morph átmenetek alkalmazását és a prezentációk mentését ismerteti."
 "title": "PowerPoint alakzatok létrehozása és animálása az Aspose.Slides for .NET segítségével – Átfogó útmutató"

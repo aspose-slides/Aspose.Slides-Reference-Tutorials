@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 프레젠테이션을 HTML로 변환할 때 글꼴을 직접 포함시켜 일관된 글꼴 렌더링을 보장하는 방법을 알아보세요."
 "title": "Aspose.Slides for .NET을 사용하여 HTML에서 글꼴을 연결하는 방법 - 단계별 가이드"

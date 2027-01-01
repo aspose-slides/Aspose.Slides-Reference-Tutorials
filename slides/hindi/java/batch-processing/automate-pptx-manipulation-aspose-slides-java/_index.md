@@ -246,7 +246,7 @@ A: हाँ। प्रस्तुति लोड या सेव करन
 
 - [Aspose.Slides for Java के साथ PowerPoint कार्यों को स्वचालित करें: PPTX फ़ाइलों के बैच प्रोसेसिंग के लिए पूर्ण गाइड](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [Aspose.Slides Java का उपयोग करके स्लाइड्स में टेक्स्ट प्रोसेसिंग को स्वचालित करें: प्रभावी प्रेजेंटेशन मैनेजमेंट के लिए](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [Aspose.Slides Java के साथ PowerPoint मैनिपुलेशन में महारत: प्रेजेंटेशन ऑपरेशन्स के लिए व्यापक गाइड](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- Aspose.Slides Java के साथ PowerPoint मैनिपुलेशन में महारत: प्रेजेंटेशन ऑपरेशन्स के लिए व्यापक गाइड
 
 ```java
 import com.aspose.slides.IAutoShape;

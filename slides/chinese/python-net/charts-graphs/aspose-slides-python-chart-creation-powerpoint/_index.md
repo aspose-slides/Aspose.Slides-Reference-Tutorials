@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 在 PowerPoint 中创建和操作图表。使用动态数据可视化增强您的演示文稿。"
 "title": "使用 Aspose.Slides for Python 掌握 PowerPoint 中的图表创建"

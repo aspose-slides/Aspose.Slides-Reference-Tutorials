@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a configurar presentaciones de PowerPoint como de solo lectura y a contar diapositivas programáticamente con Aspose.Slides para Python. Ideal para compartir documentos de forma segura y generar informes automatizados."
 "title": "Configurar PowerPoint como de solo lectura y contar diapositivas con Python usando Aspose.Slides"

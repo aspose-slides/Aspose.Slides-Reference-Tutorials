@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan módosíthatod a PowerPoint diagram kategóriatengelyeit az Aspose.Slides for .NET segítségével, javítva a prezentációd olvashatóságát és vizuális vonzerejét."
 "title": "Hogyan módosítsuk a diagram kategóriatengelyét PowerPointban az Aspose.Slides .NET használatával"

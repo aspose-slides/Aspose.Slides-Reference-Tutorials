@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie Tabellenseitenverhältnisse in PowerPoint-Präsentationen mit Aspose.Slides für Java sperren oder entsperren. Diese Anleitung behandelt Einrichtung, Codeimplementierung und praktische Anwendungen."
 "title": "So sperren und entsperren Sie Tabellenseitenverhältnisse in PowerPoint mit Aspose.Slides für Java"

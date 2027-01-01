@@ -255,7 +255,7 @@ IPortionFormat pFmt = portion.getEffective();
 
 - [使用 Aspose.Slides for Java 自动化 PowerPoint 任务：批量处理 PPTX 文件的完整指南](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [使用 Aspose.Slides Java 自动化幻灯片文本处理，实现高效演示文稿管理](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [掌握 Aspose.Slides Java 的 PowerPoint 操作：演示文稿操作的综合指南](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- 掌握 Aspose.Slides Java 的 PowerPoint 操作：演示文稿操作的综合指南
 
 ```java
 import com.aspose.slides.IAutoShape;

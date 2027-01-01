@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Python 和 Aspose.Slides 將 ZIP 檔案等檔案作為 OLE 物件嵌入到 PowerPoint 投影片中。立即增強您的簡報互動性。"
 "title": "如何使用 Python 和 Aspose.Slides 將文件作為 OLE 物件嵌入 PowerPoint 中"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak snadno extrahovat vložené zvukové soubory z hypertextových odkazů v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Postupujte podle tohoto podrobného návodu pro bezproblémovou extrakci multimédií."
 "title": "Jak extrahovat zvuk z hypertextových odkazů v PowerPointu pomocí Aspose.Slides pro .NET"

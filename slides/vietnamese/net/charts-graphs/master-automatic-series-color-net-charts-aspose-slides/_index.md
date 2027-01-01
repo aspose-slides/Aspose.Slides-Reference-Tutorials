@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động tô màu chuỗi trong biểu đồ .NET bằng Aspose.Slides để nâng cao hình ảnh trình bày và hiệu quả quy trình làm việc."
 "title": "Master Automatic Series Color trong Biểu đồ .NET Sử dụng Aspose.Slides"

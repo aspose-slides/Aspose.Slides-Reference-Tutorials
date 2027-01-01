@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "学习如何使用 Aspose.Slides 和 Python 设置 PowerPoint 幻灯片中文本框的锚点位置。掌握文本对齐和演示文稿设计，打造专业效果。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中设置文本框的锚点位置"

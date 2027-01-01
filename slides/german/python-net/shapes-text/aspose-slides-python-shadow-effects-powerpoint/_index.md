@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie Ihre PowerPoint-Präsentationen mit Aspose.Slides für Python durch Schatteneffekte auf Formen optimieren. Folgen Sie dieser Schritt-für-Schritt-Anleitung, um Ihre Folien zu optimieren."
 "title": "Fügen Sie Formen in PowerPoint mit Aspose.Slides Python Schatteneffekte hinzu"

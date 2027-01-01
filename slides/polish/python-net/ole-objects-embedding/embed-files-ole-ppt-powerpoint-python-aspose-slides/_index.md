@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak osadzać pliki, takie jak archiwa ZIP, w slajdach programu PowerPoint jako obiekty OLE, używając języka Python z Aspose.Slides. Zwiększ interaktywność swojej prezentacji już dziś."
 "title": "Jak osadzać pliki jako obiekty OLE w programie PowerPoint za pomocą języka Python i Aspose.Slides"

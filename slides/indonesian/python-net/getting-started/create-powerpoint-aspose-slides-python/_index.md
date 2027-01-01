@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dengan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, pembuatan slide, penambahan bentuk, dan penyimpanan presentasi Anda dengan mudah."
 "title": "Membuat Presentasi PowerPoint Menggunakan Aspose.Slides untuk Python - Panduan Lengkap"

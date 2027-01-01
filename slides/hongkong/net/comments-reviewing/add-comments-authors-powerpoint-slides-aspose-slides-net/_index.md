@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "透過本綜合指南了解如何使用 Aspose.Slides for .NET 在 PowerPoint 投影片中新增註解和作者。增強演示中的協作和回饋。"
 "title": "如何使用 Aspose.Slides for .NET 為 PowerPoint 投影片新增評論和作者 |逐步指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "تعلّم كيفية ضبط شفافية ظل النص في PowerPoint باستخدام Aspose.Slides لـ .NET. عزّز التأثير البصري لشرائحك باستخدام أمثلة برمجية C# خطوة بخطوة وتطبيقات عملية."
 "title": "كيفية ضبط شفافية ظل النص في PowerPoint باستخدام Aspose.Slides لـ .NET"

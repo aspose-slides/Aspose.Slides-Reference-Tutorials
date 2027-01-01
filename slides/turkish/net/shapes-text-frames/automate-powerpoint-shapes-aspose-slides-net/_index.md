@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile PowerPoint şekillerini nasıl otomatikleştireceğinizi ve değiştireceğinizi öğrenin. Bu derinlemesine kılavuzla sunum otomasyonu sanatında ustalaşın."
 "title": "Aspose.Slides for .NET Kullanarak PowerPoint Şekillerini Otomatikleştirin Kapsamlı Bir Kılavuz"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Set Hyperlink Colors in PowerPoint Using Aspose.Slides for Python"
 description: "Learn how to customize hyperlink colors in PowerPoint presentations using Aspose.Slides for Python. Enhance your slides with personalized link styles efficiently."
 date: "2025-04-23"

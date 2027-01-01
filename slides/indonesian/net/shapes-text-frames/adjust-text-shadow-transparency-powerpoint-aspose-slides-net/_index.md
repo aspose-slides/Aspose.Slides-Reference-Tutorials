@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara menyesuaikan transparansi bayangan teks di PowerPoint menggunakan Aspose.Slides for .NET. Tingkatkan dampak visual slide Anda dengan contoh kode C# langkah demi langkah dan aplikasi praktis."
 "title": "Cara Menyesuaikan Transparansi Bayangan Teks di PowerPoint Menggunakan Aspose.Slides untuk .NET"

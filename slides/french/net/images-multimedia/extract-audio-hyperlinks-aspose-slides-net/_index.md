@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Découvrez comment extraire facilement des fichiers audio intégrés à partir d'hyperliens dans des présentations PowerPoint avec Aspose.Slides pour .NET. Suivez ce guide étape par étape pour une extraction multimédia fluide."
 "title": "Comment extraire l'audio des hyperliens dans PowerPoint avec Aspose.Slides pour .NET"

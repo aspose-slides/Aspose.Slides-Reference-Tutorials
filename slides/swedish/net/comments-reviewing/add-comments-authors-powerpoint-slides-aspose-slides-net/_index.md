@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du lägger till kommentarer och författare till dina PowerPoint-bilder med Aspose.Slides för .NET med den här omfattande guiden. Förbättra samarbete och feedback i dina presentationer."
 "title": "Hur man lägger till kommentarer och författare till PowerPoint-bilder med hjälp av Aspose.Slides för .NET | Steg-för-steg-guide"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 OLE 개체를 포함하는 방법을 알아보세요. 이 가이드에서는 통합, 저장 형식 및 실용적인 응용 프로그램을 다룹니다."
 "title": "Aspose.Slides .NET을 사용하여 PowerPoint에 OLE 개체를 포함하는 방법 개발자 가이드"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak dinamik halka grafikleri oluşturmayı öğrenin. Kurulum ve gelişmiş özellikler dahil olmak üzere adım adım talimatlar için bu kılavuzu izleyin."
 "title": "Adım Adım Kılavuz: Aspose.Slides .NET ile Halka Grafiği Oluşturun | Grafikler ve Şemalar"

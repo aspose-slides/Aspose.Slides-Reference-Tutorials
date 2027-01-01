@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, kurulumu, slayt oluşturmayı, şekiller eklemeyi ve sunumunuzu zahmetsizce kaydetmeyi kapsar."
 "title": "Python için Aspose.Slides Kullanarak PowerPoint Sunumları Oluşturun - Eksiksiz Bir Kılavuz"

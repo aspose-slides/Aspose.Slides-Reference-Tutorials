@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint でダイナミックな SmartArt グラフィックを作成する方法を学びましょう。この包括的なガイドで、プレゼンテーションの質を高めましょう。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint で SmartArt 図形を作成する - ステップバイステップガイド"

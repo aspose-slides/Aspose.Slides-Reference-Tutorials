@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Scopri come creare tabelle e forme dinamiche nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Segui la nostra guida passo passo per un impatto visivo migliore."
 "title": "Creazione di tabelle e forme in PowerPoint con Aspose.Slides per .NET: una guida passo passo"

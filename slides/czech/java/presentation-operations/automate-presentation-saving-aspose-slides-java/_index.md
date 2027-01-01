@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Zjednodušte si pracovní postup prezentací pomocí Aspose.Slides pro Javu. Naučte se automatizovat vytváření adresářů a efektivně ukládat prezentace."
 "title": "Automatizujte ukládání prezentací v Javě pomocí Aspose.Slides – Podrobný návod"

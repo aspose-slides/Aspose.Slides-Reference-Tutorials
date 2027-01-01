@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 SmartArt 그래픽을 자동으로 만드는 방법을 알아보세요. 여기에는 효율적으로 축소판을 추출하고 저장하는 방법도 포함됩니다."
 "title": "Python용 Aspose.Slides를 사용하여 SmartArt 썸네일을 만들고 검색하는 방법"

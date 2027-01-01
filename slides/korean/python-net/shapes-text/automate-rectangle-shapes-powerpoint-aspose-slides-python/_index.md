@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint에서 사각형 도형을 자동으로 만들고 서식을 지정하는 방법을 알아보세요. 손쉽게 프레젠테이션 실력을 향상시켜 보세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 사각형 모양 자동화"

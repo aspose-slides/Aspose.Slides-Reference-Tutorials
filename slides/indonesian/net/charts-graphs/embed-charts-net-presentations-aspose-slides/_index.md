@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan menyematkan diagram dengan mudah di presentasi .NET Anda menggunakan Aspose.Slides. Tutorial ini menyediakan panduan langkah demi langkah tentang cara menyiapkan, membuat kode, dan menyesuaikan visualisasi data."
 "title": "Cara Menyisipkan Bagan dalam Presentasi .NET Menggunakan Aspose.Slides untuk Visualisasi Data yang Efektif"

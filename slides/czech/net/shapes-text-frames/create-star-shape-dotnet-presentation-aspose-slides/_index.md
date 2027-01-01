@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak vylepšit své prezentace pomocí vlastních tvarů hvězd pomocí Aspose.Slides pro .NET. Postupujte podle tohoto podrobného návodu a vytvořte poutavé vizuály."
 "title": "Jak vytvářet a ukládat vlastní tvary hvězd v prezentacích .NET pomocí Aspose.Slides"

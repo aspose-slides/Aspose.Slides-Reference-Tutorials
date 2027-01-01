@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan hozhatsz létre és kezelhetsz dinamikusan táblázatokat PowerPoint-bemutatókban az Aspose.Slides segítségével Python használatával. Tökéletes a jelentések automatizálásához és az adatvizualizáció fejlesztéséhez."
 "title": "Táblázatkezelés elsajátítása PowerPointban Aspose.Slides és Python használatával"

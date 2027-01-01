@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint slaytlarında animasyon geri sarma özelliğini nasıl etkinleştireceğinizi öğrenin. Animasyonların sorunsuz bir şekilde tekrar oynatılmasına izin vererek sunumlarınızı geliştirin."
 "title": "Aspose.Slides for Python ile PowerPoint'te Animasyon Geri Sarma Nasıl Etkinleştirilir"

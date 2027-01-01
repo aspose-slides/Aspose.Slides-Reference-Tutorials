@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie die Anpassung von Freihandformen in PowerPoint-Präsentationen mit Aspose.Slides für Python automatisieren. Verbessern Sie die visuelle Attraktivität und das Engagement Ihrer Folien."
 "title": "Verwalten von Tintenformen in PowerPoint mit Aspose.Slides für Python – Ein umfassender Leitfaden"

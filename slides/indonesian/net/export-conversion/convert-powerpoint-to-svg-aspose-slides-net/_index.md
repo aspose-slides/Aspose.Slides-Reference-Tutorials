@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke grafik vektor yang dapat diskalakan (SVG) menggunakan Aspose.Slides untuk .NET. Temukan petunjuk langkah demi langkah dan praktik terbaik."
 "title": "Mengonversi PowerPoint ke SVG Menggunakan Aspose.Slides .NET: Panduan Lengkap"

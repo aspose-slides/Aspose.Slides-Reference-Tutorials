@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Ismerje meg, hogyan hozhat létre és szabhat testre SmartArt-grafikákat PowerPointban az Aspose.Slides Pythonhoz segítségével, és hogyan teheti teljessé prezentációit dinamikus szervezeti diagramokkal."
 "title": "SmartArt-ábrák létrehozása és testreszabása PowerPointban az Aspose.Slides for Python használatával"

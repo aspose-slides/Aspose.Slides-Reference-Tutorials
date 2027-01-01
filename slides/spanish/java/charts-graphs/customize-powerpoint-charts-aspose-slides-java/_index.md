@@ -245,5 +245,5 @@ R5: La prueba puede agregar marcas de agua y limitar ciertas funciones premium; 
 ## Tutoriales relacionados
 
 - [Create Customize Charts Trend Lines Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- How to Edit PowerPoint Chart Data Using Aspose.Slides for Java: A Comprehensive Guide
 - [How to Rotate Chart Axis Titles in PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

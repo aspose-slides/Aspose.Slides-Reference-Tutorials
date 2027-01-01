@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Embed Files as OLE Objects in PowerPoint Using Python and Aspose.Slides"
 description: "Learn how to embed files like ZIP archives into PowerPoint slides as OLE objects using Python with Aspose.Slides. Enhance your presentation interactivity today."
 date: "2025-04-23"

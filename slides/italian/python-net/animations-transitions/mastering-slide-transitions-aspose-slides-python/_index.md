@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Scopri come applicare e personalizzare le transizioni delle diapositive nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Perfetto per gli sviluppatori che desiderano migliorare la dinamica delle presentazioni."
 "title": "Transizioni delle diapositive master con Aspose.Slides per Python: una guida completa"

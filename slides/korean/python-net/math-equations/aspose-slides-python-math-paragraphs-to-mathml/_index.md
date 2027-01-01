@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 수학 문단을 작성하고 MathML로 효율적으로 내보내는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
 "title": "Python에서 Aspose.Slides를 사용하여 수학 문단을 MathML로 내보내기: 종합 가이드"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak parola olmadan sunum meta verilerine nasıl erişeceğinizi öğrenin. İş akışınızı kolaylaştırın ve kritik içgörüleri verimli bir şekilde açığa çıkarın."
 "title": "Aspose.Slides for Java Kullanarak Parola Olmadan Sunum Meta Verilerine Erişim"

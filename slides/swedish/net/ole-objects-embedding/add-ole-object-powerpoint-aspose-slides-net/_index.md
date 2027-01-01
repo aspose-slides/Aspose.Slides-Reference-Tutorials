@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du bäddar in OLE-objekt i PowerPoint-bilder med Aspose.Slides för .NET. Den här guiden behandlar integration, sparformat och praktiska tillämpningar."
 "title": "Så här bäddar du in OLE-objekt i PowerPoint med hjälp av Aspose.Slides .NET: En utvecklarguide"

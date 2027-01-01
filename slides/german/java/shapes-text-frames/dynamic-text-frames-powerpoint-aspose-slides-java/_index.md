@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie die Textrahmenerstellung in PowerPoint mit Aspose.Slides für Java automatisieren. Diese Anleitung umfasst die Einrichtung, Programmierbeispiele und praktische Anwendungen."
 "title": "So erstellen Sie dynamische Textrahmen in PowerPoint mit Aspose.Slides für Java"

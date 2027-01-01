@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a preencher formas com imagens em apresentações do PowerPoint usando o Aspose.Slides para Python. Aprimore seus slides com este tutorial passo a passo."
 "title": "Como preencher formas com imagens no PowerPoint usando Aspose.Slides para Python - Um guia passo a passo"

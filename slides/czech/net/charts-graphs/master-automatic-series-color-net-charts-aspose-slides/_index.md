@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak automatizovat barvu výplně řad v grafech .NET pomocí Aspose.Slides pro vylepšené vizuální prvky prezentací a efektivitu pracovního postupu."
 "title": "Zvládněte automatické vybarvování řad v grafech .NET pomocí Aspose.Slides"

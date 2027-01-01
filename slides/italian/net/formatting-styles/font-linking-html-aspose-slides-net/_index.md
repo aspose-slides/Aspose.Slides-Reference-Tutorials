@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Scopri come garantire un rendering coerente dei font durante la conversione di presentazioni in HTML utilizzando Aspose.Slides per .NET incorporando direttamente i font."
 "title": "Come collegare i font in HTML usando Aspose.Slides per .NET: una guida passo passo"

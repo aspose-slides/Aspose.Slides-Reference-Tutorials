@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aprenda a aprimorar suas apresentações do PowerPoint adicionando efeitos de sombra às formas com o Aspose.Slides para Python. Siga este guia passo a passo para aprimorar seus slides."
 "title": "Adicionar efeitos de sombra a formas no PowerPoint usando Aspose.Slides Python"

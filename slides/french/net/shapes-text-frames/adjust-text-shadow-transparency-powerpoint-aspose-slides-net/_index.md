@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Apprenez à ajuster la transparence de l'ombre du texte dans PowerPoint avec Aspose.Slides pour .NET. Améliorez l'impact visuel de vos diapositives grâce à des exemples de code C# détaillés et des applications pratiques."
 "title": "Comment ajuster la transparence de l'ombre du texte dans PowerPoint avec Aspose.Slides pour .NET"

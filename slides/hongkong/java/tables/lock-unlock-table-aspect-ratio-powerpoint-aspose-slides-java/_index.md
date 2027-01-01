@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 鎖定或解鎖 PowerPoint 簡報中的表格縱橫比。本指南涵蓋設定、程式碼實作和實際應用。"
 "title": "如何使用 Aspose.Slides for Java 在 PowerPoint 中鎖定和解鎖表格縱橫比"

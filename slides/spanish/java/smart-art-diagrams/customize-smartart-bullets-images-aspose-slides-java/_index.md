@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aprenda a mejorar sus presentaciones personalizando viñetas SmartArt con imágenes usando Aspose.Slides para Java. Siga esta guía paso a paso para lograr un aspecto profesional."
 "title": "Cómo personalizar viñetas SmartArt con imágenes usando Aspose.Slides para Java | Guía paso a paso"

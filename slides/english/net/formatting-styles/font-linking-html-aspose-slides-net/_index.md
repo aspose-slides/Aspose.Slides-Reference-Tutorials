@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Link Fonts in HTML Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to ensure consistent font rendering when converting presentations into HTML using Aspose.Slides for .NET by embedding fonts directly."
 date: "2025-04-15"

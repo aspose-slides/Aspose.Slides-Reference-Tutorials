@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "เรียนรู้วิธีการสร้างและจัดการแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python เพิ่มประสิทธิภาพการนำเสนอของคุณด้วยการแสดงภาพข้อมูลแบบไดนามิก"
 "title": "เรียนรู้การสร้างแผนภูมิใน PowerPoint ด้วย Aspose.Slides สำหรับ Python"

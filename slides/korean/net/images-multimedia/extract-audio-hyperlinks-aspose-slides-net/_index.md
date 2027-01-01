@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 하이퍼링크에서 내장 오디오 파일을 쉽게 추출하는 방법을 알아보세요. 원활한 멀티미디어 추출을 위한 단계별 가이드를 따라해 보세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint의 하이퍼링크에서 오디오를 추출하는 방법"

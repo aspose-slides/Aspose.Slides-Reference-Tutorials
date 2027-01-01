@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "通过本指南，学习如何使用 Aspose.Slides for .NET 为 PowerPoint 幻灯片添加注释和作者。增强演示文稿中的协作和反馈功能。"
 "title": "如何使用 Aspose.Slides for .NET 向 PowerPoint 幻灯片添加注释和作者 | 分步指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie die Schrifteigenschaften von Diagrammlegenden mit Aspose.Slides für Python anpassen. Optimieren Sie Ihre Präsentationen mit fetten, kursiven und farbigen Schriftarten für einzelne Legendeneinträge."
 "title": "Anpassen der Schriftart von Diagrammlegenden mit Aspose.Slides für Python – Ein umfassender Leitfaden"

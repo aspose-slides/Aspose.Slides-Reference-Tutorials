@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tạo và quản lý các quy tắc dự phòng phông chữ bằng Aspose.Slides for Python để đảm bảo bản trình bày của bạn nhất quán trên các hệ thống khác nhau."
 "title": "Làm chủ Font Fallback trong Aspose.Slides cho Python: Hướng dẫn toàn diện"

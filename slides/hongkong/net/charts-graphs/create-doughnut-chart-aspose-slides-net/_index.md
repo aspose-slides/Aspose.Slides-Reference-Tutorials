@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 建立動態圓環圖。請按照本指南取得逐步說明，包括設定和進階功能。"
 "title": "逐步指南:使用 Aspose.Slides .NET 建立甜甜圈圖 |圖表和圖形"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie PowerPoint-Tabellen mit Aspose.Slides für Python erstellen. Diese Schritt-für-Schritt-Anleitung vereinfacht den Prozess und sorgt für Konsistenz in Ihren Präsentationen."
 "title": "Erstellen Sie PowerPoint-Tabellen mit Aspose.Slides und Python – Eine Schritt-für-Schritt-Anleitung"

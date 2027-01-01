@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式建立和匯出 XML 格式的 PowerPoint 簡報。請按照本逐步指南中的程式碼範例進行操作。"
 "title": "如何使用 Aspose.Slides for .NET 建立 PowerPoint 簡報並將其匯出為 XML"

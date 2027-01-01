@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 반응형 HTML로 변환하는 방법을 알아보세요. 이 단계별 가이드를 따라 다양한 기기에서 접근성과 참여도를 높여보세요."
 "title": "Aspose.Slides .NET을 사용하여 PowerPoint를 반응형 HTML로 변환하는 단계별 가이드"

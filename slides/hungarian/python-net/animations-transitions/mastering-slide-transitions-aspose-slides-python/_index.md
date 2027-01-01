@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan alkalmazhatsz és szabhatsz testre diaátmeneteket PowerPoint-bemutatókban az Aspose.Slides Pythonhoz segítségével. Tökéletes azoknak a fejlesztőknek, akik szeretnék fokozni a prezentációk dinamikáját."
 "title": "Diaátmenetek mesterképzése az Aspose.Slides Pythonhoz használatával – Teljes körű útmutató"

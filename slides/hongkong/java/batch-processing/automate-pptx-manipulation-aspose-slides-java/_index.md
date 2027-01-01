@@ -255,7 +255,7 @@ A: 有。於載入或儲存簡報前，使用 `FontSettings.getDefaultInstance()
 
 - [使用 Aspose.Slides for Java 自動化 PowerPoint 任務：完整的批次處理 PPTX 檔案指南](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [使用 Aspose.Slides Java 進行投影片文字處理自動化：高效簡報管理](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [掌握 Aspose.Slides Java 的 PowerPoint 操作：簡報功能完整指南](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- 掌握 Aspose.Slides Java 的 PowerPoint 操作：簡報功能完整指南
 
 ```java
 import com.aspose.slides.IAutoShape;

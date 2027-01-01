@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du lägger till bildramar med relativ skalning med Aspose.Slides för .NET. Den här guiden behandlar installation, bildhantering och skalningstekniker."
 "title": "Hur man lägger till tavelramar med relativ skalning i Aspose.Slides .NET - En steg-för-steg-guide"

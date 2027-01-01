@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan ágyazhatsz be fájlokat, például ZIP archívumokat PowerPoint diákba OLE objektumként Python és Aspose.Slides használatával. Fokozd prezentációd interaktivitását még ma!"
 "title": "Fájlok beágyazása OLE objektumként PowerPointban Python és Aspose.Slides használatával"

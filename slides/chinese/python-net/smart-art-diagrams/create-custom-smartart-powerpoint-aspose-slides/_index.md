@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中创建和自定义 SmartArt 图形，并使用动态组织结构图增强您的演示文稿。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中创建和自定义 SmartArt"

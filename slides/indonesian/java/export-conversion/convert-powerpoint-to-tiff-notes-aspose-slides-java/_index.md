@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Pelajari cara mengonversi presentasi PowerPoint menjadi gambar TIFF berkualitas tinggi dengan catatan menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk pengaturan konversi yang optimal dan kiat pemecahan masalah."
 "title": "Konversi PowerPoint ke TIFF dengan Catatan Menggunakan Aspose.Slides untuk Java; Panduan Lengkap"

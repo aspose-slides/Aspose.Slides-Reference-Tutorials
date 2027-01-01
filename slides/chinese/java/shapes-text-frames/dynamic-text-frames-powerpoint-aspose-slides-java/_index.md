@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "学习如何使用 Aspose.Slides for Java 在 PowerPoint 中自动创建文本框架。本指南涵盖设置、代码示例和实际应用。"
 "title": "如何使用 Aspose.Slides for Java 在 PowerPoint 中创建动态文本框架"

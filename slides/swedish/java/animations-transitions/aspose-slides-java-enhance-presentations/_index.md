@@ -310,5 +310,5 @@ A: API:et strömmar data och frigör resurser när `pres.dispose()` anropas, vil
 ## Relaterade handledningar
 
 - [Aspose.Slides för Java&#58; Mästra PPTX‑tabell‑ och textmanipulation i PowerPoint‑presentationer](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Hur man skapar dynamiska textram i PowerPoint med Aspose.Slides för Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Hur man skapar dynamiska textram i PowerPoint med Aspose.Slides för Java
 - [Lägg till kolumner i textram med Aspose.Slides för Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

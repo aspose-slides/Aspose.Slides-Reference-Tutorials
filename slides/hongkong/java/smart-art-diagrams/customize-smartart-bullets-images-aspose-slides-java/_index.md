@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自訂帶有圖像的 SmartArt 專案符號來增強您的簡報。請按照本逐步指南操作，即可獲得專業外觀。"
 "title": "如何使用 Aspose.Slides for Java 使用圖像自訂 SmartArt 項目符號 |逐步指南"

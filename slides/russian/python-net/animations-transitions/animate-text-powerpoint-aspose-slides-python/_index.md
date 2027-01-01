@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Узнайте, как анимировать текст в PowerPoint с помощью Aspose.Slides для Python, улучшая свои презентации с помощью динамических эффектов."
 "title": "Анимация текста в PowerPoint с помощью Aspose.Slides для Python. Пошаговое руководство"

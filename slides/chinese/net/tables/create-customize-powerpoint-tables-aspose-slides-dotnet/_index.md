@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自动创建和定制 PowerPoint 表格，从而节省时间并确保格式一致。"
 "title": "使用 Aspose.Slides for .NET 创建和自定义 PowerPoint 表格"

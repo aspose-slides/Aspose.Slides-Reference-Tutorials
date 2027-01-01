@@ -275,5 +275,5 @@ tpptxPresentation.save(
 ## İlgili Eğitimler
 
 - [Aspose.Slides for Java: Java Uygulamalarında Sunum Oluşturma ve Slayt Yönetimini Ustalıkla Öğrenme](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
-- [Aspose.Slides ile Java'da Sunum Kaydetmeyi Otomatikleştirme: Adım Adım Kılavuz](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Aspose.Slides ile Java'da Sunum Kaydetmeyi Otomatikleştirme: Adım Adım Kılavuz
 - [Aspose.Slides for Java ile PowerPoint Görevlerini Otomatikleştirme: PPTX Dosyalarını Toplu İşleme İçin Tam Kılavuz](/slides/java/batch-processing/aspose-slides-java-automation-guide/)

@@ -241,6 +241,6 @@ A: Geliştirme ve test için ücretsiz deneme lisansı yeterlidir. Üretim dağ�
 
 ## İlgili Öğreticiler
 
-- [PowerPoint Grafik Verilerini Aspose.Slides for Java ile Düzenleme: Kapsamlı Kılavuz](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- PowerPoint Grafik Verilerini Aspose.Slides for Java ile Düzenleme: Kapsamlı Kılavuz
 - [PowerPoint'e Grafik Ekleme Aspose.Slides for Java ile: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [PowerPoint Grafiklerini Aspose.Slides for Java ile Canlandırma – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

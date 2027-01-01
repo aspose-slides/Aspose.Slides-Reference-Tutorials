@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Lär dig hur du kan förbättra dina presentationer genom att anpassa SmartArt-punkter med bilder med Aspose.Slides för Java. Följ den här steg-för-steg-guiden för ett professionellt utseende."
 "title": "Hur man anpassar SmartArt-punkter med bilder med Aspose.Slides för Java | Steg-för-steg-guide"

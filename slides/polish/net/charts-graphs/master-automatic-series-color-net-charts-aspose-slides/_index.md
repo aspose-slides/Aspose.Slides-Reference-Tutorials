@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak zautomatyzować wypełnianie kolorem serii na wykresach .NET za pomocą Aspose.Slides, aby uzyskać lepszą oprawę wizualną prezentacji i zwiększyć wydajność przepływu pracy."
 "title": "Opanuj automatyczne serie kolorów na wykresach .NET przy użyciu Aspose.Slides"

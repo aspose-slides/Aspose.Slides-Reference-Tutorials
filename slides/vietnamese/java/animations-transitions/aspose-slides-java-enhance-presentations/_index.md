@@ -308,5 +308,5 @@ A: API truyền dữ liệu theo luồng và giải phóng tài nguyên khi gọ
 ## Các hướng dẫn liên quan
 
 - [Aspose.Slides cho Java&#58; Làm chủ Bảng PPTX & Manipulation Văn bản trong PowerPoint Presentations](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Cách tạo khung văn bản động trong PowerPoint bằng Aspose.Slides cho Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Cách tạo khung văn bản động trong PowerPoint bằng Aspose.Slides cho Java
 - [Thêm cột trong khung văn bản bằng Aspose.Slides cho Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

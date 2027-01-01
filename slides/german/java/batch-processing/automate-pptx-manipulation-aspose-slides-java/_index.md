@@ -255,7 +255,7 @@ Sie haben nun die Kernschritte gemeistert, um **automate pptx manipulation java*
 
 - [PowerPoint-Aufgaben mit Aspose.Slides für Java automatisieren: Ein vollständiger Leitfaden zur Batch‑Verarbeitung von PPTX‑Dateien](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [Textverarbeitung in Folien mit Aspose.Slides Java automatisieren für effizientes Präsentations‑Management](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
-- [PowerPoint-Manipulation mit Aspose.Slides Java meistern: Umfassender Leitfaden für Präsentations‑Operationen](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
+- PowerPoint-Manipulation mit Aspose.Slides Java meistern: Umfassender Leitfaden für Präsentations‑Operationen
 
 ```java
 import com.aspose.slides.IAutoShape;

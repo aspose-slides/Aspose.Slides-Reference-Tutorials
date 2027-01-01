@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 서식을 자동화하는 방법을 알아보세요. 이 가이드에서는 디렉터리 생성, 텍스트 서식 지정 및 실제 적용 방법을 다룹니다."
 "title": "Aspose.Slides .NET을 사용하여 PowerPoint 서식 자동화하기 - 단계별 가이드"

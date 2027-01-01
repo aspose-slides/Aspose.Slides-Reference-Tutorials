@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "تعلّم كيفية أتمتة أشكال PowerPoint وتعديلها باستخدام Aspose.Slides لـ .NET. أتقن فن أتمتة العروض التقديمية مع هذا الدليل الشامل."
 "title": "أتمتة أشكال PowerPoint باستخدام Aspose.Slides لـ .NET - دليل شامل"

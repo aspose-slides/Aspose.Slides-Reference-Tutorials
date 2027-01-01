@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak formátovat a jedinečně identifikovat tvary SVG v rámci snímků prezentace pomocí Aspose.Slides pro .NET. Tato příručka se zabývá nastavením, implementací vlastního řadiče formátování tvarů SVG a praktickými aplikacemi."
 "title": "Jak implementovat vlastní formátování tvarů SVG v Aspose.Slides pro .NET"

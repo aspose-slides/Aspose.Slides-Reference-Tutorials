@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động tạo khung văn bản trong PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã hóa và ứng dụng thực tế."
 "title": "Cách tạo khung văn bản động trong PowerPoint bằng Aspose.Slides cho Java"

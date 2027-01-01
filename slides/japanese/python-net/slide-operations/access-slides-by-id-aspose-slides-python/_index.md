@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使って、スライドID を使って PowerPoint プレゼンテーションのスライドに効率的にアクセスし、変更する方法を学びましょう。この包括的なガイドで、ぜひ始めましょう。"
 "title": "Python で Aspose.Slides を使用して ID で PowerPoint スライドにアクセスし、変更する"

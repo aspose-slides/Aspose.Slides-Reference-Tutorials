@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe u efficiënt gegevensbrontypen voor grafieken in PowerPoint-presentaties kunt ophalen met Aspose.Slides voor .NET. Automatiseer en integreer presentaties eenvoudig."
 "title": "Hoe u het gegevensbrontype van een grafiek kunt ophalen met Aspose.Slides voor .NET - Grafieken en diagrammen"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint görüntü boyutlarını nasıl küçülteceğinizi öğrenin. Adım adım kılavuzumuzla sunumlarınızı daha hızlı paylaşım ve daha iyi performans için optimize edin."
 "title": "Aspose.Slides .NET Kullanarak PowerPoint Görüntülerini Verimli Şekilde Optimize Edin"

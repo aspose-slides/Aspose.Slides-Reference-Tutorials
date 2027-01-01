@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarını salt okunur olarak ayarlamayı ve slaytları programatik olarak saymayı öğrenin. Güvenli belge paylaşımı ve otomatik raporlama için mükemmeldir."
 "title": "Aspose.Slides kullanarak PowerPoint'i Salt Okunur Olarak Ayarlama ve Python ile Slaytları Sayma"

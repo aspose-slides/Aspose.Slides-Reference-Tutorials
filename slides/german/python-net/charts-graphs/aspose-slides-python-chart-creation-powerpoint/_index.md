@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python Diagramme in PowerPoint erstellen und bearbeiten. Optimieren Sie Ihre Präsentationen mit dynamischen Datenvisualisierungen."
 "title": "Diagrammerstellung in PowerPoint meistern mit Aspose.Slides für Python"

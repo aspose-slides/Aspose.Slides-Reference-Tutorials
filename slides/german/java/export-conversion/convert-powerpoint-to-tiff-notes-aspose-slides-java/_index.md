@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für Java in hochwertige TIFF-Bilder mit Notizen konvertieren. Folgen Sie dieser Schritt-für-Schritt-Anleitung für optimale Konvertierungseinstellungen und Tipps zur Fehlerbehebung."
 "title": "Konvertieren Sie PowerPoint mit Notizen in TIFF mithilfe von Aspose.Slides für Java – Ein umfassender Leitfaden"

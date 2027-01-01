@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie die PowerPoint-Formatierung mit Aspose.Slides für .NET automatisieren. Diese Anleitung behandelt die Verzeichniserstellung, Textformatierung und praktische Anwendungen."
 "title": "Automatisieren Sie die PowerPoint-Formatierung mit Aspose.Slides .NET – Eine Schritt-für-Schritt-Anleitung"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mastering Table Manipulation in PowerPoint Using Aspose.Slides and Python"
 description: "Learn how to dynamically create and manage tables in PowerPoint presentations with Aspose.Slides using Python. Perfect for automating reports and enhancing data visualization."
 date: "2025-04-24"

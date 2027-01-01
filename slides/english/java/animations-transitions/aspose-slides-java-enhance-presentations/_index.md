@@ -314,5 +314,5 @@ A: The API streams data and releases resources when `pres.dispose()` is called, 
 ## Related tutorials
 
 - [Aspose.Slides for Java&#58; Master PPTX Table & Text Manipulation in PowerPoint Presentations](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [How to Create Dynamic Text Frames in PowerPoint Using Aspose.Slides for Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- How to Create Dynamic Text Frames in PowerPoint Using Aspose.Slides for Java
 - [Add Columns in Text Frame using Aspose.Slides for Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

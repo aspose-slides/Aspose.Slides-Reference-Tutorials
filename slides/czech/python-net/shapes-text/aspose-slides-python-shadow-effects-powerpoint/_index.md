@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Naučte se, jak vylepšit své prezentace v PowerPointu přidáním efektů stínů k tvarům pomocí Aspose.Slides pro Python. Postupujte podle tohoto podrobného návodu, jak vylepšit své snímky."
 "title": "Přidání efektů stínů k tvarům v PowerPointu pomocí Aspose.Slides v Pythonu"

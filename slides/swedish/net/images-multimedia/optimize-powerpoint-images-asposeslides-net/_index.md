@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du minskar PowerPoint-bilder med Aspose.Slides för .NET. Optimera dina presentationer för snabbare delning och bättre prestanda med vår steg-för-steg-guide."
 "title": "Optimera PowerPoint-bilder effektivt med Aspose.Slides .NET"

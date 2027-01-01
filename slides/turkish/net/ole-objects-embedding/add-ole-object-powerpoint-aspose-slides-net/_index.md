@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak OLE nesnelerinin PowerPoint slaytlarına nasıl yerleştirileceğini öğrenin. Bu kılavuz, entegrasyonu, kaydetme biçimlerini ve pratik uygulamaları kapsar."
 "title": "Aspose.Slides .NET:i Kullanarak PowerPoint'e OLE Nesneleri Nasıl Gömülür? Geliştiricinin Kılavuzu"

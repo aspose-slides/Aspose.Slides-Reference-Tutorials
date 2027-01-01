@@ -244,5 +244,5 @@ pres.save("YOUR_OUTPUT_DIRECTORY/" + "AddCustomLines.pptx", SaveFormat.Pptx);
 ## संबंधित ट्यूटोरियल
 
 - [Aspose Slides Java में कस्टमाइज़्ड चार्ट ट्रेंड लाइन्स बनाएं](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को एडिट करने का व्यापक गाइड](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को एडिट करने का व्यापक गाइड
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट एक्सिस टाइटल्स को रोटेट करने का स्टेप-बाय-स्टेप गाइड](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

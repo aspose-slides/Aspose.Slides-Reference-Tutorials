@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Apprenez à ajouter et afficher des commentaires dans vos présentations PowerPoint avec Aspose.Slides pour Python. Améliorez la collaboration et optimisez les commentaires directement dans vos diapositives."
 "title": "Comment ajouter et afficher des commentaires sur des diapositives PowerPoint à l'aide d'Aspose.Slides pour Python – Guide étape par étape"

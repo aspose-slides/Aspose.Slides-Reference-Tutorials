@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint でテキストの影の透明度を調整する方法を学びます。ステップバイステップの C# コード例と実用的なアプリケーションで、スライドの視覚効果を高めましょう。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint のテキストの影の透明度を調整する方法"

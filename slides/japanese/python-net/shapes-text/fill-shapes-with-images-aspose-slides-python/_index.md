@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションの図形に画像を貼り付ける方法を学びましょう。このステップバイステップのチュートリアルで、スライドの魅力を高めましょう。"
 "title": "Aspose.Slides for Python を使用して PowerPoint の図形を画像で塗りつぶす方法 - ステップバイステップガイド"

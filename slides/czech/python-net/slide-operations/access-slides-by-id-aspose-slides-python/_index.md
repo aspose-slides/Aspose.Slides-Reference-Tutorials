@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak efektivně přistupovat k snímkům v prezentacích PowerPoint a upravovat je pomocí ID snímků s Aspose.Slides pro Python. Začněte s tímto komplexním průvodcem."
 "title": "Přístup a úprava snímků PowerPointu podle ID pomocí Aspose.Slides v Pythonu"

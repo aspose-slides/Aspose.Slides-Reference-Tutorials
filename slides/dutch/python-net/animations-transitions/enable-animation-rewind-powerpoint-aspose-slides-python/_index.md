@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je de functie voor het terugspoelen van animaties in PowerPoint-dia's inschakelt met Aspose.Slides voor Python. Verbeter je presentaties door animaties naadloos af te spelen."
 "title": "Animatie terugdraaien inschakelen in PowerPoint met Aspose.Slides voor Python"

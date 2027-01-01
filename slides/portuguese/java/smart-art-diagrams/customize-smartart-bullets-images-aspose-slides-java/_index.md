@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aprenda a aprimorar suas apresentações personalizando marcadores SmartArt com imagens usando o Aspose.Slides para Java. Siga este guia passo a passo para obter uma aparência profissional."
 "title": "Como personalizar marcadores SmartArt com imagens usando Aspose.Slides para Java | Guia passo a passo"

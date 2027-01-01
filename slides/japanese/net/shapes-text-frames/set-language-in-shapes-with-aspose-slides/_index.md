@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、図形内のテキストの言語属性を設定する方法を学びます。このガイドでは、オートシェイプの追加、言語IDの設定、プレゼンテーションの保存について説明します。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint 図形の言語を設定する方法"

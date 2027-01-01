@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động xóa ghi chú khỏi tất cả các slide trong bài thuyết trình của bạn bằng Aspose.Slides for Java. Hợp lý hóa quy trình làm việc của bạn và tiết kiệm thời gian với hướng dẫn từng bước của chúng tôi."
 "title": "Xóa Ghi chú khỏi Slides một cách Hiệu quả bằng Aspose.Slides cho Java"

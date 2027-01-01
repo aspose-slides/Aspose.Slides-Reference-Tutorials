@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan automatizálhatsz PowerPoint prezentációkat az Aspose.Slides Pythonhoz segítségével. Ez az útmutató bemutatja a beállítást, a diák létrehozását, az alakzatok hozzáadását és a prezentáció egyszerű mentését."
 "title": "PowerPoint prezentációk készítése az Aspose.Slides Pythonhoz használatával - Teljes útmutató"

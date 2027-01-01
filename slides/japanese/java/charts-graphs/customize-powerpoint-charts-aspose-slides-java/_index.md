@@ -243,5 +243,5 @@ A5: トライアルはウォーターマークが付加され、一部のプレ�
 ## 関連チュートリアル
 
 - [Aspose Slides Javaでチャートのトレンドラインをカスタマイズして作成](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Aspose.Slides for Javaを使用したPowerPointチャートデータ編集の包括的ガイド](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Aspose.Slides for Javaを使用したPowerPointチャートデータ編集の包括的ガイド
 - [Aspose.Slides for Javaを使用したPowerPointでチャート軸タイトルを回転させるステップバイステップガイド](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

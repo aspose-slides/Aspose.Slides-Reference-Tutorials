@@ -312,5 +312,5 @@ A: API потоково передаёт данные и освобождает 
 ## Связанные руководства
 
 - [Aspose.Slides for Java: мастерство работы с таблицами PPTX и манипуляции текстом в презентациях PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Как создать динамические текстовые фреймы в PowerPoint с использованием Aspose.Slides for Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Как создать динамические текстовые фреймы в PowerPoint с использованием Aspose.Slides for Java
 - [Добавить столбцы в текстовый фрейм с помощью Aspose.Slides for Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

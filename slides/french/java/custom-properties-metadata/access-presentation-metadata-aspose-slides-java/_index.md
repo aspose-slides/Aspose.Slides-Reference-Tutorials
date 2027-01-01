@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Découvrez comment accéder aux métadonnées de présentation sans mot de passe grâce à Aspose.Slides pour Java. Optimisez votre flux de travail et exploitez efficacement les informations essentielles."
 "title": "Accéder aux métadonnées de présentation sans mot de passe avec Aspose.Slides pour Java"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Ismerd meg, hogyan jelenítsd meg zökkenőmentesen a prezentációs megjegyzéseket képekként az Aspose.Slides for .NET használatával. Ez az útmutató mindent lefed a beállítástól a testreszabásig, javítva a prezentációs munkafolyamatodat."
 "title": "Prezentációs megjegyzések renderelése képekként az Aspose.Slides .NET segítségével – Átfogó útmutató"

@@ -311,5 +311,5 @@ R : L’API diffuse les données et libère les ressources lorsque `pres.dispo
 ## Tutoriels associés
 
 - [Aspose.Slides for Java : Maîtriser la manipulation des tableaux PPTX et du texte dans les présentations PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Comment créer des cadres de texte dynamiques dans PowerPoint avec Aspose.Slides for Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Comment créer des cadres de texte dynamiques dans PowerPoint avec Aspose.Slides for Java
 - [Ajouter des colonnes dans un cadre de texte avec Aspose.Slides for Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

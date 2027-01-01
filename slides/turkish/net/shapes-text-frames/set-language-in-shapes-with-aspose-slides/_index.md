@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak şekiller içindeki metinler için dil niteliklerinin nasıl ayarlanacağını öğrenin. Bu kılavuz, otomatik şekiller eklemeyi, dil kimliklerini ayarlamayı ve sunumları kaydetmeyi kapsar."
 "title": "Aspose.Slides for .NET Kullanarak PowerPoint Şekillerinde Dil Nasıl Ayarlanır"

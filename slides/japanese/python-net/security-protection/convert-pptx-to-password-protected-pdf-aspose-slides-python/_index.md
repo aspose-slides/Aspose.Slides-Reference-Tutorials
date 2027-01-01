@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションをパスワードで保護された PDF に安全に変換する方法を学習します。"
 "title": "PythonでAspose.Slidesを使用してPPTXをパスワード保護されたPDFに変換する"

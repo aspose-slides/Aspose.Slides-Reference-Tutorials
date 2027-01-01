@@ -245,5 +245,5 @@ A5: Versi percobaan dapat menambahkan watermark dan membatasi beberapa fitur pre
 ## Tutorial Terkait
 
 - [Buat Kustomisasi Garis Tren Diagram Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Cara Mengedit Data Diagram PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Cara Mengedit Data Diagram PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif
 - [Cara Memutar Judul Sumbu Diagram di PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

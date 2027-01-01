@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Dowiedz się, jak dostosować przezroczystość cienia tekstu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET. Zwiększ efekt wizualny swoich slajdów dzięki przykładom kodu C# krok po kroku i praktycznym zastosowaniom."
 "title": "Jak dostosować przezroczystość cienia tekstu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET"

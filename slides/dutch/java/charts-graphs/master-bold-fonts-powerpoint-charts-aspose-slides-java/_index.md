@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt verbeteren door vetgedrukte lettertypen in diagramtekst in te stellen met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding om de visuele impact en helderheid te verbeteren."
 "title": "Het beheersen van vetgedrukte lettertypen in PowerPoint-grafieken met Aspose.Slides Java: een uitgebreide handleiding"

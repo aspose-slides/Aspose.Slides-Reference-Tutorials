@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan mengatur huruf tebal pada teks bagan menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk meningkatkan dampak visual dan kejelasan."
 "title": "Menguasai Font Tebal dalam Grafik PowerPoint dengan Aspose.Slides Java; Panduan Lengkap"

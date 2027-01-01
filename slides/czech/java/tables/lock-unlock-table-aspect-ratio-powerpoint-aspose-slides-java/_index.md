@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Naučte se, jak uzamknout nebo odemknout poměry stran tabulky v prezentacích PowerPointu pomocí Aspose.Slides pro Javu. Tato příručka se zabývá nastavením, implementací kódu a praktickými aplikacemi."
 "title": "Jak uzamknout a odemknout poměry stran tabulky v PowerPointu pomocí Aspose.Slides pro Javu"

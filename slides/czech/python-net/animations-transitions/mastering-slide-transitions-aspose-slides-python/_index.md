@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak používat a upravovat přechody mezi snímky v prezentacích v PowerPointu pomocí Aspose.Slides pro Python. Ideální pro vývojáře, kteří chtějí vylepšit dynamiku prezentací."
 "title": "Kompletní průvodce pro přechody mezi snímky pomocí Aspose.Slides pro Python"

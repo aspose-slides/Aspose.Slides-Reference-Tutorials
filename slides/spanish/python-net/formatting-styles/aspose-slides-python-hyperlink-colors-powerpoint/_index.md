@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a personalizar los colores de los hipervínculos en presentaciones de PowerPoint con Aspose.Slides para Python. Mejore sus diapositivas con estilos de enlace personalizados de forma eficiente."
 "title": "Cómo configurar los colores de hipervínculos en PowerPoint con Aspose.Slides para Python"

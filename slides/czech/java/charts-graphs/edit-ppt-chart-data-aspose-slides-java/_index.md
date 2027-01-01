@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Naučte se, jak efektivně upravovat data grafů v prezentacích PowerPointu pomocí Aspose.Slides pro Javu. Tato příručka se zabývá nastavením, příklady kódu a osvědčenými postupy."
 "title": "Jak upravovat data grafu PowerPoint pomocí Aspose.Slides pro Javu – Komplexní průvodce"

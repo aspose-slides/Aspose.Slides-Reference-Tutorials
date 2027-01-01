@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用してフォントを直接埋め込むことで、プレゼンテーションを HTML に変換するときに一貫したフォント レンダリングを確保する方法を学習します。"
 "title": "Aspose.Slides for .NET を使用して HTML 内のフォントをリンクする方法 - ステップバイステップガイド"

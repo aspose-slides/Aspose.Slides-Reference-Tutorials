@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Dowiedz się, jak tworzyć i dostosowywać grafiki SmartArt w programie PowerPoint za pomocą pakietu Aspose.Slides dla języka Python, wzbogacając swoje prezentacje o dynamiczne schematy organizacyjne."
 "title": "Jak tworzyć i dostosowywać SmartArt w programie PowerPoint za pomocą Aspose.Slides dla języka Python"

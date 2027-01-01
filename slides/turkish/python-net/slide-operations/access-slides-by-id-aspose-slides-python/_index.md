@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile slayt kimliklerini kullanarak PowerPoint sunumlarındaki slaytlara nasıl etkili bir şekilde erişeceğinizi ve bunları nasıl değiştireceğinizi öğrenin. Bu kapsamlı kılavuzla başlayın."
 "title": "Python'da Aspose.Slides'ı Kullanarak Kimliğe Göre PowerPoint Slaytlarına Erişim ve Düzenleme"

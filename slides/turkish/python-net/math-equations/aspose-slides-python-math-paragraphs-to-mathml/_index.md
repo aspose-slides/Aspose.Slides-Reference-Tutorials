@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Matematiksel paragraflar oluşturmak ve bunları MathML olarak verimli bir şekilde dışa aktarmak için Aspose.Slides for Python'ı nasıl kullanacağınızı öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
 "title": "Python'da Aspose.Slides Kullanarak Matematik Paragraflarını MathML'ye Aktarın - Kapsamlı Bir Kılavuz"

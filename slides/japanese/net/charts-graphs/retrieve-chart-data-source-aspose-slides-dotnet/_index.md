@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション内のグラフデータソースの種類を効率的に取得する方法を学びます。プレゼンテーションを簡単に自動化し、統合できます。"
 "title": "Aspose.Slides for .NET を使用してチャートのデータソースタイプを取得する方法 - チャートとグラフ"

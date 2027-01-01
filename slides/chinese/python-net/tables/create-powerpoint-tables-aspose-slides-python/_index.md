@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "学习如何使用 Aspose.Slides for Python 创建 PowerPoint 表格。本分步指南简化了创建流程，确保演示文稿的一致性。"
 "title": "使用 Aspose.Slides 和 Python 创建 PowerPoint 表格 — 分步指南"

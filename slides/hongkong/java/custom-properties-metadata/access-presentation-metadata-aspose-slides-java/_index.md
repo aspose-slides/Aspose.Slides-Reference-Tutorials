@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 無需密碼存取簡報元資料。簡化您的工作流程並有效解鎖關鍵見解。"
 "title": "使用 Aspose.Slides for Java 無需密碼即可存取簡報元數據"

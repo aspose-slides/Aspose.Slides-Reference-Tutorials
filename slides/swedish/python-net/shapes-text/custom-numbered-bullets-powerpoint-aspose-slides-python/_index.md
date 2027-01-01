@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Lär dig hur du skapar anpassade numrerade punktlistor i PowerPoint med Aspose.Slides för Python. Förbättra dina presentationer med unik formatering."
 "title": "Anpassade numrerade punktlistor i PowerPoint med hjälp av Aspose.Slides för Python"

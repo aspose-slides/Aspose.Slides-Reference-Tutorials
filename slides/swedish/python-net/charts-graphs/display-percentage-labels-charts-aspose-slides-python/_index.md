@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Lär dig hur du enkelt kan visa procentuella etiketter i diagram i PowerPoint-presentationer med Aspose.Slides för Python. Perfekt för att förbättra datavisualisering."
 "title": "Så här visar du procentuella etiketter i diagram med Aspose.Slides för Python - En omfattande guide"

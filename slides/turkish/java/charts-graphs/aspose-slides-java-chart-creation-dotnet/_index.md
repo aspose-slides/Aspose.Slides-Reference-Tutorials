@@ -359,6 +359,6 @@ C: Hayır, Aspose.Slides for Java .NET sarmalayıcısı tip dönüşümünü oto
 
 ## İlgili Öğreticiler
 
-- [Aspose.Slides ile Etkili Veri Görselleştirme için .NET Sunumlarına Grafik Gömme](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Aspose.Slides for .NET Kullanarak Grafik Veri Kaynağı Türünü Alma - Grafikler & Çizimler](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Aspose.Slides ile Etkili Veri Görselleştirme için .NET Sunumlarına Grafik Gömme
+- Aspose.Slides for .NET Kullanarak Grafik Veri Kaynağı Türünü Alma - Grafikler & Çizimler
 - [Aspose.Slides .NET ile Grafik Serisi Oluşturma ve Manipülasyonu - Etkili Veri Görselleştirme](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

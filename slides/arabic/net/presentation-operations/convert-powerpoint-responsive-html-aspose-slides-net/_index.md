@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "تعرّف على كيفية تحويل عروض PowerPoint التقديمية إلى HTML متجاوب باستخدام Aspose.Slides لـ .NET. اتبع هذا الدليل خطوة بخطوة لتحسين إمكانية الوصول والتفاعل عبر الأجهزة."
 "title": "تحويل PowerPoint إلى HTML متجاوب باستخدام Aspose.Slides .NET - دليل خطوة بخطوة"

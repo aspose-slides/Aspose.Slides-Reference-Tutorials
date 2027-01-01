@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションで動的な表や図形を作成する方法を学びましょう。ステップバイステップのガイドに従って、視覚的な魅力を高めましょう。"
 "title": "Aspose.Slides for .NET で PowerPoint に表と図形を作成する - ステップバイステップガイド"

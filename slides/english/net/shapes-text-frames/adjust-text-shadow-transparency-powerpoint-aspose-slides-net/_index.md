@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Adjust Text Shadow Transparency in PowerPoint Using Aspose.Slides for .NET"
 description: "Learn how to adjust text shadow transparency in PowerPoint using Aspose.Slides for .NET. Enhance your slides' visual impact with step-by-step C# code examples and practical applications."
 date: "2025-04-16"

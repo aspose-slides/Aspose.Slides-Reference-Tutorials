@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan konvertálhatsz bizonyos PowerPoint diákat PDF formátumba az Aspose.Slides for Python segítségével. Kövesd lépésről lépésre szóló útmutatónkat a prezentációk kezelésének egyszerűsítéséhez."
 "title": "PowerPoint diák konvertálása PDF-be az Aspose.Slides for Python használatával – lépésről lépésre útmutató"

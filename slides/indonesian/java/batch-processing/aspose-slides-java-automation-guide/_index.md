@@ -257,5 +257,5 @@ Sekarang Anda telah menguasai dasar-dasarnya, Anda dapat mulai mengotomatisasi p
 ## Tutorial Terkait
 
 - [Otomatisasi Penggantian Teks di PowerPoint Menggunakan Aspose.Slides untuk Java | Tutorial](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Otomatisasi Penyimpanan Presentasi di Java dengan Aspose.Slides: Panduan Langkah-demi-Langkah](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Otomatisasi Penyimpanan Presentasi di Java dengan Aspose.Slides: Panduan Langkah-demi-Langkah
 - [Optimalkan File PPTX Menggunakan Aspose.Slides untuk Java: Panduan Lengkap Optimasi Kinerja](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

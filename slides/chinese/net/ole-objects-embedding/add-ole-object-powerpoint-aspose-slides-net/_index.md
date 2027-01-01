@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "学习如何使用 Aspose.Slides for .NET 在 PowerPoint 幻灯片中嵌入 OLE 对象。本指南涵盖集成、格式保存和实际应用。"
 "title": "如何使用 Aspose.Slides .NET 在 PowerPoint 中嵌入 OLE 对象——开发人员指南"

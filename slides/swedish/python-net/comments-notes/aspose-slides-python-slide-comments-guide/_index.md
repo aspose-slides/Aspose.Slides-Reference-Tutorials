@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Lär dig hur du lägger till och visar bildkommentarer i PowerPoint-presentationer med Aspose.Slides för Python. Förbättra samarbetet och effektivisera feedback direkt i dina bilder."
 "title": "Hur man lägger till och visar kommentarer på PowerPoint-bilder med hjälp av Aspose.Slides för Python - en steg-för-steg-guide"

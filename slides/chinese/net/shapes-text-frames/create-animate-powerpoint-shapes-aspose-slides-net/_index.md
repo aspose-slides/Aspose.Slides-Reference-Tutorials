@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "学习如何使用 Aspose.Slides for .NET 在 PowerPoint 中以编程方式创建和动画化形状。本指南涵盖创建自选图形、应用变形切换以及保存演示文稿。"
 "title": "使用 Aspose.Slides for .NET 创建和动画 PowerPoint 形状——综合指南"

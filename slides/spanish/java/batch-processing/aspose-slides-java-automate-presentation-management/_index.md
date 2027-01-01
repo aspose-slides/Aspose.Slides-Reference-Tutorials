@@ -276,5 +276,5 @@ A continuación se presentan algunos escenarios del mundo real donde **crear arc
 ## Tutoriales relacionados
 
 - [Aspose.Slides para Java: Dominando la creación de presentaciones y la gestión de diapositivas en aplicaciones Java](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
-- [Automatizar el guardado de presentaciones en Java con Aspose.Slides: Guía paso a paso](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Automatizar el guardado de presentaciones en Java con Aspose.Slides: Guía paso a paso
 - [Automatizar tareas de PowerPoint con Aspose.Slides para Java: Guía completa para el procesamiento por lotes de archivos PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)

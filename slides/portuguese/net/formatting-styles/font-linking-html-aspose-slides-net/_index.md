@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aprenda como garantir uma renderização de fontes consistente ao converter apresentações em HTML usando o Aspose.Slides para .NET incorporando fontes diretamente."
 "title": "Como vincular fontes em HTML usando Aspose.Slides para .NET - Um guia passo a passo"

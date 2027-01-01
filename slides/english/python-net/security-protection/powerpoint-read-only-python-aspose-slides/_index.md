@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Set PowerPoint Read-Only and Count Slides with Python using Aspose.Slides"
 description: "Learn how to set PowerPoint presentations as read-only and count slides programmatically using Aspose.Slides for Python. Perfect for secure document sharing and automated reporting."
 date: "2025-04-23"

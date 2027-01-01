@@ -257,5 +257,5 @@ Most, hogy elsajátítottad az alapokat, elkezdheted automatizálni a prezentác
 ## Kapcsolódó tutorialok
 
 - [PowerPoint szövegcsere automatizálása Aspose.Slides for Java használatával | Oktató](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Prezentáció mentésének automatizálása Java-ban Aspose.Slides használatával: Lépésről‑lépésre útmutató](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Prezentáció mentésének automatizálása Java-ban Aspose.Slides használatával: Lépésről‑lépésre útmutató
 - [PPTX fájlok optimalizálása Aspose.Slides for Java használatával: Teljes útmutató a teljesítmény optimalizáláshoz](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

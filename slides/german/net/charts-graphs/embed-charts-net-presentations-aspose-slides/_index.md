@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides nahtlos Diagramme erstellen und in Ihre .NET-Präsentationen einbetten. Dieses Tutorial bietet eine Schritt-für-Schritt-Anleitung zum Einrichten, Codieren und Anpassen von Datenvisualisierungen."
 "title": "So betten Sie Diagramme in .NET-Präsentationen mit Aspose.Slides für eine effektive Datenvisualisierung ein"

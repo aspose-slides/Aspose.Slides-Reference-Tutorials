@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Dowiedz się, jak zapewnić spójne renderowanie czcionek podczas konwersji prezentacji do formatu HTML za pomocą Aspose.Slides dla platformy .NET poprzez bezpośrednie osadzanie czcionek."
 "title": "Jak łączyć czcionki w HTML za pomocą Aspose.Slides dla .NET: Przewodnik krok po kroku"

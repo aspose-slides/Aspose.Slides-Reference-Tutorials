@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a crear y manipular gráficos en PowerPoint con Aspose.Slides para Python. Mejore sus presentaciones con visualizaciones de datos dinámicas."
 "title": "Dominando la creación de gráficos en PowerPoint con Aspose.Slides para Python"

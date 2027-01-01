@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "تعلّم كيفية ضبط موضع تثبيت إطارات النصوص في شرائح PowerPoint باستخدام Aspose.Slides مع Python. أتقن محاذاة النصوص وتصميم العروض التقديمية للحصول على نتائج احترافية."
 "title": "كيفية تعيين موضع تثبيت إطارات النص في PowerPoint باستخدام Aspose.Slides لـ Python"

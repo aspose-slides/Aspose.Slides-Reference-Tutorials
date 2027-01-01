@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Leer hoe je aangepaste genummerde opsommingslijsten maakt in PowerPoint met Aspose.Slides voor Python. Verbeter je presentaties met unieke opmaak."
 "title": "Aangepaste genummerde opsommingslijsten in PowerPoint met Aspose.Slides voor Python"

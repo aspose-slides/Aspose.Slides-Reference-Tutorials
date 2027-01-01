@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Naučte se, jak automatizovat odstraňování poznámek ze všech snímků ve vašich prezentacích pomocí Aspose.Slides pro Javu. Zjednodušte si pracovní postup a ušetřete čas s naším podrobným návodem."
 "title": "Efektivní odstranění poznámek ze slidů pomocí Aspose.Slides pro Javu"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du kan förbättra dina presentationer med anpassade stjärnformer med Aspose.Slides för .NET. Följ den här steg-för-steg-guiden för att skapa engagerande bilder."
 "title": "Hur man skapar och sparar anpassade stjärnformer i .NET-presentationer med hjälp av Aspose.Slides"

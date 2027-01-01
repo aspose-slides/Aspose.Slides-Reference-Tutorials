@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Tanuld meg, hogyan szabhatod testre a PowerPoint-bemutatók diagrambetűtípusait az Aspose.Slides Pythonnal való használatával. Kövesd ezt az útmutatót a részletes lépésekért és a gyakorlati alkalmazásokért."
 "title": "Hogyan testreszabhatjuk a PowerPoint diagrambetűtípusait az Aspose.Slides for Python használatával?"

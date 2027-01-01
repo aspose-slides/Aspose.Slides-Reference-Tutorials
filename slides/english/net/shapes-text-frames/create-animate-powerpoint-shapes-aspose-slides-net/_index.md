@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Create & Animate PowerPoint Shapes with Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to programmatically create and animate shapes in PowerPoint using Aspose.Slides for .NET. This guide covers creating AutoShapes, applying Morph transitions, and saving presentations."
 date: "2025-04-16"

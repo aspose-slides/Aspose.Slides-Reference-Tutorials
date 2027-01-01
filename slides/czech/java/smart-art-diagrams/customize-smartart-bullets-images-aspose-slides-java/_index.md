@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Naučte se, jak vylepšit své prezentace přizpůsobením odrážek SmartArt obrázky pomocí Aspose.Slides pro Javu. Pro dosažení profesionálního vzhledu postupujte podle tohoto podrobného návodu."
 "title": "Jak přizpůsobit odrážky SmartArt obrázky pomocí Aspose.Slides pro Javu | Podrobný návod"

@@ -360,6 +360,6 @@ A: Nee, de Aspose.Slides voor Java .NET‑wrapper behandelt typeconversie automa
 
 ## Gerelateerde tutorials
 
-- [Hoe grafieken in .NET‑presentaties in te sluiten met Aspose.Slides voor effectieve datavisualisatie](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Hoe het type grafiek‑gegevensbron op te halen met Aspose.Slides voor .NET - Grafieken & diagrammen](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Hoe grafieken in .NET‑presentaties in te sluiten met Aspose.Slides voor effectieve datavisualisatie
+- Hoe het type grafiek‑gegevensbron op te halen met Aspose.Slides voor .NET - Grafieken & diagrammen
 - [Beheers het maken en manipuleren van grafiekseries met Aspose.Slides .NET voor effectieve datavisualisatie](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

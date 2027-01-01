@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Sunumlarınızın farklı dillerde ve betiklerde metinleri doğru şekilde görüntülemesini sağlamak için Aspose.Slides for .NET'te yazı tipi yedek kurallarının nasıl uygulanacağını öğrenin."
 "title": "Aspose.Slides for .NET'te Font Geri Dönüş Kuralları Nasıl Ayarlanır? Kapsamlı Bir Kılavuz"

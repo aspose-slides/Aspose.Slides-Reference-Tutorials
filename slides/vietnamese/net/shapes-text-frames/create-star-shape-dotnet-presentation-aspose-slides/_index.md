@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách nâng cao bài thuyết trình của bạn bằng hình ngôi sao tùy chỉnh bằng Aspose.Slides cho .NET. Làm theo hướng dẫn từng bước này để tạo hình ảnh hấp dẫn."
 "title": "Cách tạo và lưu hình ngôi sao tùy chỉnh trong bài thuyết trình .NET bằng Aspose.Slides"

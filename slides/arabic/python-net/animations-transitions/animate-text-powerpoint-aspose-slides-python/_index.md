@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "تعرف على كيفية تحريك النص في PowerPoint باستخدام Aspose.Slides for Python، مما يعزز عروضك التقديمية باستخدام التأثيرات الديناميكية."
 "title": "تحريك النصوص في PowerPoint باستخدام Aspose.Slides لـ Python - دليل خطوة بخطوة"

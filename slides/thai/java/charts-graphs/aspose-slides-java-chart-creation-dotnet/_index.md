@@ -359,6 +359,6 @@ A: ไม่, wrapper .NET ของ Aspose.Slides for Java จะจัดก�
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีฝังแผนภูมิในงานนำเสนอ .NET ด้วย Aspose.Slides เพื่อการแสดงข้อมูลที่มีประสิทธิภาพ](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [วิธีดึงประเภทแหล่งข้อมูลแผนภูมิด้วย Aspose.Slides สำหรับ .NET - แผนภูมิและกราฟ](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- วิธีฝังแผนภูมิในงานนำเสนอ .NET ด้วย Aspose.Slides เพื่อการแสดงข้อมูลที่มีประสิทธิภาพ
+- วิธีดึงประเภทแหล่งข้อมูลแผนภูมิด้วย Aspose.Slides สำหรับ .NET - แผนภูมิและกราฟ
 - [การสร้างและจัดการ Series ของแผนภูมิด้วย Aspose.Slides .NET เพื่อการแสดงข้อมูลที่มีประสิทธิภาพ](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

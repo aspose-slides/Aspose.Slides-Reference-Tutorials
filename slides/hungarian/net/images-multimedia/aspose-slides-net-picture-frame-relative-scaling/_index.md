@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan adhatsz hozzá képkereteket relatív méretezéssel az Aspose.Slides for .NET használatával. Ez az útmutató a beállítást, a képkezelést és a méretezési technikákat ismerteti."
 "title": "Hogyan adhatunk hozzá képkereteket relatív skálázással az Aspose.Slides .NET-ben – lépésről lépésre útmutató"

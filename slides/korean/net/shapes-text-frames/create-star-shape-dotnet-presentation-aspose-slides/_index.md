@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 사용자 지정 별 모양으로 프레젠테이션을 더욱 돋보이게 하는 방법을 알아보세요. 단계별 가이드를 따라 매력적인 시각 자료를 만들어 보세요."
 "title": "Aspose.Slides를 사용하여 .NET 프레젠테이션에서 사용자 지정 별 모양을 만들고 저장하는 방법"

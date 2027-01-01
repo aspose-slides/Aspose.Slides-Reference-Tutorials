@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a aprimorar suas apresentações com formatos de estrelas personalizados usando o Aspose.Slides para .NET. Siga este guia passo a passo para criar visuais envolventes."
 "title": "Como criar e salvar formas de estrelas personalizadas em apresentações .NET usando Aspose.Slides"

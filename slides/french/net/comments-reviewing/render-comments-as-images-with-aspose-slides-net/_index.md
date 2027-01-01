@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Découvrez comment afficher facilement les commentaires de votre présentation sous forme d'images avec Aspose.Slides pour .NET. Ce guide couvre toutes les étapes, de la configuration à la personnalisation, pour optimiser votre flux de travail de présentation."
 "title": "Afficher les commentaires de présentation sous forme d'images avec Aspose.Slides .NET - Un guide complet"

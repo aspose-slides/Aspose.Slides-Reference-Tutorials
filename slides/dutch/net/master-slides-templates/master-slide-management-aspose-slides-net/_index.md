@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u programmatisch dia's in PowerPoint-presentaties kunt beheren met Aspose.Slides voor .NET. Automatiseer het maken van dia's en open dia's via index met deze uitgebreide handleiding."
 "title": "Beheer van hoofddia's in PowerPoint-presentaties met Aspose.Slides voor .NET"

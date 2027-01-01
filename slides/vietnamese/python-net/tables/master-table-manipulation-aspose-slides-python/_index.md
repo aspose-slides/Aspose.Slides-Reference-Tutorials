@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tạo và quản lý bảng động trong bản trình bày PowerPoint bằng Aspose.Slides sử dụng Python. Hoàn hảo để tự động hóa báo cáo và nâng cao khả năng trực quan hóa dữ liệu."
 "title": "Làm chủ thao tác bảng trong PowerPoint bằng Aspose.Slides và Python"

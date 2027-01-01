@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Implement Custom SVG Shape Formatting in Aspose.Slides for .NET"
 description: "Learn how to format and uniquely identify SVG shapes within your presentation slides using Aspose.Slides for .NET. This guide covers setting up, implementing a custom SVG shape formatting controller, and practical applications."
 date: "2025-04-15"

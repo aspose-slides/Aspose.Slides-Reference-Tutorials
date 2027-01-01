@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie Folienübergänge in PowerPoint-Präsentationen mit Aspose.Slides für Python anwenden und anpassen. Ideal für Entwickler, die die Präsentationsdynamik verbessern möchten."
 "title": "Master-Folienübergänge mit Aspose.Slides für Python – Eine vollständige Anleitung"

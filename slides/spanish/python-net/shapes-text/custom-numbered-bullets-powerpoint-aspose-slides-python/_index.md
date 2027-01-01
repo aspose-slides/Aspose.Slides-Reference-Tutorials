@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aprende a crear listas numeradas personalizadas con viñetas en PowerPoint con Aspose.Slides para Python. Mejora tus presentaciones con un formato único."
 "title": "Listas numeradas personalizadas con viñetas en PowerPoint con Aspose.Slides para Python"

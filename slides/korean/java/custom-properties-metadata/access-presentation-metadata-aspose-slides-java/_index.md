@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 비밀번호 없이 프레젠테이션 메타데이터에 액세스하는 방법을 알아보세요. 워크플로를 간소화하고 중요한 인사이트를 효율적으로 확보하세요."
 "title": "Aspose.Slides for Java를 사용하여 비밀번호 없이 프레젠테이션 메타데이터에 액세스"

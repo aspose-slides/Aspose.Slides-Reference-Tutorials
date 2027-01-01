@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 的投影片 ID 有效地存取和修改 PowerPoint 簡報中的投影片。從這份綜合指南開始。"
 "title": "使用 Python 中的 Aspose.Slides 透過 ID 存取和修改 PowerPoint 投影片"

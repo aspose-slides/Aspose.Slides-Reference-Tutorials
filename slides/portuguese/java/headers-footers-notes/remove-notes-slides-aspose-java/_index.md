@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aprenda a automatizar a remoção de notas de todos os slides das suas apresentações usando o Aspose.Slides para Java. Simplifique seu fluxo de trabalho e economize tempo com nosso guia passo a passo."
 "title": "Remova notas de slides com eficiência usando Aspose.Slides para Java"

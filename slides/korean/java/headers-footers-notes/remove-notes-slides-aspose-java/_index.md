@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 프레젠테이션의 모든 슬라이드에서 메모를 자동으로 제거하는 방법을 알아보세요. 단계별 가이드를 통해 워크플로우를 간소화하고 시간을 절약하세요."
 "title": "Aspose.Slides for Java를 사용하여 슬라이드에서 노트를 효율적으로 제거하기"

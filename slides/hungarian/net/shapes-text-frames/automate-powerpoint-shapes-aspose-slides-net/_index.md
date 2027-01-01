@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan automatizálhatod és módosíthatod a PowerPoint alakzatokat az Aspose.Slides for .NET segítségével. Sajátítsd el a prezentációautomatizálás művészetét ezzel a részletes útmutatóval."
 "title": "PowerPoint alakzatok automatizálása az Aspose.Slides for .NET használatával – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Scopri come creare transizioni morphing dinamiche nelle presentazioni PowerPoint con Python, utilizzando la potente libreria Aspose.Slides. Questa guida passo passo ti aiuterà a migliorare le tue diapositive senza sforzo."
 "title": "Crea una transizione Morph in PowerPoint usando Python e Aspose.Slides"

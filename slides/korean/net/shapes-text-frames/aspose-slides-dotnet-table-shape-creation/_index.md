@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 동적 표와 도형을 만드는 방법을 알아보세요. 시각적 효과를 높이는 단계별 가이드를 따라해 보세요."
 "title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 표와 도형 만들기 - 단계별 가이드"

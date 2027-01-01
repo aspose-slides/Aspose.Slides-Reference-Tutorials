@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Leer hoe je efficiënt dia's in PowerPoint-presentaties kunt openen en wijzigen met behulp van dia-ID's met Aspose.Slides voor Python. Ga aan de slag met deze uitgebreide handleiding."
 "title": "PowerPoint-dia's openen en wijzigen op basis van ID met Aspose.Slides in Python"

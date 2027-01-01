@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Pelajari cara menambahkan komentar dan penulis ke slide PowerPoint Anda menggunakan Aspose.Slides for .NET dengan panduan lengkap ini. Tingkatkan kolaborasi dan umpan balik dalam presentasi Anda."
 "title": "Cara Menambahkan Komentar dan Penulis ke Slide PowerPoint Menggunakan Aspose.Slides untuk .NET | Panduan Langkah demi Langkah"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Lär dig hur du lägger till, formaterar och anpassar diagram i dina presentationer med Aspose.Slides för Python. Den här guiden täcker allt från diagramtitlar till axelformatering."
 "title": "Förbättra presentationer med Aspose.Slides för Python: Bemästra skapande och formatering av diagram"

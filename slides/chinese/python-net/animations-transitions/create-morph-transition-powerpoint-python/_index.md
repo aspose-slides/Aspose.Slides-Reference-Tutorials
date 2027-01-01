@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Python 强大的 Aspose.Slides 库在 PowerPoint 演示文稿中创建动态变形效果。本分步指南将帮助您轻松提升幻灯片效果。"
 "title": "使用 Python 和 Aspose.Slides 在 PowerPoint 中创建变形过渡"

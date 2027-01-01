@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعرف على كيفية إنشاء رسومات SmartArt وتخصيصها في PowerPoint باستخدام Aspose.Slides for Python، مما يعزز عروضك التقديمية باستخدام مخططات تنظيمية ديناميكية."
 "title": "كيفية إنشاء وتخصيص SmartArt في PowerPoint باستخدام Aspose.Slides لـ Python"

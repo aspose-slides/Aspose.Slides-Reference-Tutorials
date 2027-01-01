@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Lär dig hur du enkelt extraherar inbäddade ljudfiler från hyperlänkar i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET. Följ den här steg-för-steg-guiden för sömlös multimediaextrahering."
 "title": "Hur man extraherar ljud från hyperlänkar i PowerPoint med hjälp av Aspose.Slides för .NET"

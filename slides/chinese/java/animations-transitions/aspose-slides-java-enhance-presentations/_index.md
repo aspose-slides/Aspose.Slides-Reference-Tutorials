@@ -306,5 +306,5 @@ A: API 会在调用 `pres.dispose()` 时流式传输数据并释放资源，这�
 ## 相关教程
 
 - [Aspose.Slides for Java：PowerPoint 演示文稿中 PPTX 表格与文本操作精通](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [如何使用 Aspose.Slides for Java 在 PowerPoint 中创建动态文本框](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- 如何使用 Aspose.Slides for Java 在 PowerPoint 中创建动态文本框
 - [使用 Aspose.Slides for Java 在文本框中添加列](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

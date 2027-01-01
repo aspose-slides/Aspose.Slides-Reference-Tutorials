@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Lär dig hur du låser eller låser upp tabellproportioner i PowerPoint-presentationer med Aspose.Slides för Java. Den här guiden behandlar installation, kodimplementering och praktiska tillämpningar."
 "title": "Hur man låser och låser upp tabellproportioner i PowerPoint med hjälp av Aspose.Slides för Java"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Naučte se, jak přistupovat k metadatům prezentací bez hesla pomocí Aspose.Slides pro Javu. Zjednodušte si pracovní postup a efektivně získejte klíčové informace."
 "title": "Přístup k metadatům prezentace bez hesla pomocí Aspose.Slides pro Javu"

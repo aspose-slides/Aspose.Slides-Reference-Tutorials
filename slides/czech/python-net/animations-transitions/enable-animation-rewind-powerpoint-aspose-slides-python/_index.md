@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak povolit funkci přetáčení animací v PowerPointových slidech pomocí Aspose.Slides pro Python. Vylepšete své prezentace tím, že umožníte bezproblémové přehrávání animací."
 "title": "Jak povolit přetáčení animace v PowerPointu pomocí Aspose.Slides pro Python"

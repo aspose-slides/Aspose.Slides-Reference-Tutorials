@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 设置图表文本的粗体字体，从而增强 PowerPoint 演示文稿的视觉效果。请按照本分步指南操作，提升视觉冲击力和清晰度。"
 "title": "使用 Aspose.Slides Java 掌握 PowerPoint 图表中的粗体字体——综合指南"

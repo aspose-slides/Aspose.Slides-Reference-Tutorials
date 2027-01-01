@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Pelajari cara mengunci atau membuka rasio aspek tabel dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pengaturan, implementasi kode, dan aplikasi praktis."
 "title": "Cara Mengunci dan Membuka Kunci Rasio Aspek Tabel di PowerPoint Menggunakan Aspose.Slides untuk Java"

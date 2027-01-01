@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションをレスポンシブ HTML に変換する方法を学びましょう。このステップバイステップガイドに従って、デバイス間のアクセシビリティとエンゲージメントを向上させましょう。"
 "title": "Aspose.Slides .NET を使用して PowerPoint をレスポンシブ HTML に変換する手順"

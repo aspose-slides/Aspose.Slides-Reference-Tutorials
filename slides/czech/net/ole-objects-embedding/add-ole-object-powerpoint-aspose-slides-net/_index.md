@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak vkládat objekty OLE do slidů PowerPointu pomocí Aspose.Slides pro .NET. Tato příručka se zabývá integrací, ukládáním formátů a praktickými aplikacemi."
 "title": "Jak vložit objekty OLE do PowerPointu pomocí Aspose.Slides .NET – Průvodce pro vývojáře"

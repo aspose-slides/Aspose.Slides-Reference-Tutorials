@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Pelajari cara memformat dan mengidentifikasi bentuk SVG secara unik dalam slide presentasi Anda menggunakan Aspose.Slides for .NET. Panduan ini mencakup pengaturan, penerapan pengontrol pemformatan bentuk SVG kustom, dan aplikasi praktis."
 "title": "Cara Menerapkan Pemformatan Bentuk SVG Kustom di Aspose.Slides untuk .NET"

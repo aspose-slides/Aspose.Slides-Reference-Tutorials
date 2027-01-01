@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Lär dig hur du skapar och hanterar alternativa teckensnittsregler med Aspose.Slides för Python för att säkerställa att dina presentationer är konsekventa över olika system."
 "title": "Bemästra alternativa teckensnitt i Aspose.Slides för Python – en omfattande guide"

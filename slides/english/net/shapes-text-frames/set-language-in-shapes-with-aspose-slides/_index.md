@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Set Language in PowerPoint Shapes Using Aspose.Slides for .NET"
 description: "Learn how to set language attributes for text within shapes using Aspose.Slides for .NET. This guide covers adding auto shapes, setting language IDs, and saving presentations."
 date: "2025-04-16"

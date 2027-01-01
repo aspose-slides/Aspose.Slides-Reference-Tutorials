@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Python 和 Aspose.Slides 将 ZIP 等文件作为 OLE 对象嵌入到 PowerPoint 幻灯片中。立即提升您的演示文稿交互性。"
 "title": "如何使用 Python 和 Aspose.Slides 将文件作为 OLE 对象嵌入到 PowerPoint 中"

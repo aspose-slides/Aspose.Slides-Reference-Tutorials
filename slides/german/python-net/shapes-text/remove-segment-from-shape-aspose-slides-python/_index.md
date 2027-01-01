@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python Segmente aus geometrischen Formen entfernen und Ihre Präsentationsdesigns mit benutzerdefinierten visuellen Elementen verbessern."
 "title": "So entfernen Sie ein Segment aus Formen mit Aspose.Slides in Python"

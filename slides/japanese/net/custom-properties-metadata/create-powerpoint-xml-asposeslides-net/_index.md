@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、プログラムでPowerPointプレゼンテーションをXML形式で作成・エクスポートする方法を学びましょう。コード例付きのステップバイステップガイドをご覧ください。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションを XML として作成およびエクスポートする方法"

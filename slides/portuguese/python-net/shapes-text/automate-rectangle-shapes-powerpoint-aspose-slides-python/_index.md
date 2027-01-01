@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aprenda a automatizar a criação e a formatação de retângulos no PowerPoint com o Aspose.Slides para Python. Aprimore suas habilidades de apresentação sem esforço."
 "title": "Automatize formas retangulares no PowerPoint usando Aspose.Slides para Python"

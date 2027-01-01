@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi an toàn các bài thuyết trình PowerPoint thành tệp PDF được bảo vệ bằng mật khẩu bằng Aspose.Slides cho Python."
 "title": "Chuyển đổi PPTX sang PDF được bảo vệ bằng mật khẩu bằng Aspose.Slides trong Python"

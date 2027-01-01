@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Pelajari cara mengotomatiskan pembuatan bingkai teks di PowerPoint dengan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, contoh pengodean, dan aplikasi praktis."
 "title": "Cara Membuat Bingkai Teks Dinamis di PowerPoint Menggunakan Aspose.Slides untuk Java"

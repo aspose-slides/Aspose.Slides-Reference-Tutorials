@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python ile PowerPoint'te metinleri nasıl canlandıracağınızı öğrenin ve dinamik efektlerle sunumlarınızı zenginleştirin."
 "title": "Aspose.Slides for Python Kullanarak PowerPoint'te Metni Canlandırma: Adım Adım Kılavuz"

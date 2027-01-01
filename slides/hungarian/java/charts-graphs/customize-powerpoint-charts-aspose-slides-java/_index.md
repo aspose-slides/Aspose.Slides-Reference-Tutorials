@@ -246,5 +246,5 @@ A5: A próba licenc vízjeleket adhat hozzá és korlátozhat bizonyos prémium 
 ## Kapcsolódó oktatóanyagok
 
 - [Diagramok testreszabása és trendvonalak létrehozása Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [PowerPoint diagram adatok szerkesztése Aspose.Slides for Java használatával: Átfogó útmutató](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- PowerPoint diagram adatok szerkesztése Aspose.Slides for Java használatával: Átfogó útmutató
 - [Diagram tengelycímek forgatása PowerPointban Aspose.Slides for Java használatával: Lépésről lépésre útmutató](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

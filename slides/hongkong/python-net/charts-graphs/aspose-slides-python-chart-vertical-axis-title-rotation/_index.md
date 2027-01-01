@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 調整簡報中圖表標題的旋轉角度，增強可讀性和美觀性。"
 "title": "如何在 Aspose.Slides for Python 中設定圖表的垂直軸標題旋轉"

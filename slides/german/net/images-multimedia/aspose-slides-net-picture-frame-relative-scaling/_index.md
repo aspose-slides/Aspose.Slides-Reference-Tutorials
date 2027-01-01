@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Bildrahmen mit relativer Skalierung hinzufügen. Diese Anleitung behandelt Einrichtung, Bildbearbeitung und Skalierungstechniken."
 "title": "So fügen Sie Bilderrahmen mit relativer Skalierung in Aspose.Slides .NET hinzu – Eine Schritt-für-Schritt-Anleitung"

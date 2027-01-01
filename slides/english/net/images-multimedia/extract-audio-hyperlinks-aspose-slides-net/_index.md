@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Extract Audio from Hyperlinks in PowerPoint Using Aspose.Slides for .NET"
 description: "Learn how to easily extract embedded audio files from hyperlinks within PowerPoint presentations using Aspose.Slides for .NET. Follow this step-by-step guide for seamless multimedia extraction."
 date: "2025-04-16"

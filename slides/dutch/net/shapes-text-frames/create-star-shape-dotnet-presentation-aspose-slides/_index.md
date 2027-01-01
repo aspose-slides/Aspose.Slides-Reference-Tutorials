@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Leer hoe u uw presentaties kunt verbeteren met aangepaste stervormen met Aspose.Slides voor .NET. Volg deze stapsgewijze handleiding om boeiende beelden te maken."
 "title": "Aangepaste stervormen maken en opslaan in .NET-presentaties met Aspose.Slides"

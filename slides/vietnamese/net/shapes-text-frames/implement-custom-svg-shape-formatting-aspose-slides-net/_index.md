@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Tìm hiểu cách định dạng và nhận dạng duy nhất các hình dạng SVG trong slide thuyết trình của bạn bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm thiết lập, triển khai bộ điều khiển định dạng hình dạng SVG tùy chỉnh và các ứng dụng thực tế."
 "title": "Cách triển khai định dạng hình dạng SVG tùy chỉnh trong Aspose.Slides cho .NET"

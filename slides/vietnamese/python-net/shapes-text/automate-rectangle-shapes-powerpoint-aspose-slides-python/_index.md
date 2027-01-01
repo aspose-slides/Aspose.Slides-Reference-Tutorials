@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động tạo và định dạng hình chữ nhật trong PowerPoint bằng Aspose.Slides for Python. Nâng cao kỹ năng thuyết trình của bạn một cách dễ dàng."
 "title": "Tự động hóa hình chữ nhật trong PowerPoint bằng Aspose.Slides cho Python"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Apprenez à améliorer vos présentations PowerPoint en mettant en gras le texte des graphiques avec Aspose.Slides pour Java. Suivez ce guide étape par étape pour améliorer l'impact visuel et la clarté."
 "title": "Maîtriser les polices en gras dans les graphiques PowerPoint avec Aspose.Slides Java - Un guide complet"

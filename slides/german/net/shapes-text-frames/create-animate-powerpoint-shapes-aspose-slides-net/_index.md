@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Formen in PowerPoint programmgesteuert erstellen und animieren. Diese Anleitung behandelt das Erstellen von AutoFormen, das Anwenden von Morph-Übergängen und das Speichern von Präsentationen."
 "title": "Erstellen und animieren Sie PowerPoint-Formen mit Aspose.Slides für .NET – Ein umfassender Leitfaden"

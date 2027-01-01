@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Tìm hiểu cách nâng cao bài thuyết trình của bạn bằng cách tùy chỉnh các dấu đầu dòng SmartArt bằng hình ảnh bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước này để có giao diện chuyên nghiệp."
 "title": "Cách tùy chỉnh SmartArt Bullets bằng hình ảnh bằng Aspose.Slides cho Java | Hướng dẫn từng bước"

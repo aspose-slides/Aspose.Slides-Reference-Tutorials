@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET dynamische Ringdiagramme erstellen. Folgen Sie dieser Anleitung für Schritt-für-Schritt-Anleitungen, einschließlich Einrichtung und erweiterten Funktionen."
 "title": "Schritt-für-Schritt-Anleitung: Erstellen Sie ein Ringdiagramm mit Aspose.Slides .NET | Diagramme und Grafiken"

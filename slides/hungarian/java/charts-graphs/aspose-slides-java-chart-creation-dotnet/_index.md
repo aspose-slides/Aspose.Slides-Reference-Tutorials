@@ -360,6 +360,6 @@ A: Nem, az Aspose.Slides for Java .NET wrapper automatikusan kezeli a típuskonv
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan ágyazzunk be diagramokat .NET prezentációkba az Aspose.Slides segítségével a hatékony adatmegjelenítéshez](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Hogyan nyerjünk ki diagram adatforrás típust az Aspose.Slides for .NET használatával – Diagramok és grafikonok](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Hogyan ágyazzunk be diagramokat .NET prezentációkba az Aspose.Slides segítségével a hatékony adatmegjelenítéshez
+- Hogyan nyerjünk ki diagram adatforrás típust az Aspose.Slides for .NET használatával – Diagramok és grafikonok
 - [Diagram sorozatok létrehozásának és manipulálásának mestersége az Aspose.Slides .NET segítségével a hatékony adatmegjelenítéshez](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

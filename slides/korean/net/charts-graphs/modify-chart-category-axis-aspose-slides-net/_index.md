@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 차트 범주 축을 수정하는 방법을 알아보고, 프레젠테이션의 데이터 가독성과 시각적 매력을 향상하세요."
 "title": "Aspose.Slides .NET을 사용하여 PowerPoint에서 차트 범주 축을 수정하는 방법"

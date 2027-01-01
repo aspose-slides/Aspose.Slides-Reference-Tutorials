@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Leer hoe u de ankerpositie van tekstkaders in PowerPoint-dia's instelt met Aspose.Slides met Python. Beheers tekstuitlijning en presentatieontwerp voor professionele resultaten."
 "title": "Hoe u de ankerpositie van tekstkaders in PowerPoint instelt met Aspose.Slides voor Python"

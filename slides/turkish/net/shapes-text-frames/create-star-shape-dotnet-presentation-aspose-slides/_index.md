@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak sunumlarınızı özel yıldız şekilleriyle nasıl zenginleştireceğinizi öğrenin. İlgi çekici görseller oluşturmak için bu adım adım kılavuzu izleyin."
 "title": "Aspose.Slides Kullanarak .NET Sunularında Özel Yıldız Şekilleri Nasıl Oluşturulur ve Kaydedilir"

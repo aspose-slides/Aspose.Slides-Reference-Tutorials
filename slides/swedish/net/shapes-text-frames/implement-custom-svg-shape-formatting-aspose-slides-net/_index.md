@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Lär dig hur du formaterar och unikt identifierar SVG-former i dina presentationsbilder med hjälp av Aspose.Slides för .NET. Den här guiden behandlar hur du konfigurerar och implementerar en anpassad SVG-formformateringskontroller samt praktiska tillämpningar."
 "title": "Hur man implementerar anpassad SVG-formformatering i Aspose.Slides för .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Naučte se, jak používat Aspose.Slides s Javou k automatizaci správy prezentací. Snadno načítejte, manipulujte a ukládejte soubory PowerPointu."
 "title": "Ovládněte Aspose.Slides v Javě pro správu PowerPointu – načítání, úprava a ukládání prezentací bez námahy"

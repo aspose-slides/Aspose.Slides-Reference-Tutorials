@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tùy chỉnh các thuộc tính phông chữ chú giải biểu đồ bằng Aspose.Slides for Python. Cải thiện bài thuyết trình của bạn bằng phông chữ đậm, nghiêng và màu cho từng mục chú giải."
 "title": "Tùy chỉnh phông chữ chú giải biểu đồ bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"

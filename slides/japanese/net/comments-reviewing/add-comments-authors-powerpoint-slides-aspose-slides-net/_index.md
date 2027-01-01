@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "この包括的なガイドでは、Aspose.Slides for .NET を使用して PowerPoint スライドにコメントや作成者を追加する方法を学びます。プレゼンテーションでの共同作業とフィードバックを強化します。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint スライドにコメントと作成者を追加する方法 | ステップバイステップ ガイド"

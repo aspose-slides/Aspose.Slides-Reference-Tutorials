@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tạo bảng PowerPoint bằng Aspose.Slides for Python. Hướng dẫn từng bước này đơn giản hóa quy trình, đảm bảo tính nhất quán trong các bài thuyết trình của bạn."
 "title": "Tạo bảng PowerPoint bằng Aspose.Slides và Python: Hướng dẫn từng bước"

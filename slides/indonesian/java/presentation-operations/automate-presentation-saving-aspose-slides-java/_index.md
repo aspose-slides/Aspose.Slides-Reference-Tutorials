@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Sederhanakan alur kerja presentasi Anda menggunakan Aspose.Slides untuk Java. Pelajari cara mengotomatiskan pembuatan direktori dan menyimpan presentasi secara efisien."
 "title": "Otomatiskan Penyimpanan Presentasi di Java dengan Aspose.Slides: Panduan Langkah demi Langkah"

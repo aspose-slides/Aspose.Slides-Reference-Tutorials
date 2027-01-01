@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak upravit úhel natočení názvů grafů v prezentacích pomocí Aspose.Slides pro Python, a vylepšit tak čitelnost a estetiku."
 "title": "Jak nastavit rotaci názvu svislé osy grafu v Aspose.Slides pro Python"

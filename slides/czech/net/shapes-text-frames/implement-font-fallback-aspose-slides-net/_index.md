@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Naučte se, jak implementovat pravidla pro záložní písma v Aspose.Slides pro .NET, abyste zajistili správné zobrazení textu v prezentacích v různých jazycích a písmech."
 "title": "Jak nastavit pravidla pro záložní písma v Aspose.Slides pro .NET – Komplexní průvodce"

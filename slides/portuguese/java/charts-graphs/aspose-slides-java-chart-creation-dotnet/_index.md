@@ -360,6 +360,6 @@ A: Não, o wrapper .NET do Aspose.Slides for Java lida com a conversão de tipos
 
 ## Tutoriais relacionados
 
-- [Como incorporar gráficos em apresentações .NET usando Aspose.Slides para visualização eficaz de dados](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Como recuperar o tipo de origem de dados do gráfico usando Aspose.Slides para .NET - Gráficos e Diagramas](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Como incorporar gráficos em apresentações .NET usando Aspose.Slides para visualização eficaz de dados
+- Como recuperar o tipo de origem de dados do gráfico usando Aspose.Slides para .NET - Gráficos e Diagramas
 - [Domine a criação e manipulação de séries de gráficos com Aspose.Slides .NET para visualização eficaz de dados](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

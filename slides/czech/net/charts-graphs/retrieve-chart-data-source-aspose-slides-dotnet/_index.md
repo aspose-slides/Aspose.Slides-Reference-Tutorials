@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak efektivně načítat typy datových zdrojů grafů v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Snadno automatizujte a integrujte prezentace."
 "title": "Jak načíst typ zdroje dat grafu pomocí Aspose.Slides pro .NET - Grafy a diagramy"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master Automatic Series Color in .NET Charts Using Aspose.Slides"
 description: "Learn how to automate series fill color in .NET charts with Aspose.Slides for enhanced presentation visuals and workflow efficiency."
 date: "2025-04-15"

@@ -365,5 +365,5 @@ A: Μια προσωρινή άδεια είναι επαρκής για αξι�
 ## Σχετικά Μαθήματα
 
 - [Πώς να προσθέσετε διάγραμμα σε PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Οδηγός βήμα‑βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Πώς να επεξεργαστείτε δεδομένα διαγράμματος PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Αναλυτικός οδηγός](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Πώς να επεξεργαστείτε δεδομένα διαγράμματος PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Αναλυτικός οδηγός
 - [Προσθήκη animation σε διάγραμμα PowerPoint χρησιμοποιώντας Aspose.Slides for Java – Οδηγός βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)

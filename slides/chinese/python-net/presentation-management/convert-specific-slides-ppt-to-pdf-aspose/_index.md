@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 将特定的 PowerPoint 幻灯片转换为 PDF。按照我们的分步指南，简化您的演示文稿管理。"
 "title": "使用 Aspose.Slides for Python 将特定 PowerPoint 幻灯片转换为 PDF — 分步指南"

@@ -308,5 +308,5 @@ A: API는 데이터를 스트리밍하고 `pres.dispose()` 호출 시 리소스�
 ## 관련 튜토리얼
 
 - [Aspose.Slides for Java: PowerPoint 프레젠테이션에서 PPTX 테이블 및 텍스트 조작 마스터](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
-- [Aspose.Slides for Java를 사용하여 PowerPoint에서 동적 텍스트 프레임 만들기](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
+- Aspose.Slides for Java를 사용하여 PowerPoint에서 동적 텍스트 프레임 만들기
 - [Aspose.Slides for Java를 사용한 텍스트 프레임에 열 추가](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Découvrez comment enrichir vos présentations avec des formes d'étoiles personnalisées grâce à Aspose.Slides pour .NET. Suivez ce guide étape par étape pour créer des visuels attrayants."
 "title": "Comment créer et enregistrer des formes d'étoiles personnalisées dans des présentations .NET avec Aspose.Slides"

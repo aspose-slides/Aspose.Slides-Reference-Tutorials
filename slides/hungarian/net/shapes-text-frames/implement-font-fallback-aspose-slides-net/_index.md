@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerd meg, hogyan implementálhatsz betűtípus-tartalék szabályokat az Aspose.Slides for .NET-ben, hogy prezentációid helyesen jelenítsd meg a szöveget különböző nyelveken és szkripteken."
 "title": "Hogyan állítsunk be betűtípus-tartalék szabályokat az Aspose.Slides for .NET programban? Átfogó útmutató"

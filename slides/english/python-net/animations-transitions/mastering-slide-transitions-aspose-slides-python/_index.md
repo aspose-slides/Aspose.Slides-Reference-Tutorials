@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master Slide Transitions Using Aspose.Slides for Python: A Complete Guide"
 description: "Learn how to apply and customize slide transitions in PowerPoint presentations using Aspose.Slides for Python. Perfect for developers looking to enhance presentation dynamics."
 date: "2025-04-23"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan hozhatsz létre dinamikus morph átmeneteket PowerPoint prezentációkban Pythonnal a hatékony Aspose.Slides könyvtár segítségével. Ez a lépésről lépésre szóló útmutató segít könnyedén feljavítani a diákat."
 "title": "Morph átmenet létrehozása PowerPointban Python és Aspose.Slides használatával"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Naučte se, jak převést prezentace v PowerPointu do vysoce kvalitních obrázků TIFF pomocí Aspose.Slides pro Python. Pro bezproblémovou konverzi postupujte podle tohoto podrobného návodu."
 "title": "Převod PPTX do TIFF pomocí Aspose.Slides pro Python – Komplexní průvodce"

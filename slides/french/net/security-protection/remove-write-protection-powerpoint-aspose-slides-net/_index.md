@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Découvrez comment supprimer facilement la protection en écriture de vos présentations PowerPoint avec Aspose.Slides pour .NET. Améliorez vos capacités d'édition grâce à notre guide étape par étape."
 "title": "Déverrouillez vos présentations PowerPoint et supprimez la protection en écriture avec Aspose.Slides pour .NET"

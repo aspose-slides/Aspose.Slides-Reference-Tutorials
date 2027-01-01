@@ -360,6 +360,6 @@ try {
 
 ## Связанные руководства
 
-- [Как встраивать диаграммы в .NET‑презентации с помощью Aspose.Slides для эффективной визуализации данных](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
-- [Как получить тип источника данных диаграммы с помощью Aspose.Slides для .NET — Диаграммы и графики](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
+- Как встраивать диаграммы в .NET‑презентации с помощью Aspose.Slides для эффективной визуализации данных
+- Как получить тип источника данных диаграммы с помощью Aspose.Slides для .NET — Диаграммы и графики
 - [Мастерство создания и манипулирования сериями диаграмм с Aspose.Slides .NET для эффективной визуализации данных](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)

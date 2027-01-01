@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aprenda a bloquear ou desbloquear proporções de tabela em apresentações do PowerPoint usando o Aspose.Slides para Java. Este guia aborda configuração, implementação de código e aplicações práticas."
 "title": "Como bloquear e desbloquear proporções de tabela no PowerPoint usando Aspose.Slides para Java"

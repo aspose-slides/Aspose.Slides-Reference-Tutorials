@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "学习如何使用 Aspose.Slides for Python 在 PowerPoint 演示文稿的图表上轻松显示百分比标签。非常适合增强数据可视化。"
 "title": "如何使用 Aspose.Slides for Python 在图表上显示百分比标签——综合指南"

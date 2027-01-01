@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에 슬라이드 전환 효과를 적용하고 사용자 지정하는 방법을 알아보세요. 프레젠테이션의 역동성을 향상시키고자 하는 개발자에게 적합합니다."
 "title": "Python용 Aspose.Slides를 활용한 마스터 슬라이드 전환 가이드"

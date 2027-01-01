@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python ile şekillere gölge efektleri ekleyerek PowerPoint sunumlarınızı nasıl geliştireceğinizi öğrenin. Slaytlarınızı geliştirmek için bu adım adım kılavuzu izleyin."
 "title": "Aspose.Slides Python'u kullanarak PowerPoint'teki Şekillere Gölge Efektleri Ekleyin"

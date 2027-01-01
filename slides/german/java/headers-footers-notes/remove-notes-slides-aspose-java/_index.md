@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Java das Entfernen von Notizen aus allen Folien Ihrer Präsentationen automatisieren. Optimieren Sie Ihren Workflow und sparen Sie Zeit mit unserer Schritt-für-Schritt-Anleitung."
 "title": "Entfernen Sie Notizen effizient aus Folien mit Aspose.Slides für Java"

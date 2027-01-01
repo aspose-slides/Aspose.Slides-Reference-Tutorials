@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Aprenda a automatizar la creación de marcos de texto en PowerPoint con Aspose.Slides para Java. Esta guía abarca la configuración, ejemplos de programación y aplicaciones prácticas."
 "title": "Cómo crear marcos de texto dinámicos en PowerPoint con Aspose.Slides para Java"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Create Morph Transition in PowerPoint using Python and Aspose.Slides"
 description: "Learn how to create dynamic morph transitions in PowerPoint presentations with Python using the powerful Aspose.Slides library. This step-by-step guide will help you enhance your slides effortlessly."
 date: "2025-04-23"

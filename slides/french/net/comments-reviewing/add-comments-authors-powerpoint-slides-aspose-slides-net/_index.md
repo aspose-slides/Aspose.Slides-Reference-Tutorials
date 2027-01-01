@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Découvrez comment ajouter des commentaires et des auteurs à vos diapositives PowerPoint avec Aspose.Slides pour .NET grâce à ce guide complet. Améliorez la collaboration et les retours dans vos présentations."
 "title": "Comment ajouter des commentaires et des auteurs à des diapositives PowerPoint avec Aspose.Slides pour .NET | Guide étape par étape"

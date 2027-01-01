@@ -243,5 +243,5 @@ A5: Zkušební verze může přidávat vodotisky a omezovat některé prémiové
 ## Související tutoriály
 
 - [Vytvořit přizpůsobené trendové čáry grafů Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-- [Jak upravit data grafu PowerPoint pomocí Aspose.Slides pro Java: Kompletní průvodce](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
+- Jak upravit data grafu PowerPoint pomocí Aspose.Slides pro Java: Kompletní průvodce
 - [Jak otočit názvy os grafu v PowerPointu pomocí Aspose.Slides pro Java: Krok za krokem](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)

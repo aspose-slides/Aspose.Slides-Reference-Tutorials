@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Python und der leistungsstarken Aspose.Slides-Bibliothek dynamische Morph-Übergänge in PowerPoint-Präsentationen erstellen. Diese Schritt-für-Schritt-Anleitung hilft Ihnen, Ihre Folien mühelos zu optimieren."
 "title": "Erstellen Sie Morph-Übergänge in PowerPoint mit Python und Aspose.Slides"

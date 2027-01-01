@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "学习如何使用 Aspose.Slides for Python 在 PowerPoint 演示文稿中添加和显示幻灯片注释。增强协作并直接在幻灯片中简化反馈。"
 "title": "如何使用 Aspose.Slides for Python 在 PowerPoint 幻灯片上添加和显示注释——分步指南"

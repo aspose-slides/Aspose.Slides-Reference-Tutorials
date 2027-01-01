@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 在簡報中新增、格式化和自訂圖表。本指南涵蓋了從圖表標題到軸格式的所有內容。"
 "title": "使用 Aspose.Slides for Python 增強簡報掌握圖表建立和格式化"

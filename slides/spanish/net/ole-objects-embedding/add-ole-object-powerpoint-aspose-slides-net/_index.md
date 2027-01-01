@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aprenda a incrustar objetos OLE en diapositivas de PowerPoint con Aspose.Slides para .NET. Esta guía abarca la integración, el guardado de formatos y aplicaciones prácticas."
 "title": "Cómo incrustar objetos OLE en PowerPoint con Aspose.Slides .NET: Guía para desarrolladores"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使って PowerPoint の書式設定を自動化する方法を学びましょう。このガイドでは、ディレクトリの作成、テキストの書式設定、そして実用的な応用例を解説します。"
 "title": "Aspose.Slides .NET を使用した PowerPoint の書式設定の自動化 - ステップバイステップガイド"

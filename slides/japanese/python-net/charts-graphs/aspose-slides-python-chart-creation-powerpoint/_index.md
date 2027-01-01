@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint でグラフを作成および操作する方法を学びます。動的なデータ視覚化でプレゼンテーションを強化します。"
 "title": "Aspose.Slides for Python で PowerPoint のグラフ作成をマスターする"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Ismerje meg, hogyan ágyazhat be OLE objektumokat PowerPoint diákba az Aspose.Slides for .NET használatával. Ez az útmutató az integrációt, a mentési formátumokat és a gyakorlati alkalmazásokat ismerteti."
 "title": "OLE objektumok beágyazása PowerPointba az Aspose.Slides .NET használatával – Fejlesztői útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 中自動建立文字方塊。本指南涵蓋設定、編碼範例和實際應用。"
 "title": "如何使用 Aspose.Slides for Java 在 PowerPoint 中建立動態文字框架"

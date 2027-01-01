@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 輕鬆地從 PowerPoint 簡報中的超連結中提取嵌入的音訊檔案。請按照本逐步指南進行操作，以實現無縫多媒體提取。"
 "title": "如何使用 Aspose.Slides for .NET 從 PowerPoint 中的超連結提取音頻"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "تعرّف على كيفية أتمتة تخصيص أشكال الحبر في عروض PowerPoint التقديمية باستخدام Aspose.Slides لبايثون. حسّن جاذبية شرائحك البصرية وتفاعلها."
 "title": "إدارة أشكال الحبر في PowerPoint باستخدام Aspose.Slides لـ Python - دليل شامل"

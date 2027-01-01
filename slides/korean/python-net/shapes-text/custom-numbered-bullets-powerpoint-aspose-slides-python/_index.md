@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint에서 사용자 지정 번호 매기기 글머리 기호 목록을 만드는 방법을 알아보세요. 고유한 서식으로 프레젠테이션을 더욱 돋보이게 하세요."
 "title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 사용자 지정 번호 매기기 글머리 기호 목록 만들기"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Leer hoe je presentatiecommentaren naadloos als afbeeldingen kunt weergeven met Aspose.Slides voor .NET. Deze handleiding behandelt alles van installatie tot aanpassing en verbetert je presentatieworkflow."
 "title": "Presentatiecommentaar weergeven als afbeeldingen met Aspose.Slides .NET: een uitgebreide handleiding"

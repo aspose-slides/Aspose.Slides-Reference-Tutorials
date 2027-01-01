@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Ismerd meg, hogyan engedélyezheted az animációk visszatekerésének funkcióját a PowerPoint diákon az Aspose.Slides for Python használatával. Javítsd prezentációidat az animációk zökkenőmentes visszajátszásának engedélyezésével."
 "title": "Hogyan engedélyezzük az animáció visszatekerését PowerPointban az Aspose.Slides for Python segítségével"

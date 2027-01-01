@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-18"
 "description": "Leer hoe je automatisch notities uit alle dia's in je presentaties verwijdert met Aspose.Slides voor Java. Stroomlijn je workflow en bespaar tijd met onze stapsgewijze handleiding."
 "title": "Verwijder notities efficiënt uit dia's met Aspose.Slides voor Java"

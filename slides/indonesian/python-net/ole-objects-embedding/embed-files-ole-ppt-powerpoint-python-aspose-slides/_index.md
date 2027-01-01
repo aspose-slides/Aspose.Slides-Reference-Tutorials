@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Pelajari cara menyematkan file seperti arsip ZIP ke dalam slide PowerPoint sebagai objek OLE menggunakan Python dengan Aspose.Slides. Tingkatkan interaktivitas presentasi Anda hari ini."
 "title": "Cara Menanamkan File sebagai Objek OLE di PowerPoint Menggunakan Python dan Aspose.Slides"

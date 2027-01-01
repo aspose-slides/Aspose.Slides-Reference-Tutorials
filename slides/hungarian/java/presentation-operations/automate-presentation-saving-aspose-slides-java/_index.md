@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-17"
 "description": "Egyszerűsítse prezentációs munkafolyamatát az Aspose.Slides Java verziójával. Tanulja meg, hogyan automatizálhatja a könyvtárak létrehozását és hogyan mentheti hatékonyan a prezentációkat."
 "title": "Automatizálja a prezentációk mentését Java-ban az Aspose.Slides segítségével – lépésről lépésre útmutató"

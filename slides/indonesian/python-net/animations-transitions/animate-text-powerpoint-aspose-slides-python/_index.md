@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "Pelajari cara menganimasikan teks di PowerPoint dengan Aspose.Slides untuk Python, menyempurnakan presentasi Anda dengan efek dinamis."
 "title": "Animasikan Teks di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"

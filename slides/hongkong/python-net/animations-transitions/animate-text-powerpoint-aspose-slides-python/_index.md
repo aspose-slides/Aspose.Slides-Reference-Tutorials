@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中為文字製作動畫，並透過動態效果增強您的簡報。"
 "title": "使用 Aspose.Slides for Python 在 PowerPoint 中為文字製作動畫:逐步指南"

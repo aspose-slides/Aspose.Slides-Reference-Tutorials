@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-23"
 "description": "Ismerje meg, hogyan automatizálhatja a SmartArt-grafikák létrehozását PowerPoint-bemutatókban az Aspose.Slides for Python használatával, beleértve a miniatűrök hatékony kinyerését és mentését."
 "title": "SmartArt-bélyegképek létrehozása és lekérése az Aspose.Slides for Python használatával"

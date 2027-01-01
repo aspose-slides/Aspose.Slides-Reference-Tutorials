@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Naučte se, jak automatizovat a upravovat tvary v PowerPointu pomocí Aspose.Slides pro .NET. Zvládněte umění automatizace prezentací s tímto podrobným průvodcem."
 "title": "Automatizace tvarů v PowerPointu pomocí Aspose.Slides pro .NET – Komplexní průvodce"

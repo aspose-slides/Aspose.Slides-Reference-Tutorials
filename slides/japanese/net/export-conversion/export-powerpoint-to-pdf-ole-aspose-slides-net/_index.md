@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して埋め込まれた OLE データを保持しながら PowerPoint プレゼンテーションを PDF にエクスポートし、完全な機能とインタラクティブ性を確保する方法を学習します。"
 "title": "Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションを埋め込み OLE 付き PDF にエクスポートする方法"

@@ -259,5 +259,5 @@ Bây giờ bạn đã nắm vững các kiến thức cơ bản, bạn có thể
 ## Hướng dẫn liên quan
 
 - [Tự động thay thế văn bản trong PowerPoint bằng Aspose.Slides cho Java | Hướng dẫn](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
-- [Tự động lưu bản trình bày trong Java với Aspose.Slides: Hướng dẫn từng bước](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
+- Tự động lưu bản trình bày trong Java với Aspose.Slides: Hướng dẫn từng bước
 - [Tối ưu hóa tệp PPTX bằng Aspose.Slides cho Java: Hướng dẫn toàn diện về tối ưu hiệu năng](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)

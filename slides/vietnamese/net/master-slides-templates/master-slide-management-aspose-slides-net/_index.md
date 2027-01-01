@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-16"
 "description": "Tìm hiểu cách quản lý slide theo chương trình trong bài thuyết trình PowerPoint bằng Aspose.Slides for .NET. Tự động tạo slide và truy cập slide theo chỉ mục với hướng dẫn toàn diện này."
 "title": "Quản lý Slide chuyên nghiệp trong bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET"

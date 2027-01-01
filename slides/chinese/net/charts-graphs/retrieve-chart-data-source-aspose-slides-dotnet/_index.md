@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 演示文稿中高效检索图表数据源类型。轻松实现演示文稿的自动化和集成。"
 "title": "如何使用 Aspose.Slides for .NET 检索图表数据源类型 - 图表和图形"
